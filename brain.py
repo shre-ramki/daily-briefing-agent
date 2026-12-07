@@ -66,15 +66,16 @@ CANDIDATE POOL:
 
     models_to_try = [
         "gemini-3.5-flash-lite",
-        "gemini-2.5-flash-lite",
-        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3.6-flash",
+        "gemini-3.8-flash",
     ]
 
     response = None
     last_error = None
 
     for model_name in models_to_try:
-        for attempt in range(1, 4):
+        for attempt in range(1, 5):
             try:
                 response = client.models.generate_content(
                     model=model_name,
@@ -88,8 +89,8 @@ CANDIDATE POOL:
                 break
             except ServerError as exc:
                 last_error = exc
-                if exc.code == 503 and attempt < 3:
-                    wait_seconds = 3 * (2 ** (attempt - 1))
+                if exc.code == 503 and attempt < 4:
+                    wait_seconds = 5 * attempt
                     print(f"{model_name} returned 503; retrying in {wait_seconds}s...")
                     time.sleep(wait_seconds)
                 else:
@@ -97,8 +98,8 @@ CANDIDATE POOL:
                     break
             except APIError as exc:
                 last_error = exc
-                if exc.code == 429 and attempt < 3:
-                    wait_seconds = 5 * attempt
+                if exc.code == 429 and attempt < 4:
+                    wait_seconds = 8 * attempt
                     print(f"{model_name} rate-limited (429); sleeping {wait_seconds}s...")
                     time.sleep(wait_seconds)
                 elif exc.code in (400, 404):
