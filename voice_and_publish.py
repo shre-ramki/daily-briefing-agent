@@ -797,7 +797,6 @@ def publish_web_app(edition: dict) -> None:
     os.makedirs("docs", exist_ok=True)
     date_iso = edition["date_iso"]
 
-    # Track all archived dates
     existing = [
         f.replace(".html", "")
         for f in os.listdir("docs")
@@ -817,18 +816,34 @@ def publish_web_app(edition: dict) -> None:
 def send_discord_notification(edition: dict, master_mp3_path: str) -> None:
     webhook_url = os.environ["DISCORD_WEBHOOK_URL"]
     base_url = os.environ.get("PAGES_BASE_URL", "").rstrip("/")
+    newsletter_url = f"{base_url}/{edition['date_iso']}.html" if base_url else ""
 
+    header_link = f"[Read & Listen Now]({newsletter_url})" if newsletter_url else "Open your GitHub Pages briefing"
     header = (
         f"☀️ **Daily Briefing — {edition['date_label']}**\n"
         f"*{edition['edition_tagline']}*\n\n"
-        f"🎧 **Full Newsletter & Story Audio:** <{base_url}>\n\n"
+        f"🎧 **Full Newsletter & Story Audio:** {header_link}\n\n"
     )
 
     lines = []
     for s in edition["stories"]:
-        line = f"**{s['id']}.** [{s['category']}] {s['headline']} — <{s['source_url']}>"
-        if len(header) + len("\n".join(lines)) + len(line) + 35 > 1950:
-            lines.append(f"*...more stories inside the full newsletter ({base_url})*")
+        headline = str(s.get("headline", "")).replace("[", "\\[").replace("]", "\\]")
+        source_name = str(s.get("source_name", "Source")).strip()
+        source_url = str(s.get("source_url", "")).strip()
+
+        if source_url.startswith(("https://", "http://")):
+            link_part = f"[{headline}]({source_url}) *({source_name})*"
+        else:
+            link_part = f"**{headline}** *({source_name})*"
+
+        line = f"**{s['id']}.** `[{s['category']}]` {link_part}"
+        more_note = (
+            f"\n*...more stories inside the [full newsletter]({newsletter_url})*"
+            if newsletter_url
+            else "\n*...more stories inside the full newsletter*"
+        )
+        if len(header) + len("\n".join(lines)) + len(line) + len(more_note) + 10 > 1950:
+            lines.append(more_note)
             break
         lines.append(line)
 
@@ -837,12 +852,18 @@ def send_discord_notification(edition: dict, master_mp3_path: str) -> None:
     with open(master_mp3_path, "rb") as audio_file:
         resp = requests.post(
             webhook_url,
-            data={"payload_json": json.dumps({"content": content})},
+            data={
+                "payload_json": json.dumps({
+                    "content": content,
+                    "flags": 4,
+                })
+            },
             files={"file": (f"briefing-{edition['date_iso']}.mp3", audio_file, "audio/mpeg")},
             timeout=30,
         )
     resp.raise_for_status()
     print("Sent master audio & digest to Discord successfully.")
+
 
 def main():
     edition = generate_daily_edition()
