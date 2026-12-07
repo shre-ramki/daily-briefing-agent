@@ -20,10 +20,10 @@ class StoryItem(BaseModel):
     )
     headline: str = Field(description="Clear, factual headline")
     newsletter_summary: str = Field(
-        description="3-4 concise, factual sentences for the written newsletter. Objective current-affairs tone."
+        description="4-5 detailed, factual sentences for the written newsletter. Go beyond headline restatement: include specific facts, figures, key entities, background context, and stated next steps or outcomes from the source. Objective current-affairs tone."
     )
     deep_dive_audio_script: str = Field(
-        description="130-180 word spoken-word script written like a sharp, warm Indian news podcaster talking to a listener over morning coffee. Use natural spoken rhythm, commas for breaths, and everyday Indian-English phrasing without sounding cheesy or scripted. Spell out acronyms and numbers cleanly (e.g. 'rupees', 'percent', 'crore', 'lakh'). No URLs, no markdown, no personal 'why it matters to you' framing."
+        description="170-220 word spoken-word script written like a sharp, warm Indian news podcaster talking to a listener over morning coffee. Explain the concrete details, numbers, and context clearly rather than just repeating the headline. Use natural spoken rhythm, commas for breaths, and everyday Indian-English phrasing without sounding cheesy or scripted. Spell out acronyms and numbers cleanly (e.g. 'rupees', 'percent', 'crore', 'lakh'). No URLs, no markdown, no personal 'why it matters to you' framing."
     )
     source_name: str = Field(description="Publisher or outlet name")
     source_url: str = Field(description="Exact URL from the provided candidate list")
@@ -37,10 +37,9 @@ class DailyEdition(BaseModel):
     date_label: str = Field(description="Formatted date like December 8, 2026")
     edition_tagline: str = Field(description="One-line factual overview of today's top developments")
     master_briefing_script: str = Field(
-        description="Complete spoken morning audio briefing covering EVERY SINGLE item in `stories` in order—never skip stories or focus only on Hot Topic items. Scale length to roughly 60-75 words per story plus a brief intro and outro, written in a natural, conversational Indian-English cadence—like a smart friend or host walking through the day's news smoothly. Use gentle transitions between stories, short-to-medium sentences with natural pauses, and clean pronunciation of Indian names, cities, and terms. Zero URLs or markdown symbols, objective reporting without 'why it matters to you' filler."
+        description="Complete spoken morning audio briefing covering EVERY SINGLE item in `stories` in sequence—never skip stories or focus only on Hot Topic items. Scale length to roughly 75-95 words per story plus a short opening and closing so each story gets substantive details, key figures, and context, not just a headline mention. Write in a natural, conversational Indian-English cadence with smooth transitions, clean pronunciation of Indian names, cities, and terms, zero URLs or markdown symbols, and objective reporting without 'why it matters to you' filler."
     )
     stories: List[StoryItem]
-
 
 def generate_daily_edition() -> dict:
     candidates = fetch_candidates()
