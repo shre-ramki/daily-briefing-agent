@@ -47,602 +47,751 @@ async def generate_all_audio(edition: dict) -> str:
     return master_path
 
 
+CATEGORY_FALLBACK_IMAGES = {
+    "hot topic": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70",
+    "tech & ai": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=70",
+    "finance & markets": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=70",
+    "business & trends": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70",
+    "chennai & bengaluru": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=900&q=70",
+    "fitness & health": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=70",
+    "corporate style": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=70",
+    "books & music": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70",
+}
+DEFAULT_NEWS_IMAGE = "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70"
+
+
+def _resolve_story_image(story: dict) -> tuple[str, str]:
+    category_key = str(story.get("category", "")).strip().lower()
+    fallback = CATEGORY_FALLBACK_IMAGES.get(category_key, DEFAULT_NEWS_IMAGE)
+    raw_img = str(story.get("image_url") or "").strip()
+    primary = raw_img if raw_img.startswith(("https://", "http://")) else fallback
+    return primary, fallback
+
+
 def render_newsletter_html(edition: dict, archive_dates: list) -> str:
-    date_iso = edition["date_iso"]
+    date_iso = str(edition["date_iso"])
+    date_label = html.escape(str(edition.get("date_label", date_iso)))
+    edition_tagline = html.escape(str(edition.get("edition_tagline", "")))
+    master_script = html.escape(str(edition.get("master_briefing_script", "")))
     stories = edition.get("stories", [])
     stories_json = json.dumps(stories, ensure_ascii=False)
 
     archive_options = "\n".join(
-        f'<option value="{html.escape(str(d))}.html" {"selected" if d == date_iso else ""}>{html.escape(str(d))}</option>'
+        f'<option value="{html.escape(str(d))}.html" {"selected" if str(d) == date_iso else ""}>{html.escape(str(d))}</option>'
         for d in sorted(archive_dates, reverse=True)
     )
 
+    if stories:
+        wire_items = [f"<span>{html.escape(str(s.get('headline', '')))}</span>" for s in stories]
+        separator = "<span>•</span>"
+        single_loop = f" {separator} ".join(wire_items)
+        wire_html = f"{single_loop} {separator} {single_loop}"
+    else:
+        wire_html = f"<span>Morning briefing ready for {date_label}</span><span>•</span><span>Morning briefing ready for {date_label}</span>"
+
     cards_html = []
     for s in stories:
-        is_hot = str(s.get("category", "")).lower() == "hot topic"
-        badge_class = "hot" if is_hot else "beat"
+        category_raw = str(s.get("category", "General"))
+        is_hot = category_raw.strip().lower() == "hot topic"
         story_id = s["id"]
+        headline_raw = str(s.get("headline", ""))
+        summary_raw = str(s.get("newsletter_summary", ""))
+        script_raw = str(s.get("deep_dive_audio_script", ""))
+        source_name_raw = str(s.get("source_name", ""))
+        source_url_raw = str(s.get("source_url", "#"))
+
         audio_src = f"audio/{date_iso}/story_{story_id}.mp3"
-        story_title = f"Story #{story_id}: {s['headline']}"
+        story_title = f"Story #{story_id}: {headline_raw}"
+        img_src, img_fallback = _resolve_story_image(s)
 
         cards_html.append(f"""
-        <article class="card" id="story-{story_id}" data-category="{html.escape(str(s['category']))}" data-story-id="{story_id}">
-          <div class="meta">
-            <span class="badge {badge_class}">#{story_id} · {html.escape(str(s['category']))}</span>
-            <span class="source">{html.escape(str(s['source_name']))}</span>
+        <article class="story-card" id="story-{story_id}" data-category="{html.escape(category_raw)}" data-story-id="{story_id}">
+          <div>
+            <div class="thumb-wrap">
+              <img src="{html.escape(img_src, quote=True)}" alt="{html.escape(headline_raw, quote=True)}" loading="lazy" onerror="this.onerror=null;this.src='{html.escape(img_fallback, quote=True)}';" />
+              <span class="cat-badge {'hot' if is_hot else ''}">#{story_id} · {html.escape(category_raw)}</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">{html.escape(source_name_raw)}</div>
+              <h2>{html.escape(headline_raw)}</h2>
+              <p>{html.escape(summary_raw)}</p>
+            </div>
           </div>
-          <h2>{html.escape(str(s['headline']))}</h2>
-          <p class="summary">{html.escape(str(s['newsletter_summary']))}</p>
-          <div class="actions">
-            <button type="button" class="play-btn" data-audio-src="{html.escape(audio_src, quote=True)}" data-audio-title="{html.escape(story_title, quote=True)}" onclick="playStoryFromBtn(this)">
-              ▶ Listen to Full Story
-            </button>
-            <button type="button" class="script-btn" onclick="toggleScript('script-{story_id}')">Read Script</button>
-            <a class="src-link" href="{html.escape(str(s['source_url']), quote=True)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
-          </div>
-          <div class="deep-script" id="script-{story_id}" hidden>
-            <strong>Spoken Deep-Dive Script:</strong>
-            <p>{html.escape(str(s['deep_dive_audio_script']))}</p>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="{html.escape(audio_src, quote=True)}" data-audio-title="{html.escape(story_title, quote=True)}" onclick="playStoryFromBtn(this)">
+                ▶ Listen
+              </button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-{story_id}')">Script</button>
+              <a class="btn-source" href="{html.escape(source_url_raw, quote=True)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-{story_id}" hidden>{html.escape(script_raw)}</div>
           </div>
         </article>
         """)
 
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="newsroom">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily Briefing · {html.escape(str(edition['date_label']))}</title>
+  <title>Daily Briefing · {date_label}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {{
-      --bg: #070b14;
-      --surface: rgba(19, 27, 46, 0.72);
-      --surface-elevated: rgba(28, 39, 66, 0.88);
-      --border: rgba(148, 163, 184, 0.16);
+    :root, [data-theme="newsroom"] {{
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
       --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-warm: #fb7185;
-      --accent-mint: #34d399;
-      --mx: 50%;
-      --my: 18%;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
     }}
 
-    * {{ box-sizing: border-box; }}
+    [data-theme="broadsheet"] {{
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }}
+
+    * {{ box-sizing: border-box; margin: 0; padding: 0; }}
 
     body {{
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
       color: var(--text);
-      margin: 0;
-      padding: 20px 16px 115px;
-      line-height: 1.62;
       min-height: 100vh;
       overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
     }}
 
-    .bg-layer {{
+    .news-bg {{
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("{DEFAULT_NEWS_IMAGE}");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }}
+
+    .glow-layer {{
       position: fixed;
       inset: 0;
       z-index: -2;
       pointer-events: none;
       background:
-        radial-gradient(700px circle at var(--mx) var(--my), rgba(56, 189, 248, 0.16), transparent 55%),
-        radial-gradient(850px at 12% 12%, rgba(251, 113, 133, 0.14), transparent 60%),
-        radial-gradient(900px at 88% 72%, rgba(52, 211, 153, 0.12), transparent 60%),
-        linear-gradient(165deg, #060911 0%, #0d1528 52%, #070b14 100%);
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
     }}
 
-    .orb {{
-      position: fixed;
-      border-radius: 50%;
-      filter: blur(85px);
-      opacity: 0.32;
-      z-index: -1;
-      pointer-events: none;
-      animation: drift 18s ease-in-out infinite alternate;
-    }}
-    .orb-a {{ width: 340px; height: 340px; background: #0284c7; top: -90px; left: -70px; }}
-    .orb-b {{ width: 380px; height: 380px; background: #e11d48; bottom: -110px; right: -80px; animation-delay: -6s; }}
-    .orb-c {{ width: 260px; height: 260px; background: #10b981; top: 42%; left: 68%; animation-delay: -11s; }}
-
-    @keyframes drift {{
-      0% {{ transform: translate(0, 0) scale(1); }}
-      100% {{ transform: translate(32px, -28px) scale(1.1); }}
+    @keyframes pulseGlow {{
+      0% {{ transform: scale(1); opacity: 0.85; }}
+      100% {{ transform: scale(1.06); opacity: 1; }}
     }}
 
-    @keyframes fadeSlideUp {{
-      from {{ opacity: 0; transform: translateY(14px); }}
+    @keyframes cardRise {{
+      from {{ opacity: 0; transform: translateY(18px); }}
       to {{ opacity: 1; transform: translateY(0); }}
     }}
 
-    #reading-progress {{
+    .progress-bar {{
       position: fixed;
-      top: 0;
-      left: 0;
+      top: 0; left: 0;
       height: 3px;
       width: 0%;
-      background: linear-gradient(90deg, var(--accent), var(--accent-mint), var(--accent-warm));
-      z-index: 60;
-      transition: width 0.08s linear;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
     }}
 
     .container {{
-      max-width: 820px;
+      max-width: 980px;
       margin: 0 auto;
     }}
 
-    header.hero {{
+    .wire-bar {{
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }}
+
+    .wire-tag {{
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }}
+
+    .wire-track {{
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }}
+
+    .wire-scroll {{
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 34s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }}
+
+    .wire-bar:hover .wire-scroll {{
+      animation-play-state: paused;
+    }}
+
+    @keyframes tickerMove {{
+      0% {{ transform: translateX(0); }}
+      100% {{ transform: translateX(-50%); }}
+    }}
+
+    .masthead {{
       background: var(--surface);
       backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
       border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 22px 24px;
+      border-radius: 24px;
+      padding: 26px;
       margin-bottom: 20px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
-      animation: fadeSlideUp 0.55s ease both;
+      animation: cardRise 0.5s ease both;
     }}
 
-    .hero-top {{
+    .masthead-top {{
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 10px;
+      margin-bottom: 12px;
     }}
 
-    .eyebrow {{
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
+    .edition-kicker {{
+      font-size: 0.78rem;
+      font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--accent-mint);
-      background: rgba(52, 211, 153, 0.12);
-      border: 1px solid rgba(52, 211, 153, 0.28);
-      padding: 3px 10px;
+      color: var(--accent-2);
+    }}
+
+    .masthead-right {{
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }}
+
+    select {{
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
       border-radius: 999px;
-      margin-bottom: 8px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }}
+
+    .theme-group {{
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }}
+
+    .theme-btn {{
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }}
+
+    .theme-btn.active {{
+      background: var(--accent);
+      color: #fff;
     }}
 
     h1 {{
-      font-family: 'Fraunces', Georgia, serif;
-      margin: 0;
-      font-size: clamp(1.55rem, 3.6vw, 2.25rem);
-      line-height: 1.18;
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(2rem, 4.8vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.06;
       letter-spacing: -0.02em;
+      margin-bottom: 8px;
     }}
 
     .tagline {{
       color: var(--muted);
-      margin: 8px 0 0;
-      font-size: 0.96rem;
+      font-size: 0.98rem;
+      margin-bottom: 18px;
     }}
 
-    .archive-wrap {{
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }}
-
-    select {{
-      background: rgba(9, 14, 26, 0.85);
-      color: var(--text);
+    .audio-strip {{
+      background: var(--surface-strong);
       border: 1px solid var(--border);
-      padding: 8px 12px;
-      border-radius: 10px;
-      font-family: inherit;
-      font-size: 0.88rem;
-      cursor: pointer;
+      border-radius: 16px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }}
 
-    .master-box {{
-      background: linear-gradient(135deg, rgba(15, 41, 66, 0.78), rgba(20, 29, 52, 0.82));
-      backdrop-filter: blur(16px);
-      border: 1px solid rgba(56, 189, 248, 0.32);
-      border-radius: 18px;
-      padding: 20px 22px;
-      margin-bottom: 20px;
-      box-shadow: 0 18px 45px rgba(2, 132, 199, 0.14);
-      animation: fadeSlideUp 0.65s ease both;
-    }}
-
-    .master-box h3 {{
-      margin: 0 0 8px;
-      color: var(--accent);
-      font-size: 1.05rem;
+    .audio-strip-top {{
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
     }}
 
     audio {{
       width: 100%;
-      margin-top: 8px;
       border-radius: 10px;
     }}
 
-    .toolbar {{
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 18px;
-      animation: fadeSlideUp 0.7s ease both;
+    .btn-ghost {{
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
     }}
 
-    .filter-pills {{
+    .controls {{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 20px;
+    }}
+
+    .chips {{
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }}
 
-    .filter-pill {{
+    .chip {{
+      border: 1px solid var(--border);
       background: var(--surface);
       color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 6px 13px;
+      padding: 7px 15px;
       border-radius: 999px;
       font-size: 0.82rem;
-      font-weight: 600;
+      font-weight: 700;
       cursor: pointer;
       transition: all 0.2s ease;
     }}
 
-    .filter-pill:hover {{
-      color: var(--text);
-      border-color: rgba(248, 250, 252, 0.35);
-      transform: translateY(-1px);
-    }}
-
-    .filter-pill.active {{
-      background: linear-gradient(135deg, var(--accent), #60a5fa);
-      color: #06101e;
+    .chip.active {{
+      background: var(--accent);
+      color: #fff;
       border-color: transparent;
     }}
 
-    .search-box {{
+    .search-input {{
       background: var(--surface);
+      border: 1px solid var(--border);
       color: var(--text);
-      border: 1px solid var(--border);
-      padding: 7px 13px;
-      border-radius: 10px;
-      font-family: inherit;
+      border-radius: 12px;
+      padding: 8px 14px;
       font-size: 0.88rem;
-      min-width: 210px;
-    }}
-
-    .search-box:focus {{
+      min-width: 220px;
       outline: none;
-      border-color: var(--accent);
     }}
 
-    .card {{
+    .grid {{
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 20px;
+    }}
+
+    .story-card {{
       background: var(--surface);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-radius: 16px;
-      padding: 20px 22px;
-      margin-bottom: 16px;
+      backdrop-filter: blur(16px);
       border: 1px solid var(--border);
-      transition: transform 0.24s ease, border-color 0.24s ease, background 0.24s ease, box-shadow 0.24s ease;
-      animation: fadeSlideUp 0.55s ease both;
-    }}
-
-    .card:hover {{
-      transform: translateY(-3px);
-      background: var(--surface-elevated);
-      border-color: rgba(148, 163, 184, 0.34);
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
-    }}
-
-    .card.is-playing {{
-      border-color: var(--accent-mint);
-      box-shadow: 0 0 0 1px rgba(52, 211, 153, 0.35), 0 18px 42px rgba(16, 185, 129, 0.14);
-    }}
-
-    .meta {{
+      border-radius: 20px;
+      overflow: hidden;
       display: flex;
+      flex-direction: column;
       justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.8rem;
-      margin-bottom: 10px;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.55s ease both;
     }}
 
-    .badge {{
+    .story-card:hover {{
+      transform: translateY(-5px);
+      border-color: var(--accent-2);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+    }}
+
+    .story-card.playing {{
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }}
+
+    .thumb-wrap {{
+      position: relative;
+      height: 168px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }}
+
+    .thumb-wrap img {{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }}
+
+    .story-card:hover .thumb-wrap img {{
+      transform: scale(1.05);
+    }}
+
+    .cat-badge {{
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
       padding: 4px 10px;
       border-radius: 999px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
+      border: 1px solid rgba(255, 255, 255, 0.2);
     }}
 
-    .badge.hot {{
-      background: rgba(244, 63, 94, 0.18);
-      color: #fda4af;
-      border: 1px solid rgba(244, 63, 94, 0.35);
+    .cat-badge.hot {{
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
     }}
 
-    .badge.beat {{
-      background: rgba(56, 189, 248, 0.16);
-      color: #7dd3fc;
-      border: 1px solid rgba(56, 189, 248, 0.3);
-    }}
-
-    .source {{
-      color: var(--muted);
-      font-weight: 500;
-    }}
-
-    h2 {{
-      font-size: 1.18rem;
-      line-height: 1.38;
-      margin: 0 0 9px;
-    }}
-
-    .summary {{
-      color: #cbd5e1;
-      margin: 0 0 16px;
-      font-size: 0.96rem;
-    }}
-
-    .actions {{
+    .card-body {{
+      padding: 18px;
       display: flex;
-      gap: 10px;
+      flex-direction: column;
+      gap: 8px;
+    }}
+
+    .source-line {{
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }}
+
+    .story-card h2 {{
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.22rem;
+      line-height: 1.28;
+    }}
+
+    .story-card p {{
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }}
+
+    .card-footer {{
+      padding: 0 18px 18px;
+      display: flex;
+      gap: 8px;
       flex-wrap: wrap;
       align-items: center;
     }}
 
-    button, .src-link {{
-      font-family: inherit;
-      font-size: 0.85rem;
-      padding: 8px 14px;
-      border-radius: 10px;
+    .btn-listen {{
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
       border: none;
-      cursor: pointer;
-      text-decoration: none;
-      font-weight: 600;
-      transition: transform 0.16s ease, opacity 0.16s ease, background 0.2s ease;
-    }}
-
-    button:active, .src-link:active {{
-      transform: scale(0.98);
-    }}
-
-    .play-btn {{
-      background: linear-gradient(135deg, var(--accent), #60a5fa);
-      color: #06101e;
-    }}
-
-    .play-btn:hover {{
-      opacity: 0.94;
-      transform: translateY(-1px);
-    }}
-
-    .script-btn {{
-      background: rgba(51, 65, 85, 0.75);
-      color: var(--text);
-      border: 1px solid rgba(148, 163, 184, 0.2);
-    }}
-
-    .script-btn:hover {{
-      background: rgba(71, 85, 105, 0.85);
-    }}
-
-    .src-link {{
-      background: transparent;
-      border: 1px solid rgba(56, 189, 248, 0.45);
-      color: var(--accent);
-    }}
-
-    .src-link:hover {{
-      background: rgba(56, 189, 248, 0.1);
-    }}
-
-    .deep-script {{
-      margin-top: 14px;
-      padding: 14px 16px;
-      background: rgba(7, 11, 20, 0.72);
-      border: 1px solid rgba(148, 163, 184, 0.14);
-      border-left: 3px solid var(--accent-mint);
       border-radius: 10px;
-      font-size: 0.92rem;
-      color: #cbd5e1;
-    }}
-
-    .deep-script p {{
-      margin: 6px 0 0;
-    }}
-
-    .sticky-player {{
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: rgba(4, 8, 18, 0.9);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border-top: 1px solid rgba(56, 189, 248, 0.28);
-      padding: 11px 16px;
-      display: none;
-      z-index: 50;
-      box-shadow: 0 -12px 35px rgba(0, 0, 0, 0.5);
-    }}
-
-    .sticky-inner {{
-      max-width: 820px;
-      margin: 0 auto;
-    }}
-
-    #now-playing {{
+      padding: 9px 12px;
       font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--accent-mint);
-      margin-bottom: 4px;
+      font-weight: 800;
+      cursor: pointer;
     }}
 
-    @media (prefers-reduced-motion: reduce) {{
-      .orb, header.hero, .master-box, .toolbar, .card {{
-        animation: none !important;
-      }}
+    .btn-script {{
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }}
+
+    .btn-source {{
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+    }}
+
+    .script-box {{
+      margin: 0 18px 16px;
+      padding: 12px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.86rem;
+      line-height: 1.55;
+    }}
+
+    .dock {{
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }}
+
+    .dock-top {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }}
+
+    .dock-label {{
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }}
   </style>
 </head>
 <body>
-  <div id="reading-progress"></div>
-  <div class="bg-layer"></div>
-  <div class="orb orb-a"></div>
-  <div class="orb orb-b"></div>
-  <div class="orb orb-c"></div>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
 
   <div class="container">
-    <header class="hero">
-      <div class="hero-top">
-        <div>
-          <span class="eyebrow">Autonomous Morning Digest</span>
-          <h1>Daily Current Affairs &amp; Briefing</h1>
-          <p class="tagline">{html.escape(str(edition['date_label']))} · {html.escape(str(edition['edition_tagline']))}</p>
+    <div class="wire-bar" aria-label="Morning headlines wire">
+      <span class="wire-tag">Live Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          {wire_html}
         </div>
-        <div class="archive-wrap">
-          <label for="archive-select" style="font-size:0.82rem;color:#94a3b8;">Archive:</label>
-          <select id="archive-select" onchange="if(this.value) window.location.href=this.value">
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">{date_label} · 8:00 AM IST Dispatch</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
             {archive_options}
           </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
         </div>
+      </div>
+      <h1>The Morning Briefing</h1>
+      <p class="tagline">{edition_tagline}</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Master Morning Briefing · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Full edition spoken summary</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Master Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/{html.escape(date_iso, quote=True)}/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>{master_script}</div>
       </div>
     </header>
 
-    <section class="master-box">
-      <h3>🎧 Master Morning Briefing (Full Summary)</h3>
-      <audio id="master-audio" controls preload="none" src="audio/{html.escape(str(date_iso))}/master.mp3"></audio>
-      <div style="margin-top:10px;">
-        <button type="button" class="script-btn" onclick="toggleScript('master-script')">Read Full Master Script</button>
-      </div>
-      <div class="deep-script" id="master-script" hidden>
-        <strong>Master Briefing Script:</strong>
-        <p>{html.escape(str(edition['master_briefing_script']))}</p>
-      </div>
+    <section class="controls">
+      <div class="chips" id="chips"></div>
+      <input type="search" class="search-input" id="searchInput" placeholder="Search headlines or summaries..." />
     </section>
 
-    <section class="toolbar" aria-label="Story filters">
-      <div class="filter-pills" id="filter-pills"></div>
-      <input type="search" id="story-search" class="search-box" placeholder="Search headlines or topics..." aria-label="Search stories" />
-    </section>
-
-    <main id="stories-list">
+    <main class="grid" id="grid">
       {"".join(cards_html)}
     </main>
   </div>
 
-  <div class="sticky-player" id="sticky-player">
-    <div class="sticky-inner">
-      <div id="now-playing">Playing...</div>
-      <audio id="story-audio" controls></audio>
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
     </div>
+    <audio id="story-audio" controls></audio>
   </div>
 
   <script>
     const storiesData = {stories_json};
-    let selectedCategory = "All";
-    let searchTerm = "";
+    let activeCat = "All";
+    let query = "";
 
-    // Stagger entrance delays cleanly
-    document.querySelectorAll("#stories-list .card").forEach((card, idx) => {{
-      card.style.animationDelay = `${{Math.min(idx * 55, 420)}}ms`;
+    document.querySelectorAll("#grid .story-card").forEach((card, idx) => {{
+      card.style.animationDelay = `${{Math.min(idx * 50, 400)}}ms`;
     }});
 
-    // Pointer ambient spotlight
-    window.addEventListener("pointermove", (e) => {{
-      const x = ((e.clientX / window.innerWidth) * 100).toFixed(1) + "%";
-      const y = ((e.clientY / window.innerHeight) * 100).toFixed(1) + "%";
-      document.documentElement.style.setProperty("--mx", x);
-      document.documentElement.style.setProperty("--my", y);
-    }}, {{ passive: true }});
+    function setTheme(theme, btn) {{
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }}
 
-    // Top scroll progress bar
-    window.addEventListener("scroll", () => {{
-      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
-      document.getElementById("reading-progress").style.width = pct + "%";
-    }}, {{ passive: true }});
-
-    // Build category filter buttons dynamically
     const categories = ["All", ...new Set(storiesData.map(s => s.category).filter(Boolean))];
-    const pillsContainer = document.getElementById("filter-pills");
-    categories.forEach(cat => {{
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {{
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.className = "filter-pill" + (cat === selectedCategory ? " active" : "");
-      btn.textContent = cat;
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.textContent = c;
       btn.addEventListener("click", () => {{
-        selectedCategory = cat;
-        document.querySelectorAll(".filter-pill").forEach(p => p.classList.toggle("active", p.textContent === cat));
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.textContent === c));
         applyFilters();
       }});
-      pillsContainer.appendChild(btn);
+      chipsWrap.appendChild(btn);
     }});
 
-    document.getElementById("story-search").addEventListener("input", (e) => {{
-      searchTerm = e.target.value.trim().toLowerCase();
+    document.getElementById("searchInput").addEventListener("input", (e) => {{
+      query = e.target.value.trim().toLowerCase();
       applyFilters();
     }});
 
     function applyFilters() {{
-      document.querySelectorAll("#stories-list .card").forEach(card => {{
+      document.querySelectorAll("#grid .story-card").forEach(card => {{
         const cat = card.getAttribute("data-category") || "";
         const text = card.textContent.toLowerCase();
-        const matchesCat = selectedCategory === "All" || cat === selectedCategory;
-        const matchesQuery = !searchTerm || text.includes(searchTerm);
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesQuery = !query || text.includes(query);
         card.style.display = (matchesCat && matchesQuery) ? "" : "none";
       }});
     }}
 
-    function clearPlayingHighlights() {{
-      document.querySelectorAll("#stories-list .card").forEach(c => c.classList.remove("is-playing"));
+    function clearPlaying() {{
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
     }}
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
 
     function playStoryFromBtn(btn) {{
       const src = btn.getAttribute("data-audio-src");
       const title = btn.getAttribute("data-audio-title");
-      const card = btn.closest(".card");
-      const bar = document.getElementById("sticky-player");
-      const player = document.getElementById("story-audio");
-      const masterAudio = document.getElementById("master-audio");
+      const card = btn.closest(".story-card");
 
-      if (masterAudio && !masterAudio.paused) {{
-        masterAudio.pause();
+      if (masterAudioEl && !masterAudioEl.paused) {{
+        masterAudioEl.pause();
       }}
 
-      clearPlayingHighlights();
-      if (card) card.classList.add("is-playing");
+      clearPlaying();
+      if (card) card.classList.add("playing");
 
-      document.getElementById("now-playing").textContent = "Now Playing · " + title;
-      bar.style.display = "block";
-      player.src = src;
-      player.play();
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
     }}
 
-    const storyAudioEl = document.getElementById("story-audio");
-    storyAudioEl.addEventListener("ended", clearPlayingHighlights);
-    storyAudioEl.addEventListener("pause", () => {{
-      if (storyAudioEl.ended) clearPlayingHighlights();
-    }});
+    function closeDock() {{
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }}
 
-    const masterAudioEl = document.getElementById("master-audio");
+    storyAudioEl.addEventListener("ended", clearPlaying);
     masterAudioEl.addEventListener("play", () => {{
       if (!storyAudioEl.paused) storyAudioEl.pause();
-      clearPlayingHighlights();
+      clearPlaying();
     }});
 
     function toggleScript(id) {{
       const el = document.getElementById(id);
       if (el) el.hidden = !el.hidden;
     }}
+
+    window.addEventListener("scroll", () => {{
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }}, {{ passive: true }});
   </script>
 </body>
 </html>"""
+
 
 def publish_web_app(edition: dict) -> None:
     os.makedirs("docs", exist_ok=True)
