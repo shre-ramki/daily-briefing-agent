@@ -2,7 +2,7 @@ import json
 import os
 import time
 from datetime import datetime
-from typing import List
+from typing import List, Optional
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
@@ -27,13 +27,17 @@ class StoryItem(BaseModel):
     )
     source_name: str = Field(description="Publisher or outlet name")
     source_url: str = Field(description="Exact URL from the provided candidate list")
+    image_url: Optional[str] = Field(
+        default=None,
+        description="Direct headline image URL if available from the source or image lookup, otherwise omit",
+    )
 
 
 class DailyEdition(BaseModel):
     date_label: str = Field(description="Formatted date like December 8, 2026")
     edition_tagline: str = Field(description="One-line factual overview of today's top developments")
     master_briefing_script: str = Field(
-        description="450-600 word morning audio briefing written in a natural, conversational Indian-English cadence—like a smart friend or host walking through the day's news smoothly. Use gentle transitions between stories, short-to-medium sentences with natural pauses, and clean pronunciation of Indian names, cities, and terms. Zero URLs or markdown symbols, objective reporting without 'why it matters to you' filler."
+        description="Complete spoken morning audio briefing covering EVERY SINGLE item in `stories` in order—never skip stories or focus only on Hot Topic items. Scale length to roughly 60-75 words per story plus a brief intro and outro, written in a natural, conversational Indian-English cadence—like a smart friend or host walking through the day's news smoothly. Use gentle transitions between stories, short-to-medium sentences with natural pauses, and clean pronunciation of Indian names, cities, and terms. Zero URLs or markdown symbols, objective reporting without 'why it matters to you' filler."
     )
     stories: List[StoryItem]
 
@@ -47,6 +51,11 @@ def generate_daily_edition() -> dict:
 
     prompt = f"""
 You are an objective, sharp current-affairs news editor preparing the morning briefing for {pretty_date}.
+
+CRITICAL COVERAGE RULE FOR `master_briefing_script`:
+- You MUST include every single story present in `stories`—do not omit any story or spend the briefing only on Hot Topic items.
+- Walk through all categories evenly and in sequence so every story gets a clear, concise spoken segment (around 60-75 words per story).
+- Keep the tone conversational Indian-English, with no URLs or markdown symbols.
 
 RULES:
 1. Select 11 to 13 total stories from the candidate pools below:
