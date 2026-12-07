@@ -1,0 +1,7 @@
+feedparser
+requests
+trafilatura
+google-genai
+pydantic
+edge-tts
+python-dotenv

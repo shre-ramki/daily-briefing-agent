@@ -1,0 +1,42 @@
+{
+  "bucket_b_unfiltered_hot_topics": [
+    "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",
+    "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en"
+  ],
+  "bucket_a_core_beats": {
+    "Tech & AI": [
+      "https://www.livemint.com/rss/AI",
+      "https://www.livemint.com/rss/technology",
+      "https://news.google.com/rss/search?q=artificial+intelligence+OR+LLM+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+    ],
+    "Finance, Markets & Investing": [
+      "https://www.livemint.com/rss/markets",
+      "https://www.livemint.com/rss/budget",
+      "https://freefincal.com/feed/",
+      "https://news.google.com/rss/search?q=Nifty+OR+Sensex+OR+RBI+OR+personal+finance+India+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+    ],
+    "Business, Jobs & Customer Trends": [
+      "https://www.livemint.com/rss/companies",
+      "https://news.google.com/rss/search?q=Indian+startups+OR+hiring+trends+OR+consumer+behavior+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+    ],
+    "Chennai & Bengaluru": [
+      "https://news.google.com/rss/search?q=Chennai+news+when:1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "https://news.google.com/rss/search?q=Bengaluru+OR+Bangalore+news+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+    ],
+    "Fitness, Health & Nutrition": [
+      "https://www.menshealth.com/rss/all.xml/",
+      "https://www.nutritionfacts.org/feed/",
+      "https://news.google.com/rss/search?q=strength+training+OR+nutrition+science+OR+longevity+health+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+    ],
+    "Corporate Workwear & Style": [
+      "https://corporette.com/feed/",
+      "https://www.whowhatwear.com/rss",
+      "https://news.google.com/rss/search?q=corporate+fashion+OR+office+wear+style+trends+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+    ],
+    "Books & Music": [
+      "https://lithub.com/feed/",
+      "https://pitchfork.com/feed/feed-news/rss",
+      "https://news.google.com/rss/search?q=new+book+releases+nonfiction+OR+music+industry+news+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Briefing · December 8, 2026</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --hot: #f43f5e; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 16px; line-height: 1.6; }
+    .container { max-width: 760px; margin: 0 auto 90px; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid #334155; padding-bottom: 16px; margin-bottom: 20px; }
+    h1 { margin: 0; font-size: 1.5rem; }
+    .tagline { color: var(--muted); margin: 4px 0 0; font-size: 0.95rem; }
+    select { background: var(--card); color: var(--text); border: 1px solid #475569; padding: 8px 12px; border-radius: 8px; }
+    .master-box { background: linear-gradient(135deg, #1e293b, #0f2942); border: 1px solid #38bdf844; border-radius: 14px; padding: 18px; margin-bottom: 24px; }
+    .master-box h3 { margin: 0 0 8px; color: var(--accent); }
+    audio { width: 100%; margin-top: 8px; }
+    .card { background: var(--card); border-radius: 12px; padding: 18px; margin-bottom: 16px; border: 1px solid #334155; }
+    .meta { display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 8px; }
+    .badge { padding: 3px 9px; border-radius: 999px; font-weight: 600; }
+    .badge.hot { background: #f43f5e22; color: #fda4af; }
+    .badge.beat { background: #38bdf822; color: #7dd3fc; }
+    .source { color: var(--muted); }
+    h2 { font-size: 1.12rem; margin: 0 0 8px; }
+    .summary { color: #cbd5e1; margin: 0 0 14px; font-size: 0.95rem; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    button, .src-link { font-size: 0.85rem; padding: 7px 13px; border-radius: 8px; border: none; cursor: pointer; text-decoration: none; font-weight: 600; }
+    .play-btn { background: var(--accent); color: #0f172a; }
+    .script-btn { background: #334155; color: var(--text); }
+    .src-link { background: transparent; border: 1px solid #475569; color: var(--accent); }
+    .deep-script { margin-top: 12px; padding: 12px; background: #0f172a; border-radius: 8px; font-size: 0.9rem; color: #cbd5e1; }
+    .sticky-player { position: fixed; bottom: 0; left: 0; right: 0; background: #020617; border-top: 1px solid #334155; padding: 10px 16px; display: none; }
+    .sticky-inner { max-width: 760px; margin: 0 auto; }
+    #now-playing { font-size: 0.82rem; color: var(--accent); margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Daily Current Affairs & Briefing</h1>
+        <p class="tagline">December 8, 2026 · Israeli coalition talks enter final countdown, global markets react to shifting monetary and tech currents, and Indian defense and infrastructure initiatives take center stage.</p>
+      </div>
+      <div>
+        <label for="archive-select" style="font-size:0.8rem;color:#94a3b8;">Archive: </label>
+        <select id="archive-select" onchange="if(this.value) window.location.href=this.value">
+          <option value="2026-12-08.html" selected>2026-12-08</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="master-box">
+      <h3>🎧 Master Morning Briefing (Full Summary)</h3>
+      <audio controls preload="none" src="audio/2026-12-08/master.mp3"></audio>
+      <div style="margin-top:10px;">
+        <button class="script-btn" onclick="toggleScript('master-script')">Read Full Master Script</button>
+      </div>
+      <div class="deep-script" id="master-script" hidden>
+        <p>Welcome to your morning briefing for Monday, December eighth, twenty twenty-six. We begin our top stories in Israel, where opposition leader Gadi Eisenkot is locked in intense coalition talks with a seven-day parliamentary deadline underway to unseat Prime Minister Benjamin Netanyahu. In domestic politics, Priyanka Gandhi&#x27;s son Raihan Vadra and his fiancee Aviva Baig are reportedly set to marry on February fifteenth, following family visits to the Kheer Bhawani temple in Srinagar. Meanwhile, ahead of Prime Minister Narendra Modi&#x27;s upcoming four-nation tour covering the Czech Republic, Canada, the United States, and Belgium, Foreign Secretary briefings are underway in New Delhi, alongside trade negotiations with Canada. In regional security, the Indian Air Force has lent a Tejas fighter airframe to the Defence Research and Development Organisation to conduct an eighteen-month testing cycle for the indigenous Kaveri jet engine. In finance and markets, Indian stock exchanges opened strongly under SEBI&#x27;s revised closing-auction rules, with the Sensex and Nifty jumping over zero point eight percent, even as global investors monitor interest rate pressures and a tightening regulatory climate for H-one-B visas in the United States. In technology and artificial intelligence, security and encryption concerns have taken center stage following recent disclosures by intelligence chiefs regarding vulnerabilities in digital infrastructure and cryptographic protocols. In business developments, Accentures Americas chief executive John Walsh has been dismissed over an undisclosed relationship, with Manish Sharma named as his successor. In regional headlines from southern India, search operations have intensified near the Vandalur Zoo outside Chennai following reports of a tiger sighting, while Hyderabad plays host to the Invest Telangana Global Summit, which secured investment proposals worth one point three five lakh crore rupees in its opening session. Finally, in cultural notes, Lit Hub has released its curated compilation of one hundred notable small press books for the year twenty twenty-six, highlighting standout literary achievements from independent publishers. Stay tuned for deeper dives into these stories.</p>
+      </div>
+    </section>
+
+    
+        <article class="card" id="story-1">
+          <div class="meta">
+            <span class="badge hot">#1 · Hot Topic</span>
+            <span class="source">Al Jazeera</span>
+          </div>
+          <h2>Israeli Opposition Leader Gadi Eisenkot in Coalition Talks Amid Parliament Countdown</h2>
+          <p class="summary">Israeli opposition leader Gadi Eisenkot is currently engaged in intensive coalition talks as a seven-day parliamentary countdown officially begins. The upcoming vote could potentially unseat Prime Minister Benjamin Netanyahu. Lawmakers across political factions are positioning themselves ahead of the crucial legislative decision.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_1.mp3', 'Story #1: Israeli Opposition Leader Gadi Eisenkot in Coalition Talks Amid Parliament Countdown')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-1')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWlZRUpCZVNqaDNpVVRMbmljc2c3NnJtQ1JZUFllTGIwZXRXU3JpaTVTc2hHNkhQWUpFXzlSWU50TnJ1d3AtQlllSm5HS0I2UFlzYjNOcUJfcU1oWFcybVNwbUtBMmk2cmpIM1lnOTQ1SUw5cDdTbGdTYVBvTjZ0YndxMjBDUnNjUjhlbmRkUmhzamdkZ2hRRjRuYTZfM202dHk2bE9QU1hBWUxrZmJHQXMtYnDSAboBQVVfeXFMT3FMemEzai01RFFhQ0Y5WE5MU1EyaHhobHREZFRWNV93QU1MV1pkeDdWZ0JwczNseVptY3BkNEZ4S0lTTHdQb2pJWFg4N2xfTTRKWW5ESXhOaG1OV052M1ZINFpfZ3lzNVFOU2them9JTllXNk5UZVF2bHVueHNieEhWVTR0TjY1SGx0bWJBUXZDbzNpNWNJRnJfZi04YWZEczE1RXBLbUgyWWpEMXhPUW0zQ2cxTk1XQ01R?oc=5" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-1" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>Israeli politics faces a pivotal juncture as opposition leader Gadi Eisenkot works to finalize a coalition government. With the seven-day constitutional clock ticking down in the Israeli parliament, political maneuvers have intensified to secure the necessary legislative backing. Observers note that this vote represents one of the most serious legislative challenges faced by Prime Minister Benjamin Netanyahu in years. Parliamentary leaders are holding round-the-clock negotiations to iron out ministerial positions and policy agendas before the floor test takes place.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-2">
+          <div class="meta">
+            <span class="badge hot">#2 · Hot Topic</span>
+            <span class="source">The Hindu</span>
+          </div>
+          <h2>Foreign Secretary to Brief House Panel Ahead of Prime Minister Modi’s Four-Nation Tour</h2>
+          <p class="summary">Foreign Secretary is scheduled to brief a parliamentary panel ahead of Prime Minister Narendra Modi&#x27;s upcoming four-nation tour. The itinerary includes visits to the Czech Republic, Canada, the United States, and Belgium. Intensive trade talks are currently underway between India and Canada to conclude a proposed free trade agreement.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_2.mp3', 'Story #2: Foreign Secretary to Brief House Panel Ahead of Prime Minister Modi’s Four-Nation Tour')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-2')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMizwFBVV95cUxQbk1hN0FRell6NF9aNHVUcUwwRWl1ZlY0Yk1ZUEFJYlgwdVpyalJPS1oycmZRQmVaQ0ZUcUo3UXZKSzViUnVmZDRZNkNOQVFpOUFuNEZkbkRFVEpKRktvZVVpUFRGaFlFVE9PcXBQaWNsT3pDTm1EMW9ualp1RmotdzhPM2pPN0s1NjRTeXhRQ2xYX2piYUhBNGllbE1JdzJ1b3p2OU4zU2FjWm10NUl6cTNudnplUHBHWEhpZ3RuT0hvNVlDdVp6anUyeW5kY2vSAdYBQVVfeXFMUFl0OENSVTFramV4Rm5ZY1pxNnlmMjBLSFBrN2VOdkRGeDUyNnloRFlsWlZWejlIWHg4LWhQY191UFE1YlJFUHlEM0I0RHRmdEtWSGVmYnJ4WnZ0Wjc2aVJJckdkX2lSYkVXVDMzMnR3a0pWSlA3ajYwSzkzVFFQRVVjcEVubUk5c1ZUaDFfcXFVTHJSb2VhNl92LVN4ZVJwRXZTZU5ZaWU1TnVMRmJMMi1KNTFoa3RKVXJUNENwUjhWbnNmZDljMktONVhEQm5DMFFtQld2QQ?oc=5" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-2" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>New Delhi is ramping up diplomatic preparations as Foreign Secretary prepares to brief a parliamentary committee ahead of Prime Minister Narendra Modi&#x27;s extensive international tour. The multi-nation itinerary will take the Prime Minister to the Czech Republic, Canada, the United States, and Belgium starting this week. Bilateral discussions between Indian and Canadian officials have intensified in a bid to finalize a comprehensive free trade agreement during the high-level meetings.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-3">
+          <div class="meta">
+            <span class="badge hot">#3 · Hot Topic</span>
+            <span class="source">India Today</span>
+          </div>
+          <h2>IAF Lends Tejas Fighter Airframe to DRDO for Eighteen-Month Kaveri Engine Testing</h2>
+          <p class="summary">The Indian Air Force has handed over a Tejas fighter airframe to the Defence Research and Development Organisation. The airframe will be utilized for ground and taxi trials of the indigenous Kaveri jet engine over an eighteen-month testing window. The initiative marks a significant step forward for India&#x27;s domestic aerospace propulsion program.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_3.mp3', 'Story #3: IAF Lends Tejas Fighter Airframe to DRDO for Eighteen-Month Kaveri Engine Testing')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-3')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRnl1M3RGV1VUQXVfcHpTenFoNjhkUWJ1Rk9FSzZDQnVKTll1Mk1oZnpEblp6dkhuWVFIZERxMGhWdFpjY0U0SU4wY255TnFmdWRNZU1NNFg5YjI0b1F3X0NFTGN6cFo1YnF4RlZZQlhMbkJ0dzFJWFpNbG56OGJNa0NfNi1FRFpGT0FEQklpYWZsb2x3eEthZF9hQUR2REtIX011S1FCZlZvakhEaGtub25rcDRRcGFxRms3NUVKdkxPUVlEaTFHcUF4RC1nd1RWVDdGV1p3WnhjRGtUUnBB0gHkAUFVX3lxTE1pdW9aYTVNeS16a283aWQ1V1lNZkJFUzJaNVZjOVM4T08yYjczLXBXZHV3bUszZFhycEp0SEd0ZHU0UFZURGZiWHpRZU10R1ZpcHY4QXBtandFVUxuUFhaNVdpZXB1RGgtYVgtTjE4YzV5clhXd21VRU5vTjFVTUlkWTh2ekVuTVBMSDNlalh6NWRBcXllYVpGX1dHMVNYblBYVS1fOXM5RS1taHI2V0trSXczUk9ZUW55M0k4M0hoQVVfNDdiY29SbFllV1pWVE4tTHZhVEh4OFRTTXk3M0lXSjBTXw?oc=5" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-3" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>In a major milestone for indigenous defense manufacturing, the Indian Air Force has lent a Tejas light combat aircraft airframe to the Defence Research and Development Organisation. This dedicated testbed will support an intensive eighteen-month program of ground and taxi trials for the homegrown Kaveri jet engine. Aviation experts view this collaborative deployment between the Air Force and DRDO as a critical step toward validating the propulsion system&#x27;s operational readiness.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-4">
+          <div class="meta">
+            <span class="badge beat">#4 · Tech &amp; AI</span>
+            <span class="source">Livemint</span>
+          </div>
+          <h2>Security Researchers and Intelligence Agencies Highlight Encryption Vulnerabilities Amid Rapid AI Growth</h2>
+          <p class="summary">Intelligence agencies and major artificial intelligence laboratories have reported emerging vulnerabilities in cryptographic systems. Cybersecurity authorities are examining tighter oversight and security clearance requirements for advanced code-breaking research. While immediate consumer risks are deemed low, institutions are reinforcing digital safeguards.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_4.mp3', 'Story #4: Security Researchers and Intelligence Agencies Highlight Encryption Vulnerabilities Amid Rapid AI Growth')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-4')">Read Script</button>
+            <a class="src-link" href="https://www.livemint.com/ai/artificial-intelligence/ai-exposed-weaknesses-in-internet-encryption-what-openai-and-anthropic-discovered-and-what-does-it-mean-for-user-11796521254661.html" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-4" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>The intersection of artificial intelligence and digital security has drawn intense scrutiny following recent technical evaluations. Intelligence services and AI developers have identified potential weaknesses in standard internet encryption protocols during advanced model testing. In response, regulatory bodies and security agencies are weighing stricter governance frameworks, including mandatory security clearances for specialized cryptography research. Financial institutions and tech platforms are actively reviewing their defensive postures to counter prospective algorithmic threats.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-5">
+          <div class="meta">
+            <span class="badge beat">#5 · Tech &amp; AI</span>
+            <span class="source">Livemint</span>
+          </div>
+          <h2>Microsoft Chief Satya Nadella Outlines Five-Point Framework for Enterprise AI Adoption</h2>
+          <p class="summary">Microsoft CEO Satya Nadella has published a five-point evaluation guide for business leaders selecting artificial intelligence models. The framework emphasizes real-world utility, cost efficiency, and performance over the blind adoption of newly released models. Enterprises are encouraged to align AI deployment directly with measurable operational outcomes.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_5.mp3', 'Story #5: Microsoft Chief Satya Nadella Outlines Five-Point Framework for Enterprise AI Adoption')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-5')">Read Script</button>
+            <a class="src-link" href="https://www.livemint.com/ai/the-newest-ai-model-isnt-always-the-best-satya-nadella-shares-5-point-guide-for-choosing-ai-models-11796613760717.html" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-5" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>As corporate spending on artificial intelligence accelerates, Microsoft Chief Executive Satya Nadella has offered a structured approach for enterprise decision-makers. The newly shared five-point guide advises organizations to look past the marketing hype of the newest models and instead evaluate systems based on cost-effectiveness, reliability, and specific business utility. Industry analysts note that this pragmatic shift reflects a broader market maturation, where companies demand tangible returns on investment rather than experimental deployments.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-6">
+          <div class="meta">
+            <span class="badge beat">#6 · Finance &amp; Markets</span>
+            <span class="source">Livemint</span>
+          </div>
+          <h2>Indian Stock Markets Post Gains on First Day of Revised SEBI Closing Auction Rules</h2>
+          <p class="summary">Indian benchmark indices opened the week with strong gains following the implementation of SEBI&#x27;s revised closing auction rules. The Sensex advanced zero point eight one percent, while the Nifty fifty rose zero point eight seven percent. Market participants adapted smoothly to the updated auction timing and reference-price calculation framework.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_6.mp3', 'Story #6: Indian Stock Markets Post Gains on First Day of Revised SEBI Closing Auction Rules')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-6')">Read Script</button>
+            <a class="src-link" href="https://www.livemint.com/market/stock-market-news/cas-impact-sensex-nifty-jump-over-0-8-on-1st-day-of-revised-closing-auction-rules-can-markets-turn-positive-in-2026-11796640127319.html" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-6" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>Domestic equities registered solid gains in the opening session under the Securities and Exchange Board of India&#x27;s newly revised closing-auction framework. The BSE Sensex gained zero point eight one percent, while the broader Nifty fifty climbed zero point eight seven percent. Market infrastructure institutions reported a seamless transition to the new rules, which modify auction timing, reference-price methodologies, and derivatives settlement procedures across both major exchanges.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-7">
+          <div class="meta">
+            <span class="badge beat">#7 · Finance &amp; Markets</span>
+            <span class="source">Livemint</span>
+          </div>
+          <h2>Gold Prices Slip From Two-Week Highs as Dollar Strengthens Ahead of Federal Reserve Meeting</h2>
+          <p class="summary">Domestic and international gold prices retreated from two-week highs as the United States dollar strengthened ahead of the upcoming Federal Reserve policy meeting. Investors are carefully analyzing recent employment data to gauge prospective interest rate trajectories for twenty twenty-seven. Precious metal analysts advise maintaining diversified positions amidst macroeconomic shifts.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_7.mp3', 'Story #7: Gold Prices Slip From Two-Week Highs as Dollar Strengthens Ahead of Federal Reserve Meeting')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-7')">Read Script</button>
+            <a class="src-link" href="https://www.livemint.com/market/commodities/gold-slips-from-2-week-high-as-dollar-strengthens-ahead-of-us-fed-meet-should-investors-book-profits-or-stay-invested-11796647974290.html" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-7" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>Precious metal markets experienced downward pressure as bullion prices eased from recent two-week highs. MCX gold and silver both retreated in intraday trade as the United States dollar index firmed up ahead of the central bank&#x27;s policy announcement. Market participants are weighing softer domestic employment indicators against anticipated monetary policy guidance from the Federal Reserve, leading to cautious profit-booking across commodities desks.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-8">
+          <div class="meta">
+            <span class="badge beat">#8 · Business &amp; Trends</span>
+            <span class="source">The Times of India</span>
+          </div>
+          <h2>Accenture Dismisses Americas CEO John Walsh Over Undisclosed Workplace Relationship</h2>
+          <p class="summary">Accenture has terminated Americas Chief Executive Officer John Walsh following an internal investigation into an undisclosed personal relationship with an employee. Walsh, a veteran executive with decades of tenure at the firm, has been denied severance benefits. Manish Sharma has been appointed as his successor.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_8.mp3', 'Story #8: Accenture Dismisses Americas CEO John Walsh Over Undisclosed Workplace Relationship')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-8')">Read Script</button>
+            <a class="src-link" href="https://www.livemint.com/companies/people/who-is-john-walsh-why-accenture-fired-its-americas-ceo-after-40-years-at-the-company-and-denied-him-severance-benefits-11796653896811.html" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-8" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>Professional services giant Accenture has announced the immediate departure of its Americas chief executive, John Walsh, following an internal conduct review. The company confirmed that Walsh was terminated without severance benefits due to an undisclosed personal relationship with a subordinate employee. Manish Sharma has been named to step into the role and take over leadership of the company&#x27;s vital Americas business segment.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-9">
+          <div class="meta">
+            <span class="badge beat">#9 · Business &amp; Trends</span>
+            <span class="source">The Times of India</span>
+          </div>
+          <h2>United States Department of Labor Launches Comprehensive Visa Audit Affecting H-One-B and PERM Applicants</h2>
+          <p class="summary">The United States Department of Labor has initiated a broad audit of H-one-B visa and PERM green card programs to investigate potential fraud. Indian professionals and employers navigating American immigration pathways could face procedural delays and increased scrutiny. The review aims to ensure compliance with domestic labor protection standards.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_9.mp3', 'Story #9: United States Department of Labor Launches Comprehensive Visa Audit Affecting H-One-B and PERM Applicants')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-9')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMijwJBVV95cUxNbS1zNVRyQXVJc1c1NUswcHJPSUxYcUphRGsxSW96SVRZRUdfWFBYQ3U3ZEVhaDNBNC0xRVpBWEphalJqWUsxQnFHMDF3VDU3NU5jZkRfSjZPR2ItRWItandmQmdxRk9HdGVDR1UwdjF0bTlNTVZFVTVBWjA3Mk5nWTdFWklBODRteEE2d1lPQktLVTBJNW9qQVhpRlp4UklMU0VRcFVGdWVJYjdmdEl6RF9ub0hILWJJMmxhR2FEbk1KX0lGTGtab21aMUJMNmJtMVNuYmk3SzZwQWFmRFJDY245MFQyWFVJVFlSQUU2NTAxbURCTWdUeEl1RkZQb2hweFJnbnIwZzRHdDN4b0xj0gGUAkFVX3lxTE1TUzE1V01YeTY3N1FMYjBROVE5T3B2N2tMVXZPSWhlMFBsTzMtMFVsSnBJaEZWU0psNzUyMXFaSGNBYkU2RXZvVFM0NnhSZ2ZfVXlLa2ZSbHdwTTNvS1EweHVUb1l6VktWWEcxUGFWSkFwLTZRYWVNc0s4THFqNGNqWGFuREVjREw1Wi1ReW80RElVd24tcm0wT05ITGZnWkx0ZFl5MmVQcG0xNTlhdmJNNzlfenJKN3ZqdEx3YUhtQUF1NUFWaDhYTVBaVVd2bFUySUpLTkxTRkRrUndfenEwSDNHdlBkM3lxcGJuWGl1TWtwUXR0YUFwMXNxc0hSMDBPQXFkZks3bWxqVXFpZzhWVXMtVQ?oc=5" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-9" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>International mobility and corporate staffing face renewed scrutiny as the United States Department of Labor launches an extensive audit of employment-based visa programs. The review specifically targets H-one-B petitions and PERM green card applications to verify compliance and detect fraudulent filings. Immigration legal counsel advise corporate employers and foreign national professionals, particularly Indian technology workers, to prepare for potential processing checks and documentation reviews.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-10">
+          <div class="meta">
+            <span class="badge beat">#10 · Chennai &amp; Bengaluru</span>
+            <span class="source">NDTV</span>
+          </div>
+          <h2>Search Operations Intensify Near Vandalur Zoo Following Tiger Sighting Reports</h2>
+          <p class="summary">Forest department and local police authorities have intensified search operations near the Arignar Anna Zoological Park in Vandalur, following reports of a tiger on the loose. Officials have released monitoring footage and deployed tracking teams to secure the perimeter. Residents in nearby suburban neighborhoods have been advised to remain cautious.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_10.mp3', 'Story #10: Search Operations Intensify Near Vandalur Zoo Following Tiger Sighting Reports')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-10')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzR2SS1QUGJlVHRkSjdRRkFzT3hmQlFTaHpKM3dfemZKeng3ZThFaDZxV0YwZndZRGg4d2FnbDZlRTBLVHRWM1RRVmNtUnpVb3JWeG83UFluZjR0R1JTWVhua2VwS1YyV3RUQ0lKOFV1N3RzQXhGOUpSTWxLRUpBZjNZRWw0MkJkd3B4R3VKWEU2UEppaVU2aTRNVzdTNVhLbTl4OFBVVEZuMWRiaUlrYWVfZXdHNXE0ZVVHcmZXd1VWMG5rLXh1QzFrRHllQUxR0gHYAUFVX3lxTE45TmI2QkhjdS04SDk5YVFMREJfMGlERXZjTHZkNS13bmNrNXJWbm9MaWNWSm5JV0dlZzNrS29PZEl6MGUtWnBURTRhTlVoTzlsWFh2TjhyV3NmWS1UcXY2SzBwV2FESmUxbjRva3d1STdOZHAzUGJMTnAxRHh1T3ZFTEFmYWxLSV96UGxBbmxjQVJINVpTQ3IzaldiQTFHU2RxS0NWX2x1UjI1VzZfT3FNSlphWFhIcTA0NzZQZ0tlaGFTWXVLLTNmdkZMQXg5ZkgtUkVHNlJYZw?oc=5" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-10" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>Wildlife authorities and local law enforcement have stepped up search protocols around the Vandalur Zoo periphery following unconfirmed reports of a large feline spotted outside enclosure boundaries. Forest officials have deployed specialized tracking units, thermal imaging cameras, and drone surveillance to comb the surrounding scrub forests. While investigations continue, local administrators have urged residents in adjacent suburban areas to exercise caution and report any unusual sightings immediately.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-11">
+          <div class="meta">
+            <span class="badge beat">#11 · Chennai &amp; Bengaluru</span>
+            <span class="source">The Hindu</span>
+          </div>
+          <h2>Invest Telangana Global Summit Opens in Hyderabad with Investment Proposals Worth ₹1.35 Lakh Crore</h2>
+          <p class="summary">The Invest Telangana Global Summit commenced in Hyderabad with the announcement of major investment proposals totaling one point three five lakh crore rupees. State officials and visiting dignitaries launched thirteen sectoral policies aimed at accelerating regional industrial growth. The summit drew prominent executives and investors from across manufacturing and technology sectors.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_11.mp3', 'Story #11: Invest Telangana Global Summit Opens in Hyderabad with Investment Proposals Worth ₹1.35 Lakh Crore')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-11')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSXBlUGE3VkpuOEMzQzEwMDVEMkoxVkpwSXRCTTJIdUkwYkRLVmRHdFlQUTlzWFNsV0hUaFV5MEdqVllvWGVfZjRUM284VFJuN2IzTktKcUxlYXhPcWxnci1ycGdZRnBhYXJ1NnJBLVExM3dDZlJVZWwxelVOMnNFcTJyTDhqWFplYURyQUdqUTEyLXl2WXdTQjI2WGNtbkRjZl9yOWpxay03Y1lCWGZjVURCSUVzN0xfU09COU1jM0V1anJOUnU0LVZhOGc4cFczZUMtRNIB2wFBVV95cUxORGR3Ml91QU5PZGZuUkVTMmZmcXEwUTF2aFVvTnpJVEMyRlIwMEJDR010TDZXWlpsSlhybkl2WnRmVXIwOVlndnp2UEhjbllZbkRyc1NnSGhhTXUyNEE2bVZqLWJkd1RoVnpHeFFJY1hmTVU1aEpTSWN4WUJEaVNzdEtsM2FQWkdSRWlMdmVxanBTV2RlZWxWVGdfaVFXV3RDWUdHanlnWjhTUHEzeXktYmphVjRQOC1RRGlqdjZsdUYyVHJ1bVVGSEFuTHNlVGU5XzFUYVNqbzRvTEE?oc=5" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-11" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>Hyderabad has emerged as a major economic hub as the Invest Telangana Global Summit kicked off with substantial investment commitments. The opening session registered investment proposals valued at one point three five lakh crore rupees across multiple sectors. State leadership, alongside industry stakeholders, unveiled thirteen new sectoral policies designed to streamline business operations, expand manufacturing infrastructure, and attract global capital to the region.</p>
+          </div>
+        </article>
+        
+        <article class="card" id="story-12">
+          <div class="meta">
+            <span class="badge beat">#12 · Books &amp; Music</span>
+            <span class="source">Books &amp; Music</span>
+          </div>
+          <h2>Lit Hub Releases Curated List of 100 Notable Small Press Books for 2026</h2>
+          <p class="summary">Literary platform Lit Hub has published its annual compilation highlighting one hundred notable books from independent and small presses for twenty twenty-six. The selection covers diverse fiction, non-fiction, and poetry titles published throughout the year. The list emphasizes the vital editorial contributions made by independent publishing houses.</p>
+          <div class="actions">
+            <button class="play-btn" onclick="playStory('audio/2026-12-08/story_12.mp3', 'Story #12: Lit Hub Releases Curated List of 100 Notable Small Press Books for 2026')">
+              ▶ Listen to Full Story
+            </button>
+            <button class="script-btn" onclick="toggleScript('script-12')">Read Script</button>
+            <a class="src-link" href="https://lithub.com/100-notable-small-press-books-of-2026/" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+          <div class="deep-script" id="script-12" hidden>
+            <strong>Spoken Deep-Dive Script:</strong>
+            <p>In the publishing world, literary platform Lit Hub has released its second annual compilation celebrating one hundred notable small press books for the year twenty twenty-six. The curated index showcases exceptional fiction, poetry, and non-fiction works produced by independent publishing houses. Critics note that the selection underscores the important role small presses play in championing diverse voices and experimental literature that might otherwise escape mainstream attention.</p>
+          </div>
+        </article>
+        
+  </div>
+
+  <div class="sticky-player" id="sticky-player">
+    <div class="sticky-inner">
+      <div id="now-playing">Playing...</div>
+      <audio id="story-audio" controls></audio>
+    </div>
+  </div>
+
+  <script>
+    function playStory(src, title) {
+      const bar = document.getElementById('sticky-player');
+      const player = document.getElementById('story-audio');
+      document.getElementById('now-playing').textContent = title;
+      bar.style.display = 'block';
+      player.src = src;
+      player.play();
+    }
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      el.hidden = !el.hidden;
+    }
+  </script>
+</body>
+</html>
