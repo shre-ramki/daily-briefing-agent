@@ -16,7 +16,7 @@ load_dotenv()
 class StoryItem(BaseModel):
     id: int = Field(description="Sequential story number starting at 1")
     category: str = Field(
-        description="One of: Hot Topic, Tech & AI, Finance & Markets, Business & Trends, Chennai & Bengaluru, Fitness & Health, Corporate Style, Books & Music"
+        description="Hot Topic, Tech & AI, Finance & Markets, Business & Trends, Chennai & Bengaluru, Fitness & Health, Corporate Style, Books & Music"
     )
     headline: str = Field(description="Clear, factual headline")
     newsletter_summary: str = Field(
