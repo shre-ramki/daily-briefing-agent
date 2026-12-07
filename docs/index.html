@@ -4,325 +4,688 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Daily Briefing · December 7, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root { --bg: #0f172a; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --hot: #f43f5e; }
+    :root {
+      --bg: #070b14;
+      --surface: rgba(19, 27, 46, 0.72);
+      --surface-elevated: rgba(28, 39, 66, 0.88);
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-warm: #fb7185;
+      --accent-mint: #34d399;
+      --mx: 50%;
+      --my: 18%;
+    }
+
     * { box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 16px; line-height: 1.6; }
-    .container { max-width: 760px; margin: 0 auto 90px; }
-    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid #334155; padding-bottom: 16px; margin-bottom: 20px; }
-    h1 { margin: 0; font-size: 1.5rem; }
-    .tagline { color: var(--muted); margin: 4px 0 0; font-size: 0.95rem; }
-    select { background: var(--card); color: var(--text); border: 1px solid #475569; padding: 8px 12px; border-radius: 8px; }
-    .master-box { background: linear-gradient(135deg, #1e293b, #0f2942); border: 1px solid #38bdf844; border-radius: 14px; padding: 18px; margin-bottom: 24px; }
-    .master-box h3 { margin: 0 0 8px; color: var(--accent); }
-    audio { width: 100%; margin-top: 8px; }
-    .card { background: var(--card); border-radius: 12px; padding: 18px; margin-bottom: 16px; border: 1px solid #334155; }
-    .meta { display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 8px; }
-    .badge { padding: 3px 9px; border-radius: 999px; font-weight: 600; }
-    .badge.hot { background: #f43f5e22; color: #fda4af; }
-    .badge.beat { background: #38bdf822; color: #7dd3fc; }
-    .source { color: var(--muted); }
-    h2 { font-size: 1.12rem; margin: 0 0 8px; }
-    .summary { color: #cbd5e1; margin: 0 0 14px; font-size: 0.95rem; }
-    .actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
-    button, .src-link { font-size: 0.85rem; padding: 7px 13px; border-radius: 8px; border: none; cursor: pointer; text-decoration: none; font-weight: 600; }
-    .play-btn { background: var(--accent); color: #0f172a; }
-    .script-btn { background: #334155; color: var(--text); }
-    .src-link { background: transparent; border: 1px solid #475569; color: var(--accent); }
-    .deep-script { margin-top: 12px; padding: 12px; background: #0f172a; border-radius: 8px; font-size: 0.9rem; color: #cbd5e1; }
-    .sticky-player { position: fixed; bottom: 0; left: 0; right: 0; background: #020617; border-top: 1px solid #334155; padding: 10px 16px; display: none; }
-    .sticky-inner { max-width: 760px; margin: 0 auto; }
-    #now-playing { font-size: 0.82rem; color: var(--accent); margin-bottom: 4px; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 20px 16px 115px;
+      line-height: 1.62;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .bg-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(700px circle at var(--mx) var(--my), rgba(56, 189, 248, 0.16), transparent 55%),
+        radial-gradient(850px at 12% 12%, rgba(251, 113, 133, 0.14), transparent 60%),
+        radial-gradient(900px at 88% 72%, rgba(52, 211, 153, 0.12), transparent 60%),
+        linear-gradient(165deg, #060911 0%, #0d1528 52%, #070b14 100%);
+    }
+
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(85px);
+      opacity: 0.32;
+      z-index: -1;
+      pointer-events: none;
+      animation: drift 18s ease-in-out infinite alternate;
+    }
+    .orb-a { width: 340px; height: 340px; background: #0284c7; top: -90px; left: -70px; }
+    .orb-b { width: 380px; height: 380px; background: #e11d48; bottom: -110px; right: -80px; animation-delay: -6s; }
+    .orb-c { width: 260px; height: 260px; background: #10b981; top: 42%; left: 68%; animation-delay: -11s; }
+
+    @keyframes drift {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(32px, -28px) scale(1.1); }
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    #reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--accent-mint), var(--accent-warm));
+      z-index: 60;
+      transition: width 0.08s linear;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+      animation: fadeSlideUp 0.55s ease both;
+    }
+
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-mint);
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      margin: 0;
+      font-size: clamp(1.55rem, 3.6vw, 2.25rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    .tagline {
+      color: var(--muted);
+      margin: 8px 0 0;
+      font-size: 0.96rem;
+    }
+
+    .archive-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    select {
+      background: rgba(9, 14, 26, 0.85);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    .master-box {
+      background: linear-gradient(135deg, rgba(15, 41, 66, 0.78), rgba(20, 29, 52, 0.82));
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-bottom: 20px;
+      box-shadow: 0 18px 45px rgba(2, 132, 199, 0.14);
+      animation: fadeSlideUp 0.65s ease both;
+    }
+
+    .master-box h3 {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 1.05rem;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 8px;
+      border-radius: 10px;
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      animation: fadeSlideUp 0.7s ease both;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-pill {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-pill:hover {
+      color: var(--text);
+      border-color: rgba(248, 250, 252, 0.35);
+      transform: translateY(-1px);
+    }
+
+    .filter-pill.active {
+      background: linear-gradient(135deg, var(--accent), #60a5fa);
+      color: #06101e;
+      border-color: transparent;
+    }
+
+    .search-box {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 7px 13px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      min-width: 210px;
+    }
+
+    .search-box:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .card {
+      background: var(--surface);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      border: 1px solid var(--border);
+      transition: transform 0.24s ease, border-color 0.24s ease, background 0.24s ease, box-shadow 0.24s ease;
+      animation: fadeSlideUp 0.55s ease both;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      background: var(--surface-elevated);
+      border-color: rgba(148, 163, 184, 0.34);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .card.is-playing {
+      border-color: var(--accent-mint);
+      box-shadow: 0 0 0 1px rgba(52, 211, 153, 0.35), 0 18px 42px rgba(16, 185, 129, 0.14);
+    }
+
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8rem;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .badge.hot {
+      background: rgba(244, 63, 94, 0.18);
+      color: #fda4af;
+      border: 1px solid rgba(244, 63, 94, 0.35);
+    }
+
+    .badge.beat {
+      background: rgba(56, 189, 248, 0.16);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .source {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    h2 {
+      font-size: 1.18rem;
+      line-height: 1.38;
+      margin: 0 0 9px;
+    }
+
+    .summary {
+      color: #cbd5e1;
+      margin: 0 0 16px;
+      font-size: 0.96rem;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    button, .src-link {
+      font-family: inherit;
+      font-size: 0.85rem;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.16s ease, opacity 0.16s ease, background 0.2s ease;
+    }
+
+    button:active, .src-link:active {
+      transform: scale(0.98);
+    }
+
+    .play-btn {
+      background: linear-gradient(135deg, var(--accent), #60a5fa);
+      color: #06101e;
+    }
+
+    .play-btn:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    .script-btn {
+      background: rgba(51, 65, 85, 0.75);
+      color: var(--text);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .script-btn:hover {
+      background: rgba(71, 85, 105, 0.85);
+    }
+
+    .src-link {
+      background: transparent;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: var(--accent);
+    }
+
+    .src-link:hover {
+      background: rgba(56, 189, 248, 0.1);
+    }
+
+    .deep-script {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: rgba(7, 11, 20, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-left: 3px solid var(--accent-mint);
+      border-radius: 10px;
+      font-size: 0.92rem;
+      color: #cbd5e1;
+    }
+
+    .deep-script p {
+      margin: 6px 0 0;
+    }
+
+    .sticky-player {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(4, 8, 18, 0.9);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 11px 16px;
+      display: none;
+      z-index: 50;
+      box-shadow: 0 -12px 35px rgba(0, 0, 0, 0.5);
+    }
+
+    .sticky-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    #now-playing {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent-mint);
+      margin-bottom: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orb, header.hero, .master-box, .toolbar, .card {
+        animation: none !important;
+      }
+    }
   </style>
 </head>
 <body>
+  <div id="reading-progress"></div>
+  <div class="bg-layer"></div>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <div class="orb orb-c"></div>
+
   <div class="container">
-    <header>
-      <div>
-        <h1>Daily Current Affairs & Briefing</h1>
-        <p class="tagline">December 7, 2026 · Global geopolitical tensions escalate, major Indian defense and infrastructure milestones advance, and financial markets react to surging AI scrutiny.</p>
-      </div>
-      <div>
-        <label for="archive-select" style="font-size:0.8rem;color:#94a3b8;">Archive: </label>
-        <select id="archive-select" onchange="if(this.value) window.location.href=this.value">
-          <option value="2026-12-08.html" >2026-12-08</option>
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <span class="eyebrow">Autonomous Morning Digest</span>
+          <h1>Daily Current Affairs &amp; Briefing</h1>
+          <p class="tagline">December 7, 2026 · Nipah alerts in southern India, escalating tensions between India and Bangladesh, and global markets reacting to a volatile tech and AI slump.</p>
+        </div>
+        <div class="archive-wrap">
+          <label for="archive-select" style="font-size:0.82rem;color:#94a3b8;">Archive:</label>
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value">
+            <option value="2026-12-08.html" >2026-12-08</option>
 <option value="2026-12-07.html" selected>2026-12-07</option>
-        </select>
+          </select>
+        </div>
       </div>
     </header>
 
     <section class="master-box">
       <h3>🎧 Master Morning Briefing (Full Summary)</h3>
-      <audio controls preload="none" src="audio/2026-12-07/master.mp3"></audio>
+      <audio id="master-audio" controls preload="none" src="audio/2026-12-07/master.mp3"></audio>
       <div style="margin-top:10px;">
-        <button class="script-btn" onclick="toggleScript('master-script')">Read Full Master Script</button>
+        <button type="button" class="script-btn" onclick="toggleScript('master-script')">Read Full Master Script</button>
       </div>
       <div class="deep-script" id="master-script" hidden>
-        <p>Welcome to your morning briefing for December 7, 2026. Turning to our top international developments, officials plan to tap a 300 million dollar TikTok settlement to fund construction projects in Washington, D.C. Meanwhile, an Indian supertanker carrying 23 crew members was hit by a projectile off the coast of the United Arab Emirates, prompting immediate safety confirmations from authorities. In Israeli politics, Yashar party leader Gadi Eisenkot has entered crucial coalition talks as a frontrunner to become the country&#x27;s next Prime Minister. In domestic defense news, a Bharat Forge-led consortium has won the estimated 15,000-crore rupee project to develop India&#x27;s indigenous fifth-generation fighter jet, the AMCA. Additionally, a new SIPRI report reveals that Indian defense revenues rose 7.7% to 8 billion dollars, with HAL, BEL, and Mazagon Dock securing spots among the world&#x27;s top 100 arms producers. In regional affairs, Congress has registered a major victory in the Ladakh hill council polls amid ongoing local demands for greater autonomy. Turning to the technology and finance sectors, Bitcoin plunged to a nearly three-year low of 40,952 dollars as growing fears that AI and quantum computing could compromise existing encryption systems triggered a broad market sell-off. In corporate developments, merger discussions between Tesla and SpaceX officially collapsed after their respective special committees failed to reach an agreement on key terms and valuation, causing Tesla shares to drop 13%. In business trends, Encube Ethicals is preparing for its public listing following a 2,830-crore rupee issue backed by Radhakishan Damani. In regional updates from Chennai, Tamil Nadu has planted 20,000 mangroves along the Buckingham Canal to boost urban climate resilience, while Bengaluru experienced a 3-degree Celsius drop in minimum temperatures alongside heavy overnight rains that disrupted morning traffic. Finally, in culture, literary historians are revisiting the life and legacy of nature writer Gilbert White through newly detailed 18th-century studies. Stay tuned for deeper reports on these major stories.</p>
+        <strong>Master Briefing Script:</strong>
+        <p>Hello everyone, and welcome to your morning news briefing for Monday, December seventh, twenty twenty-six. Let us walk straight into the biggest developments shaping the day across India and the world. Starting with public health, authorities in southern India have issued an urgent Nipah virus alert following new infections. In Telangana&#x27;s Jagtial district, authorities have placed over three hundred and fifty individuals under strict surveillance after two suspected Nipah deaths, prompting the central government to deploy a national outbreak team and a mobile biosafety level three laboratory to support local containment efforts. In geopolitical developments, India and Bangladesh ties have hit a fresh low after Dhaka accused India of airspace violation, alleging that nine unmanned aerial vehicles breached its territory, leading the Bangladesh Air Force to put its forces on high alert. Meanwhile, the Supreme Court has allowed Bilkis Bano to be formally impleaded to contest the convicts&#x27; appeal, with the bench emphasizing that the victim must be heard. Turning to global markets and technology, Wall Street experienced a sharp sell-off as a massive tech slump led by Nvidia weighed heavily on the S and P five hundred and the Nasdaq. Compounding investor jitters, Tesla shares plunged following the sudden collapse of merger talks between Tesla and SpaceX over valuation deadlocks and a lack of agreement on deal terms. On the domestic corporate and banking front, at least twelve banks have hiked their lending rates, signaling that home loan em is are likely to rise for borrowers across the country. Meanwhile, in regional news, Endurance Technologies has secured board approval for a two hundred and forty-two point one crore rupee capital expenditure to expand its brake manufacturing plant capacity in Chennai, adding thirty-two lakh units. That wraps up your headline overview for today. Stay tuned as we dive deeper into key stories across technology, markets, and regional updates.</p>
       </div>
     </section>
 
-    
-        <article class="card" id="story-1">
+    <section class="toolbar" aria-label="Story filters">
+      <div class="filter-pills" id="filter-pills"></div>
+      <input type="search" id="story-search" class="search-box" placeholder="Search headlines or topics..." aria-label="Search stories" />
+    </section>
+
+    <main id="stories-list">
+      
+        <article class="card" id="story-1" data-category="Hot Topic" data-story-id="1">
           <div class="meta">
             <span class="badge hot">#1 · Hot Topic</span>
-            <span class="source">The Times of India</span>
+            <span class="source">Al Jazeera</span>
           </div>
-          <h2>White House to Use 300 Million Dollar TikTok Settlement Funds for Washington D.C. Projects</h2>
-          <p class="summary">Federal officials are planning to utilize 300 million dollars from a recent TikTok settlement to finance construction and renovation projects in Washington, D.C. The allocation has drawn widespread coverage across multiple major news networks, highlighting a novel use of settlement revenues for municipal infrastructure.</p>
+          <h2>Nipah virus alert issued in southern India amid new infections - Al Jazeera</h2>
+          <p class="summary">Authorities in southern India have issued a Nipah virus alert following new infections and two suspected deaths in Telangana&#x27;s Jagtial district. Over three hundred and fifty people have been placed under surveillance. The central government has responded by deploying a national outbreak team and a mobile biosafety level three laboratory to bolster containment efforts.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_1.mp3', 'Story #1: White House to Use 300 Million Dollar TikTok Settlement Funds for Washington D.C. Projects')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_1.mp3" data-audio-title="Story #1: Nipah virus alert issued in southern India amid new infections - Al Jazeera" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-1')">Read Script</button>
-            <a class="src-link" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3JIRmQzSFlGWFhrWmhaeHQxMFRaQThmeW5TNGhqNXg1M0gwc3VKbVBBZXVyS3p2c0FsV0RUekpBQUNlYy1NM2dpcktmQzdOQVAzNW1NczNzX28yd1RkRUN2MWlTc0hjUHpkOWxCZ2dFU1R1M0ZOZjRQcUF5Q29KMXFZRlJIdkNWc1lPWHRkYTd6VUZ4QUZibHZPNnlWQWtxeEx1OUo1X3IxNHJFTHR6MWtHaFFlNDRRMVE?oc=5" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-1')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUc0cXBtaWo3b21wbDhkT21QQmNXbVlDS1V0N3pnZGlkYVI3X0xFdk56NEd3UmhyNkJMeURJYlRrVzVqWlI2MjA5VkZZVzF1VE9NN2ZKX1VMaDdvRW1MWTZxNDE5Y2NBbEtJNUlvTS1JX1JsU1doU1poNGYyc3FhTzI4dU9PMmZhaENFM0g3TXBDT1puWmY4UDZPSTgyVE5xbjVrdTNB0gGrAUFVX3lxTE8yWDNuVUVwdHpJcm95LWVMa2FQS2hqU0VJZGU1V0sxUHhWOGFxdXpTOWVKR01CYklPXy1NTVpjVmpheXJnTzR6bkdVdUwzd3FTNEhiT1EyWmRxM3p4VGdDZ245ZEROeTZ3YXNZNGkyUXg4WVQxcUJTa1BXT1JhbVpFTWdQcWVXS1RrNlQxWnVJeHBRN3NpM0lUcXhkalhHeXNCU1E2MmFIMVpsZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-1" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>United States officials are moving forward with plans to allocate 300 million dollars sourced from a recent TikTok settlement toward construction projects in the nation&#x27;s capital. Reports from major news organizations confirm that the funds will be directed to various Washington, D.C. makeover initiatives. The decision marks an unusual redirection of legal settlement funds toward municipal public works, drawing significant attention from policy observers and federal budget analysts alike as the administration finalizes its capital improvement timelines.</p>
+            <p>Public health officials are closely monitoring a fresh Nipah virus outbreak in southern India. Following two suspected deaths linked to the virus in Telangana&#x27;s Jagtial district, authorities have placed over three hundred and fifty individuals under active surveillance. In response to the cluster, the central government has deployed a specialized national outbreak team alongside a mobile biosafety level three laboratory to assist local health infrastructure with containment and testing. Medical teams are tracing contacts across affected zones to prevent further transmission, as state authorities urge public vigilance and adherence to safety protocols.</p>
           </div>
         </article>
         
-        <article class="card" id="story-2">
+        <article class="card" id="story-2" data-category="Hot Topic" data-story-id="2">
           <div class="meta">
             <span class="badge hot">#2 · Hot Topic</span>
-            <span class="source">Reuters</span>
+            <span class="source">News18</span>
           </div>
-          <h2>Indian Supertanker Hit by Projectile Off UAE Coast; Crew Confirmed Safe</h2>
-          <p class="summary">An Indian-flagged supertanker carrying 23 Indian crew members was struck by an unknown projectile off the coast of Khor Fakkan in the United Arab Emirates. Indian authorities confirmed that all crew members are safe following the incident, which occurred amid heightened regional maritime tensions.</p>
+          <h2>India-Bangladesh Ties Hit New Low: Dhaka Accuses India Of Airspace Violation, Puts Forces On Alert - News18</h2>
+          <p class="summary">Relations between India and Bangladesh have deteriorated further after Dhaka accused India of violating its airspace. The Bangladesh Air Force alleged that nine unmanned aerial vehicles breached its territory, prompting authorities to place military forces on high alert. Independent verification of the incident remains limited as diplomatic channels address the escalation.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_2.mp3', 'Story #2: Indian Supertanker Hit by Projectile Off UAE Coast; Crew Confirmed Safe')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_2.mp3" data-audio-title="Story #2: India-Bangladesh Ties Hit New Low: Dhaka Accuses India Of Airspace Violation, Puts Forces On Alert - News18" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-2')">Read Script</button>
-            <a class="src-link" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-2')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWxiZExqN1pDd2RXNENyZlZTZzl3eHBXWVF1cWZFal9JUm5EVzFscXhfcm5zcDg3TExfMjQzdlBRMWtTamczeGFfTDU5Y0Q0Q0NFVWdrTVJHUG1Oel9zbUFkSExuaUs4N3U5NGJuV0JXd2tYc3dIbmtGTnZZaElfUWUyUTFmZVpSY0Z1cXUzTU9LQnB1ekNGT0Z1SmM0S25RT1psZnNxVVFDRXNHX3kwTndRRjJGaEtyUWZqbXYta0d1Z3c0M1RZYi1iLW4wV1dYRDVFcVJ2MnpFdkdn0gHiAUFVX3lxTE1jakxMQmhVdy1oUkd2bnNZLWhGS0JxRUFyQjBIdkdFbk9hYy1KTWJCbndQc05taThYdm44cThZalU4NkhnVHZuemlRZ3ViT1hRWTFrTk5pYUdKRG01VkxaS2JaaGRENWpweGIwbkwxaWRzMjNraV9iTUVLaW5helJGRnBVRkkyTVVMdGliLUNtZ1phWDYtNnlHbE1VY01OYlhHY1RkTEhITlpNZkc0STlNcXI4M2JtSV9RcG1Sa2RxbkpjVzBHenk0ZXo4VjU5SXdwdFJNOUh2WEwtRVBDZExsb3c?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-2" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>An oil tanker carrying 23 Indian nationals was struck by a projectile off the coast of Khor Fakkan over the weekend. Shipping and government authorities confirmed that the vessel sustained impact during a series of security incidents affecting multiple vessels in Gulf waters near the United Arab Emirates. Union Minister Sarbananda Sonowal confirmed that the entire crew is safe and accounted for. The incident has intensified concerns over maritime security and energy supply routes across the region as commercial shipping monitors potential escalation points.</p>
+            <p>Diplomatic ties between India and Bangladesh have faced a sharp escalation following allegations from Dhaka regarding airspace violations. The Bangladesh Air Force reported that nine suspected Indian unmanned aerial vehicles breached its territorial airspace, prompting defense authorities to place military forces on heightened alert. The developments mark a notable low point in bilateral relations, drawing regional attention as diplomatic missions navigate the unfolding situation and verify the operational details behind the reported incursions.</p>
           </div>
         </article>
         
-        <article class="card" id="story-3">
+        <article class="card" id="story-3" data-category="Hot Topic" data-story-id="3">
           <div class="meta">
             <span class="badge hot">#3 · Hot Topic</span>
-            <span class="source">Moneycontrol.com</span>
+            <span class="source">The Hindu</span>
           </div>
-          <h2>Bharat Forge-Led Consortium Wins Estimated 15,000-Crore Rupee Contract for India&#x27;s AMCA Fighter Jet</h2>
-          <p class="summary">A consortium led by Bharat Forge has secured the massive contract to develop India&#x27;s indigenous fifth-generation fighter jet, the Advanced Medium Combat Aircraft. The project represents a major milestone for domestic defense manufacturing with a valuation of approximately 15,000 crore rupees.</p>
+          <h2>Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard - The Hindu</h2>
+          <p class="summary">The Supreme Court has granted Bilkis Bano permission to be formally impleaded as a party to contest the appeals filed by convicts. The bench emphasized that the voice of the victim must be heard in judicial proceedings. The case continues to progress through legal scrutiny regarding accountability and justice.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_3.mp3', 'Story #3: Bharat Forge-Led Consortium Wins Estimated 15,000-Crore Rupee Contract for India&#x27;s AMCA Fighter Jet')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_3.mp3" data-audio-title="Story #3: Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard - The Hindu" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-3')">Read Script</button>
-            <a class="src-link" href="https://news.google.com/rss/articles/CBMiigJBVV95cUxNNml6Ym9vUzlLLTBmemRoT0ZQZlJFV1p2Z0luMWJtN3RrS3ZaWFhVUmFFSU1jQmRSbHNIdXEtSTdYTEpyZlNOQVVfWjZlQnlBMWgxdFo2V3Z1dkZKSlV3bVAxTGZyNDNIY3ZJRktnNjNWYzFjelFWYXdVSTdjcFRmTlIwbzliMUJUN0dEZU5NN1VydFZUMF9aZDBKX0k3d1JJY0Y3ZldhNWE1LXVXZTRENTA4SGlER2J0U3Y5UkRucDhVa05GZkdsc1c0TUE4YjJDaE1hYzdXYkdyMmc1RVVMcmVkUFlwWnRSb1lScVBLc0hBNmVuTXROMkNrVVJXVXJ0SlV6aGJYQk5Idw?oc=5" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-3')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYVh0THdta0gzLVRFY19SemE4andOVVMwSnhIM0JhZ19peDJaRXZKSmNBQVB2QW5iQXZ6aE5PX2k0d0tueS1aM0hjTzhORHMwbDZGMnh4VjlHVW9WeTh6RmZreGNfY0hBZFVJMUZfdV9aSTR3M05ZRUhJQjZQcEdHMDE1N29tRUw3R1pBZElZVzVWTFVXYXY2T1NMX2ZIX3hDVDdLZ3V0SEYxWGRPZDBZR1FoQkNvU18wRXhabzYzY2xFN0E2bnJQMEhZNllBOURrSTNlaFNEY9IB3gFBVV95cUxPLW5BODdkQVVqRDFWb3JmRDRmS1pJQVlnd1BfdzRMN0w5VnFYbkllV0xWYXNWdHRla2doZkFVVWlOU09pMVhUNVV3dGVSWXF0akxhQm9pRUV5Q2tWOGtZU2h6YWhQMnJ1OUtBdmJnU2ZZLU5jSU5qVTNqeDBDbnZ0NGlkb1ZHeWFHNkdUdkt5NFFxQVRLUGpsYk5fZm1TVElneHM4WXFuWjgwYjhlMWNZaWtHSDVGS1EtRU9lQVV1cFg3U0xvaUdzbVlObXV2LUhPdXlUQ09McnQ5dHJFWXc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-3" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>India&#x27;s indigenous military aviation sector has reached a major milestone as a Bharat Forge-led consortium won the competitive bidding process to develop the Advanced Medium Combat Aircraft project. Valued at roughly 15,000 crore rupees, the initiative aims to design and manufacture India&#x27;s first fifth-generation stealth fighter jet from blueprint to runway. This selection underscores the growing role of private-public partnerships in bolstering domestic defense production capabilities and reducing long-term reliance on foreign military imports.</p>
+            <p>The Supreme Court has delivered a significant procedural ruling allowing Bilkis Bano to join as a party in contesting the appeals filed by convicts in her case. The apex court bench underscored the fundamental principle that a victim must be given a full opportunity to be heard during judicial reviews. Legal observers note that the decision reinforces victim rights within ongoing judicial proceedings as the court examines the challenges brought forward by the convicts.</p>
           </div>
         </article>
         
-        <article class="card" id="story-4">
+        <article class="card" id="story-4" data-category="Tech &amp; AI" data-story-id="4">
           <div class="meta">
-            <span class="badge hot">#4 · Hot Topic</span>
-            <span class="source">Deccan Herald</span>
+            <span class="badge beat">#4 · Tech &amp; AI</span>
+            <span class="source">Tech &amp; AI</span>
           </div>
-          <h2>Congress Secures Major Victory in Ladakh Hill Council Elections Amid Unresolved Autonomy Demands</h2>
-          <p class="summary">The Congress party has emerged victorious in the recent Ladakh hill council polls, cutting into the ruling party&#x27;s presence in the Union Territory. The election outcome reflects strong local sentiments regarding governance, development, and ongoing demands for constitutional safeguards.</p>
+          <h2>Could AI crack encryption? US NSA weighs security-clearance rules for researchers - Mint</h2>
+          <p class="summary">The United States National Security Agency is evaluating strict security clearance requirements for artificial intelligence researchers. The proposed oversight aims to address potential risks surrounding AI capabilities in cryptography and code-breaking. Experts note the move reflects rising security concerns over advanced computational models.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_4.mp3', 'Story #4: Congress Secures Major Victory in Ladakh Hill Council Elections Amid Unresolved Autonomy Demands')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_4.mp3" data-audio-title="Story #4: Could AI crack encryption? US NSA weighs security-clearance rules for researchers - Mint" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-4')">Read Script</button>
-            <a class="src-link" href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQjBMT3g3OC04UUFTaU1jRTFUWUVQbHZxVkQzbkRHUFNGT1VuMzVvMXNoS0dFTzBHelVXS0Z6czZRanYySmQzRzI4RzNkSGUzTzBsNWhURm5VWXZrbnFtMkFrTm1sRDh5RlQwOE5wMFh5SllJRUwzX05TQi1pWVI2bkZaVXJINFVfVEVXZTRuT2dpaGlVdFNhVUR6eHVpeUo0WjAwSlp6OGpLaXdkQzdfdk41ZG82Q0J1YWZzUTc2Ukp4SVI4eDVoTG5XdUUxelRObHFucXRUM00xZVFrWVMzNQ?oc=5" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-4')">Read Script</button>
+            <a class="src-link" href="https://www.livemint.com/ai/could-ai-crack-encryption-us-nsa-weighs-security-clearance-rules-for-researchers-11796630883426.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-4" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>Voters in Ladakh have delivered a decisive electoral verdict in the latest hill council elections, handing a significant win to the Congress party while reducing the footprint of the Bharatiya Janata Party. The vote took place against a backdrop of prolonged discussions concerning regional autonomy and constitutional protections under the Sixth Schedule for the Union Territory. Political analysts note that the ballot box outcome signals an insistent public demand for concrete administrative measures and greater local participation in regional governance.</p>
+            <p>Artificial intelligence security is drawing intense regulatory focus as the United States National Security Agency considers implementing formal security clearance rules for researchers. The discussion centers on the rapid advancements in artificial intelligence models and their potential application in cryptography and code breaking. Policy makers and intelligence officials are weighing how to balance open scientific collaboration with the pressing need to secure sensitive digital infrastructure against emerging computational threats.</p>
           </div>
         </article>
         
-        <article class="card" id="story-5">
+        <article class="card" id="story-5" data-category="Tech &amp; AI" data-story-id="5">
           <div class="meta">
             <span class="badge beat">#5 · Tech &amp; AI</span>
             <span class="source">Tech &amp; AI</span>
           </div>
-          <h2>Bitcoin Plunges to Three-Year Low as AI and Quantum Encryption Fears Spark Market Sell-Off</h2>
-          <p class="summary">Cryptocurrency markets experienced a sharp downturn, with Bitcoin sliding to a nearly three-year low of 40,952 dollars. Investor anxiety was fueled by growing concerns that rapid advancements in artificial intelligence and quantum computing could eventually compromise existing cryptographic security protocols.</p>
+          <h2>AI is taking over coding and testing, but Narayana Murthy says companies must keep hiring freshers. Why? - Mint</h2>
+          <p class="summary">Infosys co-founder Narayana Murthy has stressed that technology companies must continue hiring fresh graduates despite artificial intelligence automating routine coding and testing tasks. He advocated for redesigned apprenticeships, paid training programs, and continuous learning initiatives to prepare young professionals for evolving industry demands.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_5.mp3', 'Story #5: Bitcoin Plunges to Three-Year Low as AI and Quantum Encryption Fears Spark Market Sell-Off')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_5.mp3" data-audio-title="Story #5: AI is taking over coding and testing, but Narayana Murthy says companies must keep hiring freshers. Why? - Mint" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-5')">Read Script</button>
-            <a class="src-link" href="https://www.livemint.com/ai/is-ai-threatening-bitcoin-cryptocurrency-slides-to-nearly-3-year-low-as-encryption-breakthrough-fears-shake-investors-11796637670858.html" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-5')">Read Script</button>
+            <a class="src-link" href="https://www.livemint.com/ai/artificial-intelligence/ai-is-taking-over-coding-and-testing-but-narayana-murthy-says-companies-must-keep-hiring-freshers-why-11796544241734.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-5" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>The cryptocurrency market suffered a steep correction as Bitcoin dropped to its lowest level in nearly three years, touching 40,952 dollars. The sell-off was triggered by mounting market fears that breakthroughs in artificial intelligence and quantum computing could weaken traditional encryption frameworks protecting digital assets. Security researchers and financial institutions are closely examining the implications of these technological advancements for blockchain integrity, leading institutional investors to reevaluate risk exposure across digital asset portfolios.</p>
+            <p>Even as artificial intelligence increasingly automates software coding and testing, industry veteran Narayana Murthy has urged technology firms to maintain steady recruitment of fresh graduates. Speaking on the changing landscape of software development, Murthy emphasized that foundational human ingenuity remains essential. He called for structured corporate apprenticeships, robust paid training models, and continuous reskilling programs to bridge the gap between entry-level talent and advanced technological requirements.</p>
           </div>
         </article>
         
-        <article class="card" id="story-6">
+        <article class="card" id="story-6" data-category="Finance &amp; Markets" data-story-id="6">
           <div class="meta">
-            <span class="badge beat">#6 · Tech &amp; AI</span>
-            <span class="source">Tech &amp; AI</span>
+            <span class="badge beat">#6 · Finance &amp; Markets</span>
+            <span class="source">Investopedia</span>
           </div>
-          <h2>Anthropic CEO Dario Amodei Emphasizes Global Coordination in Artificial Intelligence Development</h2>
-          <p class="summary">Anthropic CEO Dario Amodei stated that any potential pause in artificial intelligence development must be implemented globally and include China. He argued that unilateral halts by individual companies or nations would prove ineffective without verifiable international agreements.</p>
+          <h2>Stock Market Today: S&amp;P 500, Nasdaq Plunge as Nvidia Leads AI Rout; Tesla Shares Plunge After SpaceX Merger Scrapped - Investopedia</h2>
+          <p class="summary">Global stock markets experienced a sharp downturn, with the S and P five hundred and the Nasdaq declining significantly. The drop was led by a tech sector rout driven by Nvidia and heavy losses in Tesla shares after high-profile merger talks with SpaceX collapsed. Investors are now adjusting positions ahead of upcoming central bank decisions.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_6.mp3', 'Story #6: Anthropic CEO Dario Amodei Emphasizes Global Coordination in Artificial Intelligence Development')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_6.mp3" data-audio-title="Story #6: Stock Market Today: S&amp;P 500, Nasdaq Plunge as Nvidia Leads AI Rout; Tesla Shares Plunge After SpaceX Merger Scrapped - Investopedia" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-6')">Read Script</button>
-            <a class="src-link" href="https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-6')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-6" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>In recent commentary on artificial intelligence policy, Anthropic Chief Executive Officer Dario Amodei addressed proposals for halting advanced model training. He asserted that any pause in AI capability scaling cannot be undertaken unilaterally by the United States or single enterprises. According to Amodei, effective safety measures require global verification frameworks that actively incorporate participation from international competitors, including China, to ensure standardized safety compliance across the industry.</p>
+            <p>Global equities faced a rough trading session as major indices including the S and P five hundred and the Nasdaq moved sharply lower. The correction was heavily influenced by a broader tech sector pullback led by chipmaker Nvidia. Meanwhile, Tesla shares slumped following the official termination of merger discussions between Tesla and SpaceX due to valuation disagreements. Market participants are closely watching upcoming monetary policy announcements and treasury yields for further direction.</p>
           </div>
         </article>
         
-        <article class="card" id="story-7">
+        <article class="card" id="story-7" data-category="Finance &amp; Markets" data-story-id="7">
           <div class="meta">
             <span class="badge beat">#7 · Finance &amp; Markets</span>
-            <span class="source">Finance, Markets &amp; Investing</span>
+            <span class="source">Inshorts</span>
           </div>
-          <h2>Tesla and SpaceX Terminate Merger Discussions Following Valuation and Structural Impasse</h2>
-          <p class="summary">Merger talks between electric vehicle maker Tesla and aerospace manufacturer SpaceX have officially ended without an agreement. Special committees from both companies were unable to align on valuation and transaction terms, causing shares to react sharply across public markets.</p>
+          <h2>At least 12 banks hike lending rates, home loan EMIs may rise - Inshorts</h2>
+          <p class="summary">At least twelve commercial banks have announced hikes in their lending rates, setting the stage for higher monthly equated installments for borrowers. The adjustments reflect tighter funding costs across the banking sector. Borrowers with floating-rate loans are advised to evaluate prepayment options to manage long-term interest burdens.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_7.mp3', 'Story #7: Tesla and SpaceX Terminate Merger Discussions Following Valuation and Structural Impasse')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_7.mp3" data-audio-title="Story #7: At least 12 banks hike lending rates, home loan EMIs may rise - Inshorts" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-7')">Read Script</button>
-            <a class="src-link" href="https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-7')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQTHRzUFlWanNMeTFoQ3cxeDF1NHg4WHBxamk5ak1xM0VacDhBVTVKeld0UThOdnJiOHNjWVJWcF9nZG5YSFVSTEtmSHJ4aC1QbE5Ba2xNUWdmamJTakxXbWRxaktSUDFhenRmVnMyQUVEb1VZZHNuMlI3QjQ3WmxVVGRCbmktNF9jZHAtLWRna0NPZkR4dE1kMHJ4SnhPV3M4cGVYWWlZSQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-7" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>Elon Musk&#x27;s corporate empire saw a major shift as Tesla and SpaceX formally terminated discussions regarding a potential merger. Independent special committees evaluating the transaction could not reach a consensus on key terms, structural integration, and proper valuation ratios. Following the announcement, Tesla shares experienced a 13% decline in market trading, while SpaceX shares saw downward adjustments as investors digested the end of months of speculation surrounding a combined entity.</p>
+            <p>Borrowers across the country are facing increased financial pressure after at least twelve commercial banks raised their benchmark lending rates. The upward revision in interest rates means that home loan and auto loan em is are likely to rise for retail customers. Financial analysts suggest that borrowers with floating-rate liabilities should consider strategic prepayments to mitigate the compounding impact of higher interest costs over the tenure of their loans.</p>
           </div>
         </article>
         
-        <article class="card" id="story-8">
+        <article class="card" id="story-8" data-category="Business &amp; Trends" data-story-id="8">
           <div class="meta">
-            <span class="badge beat">#8 · Finance &amp; Markets</span>
-            <span class="source">Finance, Markets &amp; Investing</span>
+            <span class="badge beat">#8 · Business &amp; Trends</span>
+            <span class="source">Business, Jobs &amp; Customer Trends</span>
           </div>
-          <h2>Tips Films Board Approves Promoter Buyout Offer at 400 Rupees Per Share for Delisting</h2>
-          <p class="summary">Tips Films has moved closer to delisting from Indian stock exchanges after its board approved a promoter acquisition proposal. Public shareholders have been offered 400 rupees per share, representing an 18% premium over the floor price.</p>
+          <h2>New rules for tax treaty benefits: Foreign investors must submit TRC, disclose ownership; experts explain compliance - Mint</h2>
+          <p class="summary">The Central Board of Direct Taxes has implemented amended regulations requiring foreign investors seeking tax treaty relief to submit Tax Residency Certificates and detailed beneficial ownership disclosures. Tax experts note the compliance framework aims to tighten verification under Double Taxation Avoidance Agreements.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_8.mp3', 'Story #8: Tips Films Board Approves Promoter Buyout Offer at 400 Rupees Per Share for Delisting')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_8.mp3" data-audio-title="Story #8: New rules for tax treaty benefits: Foreign investors must submit TRC, disclose ownership; experts explain compliance - Mint" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-8')">Read Script</button>
-            <a class="src-link" href="https://www.livemint.com/market/stock-market-news/tips-films-delisting-promoters-offer-rs-400-per-share-to-buy-out-public-shareholders-18-premium-to-floor-price-11796660553984.html" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-8')">Read Script</button>
+            <a class="src-link" href="https://www.livemint.com/companies/news/new-cbdt-rules-for-tax-treaty-benefit-foreign-investors-must-submit-trc-disclose-ownership-experts-explain-compliance-11796665777712.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-8" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>The board of Tips Films has advanced its corporate delisting process by approving a proposal for promoters to acquire the remaining 25.02% public shareholding stake. Under the terms of the proposal, public shareholders are being offered a fixed price of 400 rupees per share, which reflects an 18% premium above the regulatory floor price. The total transaction value for the public buyout is estimated at approximately 43.27 crore rupees, pending final statutory and exchange approvals.</p>
+            <p>Foreign institutional investors operating in India face tighter compliance standards under newly updated direct tax regulations. The revised provisions require entities seeking relief under Double Taxation Avoidance Agreements to furnish valid Tax Residency Certificates alongside comprehensive beneficial ownership disclosures. Tax professionals highlight that these transparency measures are designed to align cross-border investments with updated regulatory oversight and prevent treaty abuse.</p>
           </div>
         </article>
         
-        <article class="card" id="story-9">
+        <article class="card" id="story-9" data-category="Business &amp; Trends" data-story-id="9">
           <div class="meta">
             <span class="badge beat">#9 · Business &amp; Trends</span>
             <span class="source">Business, Jobs &amp; Customer Trends</span>
           </div>
-          <h2>Encube Ethicals Schedules Public Issue Listing Following Strong Financial Performance</h2>
-          <p class="summary">Encube Ethicals is set to list its shares on the BSE and NSE following its 2,830-crore rupee initial public offering. The pharmaceutical issue drew significant investor subscription interest, supported by solid revenue and profit growth reported for fiscal year 2026.</p>
+          <h2>AU Small Finance Bank launches QIP to raise up to  ₹6,000 crore - Mint</h2>
+          <p class="summary">AU Small Finance Bank has launched a qualified institutional placement to raise up to six thousand crore rupees. The lender has set an indicative floor price at a slight discount to its previous market closing. The capital raise is intended to strengthen the bank&#x27;s capital adequacy and support ongoing asset growth.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_9.mp3', 'Story #9: Encube Ethicals Schedules Public Issue Listing Following Strong Financial Performance')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_9.mp3" data-audio-title="Story #9: AU Small Finance Bank launches QIP to raise up to  ₹6,000 crore - Mint" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-9')">Read Script</button>
-            <a class="src-link" href="https://www.livemint.com/companies/news/encube-ethicals-ipo-radhakishan-damani-backed-issue-to-list-on-december-10-check-fy26-revenue-profit-and-key-details-11796663152935.html" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-9')">Read Script</button>
+            <a class="src-link" href="https://www.livemint.com/companies/au-small-finance-bank-launches-qip-to-raise-up-to-6-000-crore-11796654194873.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-9" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>Specialty pharmaceutical firm Encube Ethicals is preparing for its upcoming stock exchange debut following the conclusion of its substantial public offering. The 2,830-crore rupee IPO attracted robust participation across investor categories, with share allotments slated for finalization ahead of the trading debut. The company&#x27;s market entry comes on the heels of reported financial growth in revenue and net profit for the 2026 fiscal year, highlighting continued investor appetite for established pharmaceutical players.</p>
+            <p>AU Small Finance Bank has officially opened its qualified institutional placement to raise up to six thousand crore rupees. The institution set an indicative floor price representing a modest discount to its previous trading close on the stock exchange. Management plans to deploy the capital influx to strengthen the balance sheet, support credit expansion, and maintain robust capital adequacy ratios amid competitive banking conditions.</p>
           </div>
         </article>
         
-        <article class="card" id="story-10">
+        <article class="card" id="story-10" data-category="Chennai &amp; Bengaluru" data-story-id="10">
           <div class="meta">
-            <span class="badge beat">#10 · Business &amp; Trends</span>
-            <span class="source">Business, Jobs &amp; Customer Trends</span>
+            <span class="badge beat">#10 · Chennai &amp; Bengaluru</span>
+            <span class="source">Autocar Professional</span>
           </div>
-          <h2>Bajaj Finance Raises Fiscal Year 2027 Growth Outlook Supported by Strong Asset Expansion</h2>
-          <p class="summary">Non-banking financial company Bajaj Finance has upgraded its growth outlook for the upcoming fiscal year. The lender projects continued expansion across its asset portfolio while actively managing net interest margins amidst changing macroeconomic conditions.</p>
+          <h2>Endurance Technologies Approves Rs 242.10 Crore Capex for Chennai Brake Plant - Autocar Professional</h2>
+          <p class="summary">Endurance Technologies has received board approval for a capital expenditure of two hundred and forty-two point one crore rupees to expand its brake manufacturing facility in Chennai. The expansion will add significant production capacity to serve growing domestic and international automotive demand.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_10.mp3', 'Story #10: Bajaj Finance Raises Fiscal Year 2027 Growth Outlook Supported by Strong Asset Expansion')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_10.mp3" data-audio-title="Story #10: Endurance Technologies Approves Rs 242.10 Crore Capex for Chennai Brake Plant - Autocar Professional" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-10')">Read Script</button>
-            <a class="src-link" href="https://www.livemint.com/companies/bajaj-finance-raises-fy27-growth-outlook-targets-16-trillion-aum-by-fy31-11796656974781.html" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-10')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHVkQmo2UTJVazVETzh1VUIwY2Z4dlV3S0ZqWWUzSzdVbWMxdDViRkpMbHpxeHpMaGxYb2pXYURaMlBjcDAySEFlLTFFRktWX3Ewd2d0WXVxRVlzOGtXSm9PMk9ZaTBRdFBldDdNUnJEQk9Jd0hjakZNa3RFeGR6M3ZKdUtZbXBjcU8wTVMyeDJlNGV5V1p3b0xOakdveGM4QVMtdEh4YkRyRVBaYkp5YWRldHLSAbwBQVVfeXFMTXBrWTFFb29ueFctMnZQYTlPQVphVTlGTlZnT0l5bTgxTjcxcHNQdmJRTUwwd3NZTi0zOEpCQUYzS0JDR0FacktzMjdIZWt3d0tQbG5KdEJSTGh4MTc0U3BPbVVKT3J1YllSSERhWmtaNVRTbGx3dUd5Uno2M1NFMl9FUHNKc0lnNXp4SUZZUXpXLVZWbkVvRTVHSG53QVRGT3BWMThVOExacEhwN29JSi16S0hrTGVpelVZRzA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-10" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>Bajaj Finance has revised its medium-term growth guidance upward, outlining an ambitious expansion target for assets under management heading toward the end of the decade. Company leadership indicated expectations for robust net profit growth through the current fiscal period, even as financial institutions navigate tighter margin pressures across consumer lending segments. The updated outlook reflects sustained credit demand across retail and commercial lending portfolios throughout the domestic market.</p>
+            <p>In major industrial developments out of Chennai, Endurance Technologies has greenlit a capital expenditure of two hundred and forty-two point one crore rupees for its local brake manufacturing plant. The investment will expand operational capacity significantly by adding thirty-two lakh units to its annual output. Company executives note the strategic expansion is designed to meet rising component demand from major automotive original equipment manufacturers across domestic and export markets.</p>
           </div>
         </article>
         
-        <article class="card" id="story-11">
+        <article class="card" id="story-11" data-category="Chennai &amp; Bengaluru" data-story-id="11">
           <div class="meta">
             <span class="badge beat">#11 · Chennai &amp; Bengaluru</span>
-            <span class="source">Chennai &amp; Bengaluru</span>
+            <span class="source">DD News</span>
           </div>
-          <h2>Tamil Nadu Plants 20,000 Mangroves Along Buckingham Canal to Enhance Chennai&#x27;s Climate Resilience</h2>
-          <p class="summary">The Tamil Nadu government has initiated a large-scale ecological project planting 20,000 mangroves along the Buckingham Canal. The initiative is designed to strengthen Chennai&#x27;s coastal defense and improve overall climate change adaptation infrastructure.</p>
+          <h2>Overnight rains waterlog Bengaluru roads, disrupt morning traffic - DD News</h2>
+          <p class="summary">Heavy overnight rainfall in Bengaluru has caused widespread waterlogging across major thoroughfares, disrupting morning commuter traffic. Municipal teams have been deployed to clear blocked drains and manage congestion points. Citizens have been advised to check traffic advisories before heading out.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_11.mp3', 'Story #11: Tamil Nadu Plants 20,000 Mangroves Along Buckingham Canal to Enhance Chennai&#x27;s Climate Resilience')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_11.mp3" data-audio-title="Story #11: Overnight rains waterlog Bengaluru roads, disrupt morning traffic - DD News" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-11')">Read Script</button>
-            <a class="src-link" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa1ZjNHlxWUZfZkRHQXUxUFUwVk56VlBHQWtxazNMOWtfbml0ZGJVVE95ZVlwMVRsalVGSF96UGJRMmVuUTFGamR2YkQtQUNSZVMta3F1Z3FJZllwTF9uSlV5YXozVFhQN2E4MnRfVDNhMVZrTW56eEY0Wkh0Mk9QUFZreVZkUzY1M0hkVUpCNF9ZRHJsalVRNHA5UDRUTnFRUDNkeGRGZnVjTlJaLXo5RzFYWF9ldUo5aERj?oc=5" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-11')">Read Script</button>
+            <a class="src-link" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPYjVPOFVtV21ZcEV0ZXMzQ011VHdyWldsaU1nNUVNNzFUaF9PSEYxOHltZGpwTXlWY0h1cFJ0UE1CQUVHSVc5eHpnZEpPdHZDRkU2dVJ5Wmk1Z3lqRW9NWFlGMUp2RnBGVEZLTWYzdzAxSVJUN2E5ZUp1UGMzUTRHUzBmZHRpQ1A1eWpGeC1YMXl1d3RQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-11" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>Environmental authorities in Tamil Nadu have planted 20,000 mangrove saplings along the Buckingham Canal as part of a targeted initiative to enhance Chennai&#x27;s urban climate resilience. The project aims to restore local wetland ecosystems, mitigate storm surge impacts, and improve natural drainage channels throughout the metropolitan corridor. Ecological experts highlight the plantation drive as a vital step in safeguarding urban coastal zones against extreme weather patterns and rising sea levels.</p>
+            <p>Brisk overnight rainfall across Bengaluru has left multiple arterial roads waterlogged, leading to significant morning traffic disruptions for commuters. Municipal response teams have been dispatched across vulnerable junctions to clear clogged drainage systems and ease vehicle movement. Traffic authorities have issued advisory notices urging residents to plan their commutes ahead of time and exercise caution on damp roads.</p>
           </div>
         </article>
         
-        <article class="card" id="story-12">
+        <article class="card" id="story-12" data-category="Books &amp; Music" data-story-id="12">
           <div class="meta">
-            <span class="badge beat">#12 · Chennai &amp; Bengaluru</span>
-            <span class="source">Chennai &amp; Bengaluru</span>
+            <span class="badge beat">#12 · Books &amp; Music</span>
+            <span class="source">Books &amp; Music</span>
           </div>
-          <h2>Bengaluru Experiences 3-Degree Temperature Drop and Traffic Disruptions Following Overnight Rains</h2>
-          <p class="summary">Nighttime rainfall caused waterlogging across multiple thoroughfares in Bengaluru, disrupting morning commuter traffic. Concurrently, the city recorded a three-degree Celsius drop in minimum temperatures, bringing cooler weather conditions to the region.</p>
+          <h2>Jack White Adds 2027 Tour Dates - Pitchfork</h2>
+          <p class="summary">Musician Jack White has announced additional tour dates for his ongoing North American concert run. The live performances follow the reception of his recent musical releases. Tickets for the newly added dates are scheduled to go on sale later this week.</p>
           <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_12.mp3', 'Story #12: Bengaluru Experiences 3-Degree Temperature Drop and Traffic Disruptions Following Overnight Rains')">
+            <button type="button" class="play-btn" data-audio-src="audio/2026-12-07/story_12.mp3" data-audio-title="Story #12: Jack White Adds 2027 Tour Dates - Pitchfork" onclick="playStoryFromBtn(this)">
               ▶ Listen to Full Story
             </button>
-            <button class="script-btn" onclick="toggleScript('script-12')">Read Script</button>
-            <a class="src-link" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEJTMklXOElWRTRDWXpQZzNMRGxMSmY1RnNFN1RSblM1N051RDBJUnhNM1I4dnJodDdkU0MtTnM0Zk44anQ4ckxwSFpEQmVWYlcxek1GdTRRUnYzUzhtV213WjBDUFktZ3RBVDlVaXVseWQ1MHpqY1g5dlJPX0dXdE5TTUQzQnI3MzdYSlNoUWd2VFM5RHFzRWtfRzhHWUdMUlduNU5nWkExU21HYm9rTFBkTVJkYmlBajE0aHRmUldvM1d40gHLAUFVX3lxTFAtQkhMNlJwM25nek5DRk1taEx5cTExQTh2TnZzYUduZXEwaG1VaDI1UjFlRmFNbkRXb19PbE14QmRlWEFXUEhTNHZUel95X3VFS1Mybm0wWGVVZVlTcWtPY09uU3g2aWFmNTJCUkR2VXFPTWJxcDNUUS05aFB2S2RIX2p5MGExU2RCRzZZOElFZ0RwWHp0Y0dMTThBVHp3ZmlJdTFlWkMzQmlYU1lXc0dXNU5vTUQzVmdFQ3hDaEFEekhVblVEeXVUd0tV?oc=5" target="_blank" rel="noopener">Source ↗</a>
+            <button type="button" class="script-btn" onclick="toggleScript('script-12')">Read Script</button>
+            <a class="src-link" href="https://pitchfork.com/story/jack-white-adds-2027-tour-dates/" target="_blank" rel="noopener noreferrer">Source ↗</a>
           </div>
           <div class="deep-script" id="script-12" hidden>
             <strong>Spoken Deep-Dive Script:</strong>
-            <p>Residents in Bengaluru woke up to significantly cooler conditions as overnight downpours brought a three-degree Celsius drop in the city&#x27;s minimum temperature. However, the unseasonal showers also resulted in localized waterlogging across key arterial roads, causing morning rush-hour traffic delays and commuter congestion. Civic authorities deployed response teams to clear blocked drainage points while meteorological officials monitor weather patterns for the remainder of the week.</p>
+            <p>Rock musician Jack White has expanded his upcoming concert schedule by adding new North American tour dates for twenty twenty-seven. The live run continues to support his recent musical projects and critically received studio releases. Promoter networks confirmed that general ticket sales for the newly scheduled performances will open to the public later this week.</p>
           </div>
         </article>
         
-        <article class="card" id="story-13">
-          <div class="meta">
-            <span class="badge beat">#13 · Books &amp; Music</span>
-            <span class="source">Books &amp; Music</span>
-          </div>
-          <h2>Literary Historians Revisit 18th-Century Life Through Detailed Studies of Gilbert White</h2>
-          <p class="summary">Recent literary reviews are highlighting the enduring contributions of 18th-century cleric and naturalist Gilbert White. Scholars note how his detailed observations of English village life established foundational approaches to natural history writing.</p>
-          <div class="actions">
-            <button class="play-btn" onclick="playStory('audio/2026-12-07/story_13.mp3', 'Story #13: Literary Historians Revisit 18th-Century Life Through Detailed Studies of Gilbert White')">
-              ▶ Listen to Full Story
-            </button>
-            <button class="script-btn" onclick="toggleScript('script-13')">Read Script</button>
-            <a class="src-link" href="https://lithub.com/a-lovingly-detailed-18th-century-study-of-life-in-an-english-village/" target="_blank" rel="noopener">Source ↗</a>
-          </div>
-          <div class="deep-script" id="script-13" hidden>
-            <strong>Spoken Deep-Dive Script:</strong>
-            <p>Literary critics and historians are examining newly detailed studies of 18th-century life centered on the writings of Gilbert White, a Hampshire curate widely regarded as an early pioneer of nature writing. Scholars analyzing his multi-decade observations of local flora, fauna, and rural community dynamics emphasize how his daily immersion in a specific ecological area transformed natural history literature. These reappraisals offer contemporary readers a meticulous window into Enlightenment-era rural England.</p>
-          </div>
-        </article>
-        
+    </main>
   </div>
 
   <div class="sticky-player" id="sticky-player">
@@ -333,17 +696,101 @@
   </div>
 
   <script>
-    function playStory(src, title) {
-      const bar = document.getElementById('sticky-player');
-      const player = document.getElementById('story-audio');
-      document.getElementById('now-playing').textContent = title;
-      bar.style.display = 'block';
+    const storiesData = [{"id": 1, "category": "Hot Topic", "headline": "Nipah virus alert issued in southern India amid new infections - Al Jazeera", "newsletter_summary": "Authorities in southern India have issued a Nipah virus alert following new infections and two suspected deaths in Telangana's Jagtial district. Over three hundred and fifty people have been placed under surveillance. The central government has responded by deploying a national outbreak team and a mobile biosafety level three laboratory to bolster containment efforts.", "deep_dive_audio_script": "Public health officials are closely monitoring a fresh Nipah virus outbreak in southern India. Following two suspected deaths linked to the virus in Telangana's Jagtial district, authorities have placed over three hundred and fifty individuals under active surveillance. In response to the cluster, the central government has deployed a specialized national outbreak team alongside a mobile biosafety level three laboratory to assist local health infrastructure with containment and testing. Medical teams are tracing contacts across affected zones to prevent further transmission, as state authorities urge public vigilance and adherence to safety protocols.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUc0cXBtaWo3b21wbDhkT21QQmNXbVlDS1V0N3pnZGlkYVI3X0xFdk56NEd3UmhyNkJMeURJYlRrVzVqWlI2MjA5VkZZVzF1VE9NN2ZKX1VMaDdvRW1MWTZxNDE5Y2NBbEtJNUlvTS1JX1JsU1doU1poNGYyc3FhTzI4dU9PMmZhaENFM0g3TXBDT1puWmY4UDZPSTgyVE5xbjVrdTNB0gGrAUFVX3lxTE8yWDNuVUVwdHpJcm95LWVMa2FQS2hqU0VJZGU1V0sxUHhWOGFxdXpTOWVKR01CYklPXy1NTVpjVmpheXJnTzR6bkdVdUwzd3FTNEhiT1EyWmRxM3p4VGdDZ245ZEROeTZ3YXNZNGkyUXg4WVQxcUJTa1BXT1JhbVpFTWdQcWVXS1RrNlQxWnVJeHBRN3NpM0lUcXhkalhHeXNCU1E2MmFIMVpsZw?oc=5", "article_excerpt": "Authorities in southern India have issued a Nipah virus alert following new infections and two suspected deaths in Telangana's Jagtial district. Over three hundred and fifty people have been placed under surveillance. The central government has responded by deploying a national outbreak team and a mobile biosafety level three laboratory to bolster containment efforts...."}, {"id": 2, "category": "Hot Topic", "headline": "India-Bangladesh Ties Hit New Low: Dhaka Accuses India Of Airspace Violation, Puts Forces On Alert - News18", "newsletter_summary": "Relations between India and Bangladesh have deteriorated further after Dhaka accused India of violating its airspace. The Bangladesh Air Force alleged that nine unmanned aerial vehicles breached its territory, prompting authorities to place military forces on high alert. Independent verification of the incident remains limited as diplomatic channels address the escalation.", "deep_dive_audio_script": "Diplomatic ties between India and Bangladesh have faced a sharp escalation following allegations from Dhaka regarding airspace violations. The Bangladesh Air Force reported that nine suspected Indian unmanned aerial vehicles breached its territorial airspace, prompting defense authorities to place military forces on heightened alert. The developments mark a notable low point in bilateral relations, drawing regional attention as diplomatic missions navigate the unfolding situation and verify the operational details behind the reported incursions.", "source_name": "News18", "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbWxiZExqN1pDd2RXNENyZlZTZzl3eHBXWVF1cWZFal9JUm5EVzFscXhfcm5zcDg3TExfMjQzdlBRMWtTamczeGFfTDU5Y0Q0Q0NFVWdrTVJHUG1Oel9zbUFkSExuaUs4N3U5NGJuV0JXd2tYc3dIbmtGTnZZaElfUWUyUTFmZVpSY0Z1cXUzTU9LQnB1ekNGT0Z1SmM0S25RT1psZnNxVVFDRXNHX3kwTndRRjJGaEtyUWZqbXYta0d1Z3c0M1RZYi1iLW4wV1dYRDVFcVJ2MnpFdkdn0gHiAUFVX3lxTE1jakxMQmhVdy1oUkd2bnNZLWhGS0JxRUFyQjBIdkdFbk9hYy1KTWJCbndQc05taThYdm44cThZalU4NkhnVHZuemlRZ3ViT1hRWTFrTk5pYUdKRG01VkxaS2JaaGRENWpweGIwbkwxaWRzMjNraV9iTUVLaW5helJGRnBVRkkyTVVMdGliLUNtZ1phWDYtNnlHbE1VY01OYlhHY1RkTEhITlpNZkc0STlNcXI4M2JtSV9RcG1Sa2RxbkpjVzBHenk0ZXo4VjU5SXdwdFJNOUh2WEwtRVBDZExsb3c?oc=5", "article_excerpt": "Relations between India and Bangladesh have deteriorated further after Dhaka accused India of violating its airspace. The Bangladesh Air Force alleged that nine unmanned aerial vehicles breached its territory, prompting authorities to place military forces on high alert. Independent verification of the incident remains limited as diplomatic channels address the escalation...."}, {"id": 3, "category": "Hot Topic", "headline": "Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard - The Hindu", "newsletter_summary": "The Supreme Court has granted Bilkis Bano permission to be formally impleaded as a party to contest the appeals filed by convicts. The bench emphasized that the voice of the victim must be heard in judicial proceedings. The case continues to progress through legal scrutiny regarding accountability and justice.", "deep_dive_audio_script": "The Supreme Court has delivered a significant procedural ruling allowing Bilkis Bano to join as a party in contesting the appeals filed by convicts in her case. The apex court bench underscored the fundamental principle that a victim must be given a full opportunity to be heard during judicial reviews. Legal observers note that the decision reinforces victim rights within ongoing judicial proceedings as the court examines the challenges brought forward by the convicts.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYVh0THdta0gzLVRFY19SemE4andOVVMwSnhIM0JhZ19peDJaRXZKSmNBQVB2QW5iQXZ6aE5PX2k0d0tueS1aM0hjTzhORHMwbDZGMnh4VjlHVW9WeTh6RmZreGNfY0hBZFVJMUZfdV9aSTR3M05ZRUhJQjZQcEdHMDE1N29tRUw3R1pBZElZVzVWTFVXYXY2T1NMX2ZIX3hDVDdLZ3V0SEYxWGRPZDBZR1FoQkNvU18wRXhabzYzY2xFN0E2bnJQMEhZNllBOURrSTNlaFNEY9IB3gFBVV95cUxPLW5BODdkQVVqRDFWb3JmRDRmS1pJQVlnd1BfdzRMN0w5VnFYbkllV0xWYXNWdHRla2doZkFVVWlOU09pMVhUNVV3dGVSWXF0akxhQm9pRUV5Q2tWOGtZU2h6YWhQMnJ1OUtBdmJnU2ZZLU5jSU5qVTNqeDBDbnZ0NGlkb1ZHeWFHNkdUdkt5NFFxQVRLUGpsYk5fZm1TVElneHM4WXFuWjgwYjhlMWNZaWtHSDVGS1EtRU9lQVV1cFg3U0xvaUdzbVlObXV2LUhPdXlUQ09McnQ5dHJFWXc?oc=5", "article_excerpt": "The Supreme Court has granted Bilkis Bano permission to be formally impleaded as a party to contest the appeals filed by convicts. The bench emphasized that the voice of the victim must be heard in judicial proceedings. The case continues to progress through legal scrutiny regarding accountability and justice...."}, {"id": 4, "category": "Tech & AI", "headline": "Could AI crack encryption? US NSA weighs security-clearance rules for researchers - Mint", "newsletter_summary": "The United States National Security Agency is evaluating strict security clearance requirements for artificial intelligence researchers. The proposed oversight aims to address potential risks surrounding AI capabilities in cryptography and code-breaking. Experts note the move reflects rising security concerns over advanced computational models.", "deep_dive_audio_script": "Artificial intelligence security is drawing intense regulatory focus as the United States National Security Agency considers implementing formal security clearance rules for researchers. The discussion centers on the rapid advancements in artificial intelligence models and their potential application in cryptography and code breaking. Policy makers and intelligence officials are weighing how to balance open scientific collaboration with the pressing need to secure sensitive digital infrastructure against emerging computational threats.", "source_name": "Tech & AI", "source_url": "https://www.livemint.com/ai/could-ai-crack-encryption-us-nsa-weighs-security-clearance-rules-for-researchers-11796630883426.html", "article_excerpt": "The US National Security Agency (NSA) is considering tighter restrictions on AI-powered cryptography research amid growing concerns that advanced artificial intelligence models could identify weaknesses in encryption systems used across the global digital economy. The proposed measures could require security clearances for researchers working on sensitive code-breaking projects and give the NSA early access to major discoveries, according to a Reuters report published 6 December.\nMajor US tech firms such as Google, OpenAI and Anthropic could be among those impacted by the restrictions, which came after reports that the NSA requested a halt to certain aspects of its AI-based cryptography stud..."}, {"id": 5, "category": "Tech & AI", "headline": "AI is taking over coding and testing, but Narayana Murthy says companies must keep hiring freshers. Why? - Mint", "newsletter_summary": "Infosys co-founder Narayana Murthy has stressed that technology companies must continue hiring fresh graduates despite artificial intelligence automating routine coding and testing tasks. He advocated for redesigned apprenticeships, paid training programs, and continuous learning initiatives to prepare young professionals for evolving industry demands.", "deep_dive_audio_script": "Even as artificial intelligence increasingly automates software coding and testing, industry veteran Narayana Murthy has urged technology firms to maintain steady recruitment of fresh graduates. Speaking on the changing landscape of software development, Murthy emphasized that foundational human ingenuity remains essential. He called for structured corporate apprenticeships, robust paid training models, and continuous reskilling programs to bridge the gap between entry-level talent and advanced technological requirements.", "source_name": "Tech & AI", "source_url": "https://www.livemint.com/ai/artificial-intelligence/ai-is-taking-over-coding-and-testing-but-narayana-murthy-says-companies-must-keep-hiring-freshers-why-11796544241734.html", "article_excerpt": "Artificial intelligence is transforming the software industry, taking over routine tasks such as coding, testing and documentation that traditionally formed a significant part of the workforce model. However, companies should not respond to this shift by cutting entry-level hiring, Infosys founder and Chairman Emeritus N R Narayana Murthy has said.\nSpeaking at the inaugural V Rajaraman Institute Lecture at IIT Gandhinagar on December 4, Murthy called on Indian companies to rethink how they hire, train and deploy employees as AI reshapes the workplace. Instead of viewing the technology only as a threat to jobs, businesses should focus on building AI-driven businesses, investing in reskilling ..."}, {"id": 6, "category": "Finance & Markets", "headline": "Stock Market Today: S&P 500, Nasdaq Plunge as Nvidia Leads AI Rout; Tesla Shares Plunge After SpaceX Merger Scrapped - Investopedia", "newsletter_summary": "Global stock markets experienced a sharp downturn, with the S and P five hundred and the Nasdaq declining significantly. The drop was led by a tech sector rout driven by Nvidia and heavy losses in Tesla shares after high-profile merger talks with SpaceX collapsed. Investors are now adjusting positions ahead of upcoming central bank decisions.", "deep_dive_audio_script": "Global equities faced a rough trading session as major indices including the S and P five hundred and the Nasdaq moved sharply lower. The correction was heavily influenced by a broader tech sector pullback led by chipmaker Nvidia. Meanwhile, Tesla shares slumped following the official termination of merger discussions between Tesla and SpaceX due to valuation disagreements. Market participants are closely watching upcoming monetary policy announcements and treasury yields for further direction.", "source_name": "Investopedia", "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5", "article_excerpt": "Global stock markets experienced a sharp downturn, with the S and P five hundred and the Nasdaq declining significantly. The drop was led by a tech sector rout driven by Nvidia and heavy losses in Tesla shares after high-profile merger talks with SpaceX collapsed. Investors are now adjusting positions ahead of upcoming central bank decisions...."}, {"id": 7, "category": "Finance & Markets", "headline": "At least 12 banks hike lending rates, home loan EMIs may rise - Inshorts", "newsletter_summary": "At least twelve commercial banks have announced hikes in their lending rates, setting the stage for higher monthly equated installments for borrowers. The adjustments reflect tighter funding costs across the banking sector. Borrowers with floating-rate loans are advised to evaluate prepayment options to manage long-term interest burdens.", "deep_dive_audio_script": "Borrowers across the country are facing increased financial pressure after at least twelve commercial banks raised their benchmark lending rates. The upward revision in interest rates means that home loan and auto loan em is are likely to rise for retail customers. Financial analysts suggest that borrowers with floating-rate liabilities should consider strategic prepayments to mitigate the compounding impact of higher interest costs over the tenure of their loans.", "source_name": "Inshorts", "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTHRzUFlWanNMeTFoQ3cxeDF1NHg4WHBxamk5ak1xM0VacDhBVTVKeld0UThOdnJiOHNjWVJWcF9nZG5YSFVSTEtmSHJ4aC1QbE5Ba2xNUWdmamJTakxXbWRxaktSUDFhenRmVnMyQUVEb1VZZHNuMlI3QjQ3WmxVVGRCbmktNF9jZHAtLWRna0NPZkR4dE1kMHJ4SnhPV3M4cGVYWWlZSQ?oc=5", "article_excerpt": "At least twelve commercial banks have announced hikes in their lending rates, setting the stage for higher monthly equated installments for borrowers. The adjustments reflect tighter funding costs across the banking sector. Borrowers with floating-rate loans are advised to evaluate prepayment options to manage long-term interest burdens...."}, {"id": 8, "category": "Business & Trends", "headline": "New rules for tax treaty benefits: Foreign investors must submit TRC, disclose ownership; experts explain compliance - Mint", "newsletter_summary": "The Central Board of Direct Taxes has implemented amended regulations requiring foreign investors seeking tax treaty relief to submit Tax Residency Certificates and detailed beneficial ownership disclosures. Tax experts note the compliance framework aims to tighten verification under Double Taxation Avoidance Agreements.", "deep_dive_audio_script": "Foreign institutional investors operating in India face tighter compliance standards under newly updated direct tax regulations. The revised provisions require entities seeking relief under Double Taxation Avoidance Agreements to furnish valid Tax Residency Certificates alongside comprehensive beneficial ownership disclosures. Tax professionals highlight that these transparency measures are designed to align cross-border investments with updated regulatory oversight and prevent treaty abuse.", "source_name": "Business, Jobs & Customer Trends", "source_url": "https://www.livemint.com/companies/news/new-cbdt-rules-for-tax-treaty-benefit-foreign-investors-must-submit-trc-disclose-ownership-experts-explain-compliance-11796665777712.html", "article_excerpt": "The Income Tax Department has prescribed additional disclosure requirements for foreign investors seeking tax treaty benefits on investments made in India. Investors will now have to provide details of their holding structure, beneficial owners, commercial rationale and economic presence in the country where they claim tax residency, along with a tax residency certificate (TRC).\nThe amended Rule 75 of the Income Tax Rules, 2026, notified on December 4, sets out the additional information and certifications required to claim relief under India’s Double Taxation Avoidance Agreements (DTAAs).\nUntil now, foreign investors were required to submit a TRC issued by the government of the country with..."}, {"id": 9, "category": "Business & Trends", "headline": "AU Small Finance Bank launches QIP to raise up to  ₹6,000 crore - Mint", "newsletter_summary": "AU Small Finance Bank has launched a qualified institutional placement to raise up to six thousand crore rupees. The lender has set an indicative floor price at a slight discount to its previous market closing. The capital raise is intended to strengthen the bank's capital adequacy and support ongoing asset growth.", "deep_dive_audio_script": "AU Small Finance Bank has officially opened its qualified institutional placement to raise up to six thousand crore rupees. The institution set an indicative floor price representing a modest discount to its previous trading close on the stock exchange. Management plans to deploy the capital influx to strengthen the balance sheet, support credit expansion, and maintain robust capital adequacy ratios amid competitive banking conditions.", "source_name": "Business, Jobs & Customer Trends", "source_url": "https://www.livemint.com/companies/au-small-finance-bank-launches-qip-to-raise-up-to-6-000-crore-11796654194873.html", "article_excerpt": "AU Small Finance Bank plans to raise as much as ₹6,000 crore ($647 million) through an institutional share sale to bolster its capital base, according to terms of the deal seen by Mint.\nThe lender is offering equity shares via a qualified institutional placement (QIP) at an indicative floor price of ₹950 apiece, representing a 2.24% discount to Monday's closing price of ₹971.80 on the NSE. The floor price is a 4.26% discount to the regulatory floor price of ₹992.25.\nThe base size of the primary offering is up to ₹4,000 crore, with an option to upsize the deal by an additional ₹2,000 crore. At the indicative floor price, the bank will issue about 42.1 million shares in the base offering, resu..."}, {"id": 10, "category": "Chennai & Bengaluru", "headline": "Endurance Technologies Approves Rs 242.10 Crore Capex for Chennai Brake Plant - Autocar Professional", "newsletter_summary": "Endurance Technologies has received board approval for a capital expenditure of two hundred and forty-two point one crore rupees to expand its brake manufacturing facility in Chennai. The expansion will add significant production capacity to serve growing domestic and international automotive demand.", "deep_dive_audio_script": "In major industrial developments out of Chennai, Endurance Technologies has greenlit a capital expenditure of two hundred and forty-two point one crore rupees for its local brake manufacturing plant. The investment will expand operational capacity significantly by adding thirty-two lakh units to its annual output. Company executives note the strategic expansion is designed to meet rising component demand from major automotive original equipment manufacturers across domestic and export markets.", "source_name": "Autocar Professional", "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHVkQmo2UTJVazVETzh1VUIwY2Z4dlV3S0ZqWWUzSzdVbWMxdDViRkpMbHpxeHpMaGxYb2pXYURaMlBjcDAySEFlLTFFRktWX3Ewd2d0WXVxRVlzOGtXSm9PMk9ZaTBRdFBldDdNUnJEQk9Jd0hjakZNa3RFeGR6M3ZKdUtZbXBjcU8wTVMyeDJlNGV5V1p3b0xOakdveGM4QVMtdEh4YkRyRVBaYkp5YWRldHLSAbwBQVVfeXFMTXBrWTFFb29ueFctMnZQYTlPQVphVTlGTlZnT0l5bTgxTjcxcHNQdmJRTUwwd3NZTi0zOEpCQUYzS0JDR0FacktzMjdIZWt3d0tQbG5KdEJSTGh4MTc0U3BPbVVKT3J1YllSSERhWmtaNVRTbGx3dUd5Uno2M1NFMl9FUHNKc0lnNXp4SUZZUXpXLVZWbkVvRTVHSG53QVRGT3BWMThVOExacEhwN29JSi16S0hrTGVpelVZRzA?oc=5", "article_excerpt": "Endurance Technologies has received board approval for a capital expenditure of two hundred and forty-two point one crore rupees to expand its brake manufacturing facility in Chennai. The expansion will add significant production capacity to serve growing domestic and international automotive demand...."}, {"id": 11, "category": "Chennai & Bengaluru", "headline": "Overnight rains waterlog Bengaluru roads, disrupt morning traffic - DD News", "newsletter_summary": "Heavy overnight rainfall in Bengaluru has caused widespread waterlogging across major thoroughfares, disrupting morning commuter traffic. Municipal teams have been deployed to clear blocked drains and manage congestion points. Citizens have been advised to check traffic advisories before heading out.", "deep_dive_audio_script": "Brisk overnight rainfall across Bengaluru has left multiple arterial roads waterlogged, leading to significant morning traffic disruptions for commuters. Municipal response teams have been dispatched across vulnerable junctions to clear clogged drainage systems and ease vehicle movement. Traffic authorities have issued advisory notices urging residents to plan their commutes ahead of time and exercise caution on damp roads.", "source_name": "DD News", "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYjVPOFVtV21ZcEV0ZXMzQ011VHdyWldsaU1nNUVNNzFUaF9PSEYxOHltZGpwTXlWY0h1cFJ0UE1CQUVHSVc5eHpnZEpPdHZDRkU2dVJ5Wmk1Z3lqRW9NWFlGMUp2RnBGVEZLTWYzdzAxSVJUN2E5ZUp1UGMzUTRHUzBmZHRpQ1A1eWpGeC1YMXl1d3RQ?oc=5", "article_excerpt": "Heavy overnight rainfall in Bengaluru has caused widespread waterlogging across major thoroughfares, disrupting morning commuter traffic. Municipal teams have been deployed to clear blocked drains and manage congestion points. Citizens have been advised to check traffic advisories before heading out...."}, {"id": 12, "category": "Books & Music", "headline": "Jack White Adds 2027 Tour Dates - Pitchfork", "newsletter_summary": "Musician Jack White has announced additional tour dates for his ongoing North American concert run. The live performances follow the reception of his recent musical releases. Tickets for the newly added dates are scheduled to go on sale later this week.", "deep_dive_audio_script": "Rock musician Jack White has expanded his upcoming concert schedule by adding new North American tour dates for twenty twenty-seven. The live run continues to support his recent musical projects and critically received studio releases. Promoter networks confirmed that general ticket sales for the newly scheduled performances will open to the public later this week.", "source_name": "Books & Music", "source_url": "https://pitchfork.com/story/jack-white-adds-2027-tour-dates/", "article_excerpt": "Jack White’s world tour is extending into the new year. Having just wrapped his initial marathon run behind Frozen Charlotte, White has lined up a North American encore to follow his ongoing sojourn in Africa. Among the new dates are a headliner at Colorado’s Red Rocks Amphitheatre and two-nighters in Portland, Oregon, and Tulsa, Oklahoma. Find his full itinerary below.\nSince launching the tour, White has briefly reunited the Raconteurs, paid tribute to the late Dolly Parton, and picked up a Songwriters Hall of Fame nomination—all while waging a vendetta against arch enemy Charley Crockett.\nJack White:\n12-11 Johannesburg, South Africa - Old Park Station\n12-14 Cape Town, South Africa - Kirste..."}];
+    let selectedCategory = "All";
+    let searchTerm = "";
+
+    // Stagger entrance delays cleanly
+    document.querySelectorAll("#stories-list .card").forEach((card, idx) => {
+      card.style.animationDelay = `${Math.min(idx * 55, 420)}ms`;
+    });
+
+    // Pointer ambient spotlight
+    window.addEventListener("pointermove", (e) => {
+      const x = ((e.clientX / window.innerWidth) * 100).toFixed(1) + "%";
+      const y = ((e.clientY / window.innerHeight) * 100).toFixed(1) + "%";
+      document.documentElement.style.setProperty("--mx", x);
+      document.documentElement.style.setProperty("--my", y);
+    }, { passive: true });
+
+    // Top scroll progress bar
+    window.addEventListener("scroll", () => {
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
+      document.getElementById("reading-progress").style.width = pct + "%";
+    }, { passive: true });
+
+    // Build category filter buttons dynamically
+    const categories = ["All", ...new Set(storiesData.map(s => s.category).filter(Boolean))];
+    const pillsContainer = document.getElementById("filter-pills");
+    categories.forEach(cat => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "filter-pill" + (cat === selectedCategory ? " active" : "");
+      btn.textContent = cat;
+      btn.addEventListener("click", () => {
+        selectedCategory = cat;
+        document.querySelectorAll(".filter-pill").forEach(p => p.classList.toggle("active", p.textContent === cat));
+        applyFilters();
+      });
+      pillsContainer.appendChild(btn);
+    });
+
+    document.getElementById("story-search").addEventListener("input", (e) => {
+      searchTerm = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      document.querySelectorAll("#stories-list .card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = selectedCategory === "All" || cat === selectedCategory;
+        const matchesQuery = !searchTerm || text.includes(searchTerm);
+        card.style.display = (matchesCat && matchesQuery) ? "" : "none";
+      });
+    }
+
+    function clearPlayingHighlights() {
+      document.querySelectorAll("#stories-list .card").forEach(c => c.classList.remove("is-playing"));
+    }
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".card");
+      const bar = document.getElementById("sticky-player");
+      const player = document.getElementById("story-audio");
+      const masterAudio = document.getElementById("master-audio");
+
+      if (masterAudio && !masterAudio.paused) {
+        masterAudio.pause();
+      }
+
+      clearPlayingHighlights();
+      if (card) card.classList.add("is-playing");
+
+      document.getElementById("now-playing").textContent = "Now Playing · " + title;
+      bar.style.display = "block";
       player.src = src;
       player.play();
     }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    storyAudioEl.addEventListener("ended", clearPlayingHighlights);
+    storyAudioEl.addEventListener("pause", () => {
+      if (storyAudioEl.ended) clearPlayingHighlights();
+    });
+
+    const masterAudioEl = document.getElementById("master-audio");
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlayingHighlights();
+    });
+
     function toggleScript(id) {
       const el = document.getElementById(id);
-      el.hidden = !el.hidden;
+      if (el) el.hidden = !el.hidden;
     }
   </script>
 </body>
