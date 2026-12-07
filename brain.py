@@ -23,7 +23,7 @@ class StoryItem(BaseModel):
         description="3-4 concise, factual sentences for the written newsletter. Objective current-affairs tone."
     )
     deep_dive_audio_script: str = Field(
-        description="130-180 word spoken-word radio script explaining the full story clearly with numbers and context. No URLs, no markdown, no personal 'why it matters to you' framing."
+        description="130-180 word spoken-word script written like a sharp, warm Indian news podcaster talking to a listener over morning coffee. Use natural spoken rhythm, commas for breaths, and everyday Indian-English phrasing without sounding cheesy or scripted. Spell out acronyms and numbers cleanly (e.g. 'rupees', 'percent', 'crore', 'lakh'). No URLs, no markdown, no personal 'why it matters to you' framing."
     )
     source_name: str = Field(description="Publisher or outlet name")
     source_url: str = Field(description="Exact URL from the provided candidate list")
@@ -33,7 +33,7 @@ class DailyEdition(BaseModel):
     date_label: str = Field(description="Formatted date like December 8, 2026")
     edition_tagline: str = Field(description="One-line factual overview of today's top developments")
     master_briefing_script: str = Field(
-        description="450-600 word spoken-word morning news anchor script covering all selected stories smoothly in order. Clean transitions, natural pronunciation of Indian/tech terms, zero URLs or markdown symbols, objective reporting without 'why it matters to you' commentary."
+        description="450-600 word morning audio briefing written in a natural, conversational Indian-English cadence—like a smart friend or host walking through the day's news smoothly. Use gentle transitions between stories, short-to-medium sentences with natural pauses, and clean pronunciation of Indian names, cities, and terms. Zero URLs or markdown symbols, objective reporting without 'why it matters to you' filler."
     )
     stories: List[StoryItem]
 
@@ -58,7 +58,7 @@ RULES:
    - 1 to 2 high-signal picks across Fitness & Health, Corporate Workwear & Style, and Books & Music.
 2. NEVER invent URLs, facts, or numbers. Copy `source_url` verbatim from the candidate item.
 3. Tone: Direct, factual, crisp current-affairs reporting. Do NOT include "why this matters to you" filler.
-4. `master_briefing_script` and `deep_dive_audio_script` will be read aloud by a Text-to-Speech engine: write out acronyms or symbols cleanly, avoid bullet points, asterisks, or URLs.
+4. master_briefing_script and deep_dive_audio_script will be read aloud by en-IN-NeerjaNeural: write in a warm, natural conversational cadence with commas for pauses, spell out symbols/acronyms/currency cleanly (rupees, crore, lakh, percent), and never use bullet points, asterisks, or URLs.
 
 CANDIDATE POOL:
 {json.dumps(candidates, ensure_ascii=False)}
