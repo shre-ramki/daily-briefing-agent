@@ -277,7 +277,7 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       gap: 24px;
       white-space: nowrap;
       width: max-content;
-      animation: tickerMove 34s linear infinite;
+      animation: tickerMove 70s linear infinite;
       color: var(--muted);
       font-weight: 600;
     }}
