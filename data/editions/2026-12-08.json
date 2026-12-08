@@ -1,7 +1,7 @@
 {
   "date_label": "December 08, 2026",
-  "edition_tagline": "Supreme Court developments, US probes, and record global trade numbers dominate the morning briefing.",
-  "master_briefing_script": "Good morning, and welcome to your daily news briefing for December eighth, twenty twenty-six. We begin our coverage with the Supreme Court, which has officially allowed Bilkis Bano to join as a party in the appeals filed by convicts challenging their relief in the two thousand and two Gujarat gang rape and murder case. Staying with the apex court, the appointments of the Chief Election Commissioner and other election commissioners have come under close judicial scrutiny amid intense nationwide debates over upcoming delimitation exercises and lifetime immunity for poll chiefs. In international trade news, China has reported a record trade surplus of one point one six trillion dollars, heavily propelled by surging global demand for artificial intelligence infrastructure. Meanwhile, corporate governance scandals take center stage as the FBI investigates Alice Huang over alleged foreign agent law violations, adding fresh turmoil to ongoing scrutiny involving Nvidia leadership. Finally, the United States Treasury has stated that Iran is projected to lose all of its oil revenue by the end of this month due to aggressive economic pressure campaigns.",
+  "edition_tagline": "Morning intelligence briefing on security threats, diplomatic warnings, stock rallies, and wildlife emergencies",
+  "master_briefing_script": "Good morning and welcome to your daily intelligence briefing for December eighth, twenty twenty-six. We begin in Chennai, where a tiger that escaped a local zoo has been spotted wandering on a main road, forcing authorities to shut down schools and suspend traffic across parts of the city while NSG commandos and rescue teams intensify the hunt. Moving to international diplomacy, Iranian Foreign Minister Abbas Araghchi has declared that the assassination of Supreme Leader Ayatollah Ali Khamenei has left Iran without its historic nuclear fatwa, though he maintained that a nuclear deal remains possible under the right conditions. In the United States, the Pentagon has drafted emergency orders to halt Ukraine aid and withdraw US troops from Europe if the federal government falls into a shutdown. In defense technology, China has unveiled advanced new submarine hunting capabilities designed specifically to protect its growing fleet of aircraft carriers as regional tensions persist. On the economic front, Indian stock markets opened on a positive note with the Sensex jumping six hundred points higher, largely driven by falling global crude oil prices. In New York City, legal proceedings have escalated as three teenagers face formal murder charges following the tragic subway assault and death of a Chinese immigrant, drawing sharp reactions from Beijing and local communities. Finally, regional security concerns deepened after a skyscraper in Saudi Arabia's capital was reportedly struck by a drone or missile attack launched by Yemen's Houthi rebels.",
   "stories": [
     {
       "id": 1,
@@ -497,9 +497,86 @@
       "source_name": "Rediff.com",
       "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdGdFQWVZVEJYR0REN2RKU1ZTd0ZGa05KUEFEUUdLbGd6ZWV3SlJYM2Fmc0FZT29JNnNoMng4dnlqRlotTnFSUE9CU1RfQk5EZU4xM3ZvVnp1dU9qRTNPRDRWNnQzN1pxa25kVTY1VWJhdjJPSFRDaDh0ZVdXbG45d0FFY194dHh6VlZxdHZJWGVDSGxCM2FmNTJfbVVIMWgzQ2pLa25OTDJtQkcxZ3FOZkpfT0Vrcl8tSlRfWFpuYW9IS3BiYlJETUtVMkZMSk9u?oc=5",
       "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Tiger that escaped Chennai zoo spotted on road; schools shut, traffic suspended in parts of city | India News - Hindustan Times",
+      "newsletter_summary": "A tiger that escaped from a Chennai rescue centre has been spotted on a major roadway, prompting immediate emergency measures. Local authorities ordered schools to shut and suspended traffic across parts of the city as National Security Guard commandos and forest officials intensified the hunt.",
+      "deep_dive_audio_script": "Panic gripped parts of Chennai after a tiger escaped from a local zoological facility and strayed directly onto a busy roadway. Authorities responded swiftly by shutting down schools and halting vehicular traffic across affected neighborhoods to protect residents. Wildlife officials, local police, and elite National Security Guard commandos were deployed in a massive coordinated effort to track down the big cat. Camera traps near the Vandalur rescue center captured movement, allowing teams to narrow down the search perimeter as surveillance operations continued around the clock.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOVBwUjZNT2lXNUVwakJ5eXlWaTZoRG9mWkZvQnJIQ0NBOHNXdFdOdmQtbFRMZzVNNmJZZXMyRHNqcW93d1pTSFk5OXRmYld5eTVQMFFidjZZWldmQUVzelcyNUZ1S0JmdzVlREh4UVhoY3NMVFA2M0d1MHNiY09rMFpvQjUxVEdycTBadjctbzZWOVRHTXJEQ2Jzc0dWX1F1WnJ4NU9yRXMwUkZoSmjqWGxYZkRmbzQ2YldhVzRvbTRBeWIyMVRzUmFVLUNWdDdYelpDRHZkUHcza0ROQkFrM0x3a09OSWpobmFsUm9WLWlqYndlNnh0NHlB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "‘No nuclear fatwa’: Araghchi says Khamenei’s assassination left Iran without nuke ban - The Times of India",
+      "newsletter_summary": "Iranian Foreign Minister Abbas Araghchi stated that the assassination of Supreme Leader Ayatollah Ali Khamenei left the country without its binding nuclear ban. Despite the dissolution of the historic religious decree, Araghchi signaled that a revived diplomatic nuclear deal could still be negotiated.",
+      "deep_dive_audio_script": "The geopolitical landscape surrounding Iran's nuclear program shifted dramatically following remarks by Foreign Minister Abbas Araghchi. He confirmed that the late Supreme Leader Ayatollah Ali Khamenei's assassination effectively removed the longstanding religious ban against nuclear weapons development. Even though this foundational fatwa no longer exists, Araghchi maintained that Tehran remains open to discussing a renewed diplomatic framework under specific conditions. International monitors and Western intelligence agencies are closely evaluating the statement as discussions continue over potential future talks and inspection protocols.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdk4xVUxPQnk1YWtxdkJOUEVNenNzWVE2ME5vNWRkczduaUxhWm5HR0pYQUdsWi0xc3FMcUFsTjhsd3dITGpfdzV5ZEhya1pQMEEzbklFb1Z6cGZ6cUg3WUFmZDlucjB4Y181b0hVa0hEU0ZPdzNRUktpc0dfTzhsY1RDRklKdkswRU5FSS1oNDRNNVJXQVhMQTF1UkJWbnF1eklpdV9nLU9ibm9zVDNtZ3dmbldId2V2NlI4aFVvQUhtdlZvZ051dVVFTTdhQkdWRGNmUFFXeTEtTlBJQWp6dGNRRk9henVpZk45LTFWQjBBcVlsNEE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Pentagon Drafts Order To Halt Ukraine Aid, Withdraw US Troops From Europe If Govt Shuts Down - News18",
+      "newsletter_summary": "The Pentagon has prepared contingency orders to freeze military assistance to Ukraine and withdraw American troops from Europe. The drastic measures are slated for immediate implementation should the United States federal government experience a funding shutdown.",
+      "deep_dive_audio_script": "Washington is facing internal administrative turmoil as the Pentagon drafts contingency directives in preparation for a potential federal government shutdown. According to internal reports, the drafted orders outline a complete halt to ongoing military aid shipments directed toward Ukraine. Additionally, the plans mandate the immediate drawdown and withdrawal of United States military personnel stationed across various European outposts. Lawmakers and international allies are monitoring the budget negotiations closely, as a funding lapse in Washington would instantly trigger these far-reaching geopolitical defense cuts.",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORXpQYU9vdHp0blZxdWNBYXh4cTRyQ09RTEYzVW55LU40d0d2S3E2bEpwTS1TcEw4VG10ZmlmNHdhRVhkUFkyeXRIVGxGZ3N3R0JhaFlKRWdFMVZlV2R6SW1qa2RSZmlydXBuR2FmUXZEX0haWG1nNkRPMHZST0hjV2g1ZC1lTlV1MUw0MEJwVERyRU1reUI1ODFPQjE1Q01KNmU0aG5vcXlDdENfdV9CcEN6NjU0SU1wRkhzdzdoazg2ODjSAcgBQVVfeXFMTnVKWEpROXFzZEstX0E0WWhsa2N0NGN1RkVaekh6WWFrZG9Qa1p0dm9LUGlkOFlOdW5jV2twTUNFbTRPMTBWaGdrZHl4VHlkblhNVEJNdXJfcFFsb1RtT29zQXVzUkYtcUd4OS0tQzRCWW5TRGRhRWwwVmRpS1VvMlg0S0ZmWDlXNjBKNWM3VUgzSDJVNHZJOHdYc3VneG9ZZjN1OUtjcmV4NmFLTXNCd0N1TnMzQUF3dkNieXlXNWxmTXBZNjA4MUY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers - Reuters",
+      "newsletter_summary": "China's defense sector has showcased advanced anti-submarine warfare technologies at a major aerospace exhibition. The newly introduced systems are designed to enhance maritime security and safeguard expanding aircraft carrier battle groups.",
+      "deep_dive_audio_script": "Beijing has expanded its naval defense portfolio by revealing sophisticated new submarine-hunting technologies at a high-profile aerospace exhibition. Military analysts note that these integrated defense systems are specifically engineered to shield China's growing aircraft carrier fleets from underwater threats in contested regional waters. The display highlighted advanced maritime sensors, unmanned aerial vehicles, and strike capabilities meant to bolster naval dominance. Observers across international defense agencies are analyzing the technological leaps as naval competition in the Indo-Pacific continues to intensify.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSkdBaVNjbGNHWEg3N3BLTmlrdTFYNUxEbC0xUFEzbUNHY2VfbFoyN2wtWENjSGhlT0JCNjRiOUdYVElha1hrTGVxQjloMTJoRU12NnkyUEFYSElSUndWX2Ftd1dJSEhFcDhoNFhjRjFYd3hKdzA1Nk9uUkxSNGRuS05sQ3VabmZ3VWNhRGU5R0pLMTRsMEhXR0VKUjhoZmlaS0FJRGswZjVfWTNsdHVvckt1N293TVIzYjk0VV9JSQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Stock Market LIVE Updates, Sensex Today: Sensex Jumps 600 Points Higher As Oil Prices Fall - NDTV",
+      "newsletter_summary": "Indian benchmark indices opened on a strong note, with the BSE Sensex surging over six hundred points. The market rally was primarily fueled by declining global crude oil prices, which eased inflation fears and boosted investor sentiment across sectors.",
+      "deep_dive_audio_script": "Indian equities experienced a strong start to the trading session, with the benchmark Sensex climbing more than six hundred points higher. Market analysts attribute this sharp upward movement directly to falling international crude oil prices, which significantly reduce input cost pressures for the domestic economy. Investor sentiment remained upbeat across major sectors despite cautious global cues. Traders will continue monitoring energy commodity fluctuations and institutional fund flows as the trading day progresses toward the afternoon session.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHZCaDBtRFc4bE5nWV9CaXhyNUdSWlpUM2lFUWpHT1k1NDhlSHdKZVpUS2VURlU3Xzg5bC1BdURuZ0RXS0dIVEY5REJNWUFnY01na3JGZmtvQUhNMDZnZkhYdGhDVlM1RXFvQ2R0VXhKTEJXS21YUWc4MldHV21wVnc2aHRXdXpLT0ljc2YwVnc1akdUR2JMSmxkSDRudUVSeXFQZldoSUxtRDJTQUhneFFyUHoyOVlKczFLelVieXpSVUJpTWl5UUFiSFhFU2s2Qk5B0gHbAUFVX3lxTE9qN285cC1rV3dYVUthNk5NZW5DRFdJeGpkUGRGNVE4RUd3djRLM19OUnJLcXk0RkZaMkdYTkRfR0VDMU5Pek04Vk5XMDE5b0NhXzFYNTJsUVVFbTNtRmVDaEtEdmlLSGIzS2lGaEg3RFNsSHMxb2h4WXNWT0dBOGhMNnhqY2dXVFd3cUw3OFVPM1EyNUJwd0RHSlRQUUx2b2hWOGVOWExXbVFMeXpfZkxjdDZHOUdZUnQxUFB5d29wa19rVGhRQ05FeFluUENhUWs3bDVkQWVYN0VQZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "3 NYC teens charged with murder after Chinese immigrant's death, China reacts - The Times of India",
+      "newsletter_summary": "Legal authorities in New York City have upgraded charges against three teenagers to murder following the fatal assault of a Chinese immigrant on a subway platform. The violent incident has sparked public mourning marches and prompted an official diplomatic response from Beijing.",
+      "deep_dive_audio_script": "Legal proceedings in New York City took a severe turn after prosecutors upgraded charges against three teenage suspects to murder following the brutal subway attack on a Chinese immigrant chef. Community members and advocates recently marched across the Brooklyn Bridge to honor the victim and demand increased public safety measures. The violent crime has also drawn sharp diplomatic attention, with authorities in Beijing expressing deep concern over the safety of overseas nationals. Public officials on both sides continue to address rising concerns regarding transit violence and juvenile crime.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMXJ5NDJlTFZXa2xuNkZPX0U0cFJXQ1FXWlFzcmluMG1WWHI4MnVKZ3ZPejV2QVZZay1GM1V0YVMySTRyRkNvdU5DZGdTRDBEdWUxQ2FLRmRuTjlCMlNkb1BjeU9hdk0wQU5OZ1Rrb3Fudk9tSTRfOTBvY2FsTlFacE1NbTc5RFg5VGZ6Y1oxS0x3aEdpTnlxODc2WFJ5NUdtczFBUF9fQng0QTlEX2NhbExCQUFnNy13a21MMk9uVjhpUWFrekJyOE43cHNJVVc0cWo4QzFfdXV1UDE3OElj?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels - The New Indian Express",
+      "newsletter_summary": "A major skyscraper located in Saudi Arabia's capital city was struck in an attack attributed to Yemen's Houthi movement. Emergency response teams were immediately dispatched to the site to assess structural damage and manage potential casualties.",
+      "deep_dive_audio_script": "Regional stability faced another test after a prominent skyscraper in Saudi Arabia's capital was struck in a targeted attack claimed by Yemen's Houthi rebels. Emergency services rushed to the location to secure the area, extinguish any resulting fires, and evaluate structural integrity. The incident highlights ongoing cross-border security challenges in the Arabian Peninsula despite diplomatic efforts to establish lasting ceasefires. Regional authorities are reviewing air defense readiness as investigations into the projectile type and launch origin proceed.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ181NDdKMFFyRFhHMzNXaG5zRTdTVDRkMm9HYkFYOWg0QTZ0eDFKSFQzMnB0eEZvQXRDVF9NQzBONlBxcmRRY0Rkb2FDU0l2ZVg5N3ZXeHJ0RFRsR3lXQXFIWU5XM3FCaXVTdHhxUE5TR2hQOWlVTWJlUG8wby1rd3hNak5BemNMd21La3JLTTJkTmhxRzFRYWR4TFdnZGtIZ1plUFVCbUV4OUR5QzJFek95VELSAcIBQVVfeXFMTnJDOEtFZmk3UkczMVgxWHlaYXloWUhZcmtkN2lNM0JUeHJ1dlhKbVNKVktiWFBpZHhET2NkekhOTzhJMFd0TjBYOS01bkdidk9SR0JPc1JodDJfR3FyNmttb3VZRl8welpSeGIydVFrcTZUOU13ekNMcXlkM1lISFQ2QjdEMHhqY2ZBTVNpaHI5WFVUZ3JWOTVZUEpLSVI4ME5hdl9jOFZSQTVFWFJOWjY4eEVMNkhHV1FHd1lTblpPM0E?oc=5",
+      "image_url": null
     }
   ],
   "date_iso": "2026-12-08",
   "current_slot": "Morning",
-  "new_stories_count": 5
+  "new_stories_count": 7
 }
