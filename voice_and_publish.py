@@ -10,7 +10,7 @@ from brain import generate_daily_edition
 load_dotenv()
 
 VOICE = "en-IN-NeerjaNeural"
-MAX_STORY_AUDIO = int(os.environ.get("MAX_STORY_AUDIO", "12"))
+MAX_STORY_AUDIO = int(os.environ.get("MAX_STORY_AUDIO", "200"))
 TTS_ALL_STORIES = os.environ.get("TTS_ALL_STORIES", "false").lower() == "true"
 
 
