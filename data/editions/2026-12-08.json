@@ -1,7 +1,7 @@
 {
   "date_label": "December 08, 2026",
-  "edition_tagline": "Morning intelligence briefing on security threats, diplomatic warnings, stock rallies, and wildlife emergencies",
-  "master_briefing_script": "Good morning and welcome to your daily intelligence briefing for December eighth, twenty twenty-six. We begin in Chennai, where a tiger that escaped a local zoo has been spotted wandering on a main road, forcing authorities to shut down schools and suspend traffic across parts of the city while NSG commandos and rescue teams intensify the hunt. Moving to international diplomacy, Iranian Foreign Minister Abbas Araghchi has declared that the assassination of Supreme Leader Ayatollah Ali Khamenei has left Iran without its historic nuclear fatwa, though he maintained that a nuclear deal remains possible under the right conditions. In the United States, the Pentagon has drafted emergency orders to halt Ukraine aid and withdraw US troops from Europe if the federal government falls into a shutdown. In defense technology, China has unveiled advanced new submarine hunting capabilities designed specifically to protect its growing fleet of aircraft carriers as regional tensions persist. On the economic front, Indian stock markets opened on a positive note with the Sensex jumping six hundred points higher, largely driven by falling global crude oil prices. In New York City, legal proceedings have escalated as three teenagers face formal murder charges following the tragic subway assault and death of a Chinese immigrant, drawing sharp reactions from Beijing and local communities. Finally, regional security concerns deepened after a skyscraper in Saudi Arabia's capital was reportedly struck by a drone or missile attack launched by Yemen's Houthi rebels.",
+  "edition_tagline": "India-Canada trade deals near finalization, legal defense in actor Imran Khan's notice case, US stance on Iran operations, and Houthi drone attacks in Riyadh.",
+  "master_briefing_script": "Good morning and welcome to your daily news briefing for December eighth, twenty twenty-six. We begin with international diplomacy, where a proposed India-Canada trade agreement faces some last-minute uncertainties days ahead of Prime Minister Narendra Modi is visit, though officials maintain that signing is ninety-nine percent likely to happen. Next, turning to legal developments in domestic affairs, the Centre has defended its notice asking actor Imran Khan to leave India by citing specific Instagram posts and podcast appearances, while the Bombay High Court continues to provide him protection. In geopolitical updates from West Asia, US Vice President JD Vance has ruled out a wider war with Iran, clarifying that US forces are not involved in major combat operations and that the final call ultimately rests with President Trump. Finally, regional tensions escalated further as a Houthi drone strike hit an iconic skyscraper in Saudi Arabia is capital, targeting Riyadh is famous Faisaliah Tower amidst ongoing cross-border exchanges.",
   "stories": [
     {
       "id": 1,
@@ -574,9 +574,53 @@
       "source_name": "The New Indian Express",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ181NDdKMFFyRFhHMzNXaG5zRTdTVDRkMm9HYkFYOWg0QTZ0eDFKSFQzMnB0eEZvQXRDVF9NQzBONlBxcmRRY0Rkb2FDU0l2ZVg5N3ZXeHJ0RFRsR3lXQXFIWU5XM3FCaXVTdHhxUE5TR2hQOWlVTWJlUG8wby1rd3hNak5BemNMd21La3JLTTJkTmhxRzFRYWR4TFdnZGtIZ1plUFVCbUV4OUR5QzJFek95VELSAcIBQVVfeXFMTnJDOEtFZmk3UkczMVgxWHlaYXloWUhZcmtkN2lNM0JUeHJ1dlhKbVNKVktiWFBpZHhET2NkekhOTzhJMFd0TjBYOS01bkdidk9SR0JPc1JodDJfR3FyNmttb3VZRl8welpSeGIydVFrcTZUOU13ekNMcXlkM1lISFQ2QjdEMHhqY2ZBTVNpaHI5WFVUZ3JWOTVZUEpLSVI4ME5hdl9jOFZSQTVFWFJOWjY4eEVMNkhHV1FHd1lTblpPM0E?oc=5",
       "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "India-Canada trade deal uncertain days ahead of Modi visit, but signing ‘99%’ likely - The Hindu",
+      "newsletter_summary": "An upcoming trade agreement between India and Canada faces minor uncertainties just days before Prime Minister Narendra Modi is scheduled official visit. Despite political hurdles, diplomatic sources estimate that the final signing of the pact remains ninety-nine percent likely as part of broader bilateral engagements.",
+      "deep_dive_audio_script": "Good morning listeners. We start our coverage with major diplomatic developments concerning India and international trade. An upcoming trade pact between India and Canada is facing slight uncertainties just days before Prime Minister Narendra Modi is visit to North America. However, senior trade officials remain highly optimistic, stating that the signing of the agreement is ninety-nine percent likely to proceed as planned. This discussions form a crucial part of a wider four-nation tour covering Europe and North America, during which India is also assessing country-specific outcomes for separate pacts with the United States and the European Union. Observers are closely watching whether Canadian leadership will share the stage with Prime Minister Modi during these high-stakes meetings. Stay tuned as we bring you more updates on this developing international trade story throughout the day.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUl81M0xCY0ZQNEdtWnpFY3dpRF9BS3VPODc3VWhjWVAtVE00NW11Q3FrejFBZWswdDNMd05LM1E4NXVDNkR6dEVEY2pZdzZOeGlsM0JwZVIyV3Z6VGxPYm0wUk9kb0FMeG4zV1B0WnNVTERFQVRoSGxMbGp4eWd2QUM2YnZHLVdsRUQyb3kwcUo3V2thSkF3bHVtVGJwb3JmVDdTcV9vVlN4SGpZMm92OHl3ZG5MeDFuMXVIRkt5c3E1SmJDV3RqUzRlUEYtWmlZbWRQMThB0gHcAUFVX3lxTE1JXzJyN0xOUzFfOGZ4ZjBVbDlWTXdDUy1EQUZ0OTVvLWwybVpOUU1uV09aNWxRR1kzVW5lOWkyNjVPeF9tbko4TWZteWwtTEkzUG1kOFNscTJNaFh6U0dRMk9Jd3NTVE0wdVdLVXB3VzBVSzZ4cFpuU2pvVHRjLWxnS1VPOWw1TGsxeG40RlctUnloTVJkUjAwaFdWbFJMNnF5Um85aFdCX1ZDV09KbFdySENBSU5BNnk5X0pvS21pcFFPT2wxbmRDTS1lU1BIT1dSdzVhcW1ralNHd1E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Centre cites Instagram post, podcast to defend notice asking Imran Khan to leave India - Bar and Bench",
+      "newsletter_summary": "The Centre defended its official notice requiring actor Imran Khan to leave India by pointing to specific Instagram posts and podcast comments. Authorities argued that the actor concealed his role during recent protests, while the Bombay High Court has extended interim legal protection to him.",
+      "deep_dive_audio_script": "Moving forward with domestic legal news, the Centre has firmly defended its decision to issue a leave India notice to actor Imran Khan. During court proceedings, government representatives cited specific social media posts on Instagram along with recent podcast appearances to justify the directive. Authorities argue that the actor attempted to conceal his active role in ongoing public protests. Meanwhile, the Bombay High Court has chosen to continue legal protection for the actor while the case proceeds. Critics and political figures have weighed in heavily on the matter, demanding stricter accountability. Legal experts expect further hearings later this week as both sides present additional evidence regarding the validity of the government notice.",
+      "source_name": "Bar and Bench",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanc1cDBkNTAzdXVoODVFdzFTcGhHclZ2MDQ2OTVldUNGb3BuNFBJMEMzR090U0tiM2tTUDZESkV4ckRnREJpU2poajFRN01qamRvSlk5YUJwS2laWTZnbXE5bTZqMGVFU1FwR3V0VzRSVWlBU3pTZVNMNmV6ZFpVSlFyNm5BcERpcGpwNUZYV3JWYVNCWjJKUjlWZEdaRlE0R0tleERKbXFSWUtJLW0yeFJvbjAtMy13Y1HSAccBQVVfeXFMT2FTbzZBcmZGLWlzRXZhU2UwbFNmNG9xM1VFUkFCcWZuVnBOQ2N3elJCb2h5ODJVQ2RuR0t5ZUdoMTk1Qm9FNkl1THk1Z2ZubW9na09tbzFHVERDNVRsYWczbzdwTDFUTzgyX1ZtWGI2Qzc1MjJ6cnVPUVZkSW1zYUN6UU8wYjZxUXRCbHA5bDNYX2paY1c0cnJ2QWRFellSOVhMLXJjSXFGVW5aeUI4Y0xBdkl4cW56SkxYUzNWY0J3YzNSTHdBQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Not in major combat operations': Vance rules out wider Iran war, says final call rests with Trump - The Times of India",
+      "newsletter_summary": "US Vice President JD Vance stated that American forces are not engaged in major combat operations in West Asia and ruled out a wider war with Iran. He emphasized that any final strategic decisions rest solely with President Donald Trump following recent regional incidents.",
+      "deep_dive_audio_script": "In international security updates, United States Vice President JD Vance has formally ruled out the possibility of a wider war with Iran. Speaking to reporters, Vance clarified that American military personnel are currently not involved in major combat operations in the region. He reiterated that the ultimate authority and final strategic call regarding military engagements rests entirely with President Donald Trump. This statement follows recent tensions in West Asia, which included an accidental friendly fire incident involving an American aircraft near the Strait of Hormuz. Defense analysts continue to monitor the situation closely to ensure regional stability does not deteriorate further.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR0ZMS19WZVNRREJuRUVUZ0tlUW4wMVg2eDZpTEtldzN2Nnk1ZlpkcmlRNEw2NkVhUjJQQV9McEgzX0toVEVJUmc3WVBtMmZEOFNxU2xUVnZsWlRpVkFMMUNEQXZ2SldsTlNQc0dtNzRMX1NubDd3TGlNZTVkMC1vWDVWUEhybGtlQUtEVFBVQnVEaUV2a3hqWFMteXNEZTc1VFM4X3cwLV9XOU9qb212ZU9SVksxSEJySk5rc3ZKcnNrcFg5VDVtTWpZcy1yS0hPelFWQzlJX19XZUlZUHNxZkxUdU1jUlAxQ08wNEg0WGVTc2k0NktSSg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Houthi drone strikes iconic Riyadh tower - Al Jazeera",
+      "newsletter_summary": "An explosive drone launched by Yemen's Houthi rebels struck the iconic Faisaliah Tower in Saudi Arabia's capital city of Riyadh. The attack is part of an escalating series of cross-border aerial strikes between the Saudi-led coalition and Houthi forces.",
+      "deep_dive_audio_script": "Turning to security developments in the Middle East, an explosive drone attack has struck the iconic Faisaliah Tower in Riyadh, the capital of Saudi Arabia. Yemen is Houthi rebels claimed responsibility for the strike, which targeted one of the city is most prominent commercial skyscrapers. Regional monitors note that this attack comes amid a sharp spike in cross-border hostilities, including recent drone strikes on energy infrastructure such as the Farasan power plant. The Saudi-led coalition has vowed to respond to these provocations as defense forces remain on high alert across the kingdom. We will keep you updated as more official statements are released regarding structural damage and security measures.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+      "image_url": null
     }
   ],
   "date_iso": "2026-12-08",
   "current_slot": "Morning",
-  "new_stories_count": 7
+  "new_stories_count": 4
 }
