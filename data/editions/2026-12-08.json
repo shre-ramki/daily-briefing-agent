@@ -1,7 +1,7 @@
 {
   "date_label": "December 08, 2026",
-  "edition_tagline": "India-Canada trade deals near finalization, legal defense in actor Imran Khan's notice case, US stance on Iran operations, and Houthi drone attacks in Riyadh.",
-  "master_briefing_script": "Good morning and welcome to your daily news briefing for December eighth, twenty twenty-six. We begin with international diplomacy, where a proposed India-Canada trade agreement faces some last-minute uncertainties days ahead of Prime Minister Narendra Modi is visit, though officials maintain that signing is ninety-nine percent likely to happen. Next, turning to legal developments in domestic affairs, the Centre has defended its notice asking actor Imran Khan to leave India by citing specific Instagram posts and podcast appearances, while the Bombay High Court continues to provide him protection. In geopolitical updates from West Asia, US Vice President JD Vance has ruled out a wider war with Iran, clarifying that US forces are not involved in major combat operations and that the final call ultimately rests with President Trump. Finally, regional tensions escalated further as a Houthi drone strike hit an iconic skyscraper in Saudi Arabia is capital, targeting Riyadh is famous Faisaliah Tower amidst ongoing cross-border exchanges.",
+  "edition_tagline": "Morning briefing: Security restorations in Bihar, political barbs over art, Dargah tensions, market rebounds, and customs relief for Scotch imports.",
+  "master_briefing_script": "Good morning, and welcome to your daily news briefing for December eighth, twenty twenty-six. We begin in Bihar, where the state government has restored the high-level Z-plus security cover for Rashtriya Janata Dal leaders Lalu Prasad Yadav and Rabri Devi, following intense political turmoil surrounding a recent delimitation vote. Next, Prime Minister Narendra Modi inaugurated the India Biennale twenty twenty-six at Delhi's Purana Qila. Taking a sharp dig at the Opposition, he remarked that critics might even allege vote theft over India winning a Venice Art Biennale award. Moving to Tamil Nadu, the Thiruparankundram Sikandar Dargah has approached the Supreme Court seeking directions to hold its traditional Uroos festival, as a flag hoisting plan becomes a fresh flashpoint following earlier Deepam lighting rows. In the financial markets, Indian shares witnessed a smart recovery today. The Sensex rebounded nine hundred points from its day's low and the Nifty reclaimed the twenty-six thousand one hundred mark, supported by declining crude oil prices and firm Asian market cues. Finally, shares of companies like Radico Khaitan and Tilaknagar climbed up to four percent after the Finance Ministry directed customs authorities to release seized shipments of Scotch whiskey imported under the United Kingdom free trade agreement.",
   "stories": [
     {
       "id": 1,
@@ -618,9 +618,64 @@
       "source_name": "Al Jazeera",
       "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
       "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Days after RJD’s delimitation vote, Lalu and Rabri’s Z+ security is restored - The Indian Express",
+      "newsletter_summary": "The Bihar government has officially restored the high-level Z-plus security cover for Rashtriya Janata Dal leaders Lalu Prasad Yadav and Rabri Devi. The decision comes in the wake of significant political turmoil and debates surrounding a recent delimitation vote in the state.",
+      "deep_dive_audio_script": "Good morning listeners, let us start with major political developments coming out of Bihar. Just days after the Rashtriya Janata Dal participated in a contentious delimitation vote that sparked heavy political friction, the state government has restored the elite Zed-plus security cover for veteran leader Lalu Prasad Yadav and former Chief Minister Rabri Devi. While opposition leaders and family members have questioned the sudden flip-flop in security assessments, the move brings back top-tier protection for the veteran politicians amidst ongoing legislative and legal battles in the state. Stay tuned as this political story continues to unfold.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUh2LUFfdUxyQ19aWldqbzRsb19Qd0V5Q0FXUFg5SERDVEdtNFRiZmxRWF9waWg2QU83T1FHSjZmYkxmRndtaS1kU29Ga01pMzJmc1paanlRa2J1al9Pd1g4T3ZET3FMRzhuai1sMG01TnJFVXZzdVRONTgweUpielFVbmtEN21TZGVwT1FRYTRfa2hiM0Fyc1pGcWJLSDVBeTVDcVI3RkRyeW82elU1VEVhZkpIZnds0gG_AUFVX3lxTE9RT1hBbkpMUmZQWFFuNkxMYnhnT3dycXFNcnB3c2lVR1BqcEU1a2wxNElvbGhfVVhfLUN0MWwxS1pobzlVYmFBS0E1OFlLLUp2SllaSlV5RW5hVFo3RWRBZUNEZU5NdjFLNWl5S3ozQmV2bnhuNlhoVFNBOHRDRVBOS0x2dmxGMGFMaXB6OW9QWDJVWVVIcWQ0U01xUHJ6czhodUxZVlN6ZGdxNjIzQnFtUlpLRmN2VDdVWkkzYUdB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "‘Someone may allege vote theft’: PM Modi takes dig at Opposition over Venice Art Biennale award | India News - Hindustan Times",
+      "newsletter_summary": "Prime Minister Narendra Modi inaugurated the India Biennale 2026 at Delhi's Purana Qila. During his address, he took a sharp dig at the Opposition regarding a recent Venice Art Biennale award, highlighting the growing international soft power and cultural footprint of India.",
+      "deep_dive_audio_script": "Moving on to national affairs, Prime Minister Narendra Modi inaugurated the grand India Biennale twenty twenty-six at Delhi's historic Purana Qila. While celebrating India's rising cultural influence and soft power across the globe, the Prime Minister could not resist taking a political jab at the Opposition. Referencing a recent prestigious award won at the Venice Art Biennale, he remarked in jest that critics might even allege vote theft over the international recognition. The one hundred and eight day art and culture showcase aims to cement India's position as a global creative hub.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU2hILXJ1WURQMi1hNnIycFJvTTBncGNPQmp4dW92eVpYWkpmTHF3cVhhQ2dPTVdpajZ2bVVSRlY4SGM2MjdxdHZoS2c1ZGRzcHpnb1RhWnVqNDRXZ0ktaTdRbi1TdGhNVk5fZG9fbGVJcWpsSzYtZ1ZNR01RXzNyNFVXRlIzSDNMeEM1WHMwQ2Q2SEtMWWZxN2RSNGh1VWtiankyQS1vbGxPSldFUm1XWVg1SjdwdlVUU1JLTUF1Nkx6d0paYjdLcDVsYVZaNHgyUTNMVXRRUGRhT3k1cnFyWjNhVnBXNGNRVElF0gHwAUFVX3lxTE96cE5VZWdnMFBUMEY0SzlxeUNuN2F0LXFTX3lvWVpPVFIweVpoZDRFUmVZcUtwWXRBVDRRN2lrNk9jQlVNLUNONG5ZdmxMSlh0NXhrV0tyN2V6QzA0TzJyVXBYSkZzenFHUWdrRjFsZ1NDWVpUN1dHMS1RMjFvaVF5dGN2SlI3ejgtYTRqMlZodURZU3U0LTlCTFV5c0ZBR3JkbkRjU0I4V1pFR24yYm5xN1hnMjVFUENLcHJ3alI3WTFqSWU5MGRuN3ZRczMtU1hOYTdrRjc5ZEM5Wnl3alJ1c0d5MUdYejlPNVFiRXRCeg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "After Deepam Lighting Row, Dargah's Flag Hoisting Plan Is New Flashpoint - NDTV",
+      "newsletter_summary": "The Thiruparankundram Sikandar Dargah has moved the Supreme Court seeking urgent directions to hold its traditional Uroos festival. This legal action follows a consultative meeting that ended inconclusively, turning the proposed flag hoisting ceremony into a major flashpoint after earlier lighting controversies.",
+      "deep_dive_audio_script": "Turning our focus to Tamil Nadu, tensions have flared up once again in Thiruparankundram. Following earlier controversies surrounding Deepam lighting, the local Sikandar Dargah has now moved the Supreme Court. The management is seeking immediate judicial directions to safely conduct their traditional Uroos and Sandhanakoodu festivals, alleging that local authorities and security forces have obstructed proceedings. With a crucial consultative meeting ending inconclusively, the planned flag hoisting ceremony has transformed into a major flashpoint between different community groups and local administrators in the region.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNelMwMC0zeGlqRkVkdmRHVTlVRnBqWkNRRmFBVDN6UGZfalRJdEhOSjI0UVgwQy1YWTN2YlBSdGhFUExHZkRzX0RWbjZia1NsZWxvTUliQ28zNmFFOUNsRHROd2tnUnBBSkhXQTVQb3l1NTRaczJmQ1hqc1pyQXY4VGFQUThUMDhCUGFZZlF5Y0g3ZmdsLUJDa3NNV29ZWFZReDYySC1vLTVTb1FEZnBBVGc2R3Aya1ZNaVhxVXlXT1NtVnNpM09EcDR1ckFYSmc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Sensex rises 900 pts from day's low, Nifty reclaims 26,100: Decline in crude oil prices among key... - Moneycontrol.com",
+      "newsletter_summary": "Indian benchmark indices staged a sharp recovery, with the Sensex climbing 900 points from its intraday low and the Nifty reclaiming the 26,100 mark. The rally was largely driven by declining international crude oil prices and positive cues from broader Asian markets.",
+      "deep_dive_audio_script": "In the financial markets, Indian equities staged a remarkable comeback during trading sessions. The benchmark Sensex surged over nine hundred points from its intraday lows, while the broader Nifty index successfully reclaimed the crucial twenty-six thousand one hundred mark. Market analysts attribute this positive momentum to a sharp decline in international crude oil prices and favorable cues coming from Asian stock exchanges. Investors are now closely watching macroeconomic data updates and impending central bank decisions as indices sustain their upward trajectory.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOaWR6RUZ4dWZoMUlQM0xvUjRyZ0RKYi1HN2dzdUlkdjNKU3RMREoxZWxfZXF4MkNWSEQzMlVwOVJIMWNCUkNMWHJxMmk0QmM5dzl1Q3NCdVo1V1FvOHdsbWQtQnFyYlVMTWhIbHQ5NG9EOG1fbjJyd0x0Rk1SX0d2cmFsZDI0OTNHdG8xSUE3R1FrT2M4ZGVqNkpfWmpScXBxZm5TYXRPeFlWajdIemExeDZjcFhRUC1fM0h3YXNoLWtUOWNLeHZnOWplNHV0dVpjOE94RWExcmk2NDNRWDY2RXhONlROM1ZuODl0TVV3UFI4bDZRZzhiSmJ3Q0t3QmEzdFdCREN2a0xmam11aVHSAZMCQVVfeXFMTWRNNnFfdzM1RlBxdkwyTGUyVWVjU3N0ZHg3aXU0eTNwTVdLYUNtY1RMYzBJcVFHSHMwT0kwRGVLZXI2RUxsNUljSHMzNWs4RDItd2ZTN0FieEhQSFVpckQwTFhOektwZUNMMDc3RE5NTEdReGprUG1pMHNvYU0zd2RuUTkybWJuQlNVZUloZ0NQbTA4UUVtdzZWMUR6M3BUeVB6ZENXZXg4aWdueUIzakFZUjVVU1ZjTEdIX0hQZVFMNzhCZ1o5bTA0ZEJEc3hqZmlDRlFqb1NuRHVHSW1qVnVLSkJhSHlnakZXdnMwczhKZGdfRHN3ejlCdnp5NUgtTlo0b1dyNXdhbDUwREdJSWNiSE0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Radico Khaitan, Tilaknagar shares rise up to 4% as FinMin asks customs to release seized scotch imported under UK FTA - Moneycontrol.com",
+      "newsletter_summary": "Shares of prominent liquor companies like Radico Khaitan and Tilaknagar surged up to four percent. The rally followed instructions from the Finance Ministry directing customs officials to clear and release seized consignments of Scotch whisky imported under the United Kingdom free trade agreement.",
+      "deep_dive_audio_script": "Finally, looking at corporate and trade news, stocks of major liquor manufacturers such as Radico Khaitan and Tilaknagar Industries rallied up to four percent today. The positive market sentiment was triggered after the Ministry of Finance officially directed customs authorities to clear and release previously seized shipments of Scotch whisky. These consignments had been stuck at ports due to disputes surrounding imports under the bilateral free trade agreement with the United Kingdom, offering major relief to domestic importers and global brands alike.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSkZoNHRiUFdJRnp5cFpzSTBpSEEtYTljQjAydDhVUkUtVkZKQTl6b0Y5RERHam1TUGMtMFIwdURZUWhTUkZTX3dNTEZ1NGJ5ZzM0T2dJOS1tOFo1bFRaVTYwZlFfN1dSWldhUWNCT3RwQUJtT19UcWlXY3Y3dlo5Q3RKREVtQUtfZWJpMDJCVktRWXZwaHJTUnhyMnhqbVFSMkpRMk5QQ2RSNmJoZHd1QmtfNXFSQlE3bHI0dzBIb0FLNW55Nm9NTVpPcHVSVVBkNmhueEdwVmZnMkFEdV9NVXhOTE5LaXFmTHdCYzZnTWRzWEZWY0VUREhwTURrcHVDbi05R0FSZldNRXRH?oc=5",
+      "image_url": null
     }
   ],
   "date_iso": "2026-12-08",
   "current_slot": "Morning",
-  "new_stories_count": 4
+  "new_stories_count": 5
 }
