@@ -10,9 +10,13 @@ from brain import generate_daily_edition
 load_dotenv()
 
 VOICE = "en-IN-NeerjaNeural"
+MAX_STORY_AUDIO = int(os.environ.get("MAX_STORY_AUDIO", "12"))
+TTS_ALL_STORIES = os.environ.get("TTS_ALL_STORIES", "false").lower() == "true"
 
 
 async def synthesize_mp3(text: str, output_path: str, retries: int = 3) -> None:
+    if not text.strip():
+        return
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     last_err = None
 
@@ -38,13 +42,21 @@ async def generate_all_audio(edition: dict) -> str:
     audio_dir = f"docs/audio/{date_iso}"
     master_path = f"{audio_dir}/master.mp3"
 
-    await synthesize_mp3(edition["master_briefing_script"], master_path)
+    if edition.get("master_briefing_script"):
+        await synthesize_mp3(edition["master_briefing_script"], master_path)
 
-    for story in edition["stories"]:
+    stories = edition.get("stories", [])
+    stories_to_voice = stories if TTS_ALL_STORIES else stories[:MAX_STORY_AUDIO]
+
+    for story in stories_to_voice:
+        script = str(story.get("deep_dive_audio_script") or story.get("newsletter_summary") or "").strip()
+        if not script:
+            continue
         story_path = f"{audio_dir}/story_{story['id']}.mp3"
-        await synthesize_mp3(story["deep_dive_audio_script"], story_path)
+        if not os.path.exists(story_path):
+            await synthesize_mp3(script, story_path)
 
-    return master_path
+    return master_path if os.path.exists(master_path) else ""
 
 
 CATEGORY_FALLBACK_IMAGES = {
@@ -82,16 +94,17 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
     )
 
     if stories:
-        wire_items = [f"<span>{html.escape(str(s.get('headline', '')))}</span>" for s in stories]
+        wire_items = [f"<span>{html.escape(str(s.get('headline', '')))}</span>" for s in stories[:30]]
         separator = "<span>•</span>"
         single_loop = f" {separator} ".join(wire_items)
         wire_html = f"{single_loop} {separator} {single_loop}"
     else:
-        wire_html = f"<span>Morning briefing ready for {date_label}</span><span>•</span><span>Morning briefing ready for {date_label}</span>"
+        wire_html = f"<span>All-day news desk ready for {date_label}</span><span>•</span><span>All-day news desk ready for {date_label}</span>"
 
     cards_html = []
     for s in stories:
         category_raw = str(s.get("category", "General"))
+        slot_raw = str(s.get("slot", "Morning"))
         is_hot = category_raw.strip().lower() == "hot topic"
         story_id = s["id"]
         headline_raw = str(s.get("headline", ""))
@@ -100,16 +113,30 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
         source_name_raw = str(s.get("source_name", ""))
         source_url_raw = str(s.get("source_url", "#"))
 
+        audio_file_path = f"docs/audio/{date_iso}/story_{story_id}.mp3"
+        has_audio = os.path.exists(audio_file_path)
         audio_src = f"audio/{date_iso}/story_{story_id}.mp3"
         story_title = f"Story #{story_id}: {headline_raw}"
         img_src, img_fallback = _resolve_story_image(s)
 
+        listen_btn_html = (
+            f'<button type="button" class="btn-listen" data-audio-src="{html.escape(audio_src, quote=True)}" data-audio-title="{html.escape(story_title, quote=True)}" onclick="playStoryFromBtn(this)">▶ Listen</button>'
+            if has_audio
+            else ""
+        )
+        script_btn_html = (
+            f'<button type="button" class="btn-script" onclick="toggleScript(\'script-{story_id}\')">Script</button>'
+            if script_raw.strip()
+            else ""
+        )
+
         cards_html.append(f"""
-        <article class="story-card" id="story-{story_id}" data-category="{html.escape(category_raw)}" data-story-id="{story_id}">
+        <article class="story-card" id="story-{story_id}" data-category="{html.escape(category_raw)}" data-slot="{html.escape(slot_raw)}" data-story-id="{story_id}">
           <div>
             <div class="thumb-wrap">
               <img src="{html.escape(img_src, quote=True)}" alt="{html.escape(headline_raw, quote=True)}" loading="lazy" onerror="this.onerror=null;this.src='{html.escape(img_fallback, quote=True)}';" />
               <span class="cat-badge {'hot' if is_hot else ''}">#{story_id} · {html.escape(category_raw)}</span>
+              <span class="slot-badge">{html.escape(slot_raw)}</span>
             </div>
             <div class="card-body">
               <div class="source-line">{html.escape(source_name_raw)}</div>
@@ -119,10 +146,8 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
           </div>
           <div>
             <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="{html.escape(audio_src, quote=True)}" data-audio-title="{html.escape(story_title, quote=True)}" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
-              <button type="button" class="btn-script" onclick="toggleScript('script-{story_id}')">Script</button>
+              {listen_btn_html}
+              {script_btn_html}
               <a class="btn-source" href="{html.escape(source_url_raw, quote=True)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
             <div class="script-box" id="script-{story_id}" hidden>{html.escape(script_raw)}</div>
@@ -135,7 +160,7 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily Briefing · {date_label}</title>
+  <title>All-Day News Desk · {date_label}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -232,7 +257,7 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
     }}
 
     .container {{
-      max-width: 980px;
+      max-width: 1060px;
       margin: 0 auto;
     }}
 
@@ -296,8 +321,8 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       backdrop-filter: blur(18px);
       border: 1px solid var(--border);
       border-radius: 24px;
-      padding: 26px;
-      margin-bottom: 20px;
+      padding: 24px;
+      margin-bottom: 18px;
       animation: cardRise 0.5s ease both;
     }}
 
@@ -363,7 +388,7 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
 
     h1 {{
       font-family: 'Newsreader', Georgia, serif;
-      font-size: clamp(2rem, 4.8vw, 3.1rem);
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
       font-weight: 800;
       line-height: 1.06;
       letter-spacing: -0.02em;
@@ -372,15 +397,15 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
 
     .tagline {{
       color: var(--muted);
-      font-size: 0.98rem;
-      margin-bottom: 18px;
+      font-size: 0.95rem;
+      margin-bottom: 16px;
     }}
 
     .audio-strip {{
       background: var(--surface-strong);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 16px 18px;
+      padding: 14px 16px;
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -411,27 +436,65 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       text-decoration: none;
     }}
 
-    .controls {{
+    .nav-panel {{
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }}
+
+    .controls-top {{
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
+      align-items: center;
       gap: 10px;
-      margin-bottom: 20px;
+    }}
+
+    .slot-tabs {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }}
+
+    .slot-btn {{
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }}
+
+    .slot-btn.active {{
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
     }}
 
     .chips {{
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
     }}
 
     .chip {{
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--muted);
-      padding: 7px 15px;
+      padding: 6px 13px;
       border-radius: 999px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.2s ease;
@@ -443,6 +506,14 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       border-color: transparent;
     }}
 
+    .search-row {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }}
+
     .search-input {{
       background: var(--surface);
       border: 1px solid var(--border);
@@ -450,14 +521,21 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       border-radius: 12px;
       padding: 8px 14px;
       font-size: 0.88rem;
-      min-width: 220px;
+      min-width: 240px;
+      flex: 1;
       outline: none;
+    }}
+
+    .count-badge {{
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
     }}
 
     .grid {{
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 20px;
+      gap: 18px;
     }}
 
     .story-card {{
@@ -470,13 +548,13 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       flex-direction: column;
       justify-content: space-between;
       transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
-      animation: cardRise 0.55s ease both;
+      animation: cardRise 0.45s ease both;
     }}
 
     .story-card:hover {{
-      transform: translateY(-5px);
+      transform: translateY(-4px);
       border-color: var(--accent-2);
-      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
     }}
 
     .story-card.playing {{
@@ -486,7 +564,7 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
 
     .thumb-wrap {{
       position: relative;
-      height: 168px;
+      height: 152px;
       overflow: hidden;
       background: rgba(15, 23, 42, 0.6);
     }}
@@ -500,7 +578,7 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
     }}
 
     .story-card:hover .thumb-wrap img {{
-      transform: scale(1.05);
+      transform: scale(1.04);
     }}
 
     .cat-badge {{
@@ -509,11 +587,11 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       left: 10px;
       background: rgba(9, 12, 20, 0.84);
       color: #fff;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      padding: 4px 10px;
+      padding: 4px 9px;
       border-radius: 999px;
       border: 1px solid rgba(255, 255, 255, 0.2);
     }}
@@ -523,33 +601,47 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       border-color: transparent;
     }}
 
+    .slot-badge {{
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }}
+
     .card-body {{
-      padding: 18px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 7px;
     }}
 
     .source-line {{
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       color: var(--accent-2);
     }}
 
     .story-card h2 {{
       font-family: 'Newsreader', Georgia, serif;
-      font-size: 1.22rem;
-      line-height: 1.28;
+      font-size: 1.18rem;
+      line-height: 1.26;
     }}
 
     .story-card p {{
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--muted);
-      line-height: 1.55;
+      line-height: 1.5;
     }}
 
     .card-footer {{
-      padding: 0 18px 18px;
+      padding: 0 16px 16px;
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
@@ -562,8 +654,8 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       color: #06101d;
       border: none;
       border-radius: 10px;
-      padding: 9px 12px;
-      font-size: 0.84rem;
+      padding: 8px 11px;
+      font-size: 0.82rem;
       font-weight: 800;
       cursor: pointer;
     }}
@@ -573,8 +665,8 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 9px 12px;
-      font-size: 0.82rem;
+      padding: 8px 11px;
+      font-size: 0.8rem;
       font-weight: 700;
       cursor: pointer;
     }}
@@ -584,20 +676,20 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       color: var(--accent-2);
       border: 1px solid rgba(56, 189, 248, 0.4);
       border-radius: 10px;
-      padding: 8px 11px;
-      font-size: 0.82rem;
+      padding: 7px 11px;
+      font-size: 0.8rem;
       font-weight: 700;
       text-decoration: none;
     }}
 
     .script-box {{
-      margin: 0 18px 16px;
-      padding: 12px;
+      margin: 0 16px 14px;
+      padding: 11px;
       border-radius: 12px;
       background: rgba(0, 0, 0, 0.25);
       border-left: 3px solid var(--gold);
-      font-size: 0.86rem;
-      line-height: 1.55;
+      font-size: 0.84rem;
+      line-height: 1.5;
     }}
 
     .dock {{
@@ -640,8 +732,8 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
   <div class="glow-layer"></div>
 
   <div class="container">
-    <div class="wire-bar" aria-label="Morning headlines wire">
-      <span class="wire-tag">Live Wire</span>
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
       <div class="wire-track">
         <div class="wire-scroll">
           {wire_html}
@@ -651,7 +743,7 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
 
     <header class="masthead">
       <div class="masthead-top">
-        <span class="edition-kicker">{date_label} · 8:00 AM IST Dispatch</span>
+        <span class="edition-kicker">{date_label} · {html.escape(str(edition.get("current_slot", "All-Day")))} Desk · {len(stories)} Stories</span>
         <div class="masthead-right">
           <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
             {archive_options}
@@ -662,25 +754,31 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
           </div>
         </div>
       </div>
-      <h1>The Morning Briefing</h1>
+      <h1>All-Day News Desk</h1>
       <p class="tagline">{edition_tagline}</p>
 
       <div class="audio-strip">
         <div class="audio-strip-top">
           <div>
-            <strong style="font-size:0.95rem;">🎧 Master Morning Briefing · Neerja (en-IN)</strong>
-            <div style="font-size:0.8rem; color:var(--muted);">Full edition spoken summary</div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
           </div>
-          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Master Script</button>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
         </div>
         <audio id="master-audio" controls preload="none" src="audio/{html.escape(date_iso, quote=True)}/master.mp3"></audio>
         <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>{master_script}</div>
       </div>
     </header>
 
-    <section class="controls">
-      <div class="chips" id="chips"></div>
-      <input type="search" class="search-input" id="searchInput" placeholder="Search headlines or summaries..." />
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing {len(stories)} of {len(stories)} stories</span>
+      </div>
     </section>
 
     <main class="grid" id="grid">
@@ -699,11 +797,8 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
   <script>
     const storiesData = {stories_json};
     let activeCat = "All";
+    let activeSlot = "All";
     let query = "";
-
-    document.querySelectorAll("#grid .story-card").forEach((card, idx) => {{
-      card.style.animationDelay = `${{Math.min(idx * 50, 400)}}ms`;
-    }});
 
     function setTheme(theme, btn) {{
       document.documentElement.setAttribute("data-theme", theme);
@@ -711,19 +806,43 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
       btn.classList.add("active");
     }}
 
-    const categories = ["All", ...new Set(storiesData.map(s => s.category).filter(Boolean))];
+    // Category filter chips with counts
+    const catCounts = {{}};
+    storiesData.forEach(s => {{
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    }});
+    const categories = ["All", ...Object.keys(catCounts)];
     const chipsWrap = document.getElementById("chips");
     categories.forEach(c => {{
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "chip" + (c === activeCat ? " active" : "");
-      btn.textContent = c;
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${{storiesData.length}})` : `${{c}} (${{catCounts[c]}})`;
       btn.addEventListener("click", () => {{
         activeCat = c;
-        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.textContent === c));
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
         applyFilters();
       }});
       chipsWrap.appendChild(btn);
+    }});
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {{
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {{
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      }});
+      slotTabs.appendChild(btn);
     }});
 
     document.getElementById("searchInput").addEventListener("input", (e) => {{
@@ -732,13 +851,20 @@ def render_newsletter_html(edition: dict, archive_dates: list) -> str:
     }});
 
     function applyFilters() {{
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
       document.querySelectorAll("#grid .story-card").forEach(card => {{
         const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
         const text = card.textContent.toLowerCase();
         const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
         const matchesQuery = !query || text.includes(query);
-        card.style.display = (matchesCat && matchesQuery) ? "" : "none";
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
       }});
+      document.getElementById("countBadge").textContent = `Showing ${{visible}} of ${{total}} stories`;
     }}
 
     function clearPlaying() {{
@@ -817,16 +943,20 @@ def send_discord_notification(edition: dict, master_mp3_path: str) -> None:
     webhook_url = os.environ["DISCORD_WEBHOOK_URL"]
     base_url = os.environ.get("PAGES_BASE_URL", "").rstrip("/")
     newsletter_url = f"{base_url}/{edition['date_iso']}.html" if base_url else ""
+    slot = edition.get("current_slot", "Update")
+    new_count = edition.get("new_stories_count", len(edition.get("stories", [])))
 
-    header_link = f"[Read & Listen Now]({newsletter_url})" if newsletter_url else "Open your GitHub Pages briefing"
+    header_link = f"[Open All-Day News Page]({newsletter_url})" if newsletter_url else "Open your GitHub Pages news page"
     header = (
-        f"☀️ **Daily Briefing — {edition['date_label']}**\n"
+        f"📰 **All-Day News Desk ({slot}) — {edition['date_label']}** *({new_count} new stories)*\n"
         f"*{edition['edition_tagline']}*\n\n"
-        f"🎧 **Full Newsletter & Story Audio:** {header_link}\n\n"
+        f"🌐 **Full Page:** {header_link}\n\n"
     )
 
     lines = []
-    for s in edition["stories"]:
+    # Show newest stories first in Discord digest so you see what just arrived
+    newest_first = list(reversed(edition.get("stories", [])))
+    for s in newest_first:
         headline = str(s.get("headline", "")).replace("[", "\\[").replace("]", "\\]")
         source_name = str(s.get("source_name", "Source")).strip()
         source_url = str(s.get("source_url", "")).strip()
@@ -838,9 +968,9 @@ def send_discord_notification(edition: dict, master_mp3_path: str) -> None:
 
         line = f"**{s['id']}.** `[{s['category']}]` {link_part}"
         more_note = (
-            f"\n*...more stories inside the [full newsletter]({newsletter_url})*"
+            f"\n*...more stories on the [full news page]({newsletter_url})*"
             if newsletter_url
-            else "\n*...more stories inside the full newsletter*"
+            else "\n*...more stories on the full news page*"
         )
         if len(header) + len("\n".join(lines)) + len(line) + len(more_note) + 10 > 1950:
             lines.append(more_note)
@@ -849,20 +979,20 @@ def send_discord_notification(edition: dict, master_mp3_path: str) -> None:
 
     content = header + "\n".join(lines)
 
-    with open(master_mp3_path, "rb") as audio_file:
-        resp = requests.post(
-            webhook_url,
-            data={
-                "payload_json": json.dumps({
-                    "content": content,
-                    "flags": 4,
-                })
-            },
-            files={"file": (f"briefing-{edition['date_iso']}.mp3", audio_file, "audio/mpeg")},
-            timeout=30,
-        )
+    payload = {"content": content, "flags": 4}
+    if master_mp3_path and os.path.exists(master_mp3_path):
+        with open(master_mp3_path, "rb") as audio_file:
+            resp = requests.post(
+                webhook_url,
+                data={"payload_json": json.dumps(payload)},
+                files={"file": (f"briefing-{edition['date_iso']}-{slot.lower()}.mp3", audio_file, "audio/mpeg")},
+                timeout=30,
+            )
+    else:
+        resp = requests.post(webhook_url, json=payload, timeout=30)
+
     resp.raise_for_status()
-    print("Sent master audio & digest to Discord successfully.")
+    print("Sent news update to Discord successfully.")
 
 
 def main():
