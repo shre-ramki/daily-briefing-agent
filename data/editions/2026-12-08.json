@@ -1,7 +1,7 @@
 {
   "date_label": "December 08, 2026",
-  "edition_tagline": "Morning briefing covering national politics, defense contracts, geopolitical shifts, and international updates.",
-  "master_briefing_script": "Good morning, and welcome to your daily news briefing for December eighth, twenty twenty-six. We start in Uttar Pradesh, where Samajwadi Party chief Akhilesh Yadav is heading to the Ram Temple in Ayodhya, drawing intense scrutiny and protests from local seers due to the shadow of the nineteen-ninety police firing incident. In national politics, RJD patriarch Lalu Yadav has written to the Lok Sabha Speaker to confirm whether his daughter Misa Bharti and two other MPs cross-voted during a crucial parliamentary session. The Supreme Court has scheduled a final hearing on a petition challenging the legal immunity granted to the Chief Election Commissioner and other election commissioners. Weather satellites are closely tracking two cyclones churning across the central Indian Ocean, though rainfall in southern regions remains subdued. In international diplomacy, Iran has offered a peace signal to the United States while reminding observers of its evolving stance on nuclear policies. Meanwhile, Indonesian military forces have evacuated over thirty-six hundred residents from the riot-hit city of Papua following deadly clashes. In corporate leadership, TK Kurien is stepping down as the CEO of Premji Invest after a decade at the helm, with Ravi Kiran Vadapally set to take over. In major defense news, a Bharat Forge-led consortium has bagged a fifteen thousand crore rupee project to develop India's stealth fifth-generation fighter jets under the AMCA programme. On the human toll side, the U.S. Navy has disclosed that fourteen sailors died by suicide across aircraft carriers since the conflict with Iran began. Additionally, a new SIPRI report highlights that three Indian firms—HAL, BEL, and Mazagon Dock—have secured spots among the world's top one hundred arms producers for twenty twenty-five. Finally, in New York, a teenager involved in the brutal subway assault and killing of a Chinese chef now faces formal murder charges.",
+  "edition_tagline": "Supreme Court developments, US probes, and record global trade numbers dominate the morning briefing.",
+  "master_briefing_script": "Good morning, and welcome to your daily news briefing for December eighth, twenty twenty-six. We begin our coverage with the Supreme Court, which has officially allowed Bilkis Bano to join as a party in the appeals filed by convicts challenging their relief in the two thousand and two Gujarat gang rape and murder case. Staying with the apex court, the appointments of the Chief Election Commissioner and other election commissioners have come under close judicial scrutiny amid intense nationwide debates over upcoming delimitation exercises and lifetime immunity for poll chiefs. In international trade news, China has reported a record trade surplus of one point one six trillion dollars, heavily propelled by surging global demand for artificial intelligence infrastructure. Meanwhile, corporate governance scandals take center stage as the FBI investigates Alice Huang over alleged foreign agent law violations, adding fresh turmoil to ongoing scrutiny involving Nvidia leadership. Finally, the United States Treasury has stated that Iran is projected to lose all of its oil revenue by the end of this month due to aggressive economic pressure campaigns.",
   "stories": [
     {
       "id": 1,
@@ -442,9 +442,64 @@
       "source_name": "India Today",
       "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPejh2Z2RRajY1WlhXOXlfdDN0bWMxWVdSTTN2cUg3R1Y1a3J5aW1VbU5yMWttdVl1SnFKT1FTbFppdnJVRkxYd3JjWmJwamUwYVo0ZGM2bUhfUm9JRmVYUTZGMUt3MXFMR2E5cmRIX3ZKM1FMRzBkOUhVZE5XR0pxSktvcGg5SVVNcHNiczBER3B4NHNqWDVxS0hoOVFBRGM5RkV0SDFra00xTGFKR0VsZmt2VGQ4cUhlMV9aenBJa0E5MEZPcDg1QlNiVHllUDFp0gHWAUFVX3lxTFBRQTJGMUVQcnZ6QVpBOUtsT0FHVFJheWloNHFRc3BPeHYwQ2lfV1RCQmhKckw0OFN6Q21GWGNEQlE1NFhiRTNDU1dMSFFQWE5XRkRRNWhpYXhpbkdFV1E0SWVDZFBtbFZTOTBQbjluOG41elprREdYNC12TmpGY0s1UU0zdHIzRFc4Zkhib2VZMjFrZFprVWN4YUxwdjhhNFVsc0txWWI2U0NrWXJWYW5vNklCTjNCVUdNc1QwWDZxaU16WmRTT2NZUS1UeWt2SVFKWm9OeUE?oc=5",
       "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Supreme Court Allows Bilkis Bano To Join As Party In Convicts' Appeal - Live Law",
+      "newsletter_summary": "The Supreme Court has officially permitted Bilkis Bano to join as a party in the appeals filed by convicts seeking relief. This development follows extensive legal battles regarding the high-profile two thousand and two Gujarat gang rape and murder case, setting the stage for crucial hearings in the apex court.",
+      "deep_dive_audio_script": "The Supreme Court has made a significant decision allowing Bilkis Bano to officially join as a party in the appeals filed by convicts who were previously granted bail or relief. This case stems from the horrific two thousand and two Gujarat gang rape and murder incidents that have sought justice for over two decades. Legal experts note that having Bano directly represented as a party in these specific appeals ensures her voice remains central as the bench evaluates the legal validity of granting clemency or release to the convicts involved.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXl5dlUwTm11TXFNNTlQYktnWDJxdnJQaUltQ1RieDQyYlg0RmhUdHV6Ym8tZUZiekFab3RuNzJkSEZiV1VEY0o1ZXU5SVQ3Um5udHREM0pBTWFLRUU4eEJXSEgyS3g4M0dEeW40eWxfd0YyRFZ3NVl1MWxvelRzVllSOHVPanU4TG9kYTVScUZNVHNSaUJRQW5aNHU4Q3prT0xWWEZBYWZOUGhDTm9n0gG0AUFVX3lxTE80VHo2RnFIRWM2NmctMHg0V2tTbGduV3Q1OVM5QmZzUDVIVWRwbi1fQlUzZzFldF9sQTFGMlAwYWo4OHNlR05kaVpNemZiR1hERGs1bEd1cEFOYWNqRVRlODdyYXdtSjdBMGxyX3BIZW1ndDNrZDlHdUs3Tnh1bWRzSHgxekQzY1FCUzdBQUJOams4RFRJTVBJdFhzdU84aW90djZTdjNkdG40ek1vTWFQMjZnYw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "CEC, EC appointments come under Supreme Court lens amid delimitation push - The Hindu",
+      "newsletter_summary": "The Supreme Court is examining the appointment process for the Chief Election Commissioner and other election commissioners. The legal scrutiny intensifies alongside challenges against lifetime immunity for poll chiefs and political petitions addressing upcoming delimitation drives across the country.",
+      "deep_dive_audio_script": "The appointment mechanisms for India's Chief Election Commissioner and election commissioners have come under intense judicial lens at the Supreme Court. Amid a heated political backdrop involving upcoming delimitation pushes and legal challenges from leaders like Mamata Banerjee, the court is reviewing the statutory changes governing poll panel appointments. Justices have given authorities strict deadlines to defend provisions surrounding legal immunity for election officials, marking a pivotal moment for institutional independence and electoral governance in India.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeTdIWjRPV0tXbDlhN2VGV3FMc3k3QThHZkpyMGhIZVRodHlra2trWmVIOENCbEFmSnBvcXhpbzdGV1JCQ3hzcHNPV1U1WTNfamppS1ZTTXpaU05rR2h4anlyd0RzZVNPMEY3Q2JZMGFEdHhuVHYtRkhJaFE4ZGdGdnBHbVdrelFObklYdnVwSW1qNDltWDdXRzlYLXU2Nk5FVk9YWEc1aUlHdk13TzM4WFF3eV9SMjd1aFEzMkxUYWlZWG1HV254dnFJbw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
+      "newsletter_summary": "China has registered a record trade surplus totaling one point one six trillion dollars. The unprecedented economic milestone is primarily driven by massive international demand for advanced hardware and components required for artificial intelligence development.",
+      "deep_dive_audio_script": "China has shattered previous economic records by posting an annual trade surplus that has touched one point one six trillion dollars. According to reports from Reuters, this massive financial influx is heavily fueled by global dependency on Chinese manufacturing for artificial intelligence hardware, semiconductor components, and tech infrastructure. Even as international trade barriers and geopolitical pressures mount, the insatiable worldwide appetite for advanced computing equipment continues to propel Beijing's export engine to historic heights.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "Corporate Style",
+      "headline": "Nvidia CEO Jensen Huang's affair takes a new turn as FBI probes Alice Huang over foreign agent law - Moneycontrol.com",
+      "newsletter_summary": "Federal investigators have launched a probe into Alice Huang regarding potential violations of foreign agent laws. The investigation introduces fresh complications surrounding Nvidia executive leadership, drawing intense attention from global financial markets and intelligence agencies.",
+      "deep_dive_audio_script": "Corporate governance drama surrounding Nvidia has taken a dramatic turn as the Federal Bureau of Investigation opens a formal probe into Alice Huang under foreign agent laws. Intelligence agencies have reportedly confirmed connections between Huang and foreign intelligence entities, sending ripples through Wall Street and prompting premarket share fluctuations. As the Department of Justice digs deeper into the scandal, analysts are monitoring how these investigations might impact Nvidia corporate stability and its high-profile leadership.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlBYNDJLNGFra0ZmdnpyTktjMXFFc0UyR29MUDBkTV82am04UFBQeDJ1Tlk4a3hWRTNKTkdKZnFpT1pjMTdVeGdvU044Zmx4ZXY0U1pSV2VKMnVvQmlOdkRRMGpKazd6blVzQXZGeDVKR05udXdwRjhIZWlVLTRvQUI0QkZJdkpycG9BbEVjOTlwRHVVUWsxemc2S1pCU3RpRjVHckJINmg5WUx2TXZGbzE0TjlRWGtQX1NzenFCWkh0eHdaMFc2WnNkcGt1bFFVU3pvS0h2Tl9WOEhOT3RRc1BZb2dhQWpkYWVZ0gHwAUFVX3lxTE9YVHB4c19mWENvMG1IcUM4bVRmbEhsb1FFYkdWRUdrR1d4N09RSC1zY3BnWG5qaUlpQnZ3bTN4RnRCeTQzMjVkZlJpc1UzSnkxYmhyVU1VaFhpNUJxdE9ZUDRGLWdJR25tdk92YlJSdkNkSTdQWkJJajlpZXdYbVJRdjhWekJ2UGpEOXVDejhfRndMMlI4M0JORVNNT2VHYWt3bFJqNS1yVmN1MEF1ODc3UHBNeHkzbDdDMGFLdnRlLXczZExmYy12TTlMNlZPUVdnRXRlbS02aUpFMmItajFxQ2tBMko4emdITm1PLS1fSQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iran will lose all oil income by end of this month: US - Rediff.com",
+      "newsletter_summary": "United States Treasury Secretary Bessent announced that Iran is projected to lose all oil revenue by the end of December. The severe economic contraction results from stringent American sanctions and blockades designed to curb Tehran's financial capabilities.",
+      "deep_dive_audio_script": "According to statements from United States Treasury Secretary Bessent, Iran is set to lose all of its oil income by the end of this month. The comprehensive US pressure campaign and tightened blockades around maritime routes like Hormuz have severely restricted Tehran's ability to export petroleum. While intelligence agencies note that some oil continues to trickle through illicit channels, Washington maintains that strategic economic patience is effectively draining Iran of its primary revenue source.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdGdFQWVZVEJYR0REN2RKU1ZTd0ZGa05KUEFEUUdLbGd6ZWV3SlJYM2Fmc0FZT29JNnNoMng4dnlqRlotTnFSUE9CU1RfQk5EZU4xM3ZvVnp1dU9qRTNPRDRWNnQzN1pxa25kVTY1VWJhdjJPSFRDaDh0ZVdXbG45d0FFY194dHh6VlZxdHZJWGVDSGxCM2FmNTJfbVVIMWgzQ2pLa25OTDJtQkcxZ3FOZkpfT0Vrcl8tSlRfWFpuYW9IS3BiYlJETUtVMkZMSk9u?oc=5",
+      "image_url": null
     }
   ],
   "date_iso": "2026-12-08",
   "current_slot": "Morning",
-  "new_stories_count": 11
+  "new_stories_count": 5
 }
