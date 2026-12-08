@@ -60,26 +60,6 @@ def _normalize_url(url: str) -> str:
     return (url or "").strip().split("?")[0].rstrip("/").lower()
 
 
-def _load_day_store(date_iso: str) -> dict:
-    path = f"data/editions/{date_iso}.json"
-    if os.path.exists(path):
-        with open(path, "r", encoding="utf-8") as f:
-            return json.load(f)
-    return {
-        "date_iso": date_iso,
-        "date_label": datetime.now().strftime("%B %d, %Y"),
-        "edition_tagline": "",
-        "master_briefing_script": "",
-        "stories": [],
-    }
-
-
-def _save_day_store(date_iso: str, data: dict) -> None:
-    os.makedirs("data/editions", exist_ok=True)
-    with open(f"data/editions/{date_iso}.json", "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-
-
 def _call_gemini_with_fallback(prompt: str, schema) -> DailyEditionBatch:
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
     models_to_try = [
@@ -117,6 +97,26 @@ def _call_gemini_with_fallback(prompt: str, schema) -> DailyEditionBatch:
     raise last_error or RuntimeError("All Gemini models failed to respond.")
 
 
+def _load_day_store(date_iso: str) -> dict:
+    path = f"data/editions/{date_iso}.json"
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return {
+        "date_iso": date_iso,
+        "date_label": datetime.now().strftime("%B %d, %Y"),
+        "edition_tagline": "",
+        "master_briefing_script": "",
+        "stories": [],
+    }
+
+
+def _save_day_store(date_iso: str, data: dict) -> None:
+    os.makedirs("data/editions", exist_ok=True)
+    with open(f"data/editions/{date_iso}.json", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+
 def generate_daily_edition() -> dict:
     today_str = datetime.now().strftime("%Y-%m-%d")
     pretty_date = datetime.now().strftime("%B %d, %Y")
@@ -127,51 +127,75 @@ def generate_daily_edition() -> dict:
 
     seen_urls = set()
     try:
-        seen_urls.update(_normalize_url(u) for u in load_seen_urls())
+        seen_urls.update(_normalize_url(u) for u in load_seen_urls() if u)
     except Exception:
         pass
+
     for s in existing_stories:
-        seen_urls.add(_normalize_url(s.get("source_url", "")))
+        norm = _normalize_url(s.get("source_url") or s.get("url") or s.get("link") or "")
+        if norm:
+            seen_urls.add(norm)
 
     seen_titles = {
-        " ".join(str(s.get("headline", "")).lower().split())
+        " ".join(str(s.get("headline") or s.get("title") or "").lower().split())
         for s in existing_stories
-        if s.get("headline")
+        if (s.get("headline") or s.get("title"))
     }
 
     candidates = fetch_candidates()
-
-    # Flatten candidate pools while preserving category hints and filtering duplicates
     fresh_candidates = []
+
+    def _add_candidate(item: dict, pool_name: str) -> None:
+        if not isinstance(item, dict):
+            return
+        raw_url = item.get("source_url") or item.get("url") or item.get("link") or ""
+        raw_title = item.get("headline") or item.get("title") or ""
+        norm_url = _normalize_url(raw_url)
+        title_key = " ".join(str(raw_title).lower().split())
+
+        if norm_url and norm_url in seen_urls:
+            return
+        if title_key and title_key in seen_titles:
+            return
+
+        enriched = dict(item)
+        enriched.setdefault("_pool", pool_name)
+        if raw_url and not enriched.get("source_url"):
+            enriched["source_url"] = raw_url
+        if raw_title and not enriched.get("headline"):
+            enriched["headline"] = raw_title
+
+        fresh_candidates.append(enriched)
+        if norm_url:
+            seen_urls.add(norm_url)
+        if title_key:
+            seen_titles.add(title_key)
+
     if isinstance(candidates, dict):
         for pool_name, items in candidates.items():
-            if not isinstance(items, list):
-                continue
-            for item in items:
-                if not isinstance(item, dict):
-                    continue
-                norm_url = _normalize_url(item.get("source_url") or item.get("url") or "")
-                title_key = " ".join(str(item.get("headline") or item.get("title") or "").lower().split())
-                if norm_url and norm_url in seen_urls:
-                    continue
-                if title_key and title_key in seen_titles:
-                    continue
-                enriched = dict(item)
-                enriched.setdefault("_pool", pool_name)
-                fresh_candidates.append(enriched)
-                if norm_url:
-                    seen_urls.add(norm_url)
-                if title_key:
-                    seen_titles.add(title_key)
+            if isinstance(items, list):
+                for item in items:
+                    _add_candidate(item, str(pool_name))
+    elif isinstance(candidates, list):
+        for item in candidates:
+            pool_name = str(item.get("category") or item.get("topic") or "General") if isinstance(item, dict) else "General"
+            _add_candidate(item, pool_name)
+
+    print(
+        f"[{today_str} | {slot}] Existing stories: {len(existing_stories)} | "
+        f"New non-duplicate candidates: {len(fresh_candidates)}"
+    )
 
     if not fresh_candidates:
+        day_store["date_iso"] = today_str
+        day_store["date_label"] = pretty_date
         day_store["current_slot"] = slot
         day_store["new_stories_count"] = 0
         if not day_store.get("edition_tagline"):
             day_store["edition_tagline"] = f"{slot} check complete — no new stories since the previous update."
+        _save_day_store(today_str, day_store)
         return day_store
 
-    # Chunk in batches of up to 35 items to keep prompts fast and avoid timeouts
     batch_size = 35
     all_new_stories: List[StoryItem] = []
     first_tagline = ""
