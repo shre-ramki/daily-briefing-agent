@@ -1,7 +1,7 @@
 {
-  "date_label": "December 8, 2026",
-  "edition_tagline": "India-US trade deal hints emerge, defense consortia secure massive fighter jet contracts, and geopolitical tensions escalate across South Asia and the Middle East.",
-  "master_briefing_script": "Good morning, and welcome to your daily current affairs briefing for December eighth, 2026. Starting with our top stories, a Pakistani air strike in the Nimroz province has killed three Afghan soldiers, further straining regional security. Meanwhile, US Ambassador Sergio Gor has dropped a strong hint that an India-US bilateral trade deal could be finalized as early as next week ahead of Prime Minister Narendra Modi is Florida visit. In domestic politics, the Supreme Court has issued notice on a plea challenging the appointments of Chief Election Commissioner Gyanesh Kumar and two election commissioners. In regional developments, Samajwadi Party leader Akhilesh Yadav visited the Ayodhya Ram temple to place his party is 2027 poll manifesto. In Chennai and Bengaluru, a tiger that escaped from the Vandalur zoo was spotted on a main road before moving back into the forest, prompting temporary school closures. In tech and artificial intelligence, music creation platform Suno is introducing a new label to distinguish human-assisted AI music from tracks generated entirely by algorithms. In finance and markets, Apcotex Industries shares jumped fifteen percent in a week, driven by strong market momentum and investor interest. In business and corporate trends, Hindustan Aeronautics, Bharat Electronics, and Mazagon Dock Shipbuilders have entered the global top one hundred arms producers list as worldwide revenues hit a record seven hundred sixty six billion dollars. In fitness, health, and nutrition, experts explore the complex links between diet, body size, and bone density management. In corporate style, retailers are rolling out sitewide sales on seasonal accessories like fluffy winter scarves. Finally, in books and music, Zee Music Company has recorded over four hundred releases across twelve languages throughout twenty twenty-six. That wraps up your morning briefing. Have a productive day ahead.",
+  "date_label": "December 08, 2026",
+  "edition_tagline": "Morning briefing covering political developments, international conflicts, financial markets, and global headlines",
+  "master_briefing_script": "Good morning. Here are the top stories for December eighth, twenty twenty-six. In Indian politics, OP Rajbhar has taken a jibe at Akhilesh Yadav over the Samajwadi Party chief's visit to Ayodhya, while in the Supreme Court, Bilkis Bano has been allowed to join as a party in convicts' appeals. Globally, the US Pentagon is preparing to halt Ukraine support if Congress fails to pass a budget, and Iran reports that four oil tankers have hit mines in the Strait of Hormuz. In business, Indian IT stocks rally to a nearly ten-month high, while SpiceJet faces fresh turmoil as its auditor quits. Stay tuned for detailed updates on all these stories.",
   "stories": [
     {
       "id": 1,
@@ -112,7 +112,218 @@
       "source_name": "Books & Music",
       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVZTb2JRUl9XeUc0Qnh3Q0huQnlGVUVHS3dOYUpwZVg5MV9CdHBtcVhtcGc4ZEh2YUp5bE5KUG1iT2RvV19yUXBKLUp3a2dHTzg4NFA1REh5eGJFQVZNNzlVZGU2akdiU3IxU01RZVRuVjJvMU04OHllU3p4M0RTWDlOU05hNVZOMGJZNlNmdElvZG84akFDWFFLVS1mMlNpVkdfako0dU1ZSjZ2?oc=5",
       "article_excerpt": "Zee Music Company has announced a milestone of recording over four hundred music releases spanning twelve different languages throughout twenty twenty-six. The extensive catalog reflects the company's aggressive expansion across regional Indian music markets. Industry analysts attribute the diverse output to rising digital streaming demand across linguistic demographics...."
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Apologise to Lord Ram': OP Rajbhar takes jibe at Akhilesh over SP chief's Ayodhya visit - The Times of India",
+      "newsletter_summary": "OP Rajbhar criticized Samajwadi Party chief Akhilesh Yadav over his recent visit to the Ayodhya Ram temple. The visit has sparked sharp reactions from political opponents and analysts alike.",
+      "deep_dive_audio_script": "Politician OP Rajbhar has targeted Samajwadi Party chief Akhilesh Yadav following his visit to the Ayodhya Ram temple, demanding an apology to Lord Ram. The visit has drawn mixed reactions across political lines.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOenJTcHlUX3pxUUVOSmtiWnBUcDVFbUx5QWFmS19vek1nWlFrM0hwNTVtNVFId29CT0RuX1BHRjVhTldUVjE3V3FGd044LW9iVHFMN3N2Zk9Ba29JbFhYU0lmRXJFalZDUEx4X0lyVGNTNmJtWEJFdmgwVzVRS19FeWhwNkQzWl9pNGdOazhhS2Z1YTNIS2ktTU41VGZ0SGVwQmtkRlhpOC1NZGJhZVVWT2w4dU9mVGtxVG9QdmtZS3N3UUNSSTZFTzA1NlVPTTgzLVlZOHhMbzhCamFzbWdxUXZwUUZUUms?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Bilkis Bano to be party to convicts’ appeals in SC in gangrape and murder cases - The News Minute",
+      "newsletter_summary": "The Supreme Court has allowed Bilkis Bano to join as a party in the appeals filed by convicts challenging their gangrape and murder convictions.",
+      "deep_dive_audio_script": "The Supreme Court has granted Bilkis Bano permission to join as a party in the appeals filed by convicts in her landmark 2002 gangrape and murder case, ensuring her voice remains central to the ongoing legal proceedings.",
+      "source_name": "The News Minute",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGFoeFctZHM0bHhTajVrME5FRXRrcU1GZ1hKY1ZKeDYzSmx5VjJZVjVDRzJvYmdUSjRUalM5MnFGR05hWk4taEtWdl9MaGhvZTQ2Y0ZuS0NUNUJObjJpNnRiRWc3TXEzN0JVc1ZPMUFjX3dxck9Kd3NsMDdySGdST3U2Wi05Z0VKNG13VmV5OUlvOWZMQWZXd3hxVTgzbE40Q1JYRnNJR1NleDJpS1JsdHZwbw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US Pentagon prepares to halt Ukraine support, withdraw troops from Europe if Congress fails to pass budge - The Times of India",
+      "newsletter_summary": "A leaked Pentagon memo reveals preparations to halt Ukraine support and withdraw troops from Europe if the US Congress fails to reach a budget deal.",
+      "deep_dive_audio_script": "The US Pentagon has reportedly prepared contingency orders to halt aid to Ukraine and draw down troops from Europe if Congress fails to pass a budget agreement, signaling potential international disruptions.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVGd1MUliLW13dWItdGswUk9VSkRIMGxhNWJOYTNMZVpXUmxTZERyVjhOVnE4OUx5N2R3SldlUHhoQWxlQnctbG9ma2xoZmdGYm5OX3RlbDhMdXNOX29ZZ0ZSeFBqTmVHM3BRcjZCSDgxTUprM0QwSHloT2ttWHRLbFhkc2JNdUJUTWFqNzBwZnB3U3kxZGdzbnRhN0ZEbXRvR1JOZFJ3Q1E2ZDU0T1I1d25fYzRGcUdyeUEza0Rxa1lBN0ZUdHMydEo4SlpONHFiYjMwZDdmQmZKWllKQ0hKakpvYzBSblJMOUZzck9HbU5nMC1CZl9udkZTcGMwVlAtd01lclBZbTVUTEtRbEHSAZMCQVVfeXFMTmlRcnNtVnBZTnlGN0NUYW1KdGkyT196WC12LURPdktzakhiTk56RHVaLUtqRlhiVkxTSGZmV01iMFVBVGJzSkw0aGc4YmMwaVdPejJ2YXU5bDFRZWIzdmRVWkpRWkp1LVQ4cGVQNzlEcWVvZXZENWZjZ3lYdTY5Y2tPY2hJd0pWTlZQV1NmRklWVEQyM0FQQVpxUEliSTZNZVc4eDRLYTM0YVJtbU9wTHN2Mm9jY0UxSGJkaHh1VTBlc290Rm9ic05ZbVJnM1V4OHV0SmZGdjRfaElHampHVllnSEFyRXhQRk1LVjJZdGJqdmRPemdDRGFoRFk4cTdwTVdWWVV4b1JrYUFJRkdCOWdZRlE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Myanmar must break 'cycle of impunity' after genocide ruling: UN rights chief - The Daily Star",
+      "newsletter_summary": "The UN rights chief has urged Myanmar to break its cycle of impunity following a major international genocide ruling concerning ongoing atrocities.",
+      "deep_dive_audio_script": "Following a significant international genocide ruling, the UN rights chief has strongly urged Myanmar to break its cycle of impunity and comply with international legal standards.",
+      "source_name": "The Daily Star",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ25Tby1vVTM4ejN5T3d1REl1cl9rcXNPSGNJbnM5MFJDZmhSamRNS29xdFZCNm9RclppdHpWdFNVR3ljeUNJTUlONXFUTzNMQ0ZUbzlFd2R1VFlvSF9MLWFjOHktUVhPbTdDQlJMY0UxcGFuYkxDd3VGdXp6dDF4aTFFd1JkRE5NYnF5N3ZPQ0o4MWxaYkJsN0MyOXhrZkJUVkRhMmdyaFlVWFdJdWhONnB2RFBnNzRMRVY4WFlsempVUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Agile and stealthy: China displays confidence and strength at Zhuhai air show - South China Morning Post",
+      "newsletter_summary": "China showcased its advanced aerospace and defense capabilities, featuring agile and stealthy military hardware at the Zhuhai air show.",
+      "deep_dive_audio_script": "China has displayed considerable confidence and military strength at the Zhuhai air show, highlighting advanced stealth technology and integrated defense systems before international observers.",
+      "source_name": "South China Morning Post",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaUxhNEpLTExmNE9RN012NW55N3V4LV9CQmVEMUl2R0VXSFNqcTc4cTBBT3FxSERoNkI2NnBmLUZNb1YwRW9rSDhWYVhzWTlKa3dFN2Z1UDNOd2hlNERESWZBQ0IyUzN3N2c1VnN5U2wzeTk5Q3FtLTdVOFYxUDZCQ1R3VXFyOUp5djZRUG41RFM4dVc3Tnh6UHh6TXNYdGluNDVNVlU1WlhHM2VtZHFnbzZtbXZudjNHRHZIajBxeVhVQU8zaGg4eW930gHKAUFVX3lxTE5NNDQ0QmxLN3hkUi1jUExnNTNfZXhoMHZKaE9GeFc2MkdQTEdaa19kWUxmY1VrdHJabTF0T2JKSDhuVnFZU3VxMEZXWnJvUTJUODVpZldnOVAwN3BSQkZBbHE4ZjJXcW1iWWlreUczeHBHVmpsa1VYMFJRMVVXN0dwVEZGUEFYenlJLThDU0o4ZndfVXhLbFQ5STNsVGd0UkQ5UTk0ekZrZ3BDSVdXMkMtT2xxNFdTbG1DUmQ3U3d5c1M1TjFjMzJyU3c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll - CNBC",
+      "newsletter_summary": "SpiceJet faced severe setbacks as its auditor resigned amid going-concern risks, while regional conflict impacts airline operations.",
+      "deep_dive_audio_script": "Indian carrier SpiceJet has suffered a fresh blow after its auditor quit, citing a lack of information and flagging significant going-concern risks amidst broader disruptions.",
+      "source_name": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeWhIQTNmWUFUUC1Rc1pqaERKV2dPWm9GQ0ZfZWp6MGFfZGVZalRsMzh6eTh1ZGo1UHc2Qi0xX2xFNGlma2RfanUyLWNrdG1yOEtDeGVOaWdvS3RkeFVfXzNpSlpMbm1jeXNYMENldjZFUnVqZTVGME1xcExQSUZ5TWNBWdIBiAFBVV95cUxOb3l3cXh2UUhNdkpCSWZJYWYwRkZYYU0zQ1ltVWhiQzJINGtqeTdObldGM0JYM3B5NWw2YU9jS1A4alhCaEtUakdvT3R0bUtSUUg1ZmZ5TjBzQmVURXN5RTdBM216YlFFUDVDZWNkTWp2YnFXamkweUVqWks2R2hqNlo1QTA0N3ZL?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Nvidia Reportedly Considers Delaying Its Already Delayed SEC Filing - Gizmodo",
+      "newsletter_summary": "Chipmaker Nvidia is reportedly considering further delaying its already postponed SEC financial filings, adding to ongoing investor anxiety.",
+      "deep_dive_audio_script": "Nvidia is reportedly weighing an additional delay to its already postponed SEC financial filing, compounding investor concerns following executive controversies.",
+      "source_name": "Gizmodo",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVFzVXQ4R0FwZGJhaENVZWlSaUVZcEdsek1xcDQ2MW9VNW9ITV9xTHV5c2t2bFdORzZXcFd2YXFQdzJYXzNsX0xScDdxWVM0Q2IxY2UwZlNzTHI0LVdoME1JXzRLOHMzMlJYVjhZeEFFZFJ1RnBPTk1NQjJTRHh0MThKSUMwbGZJeC1nZDJGQ1NTbmh5dXRSSHkzWGZwWDg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Nifty IT hits nearly 10-month high; Coforge, HCL Tech rally up to 57% in six months - Moneycontrol.com",
+      "newsletter_summary": "The Nifty IT index reached a nearly ten-month high, driven by strong rallies in major technology stocks like Coforge and HCL Tech.",
+      "deep_dive_audio_script": "The Nifty IT index touched a nearly ten-month high as major Indian technology firms such as Coforge and HCL Tech registered substantial gains over the past six months.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmQ1cndFbzdzMXlnU1BGY3BfRzhqLWkzVUZhUUs3SjN2cWVycGRlRC1YOU9YSVd0N1hNd0R0V3h0eGZtc0gxTzFZQWVrQjY0R2lQSGtCZm9EdUw0MndKdDBZdmhpRVlLTXIwUW5nRlNQQnk2QmgyQ3ZKS1AtbUFaYldkZ3h3clVlV0F3TXYzeHByUVRQOFFfdW1OZ3l1VWtZTTFFZURMWTdabmZZd0dPR0Nwei1xclNidTBEY2dpdldHTWxkajhTM2VraFM0SEhuSTA1b25YQVpQSXFmbFE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "New York City Teens Charged With Murder In Killing Of Chinese Chef - NDTV",
+      "newsletter_summary": "New York City teenagers have been formally charged with murder following the fatal assault of a Chinese chef on a subway.",
+      "deep_dive_audio_script": "In New York City, teenage suspects facing charges over the fatal assault of a Chinese chef on a subway have had their charges upgraded to murder following widespread outrage.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdVdoRGVRWEp6cV9Wa0tLamwzRjhoQWxwY0FtOW0zeDNCNVIxNVZuU0YtUXA5R0pGbnVmQnN6OW5ZR3lPZF9senpOcEZKbXIyLWRVN1BrS3Y1U2YxY0tqZC1RcUZnZW8tWTBhWmRhYWJnd25UV0I3VE9uUUVmYXhyVm0yRFRjTGJQV2syTWpKNDB3Y0pBbUloNnhoNldNOHBwYmQtUjNXM2FacmQ5SmRuZ0JMOTNwTGJNZDVZQ3dn0gHGAUFVX3lxTE5Rb0tabkUxZExwQThpaWRzNHdrS3F5al9iXzRhNk9WZkFJeEpVSVhGNU5ETkMxeE9kdDUyYThNREJiU1c1NTZWc1lhR2NCVkJ2NW82M0V1T3BtWW9uNGZFZGt5U2lTaHBuajMtOVZ2VDdVaElOTWNfWlF5V05GWlNPeGtfMF8zcTUwZjRaZnN4RllTYmdFMUpoSmN5M0tWZWdqUEE2bFRqN3pKNWlETUtrR1piNXB5a1A0ektDeklNWGlKd18wUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "'Makes no difference': Iran dismisses Israel's political reset as Eisenkot moves to oust Netanyahu - The Times of India",
+      "newsletter_summary": "Iran dismissed potential political changes in Israel as Gadi Eisenkot moves to challenge Prime Minister Benjamin Netanyahu's leadership.",
+      "deep_dive_audio_script": "Iran has dismissed Israel's potential political reset as irrelevant, even as Israeli political figures maneuver to challenge Prime Minister Benjamin Netanyahu's administration.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdVNLSGZUc29DTTRlSEszazFfSHZDc0pYUk12Q3V1TnRYaTNQNERqTHQzTXdabnF4YlR5X1B5NG03M2tTVWgzNW93SVpUMHhtbEZkOGhPSV8wOS1NQnVMdXREVjh2NC1odGxoU1lRMTJkZ0tfQXpKV0JlQnJ2MVgtRFd5NGZVSEhJMVZvVEd0S1pucG1MMTFaSmhLcDU0U00yTmk3NjViaUphdl8wMGZjUzVDSW85RnNYeWtvd3p3N1pFWmFTa1dwalZITGtuV2tjOUNCVTdnbkZ4U2FKaEFadDZzS2x2X29pZjJNR1JDTWU1dHhIOHR4cWx5ejBhN0dNcE9QbA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "How Global Arms Sales Hit Record $766 Billion: All You Need To Know - NDTV",
+      "newsletter_summary": "Global arms sales surged to a record 766 billion dollars, with three Indian defense firms securing spots in the world's top 100 producers.",
+      "deep_dive_audio_script": "Global arms sales have reached a record high of seven hundred sixty-six billion dollars, according to a recent report featuring three prominent Indian defense companies among the top global producers.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDNFaXFZTlQwYWRiaTNsR05TRmEtMndvaDlCTkJkbUZkNTdLWUE1NUptaXBuVFczSDhrTkpTbHJIYjBfUGJfVk9IZk9ubm1EVHl3amZQZjJzMk55SGZPWFo4X0RqcnFyZHhkQmp0cExtbTFxNVFsWHM5TTY4cFNrRXJYOXdaS2x2U2I1MVR2ZlRvWVVQYWpYLXl6NDZnU2JYeTBURlVuSlFfZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "French Billionaire Slapped As He Enters Court For Corruption Trial - NDTV",
+      "newsletter_summary": "A French billionaire was physically assaulted by an individual as he arrived at court to face a high-profile corruption trial.",
+      "deep_dive_audio_script": "A French billionaire was slapped by a bystander outside a courthouse as he arrived to attend his ongoing corruption trial.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejBEOWJfbTk5ZkVCLTNvNXFudno2QllranpCbklkYWdxMnB4b1R6N2hYRmNpdEVfMHBVMlBtSUtCWXFnNHZ0dFk5dFNSRFpoZlpUb202dkZ1LUUtaTBUNVotWnp6TXlUT3BSd1NsZlJKN2xab0IxNkhjRVZRNXNRTksxQVBkNWdkUGxnc0hfaEpSMXZwV3lnaXU4TlpUZzJ5Ujhsb1l3cTFDUFJGTVBJcTBNQ3lxdDN6cGVoVG84ONIBxwFBVV95cUxQUVdZTzRiMFdaVkIwS0ZrME5iNlNLMkM2WjBWUG41RGpkZHVOX3FtMWZVLTV5QlNmQmRLcmc1Q2JSOTRyTkV3OVlLTUhXTks5QW5FYW9yZUh4RjAwY3RwZE1CamtrWDByT2N4UUlqTi1nemtLdGhvZDlRVHA2V1RxWDdrbkJuaXV5a3k1VnZZb01mczVJYUhydHBEOFh3RmhDVnNmelFpaWpWb1JIdXd3NUZ5bTBHVTc2dF8xckpZNGxlTjAxWjEw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz - Reuters",
+      "newsletter_summary": "Iranian authorities reported that four oil tankers struck underwater mines and caught fire while transiting the vital Strait of Hormuz.",
+      "deep_dive_audio_script": "Iran has reported that four oil tankers struck mines and caught fire in the critical Strait of Hormuz, heightening maritime security concerns in the Middle East.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Israel's Gadi Eisenkot announces new government, set to unseat Netanyahu - Deccan Herald",
+      "newsletter_summary": "Israeli politician Gadi Eisenkot announced plans for a new government coalition aimed at unseating Prime Minister Benjamin Netanyahu.",
+      "deep_dive_audio_script": "Israeli politician Gadi Eisenkot has announced efforts to form a new government coalition, setting the stage to unseat long-serving Prime Minister Benjamin Netanyahu.",
+      "source_name": "Deccan Herald",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUZ3ekM2dDNhUXZmRF9hdG9DdVY1MDVJVERRTDdIZUxNa25fM2hwMVduS2g1eHVFMGlBZVY0QWNkbFRsSUZ0YXFucXRoSzloMGRLbUh5QUFZSHpBMDI2T1lzaUFMQUdoSDBmWTNGNk1HbVZScDBkcnc5MjllV0lLam42MzhDSzhOSy05WFlhQTJQYTdBeWdmajc3UW0wYkRHcjA3VXVCOVhnOXB2cklReFRkZFdBSE9Y?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait - Reuters",
+      "newsletter_summary": "US officials clarified that the nation is not currently engaged in major combat operations with Iran following a downed jet incident.",
+      "deep_dive_audio_script": "US representatives have clarified that the country is not involved in major combat operations with Iran following the downing of a jet near the Hormuz Strait.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVBFelBqcDlKaHg3Uk1DaHBnYndfYkZIQnZFTHBqdjE1NTJLazRCNnZ6ZE1kcm1WYlNnR0NsV2ZrSEFTQWVfN0Y3dXlvWDhCT0toV2djN2Z0blpBT3pnSjRQUGdkMU15dWIxWjNZZUpKU2lqWGs0RkprOXVoRlg0OWhBN0xEY2s2bkhjWHZpYm9Db2lDN3RUWVZvSXlvQUpUdU96Z2x0b3A4NGptNjRKWkNlX0VhSmhf?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Russia is amplifying a phone call Britain and France say never happened. Here’s why - CNN",
+      "newsletter_summary": "Russia has been amplifying reports of a diplomatic phone call that both British and French officials insist never took place.",
+      "deep_dive_audio_script": "Reports indicate that Russia is actively amplifying claims regarding a diplomatic phone call between leaders that both British and France governments have formally denied ever taking place.",
+      "source_name": "CNN",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaWtYSjBReHN5bU9kWEZOc3VETFVwaktNMnVPbEQ0Slg2OWNzeFkwWGlIWll3RHg0dFNzM0VLNkZ1US1welBFcjgwWWNoUW9FQW9yUmRsZXdDeTA0S1BiSFJiYUczSDJlRElQNW56dlY1R2FRcGdMeWlDTF9xTXBWMDdMcVNmaGdmNTJWSEtB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US audits H-1B, PERM programmes amid crackdown on alleged visa fraud - Business Standard",
+      "newsletter_summary": "The United States has launched audits of the H-1B visa and PERM green card programs as part of a broader crackdown on alleged immigration fraud.",
+      "deep_dive_audio_script": "The United States has initiated comprehensive audits of the H-1B visa and PERM labor certification programs, potentially impacting many professional applicants amid a crackdown on fraud.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2xqUWJNYnQxMkRmaFVVVGtYNW1zMEo2ZTV2R2RiYUV1amlrU05pa2hQT2I1dkxOanlmamk0QjluMk8zOGhISDZGX3Q3WkNWSTlZZ19xN0N0RU42RTdMdWM0WEFlVER2N3FDSTdsdzVNclZZZXJ0b3U3OWE4bFczR0JJQTBITkdaNE5FNkllSTJYeFpxS3J5MDkxbEtRS1FxOG9LLWdOU184RUhEbF9qSlFjYzFHRW04NG5zS1hSOENVbUVZX3F5TmNiRlpad9IB0wFBVV95cUxPdE9zdktOOWJsRTJ5YmNjS2RnYXdCQURIWGVnVy13ZjJHZGxfT3d2OGVTT1hEQjY2Ql9Da2JkeUxsSktOc2dMZ2UzSHQyYmpqUWRFZGhqUWM0VVdrMjljSnFsdUREY2VlV01TMDlNSktPRWxRSnp3cWJqNE5DYUZFaHBnUnEwbmJCUWxrUldmQ0Zvakx4dGE1MzR2eTdQWldXQTFEcDhlS25FczVDSkExTmFlY1ZIRnBMZXJ1UGg4eUN1b05JRFRKRDlHY3JOZjJ2YlVn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "32 gunmen storm Bolivia hospital to free Brazil drug lord ‘Pablo Escobar of Goias’ - watch - The Times of India",
+      "newsletter_summary": "A heavily armed group of thirty-two gunmen stormed a Bolivian hospital to successfully free a notorious Brazilian drug lord.",
+      "deep_dive_audio_script": "In Bolivia, a heavily armed gang of thirty-two gunmen stormed a hospital clinic to break out a high-profile Brazilian drug lord known as the Pablo Escobar of Goias.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQVNQbTZieEJ0eWp2NF9ydEVjREtXNWgtaVZzMUhrRm1PZ1AyRGdJSnlhTXFwQ1FzNU5wRWwwMG0tRGVuT1M4TEJieUROZTNCZERvS1VZMW1vbGJVOGhtSzN5ZktJS2dIbGllRWdkakdSc1pOTmJiTnpJaUQzcW9zY215TExzd04tS2Z2MTJXYklMaGVyOUFQdFl2NzZfRGItTDZlSFg0Zm96QmtocmpRR2dFN3RNUWlueG9pakdybnBac2U3eGw3LVdRR29EUnlLLVFLRml4QmVPSWlUVVZ1VjVKNEZWdHkwektHYU14R1pXNTlkQUNGS0JyMmU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "‘No fatwa anymore’: Araghchi on Iran’s nuclear weapons ban after Ayatollah Khamenei’s assassination | World News - Hindustan Times",
+      "newsletter_summary": "Iranian officials stated that the country's previous religious ban on nuclear weapons no longer applies following recent high-profile assassinations.",
+      "deep_dive_audio_script": "Iranian official Araghchi has stated that the religious ban on nuclear weapons is no longer in effect following the assassination of Ayatollah Khamenei, raising international concerns.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxON1lQUkxSdTlPTEVrbnRoS0xzT1d6bEpnSnc0cVVWS2hOQnlrQ0VscGg3N2RNU3p6NV9XNnZ0SzdtYXdxQzJEa0h0T1pQalFvWHA1UDUzMl81VW5kTk9FSGVPZWhhVFlDM2R2VG5fWHF3NjBvVU14TzBUQ3lHdTV4OXhVOWwwLVZpTUpuVXU1NWlHb1JCLUZNempCTHh5UllXbWpqajVBZEdMNXBBb2JtWloxQmNvZmxIT3M3YmxIVmRNbmQ4dUNfZllQajgxeTFxSFBnWGE5UzcwQWdHREgtTFl3czU1REpnZGEtWU1SOXhWcVFiTzVCT2dUb1psQm5wd3hj0gGIAkFVX3lxTE5waDFiVm9pWmoyYnJQb1lXZGtzNU5rcGZxSE1HaXpYYmhJenZHVjJFZTlxRWloWnMwbEtXNGl1U0M1anhIQUhXcjhsa2xUMWtWazJsOFktMnphUWRyQUx1YVpvOFN6dWZneTdvb2xzZVY0Yl9UVjlsNVUxOGZfRlVTSUU3NGQ1eTc2Q0xnaHRGdkJrZFZvaU9PWFJwOWtWYmNTMnBUYndFbk16QzJGdU14WDFsNzZJeHdOa3Y2N0RnVDRWTVY4algyVDk0RlhnRTdKNEx4Sy1JNExaUXBGUmFYNTJ1YjRFcmxiaEExSktfemNxQ3BUWkgwTGhfQXlObDd5d1UyR0RfSQ?oc=5",
+      "image_url": null
     }
   ],
-  "date_iso": "2026-12-08"
+  "date_iso": "2026-12-08",
+  "current_slot": "Morning",
+  "new_stories_count": 19
 }
