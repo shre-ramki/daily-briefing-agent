@@ -954,9 +954,11 @@ def send_discord_notification(edition: dict, master_mp3_path: str) -> None:
     )
 
     lines = []
-    # Show newest stories first in Discord digest so you see what just arrived
-    newest_first = list(reversed(edition.get("stories", [])))
-    for s in newest_first:
+    # Filter to just the newly added stories from this run (or take the newest ones)
+    new_count = edition.get("new_stories_count", 0)
+    latest_stories = edition.get("stories", [])[-new_count:] if new_count > 0 else edition.get("stories", [])[-10:]
+
+    for idx, s in enumerate(latest_stories, start=1):
         headline = str(s.get("headline", "")).replace("[", "\\[").replace("]", "\\]")
         source_name = str(s.get("source_name", "Source")).strip()
         source_url = str(s.get("source_url", "")).strip()
@@ -966,7 +968,7 @@ def send_discord_notification(edition: dict, master_mp3_path: str) -> None:
         else:
             link_part = f"**{headline}** *({source_name})*"
 
-        line = f"**{s['id']}.** `[{s['category']}]` {link_part}"
+        line = f"**{idx}.** `[{s['category']}]` {link_part}"
         more_note = (
             f"\n*...more stories on the [full news page]({newsletter_url})*"
             if newsletter_url
