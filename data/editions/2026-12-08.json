@@ -1,7 +1,7 @@
 {
   "date_label": "December 08, 2026",
-  "edition_tagline": "Morning briefing covering political developments, international conflicts, financial markets, and global headlines",
-  "master_briefing_script": "Good morning. Here are the top stories for December eighth, twenty twenty-six. In Indian politics, OP Rajbhar has taken a jibe at Akhilesh Yadav over the Samajwadi Party chief's visit to Ayodhya, while in the Supreme Court, Bilkis Bano has been allowed to join as a party in convicts' appeals. Globally, the US Pentagon is preparing to halt Ukraine support if Congress fails to pass a budget, and Iran reports that four oil tankers have hit mines in the Strait of Hormuz. In business, Indian IT stocks rally to a nearly ten-month high, while SpiceJet faces fresh turmoil as its auditor quits. Stay tuned for detailed updates on all these stories.",
+  "edition_tagline": "Morning briefing covering national politics, defense contracts, geopolitical shifts, and international updates.",
+  "master_briefing_script": "Good morning, and welcome to your daily news briefing for December eighth, twenty twenty-six. We start in Uttar Pradesh, where Samajwadi Party chief Akhilesh Yadav is heading to the Ram Temple in Ayodhya, drawing intense scrutiny and protests from local seers due to the shadow of the nineteen-ninety police firing incident. In national politics, RJD patriarch Lalu Yadav has written to the Lok Sabha Speaker to confirm whether his daughter Misa Bharti and two other MPs cross-voted during a crucial parliamentary session. The Supreme Court has scheduled a final hearing on a petition challenging the legal immunity granted to the Chief Election Commissioner and other election commissioners. Weather satellites are closely tracking two cyclones churning across the central Indian Ocean, though rainfall in southern regions remains subdued. In international diplomacy, Iran has offered a peace signal to the United States while reminding observers of its evolving stance on nuclear policies. Meanwhile, Indonesian military forces have evacuated over thirty-six hundred residents from the riot-hit city of Papua following deadly clashes. In corporate leadership, TK Kurien is stepping down as the CEO of Premji Invest after a decade at the helm, with Ravi Kiran Vadapally set to take over. In major defense news, a Bharat Forge-led consortium has bagged a fifteen thousand crore rupee project to develop India's stealth fifth-generation fighter jets under the AMCA programme. On the human toll side, the U.S. Navy has disclosed that fourteen sailors died by suicide across aircraft carriers since the conflict with Iran began. Additionally, a new SIPRI report highlights that three Indian firms—HAL, BEL, and Mazagon Dock—have secured spots among the world's top one hundred arms producers for twenty twenty-five. Finally, in New York, a teenager involved in the brutal subway assault and killing of a Chinese chef now faces formal murder charges.",
   "stories": [
     {
       "id": 1,
@@ -321,9 +321,130 @@
       "source_name": "Hindustan Times",
       "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxON1lQUkxSdTlPTEVrbnRoS0xzT1d6bEpnSnc0cVVWS2hOQnlrQ0VscGg3N2RNU3p6NV9XNnZ0SzdtYXdxQzJEa0h0T1pQalFvWHA1UDUzMl81VW5kTk9FSGVPZWhhVFlDM2R2VG5fWHF3NjBvVU14TzBUQ3lHdTV4OXhVOWwwLVZpTUpuVXU1NWlHb1JCLUZNempCTHh5UllXbWpqajVBZEdMNXBBb2JtWloxQmNvZmxIT3M3YmxIVmRNbmQ4dUNfZllQajgxeTFxSFBnWGE5UzcwQWdHREgtTFl3czU1REpnZGEtWU1SOXhWcVFiTzVCT2dUb1psQm5wd3hj0gGIAkFVX3lxTE5waDFiVm9pWmoyYnJQb1lXZGtzNU5rcGZxSE1HaXpYYmhJenZHVjJFZTlxRWloWnMwbEtXNGl1U0M1anhIQUhXcjhsa2xUMWtWazJsOFktMnphUWRyQUx1YVpvOFN6dWZneTdvb2xzZVY0Yl9UVjlsNVUxOGZfRlVTSUU3NGQ1eTc2Q0xnaHRGdkJrZFZvaU9PWFJwOWtWYmNTMnBUYndFbk16QzJGdU14WDFsNzZJeHdOa3Y2N0RnVDRWTVY4algyVDk0RlhnRTdKNEx4Sy1JNExaUXBGUmFYNTJ1YjRFcmxiaEExSktfemNxQ3BUWkgwTGhfQXlObDd5d1UyR0RfSQ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Akhilesh Yadav Heads To Ram Temple, 1990 Ayodhya Firing Shadow Follows Him - NDTV",
+      "newsletter_summary": "Samajwadi Party chief Akhilesh Yadav is visiting the Ayodhya Ram Temple for the first time since its consecration, citing a divine dream. The trip has reignited political friction, with local seers threatening protests over the controversial nineteen-ninety police firing incident during his father Mulayam Singh Yadav's tenure.",
+      "deep_dive_audio_script": "Samajwadi Party chief Akhilesh Yadav is visiting the Ayodhya Ram Temple for the very first time since its grand consecration ceremony. Describing the move as the result of a divine dream, his pilgrimage has nevertheless stirred immediate political controversy. Local seers and critics have revived memories of the nineteen-ninety police firing incident that occurred under his father Mulayam Singh Yadav's administration, prompting threats of black flag demonstrations. Despite the heavy historical baggage and security concerns, Yadav maintains he visits only when called by Lord Ram.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNblJyNjVPTVZmMVpibzd1VG9HNlZtNHl3cmM1MUxPRWNVYUVrd1J1eEs0SVBlSVBwMnNBbVlfRmE1UnltRjIwbXNuR09NV2tudy1yamI4aE9pNDhIaHBuR2JVRFpfVUxGV19ldzR5N0drcm1KakhIcWtOZG5TZGpiMnVHYktQR1M3ZVdqWXNuVmJFWUJVV3Q1QkplOWIxMU9ncVoyejBKMlVrbnZYNXpBZEQ3TG5fTUxJWElZbkstVWpza0dNTE5qam5PMA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Lalu Yadav asks Lok Sabha Speaker to confirm if daughter Misa Bharti, 2 MPs cross-voted - The Indian Express",
+      "newsletter_summary": "RJD supremo Lalu Prasad Yadav has formally urged the Lok Sabha Speaker to clarify whether his daughter Misa Bharti and two other party MPs cross-voted during a contentious parliamentary vote. The incident has exposed internal party fractures and triggered sharp public rebukes from family members.",
+      "deep_dive_audio_script": "Rashtriya Janata Dal supremo Lalu Prasad Yadav has taken the extraordinary step of writing to the Lok Sabha Speaker. He is demanding official confirmation on whether his own daughter, Misa Bharti, alongside two other party members, cross-voted during a recent parliamentary division. The development has exposed deep factional friction within the party and invited scathing public commentary from family members like Rohini Acharya, who argued that accountability is urgently required. The political fallout continues to test the Yadav family's enduring legacy in Bihar politics.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNTQ2NmJwVUpCVnRlZ0dUdWdzT3JoUTAxM3hLZnZjQkRHa0Jqb21kcV9TZzY5S0xTUFkxYkNKREZMWHVVLWFmTUlQTDI4NnBJcjBfN01SRVRsZ3hIcFNxRUFnb3ViQ0dya1VBQ3FsN3gtblJTaHZwX0hITENqdVFMSURjMDNtOVhvNnVMUERrNjN5SGRNQWh5SNIBnwFBVV95cUxQNEoyMWJLZDVXUHpTZUFqUXJoOGhTNkl0SW11dXdTcWZnSFFvejU3VlBVT0FPcml1RUl6WkhnOEZrakZpWE9nakI1dFhmTWNDT2l3VE5JWVBZRXhMQVZlT0gzeU1XbE11dU9ZYnc5Zks1bVh0RzlGV1UwZ2FLaC1vSU03b3NKZ291SnJkbXJoSnNza2liQy1FV2NiWWtTSmM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Plea Challenging Legal Immunity Of CEC, Election Commissioners : Supreme Court Posts For Final Hearing In ... - Live Law",
+      "newsletter_summary": "The Supreme Court has scheduled a final hearing for a public interest plea challenging the lifetime legal immunity granted to the Chief Election Commissioner and election commissioners. The petition comes amid intense political debate surrounding high-profile electoral appointments and administrative independence.",
+      "deep_dive_audio_script": "The Supreme Court of India is set to take up a crucial petition for final hearing. The case directly challenges the absolute legal immunity currently provided to the Chief Election Commissioner and other election commissioners. Brought under judicial scrutiny amid broader national debates over institutional autonomy and delimitation exercises, the court has set strict deadlines for the central government and the election commission to defend the lifetime statutory protection provisions.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVHNlMDNkY3ZnOGQzQ0dVVVFNd3R4b01pTTZ2T3ZWYUNnR2J3RThfeUFpUHhTT1RFQ19DdTkwQlhncGVpYnkwVFNQU3c1aDZtMzBycUk2elBDOXhJTVFfZFJnS3lpb3R4cTliYlRYY191QWFaUW8xSEJuZU1GX0NrOTNZeF9ERng4WndjbVRXUUwwSU5SQURYQVBqQnRlemFuckxVOS1HSWp6UmYzNG01SU5BajJVR0E1OUVVcTVJZHRZMnMtUjRTVWJ1dkUwWl9oaWfSAdcBQVVfeXFMTVdLVTZkM053dnZsbXM1QmdTUzhHWjh0dHVlYTZkYjdsaUZmMUF3SThPenFoMnlWbTdvRmpTLW11dks5SFBXZWY3R1lrLUNDNXFNWUNVQUJOcGpqdWIyMkFEaERnN0FiUVJ6d2ZtN0NsTXFPU0dzWjUxcWdJaksydjUxWDlScHpWM2g5eEZvYzlxTThIWXk1MEJtNF8tTVNpWUpIOXpTdERZRGVTeDlVNWt2dEZxRC1CZHdBVUFmS1VEVk8wN2FaNUI3OHNGaDZtbmEyeXl3T00?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Satellite captures two cyclones churning in Indian Ocean, India keeping watch - India Today",
+      "newsletter_summary": "Meteorological satellites have captured twin cyclones churning across the central Indian Ocean. While national weather agencies are closely monitoring their trajectory, regional forecasts indicate that rainfall across southern states like Tamil Nadu will remain subdued through mid-December.",
+      "deep_dive_audio_script": "Weather satellites have captured an unusual meteorological phenomenon with two distinct cyclones actively churning across the central Indian Ocean. Indian weather authorities are maintaining continuous surveillance on both storm systems, including the developing depression often referred to as Cyclone Kaani. Although maritime alerts have been issued for parts of Andhra Pradesh and Telangana regarding winter chill and coastal winds, broader rainfall across Tamil Nadu is expected to remain subdued until the middle of December.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOGFGQ09tQ09oVVBKTHZ1clRucF9YZzlfeG5IS3JIaERtcHl1R05Yc3YwZ0M1Ml9YVUhUX1VPR3FidUZjNVVlZTNFNXNvQk1JUE55cjlvU3d5OHhWUWtmM09zM1ZjSXFraTlDc3BJdVR2bFdLS1dfemd5VGtXZ0ZzVzhTazhZYlVLYUp4akxCZTFjSzVBalc4TkRvQzcyQjg5MjBRQ2pkTXgwNEhvajRpeHgyYXl4SzJLUWNiUFhhOFNyd05WeGRadUV5bkHSAdIBQVVfeXFMUEZfaGF0QkpjUTMtUXFRMGZIQlAzd2dyc0pzZzJTaEFjME1CU3pSNElwdV9OQmNXMzNSMmZIZHVfQmNZc1E0WjJmM1RSeW42Y0E4emJPbmxwOXRRc3BJQUNucXlzaHdKMkxyckc1WmNWU1ZqZlV4Ukk5ZUQ2dHdaN0sxeElZVzF5QkdzQlgxLUNyZ1I4aXB5ZnJkbEpWblNxOERpZW1qTlo2WV9ldv_OZFVzVERoeDlkSS0yQ3dBQkhzWkpZTjRGYmZwZGtCaXVvQnFn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Iran's Peace Offering To US With A Nuclear 'Fatwa' Reminder - NDTV",
+      "newsletter_summary": "Iranian diplomatic representatives have signaled potential openness to nuclear negotiations with the United States. However, officials also reminded international observers that the late Supreme Leader Ayatollah Ali Khamenei's previous fatwa against nuclear weapons no longer legally binds current policy frameworks.",
+      "deep_dive_audio_script": "Iran has delivered a complex diplomatic message to the United States regarding potential nuclear talks. While senior officials like Abbas Araghchi suggest that renewed diplomatic engagement remains possible, they also highlighted a critical internal shift. Following the assassination of Supreme Leader Ayatollah Ali Khamenei, the formal religious fatwa banning nuclear weapons development no longer formally exists, opening a new chapter of strategic uncertainty in West Asia.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNEM0MVQyaC1zVnlmSzl6ZnEzeXBKLUwwcUdMenNMU3dhTEx2alNqTkJJOFdZbWBNN1RSSHBrTm42Wmo3WFlHZUt6QlBvTl9Ib1dSQklCYl9IZFgzc0xjamFkbjVSV1FFTVkxT2ZOZ3VLa2ZGSGxrTnV0VzFkTUdNR1NTTDNrZEd3Z01sR3ZqWWJiSmdHeEJfVnRhVHBxQdIBpgFBVV95cUxOYWFTZkh3TXRHWHJxWnI5aG5aVTEyaEFpWU1XU0p1RllTY3E5TU1IMU9jTVhDVWZwbTlqRm9hZmV2cFRnc29WMnh3bWJGREllMjZJSjNuUXl2YjBYcTJJeExqdGJkblVFcm41TFFEYUVSbmtCcGp5OGhZVDc0N0NkbXg2RFpUeFZDLXV4SnB4SmUyN0VUc1d4dmdycGY3cWhzX3NtTVJR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says - Reuters",
+      "newsletter_summary": "Indonesian military authorities have successfully evacuated more than thirty-six hundred civilians from a major city in the Papua region following severe and deadly riots. Local religious leaders have stepped in to plead for calm and prevent further retaliatory violence.",
+      "deep_dive_audio_script": "The Indonesian military has confirmed the emergency evacuation of over thirty-six hundred people from a riot-hit city in the eastern Papua region. The operation follows weeks of deadly civil unrest that has resulted in dozens of casualties and displaced thousands of residents. Church leaders and regional authorities are now stepping up appeals to the public, urging an immediate end to revenge attacks while the government works to restore order and address deep-seated local grievances.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDdFOGNDNVNiYmJ4OXVILVFheFlTZXVoQVNiVnZYRVFDeG5iTFVPWkRJODJETmVtOW1KR3RrUUxTcDBwOFAzOEF6NXVpYlFMVXlUYWhkY2pIMEltMkg0T1NMcFo0WC1IcWZleFQ3cTF0ek10WklJX1dBa1pnT24tbk01Z1hEaGlkZ0dkWk5QV1QtMEtlMmxnNWpjVlhYdXVLVTBDQjBCUDJ5TkZtWE9Yeklra29BLWMya1ZZUVBzSlI?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "TK Kurien to leave as Premji Invest CEO after a decade; Ravi Kiran Vadapally to succeed - Moneycontrol.com",
+      "newsletter_summary": "TK Kurien is stepping down as the Chief Executive Officer of Azim Premji's investment firm after serving for ten years. Ravi Kiran Vadapally has been named as his successor to lead the twenty billion dollar investment portfolio.",
+      "deep_dive_audio_script": "A major leadership transition is underway at Premji Invest, where long-serving Chief Executive Officer TK Kurien is stepping down after a successful ten-year tenure at the twenty billion dollar investment firm. Ravi Kiran Vadapally has been officially tapped to succeed Kurien and steer the firm's next phase of growth. Industry watchers note that the succession plan has been carefully structured and laid out over the past year to ensure a seamless transition of responsibilities.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTUtSOUZSTTVXVGVES29nNElFQWM3dVRpMDFDT3R2d3VTUllSUXdqZDlmelZmRFBsclBMS3JyVVpuYjNwcU11YW5qOW9GTGNDQkVaOWxtRkNvRmh1dTFqSElSbGJxcUVOeEctenI5LWhONGpWSTlVM21BNVZDQXJEaGlnWUZqRWg1LWNZUDR1Z29qOXdiZnpONDU3ejNKY3M3NUJxdG1SWm02YS1ZZXZwV05lWUU0Nm5fWkpKbXJzSk1wdnZYR2YxWWpxam1EUjVXUkZ1aXp4SXVVTEpZbHRRSFVreXljZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Bharat Forge-led consortium wins Rs 15,000 crore project to develop India's fifth-generation fighter jets - Telegraph India",
+      "newsletter_summary": "A consortium led by Bharat Forge has secured a massive fifteen thousand crore rupee contract to develop India's advanced fifth-generation stealth fighter jets under the AMCA program. The milestone project aims to transition the nation from defense importer to indigenous designer of cutting-edge combat aircraft.",
+      "deep_dive_audio_script": "In a landmark achievement for India's defense sector, a Bharat Forge-led industrial consortium has clinched a fifteen thousand crore rupee contract to develop the nation's first fifth-generation stealth fighter jet. The Advanced Medium Combat Aircraft project represents a monumental leap forward in indigenous aerospace engineering, moving from drawing board blueprints toward active prototype runway trials. Shares of participating consortium members surged following the announcement as analysts praised the country's accelerating defense manufacturing capabilities.",
+      "source_name": "Telegraph India",
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTlVERWkwVTV1d2M4RGZlcC1LN1d5TUNMTUpKZmJpbkJVdHY0Z05aT3o2RlFMM0xJWW81UnZiWXFWZHpRZHNSZEVCOTNsZ1RqOWluaWpHQ2FkeEhZUjVDQy0zVGVrVWRzdUJEMkxZbnBzLXJ2UldDREdxeXhLbzZZa2ZVZ1NXbTEyRm9PWVZxUFJmTGhMSUU5aElSUmd5NUZUZmd4Njl5Ukc4R1k2ZjNjUFhvVWcxbVFjREc1ZVdfY1R4Q2VyZVN3UnJzS051Y1ctRWZLTmJZZV9kejVqNkh0SkNVdVlhNFnSAewBQVVfeXFMTW5IaDdxdVZiUnMydW1BcTcyQ25CUlNhY0pRTENFYjk0dkVUbVp6SWc2bWZoLWV5Q1N0Y2VLR0taWWljUUhnY0ktWC1YM0JTYmh5clJ4cTE5UU9XZkhhOHlrV0FlZ0c0OWhnMDZWWVJRTGVtVkhVYndqTnp4cGpLRFlVNjJHeXFsR09pQkk0TGNfQ2w1NU1XWlBieTRhYnkxbnpvVmhxeEVVTHJacElKVXIyV1JEU3dvWWhMSThvbHQ5dmF6WUJxSUJrWWIxTEtFSVRNbnhzVmpjUjdUbXU3X0NYQlEyUzRwaGN1VHE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "14 US Sailors Died By Suicide Across Navy Carriers Since Iran War Began: Report - NDTV",
+      "newsletter_summary": "A newly released U.S. Navy report reveals that fourteen sailors assigned to aircraft carrier strike groups have died by suicide since the outbreak of the war with Iran. The findings have intensified scrutiny regarding the immense psychological strain and operational fatigue placed on deployed service members.",
+      "deep_dive_audio_script": "A startling new investigative report has brought the hidden human toll of the ongoing U.S. conflict with Iran into sharp focus. The U.S. Navy has officially disclosed that fourteen service members deployed across aircraft carrier strike groups have died by suicide since hostilities began, alongside over one hundred attempted suicides. Lawmakers and military welfare advocates are now demanding immediate reforms to mental health support systems to address the intense operational tempo and psychological burdens faced by deployed sailors.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkxvRlhOVE9GM1JfcnBISE9HUDItTFYyMy1Ic2lfVnhYeS13b3B0ZHBkekJHVEIyUkgzNWNocXhqRzNSV1hfZEVLWnZpdTVGbDJ3N2RhaGVrRWpzUEQtSGdWdGo5dkJ2aHlzbnN3SGJTN3NteGhRZFRpd3BMZVJrSTIxZkV5Si1IVmpCTDNQRjZfVHZqeUw4ZUxMRkZrUDV0WmJnY1BKcWJFczUzaXpuZVhoOEdQajdSSXdR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "3 Indian companies HAL, BEL, Mazagon Dock make it to world's top 100 arms producers in 2025: Sipri report - The Times of India",
+      "newsletter_summary": "Three prominent Indian defense public sector undertakings—HAL, BEL, and Mazagon Dock—have secured positions among the world's top one hundred arms-producing companies for twenty twenty-five, according to a new SIPRI report. Global arms sales reached a record seven hundred sixty-six billion dollars during the period.",
+      "deep_dive_audio_script": "Three prominent Indian defense enterprises have successfully secured their places among the top one hundred arms producers globally for twenty twenty-five, according to the latest SIPRI report. Hindustan Aeronautics Limited, Bharat Electronics Limited, and Mazagon Dock Shipbuilders all made the prestigious list as global arms revenues surged by seven point seven percent to hit a record seven hundred sixty-six billion dollars. The milestone underscores India's growing industrial footprint and manufacturing output within the international defense marketplace.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWlpVUGMwQ0RaUGY1UFJaMmw2TXBpWEYzVWFMcE44MDNkR3lSWEtGQWJ5LVdmTi1LNmh2LURTd09mN0t0QmppTjJhZllvUy1Ba3ZBb19HLTNCY19MbXNEV3ltYUpMNW1SeUM0Skw5eklYVDUtWE9CaVRJT0UxajdKQ3lzYjdsWGZBNFhMUWNzUXB0WXlnMTE2V29ZaDRaNVI2cHZwX0t6TWZoZm1PLVNKX2s0cVVHME9HSFozY3JqNFc3cm00M1F2ZlpocC0yMHVUYmtZLUR4al9QNkEydFVRVngycENJaVoyNzA0cDlxd21GTm1nd0szeXprMm9iRFpwbGF1ejNVRQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Teen who stomped on Chinese chef in NYC subway, killing him, faces murder charge - India Today",
+      "newsletter_summary": "A teenager involved in the brutal subway assault that killed Chinese chef Liang Jie Cai in New York City now faces formal murder charges. The tragic incident has sparked widespread community protests and calls for heightened public safety on transit networks.",
+      "deep_dive_audio_script": "Legal authorities in New York have officially upgraded charges to murder against a teenager involved in the brutal subway attack that claimed the life of Chinese chef Liang Jie Cai. The violent incident, which involved the victim being stomped on during a transit dispute, has sent shockwaves through local communities and prompted large solidarity marches across the Brooklyn Bridge. Civic leaders and residents are continuing to demand stricter safety protocols and accountability across the city's subway system.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPejh2Z2RRajY1WlhXOXlfdDN0bWMxWVdSTTN2cUg3R1Y1a3J5aW1VbU5yMWttdVl1SnFKT1FTbFppdnJVRkxYd3JjWmJwamUwYVo0ZGM2bUhfUm9JRmVYUTZGMUt3MXFMR2E5cmRIX3ZKM1FMRzBkOUhVZE5XR0pxSktvcGg5SVVNcHNiczBER3B4NHNqWDVxS0hoOVFBRGM5RkV0SDFra00xTGFKR0VsZmt2VGQ4cUhlMV9aenBJa0E5MEZPcDg1QlNiVHllUDFp0gHWAUFVX3lxTFBRQTJGMUVQcnZ6QVpBOUtsT0FHVFJheWloNHFRc3BPeHYwQ2lfV1RCQmhKckw0OFN6Q21GWGNEQlE1NFhiRTNDU1dMSFFQWE5XRkRRNWhpYXhpbkdFV1E0SWVDZFBtbFZTOTBQbjluOG41elprREdYNC12TmpGY0s1UU0zdHIzRFc4Zkhib2VZMjFrZFprVWN4YUxwdjhhNFVsc0txWWI2U0NrWXJWYW5vNklCTjNCVUdNc1QwWDZxaU16WmRTT2NZUS1UeWt2SVFKWm9OeUE?oc=5",
+      "image_url": null
     }
   ],
   "date_iso": "2026-12-08",
   "current_slot": "Morning",
-  "new_stories_count": 19
+  "new_stories_count": 11
 }
