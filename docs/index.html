@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily Briefing · December 8, 2026</title>
+  <title>All-Day News Desk · December 8, 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -100,7 +100,7 @@
     }
 
     .container {
-      max-width: 980px;
+      max-width: 1060px;
       margin: 0 auto;
     }
 
@@ -164,8 +164,8 @@
       backdrop-filter: blur(18px);
       border: 1px solid var(--border);
       border-radius: 24px;
-      padding: 26px;
-      margin-bottom: 20px;
+      padding: 24px;
+      margin-bottom: 18px;
       animation: cardRise 0.5s ease both;
     }
 
@@ -231,7 +231,7 @@
 
     h1 {
       font-family: 'Newsreader', Georgia, serif;
-      font-size: clamp(2rem, 4.8vw, 3.1rem);
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
       font-weight: 800;
       line-height: 1.06;
       letter-spacing: -0.02em;
@@ -240,15 +240,15 @@
 
     .tagline {
       color: var(--muted);
-      font-size: 0.98rem;
-      margin-bottom: 18px;
+      font-size: 0.95rem;
+      margin-bottom: 16px;
     }
 
     .audio-strip {
       background: var(--surface-strong);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 16px 18px;
+      padding: 14px 16px;
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -279,27 +279,65 @@
       text-decoration: none;
     }
 
-    .controls {
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
+      align-items: center;
       gap: 10px;
-      margin-bottom: 20px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
     }
 
     .chips {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
     }
 
     .chip {
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--muted);
-      padding: 7px 15px;
+      padding: 6px 13px;
       border-radius: 999px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.2s ease;
@@ -311,6 +349,14 @@
       border-color: transparent;
     }
 
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
     .search-input {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -318,14 +364,21 @@
       border-radius: 12px;
       padding: 8px 14px;
       font-size: 0.88rem;
-      min-width: 220px;
+      min-width: 240px;
+      flex: 1;
       outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
     }
 
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 20px;
+      gap: 18px;
     }
 
     .story-card {
@@ -338,13 +391,13 @@
       flex-direction: column;
       justify-content: space-between;
       transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
-      animation: cardRise 0.55s ease both;
+      animation: cardRise 0.45s ease both;
     }
 
     .story-card:hover {
-      transform: translateY(-5px);
+      transform: translateY(-4px);
       border-color: var(--accent-2);
-      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
     }
 
     .story-card.playing {
@@ -354,7 +407,7 @@
 
     .thumb-wrap {
       position: relative;
-      height: 168px;
+      height: 152px;
       overflow: hidden;
       background: rgba(15, 23, 42, 0.6);
     }
@@ -368,7 +421,7 @@
     }
 
     .story-card:hover .thumb-wrap img {
-      transform: scale(1.05);
+      transform: scale(1.04);
     }
 
     .cat-badge {
@@ -377,11 +430,11 @@
       left: 10px;
       background: rgba(9, 12, 20, 0.84);
       color: #fff;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      padding: 4px 10px;
+      padding: 4px 9px;
       border-radius: 999px;
       border: 1px solid rgba(255, 255, 255, 0.2);
     }
@@ -391,33 +444,47 @@
       border-color: transparent;
     }
 
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
     .card-body {
-      padding: 18px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 7px;
     }
 
     .source-line {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       color: var(--accent-2);
     }
 
     .story-card h2 {
       font-family: 'Newsreader', Georgia, serif;
-      font-size: 1.22rem;
-      line-height: 1.28;
+      font-size: 1.18rem;
+      line-height: 1.26;
     }
 
     .story-card p {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--muted);
-      line-height: 1.55;
+      line-height: 1.5;
     }
 
     .card-footer {
-      padding: 0 18px 18px;
+      padding: 0 16px 16px;
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
@@ -430,8 +497,8 @@
       color: #06101d;
       border: none;
       border-radius: 10px;
-      padding: 9px 12px;
-      font-size: 0.84rem;
+      padding: 8px 11px;
+      font-size: 0.82rem;
       font-weight: 800;
       cursor: pointer;
     }
@@ -441,8 +508,8 @@
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 9px 12px;
-      font-size: 0.82rem;
+      padding: 8px 11px;
+      font-size: 0.8rem;
       font-weight: 700;
       cursor: pointer;
     }
@@ -452,20 +519,20 @@
       color: var(--accent-2);
       border: 1px solid rgba(56, 189, 248, 0.4);
       border-radius: 10px;
-      padding: 8px 11px;
-      font-size: 0.82rem;
+      padding: 7px 11px;
+      font-size: 0.8rem;
       font-weight: 700;
       text-decoration: none;
     }
 
     .script-box {
-      margin: 0 18px 16px;
-      padding: 12px;
+      margin: 0 16px 14px;
+      padding: 11px;
       border-radius: 12px;
       background: rgba(0, 0, 0, 0.25);
       border-left: 3px solid var(--gold);
-      font-size: 0.86rem;
-      line-height: 1.55;
+      font-size: 0.84rem;
+      line-height: 1.5;
     }
 
     .dock {
@@ -508,18 +575,18 @@
   <div class="glow-layer"></div>
 
   <div class="container">
-    <div class="wire-bar" aria-label="Morning headlines wire">
-      <span class="wire-tag">Live Wire</span>
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
       <div class="wire-track">
         <div class="wire-scroll">
-          <span>India PM Modi to visit Czech Republic, Canada, US, Belgium from December 10-17</span> <span>•</span> <span>Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory</span> <span>•</span> <span>India-Bangladesh tensions rise as Dhaka says 9 Indian UAVs entered its airspace, puts forces on alert</span> <span>•</span> <span>Bharat Forge-led consortium wins Rs 15,000 crore project to develop India&#x27;s fifth-generation fighter jets</span> <span>•</span> <span>Nvidia, Microsoft, OpenAI to form a consortium to make AI agents interoperable: What we know so far</span> <span>•</span> <span>Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX</span> <span>•</span> <span>Who is TK Kurien? Premji Invest CEO to retire after a decade; Ravi Kiran Vadapally to take over</span> <span>•</span> <span>Tiger sighted on Chennai highway 4 days after escape, NSG commandos join hunt</span> <span>•</span> <span>Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed&#x27;s rate hike buzz</span> <span>•</span> <span>This Week in Literary History: The Darkroom Collective is Born at James Baldwin’s Memorial Service</span> <span>•</span> <span>Instead of Ankle Boots, Fashion People Are Wearing This Winter Shoe Trend With Tights and Minidresses</span> <span>•</span> <span>India PM Modi to visit Czech Republic, Canada, US, Belgium from December 10-17</span> <span>•</span> <span>Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory</span> <span>•</span> <span>India-Bangladesh tensions rise as Dhaka says 9 Indian UAVs entered its airspace, puts forces on alert</span> <span>•</span> <span>Bharat Forge-led consortium wins Rs 15,000 crore project to develop India&#x27;s fifth-generation fighter jets</span> <span>•</span> <span>Nvidia, Microsoft, OpenAI to form a consortium to make AI agents interoperable: What we know so far</span> <span>•</span> <span>Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX</span> <span>•</span> <span>Who is TK Kurien? Premji Invest CEO to retire after a decade; Ravi Kiran Vadapally to take over</span> <span>•</span> <span>Tiger sighted on Chennai highway 4 days after escape, NSG commandos join hunt</span> <span>•</span> <span>Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed&#x27;s rate hike buzz</span> <span>•</span> <span>This Week in Literary History: The Darkroom Collective is Born at James Baldwin’s Memorial Service</span> <span>•</span> <span>Instead of Ankle Boots, Fashion People Are Wearing This Winter Shoe Trend With Tights and Minidresses</span>
+          <span>Pakistani air strike kills three Afghan soldiers in Nimroz, official says</span> <span>•</span> <span>India-US Trade Deal Next Week? US Ambassador Sergio Gor Drops A Big Hint</span> <span>•</span> <span>Supreme Court Issues Notice On Plea Challenging Appointments Of CEC Gyanesh Kumar &amp; Two Election Commissioners</span> <span>•</span> <span>&#x27;Like all Sanatanis&#x27;: Akhilesh Yadav to visit Ayodhya Ram temple today, place SP’s 2027 poll manifesto</span> <span>•</span> <span>Tiger spotted on road in Vandalur, moves back into forest</span> <span>•</span> <span>Suno to introduce new label for AI-generated music to distinguish human-assisted tracks</span> <span>•</span> <span>Why Apcotex Industries shares jumped 15% in a week? What&#x27;s driving the stock rally and should you buy?</span> <span>•</span> <span>These three Indian defence firms enter world’s top 100 arms producers as global revenues hit record $766 billion</span> <span>•</span> <span>Is Bone Density Linked to Diet? It May Come Down to Body Size</span> <span>•</span> <span>Coffee Break: Fluffy Scarf</span> <span>•</span> <span>Zee Music Company records over 400 releases across 12 languages in 2026</span> <span>•</span> <span>Pakistani air strike kills three Afghan soldiers in Nimroz, official says</span> <span>•</span> <span>India-US Trade Deal Next Week? US Ambassador Sergio Gor Drops A Big Hint</span> <span>•</span> <span>Supreme Court Issues Notice On Plea Challenging Appointments Of CEC Gyanesh Kumar &amp; Two Election Commissioners</span> <span>•</span> <span>&#x27;Like all Sanatanis&#x27;: Akhilesh Yadav to visit Ayodhya Ram temple today, place SP’s 2027 poll manifesto</span> <span>•</span> <span>Tiger spotted on road in Vandalur, moves back into forest</span> <span>•</span> <span>Suno to introduce new label for AI-generated music to distinguish human-assisted tracks</span> <span>•</span> <span>Why Apcotex Industries shares jumped 15% in a week? What&#x27;s driving the stock rally and should you buy?</span> <span>•</span> <span>These three Indian defence firms enter world’s top 100 arms producers as global revenues hit record $766 billion</span> <span>•</span> <span>Is Bone Density Linked to Diet? It May Come Down to Body Size</span> <span>•</span> <span>Coffee Break: Fluffy Scarf</span> <span>•</span> <span>Zee Music Company records over 400 releases across 12 languages in 2026</span>
         </div>
       </div>
     </div>
 
     <header class="masthead">
       <div class="masthead-top">
-        <span class="edition-kicker">December 8, 2026 · 8:00 AM IST Dispatch</span>
+        <span class="edition-kicker">December 8, 2026 · All-Day Desk · 11 Stories</span>
         <div class="masthead-right">
           <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
             <option value="2026-12-08.html" selected>2026-12-08</option>
@@ -531,290 +598,285 @@
           </div>
         </div>
       </div>
-      <h1>The Morning Briefing</h1>
-      <p class="tagline">Prime Minister Modi&#x27;s upcoming international tour, major defence manufacturing wins, escalating regional security tensions in West Asia and South Asia, and key corporate leadership updates headline today&#x27;s news.</p>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">India-US trade deal hints emerge, defense consortia secure massive fighter jet contracts, and geopolitical tensions escalate across South Asia and the Middle East.</p>
 
       <div class="audio-strip">
         <div class="audio-strip-top">
           <div>
-            <strong style="font-size:0.95rem;">🎧 Master Morning Briefing · Neerja (en-IN)</strong>
-            <div style="font-size:0.8rem; color:var(--muted);">Full edition spoken summary</div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
           </div>
-          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Master Script</button>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
         </div>
         <audio id="master-audio" controls preload="none" src="audio/2026-12-08/master.mp3"></audio>
-        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Welcome to your morning briefing for Monday, December 8, 2026. Let us walk through today&#x27;s top developments across policy, markets, technology, and regional updates. Prime Minister Narendra Modi is set to embark on a diplomatic tour covering the Czech Republic, Canada, the United States, and Belgium from December 10 to 17, with trade and energy ties high on the agenda. In domestic politics, Ladakh&#x27;s recent ballot box results have delivered a sharp message that voters demand concrete governance steps rather than mere cosmetics. Turning to business and defence, a consortium led by Bharat Forge has won a major fifteen thousand crore rupee project to develop India&#x27;s fifth-generation AMCA stealth fighter jets, outbidding competitors and driving a rally in defense stocks like Data Patterns. In regional security, tensions have risen between India and Bangladesh after Dhaka alleged that nine Indian UAVs entered its airspace and put its forces on alert, while New Delhi continues to monitor volatile developments across West Asia involving tanker incidents and ongoing conflicts. In corporate and market news, Tesla shares suffered their biggest monthly loss after Elon Musk terminated merger talks with SpaceX following a valuation deadlock, wiping out significant market value in a single day. At Premji Invest, long-serving CEO and managing partner TK Kurien is set to step down after a decade at the helm, with CFO Ravi Kiran Vadapally slated to take over next April. In Chennai and Bengaluru, a massive search operation involving NSG commandos and forest teams is underway after a tiger escaped from the Vandalur zoo and was sighted near a highway, prompting local authorities to declare the taluk a no-drone red zone and temporarily shut nearby educational institutions. On the technology front, tech giants including Nvidia, Microsoft, and OpenAI are forming a new consortium to make AI agents interoperable, allowing users and businesses greater flexibility across tools. In the personal finance and commodities space, MCX gold and silver prices in India are shining bright, holding firm near the psychological one lakh thirty thousand rupees per ten gram level amid market buzz around potential Federal Reserve rate decisions. Finally, in culture and publishing, the literary world marks the anniversary of the Darkroom Collective, which was born at James Baldwin’s memorial service following his passing in December 1987. That is your complete briefing for today. Have a productive and successful day ahead.</div>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good morning, and welcome to your daily current affairs briefing for December eighth, 2026. Starting with our top stories, a Pakistani air strike in the Nimroz province has killed three Afghan soldiers, further straining regional security. Meanwhile, US Ambassador Sergio Gor has dropped a strong hint that an India-US bilateral trade deal could be finalized as early as next week ahead of Prime Minister Narendra Modi is Florida visit. In domestic politics, the Supreme Court has issued notice on a plea challenging the appointments of Chief Election Commissioner Gyanesh Kumar and two election commissioners. In regional developments, Samajwadi Party leader Akhilesh Yadav visited the Ayodhya Ram temple to place his party is 2027 poll manifesto. In Chennai and Bengaluru, a tiger that escaped from the Vandalur zoo was spotted on a main road before moving back into the forest, prompting temporary school closures. In tech and artificial intelligence, music creation platform Suno is introducing a new label to distinguish human-assisted AI music from tracks generated entirely by algorithms. In finance and markets, Apcotex Industries shares jumped fifteen percent in a week, driven by strong market momentum and investor interest. In business and corporate trends, Hindustan Aeronautics, Bharat Electronics, and Mazagon Dock Shipbuilders have entered the global top one hundred arms producers list as worldwide revenues hit a record seven hundred sixty six billion dollars. In fitness, health, and nutrition, experts explore the complex links between diet, body size, and bone density management. In corporate style, retailers are rolling out sitewide sales on seasonal accessories like fluffy winter scarves. Finally, in books and music, Zee Music Company has recorded over four hundred releases across twelve languages throughout twenty twenty-six. That wraps up your morning briefing. Have a productive day ahead.</div>
       </div>
     </header>
 
-    <section class="controls">
-      <div class="chips" id="chips"></div>
-      <input type="search" class="search-input" id="searchInput" placeholder="Search headlines or summaries..." />
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 11 of 11 stories</span>
+      </div>
     </section>
 
     <main class="grid" id="grid">
       
-        <article class="story-card" id="story-1" data-category="Hot Topic" data-story-id="1">
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Morning" data-story-id="1">
           <div>
             <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India PM Modi to visit Czech Republic, Canada, US, Belgium from December 10-17" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Pakistani air strike kills three Afghan soldiers in Nimroz, official says" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
               <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
             </div>
             <div class="card-body">
-              <div class="source-line">Reuters</div>
-              <h2>India PM Modi to visit Czech Republic, Canada, US, Belgium from December 10-17</h2>
-              <p>Prime Minister Narendra Modi is scheduled to visit the Czech Republic, Canada, the United States, and Belgium from December 10 to 17. The high-profile diplomatic tour includes discussions on liquefied natural gas, crude oil opportunities in a renewed ministerial energy dialogue, and intensive talks to conclude a proposed free trade agreement with Canada, alongside high-stakes meetings during his upcoming Florida visit.</p>
+              <div class="source-line">Al Jazeera</div>
+              <h2>Pakistani air strike kills three Afghan soldiers in Nimroz, official says</h2>
+              <p>A Pakistani air strike in the southwestern Afghan province of Nimroz has resulted in the deaths of three Afghan soldiers, according to local officials. The strike follows heightened border tensions and renewed security operations following recent militant attacks. Regional monitors note that cross-border incidents have escalated significantly over recent months, creating diplomatic friction between Islamabad and Kabul.</p>
             </div>
           </div>
           <div>
             <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_1.mp3" data-audio-title="Story #1: India PM Modi to visit Czech Republic, Canada, US, Belgium from December 10-17" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_1.mp3" data-audio-title="Story #1: Pakistani air strike kills three Afghan soldiers in Nimroz, official says" onclick="playStoryFromBtn(this)">▶ Listen</button>
               <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
-              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzl5Y3hjeFNZcTNTeUNlMUlxM0JQQi03YVl2bDFTblB2VmxieFB4cHZjUVFvZHNKekNyTDhkdHdUQzliaWZpRXlBRDM1VDdXUzFTSHYyN3hIRE9lZUFfVkhwd1F0U2xyUTVTMEM4bll3anVhdHcwNHBRQm1fU1VxcmtEakpsZXNVVzRLdmlkM1Y1MUZKbm9BYzlwZ2Y0TzZyanlJT2Z0aVh5Z3ExSE0tb3ZGSkV6dw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNZU9lYkE1SVhrUXB4ME1ydjVMYUx5amJmU2VzVlNNR0lGY25yLWM2V1hGM21DRTZRbk00V0tnMVdPVFdQbjlQbFhHczRDRjduSDVSMVQydmpIS1Y4LVh0VUt3RlJkNlZ0UFZkWkhkR3JpXzFXYkJPbTBIR3pTdlhzQTdfVVc4UVNuYk9uMnpxQXVQUDhuWkktNjd6YVdvNk9aWk9HaklGTGJJNmlCMjZucVhhd9IBuAFBVV95cUxOZXF6SlZJWERFaXdpZU42VHpMUnpPWld3T01WN1ZwcDRzbVMxXzdIVmplSHhjMkNuWHUwRlFRZEdJNlkxV2pMVnk5XzN0WmN5VU04a1RGdnBqTGJ2dWRKQWo4bWpQUHFSYlJ6cUZNSEZ0UXl2bWNjLXIxejlSd2RDM08xa3l4WWt1anNXSm9rVy0wZ3BNZWhsYlRaVW9WbHZyZFVXTGkyMXNLQXZoTjllamliTmdqNXVV?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
-            <div class="script-box" id="script-1" hidden>Prime Minister Narendra Modi is embarking on an extensive diplomatic tour from December tenth to the seventeenth, visiting the Czech Republic, Canada, the United States, and Belgium. Officials indicate that energy cooperation, covering liquefied natural gas, petroleum, and crude, will feature prominently in renewed ministerial dialogues with Canada alongside negotiations aimed at concluding a proposed free trade agreement. Ahead of his arrival in Florida, United States officials have also hinted at positive developments regarding a bilateral trade pact. Analysts are closely watching the schedule to see how these engagements shape bilateral economic ties and security frameworks amidst shifting global trade dynamics.</div>
+            <div class="script-box" id="script-1" hidden>Turning to international developments, a Pakistani air strike has killed three Afghan soldiers in the southwestern border province of Nimroz, according to local officials. The strike comes amidst a sharp escalation in cross border tensions following recent militant attacks in the region. Observers note that military exchanges along the Durand Line have become increasingly frequent, raising serious concerns about regional stability between Islamabad and Kabul. Neither government has yet announced a diplomatic breakthrough to de-escalate the situation.</div>
           </div>
         </article>
         
-        <article class="story-card" id="story-2" data-category="Hot Topic" data-story-id="2">
+        <article class="story-card" id="story-2" data-category="Hot Topic" data-slot="Morning" data-story-id="2">
           <div>
             <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India-US Trade Deal Next Week? US Ambassador Sergio Gor Drops A Big Hint" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
               <span class="cat-badge hot">#2 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV Profit</div>
+              <h2>India-US Trade Deal Next Week? US Ambassador Sergio Gor Drops A Big Hint</h2>
+              <p>US Ambassador Sergio Gor has indicated that a bilateral trade pact between India and the United States could be finalized as early as next week. The potential agreement coincides with preparations for Prime Minister Narendra Modi&#x27;s upcoming visit to Florida. Commerce and Industry Minister Piyush Goyal previously confirmed that both nations are working to finalize the first tranche of the agreement.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_2.mp3" data-audio-title="Story #2: India-US Trade Deal Next Week? US Ambassador Sergio Gor Drops A Big Hint" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPTUkyV2V1YjZBbEhraFF1bk91b25YX2ZSZy1LWXdHUWRkcGpPY2Y4eWxkNS1HQ0d3RjhxUWlraU0xOHAtbWdINzdOdzBwWHM1NWFFVDF6dlVReldRWDhwZk94Z20xcmhFcE5BZTFuME1MdlpKVjhFeDhQeUd4ZE4wYURWWDhUZkJzU0UzcGp2dnFPcEVfRFM4ZmhWdHYtVzVWV18xTlM5TdIBrwFBVV95cUxNbklTRHg5ZUF4VUZNQktmczRudkRaTkZTaVVwS1dMNDdZM3h6VEVPS2dVaHFRYU1BRmxTanJkYkVab3dNbU9BWkF6TFp2R2V1ZUVaQ2JpMFpQSEdQYk9TZEFuZzJlT1NFSElJQ0RrUS1sOF9vSlotLXNVWXVaNUhDQ1RnN0IxQUZxaWFvbk1fSEQ0ejlQZElvY1hOakpCb0w5WngwR2tlOUJ5SVpQRlpv?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Moving to trade and diplomacy, US Ambassador Sergio Gor has dropped a major hint that a bilateral trade deal between India and the United States could be finalized as early as next week. Speaking ahead of Prime Minister Narendra Modi is upcoming visit to Florida, the ambassador suggested that good things are on the horizon. Commerce Minister Piyush Goyal has also confirmed that both countries are actively working to finalize the first tranche of the trade pact, which is expected to boost economic cooperation significantly.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="Hot Topic" data-slot="Morning" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Supreme Court Issues Notice On Plea Challenging Appointments Of CEC Gyanesh Kumar &amp; Two Election Commissioners" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#3 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Live Law</div>
+              <h2>Supreme Court Issues Notice On Plea Challenging Appointments Of CEC Gyanesh Kumar &amp; Two Election Commissioners</h2>
+              <p>The Supreme Court has issued notice on a public interest petition challenging the statutory appointments of Chief Election Commissioner Gyanesh Kumar and two other election commissioners. The petitioner has questioned the legal framework governing these high-level selections. The apex court has directed the Centre and the Election Commission to respond within a stipulated deadline.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_3.mp3" data-audio-title="Story #3: Supreme Court Issues Notice On Plea Challenging Appointments Of CEC Gyanesh Kumar &amp; Two Election Commissioners" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZFkzYUwzVGhUOEFwSl91bGYzeEVhaGJTenFlVllrNk40VnJKUWpWQkV3c2hfdWdZR1NhMlJpcXdZbVNoS3dYSnB3M1UwRFF4U0dwY19GMk5qX3pXeWRoZExuMWJqSHVPbVJfbDZQN1dycGhSdDNXV2RCb1RSaHZYVWQ3anJudzREbFF5akVpc0lVRzJobFEzLVV1QTk5UWJBbHNQbGtNWDJUSGhGTVVCNFdfZWdOTmdQYTFhaHpWNnhzc3UzRmtDaHMwaC1vV0MtS0k4TW1pOTk2MTgxZTdMY1dyaUxFTDJvMkE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>In legal news, the Supreme Court has issued notice on a plea challenging the recent appointments of Chief Election Commissioner Gyanesh Kumar and two other election commissioners. The petition questions the statutory process used for selecting top poll officials under current legislation. The apex court has set a strict deadline for the central government and the Election Commission to defend the appointments, adding to a series of high-profile challenges regarding poll body oversight.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="Hot Topic" data-slot="Morning" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;Like all Sanatanis&#x27;: Akhilesh Yadav to visit Ayodhya Ram temple today, place SP’s 2027 poll manifesto" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#4 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>&#x27;Like all Sanatanis&#x27;: Akhilesh Yadav to visit Ayodhya Ram temple today, place SP’s 2027 poll manifesto</h2>
+              <p>Samajwadi Party chief Akhilesh Yadav is scheduled to visit the Ayodhya Ram temple to offer prayers and place his party&#x27;s twenty twenty-seven election manifesto. Describing himself as a devotee, the visit marks his first trip to the temple since its consecration. The move has drawn varied political reactions across the spectrum as parties prepare for upcoming assembly elections in Uttar Pradesh.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_4.mp3" data-audio-title="Story #4: &#x27;Like all Sanatanis&#x27;: Akhilesh Yadav to visit Ayodhya Ram temple today, place SP’s 2027 poll manifesto" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMilgJBVV95cUxObGdRN3NFSFNjU2pjamROVEtJUzYwTDYySy1IbUhPQWdFSmR2ZmhrN1Zqbng5T0h3dEE5ZGJsejZYS2tIbFRpOHhXOHFodXp3VGs3dWd3N2F0UVdaRm5tWlppUVNhQVQ2NmpCMGhrQm1vSHEtMlhyM0JrdU1WRkY1WVEyTlloOUp3dVZ2R2RLdF9VTXh1VGJPcE4yZXV4dHVDNkNKTzRaQ29yd0V2OTM3bmZpRm5melZiOWRDOWc0anE0MUl1UGpPZEFiZFFDbWVZMDMwTTJNNkd2bGdKXy1aWUN1YjU0c1c2blFoY1dHTHpCN3lKN09QQUs5WkZVdGVqSWVjaGp3ZWFkMUloYzNzRE11Smpidw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>Turning to domestic politics, Samajwadi Party president Akhilesh Yadav is visiting the Ayodhya Ram temple today to offer prayers and place his party is twenty twenty-seven poll manifesto at the shrine. Describing himself as a practicing Sanatani, this marks Mr Yadav is first official visit to the Ram temple since its consecration. The high-profile trip has triggered intense political debate across Uttar Pradesh as opposition parties re-strategize their outreach ahead of the upcoming assembly elections.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="Chennai &amp; Bengaluru" data-slot="Morning" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Tiger spotted on road in Vandalur, moves back into forest" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · Chennai &amp; Bengaluru</span>
+              <span class="slot-badge">Morning</span>
             </div>
             <div class="card-body">
               <div class="source-line">The Hindu</div>
-              <h2>Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory</h2>
-              <p>Recent election results in Ladakh have delivered a strong message from the electorate, signaling that voters expect tangible administrative and developmental steps rather than cosmetic measures in the Union Territory. Political analysts note that the outcome highlights ongoing aspirations for greater local representation and accountability in regional governance structures.</p>
+              <h2>Tiger spotted on road in Vandalur, moves back into forest</h2>
+              <p>A tiger that reportedly escaped from the Vandalur zoo area near Chennai was spotted on a main road, triggering immediate security protocols. Traffic was temporarily diverted and schools in the vicinity were closed as forest department teams launched a major tracking operation. The animal eventually moved back into the nearby forest area, though monitoring teams remain on high alert.</p>
             </div>
           </div>
           <div>
             <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_2.mp3" data-audio-title="Story #2: Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
-              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
-              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRlZ5Qzd1VzlodmdXVzZmUlJBVU5yaGlVVktpWFJYSk5KNE9ZdkNuc1FhUno3TGotQmxCX0Q5T21TTXFQSGxEVG9PWjFBYk12alVuOGJkd244YldlX0laYVBwRkRQR2xSWlZrVkhzRkhQOXB2cDlidTBaSkRkdkhOOFFYcjIySkw5LU5WcFZhZ0JYTDZGRjN6QmxPREtqdXVOOE1QNWFOSFVGYnp0Wi1SMlZ6bGd5V2tITkFMblZsdHUwRXlKUnIxQ2NYVjVpcWtERzZRUkp0RXYxUDh3VDlKbjVmb2tRRURDX2VrbTR2SldEQzY5SGxkY01peldlWjjSAYYCQVVfeXFMTkNTTnV5S0h5X0IzZm5HUXBMRk9tQk9xWmFvaG5lWlE5TlgxbUlrMGpMVHI5OVlWU0NDSndOMUt3MkNYM194SkNYZFFWeDlkc3ZhM0xsN2tjSkpCT1NiY21kTGVsUEJLZXMtbzhYUkNPbU9UX3IzcEViZlcxenQ3SklnWWkyaV9jcWlzby1xbVk4MnFOUFJFaG1ReVFHV3lkQ250eGMydXlhY2JOV0RSMGRVRWRyMEJpM1VtM1JiRjhvRllnNUttU1BWMF9PeFFLY21EdWFZSm9xLXRYV2tvWHBpckFtY3VmQTFnZ0RjUjdkU2dsRmRLTUpWNnUyX3JTODhoeXlOZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_5.mp3" data-audio-title="Story #5: Tiger spotted on road in Vandalur, moves back into forest" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa1UwQ0QxTDdNZEMzUkNpaE9IVzFWRnNqX0kyRGlhYlBBTGotWXpxYUQ2R2g5aERvN181SFVNRV9yLUpzMWxRX3pmQ0RydHNxX05ZdmdxUFVBcWVLSUxaVUxRcjFJQVFuQXJvb05MX3pRSVRMd09YTWJBbGZtWklQVnpQakFYZXlRS0Z3YkdxMU4ta0JZU3B4UEVpTmctWWZMSnNCTng2V19kUVVOY2VkdFdXdG9WS1QzQnN4RXdGaXdMWmx6a1Zqakx6dnF3VDlf0gHXAUFVX3lxTE50OTBaaTJNZW9aSkxycG0yNmQzN3hWQzBIbTE2cDc2ZmpkQURLdUVjVS1TeFZGbl9aU1h3amNXWEVqY0Vrb0t5NUs5czlaWmJRMWpxNW9XcF9VOGtTdkJ3SUZtM0pKVHBsMnc0SHppdzhPWTNyQU8wdUl4TElCVVdYUUNkRWJPbi1QdExqaGxLZnRYNWdrYVhldVRkbldBR0I1c0FvUkR6bzl1MlZIRk1wcld5a3JJbFFqUnpJWTRRMVBDSFRvNnM0aUVtbk9iTXRnSXgzaHhz?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
-            <div class="script-box" id="script-2" hidden>Voters in Ladakh have delivered a resounding message at the ballot box, signaling that only concrete administrative steps and genuine developmental reforms will suffice in the Union Territory. Commentary from various regional analysts emphasizes that the election results reflect local frustrations with perceived delays in fulfilling political and economic promises. Observers note that political parties will need to treat these outcomes as a serious responsibility rather than a routine electoral victory, focusing intently on regional autonomy, employment, and sustainable development.</div>
+            <div class="script-box" id="script-5" hidden>In regional news from Chennai, authorities have confirmed that a tiger spotted on a main road near Vandalur has moved back into the forest after triggering a multi-day scare. The sighting led to temporary traffic suspensions, the closure of local schools and colleges, and the imposition of a drone ban in the taluk as forest officials worked to secure the area. While the animal has retreated into wooded terrain, search teams continue combing the perimeter to ensure public safety.</div>
           </div>
         </article>
         
-        <article class="story-card" id="story-3" data-category="Hot Topic" data-story-id="3">
+        <article class="story-card" id="story-6" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="6">
           <div>
             <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India-Bangladesh tensions rise as Dhaka says 9 Indian UAVs entered its airspace, puts forces on alert" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
-              <span class="cat-badge hot">#3 · Hot Topic</span>
-            </div>
-            <div class="card-body">
-              <div class="source-line">Moneycontrol.com</div>
-              <h2>India-Bangladesh tensions rise as Dhaka says 9 Indian UAVs entered its airspace, puts forces on alert</h2>
-              <p>Bilateral tensions between India and Bangladesh escalated after Dhaka claimed that nine suspected Indian UAVs violated its airspace. In response, Bangladeshi authorities have placed their military forces on high alert, marking a fresh strain in diplomatic and security ties between the neighboring countries.</p>
-            </div>
-          </div>
-          <div>
-            <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_3.mp3" data-audio-title="Story #3: India-Bangladesh tensions rise as Dhaka says 9 Indian UAVs entered its airspace, puts forces on alert" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
-              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
-              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZTNsV3lsdU1iR25MM3E0TEcwZncyY2gwWG8yd216V3E5SnNrT3J6aTU4MFIyWlR6cTlPS1ZMYzNsYWNyZHQ2T2ZaRlJaV2toeHRXeV84Zl82U0o1bVlNWUQ4Tkt3LVN3dXBZVEV3VU5oRE5BYjRXb1JieVl1N0JqT1VwYVhqc283UWJadXZoVFJjS2xZckxtMHcxN0ZPRk5MNjJWOFAxVlFoVW5HS3hGZG1tM2hJbEI0VUc2NEFYY1RxczNpdDU5V3I3VHpxTmhwX283M000YWd3QXpDUlRYbFVudW0yV09oVHhkTDhR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
-            </div>
-            <div class="script-box" id="script-3" hidden>Diplomatic ties between New Delhi and Dhaka have encountered a fresh hurdle following allegations by Bangladesh that nine suspected Indian uncrewed aerial vehicles violated its airspace. Security establishments in Dhaka have subsequently placed military forces on heightened alert. While official channels continue to evaluate the situation, defense analysts are closely watching developments to see how both nations manage this unexpected friction point along an already sensitive frontier.</div>
-          </div>
-        </article>
-        
-        <article class="story-card" id="story-4" data-category="Business &amp; Trends" data-story-id="4">
-          <div>
-            <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Bharat Forge-led consortium wins Rs 15,000 crore project to develop India&#x27;s fifth-generation fighter jets" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
-              <span class="cat-badge ">#4 · Business &amp; Trends</span>
-            </div>
-            <div class="card-body">
-              <div class="source-line">Telegraph India</div>
-              <h2>Bharat Forge-led consortium wins Rs 15,000 crore project to develop India&#x27;s fifth-generation fighter jets</h2>
-              <p>A consortium led by Bharat Forge has successfully outbid competitors to secure a fifteen thousand crore rupee contract to develop India&#x27;s fifth-generation fighter jets under the Advanced Medium Combat Aircraft program. The consortium will build five aircraft prototypes in collaboration with the Defence Research and Development Organisation&#x27;s Aeronautical Development Agency.</p>
-            </div>
-          </div>
-          <div>
-            <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_4.mp3" data-audio-title="Story #4: Bharat Forge-led consortium wins Rs 15,000 crore project to develop India&#x27;s fifth-generation fighter jets" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
-              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
-              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTlVERWkwVTV1d2M4RGZlcC1LN1d5TUNMTUpKZmJpbkJVdHY0Z05aT3o2RlFMM0xJWW81UnZiWXFWZHpRZHNSZEVCOTNsZ1RqOWluaWpHQ2FkeEhZUjVDQy0zVGVrVWRzdUJEMkxZbnBzLXJ2WldDREdxeXhLbzZZa2ZVZ1NXbTEyRm9PWVZxUFJmTGhMSUU5aElSUmd5NUZUZmd4Njl5Ukc4R1k2ZjNjUFhvVWcxbVFjREc1ZVdfY1R4Q2VyZVN3UnJzS051Y1ctRWZLTmJZZV9kejVqNkh0SkNVdVlhNFnSAewBQVVfeXFMTW5IaDdxdVZiUnMydW1BcTcyQ25CUlNhY0pRTENFYjk0dkVUbVp6SWc2bWZoLWV5Q1N0Y2VLR0taWWljUUhnY0ktWC1YM0JTYmh5clJ4cTE5UU9XZkhhOHlrV0FlZ0c0OWhnMDZWWVJRTGVtVkhVYndqTnp4cGpLRFlVNjJHeXFsR09pQkk0TGNfQ2w1NU1XWlBieTRhYnkxbnpvVmhxeEVVTHJacElKVXIyV1JEU3dvWWhMSThvbHQ5dmF6WUJxSUJrWWIxTEtFSVRNbnhzVmpjUjdUbXU3X0NYQlEyUzRwaGN1VHE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
-            </div>
-            <div class="script-box" id="script-4" hidden>In a major boost to indigenous defense manufacturing, a consortium led by Bharat Forge has won a fifteen thousand crore rupee contract to develop India&#x27;s fifth-generation stealth fighter jets under the Advanced Medium Combat Aircraft initiative. Outbidding rival contenders by a notable margin, the consortium will construct five fighter prototypes alongside the Defence Research and Development Organisation&#x27;s Aeronautical Development Agency. This landmark project is expected to significantly strengthen the Indian Air Force&#x27;s operational capabilities and accelerate domestic high-tech aerospace engineering.</div>
-          </div>
-        </article>
-        
-        <article class="story-card" id="story-5" data-category="Tech &amp; AI" data-story-id="5">
-          <div>
-            <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Nvidia, Microsoft, OpenAI to form a consortium to make AI agents interoperable: What we know so far" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
-              <span class="cat-badge ">#5 · Tech &amp; AI</span>
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Suno to introduce new label for AI-generated music to distinguish human-assisted tracks" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
             </div>
             <div class="card-body">
               <div class="source-line">Tech &amp; AI</div>
-              <h2>Nvidia, Microsoft, OpenAI to form a consortium to make AI agents interoperable: What we know so far</h2>
-              <p>Microsoft, Nvidia, OpenAI, and Notion are backing a new initiative designed to make information and resources transferable across different artificial intelligence agents. The collaborative effort aims to provide users with greater flexibility in selecting AI tools while allowing businesses to seamlessly reuse instructions, skills, and documents.</p>
+              <h2>Suno to introduce new label for AI-generated music to distinguish human-assisted tracks</h2>
+              <p>AI music platform Suno is planning to introduce a specialized labeling system to differentiate human-assisted tracks from songs generated entirely by artificial intelligence. The move comes as major streaming services tighten their policies regarding synthetic media. Industry stakeholders have increasingly pushed for transparency to protect copyright holders and clarify the origin of published audio.</p>
             </div>
           </div>
           <div>
             <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_5.mp3" data-audio-title="Story #5: Nvidia, Microsoft, OpenAI to form a consortium to make AI agents interoperable: What we know so far" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
-              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
-              <a class="btn-source" href="https://www.livemint.com/ai/artificial-intelligence/nvidia-microsoft-openai-to-form-a-consortium-to-make-ai-agents-interoperable-what-we-know-so-far-11796702912649.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_6.mp3" data-audio-title="Story #6: Suno to introduce new label for AI-generated music to distinguish human-assisted tracks" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://www.livemint.com/ai/suno-to-introduce-new-label-for-ai-generated-music-to-distinguish-human-assisted-tracks-11796703654834.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
-            <div class="script-box" id="script-5" hidden>Technology leaders including Nvidia, Microsoft, and OpenAI are joining forces in a new industry consortium aimed at making artificial intelligence agents interoperable. The initiative is designed to allow information, context, and resources to transfer smoothly across different AI systems. By breaking down walled gardens, the move gives consumers more flexibility when picking software tools while letting enterprises reuse complex workflows and documents without redundant engineering work.</div>
+            <div class="script-box" id="script-6" hidden>In technology and artificial intelligence, the music generation platform Suno is preparing to introduce a new labeling system for tracks created using artificial intelligence. The proposed tags will distinguish between music generated entirely by algorithms and tracks where human artists utilized AI tools as assistance. As streaming platforms face mounting pressure from record labels and copyright holders over synthetic audio, this initiative aims to bring greater transparency to digital music distribution.</div>
           </div>
         </article>
         
-        <article class="story-card" id="story-6" data-category="Finance &amp; Markets" data-story-id="6">
+        <article class="story-card" id="story-7" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="7">
           <div>
             <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
-              <span class="cat-badge ">#6 · Finance &amp; Markets</span>
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Why Apcotex Industries shares jumped 15% in a week? What&#x27;s driving the stock rally and should you buy?" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
             </div>
             <div class="card-body">
               <div class="source-line">Finance, Markets &amp; Investing</div>
-              <h2>Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX</h2>
-              <p>Tesla and SpaceX have officially ended their merger negotiations after failing to reach a consensus on key commercial terms, notably including valuation disparities. Following the breakdown of talks, Tesla shares recorded their largest monthly decline, tumbling over ten percent and wiping out roughly one hundred sixty-eight billion dollars in market value in a single trading session.</p>
+              <h2>Why Apcotex Industries shares jumped 15% in a week? What&#x27;s driving the stock rally and should you buy?</h2>
+              <p>Shares of Apcotex Industries rallied significantly on the National Stock Exchange, climbing from four hundred eighty-three rupees to five hundred fifty-five rupees per share over the course of a single week. Market analysts attribute the surge to strong buying momentum and positive sector outlooks. Investors are closely evaluating whether current valuations offer a sustainable entry point for medium-term gains.</p>
             </div>
           </div>
           <div>
             <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_6.mp3" data-audio-title="Story #6: Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
-              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
-              <a class="btn-source" href="https://www.livemint.com/market/stock-market-news/tesla-stock-registers-biggest-monthly-loss-of-10-as-elon-musk-terminates-merger-talks-with-spacex-details-here-11796697038379.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_7.mp3" data-audio-title="Story #7: Why Apcotex Industries shares jumped 15% in a week? What&#x27;s driving the stock rally and should you buy?" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://www.livemint.com/market/stock-market-news/why-apcotex-industries-shares-jumped-15-in-a-week-whats-driving-the-stock-rally-and-should-you-buy-what-experts-say-11796708141841.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
-            <div class="script-box" id="script-6" hidden>Tesla shares suffered their steepest monthly loss yet, dropping over ten percent after Elon Musk officially terminated merger discussions with SpaceX. The high-profile all stock deal collapsed after committees from both companies failed to bridge valuation gaps and key terms. The sharp sell-off wiped out nearly one hundred sixty-eight billion dollars in market value in a single day, leaving Wall Street analysts to ponder whether future discussions might resume if market conditions shift.</div>
+            <div class="script-box" id="script-7" hidden>In finance and markets, Apcotex Industries shares have caught investor attention after rallying roughly fifteen percent over the past week on the National Stock Exchange, moving from four hundred eighty-three rupees up to five hundred fifty-five rupees. Market analysts point to robust buying interest and positive sector fundamentals as key drivers behind the rally. While short-term momentum remains strong, financial advisors recommend that investors evaluate overall portfolio exposure before jumping into mid-cap chemical stocks.</div>
           </div>
         </article>
         
-        <article class="story-card" id="story-7" data-category="Business &amp; Trends" data-story-id="7">
+        <article class="story-card" id="story-8" data-category="Business &amp; Trends" data-slot="Morning" data-story-id="8">
           <div>
             <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Who is TK Kurien? Premji Invest CEO to retire after a decade; Ravi Kiran Vadapally to take over" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
-              <span class="cat-badge ">#7 · Business &amp; Trends</span>
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="These three Indian defence firms enter world’s top 100 arms producers as global revenues hit record $766 billion" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · Business &amp; Trends</span>
+              <span class="slot-badge">Morning</span>
             </div>
             <div class="card-body">
               <div class="source-line">Business, Jobs &amp; Customer Trends</div>
-              <h2>Who is TK Kurien? Premji Invest CEO to retire after a decade; Ravi Kiran Vadapally to take over</h2>
-              <p>TK Kurien is set to step down from his role as chief executive officer and managing partner of Premji Invest on April 1, 2027, concluding a decade of leadership at the prominent investment firm. He will be succeeded by the firm&#x27;s current chief financial officer, Ravi Kiran Vadapally.</p>
+              <h2>These three Indian defence firms enter world’s top 100 arms producers as global revenues hit record $766 billion</h2>
+              <p>Three major Indian defense enterprises—Hindustan Aeronautics, Bharat Electronics, and Mazagon Dock Shipbuilders—have secured positions in the global top one hundred arms producers list compiled by SIPRI. Their combined arms revenues rose by 7.7 percent to reach eight billion dollars in 2025. Meanwhile, total global arms revenues for the top one hundred producers hit a historic high of 766 billion dollars.</p>
             </div>
           </div>
           <div>
             <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_7.mp3" data-audio-title="Story #7: Who is TK Kurien? Premji Invest CEO to retire after a decade; Ravi Kiran Vadapally to take over" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
-              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
-              <a class="btn-source" href="https://www.livemint.com/companies/people/who-is-tk-kurien-premji-invest-ceo-to-retire-after-a-decade-ravi-kiran-vadapally-to-take-over-11796699859143.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
-            </div>
-            <div class="script-box" id="script-7" hidden>A major leadership transition is ahead at Premji Invest as long-serving chief executive officer TK Kurien prepares to step down on April first of next year, following a decade at the helm. He will hand over leadership responsibilities to the firm&#x27;s chief financial officer, Ravi Kiran Vadapally. Under Kurien&#x27;s leadership, Premji Invest expanded its footprint significantly across public and private markets, establishing itself as a premier institutional investor in India and globally.</div>
-          </div>
-        </article>
-        
-        <article class="story-card" id="story-8" data-category="Chennai &amp; Bengaluru" data-story-id="8">
-          <div>
-            <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Tiger sighted on Chennai highway 4 days after escape, NSG commandos join hunt" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
-              <span class="cat-badge ">#8 · Chennai &amp; Bengaluru</span>
-            </div>
-            <div class="card-body">
-              <div class="source-line">India Today</div>
-              <h2>Tiger sighted on Chennai highway 4 days after escape, NSG commandos join hunt</h2>
-              <p>A high-stakes wildlife search operation intensified in Tamil Nadu as a tiger that escaped from the Vandalur zoo was sighted on a nearby highway for the second time in forty-eight hours. National Security Guard commandos and forest department teams have joined the extensive hunt, prompting authorities to designate the Vandalur taluk as a no-drone red zone and shut down local schools and colleges.</p>
-            </div>
-          </div>
-          <div>
-            <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_8.mp3" data-audio-title="Story #8: Tiger sighted on Chennai highway 4 days after escape, NSG commandos join hunt" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_8.mp3" data-audio-title="Story #8: These three Indian defence firms enter world’s top 100 arms producers as global revenues hit record $766 billion" onclick="playStoryFromBtn(this)">▶ Listen</button>
               <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
-              <a class="btn-source" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNSXRFUV9vaGVmY3RIeUl3dnhqNHpQUDk0MG1DSXVBaXF2SnVhdHFvN3lWSnU4STd2UDZSdXFhNDh4bGx1djUzcUd6YUhGSGtueERoY2kzazFZY2xDV2Z6MG5FWDFqSGhzanRGLWJrUWZZbERZb1dCUUVJdVFNbmdkRmJBMVZiZXh4bEh3cGo5em5USEVyV3lUdDhTMHludXdlZEhWU0RpemVDeUYyMFdNS19sV2lWTTd4OTlqeXJobUVJUTZk0gHKAUFVX3lxTE5abVN4RUJEM0U5bXhKd3ZYeW9rMTQtNHpqN202MllsQ3hOLUF0d0dxMWhmS1NuWER4S1dtOGJFQ05laTFvM1BtUlA3NklOMHhwWmdGc0NhVTlTYk15Vk5XbmJEbXkyNGxha1k5cGhRelRybjM4MklMSEsxbTJVNE9mb1BDb19MeUJpenFYUTYzTmhPVUZtWFVYSzNrYU5ZX25ORGlmSUkxT2N4UEZZcE1vWlB2NW5FTmUzUVFOSTVJcWtxZGdFR2ZvdkE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+              <a class="btn-source" href="https://www.livemint.com/companies/news/these-three-indian-defence-firms-enter-world-s-top-100-arms-producers-as-global-revenues-hit-record-766-billion-11796707364084.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
-            <div class="script-box" id="script-8" hidden>Wildlife authorities and law enforcement in Tamil Nadu have stepped up a massive search operation after an escaped tiger from the Vandalur zoo was spotted again on a highway near Chennai. With National Security Guard commandos and specialized forest trackers joining the mission, the surrounding taluk has been declared a no-drone red zone. Local administrations have suspended traffic in affected areas and ordered the temporary closure of schools and colleges to ensure public safety while search teams work to tranquilize and capture the animal.</div>
+            <div class="script-box" id="script-8" hidden>In business and industry trends, three premier Indian defense firms have officially entered the global top one hundred arms producers list published by the Stockholm International Peace Research Institute. Hindustan Aeronautics, Bharat Electronics, and Mazagon Dock Shipbuilders saw their combined arms revenues grow by seven point seven percent to reach eight billion dollars in twenty twenty-five. Globally, the top one hundred arms producers recorded a historic high of seven hundred sixty-six billion dollars, underscored by rising international defense spending.</div>
           </div>
         </article>
         
-        <article class="story-card" id="story-9" data-category="Finance &amp; Markets" data-story-id="9">
+        <article class="story-card" id="story-9" data-category="Fitness &amp; Health" data-slot="Morning" data-story-id="9">
           <div>
             <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed&#x27;s rate hike buzz" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
-              <span class="cat-badge ">#9 · Finance &amp; Markets</span>
+              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Is Bone Density Linked to Diet? It May Come Down to Body Size" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · Fitness &amp; Health</span>
+              <span class="slot-badge">Morning</span>
             </div>
             <div class="card-body">
-              <div class="source-line">Finance, Markets &amp; Investing</div>
-              <h2>Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed&#x27;s rate hike buzz</h2>
-              <p>Gold and silver prices opened higher on the Multi Commodity Exchange in India, with gold rates successfully reclaiming the psychological threshold of one lakh thirty thousand rupees per ten grams. Precious metals found support as traders weighed global macroeconomic indicators and anticipated potential United States Federal Reserve monetary policy moves.</p>
+              <div class="source-line">Fitness, Health &amp; Nutrition</div>
+              <h2>Is Bone Density Linked to Diet? It May Come Down to Body Size</h2>
+              <p>Recent health research investigates the complex relationship between plant-based diets, body weight, and bone mineral density. Studies indicate that individuals following strict plant-based diets often have lower body mass indices, which can sometimes impact bone mass measurements. Experts emphasize that maintaining adequate nutrient intake and balanced physical activity remains essential for preventing osteoporosis.</p>
             </div>
           </div>
           <div>
             <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_9.mp3" data-audio-title="Story #9: Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed&#x27;s rate hike buzz" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_9.mp3" data-audio-title="Story #9: Is Bone Density Linked to Diet? It May Come Down to Body Size" onclick="playStoryFromBtn(this)">▶ Listen</button>
               <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
-              <a class="btn-source" href="https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-8-december-2026-mcx-gold-silver-rates-in-india-shine-amid-25-bps-us-feds-rate-hike-buzz-11796700877857.html" target="_blank" rel="noopener noreferrer">Source ↗</a>
+              <a class="btn-source" href="https://nutritionfacts.org/blog/is-bone-density-linked-to-diet-it-may-come-down-to-body-size/" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
-            <div class="script-box" id="script-9" hidden>Precious metals started the week on a firm note in domestic commodity markets as Multi Commodity Exchange gold rates opened higher and regained the psychological milestone of one lakh thirty thousand rupees per ten grams. Silver prices also saw positive momentum. Analysts note that market participants are closely monitoring global cues, including ongoing discussions around United States Federal Reserve interest rate adjustments and currency fluctuations, which continue to drive safe-haven demand.</div>
+            <div class="script-box" id="script-9" hidden>In health and nutrition, new dietary studies are exploring whether bone mineral density is directly linked to plant-based diets, suggesting that overall body size plays a mediating role. Researchers note that individuals adopting strict vegetarian or vegan diets often maintain lower body mass indices, a factor that can sometimes correlate with reduced bone mass measurements if calcium and vitamin intake are not properly managed. Health experts continue to stress balanced nutrition and weight-bearing exercise to safeguard long-term skeletal health.</div>
           </div>
         </article>
         
-        <article class="story-card" id="story-10" data-category="Books &amp; Music" data-story-id="10">
+        <article class="story-card" id="story-10" data-category="Corporate Style" data-slot="Morning" data-story-id="10">
           <div>
             <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="This Week in Literary History: The Darkroom Collective is Born at James Baldwin’s Memorial Service" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
-              <span class="cat-badge ">#10 · Books &amp; Music</span>
-            </div>
-            <div class="card-body">
-              <div class="source-line">Books &amp; Music</div>
-              <h2>This Week in Literary History: The Darkroom Collective is Born at James Baldwin’s Memorial Service</h2>
-              <p>Literary archives highlight the formation of the Darkroom Collective, which originated among young writers who gathered following the memorial service for acclaimed author James Baldwin in December 1987. The collective went on to become a vibrant nurturing ground for Black writers and poets in the literary community.</p>
-            </div>
-          </div>
-          <div>
-            <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_10.mp3" data-audio-title="Story #10: This Week in Literary History: The Darkroom Collective is Born at James Baldwin’s Memorial Service" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
-              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
-              <a class="btn-source" href="https://lithub.com/this-week-in-literary-history-the-darkroom-collective-is-born-at-james-baldwins-memorial-service/" target="_blank" rel="noopener noreferrer">Source ↗</a>
-            </div>
-            <div class="script-box" id="script-10" hidden>Reflecting on literary history this week, scholars look back at the origins of the Darkroom Collective, which was born in the days following the memorial service held for legendary writer James Baldwin in December 1987. A group of young writers and artists who attended the service in Massachusetts decided to create a communal reading and writing space. That impromptu gathering blossomed into an influential workshop hub that supported and launched the careers of numerous prominent Black poets and authors.</div>
-          </div>
-        </article>
-        
-        <article class="story-card" id="story-11" data-category="Corporate Workwear &amp; Style" data-story-id="11">
-          <div>
-            <div class="thumb-wrap">
-              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Instead of Ankle Boots, Fashion People Are Wearing This Winter Shoe Trend With Tights and Minidresses" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
-              <span class="cat-badge ">#11 · Corporate Workwear &amp; Style</span>
+              <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Coffee Break: Fluffy Scarf" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · Corporate Style</span>
+              <span class="slot-badge">Morning</span>
             </div>
             <div class="card-body">
               <div class="source-line">Corporate Workwear &amp; Style</div>
-              <h2>Instead of Ankle Boots, Fashion People Are Wearing This Winter Shoe Trend With Tights and Minidresses</h2>
-              <p>Winter footwear trends are shifting away from traditional ankle boots toward statement styles paired with tights and minidresses, according to recent fashion roundups. Style commentators highlight lace-up heeled boots and alternative silhouettes as preferred choices among trendsetters for seasonal evening wear and professional social events.</p>
+              <h2>Coffee Break: Fluffy Scarf</h2>
+              <p>Retailers have launched major sitewide promotions featuring seasonal cold-weather accessories, highlighted by cozy, textured scarves. Style editors note that tactile layering pieces remain a popular choice for professional wardrobes during winter months. Many brands are offering complimentary shipping alongside these promotional markdowns.</p>
             </div>
           </div>
           <div>
             <div class="card-footer">
-              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_11.mp3" data-audio-title="Story #11: Instead of Ankle Boots, Fashion People Are Wearing This Winter Shoe Trend With Tights and Minidresses" onclick="playStoryFromBtn(this)">
-                ▶ Listen
-              </button>
-              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
-              <a class="btn-source" href="https://www.whowhatwear.com/fashion/celebrity-style/olivia-rodrigo-lace-up-heeled-boots" target="_blank" rel="noopener noreferrer">Source ↗</a>
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_10.mp3" data-audio-title="Story #10: Coffee Break: Fluffy Scarf" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://corporette.com/loft-fluffy-scarf/" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
-            <div class="script-box" id="script-11" hidden>Style trend analysts report a noticeable pivot in winter footwear preferences as fashion circles move away from standard ankle boots in favor of bolder statement shoes paired with opaque tights and minidresses. From lace-up heeled boots to structured knee-highs, stylists note that these footwear choices add texture and drama to cold-weather outfits while remaining popular staples for both street style and evening gatherings.</div>
+            <div class="script-box" id="script-10" hidden>In corporate style and workplace trends, major fashion retailers are rolling out extensive sitewide sales on seasonal accessories, with cozy, textured scarves taking center stage. Style commentators highlight that tactile layering pieces offer an effortless way to upgrade professional winter workwear without compromising on comfort. Several prominent apparel brands are also pairing these promotional discounts with complimentary shipping offers for online shoppers.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="Books &amp; Music" data-slot="Morning" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Zee Music Company records over 400 releases across 12 languages in 2026" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · Books &amp; Music</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Books &amp; Music</div>
+              <h2>Zee Music Company records over 400 releases across 12 languages in 2026</h2>
+              <p>Zee Music Company has announced a milestone of recording over four hundred music releases spanning twelve different languages throughout twenty twenty-six. The extensive catalog reflects the company&#x27;s aggressive expansion across regional Indian music markets. Industry analysts attribute the diverse output to rising digital streaming demand across linguistic demographics.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-08/story_11.mp3" data-audio-title="Story #11: Zee Music Company records over 400 releases across 12 languages in 2026" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVZTb2JRUl9XeUc0Qnh3Q0huQnlGVUVHS3dOYUpwZVg5MV9CdHBtcVhtcGc4ZEh2YUp5bE5KUG1iT2RvV19yUXBKLUp3a2dHTzg4NFA1REh5eGJFQVZNNzlVZGU2akdiU3IxU01RZVRuVjJvMU04OHllU3p4M0RTWDlOU05hNVZOMGJZNlNmdElvZG84akFDWFFLVS1mMlNpVkdfako0dU1ZSjZ2?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>In books and music, Zee Music Company has crossed a major milestone by recording more than four hundred musical releases across twelve different languages during the year twenty twenty-six. The expansive catalog highlights the company&#x27;s strategic push into regional music markets across India, catering to rapidly growing digital streaming audiences. Industry experts note that multilingual content production has become a primary driver of growth for major record labels in the country.</div>
           </div>
         </article>
         
@@ -830,13 +892,10 @@
   </div>
 
   <script>
-    const storiesData = [{"id": 1, "category": "Hot Topic", "headline": "India PM Modi to visit Czech Republic, Canada, US, Belgium from December 10-17", "newsletter_summary": "Prime Minister Narendra Modi is scheduled to visit the Czech Republic, Canada, the United States, and Belgium from December 10 to 17. The high-profile diplomatic tour includes discussions on liquefied natural gas, crude oil opportunities in a renewed ministerial energy dialogue, and intensive talks to conclude a proposed free trade agreement with Canada, alongside high-stakes meetings during his upcoming Florida visit.", "deep_dive_audio_script": "Prime Minister Narendra Modi is embarking on an extensive diplomatic tour from December tenth to the seventeenth, visiting the Czech Republic, Canada, the United States, and Belgium. Officials indicate that energy cooperation, covering liquefied natural gas, petroleum, and crude, will feature prominently in renewed ministerial dialogues with Canada alongside negotiations aimed at concluding a proposed free trade agreement. Ahead of his arrival in Florida, United States officials have also hinted at positive developments regarding a bilateral trade pact. Analysts are closely watching the schedule to see how these engagements shape bilateral economic ties and security frameworks amidst shifting global trade dynamics.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzl5Y3hjeFNZcTNTeUNlMUlxM0JQQi03YVl2bDFTblB2VmxieFB4cHZjUVFvZHNKekNyTDhkdHdUQzliaWZpRXlBRDM1VDdXUzFTSHYyN3hIRE9lZUFfVkhwd1F0U2xyUTVTMEM4bll3anVhdHcwNHBRQm1fU1VxcmtEakpsZXNVVzRLdmlkM1Y1MUZKbm9BYzlwZ2Y0TzZyanlJT2Z0aVh5Z3ExSE0tb3ZGSkV6dw?oc=5", "article_excerpt": "Prime Minister Narendra Modi is scheduled to visit the Czech Republic, Canada, the United States, and Belgium from December 10 to 17. The high-profile diplomatic tour includes discussions on liquefied natural gas, crude oil opportunities in a renewed ministerial energy dialogue, and intensive talks to conclude a proposed free trade agreement with Canada, alongside high-stakes meetings during his upcoming Florida visit...."}, {"id": 2, "category": "Hot Topic", "headline": "Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory", "newsletter_summary": "Recent election results in Ladakh have delivered a strong message from the electorate, signaling that voters expect tangible administrative and developmental steps rather than cosmetic measures in the Union Territory. Political analysts note that the outcome highlights ongoing aspirations for greater local representation and accountability in regional governance structures.", "deep_dive_audio_script": "Voters in Ladakh have delivered a resounding message at the ballot box, signaling that only concrete administrative steps and genuine developmental reforms will suffice in the Union Territory. Commentary from various regional analysts emphasizes that the election results reflect local frustrations with perceived delays in fulfilling political and economic promises. Observers note that political parties will need to treat these outcomes as a serious responsibility rather than a routine electoral victory, focusing intently on regional autonomy, employment, and sustainable development.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRlZ5Qzd1VzlodmdXVzZmUlJBVU5yaGlVVktpWFJYSk5KNE9ZdkNuc1FhUno3TGotQmxCX0Q5T21TTXFQSGxEVG9PWjFBYk12alVuOGJkd244YldlX0laYVBwRkRQR2xSWlZrVkhzRkhQOXB2cDlidTBaSkRkdkhOOFFYcjIySkw5LU5WcFZhZ0JYTDZGRjN6QmxPREtqdXVOOE1QNWFOSFVGYnp0Wi1SMlZ6bGd5V2tITkFMblZsdHUwRXlKUnIxQ2NYVjVpcWtERzZRUkp0RXYxUDh3VDlKbjVmb2tRRURDX2VrbTR2SldEQzY5SGxkY01peldlWjjSAYYCQVVfeXFMTkNTTnV5S0h5X0IzZm5HUXBMRk9tQk9xWmFvaG5lWlE5TlgxbUlrMGpMVHI5OVlWU0NDSndOMUt3MkNYM194SkNYZFFWeDlkc3ZhM0xsN2tjSkpCT1NiY21kTGVsUEJLZXMtbzhYUkNPbU9UX3IzcEViZlcxenQ3SklnWWkyaV9jcWlzby1xbVk4MnFOUFJFaG1ReVFHV3lkQ250eGMydXlhY2JOV0RSMGRVRWRyMEJpM1VtM1JiRjhvRllnNUttU1BWMF9PeFFLY21EdWFZSm9xLXRYV2tvWHBpckFtY3VmQTFnZ0RjUjdkU2dsRmRLTUpWNnUyX3JTODhoeXlOZw?oc=5", "article_excerpt": "Recent election results in Ladakh have delivered a strong message from the electorate, signaling that voters expect tangible administrative and developmental steps rather than cosmetic measures in the Union Territory. Political analysts note that the outcome highlights ongoing aspirations for greater local representation and accountability in regional governance structures...."}, {"id": 3, "category": "Hot Topic", "headline": "India-Bangladesh tensions rise as Dhaka says 9 Indian UAVs entered its airspace, puts forces on alert", "newsletter_summary": "Bilateral tensions between India and Bangladesh escalated after Dhaka claimed that nine suspected Indian UAVs violated its airspace. In response, Bangladeshi authorities have placed their military forces on high alert, marking a fresh strain in diplomatic and security ties between the neighboring countries.", "deep_dive_audio_script": "Diplomatic ties between New Delhi and Dhaka have encountered a fresh hurdle following allegations by Bangladesh that nine suspected Indian uncrewed aerial vehicles violated its airspace. Security establishments in Dhaka have subsequently placed military forces on heightened alert. While official channels continue to evaluate the situation, defense analysts are closely watching developments to see how both nations manage this unexpected friction point along an already sensitive frontier.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZTNsV3lsdU1iR25MM3E0TEcwZncyY2gwWG8yd216V3E5SnNrT3J6aTU4MFIyWlR6cTlPS1ZMYzNsYWNyZHQ2T2ZaRlJaV2toeHRXeV84Zl82U0o1bVlNWUQ4Tkt3LVN3dXBZVEV3VU5oRE5BYjRXb1JieVl1N0JqT1VwYVhqc283UWJadXZoVFJjS2xZckxtMHcxN0ZPRk5MNjJWOFAxVlFoVW5HS3hGZG1tM2hJbEI0VUc2NEFYY1RxczNpdDU5V3I3VHpxTmhwX283M000YWd3QXpDUlRYbFVudW0yV09oVHhkTDhR?oc=5", "article_excerpt": "Bilateral tensions between India and Bangladesh escalated after Dhaka claimed that nine suspected Indian UAVs violated its airspace. In response, Bangladeshi authorities have placed their military forces on high alert, marking a fresh strain in diplomatic and security ties between the neighboring countries...."}, {"id": 4, "category": "Business & Trends", "headline": "Bharat Forge-led consortium wins Rs 15,000 crore project to develop India's fifth-generation fighter jets", "newsletter_summary": "A consortium led by Bharat Forge has successfully outbid competitors to secure a fifteen thousand crore rupee contract to develop India's fifth-generation fighter jets under the Advanced Medium Combat Aircraft program. The consortium will build five aircraft prototypes in collaboration with the Defence Research and Development Organisation's Aeronautical Development Agency.", "deep_dive_audio_script": "In a major boost to indigenous defense manufacturing, a consortium led by Bharat Forge has won a fifteen thousand crore rupee contract to develop India's fifth-generation stealth fighter jets under the Advanced Medium Combat Aircraft initiative. Outbidding rival contenders by a notable margin, the consortium will construct five fighter prototypes alongside the Defence Research and Development Organisation's Aeronautical Development Agency. This landmark project is expected to significantly strengthen the Indian Air Force's operational capabilities and accelerate domestic high-tech aerospace engineering.", "source_name": "Telegraph India", "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTlVERWkwVTV1d2M4RGZlcC1LN1d5TUNMTUpKZmJpbkJVdHY0Z05aT3o2RlFMM0xJWW81UnZiWXFWZHpRZHNSZEVCOTNsZ1RqOWluaWpHQ2FkeEhZUjVDQy0zVGVrVWRzdUJEMkxZbnBzLXJ2WldDREdxeXhLbzZZa2ZVZ1NXbTEyRm9PWVZxUFJmTGhMSUU5aElSUmd5NUZUZmd4Njl5Ukc4R1k2ZjNjUFhvVWcxbVFjREc1ZVdfY1R4Q2VyZVN3UnJzS051Y1ctRWZLTmJZZV9kejVqNkh0SkNVdVlhNFnSAewBQVVfeXFMTW5IaDdxdVZiUnMydW1BcTcyQ25CUlNhY0pRTENFYjk0dkVUbVp6SWc2bWZoLWV5Q1N0Y2VLR0taWWljUUhnY0ktWC1YM0JTYmh5clJ4cTE5UU9XZkhhOHlrV0FlZ0c0OWhnMDZWWVJRTGVtVkhVYndqTnp4cGpLRFlVNjJHeXFsR09pQkk0TGNfQ2w1NU1XWlBieTRhYnkxbnpvVmhxeEVVTHJacElKVXIyV1JEU3dvWWhMSThvbHQ5dmF6WUJxSUJrWWIxTEtFSVRNbnhzVmpjUjdUbXU3X0NYQlEyUzRwaGN1VHE?oc=5", "article_excerpt": "A consortium led by Bharat Forge has successfully outbid competitors to secure a fifteen thousand crore rupee contract to develop India's fifth-generation fighter jets under the Advanced Medium Combat Aircraft program. The consortium will build five aircraft prototypes in collaboration with the Defence Research and Development Organisation's Aeronautical Development Agency...."}, {"id": 5, "category": "Tech & AI", "headline": "Nvidia, Microsoft, OpenAI to form a consortium to make AI agents interoperable: What we know so far", "newsletter_summary": "Microsoft, Nvidia, OpenAI, and Notion are backing a new initiative designed to make information and resources transferable across different artificial intelligence agents. The collaborative effort aims to provide users with greater flexibility in selecting AI tools while allowing businesses to seamlessly reuse instructions, skills, and documents.", "deep_dive_audio_script": "Technology leaders including Nvidia, Microsoft, and OpenAI are joining forces in a new industry consortium aimed at making artificial intelligence agents interoperable. The initiative is designed to allow information, context, and resources to transfer smoothly across different AI systems. By breaking down walled gardens, the move gives consumers more flexibility when picking software tools while letting enterprises reuse complex workflows and documents without redundant engineering work.", "source_name": "Tech & AI", "source_url": "https://www.livemint.com/ai/artificial-intelligence/nvidia-microsoft-openai-to-form-a-consortium-to-make-ai-agents-interoperable-what-we-know-so-far-11796702912649.html", "article_excerpt": "Leading US tech giants, including Microsoft, Nvidia and OpenAI, are forming a consortium to help users exchange data between different artificial intelligence (AI) agents, according to a letter posted on the initiative's website on Monday (local time).\nProductivity startup Notion is also part of the consortium, which has committed to expanding support for new and existing standards that allow data and context to be shared across agents.\nThe companies have circulated an open letter inviting other firms to participate in the initiative. However, Bloomberg News, which first reported the development, noted that AI software developers could also improve compatibility through an application progra..."}, {"id": 6, "category": "Finance & Markets", "headline": "Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX", "newsletter_summary": "Tesla and SpaceX have officially ended their merger negotiations after failing to reach a consensus on key commercial terms, notably including valuation disparities. Following the breakdown of talks, Tesla shares recorded their largest monthly decline, tumbling over ten percent and wiping out roughly one hundred sixty-eight billion dollars in market value in a single trading session.", "deep_dive_audio_script": "Tesla shares suffered their steepest monthly loss yet, dropping over ten percent after Elon Musk officially terminated merger discussions with SpaceX. The high-profile all stock deal collapsed after committees from both companies failed to bridge valuation gaps and key terms. The sharp sell-off wiped out nearly one hundred sixty-eight billion dollars in market value in a single day, leaving Wall Street analysts to ponder whether future discussions might resume if market conditions shift.", "source_name": "Finance, Markets & Investing", "source_url": "https://www.livemint.com/market/stock-market-news/tesla-stock-registers-biggest-monthly-loss-of-10-as-elon-musk-terminates-merger-talks-with-spacex-details-here-11796697038379.html", "article_excerpt": "Tesla and SpaceX have ended discussions over a potential merger of Elon Musk’s companies after failing to reach an agreement on key terms, including valuation, according to a Bloomberg report.\nThe decision was disclosed in separate regulatory filings on Monday. The special committees set up by both companies to evaluate a possible combination have also been dissolved, bringing an end to negotiations that had raised expectations of one of the biggest corporate mergers ever.\nTesla shares plunged 10.36% in Monday’s regular trading session following the announcement, while SpaceX shares declined 2.89%. Tesla stock fell as much as 13% shortly after the market opened, while SpaceX shares were down..."}, {"id": 7, "category": "Business & Trends", "headline": "Who is TK Kurien? Premji Invest CEO to retire after a decade; Ravi Kiran Vadapally to take over", "newsletter_summary": "TK Kurien is set to step down from his role as chief executive officer and managing partner of Premji Invest on April 1, 2027, concluding a decade of leadership at the prominent investment firm. He will be succeeded by the firm's current chief financial officer, Ravi Kiran Vadapally.", "deep_dive_audio_script": "A major leadership transition is ahead at Premji Invest as long-serving chief executive officer TK Kurien prepares to step down on April first of next year, following a decade at the helm. He will hand over leadership responsibilities to the firm's chief financial officer, Ravi Kiran Vadapally. Under Kurien's leadership, Premji Invest expanded its footprint significantly across public and private markets, establishing itself as a premier institutional investor in India and globally.", "source_name": "Business, Jobs & Customer Trends", "source_url": "https://www.livemint.com/companies/people/who-is-tk-kurien-premji-invest-ceo-to-retire-after-a-decade-ravi-kiran-vadapally-to-take-over-11796699859143.html", "article_excerpt": "TK Kurien, the chief executive officer (CEO) and Managing Partner at Premji Invest, one of India's largest investment firms, is stepping down from his position after nearly a decade at the helm of the company, which manages over $20 billion for software tycoon Azim Premji.\nBloomberg reported the development on Tuesday, citing a company statement, adding that Kurien will step down on April 1, 2027, and will be succeeded by Ravi Kiran Vadapally, chief financial officer.\nTK Kurien played a key role in transforming Premji’s Bengaluru-based family office into an investment firm with a global presence. In a statement, Premji said, \"In the decade since TK joined Premji Invest, our assets under mana..."}, {"id": 8, "category": "Chennai & Bengaluru", "headline": "Tiger sighted on Chennai highway 4 days after escape, NSG commandos join hunt", "newsletter_summary": "A high-stakes wildlife search operation intensified in Tamil Nadu as a tiger that escaped from the Vandalur zoo was sighted on a nearby highway for the second time in forty-eight hours. National Security Guard commandos and forest department teams have joined the extensive hunt, prompting authorities to designate the Vandalur taluk as a no-drone red zone and shut down local schools and colleges.", "deep_dive_audio_script": "Wildlife authorities and law enforcement in Tamil Nadu have stepped up a massive search operation after an escaped tiger from the Vandalur zoo was spotted again on a highway near Chennai. With National Security Guard commandos and specialized forest trackers joining the mission, the surrounding taluk has been declared a no-drone red zone. Local administrations have suspended traffic in affected areas and ordered the temporary closure of schools and colleges to ensure public safety while search teams work to tranquilize and capture the animal.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSXRFUV9vaGVmY3RIeUl3dnhqNHpQUDk0MG1DSXVBaXF2SnVhdHFvN3lWSnU4STd2UDZSdXFhNDh4bGx1djUzcUd6YUhGSGtueERoY2kzazFZY2xDV2Z6MG5FWDFqSGhzanRGLWJrUWZZbERZb1dCUUVJdVFNbmdkRmJBMVZiZXh4bEh3cGo5em5USEVyV3lUdDhTMHludXdlZEhWU0RpemVDeUYyMFdNS19sV2lWTTd4OTlqeXJobUVJUTZk0gHKAUFVX3lxTE5abVN4RUJEM0U5bXhKd3ZYeW9rMTQtNHpqN202MllsQ3hOLUF0d0dxMWhmS1NuWER4S1dtOGJFQ05laTFvM1BtUlA3NklOMHhwWmdGc0NhVTlTYk15Vk5XbmJEbXkyNGxha1k5cGhRelRybjM4MklMSEsxbTJVNE9mb1BDb19MeUJpenFYUTYzTmhPVUZtWFVYSzNrYU5ZX25ORGlmSUkxT2N4UEZZcE1vWlB2NW5FTmUzUVFOSTVJcWtxZGdFR2ZvdkE?oc=5", "article_excerpt": "A high-stakes wildlife search operation intensified in Tamil Nadu as a tiger that escaped from the Vandalur zoo was sighted on a nearby highway for the second time in forty-eight hours. National Security Guard commandos and forest department teams have joined the extensive hunt, prompting authorities to designate the Vandalur taluk as a no-drone red zone and shut down local schools and colleges...."}, {"id": 9, "category": "Finance & Markets", "headline": "Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed's rate hike buzz", "newsletter_summary": "Gold and silver prices opened higher on the Multi Commodity Exchange in India, with gold rates successfully reclaiming the psychological threshold of one lakh thirty thousand rupees per ten grams. Precious metals found support as traders weighed global macroeconomic indicators and anticipated potential United States Federal Reserve monetary policy moves.", "deep_dive_audio_script": "Precious metals started the week on a firm note in domestic commodity markets as Multi Commodity Exchange gold rates opened higher and regained the psychological milestone of one lakh thirty thousand rupees per ten grams. Silver prices also saw positive momentum. Analysts note that market participants are closely monitoring global cues, including ongoing discussions around United States Federal Reserve interest rate adjustments and currency fluctuations, which continue to drive safe-haven demand.", "source_name": "Finance, Markets & Investing", "source_url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-8-december-2026-mcx-gold-silver-rates-in-india-shine-amid-25-bps-us-feds-rate-hike-buzz-11796700877857.html", "article_excerpt": "Gold, silver rates today, 8 December 2026: Amid 25 bps US Fed rate hike buzz, gold and silver prices today in India witnessed some buying interest on the Multi Commodity Exchange (MCX). The MCX gold rate today in India opened higher and soon regained the psychological ₹1,30,000 per 10 gm level. Likewise, the MCX silver rate today in India opened higher and came close to ₹1,61,000 per kg mark during the Opening Bell. In the international market, gold price today is around $3,815 per ounce, whereas silver price today is around $46 per ounce. 24 carat gold rate today in New Delhi is ₹1,31,010 per 10 gm, whereas 999 pure silver rate today in New Delhi is available at ₹1,62,000 per kg.\nHighlighti..."}, {"id": 10, "category": "Books & Music", "headline": "This Week in Literary History: The Darkroom Collective is Born at James Baldwin’s Memorial Service", "newsletter_summary": "Literary archives highlight the formation of the Darkroom Collective, which originated among young writers who gathered following the memorial service for acclaimed author James Baldwin in December 1987. The collective went on to become a vibrant nurturing ground for Black writers and poets in the literary community.", "deep_dive_audio_script": "Reflecting on literary history this week, scholars look back at the origins of the Darkroom Collective, which was born in the days following the memorial service held for legendary writer James Baldwin in December 1987. A group of young writers and artists who attended the service in Massachusetts decided to create a communal reading and writing space. That impromptu gathering blossomed into an influential workshop hub that supported and launched the careers of numerous prominent Black poets and authors.", "source_name": "Books & Music", "source_url": "https://lithub.com/this-week-in-literary-history-the-darkroom-collective-is-born-at-james-baldwins-memorial-service/", "article_excerpt": "This Week in Literary History: The Darkroom Collective is Born at James Baldwin’s Memorial Service\nThe End, and Beginning, of an Era\nThis first appeared in Lit Hub’s Literary History newsletter—sign up here.\nJames Baldwin died, only 63, on December 1, 1987, in the south of France. A week later, on December 8, a memorial service was held for the great writer at the Cathedral of St. John the Divine in New York City. 4,000 of his friends, family members, and admirers filled the cathedral; Toni Morrison, Maya Angelou, and Amiri Baraka delivered eulogies; Odetta sang.\nAmidst the mourners were the poets Sharan Strange and Thomas Sayers Ellis, Harvard undergrads and housemates who had made the pilg..."}, {"id": 11, "category": "Corporate Workwear & Style", "headline": "Instead of Ankle Boots, Fashion People Are Wearing This Winter Shoe Trend With Tights and Minidresses", "newsletter_summary": "Winter footwear trends are shifting away from traditional ankle boots toward statement styles paired with tights and minidresses, according to recent fashion roundups. Style commentators highlight lace-up heeled boots and alternative silhouettes as preferred choices among trendsetters for seasonal evening wear and professional social events.", "deep_dive_audio_script": "Style trend analysts report a noticeable pivot in winter footwear preferences as fashion circles move away from standard ankle boots in favor of bolder statement shoes paired with opaque tights and minidresses. From lace-up heeled boots to structured knee-highs, stylists note that these footwear choices add texture and drama to cold-weather outfits while remaining popular staples for both street style and evening gatherings.", "source_name": "Corporate Workwear & Style", "source_url": "https://www.whowhatwear.com/fashion/celebrity-style/olivia-rodrigo-lace-up-heeled-boots", "article_excerpt": "Move over, ankle boots; there’s a new winter shoe trend in town. Knee-high, lace-up heeled boots will bring a little edge to even your frilliest minidresses. While performing at 2026 iHeartRadio Jingle Ball, Olivia Rodrigo wore Frye's Fynn Knee High Lace-Up Boots with a vintage silk chiffon babydoll dress from Chanel’s spring/summer 1991 collection. It's pretty much her signature combo: One part romance, one part utility.\nSadly, her exact boots and dress have sold out, but one element of her outfit is still in stock: her Jennifer Fisher Small Puffy Heart Leather Cord Necklace ($150). Rodrigo loves to reference the '90s and early 2000s, so I'm not surprised she chose this super cute choker ne..."}];
+    const storiesData = [{"id": 1, "category": "Hot Topic", "headline": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says", "newsletter_summary": "A Pakistani air strike in the southwestern Afghan province of Nimroz has resulted in the deaths of three Afghan soldiers, according to local officials. The strike follows heightened border tensions and renewed security operations following recent militant attacks. Regional monitors note that cross-border incidents have escalated significantly over recent months, creating diplomatic friction between Islamabad and Kabul.", "deep_dive_audio_script": "Turning to international developments, a Pakistani air strike has killed three Afghan soldiers in the southwestern border province of Nimroz, according to local officials. The strike comes amidst a sharp escalation in cross border tensions following recent militant attacks in the region. Observers note that military exchanges along the Durand Line have become increasingly frequent, raising serious concerns about regional stability between Islamabad and Kabul. Neither government has yet announced a diplomatic breakthrough to de-escalate the situation.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZU9lYkE1SVhrUXB4ME1ydjVMYUx5amJmU2VzVlNNR0lGY25yLWM2V1hGM21DRTZRbk00V0tnMVdPVFdQbjlQbFhHczRDRjduSDVSMVQydmpIS1Y4LVh0VUt3RlJkNlZ0UFZkWkhkR3JpXzFXYkJPbTBIR3pTdlhzQTdfVVc4UVNuYk9uMnpxQXVQUDhuWkktNjd6YVdvNk9aWk9HaklGTGJJNmlCMjZucVhhd9IBuAFBVV95cUxOZXF6SlZJWERFaXdpZU42VHpMUnpPWld3T01WN1ZwcDRzbVMxXzdIVmplSHhjMkNuWHUwRlFRZEdJNlkxV2pMVnk5XzN0WmN5VU04a1RGdnBqTGJ2dWRKQWo4bWpQUHFSYlJ6cUZNSEZ0UXl2bWNjLXIxejlSd2RDM08xa3l4WWt1anNXSm9rVy0wZ3BNZWhsYlRaVW9WbHZyZFVXTGkyMXNLQXZoTjllamliTmdqNXVV?oc=5", "article_excerpt": "A Pakistani air strike in the southwestern Afghan province of Nimroz has resulted in the deaths of three Afghan soldiers, according to local officials. The strike follows heightened border tensions and renewed security operations following recent militant attacks. Regional monitors note that cross-border incidents have escalated significantly over recent months, creating diplomatic friction between Islamabad and Kabul...."}, {"id": 2, "category": "Hot Topic", "headline": "India-US Trade Deal Next Week? US Ambassador Sergio Gor Drops A Big Hint", "newsletter_summary": "US Ambassador Sergio Gor has indicated that a bilateral trade pact between India and the United States could be finalized as early as next week. The potential agreement coincides with preparations for Prime Minister Narendra Modi's upcoming visit to Florida. Commerce and Industry Minister Piyush Goyal previously confirmed that both nations are working to finalize the first tranche of the agreement.", "deep_dive_audio_script": "Moving to trade and diplomacy, US Ambassador Sergio Gor has dropped a major hint that a bilateral trade deal between India and the United States could be finalized as early as next week. Speaking ahead of Prime Minister Narendra Modi is upcoming visit to Florida, the ambassador suggested that good things are on the horizon. Commerce Minister Piyush Goyal has also confirmed that both countries are actively working to finalize the first tranche of the trade pact, which is expected to boost economic cooperation significantly.", "source_name": "NDTV Profit", "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTUkyV2V1YjZBbEhraFF1bk91b25YX2ZSZy1LWXdHUWRkcGpPY2Y4eWxkNS1HQ0d3RjhxUWlraU0xOHAtbWdINzdOdzBwWHM1NWFFVDF6dlVReldRWDhwZk94Z20xcmhFcE5BZTFuME1MdlpKVjhFeDhQeUd4ZE4wYURWWDhUZkJzU0UzcGp2dnFPcEVfRFM4ZmhWdHYtVzVWV18xTlM5TdIBrwFBVV95cUxNbklTRHg5ZUF4VUZNQktmczRudkRaTkZTaVVwS1dMNDdZM3h6VEVPS2dVaHFRYU1BRmxTanJkYkVab3dNbU9BWkF6TFp2R2V1ZUVaQ2JpMFpQSEdQYk9TZEFuZzJlT1NFSElJQ0RrUS1sOF9vSlotLXNVWXVaNUhDQ1RnN0IxQUZxaWFvbk1fSEQ0ejlQZElvY1hOakpCb0w5WngwR2tlOUJ5SVpQRlpv?oc=5", "article_excerpt": "US Ambassador Sergio Gor has indicated that a bilateral trade pact between India and the United States could be finalized as early as next week. The potential agreement coincides with preparations for Prime Minister Narendra Modi's upcoming visit to Florida. Commerce and Industry Minister Piyush Goyal previously confirmed that both nations are working to finalize the first tranche of the agreement...."}, {"id": 3, "category": "Hot Topic", "headline": "Supreme Court Issues Notice On Plea Challenging Appointments Of CEC Gyanesh Kumar & Two Election Commissioners", "newsletter_summary": "The Supreme Court has issued notice on a public interest petition challenging the statutory appointments of Chief Election Commissioner Gyanesh Kumar and two other election commissioners. The petitioner has questioned the legal framework governing these high-level selections. The apex court has directed the Centre and the Election Commission to respond within a stipulated deadline.", "deep_dive_audio_script": "In legal news, the Supreme Court has issued notice on a plea challenging the recent appointments of Chief Election Commissioner Gyanesh Kumar and two other election commissioners. The petition questions the statutory process used for selecting top poll officials under current legislation. The apex court has set a strict deadline for the central government and the Election Commission to defend the appointments, adding to a series of high-profile challenges regarding poll body oversight.", "source_name": "Live Law", "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZFkzYUwzVGhUOEFwSl91bGYzeEVhaGJTenFlVllrNk40VnJKUWpWQkV3c2hfdWdZR1NhMlJpcXdZbVNoS3dYSnB3M1UwRFF4U0dwY19GMk5qX3pXeWRoZExuMWJqSHVPbVJfbDZQN1dycGhSdDNXV2RCb1RSaHZYVWQ3anJudzREbFF5akVpc0lVRzJobFEzLVV1QTk5UWJBbHNQbGtNWDJUSGhGTVVCNFdfZWdOTmdQYTFhaHpWNnhzc3UzRmtDaHMwaC1vV0MtS0k4TW1pOTk2MTgxZTdMY1dyaUxFTDJvMkE?oc=5", "article_excerpt": "The Supreme Court has issued notice on a public interest petition challenging the statutory appointments of Chief Election Commissioner Gyanesh Kumar and two other election commissioners. The petitioner has questioned the legal framework governing these high-level selections. The apex court has directed the Centre and the Election Commission to respond within a stipulated deadline...."}, {"id": 4, "category": "Hot Topic", "headline": "'Like all Sanatanis': Akhilesh Yadav to visit Ayodhya Ram temple today, place SP’s 2027 poll manifesto", "newsletter_summary": "Samajwadi Party chief Akhilesh Yadav is scheduled to visit the Ayodhya Ram temple to offer prayers and place his party's twenty twenty-seven election manifesto. Describing himself as a devotee, the visit marks his first trip to the temple since its consecration. The move has drawn varied political reactions across the spectrum as parties prepare for upcoming assembly elections in Uttar Pradesh.", "deep_dive_audio_script": "Turning to domestic politics, Samajwadi Party president Akhilesh Yadav is visiting the Ayodhya Ram temple today to offer prayers and place his party is twenty twenty-seven poll manifesto at the shrine. Describing himself as a practicing Sanatani, this marks Mr Yadav is first official visit to the Ram temple since its consecration. The high-profile trip has triggered intense political debate across Uttar Pradesh as opposition parties re-strategize their outreach ahead of the upcoming assembly elections.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxObGdRN3NFSFNjU2pjamROVEtJUzYwTDYySy1IbUhPQWdFSmR2ZmhrN1Zqbng5T0h3dEE5ZGJsejZYS2tIbFRpOHhXOHFodXp3VGs3dWd3N2F0UVdaRm5tWlppUVNhQVQ2NmpCMGhrQm1vSHEtMlhyM0JrdU1WRkY1WVEyTlloOUp3dVZ2R2RLdF9VTXh1VGJPcE4yZXV4dHVDNkNKTzRaQ29yd0V2OTM3bmZpRm5melZiOWRDOWc0anE0MUl1UGpPZEFiZFFDbWVZMDMwTTJNNkd2bGdKXy1aWUN1YjU0c1c2blFoY1dHTHpCN3lKN09QQUs5WkZVdGVqSWVjaGp3ZWFkMUloYzNzRE11Smpidw?oc=5", "article_excerpt": "Samajwadi Party chief Akhilesh Yadav is scheduled to visit the Ayodhya Ram temple to offer prayers and place his party's twenty twenty-seven election manifesto. Describing himself as a devotee, the visit marks his first trip to the temple since its consecration. The move has drawn varied political reactions across the spectrum as parties prepare for upcoming assembly elections in Uttar Pradesh...."}, {"id": 5, "category": "Chennai & Bengaluru", "headline": "Tiger spotted on road in Vandalur, moves back into forest", "newsletter_summary": "A tiger that reportedly escaped from the Vandalur zoo area near Chennai was spotted on a main road, triggering immediate security protocols. Traffic was temporarily diverted and schools in the vicinity were closed as forest department teams launched a major tracking operation. The animal eventually moved back into the nearby forest area, though monitoring teams remain on high alert.", "deep_dive_audio_script": "In regional news from Chennai, authorities have confirmed that a tiger spotted on a main road near Vandalur has moved back into the forest after triggering a multi-day scare. The sighting led to temporary traffic suspensions, the closure of local schools and colleges, and the imposition of a drone ban in the taluk as forest officials worked to secure the area. While the animal has retreated into wooded terrain, search teams continue combing the perimeter to ensure public safety.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa1UwQ0QxTDdNZEMzUkNpaE9IVzFWRnNqX0kyRGlhYlBBTGotWXpxYUQ2R2g5aERvN181SFVNRV9yLUpzMWxRX3pmQ0RydHNxX05ZdmdxUFVBcWVLSUxaVUxRcjFJQVFuQXJvb05MX3pRSVRMd09YTWJBbGZtWklQVnpQakFYZXlRS0Z3YkdxMU4ta0JZU3B4UEVpTmctWWZMSnNCTng2V19kUVVOY2VkdFdXdG9WS1QzQnN4RXdGaXdMWmx6a1Zqakx6dnF3VDlf0gHXAUFVX3lxTE50OTBaaTJNZW9aSkxycG0yNmQzN3hWQzBIbTE2cDc2ZmpkQURLdUVjVS1TeFZGbl9aU1h3amNXWEVqY0Vrb0t5NUs5czlaWmJRMWpxNW9XcF9VOGtTdkJ3SUZtM0pKVHBsMnc0SHppdzhPWTNyQU8wdUl4TElCVVdYUUNkRWJPbi1QdExqaGxLZnRYNWdrYVhldVRkbldBR0I1c0FvUkR6bzl1MlZIRk1wcld5a3JJbFFqUnpJWTRRMVBDSFRvNnM0aUVtbk9iTXRnSXgzaHhz?oc=5", "article_excerpt": "A tiger that reportedly escaped from the Vandalur zoo area near Chennai was spotted on a main road, triggering immediate security protocols. Traffic was temporarily diverted and schools in the vicinity were closed as forest department teams launched a major tracking operation. The animal eventually moved back into the nearby forest area, though monitoring teams remain on high alert...."}, {"id": 6, "category": "Tech & AI", "headline": "Suno to introduce new label for AI-generated music to distinguish human-assisted tracks", "newsletter_summary": "AI music platform Suno is planning to introduce a specialized labeling system to differentiate human-assisted tracks from songs generated entirely by artificial intelligence. The move comes as major streaming services tighten their policies regarding synthetic media. Industry stakeholders have increasingly pushed for transparency to protect copyright holders and clarify the origin of published audio.", "deep_dive_audio_script": "In technology and artificial intelligence, the music generation platform Suno is preparing to introduce a new labeling system for tracks created using artificial intelligence. The proposed tags will distinguish between music generated entirely by algorithms and tracks where human artists utilized AI tools as assistance. As streaming platforms face mounting pressure from record labels and copyright holders over synthetic audio, this initiative aims to bring greater transparency to digital music distribution.", "source_name": "Tech & AI", "source_url": "https://www.livemint.com/ai/suno-to-introduce-new-label-for-ai-generated-music-to-distinguish-human-assisted-tracks-11796703654834.html", "article_excerpt": "AI music creation platform Suno plans to introduce a new label to distinguish tracks with human involvement from those generated entirely by artificial intelligence.\nThe company made the announcement on Monday, December 7, 2026, just as music-streaming services are becoming more restrictive with AI-generated content. The proposed label will help recognise songs developed from several prompts and tools, providing artists with a means of indicating their role in creating the song.\nThe move comes as platforms such as YouTube, Tidal and Bandcamp reconsider how AI-generated music should be distributed and monetised. The company is backing YouTube's recent move to end payment of subscription reven..."}, {"id": 7, "category": "Finance & Markets", "headline": "Why Apcotex Industries shares jumped 15% in a week? What's driving the stock rally and should you buy?", "newsletter_summary": "Shares of Apcotex Industries rallied significantly on the National Stock Exchange, climbing from four hundred eighty-three rupees to five hundred fifty-five rupees per share over the course of a single week. Market analysts attribute the surge to strong buying momentum and positive sector outlooks. Investors are closely evaluating whether current valuations offer a sustainable entry point for medium-term gains.", "deep_dive_audio_script": "In finance and markets, Apcotex Industries shares have caught investor attention after rallying roughly fifteen percent over the past week on the National Stock Exchange, moving from four hundred eighty-three rupees up to five hundred fifty-five rupees. Market analysts point to robust buying interest and positive sector fundamentals as key drivers behind the rally. While short-term momentum remains strong, financial advisors recommend that investors evaluate overall portfolio exposure before jumping into mid-cap chemical stocks.", "source_name": "Finance, Markets & Investing", "source_url": "https://www.livemint.com/market/stock-market-news/why-apcotex-industries-shares-jumped-15-in-a-week-whats-driving-the-stock-rally-and-should-you-buy-what-experts-say-11796708141841.html", "article_excerpt": "Stocks to buy | Shares to buy: Extending the bull trend for the second day in a row, shares of Apcotex Industries Ltd touched an intraday high of ₹566.25 per share on the NSE during the early morning session on Tuesday. While climbing to this intraday peak, the industrial stock logged around 15% weekly gain and over 50% YTD gain. Apcotex Industries shares are now 22% away from the record high of ₹712 per share.\nAccording to stock market experts, the current rally in Apcotex Industries shares can be attributed to carryover momentum following a surge in trading volume. They said that the company's fundamentals are still favourable for bulls, and the stock valuations are also indicating a furth..."}, {"id": 8, "category": "Business & Trends", "headline": "These three Indian defence firms enter world’s top 100 arms producers as global revenues hit record $766 billion", "newsletter_summary": "Three major Indian defense enterprises—Hindustan Aeronautics, Bharat Electronics, and Mazagon Dock Shipbuilders—have secured positions in the global top one hundred arms producers list compiled by SIPRI. Their combined arms revenues rose by 7.7 percent to reach eight billion dollars in 2025. Meanwhile, total global arms revenues for the top one hundred producers hit a historic high of 766 billion dollars.", "deep_dive_audio_script": "In business and industry trends, three premier Indian defense firms have officially entered the global top one hundred arms producers list published by the Stockholm International Peace Research Institute. Hindustan Aeronautics, Bharat Electronics, and Mazagon Dock Shipbuilders saw their combined arms revenues grow by seven point seven percent to reach eight billion dollars in twenty twenty-five. Globally, the top one hundred arms producers recorded a historic high of seven hundred sixty-six billion dollars, underscored by rising international defense spending.", "source_name": "Business, Jobs & Customer Trends", "source_url": "https://www.livemint.com/companies/news/these-three-indian-defence-firms-enter-world-s-top-100-arms-producers-as-global-revenues-hit-record-766-billion-11796707364084.html", "article_excerpt": "Three Indian defence companies have featured among the world's 100 largest arms producers, as global revenues from weapons and military services reached a record $766 billion in 2025. The findings are part of a report by the Stockholm International Peace Research Institute (SIPRI), as reported by The Tribune.\nThe three Indian companies — Hindustan Aeronautics Limited (HAL), Bharat Electronics Limited (BEL) and Mazagon Dock Shipbuilders (MDL) — together generated $8 billion in arms revenues during the year, marking a 7.7% increase over 2024. Their combined earnings accounted for around 1.04% of the total revenue recorded by the companies in the global ranking, The Tribune reported.\nSIPRI's an..."}, {"id": 9, "category": "Fitness & Health", "headline": "Is Bone Density Linked to Diet? It May Come Down to Body Size", "newsletter_summary": "Recent health research investigates the complex relationship between plant-based diets, body weight, and bone mineral density. Studies indicate that individuals following strict plant-based diets often have lower body mass indices, which can sometimes impact bone mass measurements. Experts emphasize that maintaining adequate nutrient intake and balanced physical activity remains essential for preventing osteoporosis.", "deep_dive_audio_script": "In health and nutrition, new dietary studies are exploring whether bone mineral density is directly linked to plant-based diets, suggesting that overall body size plays a mediating role. Researchers note that individuals adopting strict vegetarian or vegan diets often maintain lower body mass indices, a factor that can sometimes correlate with reduced bone mass measurements if calcium and vitamin intake are not properly managed. Health experts continue to stress balanced nutrition and weight-bearing exercise to safeguard long-term skeletal health.", "source_name": "Fitness, Health & Nutrition", "source_url": "https://nutritionfacts.org/blog/is-bone-density-linked-to-diet-it-may-come-down-to-body-size/", "article_excerpt": "Is Bone Density Linked to Diet? It May Come Down to Body Size\nWritten By Michael Greger M.D. FACLM •\nLast updated: • 4 min read\nThose eating a plant-based diet tend to be so much slimmer that their bone mass may suffer.\nOsteoporosis affects an estimated 200 million people worldwide. Translating to “porous bone,” osteoporosis is a disease characterized by excessive bone loss, reduced bone formation, or a combination of both, which can weaken bones and increase the risk of fractures. “Bone mineral density (BMD) is the most robust and consistent predictor of osteoporotic fracture.” What can we eat to boost our bone density? Well, we know that increased consumption of plant foods is associated w..."}, {"id": 10, "category": "Corporate Style", "headline": "Coffee Break: Fluffy Scarf", "newsletter_summary": "Retailers have launched major sitewide promotions featuring seasonal cold-weather accessories, highlighted by cozy, textured scarves. Style editors note that tactile layering pieces remain a popular choice for professional wardrobes during winter months. Many brands are offering complimentary shipping alongside these promotional markdowns.", "deep_dive_audio_script": "In corporate style and workplace trends, major fashion retailers are rolling out extensive sitewide sales on seasonal accessories, with cozy, textured scarves taking center stage. Style commentators highlight that tactile layering pieces offer an effortless way to upgrade professional winter workwear without compromising on comfort. Several prominent apparel brands are also pairing these promotional discounts with complimentary shipping offers for online shoppers.", "source_name": "Corporate Workwear & Style", "source_url": "https://corporette.com/loft-fluffy-scarf/", "article_excerpt": "Retailers have launched major sitewide promotions featuring seasonal cold-weather accessories, highlighted by cozy, textured scarves. Style editors note that tactile layering pieces remain a popular choice for professional wardrobes during winter months. Many brands are offering complimentary shipping alongside these promotional markdowns...."}, {"id": 11, "category": "Books & Music", "headline": "Zee Music Company records over 400 releases across 12 languages in 2026", "newsletter_summary": "Zee Music Company has announced a milestone of recording over four hundred music releases spanning twelve different languages throughout twenty twenty-six. The extensive catalog reflects the company's aggressive expansion across regional Indian music markets. Industry analysts attribute the diverse output to rising digital streaming demand across linguistic demographics.", "deep_dive_audio_script": "In books and music, Zee Music Company has crossed a major milestone by recording more than four hundred musical releases across twelve different languages during the year twenty twenty-six. The expansive catalog highlights the company's strategic push into regional music markets across India, catering to rapidly growing digital streaming audiences. Industry experts note that multilingual content production has become a primary driver of growth for major record labels in the country.", "source_name": "Books & Music", "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVZTb2JRUl9XeUc0Qnh3Q0huQnlGVUVHS3dOYUpwZVg5MV9CdHBtcVhtcGc4ZEh2YUp5bE5KUG1iT2RvV19yUXBKLUp3a2dHTzg4NFA1REh5eGJFQVZNNzlVZGU2akdiU3IxU01RZVRuVjJvMU04OHllU3p4M0RTWDlOU05hNVZOMGJZNlNmdElvZG84akFDWFFLVS1mMlNpVkdfako0dU1ZSjZ2?oc=5", "article_excerpt": "Zee Music Company has announced a milestone of recording over four hundred music releases spanning twelve different languages throughout twenty twenty-six. The extensive catalog reflects the company's aggressive expansion across regional Indian music markets. Industry analysts attribute the diverse output to rising digital streaming demand across linguistic demographics...."}];
     let activeCat = "All";
+    let activeSlot = "All";
     let query = "";
-
-    document.querySelectorAll("#grid .story-card").forEach((card, idx) => {
-      card.style.animationDelay = `${Math.min(idx * 50, 400)}ms`;
-    });
 
     function setTheme(theme, btn) {
       document.documentElement.setAttribute("data-theme", theme);
@@ -844,19 +903,43 @@
       btn.classList.add("active");
     }
 
-    const categories = ["All", ...new Set(storiesData.map(s => s.category).filter(Boolean))];
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
     const chipsWrap = document.getElementById("chips");
     categories.forEach(c => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "chip" + (c === activeCat ? " active" : "");
-      btn.textContent = c;
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
       btn.addEventListener("click", () => {
         activeCat = c;
-        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.textContent === c));
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
         applyFilters();
       });
       chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
     });
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
@@ -865,13 +948,20 @@
     });
 
     function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
       document.querySelectorAll("#grid .story-card").forEach(card => {
         const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
         const text = card.textContent.toLowerCase();
         const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
         const matchesQuery = !query || text.includes(query);
-        card.style.display = (matchesCat && matchesQuery) ? "" : "none";
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
       });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
     }
 
     function clearPlaying() {
