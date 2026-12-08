@@ -2,7 +2,7 @@ name: Daily Autonomous News Agent
 
 on:
   schedule:
-    - cron: "30 2 * * *" # 8:00 AM IST every day
+    - cron: "40 3 * * *" # 9:10 AM IST every day
   workflow_dispatch:     # Lets you trigger a run manually with 1 click
 
 permissions:
