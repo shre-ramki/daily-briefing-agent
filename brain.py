@@ -17,15 +17,15 @@ class StoryItem(BaseModel):
     id: int = Field(description="Sequential story number across the day starting at 1")
     slot: str = Field(default="Morning", description="Run slot such as Morning, Midday, or Evening")
     category: str = Field(
-        description="Topic or beat name (e.g., Hot Topic, Tech & AI, Finance & Markets, Business & Trends, Chennai & Bengaluru, World, India, Sports, Fitness & Health, Corporate Style, Books & Music)"
+        description="Topic or beat name (e.g., Hot Topic, Tech & AI, Finance & Markets, Business & Trends, Chennai & Bengaluru, India, World, Sports, Fitness & Health, Corporate Style, Books & Music)"
     )
     headline: str = Field(description="Clear, factual headline")
     newsletter_summary: str = Field(
-        description="Short 1-2 sentence factual summary (roughly 25-35 words). State the core development, key entities, and any key number or outcome concisely so readers can scan quickly."
+        description="2-3 crisp, factual sentences (~40-55 words) focused strictly on THIS single story. Include concrete facts, figures, key entities, background/context, and any stated outcome or next step. Never merge two separate stories or use filler connectors like 'while' or 'meanwhile' to link unrelated items."
     )
     deep_dive_audio_script: str = Field(
         default="",
-        description="Short 60-90 word spoken summary in natural conversational Indian-English for audio playback. Spell out numbers/currency/percent cleanly; no URLs or markdown.",
+        description="130-170 word spoken-word segment written like a sharp, warm Indian news podcaster. Explain concrete details, numbers, and context clearly for THIS single story. Natural spoken rhythm, commas for breaths, spell out numbers/currency/percent cleanly ('rupees', 'crore', 'lakh', 'percent'). No URLs or markdown.",
     )
     source_name: str = Field(description="Publisher or outlet name")
     source_url: str = Field(description="Exact URL from the provided candidate list")
@@ -39,7 +39,7 @@ class DailyEditionBatch(BaseModel):
     date_label: str = Field(description="Formatted date like December 8, 2026")
     edition_tagline: str = Field(description="One-line factual overview of the latest stories")
     master_briefing_script: str = Field(
-        description="Concise spoken audio digest covering the key new stories in this run in natural conversational Indian-English. No URLs or markdown symbols."
+        description="Detailed spoken audio briefing covering ALL stories in this batch in sequence—do NOT skip stories or give a vague 3-line summary. Give each story 55-75 words with concrete facts, figures, and smooth transitions between topics. Natural conversational Indian-English cadence, spell out numbers/currency/percent cleanly, zero URLs or markdown symbols."
     )
     stories: List[StoryItem]
 
@@ -118,8 +118,10 @@ def _save_day_store(date_iso: str, data: dict) -> None:
 
 
 def generate_daily_edition() -> dict:
-    today_str = datetime.now().strftime("%Y-%m-%d")
-    pretty_date = datetime.now().strftime("%B %d, %Y")
+    ist = timezone(timedelta(hours=5, minutes=30))
+    now_ist = datetime.now(ist)
+    today_str = now_ist.strftime("%Y-%m-%d")
+    pretty_date = now_ist.strftime("%B %d, %Y")
     slot = _detect_slot()
 
     day_store = _load_day_store(today_str)
@@ -178,7 +180,11 @@ def generate_daily_edition() -> dict:
                     _add_candidate(item, str(pool_name))
     elif isinstance(candidates, list):
         for item in candidates:
-            pool_name = str(item.get("category") or item.get("topic") or "General") if isinstance(item, dict) else "General"
+            pool_name = (
+                str(item.get("category") or item.get("topic") or "General")
+                if isinstance(item, dict)
+                else "General"
+            )
             _add_candidate(item, pool_name)
 
     print(
@@ -196,23 +202,32 @@ def generate_daily_edition() -> dict:
         _save_day_store(today_str, day_store)
         return day_store
 
-    batch_size = 35
+    batch_size = 20
     all_new_stories: List[StoryItem] = []
     first_tagline = ""
-    first_master_script = ""
+    master_script_parts: List[str] = []
 
     for i in range(0, len(fresh_candidates), batch_size):
         chunk = fresh_candidates[i : i + batch_size]
+        batch_num = (i // batch_size) + 1
+        greeting_instruction = (
+            f"Include a brief opening greeting for the {slot} edition."
+            if batch_num == 1
+            else "Continue smoothly from the previous section without repeating the opening greeting."
+        )
+
         prompt = f"""
-You are a sharp, objective current-affairs news editor building an all-day news page for {pretty_date} ({slot} edition).
+You are a sharp, objective current-affairs news editor building an all-day news page for {pretty_date} ({slot} edition, batch {batch_num}).
 
 RULES:
 1. Include ALL valid candidate stories in this batch across ALL topics—do NOT restrict topics or drop stories arbitrarily.
 2. Assign a clear `category` for each story (preserve beats/topics from the item or use clean topic labels like Hot Topic, Tech & AI, Finance & Markets, Business & Trends, Chennai & Bengaluru, India, World, Sports, Fitness & Health, Corporate Style, Books & Music).
-3. Keep `newsletter_summary` SHORT: 1 to 2 factual sentences (around 25-35 words). No "why this matters to you" filler.
-4. Copy `source_url` verbatim from the candidate item; never invent URLs, facts, or numbers.
-5. Set `slot` to "{slot}".
-6. For `master_briefing_script` and `deep_dive_audio_script`, write natural spoken Indian-English without URLs or markdown symbols, spelling out numbers/currency/percent cleanly.
+3. Write `newsletter_summary` as 2 to 3 clear, factual sentences (~40-55 words) with real context—key entities, numbers/facts, background context, and what is happening next—strictly for THAT single story.
+4. NEVER combine two different stories into one summary, and avoid filler connectors like "while", "meanwhile", or "in a separate development" linking unrelated items. Do NOT include "why this matters to you" filler.
+5. Copy `source_url` verbatim from the candidate item; never invent URLs, facts, or numbers.
+6. Set `slot` to "{slot}".
+7. For `master_briefing_script`, walk through EVERY story in this batch (around 55-75 words per story) with concrete facts, numbers, and smooth transitions—do NOT skip stories or compress them into one-liners. {greeting_instruction}
+8. For `deep_dive_audio_script`, write 130-170 words of natural spoken Indian-English per story without URLs or markdown symbols, spelling out numbers/currency/percent cleanly.
 
 CANDIDATE BATCH:
 {json.dumps(chunk, ensure_ascii=False)}
@@ -220,9 +235,11 @@ CANDIDATE BATCH:
         parsed = _call_gemini_with_fallback(prompt, DailyEditionBatch)
         if not first_tagline and parsed.edition_tagline:
             first_tagline = parsed.edition_tagline
-        if not first_master_script and parsed.master_briefing_script:
-            first_master_script = parsed.master_briefing_script
+        if parsed.master_briefing_script:
+            master_script_parts.append(parsed.master_briefing_script.strip())
         all_new_stories.extend(parsed.stories)
+
+    combined_master_script = "\n\n".join(master_script_parts)
 
     next_id = max([int(s.get("id", 0)) for s in existing_stories], default=0) + 1
     new_story_dicts = []
@@ -241,8 +258,8 @@ CANDIDATE BATCH:
     day_store["edition_tagline"] = first_tagline or day_store.get(
         "edition_tagline", f"{pretty_date} All-Day News Desk"
     )
-    if first_master_script:
-        day_store["master_briefing_script"] = first_master_script
+    if combined_master_script:
+        day_store["master_briefing_script"] = combined_master_script
     day_store["stories"] = merged_stories
 
     _save_day_store(today_str, day_store)
