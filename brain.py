@@ -8,70 +8,80 @@ from google import genai
 from google.genai import types
 from google.genai.errors import APIError, ServerError
 from pydantic import BaseModel, Field
-from fetcher import fetch_candidates, extract_article_snippet, load_seen_urls, save_seen_urls
+from fetcher import fetch_candidates, load_seen_urls, save_seen_urls
 
 load_dotenv()
 
 
 class StoryItem(BaseModel):
-    id: int = Field(description="Sequential story number starting at 1")
+    id: int = Field(description="Sequential story number across the day starting at 1")
+    slot: str = Field(default="Morning", description="Run slot such as Morning, Midday, or Evening")
     category: str = Field(
-        description="Hot Topic, Tech & AI, Finance & Markets, Business & Trends, Chennai & Bengaluru, Fitness & Health, Corporate Style, Books & Music"
+        description="Topic or beat name (e.g., Hot Topic, Tech & AI, Finance & Markets, Business & Trends, Chennai & Bengaluru, World, India, Sports, Fitness & Health, Corporate Style, Books & Music)"
     )
     headline: str = Field(description="Clear, factual headline")
     newsletter_summary: str = Field(
-        description="4-5 detailed, factual sentences for the written newsletter. Go beyond headline restatement: include specific facts, figures, key entities, background context, and stated next steps or outcomes from the source. Objective current-affairs tone."
+        description="Short 1-2 sentence factual summary (roughly 25-35 words). State the core development, key entities, and any key number or outcome concisely so readers can scan quickly."
     )
     deep_dive_audio_script: str = Field(
-        description="170-220 word spoken-word script written like a sharp, warm Indian news podcaster talking to a listener over morning coffee. Explain the concrete details, numbers, and context clearly rather than just repeating the headline. Use natural spoken rhythm, commas for breaths, and everyday Indian-English phrasing without sounding cheesy or scripted. Spell out acronyms and numbers cleanly (e.g. 'rupees', 'percent', 'crore', 'lakh'). No URLs, no markdown, no personal 'why it matters to you' framing."
+        default="",
+        description="Short 60-90 word spoken summary in natural conversational Indian-English for audio playback. Spell out numbers/currency/percent cleanly; no URLs or markdown.",
     )
     source_name: str = Field(description="Publisher or outlet name")
     source_url: str = Field(description="Exact URL from the provided candidate list")
     image_url: Optional[str] = Field(
         default=None,
-        description="Direct headline image URL if available from the source or image lookup, otherwise omit",
+        description="Direct headline image URL if available from the source, otherwise omit",
     )
 
 
-class DailyEdition(BaseModel):
+class DailyEditionBatch(BaseModel):
     date_label: str = Field(description="Formatted date like December 8, 2026")
-    edition_tagline: str = Field(description="One-line factual overview of today's top developments")
+    edition_tagline: str = Field(description="One-line factual overview of the latest stories")
     master_briefing_script: str = Field(
-        description="Complete spoken morning audio briefing covering EVERY SINGLE item in `stories` in sequence—never skip stories or focus only on Hot Topic items. Scale length to roughly 75-95 words per story plus a short opening and closing so each story gets substantive details, key figures, and context, not just a headline mention. Write in a natural, conversational Indian-English cadence with smooth transitions, clean pronunciation of Indian names, cities, and terms, zero URLs or markdown symbols, and objective reporting without 'why it matters to you' filler."
+        description="Concise spoken audio digest covering the key new stories in this run in natural conversational Indian-English. No URLs or markdown symbols."
     )
     stories: List[StoryItem]
 
-def generate_daily_edition() -> dict:
-    candidates = fetch_candidates()
+
+def _detect_slot() -> str:
+    explicit = os.environ.get("EDITION_SLOT", "").strip()
+    if explicit:
+        return explicit.capitalize()
+    hour = datetime.now().hour
+    if hour < 12:
+        return "Morning"
+    if hour < 17:
+        return "Midday"
+    return "Evening"
+
+
+def _normalize_url(url: str) -> str:
+    return (url or "").strip().split("?")[0].rstrip("/").lower()
+
+
+def _load_day_store(date_iso: str) -> dict:
+    path = f"data/editions/{date_iso}.json"
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return {
+        "date_iso": date_iso,
+        "date_label": datetime.now().strftime("%B %d, %Y"),
+        "edition_tagline": "",
+        "master_briefing_script": "",
+        "stories": [],
+    }
+
+
+def _save_day_store(date_iso: str, data: dict) -> None:
+    os.makedirs("data/editions", exist_ok=True)
+    with open(f"data/editions/{date_iso}.json", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+
+def _call_gemini_with_fallback(prompt: str, schema) -> DailyEditionBatch:
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-
-    today_str = datetime.now().strftime("%Y-%m-%d")
-    pretty_date = datetime.now().strftime("%B %d, %Y")
-
-    prompt = f"""
-You are an objective, sharp current-affairs news editor preparing the morning briefing for {pretty_date}.
-
-CRITICAL COVERAGE RULE FOR `master_briefing_script`:
-- You MUST include every single story present in `stories`—do not omit any story or spend the briefing only on Hot Topic items.
-- Walk through all categories evenly and in sequence so every story gets a clear, concise spoken segment (around 60-75 words per story).
-- Keep the tone conversational Indian-English, with no URLs or markdown symbols.
-
-RULES:
-1. Select 11 to 13 total stories from the candidate pools below:
-   - 3 to 4 MUST be from `hot_topics_pool` (the biggest breaking/trending India & World news right now, especially stories appearing across multiple sources).
-   - 2 from Tech & AI.
-   - 2 from Finance, Markets & Investing (include market movements + personal finance/investing insights).
-   - 2 from Business, Jobs & Customer Trends.
-   - 1 to 2 from Chennai & Bengaluru.
-   - 1 to 2 high-signal picks across Fitness & Health, Corporate Workwear & Style, and Books & Music.
-2. NEVER invent URLs, facts, or numbers. Copy `source_url` verbatim from the candidate item.
-3. Tone: Direct, factual, crisp current-affairs reporting. Do NOT include "why this matters to you" filler.
-4. master_briefing_script and deep_dive_audio_script will be read aloud by en-IN-NeerjaNeural: write in a warm, natural conversational cadence with commas for pauses, spell out symbols/acronyms/currency cleanly (rupees, crore, lakh, percent), and never use bullet points, asterisks, or URLs.
-
-CANDIDATE POOL:
-{json.dumps(candidates, ensure_ascii=False)}
-"""
-
     models_to_try = [
         "gemini-3.5-flash-lite",
         "gemini-3.1-flash-lite",
@@ -79,70 +89,142 @@ CANDIDATE POOL:
         "gemini-3.8-flash",
     ]
 
-    response = None
     last_error = None
-
     for model_name in models_to_try:
         for attempt in range(1, 5):
             try:
-                response = client.models.generate_content(
+                resp = client.models.generate_content(
                     model=model_name,
                     contents=prompt,
                     config=types.GenerateContentConfig(
                         response_mime_type="application/json",
-                        response_schema=DailyEdition,
-                        temperature=0.2,
+                        response_schema=schema,
+                        temperature=0.3,
                     ),
                 )
+                if resp.text:
+                    return schema.model_validate_json(resp.text)
+            except (ServerError, APIError) as exc:
+                last_error = exc
+                if getattr(exc, "code", None) == 503 or "503" in str(exc):
+                    time.sleep(5 * attempt)
+                    continue
                 break
-            except ServerError as exc:
+            except Exception as exc:
                 last_error = exc
-                if exc.code == 503 and attempt < 4:
-                    wait_seconds = 5 * attempt
-                    print(f"{model_name} returned 503; retrying in {wait_seconds}s...")
-                    time.sleep(wait_seconds)
-                else:
-                    print(f"{model_name} unavailable ({exc.code}); trying next model...")
-                    break
-            except APIError as exc:
-                last_error = exc
-                if exc.code == 429 and attempt < 4:
-                    wait_seconds = 8 * attempt
-                    print(f"{model_name} rate-limited (429); sleeping {wait_seconds}s...")
-                    time.sleep(wait_seconds)
-                elif exc.code in (400, 404):
-                    print(f"{model_name} not available ({exc.code}); trying next model...")
-                    break
-                else:
-                    raise
-        if response is not None:
-            break
+                time.sleep(2 * attempt)
 
-    if response is None:
-        raise last_error or RuntimeError("All Gemini models failed to respond.")
-
-    edition = json.loads(response.text)
-    edition["date_iso"] = today_str
-
-    # Enrich deep-dive scripts by pulling full article context if available
-    seen = load_seen_urls()
-    for story in edition["stories"]:
-        seen.add(story["source_url"])
-        full_text = extract_article_snippet(story["source_url"], story["newsletter_summary"])
-        if len(full_text) > 300:
-            story["article_excerpt"] = full_text[:700] + "..."
-        else:
-            story["article_excerpt"] = story["newsletter_summary"]
-
-    save_seen_urls(seen)
-
-    os.makedirs("data/editions", exist_ok=True)
-    with open(f"data/editions/{today_str}.json", "w", encoding="utf-8") as f:
-        json.dump(edition, f, indent=2, ensure_ascii=False)
-
-    return edition
+    raise last_error or RuntimeError("All Gemini models failed to respond.")
 
 
-if __name__ == "__main__":
-    ed = generate_daily_edition()
-    print(f"Generated edition with {len(ed['stories'])} stories.")
+def generate_daily_edition() -> dict:
+    today_str = datetime.now().strftime("%Y-%m-%d")
+    pretty_date = datetime.now().strftime("%B %d, %Y")
+    slot = _detect_slot()
+
+    day_store = _load_day_store(today_str)
+    existing_stories = day_store.get("stories", [])
+
+    seen_urls = set()
+    try:
+        seen_urls.update(_normalize_url(u) for u in load_seen_urls())
+    except Exception:
+        pass
+    for s in existing_stories:
+        seen_urls.add(_normalize_url(s.get("source_url", "")))
+
+    seen_titles = {
+        " ".join(str(s.get("headline", "")).lower().split())
+        for s in existing_stories
+        if s.get("headline")
+    }
+
+    candidates = fetch_candidates()
+
+    # Flatten candidate pools while preserving category hints and filtering duplicates
+    fresh_candidates = []
+    if isinstance(candidates, dict):
+        for pool_name, items in candidates.items():
+            if not isinstance(items, list):
+                continue
+            for item in items:
+                if not isinstance(item, dict):
+                    continue
+                norm_url = _normalize_url(item.get("source_url") or item.get("url") or "")
+                title_key = " ".join(str(item.get("headline") or item.get("title") or "").lower().split())
+                if norm_url and norm_url in seen_urls:
+                    continue
+                if title_key and title_key in seen_titles:
+                    continue
+                enriched = dict(item)
+                enriched.setdefault("_pool", pool_name)
+                fresh_candidates.append(enriched)
+                if norm_url:
+                    seen_urls.add(norm_url)
+                if title_key:
+                    seen_titles.add(title_key)
+
+    if not fresh_candidates:
+        day_store["current_slot"] = slot
+        day_store["new_stories_count"] = 0
+        if not day_store.get("edition_tagline"):
+            day_store["edition_tagline"] = f"{slot} check complete — no new stories since the previous update."
+        return day_store
+
+    # Chunk in batches of up to 35 items to keep prompts fast and avoid timeouts
+    batch_size = 35
+    all_new_stories: List[StoryItem] = []
+    first_tagline = ""
+    first_master_script = ""
+
+    for i in range(0, len(fresh_candidates), batch_size):
+        chunk = fresh_candidates[i : i + batch_size]
+        prompt = f"""
+You are a sharp, objective current-affairs news editor building an all-day news page for {pretty_date} ({slot} edition).
+
+RULES:
+1. Include ALL valid candidate stories in this batch across ALL topics—do NOT restrict topics or drop stories arbitrarily.
+2. Assign a clear `category` for each story (preserve beats/topics from the item or use clean topic labels like Hot Topic, Tech & AI, Finance & Markets, Business & Trends, Chennai & Bengaluru, India, World, Sports, Fitness & Health, Corporate Style, Books & Music).
+3. Keep `newsletter_summary` SHORT: 1 to 2 factual sentences (around 25-35 words). No "why this matters to you" filler.
+4. Copy `source_url` verbatim from the candidate item; never invent URLs, facts, or numbers.
+5. Set `slot` to "{slot}".
+6. For `master_briefing_script` and `deep_dive_audio_script`, write natural spoken Indian-English without URLs or markdown symbols, spelling out numbers/currency/percent cleanly.
+
+CANDIDATE BATCH:
+{json.dumps(chunk, ensure_ascii=False)}
+"""
+        parsed = _call_gemini_with_fallback(prompt, DailyEditionBatch)
+        if not first_tagline and parsed.edition_tagline:
+            first_tagline = parsed.edition_tagline
+        if not first_master_script and parsed.master_briefing_script:
+            first_master_script = parsed.master_briefing_script
+        all_new_stories.extend(parsed.stories)
+
+    next_id = max([int(s.get("id", 0)) for s in existing_stories], default=0) + 1
+    new_story_dicts = []
+    for item in all_new_stories:
+        d = item.model_dump()
+        d["id"] = next_id
+        d["slot"] = slot
+        next_id += 1
+        new_story_dicts.append(d)
+
+    merged_stories = existing_stories + new_story_dicts
+    day_store["date_iso"] = today_str
+    day_store["date_label"] = pretty_date
+    day_store["current_slot"] = slot
+    day_store["new_stories_count"] = len(new_story_dicts)
+    day_store["edition_tagline"] = first_tagline or day_store.get(
+        "edition_tagline", f"{pretty_date} All-Day News Desk"
+    )
+    if first_master_script:
+        day_store["master_briefing_script"] = first_master_script
+    day_store["stories"] = merged_stories
+
+    _save_day_store(today_str, day_store)
+    try:
+        save_seen_urls(list(seen_urls))
+    except Exception:
+        pass
+
+    return day_store
