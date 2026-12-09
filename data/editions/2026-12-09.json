@@ -1,0 +1,241 @@
+{
+  "date_iso": "2026-12-09",
+  "date_label": "December 09, 2026",
+  "edition_tagline": "Global geopolitical tensions rise as Riyadh's Kingdom Tower is struck by Houthi missiles, Germany elects its first far-right premier since World War II, and financial markets brace for major economic updates.",
+  "master_briefing_script": "Good morning and welcome to your daily news briefing for December ninth, 2026. Starting in the Middle East, the Saudi coalition reports that Riyadh's iconic Kingdom Tower sustained damage after two missiles were intercepted following a Houthi attack, prompting regional alarm. Meanwhile, US Treasury Secretary Scott Bessent claims Iran's economy is collapsing as fresh sanctions specifically target oil transport networks. In German politics, a state has elected a far-right premier for the first time since World War II, shattering long-standing political firewalls. In Indian domestic news, the BJP has criticized opposition figures Akhilesh Yadav and Rahul Gandhi for conducting temple visits driven by political compulsions rather than faith, while Bihar Congress President declares their alliance with the RJD officially over. In security developments, a special NIA court has declared 26/11 mastermind Hafiz Saeed and several others fugitives, instructing notices to be published in Pakistani newspapers. Weather-wise, Cyclone Kaani has formed over the Indian Ocean and is forecasted to intensify into a severe storm later today. Prime Minister Narendra Modi urged artists not to let humans become robots in a tech-driven world while inaugurating the India Biennale twenty twenty-six in Delhi. Ukrainian President Volodymyr Zelenskyy has expressed hope that the United States will not suspend crucial military and financial aid. In financial markets, the Sensex dropped seventy-one points due to profit-taking in banking and pharmaceutical shares ahead of the US Federal Reserve decision, while Brent crude slipped below ninety dollars a barrel. In technology, Canva has launched a new AI assistant named Cora following recent layoffs and slowing growth. The US Senate failed to block President Trump's controversial US-Saudi nuclear deal. In New York, a GoFundMe campaign for a Chinese chef killed in a subway attack has crossed five million dollars with local political involvement. Survivors of a deadly militant attack on Barrick's Pakistan mine recounted doomsday-like scenes as three foreigners were among eight killed. Over one hundred states have signed a new declaration upholding the rules of war amid rising global violations, and UN water talks are seeking momentum following climate summit divisions. Finally, the United States has launched a broad H-1B visa and PERM audit to investigate whether American workers are being sidelined.\n\nMoving on to international politics, US Representative Alexandria Ocasio-Cortez has officially announced her 2028 Senate bid in New York, aiming to succeed Chuck Schumer. By choosing a run for the Senate, she is opting against a presidential campaign for the White House, securing early backing from prominent Democrats as preparations for the election cycle begin.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Saudi Coalition Says Riyadh Tower Damaged In Houthi Attack, 2 Missiles Intercepted - NDTV",
+      "newsletter_summary": "The Saudi coalition confirmed that Riyadh's iconic Kingdom Tower suffered structural damage following a Houthi attack where two missiles were intercepted. The strike occurred hours after a direct Houthi threat, prompting the Indian embassy and regional authorities to issue high-alert warnings across the capital.",
+      "deep_dive_audio_script": "",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjF4TWdlYmVycm96bGdRT3YwWTdaUEI2UzZ0VldWQlpXN2N2RWVTSW1PUmdYcFpCdGFtM3pSbzRocTMyRnZMVHFnNkJJdl8xVEIyMnlFM3REN0F3MWREYVcwMFlTck9zODdkRnJQZW9yYlk5Nnc5N05DQlExcXc4Y1lWR0RwMnZPblR2Y0xDU2VfYzZmOUkxaEU3UzRhMWpEY2NVZzVROWVQZkU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Temple runs by Akhilesh and Rahul due to political compulsions, not faith: BJP - The Hindu",
+      "newsletter_summary": "The Bharatiya Janata Party has launched a sharp political attack against opposition leaders Akhilesh Yadav and Rahul Gandhi, dismissing their recent temple visits as driven entirely by political compulsions rather than genuine faith. The remarks come as Akhilesh Yadav faced protests and scrutiny during his high-profile trip to Ayodhya.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWXhPZlVxNHhDXzBMc3B4VVJMMEh3a0tYSklvNDZLTUgwZ1JOdThaTGczdDV6eldnWHRvSDZ4VzZHaDJJbzRwbXNTYkRlNnRWNUhJMk1pR3cxS3NZaDdicGU3bUdKeXEwTU1QaTdCTHlCRlVWUHk3MUp4c05xbGlteG9QUnNSaVAtUG1mQVJ6SjVqanJZWXNPV1hDUEJ1XzY2d3BUNm5taU9MdnlUblM2RUJxVmc2UzNYYVkzTnNFRU1VQlFxRy1tRFhaTVNIb3lHemdwUndwQdIB3gFBVV95cUxQaXZjNHhHN2lUQ1RER1Q3RkJINWlvWXhqMllLemQ2S1VqX0RfVklDZS10LWlEWWkyNm9ENHg1aU82aU5fUG1BekI0eFRkUmFHQjlBc19jdUR0VGpfdk5UTFk0VENRUTNUNl9uRVVqSnJ6d0lWTENnZUZjb1dJWnB3MVlqZzhYcUptR3RYaDUxT2lwVlIwZmxLX25SR1g3M1VnTzVUT0NaWkVCNGZJR3VteGR0dk96Sll6UXFFUXl0bWJPNkhEQ1ZNWXBodkI0aHB1ZWtfUE5oLWVUVmhtd2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "U.K. seeking deportation of Kiran Kaur, mother of Nowak killer, to India - The Hindu",
+      "newsletter_summary": "United Kingdom authorities are actively seeking the deportation of Kiran Kaur, the mother of a convicted killer, back to India. Kaur was recently detained just hours after being released early from a prison sentence for her role in removing the murder weapon in the high-profile Henry Nowak case.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJLdF84ek5acWxnUHp1SlNqckU2ZGc4M0FUREtJMzBuTThKd0dYX0dtaEFrcm5kVF8xTHJfN2VhMDBKNFlrbElOTVl0bkJkWGxuNjlXZFJnWVJpbzFpeEZnQ3FmRmk5alRFYXktVzNkVmRDU2FWVG5ZSkdqNDdjZ2M0d3NOMHRZbnZvOTlzbEhLa3YtY3RaWFFPdzBfWWJ6OFphY3pFV1dqaEp4dFlleXpvZC03R3RnVl9SNjlCeldWS0lDQ2xwTG83T2bSAdMBQVVfeXFMT1BEdGFsNVREcnVfZDl4aW9ldlUzZEdoNlgyX3ZSNnFVQU0xYnVMYkEwdmQtVkFGTTc2NERzd244ME56MmJVcW03UUN2aDV2MFFKZ21lUzZYSnBsZFVoUEZRdE5Kb3lvVVNfUE1HTkhDa0NkejJGR0dJM2VWUXhhM01UMURHTmRRN05mYmk2NmNjeEVtVUp6b19fa2w5MnE2NkdkUmVQR0JDdzRKUjRMeDRTbEs0MnQzLTF6NFllYURvNzdsZUhPaV81N3g1YVVGaWdqYw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "\"RJD Did Not Stand By Us\": Bihar Congress President Says Alliance Over - NDTV",
+      "newsletter_summary": "The political alliance between the Congress and the Rashtriya Janata Party in Bihar has collapsed after the Bihar Congress President publicly declared that the RJD failed to stand by them. The fallout highlights growing tensions within the opposition bloc over recent legislative votes and regional strategy.",
+      "deep_dive_audio_script": "",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFYzRVZ6OHVQOEF3V1lvdG9Cb2ZEMU9ab2VCSm9zVllRYkVsUTBITTVTVWxYMHVoaVlDdnlFWWhHSUV5OVBFeWNDUmx5MlhZQ2drSlAxVEFoeWZNUTMtcFQ2YnJ4SVd4RkxDUUhLRno2R25zQzhpWk1QVFdqdmtYX1g4V21yY1lGTXhhT3h1aVdzYWp5czl4SDdrNWY0U2lvWk9pdA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Publish In Pak Newspapers': 26/11 Mastermind Hafiz Saeed Declared Fugitive - NDTV",
+      "newsletter_summary": "A special National Investigation Agency court has officially declared 26/11 mastermind Hafiz Saeed, along with Zaki-ur-Rehman Lakhvi and five others, as proclaimed offenders in the David Headley terror conspiracy case. The court has ordered formal legal proclamations to be published directly in Pakistani newspapers.",
+      "deep_dive_audio_script": "",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjhWczZxU3htVmpZSjNOSkNRakZmZFFLbmVkVlFJV2Z0amx1WG1KTVFuT0lnaENLM21EZnV6c2RGRmV5OGlpYlF4SkVwTmhHVEoySmVfaWdJWThtYlVOc29lUnFwQURJNXpGd1dLRlp2NnVTN0EzOGRzVk9FYkVuYmJhX3MzTWRkd2JZdl9pNC13S2s3bi0xYnJBbzFPeEVtUGEzb3ZwWVFSMVpUSVhjVTNPS0dDS1dfTFZFdmcyYkV2a203ajgtdVZzVGNDcC1oVEJJ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Cyclone Kaani formed over Indian Ocean, to turn ‘severe’ later today | India News - Hindustan Times",
+      "newsletter_summary": "Cyclone Kaani has officially formed over the open waters of the Indian Ocean and meteorological forecasters expect it to intensify into a severe storm later today. Disaster response agencies across coastal regions remain on alert as weather systems continue to track across southern water bodies.",
+      "deep_dive_audio_script": "",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYl96Z3pQOHR1OWRnOTRmbEp1UVlLeUJoLThmVUp4eXpENWlfdWpSVTFYcUhwRGFYSnlESlVUUGI1Q3laT2lYMnhMOUltVndRWHJoTHBBWjcxQU9PRFJJZ2FVVHVGWFpZV21XR0hUT2xYdlZoam5lR2c1TWE5N1RNUVN2cEZkS0pkY3UxeEE4QWl2aDB3UlRzYTZ0MmRBZkFsckpfaTdua3hlMXdKaGNTbDZVTmFQa3k4Z2ZEOUpYa0c2ekJFelhvX3NtMk00NEFicGdPWC02UVMwcUlmSS03MDk0cWNZN1N6VmEyc1U0emlZOVpHTzdnU3p4a0NVUWR6WHdmdHF4MlNkTEV4X1HSAZMCQVVfeXFMTy1Mb2I5bUNYWE5QMzUtemx1NG85NWM5RVJWbmtGbzhGaVhYYXBKdkk5VG5vLWp3NUZIVEtZOVVQQ190VHdPWVFrVHlid3FDSDY2NGVTZGZXOUROWjV4cldKZEVuMjVyOHBOMnA5a1lTb2RKLXBPLVNMTkxKMEI5cFV0WHA5TGJfeS1FV21xMzBLdWZoNWlaVmcxRVVOUDlrVlM3T3MzbXNxVFpzM2o1OTBWSFVoSy1pR3ZaUW9HZjB3bmMyRWpiZW1CeGw0WXIxQXZZRGMtamhtc1ZQTWIzck5rSURBZlhNR1FaRFVZV3RUQVE1YkJNOHNiSmlvZjcxWW1MbE5vVkdQV3Z2bUM3bktFT2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Don’t let humans become robots in tech-driven world, PM Modi urges artists - The Times of India",
+      "newsletter_summary": "While inaugurating the India Biennale 2026 at Purana Qila in New Delhi, Prime Minister Narendra Modi urged artists to ensure that human creativity is preserved against the encroachment of automation. He emphasized that the global influence of India's cultural soft power continues to expand rapidly.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQkxWSGVCNlgwemxMTUlqVlc3U2lmbEZrZ1pFX21TM0pMcV85ZWgxS21YOXhqV0NKMXZKNFRfREhhcW1PLUNYaHppVm1DX3FDY3RBMGpSWFdXa3JfTlZxNDRZQV80cmNZWFptTjZObjNJNjVyV012WHcyUXJhSk1uUlJmcHI5d3hIWm5Ubmt2SnYzdnd6d0RFYUNLdHZvZkVCZnhxUlp5VnVVZ01PSm9NelZpSW9Gd09wSGJZcGdFQW9pVE1DTzhRb2dhdFlNRVExcWstNFltOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "German State Elects Far-Right Premier For 1st Time Since World War II - NDTV",
+      "newsletter_summary": "A German state legislature has elected a far-right premier for the first time since the end of the Second World War in 1945. The historic victory by the Alternative for Germany party marks a significant political shift that effectively shatters the long-standing firewall maintained by mainstream parties.",
+      "deep_dive_audio_script": "",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU0J0Q0lpazFRaVBjaUJFcTQ4dGtnSnQwbTF0Nlp2U1FCQUhxTTgzSDEyZW5mSE11U2ZYMnQwaDFUNXNWa1JRSWZHd0lTdVctbTRyS0d1R2E4cXF0Zl9pUTZPYzVxMURTZ3JRd05YUl9LUEtrelR5NWVKVU9Uak9mME5KUndPY1RIdkt2ZlJOeUlIckduaGJNQWZLY3o2QmxzUm9lRlRmbU4tMzRvZ0xv0gG3AUFVX3lxTFBJbGpNYzdEQnBnTjJTdWpCV25YVmNkZVlWLWw0NTZNX1lwRWdBcWo5UzdiNWF6bDB4ZEFsX3pna0l0ZEk3SHBLQUgzUHEwWmhDLVVmVWRKTWE3dTdBdWhrY3BnOWdSeldSaHVNVFF2aTlFdE96ZmxEcThTMTY1WXNiMEdUM1B1RENBckNidFVwaGJIb1AtVzBmbC04eEt3ZFFYclgzdk9mQ3hIbWU3TmlqNXUyWFItYw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Zelenskyy says he hopes US will not suspend aid to Ukraine - Al Jazeera",
+      "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy has voiced strong hope that the United States will maintain its vital support and not suspend financial and military aid. His comments follow renewed discussions regarding Western security commitments and troop deployments required to deter Russian aggression in Europe.",
+      "deep_dive_audio_script": "",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlI1Nl8yWTZVSVNvQmxQTUJpZEFVWk5LU3pKbjNMSGhHVFd5eFYweWs3VUF5QnhyTGhOMjYwdHp6MThhUlJYWVhsS1hWUmRhcS02TWJ2NzQydlNwUjVxLWh5c2xUUHhMTllZSFVCOVBRTURwVmQ5bF9SWVd3ekdqTnJyQWdKYkM5TWwwQUpfQ0wzajdWU0I3VDlYbUhfOXlK0gGmAUFVX3lxTE1EdndiWTdTLVB0YXRVTC05OHVzZmdXN0ZDa0RrUFRJRUd2d3VmTFp6MG9iMUNmQTJWVXVwZlZwWWh4VWp5a2t5S1pvSnFCd2l5ZUZjTXVHRld1MHItUzhGUGFhdzVXbFR3UVJrU0laLXhLS1BiWUJZQUIyN1hJb0xwZHMyM2cyQTJDQ0I2ZVJqMmVIMjVpMWc0Wk1lMTZWVFpRS1VNc2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Stock Market Today Live, December 8: Sensex drops 71 pts on profit taking in banking, pharma shares ahead of US Fed decision - BusinessLine",
+      "newsletter_summary": "Indian benchmark indices closed slightly lower as the Sensex dropped seventy-one points driven by profit-taking in banking and pharmaceutical equities. Investors remained cautious and traded in a narrow range while awaiting the upcoming US Federal Reserve monetary policy decision.",
+      "deep_dive_audio_script": "",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT0NkbjByNTAwQ0xybDVUS285S0x4b085QXFTd2hhRU9YM2padmtQS2p0VUdQRXlsc0F1N0Z6SE84NlR6WnU2VnRzTHNWT24zdTVYT2NJWXBuaXF2SVdYVVJyR3dYWGlzclhWUUhfVUEyekxiQkd6aXNDbDVNQ1ZqcnBmeUNjVGpEUVlVVDloUkVmSm9IZ0Q4OFBLWHRUNGU0OFo4TG9OTXgxSkEzNHU0bXJkTkEtaHpGZmFGbjdhSjRtbG_SAcoBQVVfeXFMTnNiWTJWUG5WbDBGNnpITk5iSnNEQXo2V3hVcndXWjJwYmZSTGJLQkZ4TGtzd0QydktwRmRRRkh5LUVmQUh4R1Jhck4wcU5rXzFDVl8zT05rbFhWbERsWE9zekVzWV9kaGh4U3RmSEdjVzZRZE9USHFrZ2Vra0NUc1d2TVYxX2dSTlNFazNKOFNwdFQzZS1nTUNpdGxJMmJBU0tFTTdCMEZzaUIycXo2Y19iQ2ZNcGVMcGt3NFhFWXZsYkJ6eW1YYi1yZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "International benchmark Brent crude fell below ninety dollars per barrel as commodity traders largely shrugged off recent regional tanker attacks. Despite lingering Middle East shipping risks, overall demand growth concerns for the upcoming year put downward pressure on oil prices.",
+      "deep_dive_audio_script": "",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTkta2lxX3o1aThZSDhSZzBuQklHQTZEMEtDNWU0bjZVeVUwcGNJWk45XzBYVXhKSWV6UHdaMXBRYWp2X0xldzJHMzdMTDIyRHVNYlIzUFd2SXBYbUNzNmgwZE9FeDllQUZTalBISmV5ZjF2RVpKLVJVMnFxdEVxQVZBRWpEVWRiYXQ5ak5PNGRGNER5ZU40aGdHZVFWU1hTTjZfTWhxeUZacUVVb3dWaEdmeDJrU0k4U0HSAb8BQVVfeXFMUHI4RmhoTlp0cEdHZDkzUkpodVhBQ2NCYTNtWlRxS1E4SmRvZDlPVEZ0blU1b3RIM0VFbGVjdzBqUFROMjRPYmlfdHJ2WXRuWXlQRzBId3NiSEdvOXRKYXdtcUtvdll4cU0teDI5YXc0MVVBTkkxZmo5VnlhblJVNEN6a2ItU2tvSWhpeGpPRDN1eTFyUU1BTU03RWtPZnRWMHZmNWJqLXgwUjRrckh5Q3AwLUxNUWVUdHJlVUVaSGc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth - TechCrunch",
+      "newsletter_summary": "Graphic design platform Canva has officially unveiled Cora, a new generative AI assistant designed to defend its market position against frontier rivals like OpenAI. The release follows recent internal restructuring, workforce layoffs, and efforts to significantly reduce artificial intelligence operational costs.",
+      "deep_dive_audio_script": "",
+      "source_name": "TechCrunch",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY2RVS09CajNiSDBSOS1IRGZKVVgyMDQwZ1NwNFE3NDlRcUZOZUhobERlVVhmdk0tZXhJRUtQMjVHOUxVdHZEMnBSTy1WRWo4WXFPYzYtYkZYck5FZU1EQ1IzZkJQUzdCcXZianl2MmFXMnZYbFI5ZGQxTW9BQWlkWlJJOHljMnE3WmFucWpaYVA3VlB2SU9WN0hvbGVhRjhjZHlHN3l3ZUFOUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+      "newsletter_summary": "US Treasury Secretary Scott Bessent stated that Iran's economy is currently in a depression as Washington ratchets up economic pressure. The administration announced aggressive new sanctions targeting major Iranian oil export networks operating through international intermediaries.",
+      "deep_dive_audio_script": "",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal? - Al Jazeera",
+      "newsletter_summary": "The US Senate failed to pass a legislative motion intended to block President Trump's civilian nuclear agreement with Saudi Arabia. Despite persistent concerns raised by lawmakers over safeguards and technology transfer, the pact moves forward without congressional obstruction.",
+      "deep_dive_audio_script": "",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ2QtX0NGaEpYaWhGTTM3dWJoeHFVSmxrOHZPZHIzVDNFZ1FiVWt0TG12YnZRMHQyaWRQU1lLdjhMOTBIMWlqVFM3RjVwbDlETTk3UTAxeEdmaVRZaElqMHJQQzEzb2NKMmtKR1lEYlV6dVAzOGlOR3ZKZ2d6cGRrenA0ONIBiAFBVV95cUxQOVZ6elpBUkZtbkxlLWYwNmRxdW1lelVsSDloWjlyQWZ2NlF5ang5cXFROWhwSHh3Z2JyaXV3Z2pRVlJydlAzR0FqSWt2ZjhMUGozZ1hXZGNJcU11Y1FucmNTY090N1RfS1lXMWNodmhUV3E4U0dET1ZRWTlXM1NqcE9ibVdIQklN?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack - CNN",
+      "newsletter_summary": "CNN confirmed that Riyadh's prominent Kingdom Tower sustained physical damage during a suspected drone and missile attack launched by Yemen's Houthi movement. The incident has heightened regional security alerts and drawn swift condemnation from multiple Arab states.",
+      "deep_dive_audio_script": "",
+      "source_name": "CNN",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOU9vMUJGa0U5NjlkeklIcjV6U2hHaDBDeVgxZHN6eHFvWmJVbmtpeno0LWVJUkQwQ2xCdmR6VndjbGZHQWIzdnh2cjZkN094MHhreGhxNWZtY3oycnVndmtuS1ZaNkNseFU4X1c3cHhabUtrNmhqa3lCYXRZUTJyc29PenZ3SkhEZVFsX29heEx2d0tqc1M0UlNZSQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "GoFundMe for Chinese chef killed in Brooklyn subway attack crosses $5 million; Zohran Mamdani steps in to - The Times of India",
+      "newsletter_summary": "A fundraising campaign for the family of the Chinese chef fatally beaten in a Brooklyn subway attack has surpassed five million dollars in donations. Prominent public figures and local politicians, including Zohran Mamdani, have stepped in to support the grieving family as criminal proceedings advance against the suspects.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPM28xV2hWRW5ZRGV2NEVCeXptNVQ2dDJNaW4zZWRNN1BxTzVwVFVWMnFtWGZBTkFVdDFTVWYwckJKdzA3NDh5bDB2bktLb1otM0NnSlFjWi1lQXZzbTEtRWZobTFuMk9IQWtUd0U5Qk9pOWxQWjFlaDFsY2xDV3RqMkxucG9FdTlkdTVVUHNMVUo0d0pZdlBaM05TeEF5Unp4MEk5MW9qTkpPNXZDcmtFLTVXYzI0ZXhwSlFkMkJLRk1zQnN3WjJDemd1b3Ezc0Y5MkFQZTdiNk5BMkp4ZjlVU1NtaHBTcnNHcE5xUTRkOWRHM0dPa2xTd1h4U3ZOSTN0c25MQWFFTUNkMy1WUkhKbzd1RTk3YzEwSHhHQ25zeFo2eHBOeVFzMjZnTUhZVXdKdkVBUTNtUjlHelJubEJyc0kyaUZrdHBzbWFoZlpCa1NzU3FsYWg00gHcAkFVX3lxTE5XSmZCbmt6cEtBTmtsekNBdUJSTHhqcjktTi1OSW9MX3p5QWkzZ3JxVldwYmRJYjE5c3ZNUnAwbXp2SnlXaThET0RKQlNLeXo4TkN2bm9qaWFRWU9KRkV3OWc3WC1adWViQWloN0FwVnpCUHA5N0hPLTJvZGZDdFFMYXQ3FjF5ZW9TbnJpZkdVSnFNeG1XZVVMZTdMTFpwbjNTcV9iZTRUWjVYV0lLTDJNOTBsNTVVWDRJam5TaG1lTW1jN3JqYVpTbFZJalpEYzVwWmZyRktFZDJELVUyUnZKLUM1eHVmWmd0Q2JLNDFyM0NiRm1RdUxRdjM3OF9TOGZ5ekFBZF9LRHBaTFlCVEE5OHZKeDI2THZmaVR6UnNfWFAycnI0S1o3Z1NrSF9HYUFQUlNfbUVNMXdaVnpJemxZNDY4dFFLZ3JrT3c5QWVXd083SEFVY21YdXg0dA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
+      "newsletter_summary": "Survivors of a deadly militant raid on a mining camp operated by Barrick Gold in Pakistan described terrifying, doomsday-like scenes during the assault. The attack resulted in the deaths of eight individuals, including three foreign nationals, sparking strong diplomatic rejections from New Delhi over Islamabad's allegations.",
+      "deep_dive_audio_script": "",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM1pjUFFIR2d4ckNHVjN3dW1Zb2dmQnVjWm91cWh6TEYtSGhISjFTME84Qms4ejVpN3hBY3VrbjFhejFCZG83dFNvYk5ZWFJwVV9kakxjSTJ1dS1OSF9yRWtBamRIZmFuQ1lHeVBkUnVzUHM0OUF6YXdfbjFBMDU2anpLNGQ4aWR3UE8xb1oycnNxZjVOVG5iVXpiRUtReVkzc3BmRXRFUENBSVNSMXRPNnNneFZxb2dnZjlXWmh6QndNbjIta29NQnRB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
+      "newsletter_summary": "More than one hundred sovereign states have formally signed a new international declaration committing to uphold the established rules of war. The initiative comes in direct response to a surge in severe humanitarian violations and armed conflicts worldwide.",
+      "deep_dive_audio_script": "",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGRCZ0Njc3JnUWEtZWpocng0SllVSG1CaVdoS2NnUXpUSlJReUtkVUl1NEYwTjFZajMxYW01U0h3RVktajQxUEpkSnJkQ1RZMklZRmZ5UlFlUEg3dmp4YUFGWFNTQi1iS3JjSlFkNHl2Z0NTbFpCZEpQSUFOSUdfdE04THBtRENiQ0kyS3ZlLUl2MFdIcDRuQjNQZUg2U0xqMVR1cUl0bWRtRk5qczdUbzN0bEQyZ2FaRUpWVUJPNHVuUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "UN water talks seek momentum after climate summit divisions - Reuters",
+      "newsletter_summary": "United Nations water discussions are actively seeking renewed political momentum following deep divisions at recent climate summits. Delegates gathered in Abu Dhabi, including an Indian delegation led by Union Minister C.R. Patil, to push for turning financial funding pledges into concrete water security actions.",
+      "deep_dive_audio_script": "",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVrUzZMVzFhY2ZNb0I0VEVKZ0U3ZzgxYU5ETjhlNVIxWEhQQlhKUUN6cHJoV2c1c01wQWJsdlpKdUpUNkQtVERXN0hfeVlfMVkxbTBPbUNVaW91ZUtpaUp1M0xrTEt1SEpyeXFtNXhUaXl4VFN4b1JXRDRFcnNwSGpkMXRmb1Y0Wml6UnRXc2VQc0JrLVJ5LVNpZmJDQmZ6VThiQlRKSWt6VjNBNzFHRkMtbXEwc2M?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "US Launches H-1B Visa Audit To Investigate If American Workers Are Sidelined - NDTV",
+      "newsletter_summary": "The United States Department of Labor has launched a comprehensive audit of the H-1B visa and PERM programs. The investigation aims to weed out potential fraud and determine whether domestic American workers have been improperly sidelined, creating potential fallout for skilled Indian professionals and green card applicants.",
+      "deep_dive_audio_script": "",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHBiazZmd3Zoa1ZJekVHRHhkcm11dW9ldExpdDdhYXRENzUwdkh2dVJlaVRzMWJIYVpfSTlmblpwNHFheWN6bDRaM3FUcDRLcmZzYnpOWHNKZkxXWW82WFVFUndXUEttVUNySmZ4bWdqcTB1bDd2VnAxazZsZng4UmJnbjNxOVhLUmNWUW5CZEZ1QjRYbHZSR0ZFb3hyQnpqWHR2S2ZGWGN1UU9ZVUFsVC1UY3cyTGcy?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "US Rep Alexandria Ocasio-Cortez announces 2028 Senate bid to succeed Chuck Schumer in New York",
+      "newsletter_summary": "US Representative Alexandria Ocasio-Cortez has officially announced her 2028 Senate bid in New York to succeed Chuck Schumer. By entering the Senate race, she has put presidential ambitions on hold. The announcement has already drawn backing from prominent Democratic figures.",
+      "deep_dive_audio_script": "US Representative Alexandria Ocasio-Cortez has made a major political move by announcing her two thousand twenty eight Senate bid in New York. She is aiming to succeed Chuck Schumer, putting any potential White House ambitions on hold in favor of a safer and highly influential legislative path. This decision has already garnered significant backing from prominent figures within the Democratic Party as they look ahead to the upcoming election cycle. Analysts note that this campaign will shape the future leadership of the Senate and New York politics for years to come.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQclFRaXc0djZuZk9RYXIyOU9FNUZJdDlTVHp4c3FzMFFHSWJORFZXcXM3eGpZaEtaa0JIZHh4bHE2NC1xaVB1eTZoNlRlVVhSOGdBZktFeXRnNVQ5ZnphX3lXWVF0QWhoQ2doaUEwRmtqeEdZLXlIdmRzM0ZYelhsRlFEMnJaUEdKcGJsX2xUc096TDdhal96blN2RVA3LWkyRG1MWWtyNmVWTGVxdVNwRGplSDRaci1IcHFYcnRQNWE0MWloSVMwenNzck43dmdPUVhNRHpUdmU3X1cycTRLNzNZbVgwUzc3UVdXRE53VTlFVDdRdjBMQtIB_gFBVV95cUxQRHo4WE9sUGtfUU1oRmZDQ0lXN2JxV0NOMGszSUlIVXliNmwtNmlJNW1zSHpnaUJXXzNGUTh1NzhIaXU4MWJmV0t0dWJqeUtXamxCZUpCY0dKRWtzRTkxbzV4aEVMX2FGWUNNLUlHZkh5TUt2b3ZNTFc4bDhNamRkRy16Q0o3MENOdEhpY1d2Y2gtSmJDWFZMbWlzMnJqTVI5S29DaFFhbjhDSjJ3NklRMXZCdW1GRFV2aXVuUjAtTG9zU25Fa3phQTJOZnJaYWxnbFBvNDAtemZIbXBZdnRQX0JHY1FYckllb1czNmtpbndudndOa2ZBRDhCYXo0Zw?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 21
+}
