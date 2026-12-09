@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-09",
   "date_label": "December 09, 2026",
-  "edition_tagline": "Midday briefing covering major political, geopolitical, health, and economic developments across India and the globe.",
-  "master_briefing_script": "Welcome to your midday news briefing for Tuesday, December 9, 2026. In international politics, Israel's Knesset is set to hold a confidence vote on a new government formed by Benny Gantz's Yashar party after inking a coalition deal with UTJ. Meanwhile, in Saudi Arabia, Riyadh's iconic Kingdom Tower was struck by a Houthi projectile, injuring 13 people just hours after a militant threat. Iran has shut government offices and declared a national holiday amid a deepening fuel crisis and harsh winter energy strains, compounded by fresh United States oil sanctions. Turning to domestic news in India, the Supreme Court is scheduled to pass orders regarding the Sikandar Dargah's plea to conduct its Urs festival and flag hoisting in Thiruparankundram. In Telangana, authorities are investigating another suspected Nipah-related death in Jagtial district, while health officials monitor containment efforts. Political friction continues to make headlines as Chandrashekhar Azad issued a sharp retort to Rahul Gandhi's remarks, and in Maharashtra, an NCP (SP) legislator floated an open pitch for Supriya Sule as Chief Minister following recent delimitation votes. In Karnataka, the BJP is strongly opposing moves to repeal the anti-conversion law, labeling state leaders sharply. In financial markets, the Sensex gained 105 points while the Nifty ended above 25,950 as investors exercise caution ahead of the crucial United States Federal Reserve interest rate decision. Finally, Tata Sons is reportedly preparing to inform the Reserve Bank of India that it will list publicly within six months of receiving shareholder approval.\n\nChina has unveiled a sophisticated array of swarm and strike drones at a major air show, prompting international rivals to closely assess these new military capabilities. Meanwhile, diplomatic tensions are rising as Pakistan Senator Sherry Rehman attempts to link India to a recent attack at the Reko Diq mining project, a claim that has been firmly rejected by the Indian Ministry of External Affairs. Climate experts are sounding the alarm as the strongest El Nino event since nineteen fifty shows signs of persisting well into twenty twenty-seven, threatening global weather patterns and public health. In the Strait of Hormuz, a Qatari LNG tanker has caught fire following a projectile strike, though reports confirm the crew remains safe. In New York, Mayor Mamdani is pushing for an eight billion dollar tax hike on the city's wealthiest residents to fund childcare and free public transit, sparking intense debate among business leaders. Finally, the United States has removed eight Iran-linked tankers from its sanctions list, a move widely interpreted as a step to facilitate the legal scrapping of these aging vessels.",
+  "edition_tagline": "Evening news briefing covering Southern India Nipah containment, Foreign Secretary appointment, geopolitical updates, and economic shifts.",
+  "master_briefing_script": "Good evening. Welcome to today's final news briefing. Authorities are racing to contain a Nipah virus outbreak in southern India, with neighbouring Karnataka stepping up surveillance across five districts bordering Telangana, where a toddy ban has triggered demands for financial relief. In diplomatic updates, Deputy National Security Advisor Pavan Kapoor has been appointed as the next Foreign Secretary, succeeding Vikram Misri. In Punjab politics, Congress leader Amarinder Singh claimed the Akali Dal BJP alliance will not cross twenty seats in upcoming polls. In Odisha, a bandh was observed over forty-two hooch deaths, prompting strong demands against illicit liquor. Globally, the Federal Reserve rate decision remains in focus as markets await twenty twenty-seven monetary policy outlooks. Ukrainian President Volodymyr Zelenskyy delivered a blunt message stating the United States does not want Ukraine to win. Afghanistan and Pakistan reported mutual cross-border strikes following a deadly Barrick mine attack. In Saudi Arabia, thirteen people including six foreigners were injured after a Houthi projectile hit the iconic Kingdom Tower in Riyadh. Back in India, the government announced an offer for sale of up to seven percent stake in SAIL at a floor price of one hundred forty-eight rupees per share. SpiceJet continues to face severe operational suspensions as aviation authorities assess rescue plans. Iran has shut down government offices and businesses to conserve fuel amid mounting energy and economic pressures. Finally, Tamil Nadu Chief Minister Vijay has reached Oslo to attend the Nobel Peace Prize ceremony.",
   "stories": [
     {
       "id": 1,
@@ -707,8 +707,140 @@
       "source_name": "Arab News",
       "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQczVJWXNGVmRwS2lITGpYX1lDZUozbDJ1eHZsQjlkbXVSQWNRaTdEU2dxMG1jUjNITnd6MTdMZi1HeTYzckRxUmJUTkQzNFNXOGNtYjAtTDdnOG9pUEdneTMzZTZ5Ty1VNTdnbWc0M2w4MFlDUTk0d3JpaERUQjBzN2Z6WHNzUGROUWhOM25Zd29MOUhTekt6ZTdPemJ1NzZ0ejVPb2RrS1kteFRBN2RxMjloZThCblY3SXBBTU00cVpMWUZPbWk3RFNEeVk?oc=5",
       "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Authorities race to contain spread of Nipah virus in southern India - Reuters",
+      "newsletter_summary": "Authorities are racing to contain a Nipah virus outbreak in southern India, prompting neighbouring Karnataka to step up surveillance across five districts bordering Telangana. In Telangana, a strict ban on toddy has been enforced, leaving local tappers to seek urgent financial relief from the government.",
+      "deep_dive_audio_script": "Public health authorities are currently racing to contain the spread of the Nipah virus in southern India. Following the outbreak, Karnataka has significantly stepped up surveillance across five key districts bordering Telangana. In Telangana itself, authorities have implemented a strict ban on traditional toddy, which has led local tappers to urgently seek financial relief packages. Medical experts and administrative teams remain on high alert across state borders to monitor symptoms and prevent further transmission.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdW1zLWtFbkx1dkRWX2R1cG56cjZNbUg3QXNaODdWVlF1WWlqcmpadjNhZmFoa0JIdHZpdjJnSzlYZ3JiZUpVRXpPLWNFVnQ2Ym1kY3VrNENnY1VDMnNKVHpzZ0xyYlRUTlZVdFhvSDdrcVdEVHFzcEJFMDMza0pmbndnZUp4amo4Wl9DTGpCdXZxWjJ4M2JZV1VjZUNheTZiemFpTUt1Z3dyS0VhZWRua0xia1FTV3FWRVltNnAtcEZIQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Pavan Kapoor succeeds Vikram Misri as next Foreign Secretary - The Hindu",
+      "newsletter_summary": "Deputy National Security Advisor Pavan Kapoor has been named as India's next Foreign Secretary. He will succeed Vikram Misri, whose tenure has been curtailed as Kapoor transitions into the Ministry of External Affairs.",
+      "deep_dive_audio_script": "In major bureaucratic developments, Deputy National Security Advisor Pavan Kapoor has been appointed as India is next Foreign Secretary. Kapoor takes over the crucial diplomatic mantle from Vikram Misri, whose tenure has been curtailed. Having previously served as Officer on Special Duty in the Ministry of External Affairs, Kapoor brings extensive strategic experience to his new role at a time of complex international engagements.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc2FSSlNZaWFNUzlSUHRNS3Uta3ptSlZRMmRXVEpDQUl0R3NabHhKcHNXbVV2aS0wR1ByQVdNVnRHckNMa0R0N2ZqeEhaVVlUSENVUW9KdGNlNUgyRGhFQlYtQjEwNjJ0TjFwVE4xancwLWZxeF9WN08zWkhiaTlwQTZCMGpieFNzTUJOd2JVcEhHelRXb21jN3drbmdqTi04dmpVREU2ajZLSTZfbXhQOHVzR1BDU3ZMOXhR0gHCAUFVX3lxTE0yRXj6TTBKbjIxLXVvc1RyTjZpSWl2YzlPMkdDbUR2QVVfRjgtV2ZYdHhEOHVheUpHdzM0SXJzRzVYNWVybHcxLXRzUlB0R3NvTUppdGVzNGR1VjV1ZmFPaWFJTmZ3VmJPeEFGaEp0VlZBNDAzMDlaZU0yZ0NmaHdGeExyYllKZmVwWDF1YVppV2ZLV0RMQUtUX0pCV05DTzJBV3dOMWVHU0VaVzQwWkRjM2NMSFFGTUtpZVA4TEJLSjF3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "'Akali Dal-BJP Will Not Cross 20 Seats': Congress' Amarinder Singh - NDTV",
+      "newsletter_summary": "Congress leader Amarinder Singh has asserted that the Akali Dal and BJP alliance will fail to cross twenty seats in upcoming legislative elections. He also urged party leaders in Punjab to set aside internal factionalism and unite ahead of the polls.",
+      "deep_dive_audio_script": "Senior Congress leader Amarinder Singh has made strong political predictions regarding upcoming elections in Punjab. Speaking to the media, Singh claimed that the combined forces of the Akali Dal and the Bharatiya Janata Party will struggle to cross twenty seats. Furthermore, he emphasized the critical need for party unity, urging local leaders to bury old hatchets and end factionalism to mount a credible electoral campaign.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbUE4aDRmYlh5Qi04bnJJc3NYVTl2YmNhREJ6RjlqWFZzOU1WYUxXdFVNalIwbnlrS3hIMEpuSTdTdXYwSk9KLWNyRkh4aGN0UFRpRHBVdFBGSzRDdzd1clp0N19VWlJTZTN3V2llYUR3eDFqeWhEZVVPdF9fUUZxMjc0M1FYM2RHZHVUeThUYXNEdTBpTGZBZmhRY09Uc0FRWHRHZHZR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 68,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Roads blocked, tyres burnt: Odisha observes bandh called by BJD over 42 hooch deaths; party makes ‘non-negotiable’ demands | India News - Hindustan Times",
+      "newsletter_summary": "Odisha witnessed widespread protests and road blockades during a state-wide bandh called by the BJD over forty-two recent hooch deaths. The political party has placed several non-negotiable demands before the administration following a massive crackdown on the illicit liquor trade.",
+      "deep_dive_audio_script": "Protesters blocked roads and burnt tyres across Odisha as the Biju Janata Dal observed a state-wide bandh. The agitation was sparked by forty-two tragic deaths resulting from a recent spurious liquor or hooch tragedy. In response, law enforcement has arrested over one thousand individuals in a sweeping crackdown, while the state government mulls introducing the death penalty for manufacturers of illicit liquor.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdWdlaDFkYi1JQ1NNTXAxMTFYTll5T0ZrMFotdGRpU3pSdWNOX0ktRmxKR0ZKZE1aOVl5OVR1ZXMwakw3RnV4SjlicXlTTWRkMERCTTZPYWQyWTlMcFJkSExjeVY3bWZGdTZQQjFBc29QUUJwVXBPYWZuamVjZnpxZFJURHpDSTYzeVdpTEtVVzRnVlFoTkg4c1pldzc0ODFQV1MxLUtqTGUyNmdvcjRUSUpZc3JFc3dfT1RTVkRCLWxMNHBZQ2ZYbGo3Q1lHVElQUmZNSnJuNGMwLUZhU3NHZGhCWllIUFRKYklXWkpKZDRnN2J0WXNaN1JjT2ViTGN60gGGAkFVX3lxTE43cFViQmw1bjVsTHZXbTFMZ3ItaWFNNGhkeVYtWWpjZ3FDUFFrZXdZUmFiZWJRem95VGFQcmYzZnA1Y2hrdENVaFdvaW53U08xM2dBR2tLUE1vZ0FSM2xXaVBaa24tRGloQUhoTzRUa090UVlFX2hjemVwcjR0aEhkZGtkdDBITU9YcGZ5UC05N21HdWJwQXZaX1VqcFItSVZUeFlLY3pidWtTakhBS3g1SmFUVXdjY1Q1dlppNnQ0Vm1FS0FQMFRWWUJOWkFpQXZMVFJ3Q3dZMWs0TUpHalA2SGpzdHItdHU5QlZ6MzVuamNLejJXUEVRMUN4d2wyZWgydXhSbGc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "slot": "Evening",
+      "category": "Finance & Markets",
+      "headline": "Fed rate decision live updates: Interest rates and 2027 outlook in focus - CNBC",
+      "newsletter_summary": "Global financial markets are closely tracking the United States Federal Reserve's latest interest rate decision and its economic outlook for twenty twenty-seven. Investors are parsing policy projections to gauge the trajectory of future rate adjustments.",
+      "deep_dive_audio_script": "Financial markets around the globe are glued to live updates from Washington as the United States Federal Reserve prepares to announce its latest interest rate decision. Investors and analysts are paying intense attention to updated policymaker projections for twenty twenty-seven. Questions regarding how many additional rate hikes might be on the horizon continue to drive market sentiment across global equities and currencies.",
+      "source_name": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWRvZ0VqdTlycVBIbDU5aWRINjBybmpMQjdnX2kyT29Ncy1uTnU4OEc1Qzh6TUFXUEE3OHdlUGFtV1dLdGhCS0lYdmFXeEdCQzJRVzFIZUFpZE9hRDFHaThQOGo4QWxFSTNwQlhXaTFSaml5T3hOS3pxc2lnYmhiUURzYmJBOEhE0gGOAUFVX3lxTE9tVHE0U1FCMkcya3k4MFVJcnpuekdscklqM2o3ajJVZ1p1YTd3OWxzNy1lXzZoTlFOcWc1Tk5vd2ZZVWpUbC1UVVJ5SlNTNG53Y3RackV4Y2tMYzJOYkF6cXpKbC0xekFpenJXT2pxakJySVZpWktNdDd4ektjaGNWZDZUTlBsb2JZMXFQenc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 70,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "'US doesn't want Ukraine to win': Zelenskyy's blunt message as Trump threatens to halt aid - The Times of India",
+      "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy delivered a blunt assessment stating that the United States does not truly want Ukraine to win the ongoing war. This statement follows mounting political pressure and threats from Donald Trump regarding potential freezes in military aid.",
+      "deep_dive_audio_script": "Ukrainian President Volodymyr Zelenskyy has delivered a blunt and controversial message regarding international support for his country. Zelenskyy asserted that the United States does not actually want Ukraine to achieve a definitive victory in the ongoing conflict. This stark remark comes amid heightened diplomatic tensions as Western leaders navigate shifting political landscapes and threats concerning the potential halting of vital military aid packages.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbE9ZVWlmRzY3a3Y2dEg2ZUVmUEZBRDVFX3RXSGxVTXVjVUR0TGJEZ0c0NDA2ek1COTI3bXNad29OTWdYVVdHN2VfZ0xaMElCRmtGNndvUVlCQUcwZk5CRWJZS3NiTnJ5VmY0SGdlYzR6b0VQNFgzU1hxTGY2dE1uY0VMOWxZUFExMl9LQXpGRXlBVjdjendXR2JMOHBJRzlHSUlHR2FscGdTTlVIbFJ5RXlWYmt3dnlxUTZUaWxmZDlUTnRadlEtXzlINGRCM3ByRmQyUUVBZ01mbkM2ZTNMSU9CdVlISlE0czB0VlppajZ0UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 71,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Afghanistan and Pakistan say they launched strikes on each other after Barrick mine attack - Reuters",
+      "newsletter_summary": "Afghanistan and Pakistan reported launching retaliatory military strikes against each other following a deadly attack on the Barrick mine project. Both nations confirmed targeting military positions across their shared border amid escalating regional security concerns.",
+      "deep_dive_audio_script": "Tensions along the Afghanistan and Pakistan border have escalated sharply following a deadly militant attack on the Barrick mine project. In the aftermath, both Kabul and Islamabad reported launching retaliatory airstrikes and military raids against each other installations. Afghan authorities claimed responsibility for targeting military positions in Pakistan's Balochistan province, deepening the military standoff between the two neighbouring countries.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 72,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "13, including 6 foreigners, injured after Houthis hit Saudi's iconic Kingdom Tower - India Today",
+      "newsletter_summary": "Thirteen people, including six foreign nationals, sustained injuries after a Houthi projectile struck the iconic Kingdom Tower in Riyadh. The attack on the Saudi capital landmark coincided with intensified United States sanctions targeting Iranian oil.",
+      "deep_dive_audio_script": "At least thirteen individuals, including six foreign nationals, were injured after Yemen is Iran-backed Houthi rebels struck the iconic Kingdom Tower in Riyadh. Saudi officials confirmed that the projectile caused significant damage to the skyscraper in the capital. This strike marks another major escalation in regional infrastructure attacks, occurring simultaneously with the United States doubling down on strict economic sanctions against Iranian oil.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVFJXSVlvOHJDSjZLLVZSTVlHRGFSYzc0N2N3X21hY1p2SDJySXM4S3RpLUJKWTBGQnZXUFhIVllRRWhKRXExMlJvbzgzT2cxaWkyVVFXWXRqYW9yN255ZE9yY2lvUTdUSGtkZ2NrU1ZWU3R3V0F5WUJTTHY3U1dJNFJnQ09mQktqSkk0a29aX1RURmdrUVJPSDdPWm84bkdlRlNXTWVZMXpJc0FOR2s2Q2pXcE9WeW9zUWlIeU9IcGE4NHNmVzlNa3hYc29oRGFaWUtRMHd0QW5uTFJZdUHSAeMBQVVfeXFMUFdueUxrdHRYQzNhWE9BYTJFZk1VTUZfQ1BTdk54SUlmXzgyTVdCeTlOMktpWlNtQ3Q2bl9kSGFxNTBxNExpWF9uZDBuN1poSTFHX0JPSlkycHZiOVV1MzlmLTZQRUtHNDctTXdqRWhSS1VqbS1FUmRyZVFLUERfMVNaUmtrM2c3Nlc3R0d3ejFTYXlXSm9WVk5EM2JiRU5PcU9BcHlISElVajBOMEtnRnMwM0hVdGtoeHFjNnQtQnlMb3dtT2VabHNoMjFxNzJoTFhZWnp0Z0NFbDNtWlVDM1BucDg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 73,
+      "slot": "Evening",
+      "category": "Finance & Markets",
+      "headline": "Government to sell up to 7% stake in SAIL via OFS at floor price of Rs 148 per share - Moneycontrol.com",
+      "newsletter_summary": "The Indian government has announced an offer for sale to divest up to a seven percent stake in Steel Authority of India Limited. The floor price for the share sale has been officially set at one hundred forty-eight rupees per share.",
+      "deep_dive_audio_script": "The central government has moved forward with disinvestment plans by announcing an offer for sale of up to a seven percent stake in Steel Authority of India Limited. According to market filings, the floor price for this share sale has been fixed at one hundred forty-eight rupees per share. Institutional and retail investors are currently reviewing the offering as part of the broader public sector asset monetization strategy.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd0pWWVFqNnI0WmY2YVpyVVg2a1JEZk1rTXRtN3QwT2R3enVKd1dRaVlIbWFkWWowUExnVUNCeUJiV0FScFpRUUxPRGg2QXZWeXc5eTgwbUVlVW9jbFBwTW5nX1IzbFZKOEJ5c1RkWkV2NGM4ZGVZdURLY2FUY3I4YzlxaW9BQVNVa204eUQzVWJXWGJvOFh3ZUFKSlZBcmdSMDl2LUN0dXZ2TmU0aXIwUlZZYUNDbWtjSjB6X2pPb2NOS042V2Y0U0VEVkxPdUQyWk5XbzV30gHbAUFVX3lxTE41SkswbmRkYTlqUmVvMnlOS1k4c2c2dktUeUpCRTh5UmNHSEdxRU1oVk1VZ1VBRG1KMHhlLTdHY2Zuc1dLdFF0c3NZN2RvMm1DcWcxdjEzOWkyMG0tSzY0dkdSR2JqX3FQdU4wTnIxUkI0LXJRVXVNRXhiTGRCbU92bTBXNWtSdEt2SEZZamJYa3FMZlZuNGJaYk1zSkhXcHB6QldyU2x4dVVGaWl1cDQ1eXR0M2xkSjAyX0VfV25LRmxXUzlxZW1WVFlnS09BUnRsUGE3eXRiT0tPMA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 74,
+      "slot": "Evening",
+      "category": "Business & Trends",
+      "headline": "SpiceJet crisis: Why years of rescue plans have failed to secure revival - Business Standard",
+      "newsletter_summary": "Struggling carrier SpiceJet continues to face severe operational suspensions as aviation authorities assess its latest restructuring efforts. Financial auditors have recently stepped down, highlighting long-term structural vulnerabilities that have hindered airline revival.",
+      "deep_dive_audio_script": "The ongoing crisis at Indian carrier SpiceJet has brought the airline industry is financial health back into sharp focus. Despite numerous rescue plans and capital infusion attempts over the years, mounting debt and external shocks have led to continued flight groundings and the recent resignation of company auditors. The Ministry of Civil Aviation is currently setting up a special cell to assist stranded passengers while reviewing the airline is operational viability.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbXlJNW5KbXBINFppYjNIMUpGR1Z0c0dabjZuTlVwZkFjVkNCUmUzNFpObmZVNFZRbDUycmNvQ0lueTViQWt6cmJBSEFJdjh2XzlBdllMaTE4U1ZoSDV4V05GUktkS0E3eVNjcURIVWhvWktCdEdXY0I5eHhJMWlDdXJ5bEtaYkwyTE5KQ3NnNEw2dG9pallUODU3eU1QR3FPR0N6U0J5dHFtOUlsNS1WdmhzanV2N2xlUElUM0lVbHdDeW1tVng4NXRsNUZIVVRBOW4yOVFLUzNjTHPSAeABQVVfeXFMTjg1R2E3dUNNdEthSFA1UTR5Z1cwTzNfbkR2T1Qta3hzazVoN2JQVktsNlM2N0QtUDY1SFN5RmZJSUFVamVjekJOSFNobXpoTEZFWlp6Mms3MTdWdTN5T1hqanVFbFV5YmloaDRoZHV6c3pjb3NZQl9nVkdwVjBtVGlyZ0ttT29nd0lUSkdyZVhBT2Y4bS1EcU9pSENpWUVncXh6ekY3dnM3X2xvUWVwWkduMDBqTE5wWFAxTHJUWFEtZ3phRTRLY0U1NHZqT3dzcFdPLW1EZXVSci1jeU9rUHg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 75,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Iran shuts down government to save fuel as US claims economic pressure has brought Tehran ‘to the... - Moneycontrol.com",
+      "newsletter_summary": "Iran has declared a nationwide public shutdown of government offices and businesses to conserve fuel amid severe energy shortages. The drastic measure coincides with United States claims that intensified economic pressure has severely strained Tehran's resources.",
+      "deep_dive_audio_script": "Iran has enacted a sweeping public shutdown, closing government offices and commercial businesses to conserve fuel amid severe energy shortages. Officials attributed the emergency closure to a combination of rising flu outbreaks and critical gas supply deficits. Meanwhile, United States administration officials claimed that sustained economic sanctions and diplomatic pressure have brought Tehran to a critical juncture regarding its national energy supplies.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSHZNUnBfTFdGMm5Lbi1nTkZlNWwtbmpFS2dhQWNGTm9FaG9ramNnYUJROU8tMm1lSHpBemQyVWJCRXpqS05vMW9BVk56TkhhXzVkalBMZXhKOC01c2RhSldnWHQ2WmJIZ0FWVS1fTDRZaWVYbFNIYTlzSkhua2stVDlHbFJYWl9hWXBXWnprTktzQXc0VzNBd0lWcTJic0VzbVR6d3FzVFFKbHdYRjNmWFY0eC1mTVhrUHFHdDFfakROX1R5Tllzb1pVaEdwVzdjTGFYQ1VCTGFUSXA2SGxfWG0yS3B1T21NZkJNbHlyZznSAfYBQVVfeXFMTmRONkM4TU8yU2NFOVRUV05lUHIzMm5uUmxRR29BME1KeW1JX1Z5RGZRRnl3Uk5VVTViWlJaLU5fSG5pdUwwblJjWC1GdEcteFlyOWFrcG94cVViSnFHSWJUSUs0UnE2by0zV0NfZWt6SXd0MnN2SHE2YjE1ejZFcnF2RjNvWDVPa1dRUXJOb2RqU2dFaGNobDc4azVzNktJRXJuejVkUTN0TUVmVUlXM2dCSDVIUlUwSV9ZY0VOLWVUcXJ1UXZkanVMd2pTNm5pLUVfbkE4elVKb2gyOG4tWHR4SkRnWFVHaHQ4Q0hkeDlFQlB6cS1R?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 76,
+      "slot": "Evening",
+      "category": "Chennai & Bengaluru",
+      "headline": "CM Vijay reaches Oslo to attend Nobel Peace Prize ceremony - The Hindu",
+      "newsletter_summary": "Tamil Nadu Chief Minister Vijay has arrived in Oslo to attend the prestigious Nobel Peace Prize ceremony. His visit follows swift clearance from central authorities to participate in the international event honouring notable global figures.",
+      "deep_dive_audio_script": "Tamil Nadu Chief Minister Vijay has successfully arrived in Oslo, Norway, to attend the prestigious Nobel Peace Prize ceremony. His foreign trip received swift clearance from the Ministry of External Affairs and central authorities, drawing considerable attention from political observers. Chief Minister Vijay is set to join international dignitaries in honouring Nobel laureates during the high-profile global event.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJzZHJNVk1jeFdmeXBpMy04SklLQm1DTU1MdTlBSXdsSkI3ODRzVk90RXd6MFBuZUprdHU0U2oyMnNvanVBbzN1TjkwR1U0bFhoSng0QnJSdnByOV9CN0RySjE0eUY1LUNSWHJtU1NkaWtEaDB6QzJXMEtwRnZqYTZQWlpHclFZRTRBSVhabUQ3d1R4dnBKTk1nSkwyOG1Sbkg0WW5FdWswaTF4YU44b1dIajhaRmJhdmpNZ1ZQVVMyb3pxQzQ40gHOAUFVX3lxTE1majVicEZ0ZGRwU1I2VE1yU0R6VGRoWXhCZUN3ZXdocWVhU0Z6YlZiV2tub3RGRUQ4SUxKMUtDeE1yMXhBdXY4OTRzSWVOVERpXzAtWDBMTTllcnAwblZKNU5rdkRmREpHck5ydTVZUFBBOVdfWTl0WUg2N09xNnVyNkVycldUcm1YM1VLcVE4M3ZFM3VILXByd2lwWExaQ01EZU4xd0xwUS1ZZXVIczZDR21BVkZRMk90aWVfdDkyX1ZRTmxEZGM1a1dhT1Bn?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Midday",
-  "new_stories_count": 26
+  "current_slot": "Evening",
+  "new_stories_count": 12
 }
