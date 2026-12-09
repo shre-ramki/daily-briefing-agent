@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-09",
   "date_label": "December 09, 2026",
-  "edition_tagline": "Morning briefing: Legal updates on Thirupparankundram, India-Canada trade talks, regional security, and global market cues.",
-  "master_briefing_script": "Good morning, and welcome to your December ninth daily news briefing. We begin in Tamil Nadu, where Supreme Court Justice Kumar stated during the Thirupparankundram dargah hearing that the core dispute lies strictly with flag hoisting rather than the conduct of the Uroos festival. Moving to international trade, Reuters reports that India is seeking a formal investment pledge from Canada in exchange for crucial market access under a bilateral trade deal. Down south near Chennai, a multi-day search continues for an escaped tiger from the Vandalur zoo, while local political tensions flare as the DMK deploys AI videos targeting actor-politician Vijay. In Maharashtra politics, an NCP-SP MP has urged the BJP to back Supriya Sule as Chief Minister as appreciation for supporting the Delimitation Bill. In geopolitics, a Houthi missile attack on Riyadh's landmark Kingdom Tower in Saudi Arabia has left thirteen people injured. Prime Minister Narendra Modi launched the BJP's Punjab campaign with an anti-drug guarantee targeting women voters, while cyclone Kaani continues to intensify over the Indian Ocean toward the Maldives. In security updates, a special NIA court has issued formal proclamations declaring 26-eleven mastermind Hafiz Saeed and Lakhvi as absconders, ordering notices published in Pakistani newspapers. In West Bengal, a chilling investigation into a gang rape led Kolkata police to discover six men assaulting a nineteen-year-old student at the exact same field, resulting in six arrests. In Uttar Pradesh, Akhilesh Yadav emphasized party winnability amid ongoing seat-sharing discussions with the Congress party. Across the border, Afghanistan launched retaliatory airstrikes on a Pakistan facility in Balochistan, leaving twenty-four reported killed or wounded. In Israel, Prime Minister Netanyahu has called for mass protests against Gadi Eisenkot ahead of a crucial Knesset vote. In German politics, the far-right AfD is set to lead a state government for the first time since the Nazi era in Saxony-Anhalt. In global financial markets, Sensex and Nifty trade flat as investors await the upcoming US Federal Reserve interest rate decision, while gold pulls back from recent highs. Finally, the Indian government has granted struggling carrier SpiceJet time to reorganize its grounded operations.",
+  "edition_tagline": "Midday briefing covering major political, geopolitical, health, and economic developments across India and the globe.",
+  "master_briefing_script": "Welcome to your midday news briefing for Tuesday, December 9, 2026. In international politics, Israel's Knesset is set to hold a confidence vote on a new government formed by Benny Gantz's Yashar party after inking a coalition deal with UTJ. Meanwhile, in Saudi Arabia, Riyadh's iconic Kingdom Tower was struck by a Houthi projectile, injuring 13 people just hours after a militant threat. Iran has shut government offices and declared a national holiday amid a deepening fuel crisis and harsh winter energy strains, compounded by fresh United States oil sanctions. Turning to domestic news in India, the Supreme Court is scheduled to pass orders regarding the Sikandar Dargah's plea to conduct its Urs festival and flag hoisting in Thiruparankundram. In Telangana, authorities are investigating another suspected Nipah-related death in Jagtial district, while health officials monitor containment efforts. Political friction continues to make headlines as Chandrashekhar Azad issued a sharp retort to Rahul Gandhi's remarks, and in Maharashtra, an NCP (SP) legislator floated an open pitch for Supriya Sule as Chief Minister following recent delimitation votes. In Karnataka, the BJP is strongly opposing moves to repeal the anti-conversion law, labeling state leaders sharply. In financial markets, the Sensex gained 105 points while the Nifty ended above 25,950 as investors exercise caution ahead of the crucial United States Federal Reserve interest rate decision. Finally, Tata Sons is reportedly preparing to inform the Reserve Bank of India that it will list publicly within six months of receiving shareholder approval.\n\nChina has unveiled a sophisticated array of swarm and strike drones at a major air show, prompting international rivals to closely assess these new military capabilities. Meanwhile, diplomatic tensions are rising as Pakistan Senator Sherry Rehman attempts to link India to a recent attack at the Reko Diq mining project, a claim that has been firmly rejected by the Indian Ministry of External Affairs. Climate experts are sounding the alarm as the strongest El Nino event since nineteen fifty shows signs of persisting well into twenty twenty-seven, threatening global weather patterns and public health. In the Strait of Hormuz, a Qatari LNG tanker has caught fire following a projectile strike, though reports confirm the crew remains safe. In New York, Mayor Mamdani is pushing for an eight billion dollar tax hike on the city's wealthiest residents to fund childcare and free public transit, sparking intense debate among business leaders. Finally, the United States has removed eight Iran-linked tankers from its sanctions list, a move widely interpreted as a step to facilitate the legal scrapping of these aging vessels.",
   "stories": [
     {
       "id": 1,
@@ -421,8 +421,294 @@
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOHYwT1pPMXBORVdoZjJvd0g3eUV3SUFKYWZEYjluUWtIRzV2eXJwc1FHVWpFVGpHX05PS1k0enhsMU5pT0g2TVdlVDVGa3VORHU1blBpeGRzY3Z2MElEckN2blhkSmxudnhRMVAtRHNVQnBtUGpnRW9JTDlCWmJpb3drSXd3WWtrelZJVXpzOFVUaHRXZHVUWDZ6MlBzYjNpMlJWSVF3SFZEV0xReXJSb1ptcw?oc=5",
       "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Israel’s Knesset to hold confidence vote on new Eisenkot government - Al Jazeera",
+      "newsletter_summary": "Israel’s Knesset is preparing to hold a crucial confidence vote on a newly formed government led by Benny Gantz's Yashar party. In a major political breakthrough, the party inked a coalition deal with UTJ, effectively breaking Prime Minister Benjamin Netanyahu’s long-standing political bloc as opposition mounts.",
+      "deep_dive_audio_script": "Israel is facing a major political turning point today as the Knesset prepares for a confidence vote on a new government formed by Benny Gantz's Yashar party. This development comes after a surprise coalition deal was struck with United Torah Judaism, shattering Benjamin Netanyahu's long-standing political bloc that has dominated Israeli politics for years. While Netanyahu has called for protest rallies and vowed not to give up, his grip on power is visibly fading. The would-be leadership has promised significant change, though analysts note they largely maintain support for ongoing military operations. Lawmakers and citizens alike are watching the Knesset floor closely as this high-stakes political drama unfolds in Jerusalem.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT016VXdsRDIta3p2WTNrYndscDVHaUNlUFNNV05HTXJrSEN0QVRCQjNEVmNGUDlvLWR3c2FLcW9PalN6b3licWlFU0tTX0xETlE1Z3ZuRlNpT093blRidzlXQS1GazhwQzRDOFRUME5NUFdoa3RJWEZvSmVRLVFQR21PaEk0eTdLSTNHeHNCVlVVVlpxMDRZT0pGSW5VSnVXY0tEQk00MHA4VEnSAbABQVVfeXFMTzJNdkdYWFB0LVdRT0dWdzZMaHY5QVlBSnFUeE1hSVQydjJfT01fdUNYMngwV3ZXakxzbFBJcktacHd2ejNvczZsbUVSWlJrRzhOb29hRHh2UGN0dkxkbDJkSk54X0Y4MXYwYmhxbVd0ZmxsVDNDOEFOMjhSX2dpRnNhTFh1cWxCNEZUNm1aWGNleGVvcVp5eXJxb2ZOYlZwSWQ1ZEFfdUp4aFRTeGF5UVk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Thiruparankundram : Supreme Court To Pass Orders Tomorrow On Sikandar Dargah's Plea To Conduct Urs & Flag ... - Live Law",
+      "newsletter_summary": "The Supreme Court is set to deliver its verdict on a petition filed by the Sikandar Dargah seeking permission to conduct its annual Urs festival and flag-hoisting ceremony in Thiruparankundram. While the bench has assured permissions for the Uroos, it stated it will closely examine the specific manner of its conduct.",
+      "deep_dive_audio_script": "The Supreme Court of India is scheduled to pass its final orders regarding a petition filed by the Sikandar Dargah management committee in Thiruparankundram. The dargah had approached the apex court seeking permission to conduct its traditional annual Urs festival and associated flag hoisting ceremony without local administrative hurdles. During earlier hearings, the bench indicated that while permissions for holding the Uroos would be assured, the court would carefully scrutinize the exact manner and conditions under which the events are conducted to maintain local peace. Legal observers and local communities are awaiting the formal order to see how guidelines are framed.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTVVBeVJNR0pod2FSa2ZESngybmV1NnFsN0ZLOU82QmZCSFN6UTQzWEdFRlJVNFcwNmRWTDkyQzZwc3hlcnhudG9BSTl0YXItdjAxVjJTQ2xiUDk0bDdHcVhwS2dwaGZaNmZVS3Qtb3psUlZrS1pZMUJ1N3dPc3FxZWk2eUdkTGxuNXVlQXhrRDFyWTNPaW8wREdvTWgwYlhmUjNNZkZLa0YycGNqQm5jUVBjZUlMdkJDeFVyeUdCbVQ1dkMzVEpCdWNMbUhjVXhpN1BmS1dITXgtYjFaUWd4UjI1cnZDd9IB6wFBVV95cUxPakR3QU9CZzRTU0JoX2N5dDNZZ1ZDSVJkUEs1MlFXVUNWblIxb2tnOF9jS09YZEgxRGNZV2pPUE4zUF9QUF96NUxmTzJZQmJoNE9uOGZ0UkkzMVJWRlhPQUZJRFg2akM5UW9EaFFRb0hIVEZQTS11dVNQbjJubVg1ZjZ2UldOLURadndmOHBKSkVZVTFBUl96UnRmcjkxSVJWeUp5QllYMGZoN0xMVEY1Q0JCaWl4c09falZYZDlfNjI1RXpocVhwMGViblh6ZmpsWEhLdGliTENHcnBVY1FIUVNSYVJOaHZrX1I4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Midday",
+      "category": "Fitness & Health",
+      "headline": "Another suspected Nipah-related death in Telangana’s Jagtial district, test results awaited - The Hindu",
+      "newsletter_summary": "Health authorities in Telangana are on high alert following another suspected Nipah-related death in Jagtial district, with official test results still awaited. Neighboring states like Andhra Pradesh have readied isolation beds across medical colleges, while health ministers confirm that previous quarantine cases tested negative.",
+      "deep_dive_audio_script": "Public health alarms are sounding in Telangana as officials investigate another suspected Nipah virus-related death in Jagtial district. Laboratory test results for the patient are currently awaited, prompting local health authorities to ramp up surveillance and public awareness campaigns. Across the border, Andhra Pradesh has proactively readied isolation beds in all 18 government general hospitals as a precautionary measure. Telangana health officials noted that previous quarantine clusters have tested negative, but the administration is taking zero chances given the severity of the pathogen. Medical teams are tracking potential contact histories closely to prevent any community spread.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYzdRYTl2Q3FsZFk5LUNBZzM5d0F2bUNfMUZwYXR0UzZiczdRSUlQWUdSN2JocTBMTGlGNWM2VGtzT2RBSGFLcHU5Wl85amRZb3pUSVBIclNWNEZQXzBiWE5rR1RyRHBFVWd5UWNrbEh5Y1FIUXBnTmNRV1NLcm9nSU5tQ2ZvcTdYTzViWl9peWFXem1rdHBfclNpdjVaTVA3TzRCQmdKLWlzMlhwYXl3Ukk3UDRfbThGTURLT0J4UGlrTGEtdkJjVmNIVktiOGVYMFJVbS1yWXp5Q0ZnWlRCSTdpNnBQQjhxWHRjRnhJSW4wRHpDbkpqVFhZTdIBggJBVV95cUxOWlliN1AwMExEMXl0d2dnM3dkaFNvRDhZRVlZT25GVXphZ1FMc3pfSTNjWWhUTF9fLThaU1E1T2xTa0lvUTl1UzFXWXVRb1NZb2xfTUlSU2wtcTJCVWZLYW1vOFgzRDNneW9lRGJGTzl2VzRrbG5sQzdGMmFOa2QycjFQRlJ1dVozTmpHU2Z6LWxQN3NKQUtuaHl0Vkx5dE0wa3hRUDl6VG5YTVhnOU5DRFNwR0tYQ1lfZGxfMU16WWVSdV94aF8wR1AyakxlZXRIQ3BObDAwM2tldWp6SEdaOWhZLS1UNG55d1FfUHpZUHBEeHFzLUt2cW5OUVhUSTg3eVE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry - Al Jazeera",
+      "newsletter_summary": "India and Bangladesh are facing a critical diplomatic challenge as the landmark Ganga Water Treaty approaches its expiration date. While Bangladesh has proposed a renewed framework, discussions have hit hurdles as New Delhi signals that the decades-old agreement will require comprehensive renegotiation.",
+      "deep_dive_audio_script": "New Delhi and Dhaka are currently navigating a delicate diplomatic test as the crucial Ganges water-sharing treaty nears its expiration date. Signed decades ago to regulate sharing of the river's flows, the pact requires a formal renewal framework. Bangladesh has recently put forward formal proposals for a new treaty, but Indian officials have signaled that the existing agreement cannot simply be rolled over and must undergo formal renegotiation. Water management experts warn that equitable sharing of the river is vital for millions of farmers in both nations, making upcoming bilateral talks critically important for regional stability.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUFVHTUFFTktNNXYxTjVGZEdNdnlrSW92ZzV0NUUxNDI2aFJCUUV4RDNtX2NydlZTdnlXX2NSd0FkUzlOZUZ6Ukc4eGNEZHBOMlBMUW5MS0pkSE1zWmt6b05OTHBwdUxsQjZxS3NhSFhJRkljSUM0S1FPVFBYVjJpcHBaLV9NcEJtZ3VQMDhVVGJjNExia29yYjUxTEhveWdMVE5RaF9veEpxZE1LaW16UDJB0gG3AUFVX3lxTFBpaTJpZHpnSmhCcG41c2liX3FHb3hoRHpBZU9UU0pFVGJ4MjFncXYtSDNlUWNWNVpWdlg5eERqVXhEeEowLXNZVlZwWUFpbUJEWFVIWk5BTlVsektLN0ZIemlOTFJXbDhhQmdMR0hVRENJZ28zclFNa2JRNEEzOWJNLTlKbDBIZW1oWnZFVU1NUGpmX3NjaENJOG80c25hWUFmN2JULVhWUDJBLTF4YWRPd0RUX0hRZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "'Dalits, Muslims won't be tyres of Congress vehicle': Chandrashekhar Azad's sharp retort to Rahul's 'trai - The Times of India",
+      "newsletter_summary": "Azaad Samaj Party chief Chandrashekhar Azad has issued a sharp political retort to Rahul Gandhi, stating that Dalits and Muslims will not simply serve as expendable parts of the Congress vehicle. The remarks highlight growing friction among opposition figures over representation and political strategy ahead of upcoming state polls.",
+      "deep_dive_audio_script": "Political friction within opposition ranks has intensified following a sharp verbal exchange between Congress leader Rahul Gandhi and Azad Samaj Party chief Chandrashekhar Azad. Azad reacted strongly to recent remarks, stating bluntly that Dalits and Muslims will not be treated as mere tyres on the Congress party's political vehicle. The public disagreement underscores underlying tensions regarding voter base representation, seat sharing, and electoral strategy, particularly as parties gear up for crucial assembly elections in Uttar Pradesh and other states. Analysts note that such fractures could complicate opposition unity efforts in the near future.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOQ3ZqSG80b3lrUWpiNDFnb2Y2YjJtV0JCbVpVd3JaWlVGSHhDenlhbXV0dUNsYkN5eTcweUtqTl9ia3NXUnN5SjZOMmxaSTA4TDVQNXJZeXhVLWt3WXNQNmF5dWtSNE5SUEs2OHR5bEFDSjlHbEhwYWhLSGVMTl9BQm1tV3hEa0ZaT3ZTb2JMNnRPSDlkd183S1I2YklSZnBpaHlnWm5MVzhfamtyM1RMRDhFWWhoamJmWUVXWExqc2hQTnZzUk9MRi1XWVZKTWk0RkZWN2xMbHJMaTVQRVFEX0R6ZVRxOE5jcENnckxjb0NuT3p3MTJvZlFCajVzS3hHYXZCa1lwbUVTOGxnQTJkdU1DZGxDcHIxMmViOWticHM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "India Breaking news Live Updates, 9 December 2026: Odisha shutdown over hooch tragedy disrupts normal life - The Indian Express",
+      "newsletter_summary": "Normal life across Odisha has been heavily disrupted by a statewide bandh called by the Biju Janata Dal in protest against a deadly hooch tragedy. Senior national opposition leaders have criticized the state administration over the illicit liquor deaths, while courts have remanded the prime accused in police custody.",
+      "deep_dive_audio_script": "Normal life across Odisha has come to a standstill following a statewide shutdown called by the opposition Biju Janata Dal to protest the recent tragic hooch deaths. Commercial establishments, transport networks, and educational institutions faced widespread disruptions as protestors blocked roads and railways. Senior national leaders from the Congress party have strongly criticized the state government over regulatory lapses surrounding illicit liquor sales. Meanwhile, local courts have granted a five-day police remand for the prime accused in the tragedy as investigators look deeper into the distribution network responsible for the lethal liquor batches.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZUNOMUJ3a2Z1Q2plVzRHcFE3TTg5MmJmOEhNYWVUOTZlUU8tY2pDRU1WNDJOZVJ6Sjc3NDczYlMzc2J6bklWbmlSTGlDTVNQelB1NTNEaXF0Rk9ZY2ZDY2toV0N3Rm1TYkladWJCSUFWdzFlNks5Und5cWdvRC11NDVHc0x2Z3NlQ25zQXlScWFiY3B4eE9LNEhNTTdrUjRlbUE4bGRtbURObHJtT0VPeVpIZWJxcWsxdTgwc19zT2c5eENYOEp5eml2YWI0SEFuOTRJcUFUSWZPRzdPbmRkTlA5MmhWb2ZwQkktamZ6VDlsLV9ud0pFNzNuSFlrZzBPZEc00gGKAkFVX3lxTE52QU5FYkU5QW5GRFlqQjBpRS1rS1JzM1VBdFBpbnloZm9JZHRaTmsydFR3ejQzZVlYUnpJaU93THhQYkw5UHh2ZW5NekVUWTJ1bjJMdjFydHlhNVMzcWo4ZjQ5U2F5Zm1TeTk5d1dpd0hvMUpvVFcxcHZZWFFoZG1Rd3loZHJlSDhlYTIwWG5WbzVhMUFIckozb2ctV05JbUt6ZHhZVVZMVzMzeFJmVWV0MVdwUnFJajlnZE1raUdkXzFOSmxvdG93bE8xal96OWFiVFQycTd2QURNVmhMeTd0Vkwwc0lZeTV2Q19udXNGanJwcW9tbnBSNHZfYnNpLUwwQW1iZFlGYjdB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "\"Chief Minister Supriya Sule\": After Delimitation Vote, NCP(SP) MP's Open Pitch - NDTV",
+      "newsletter_summary": "An NCP(SP) Member of Parliament has made an open pitch for Supriya Sule to become Chief Minister of Maharashtra following recent delimitation votes. While the state BJP unit noted no formal alliance proposals exist yet, the comments underscore shifting political realignments and internal strains within the opposition alliance.",
+      "deep_dive_audio_script": "Maharashtra politics has seen a fresh round of speculation after an NCP(SP) Member of Parliament made an open pitch for Supriya Sule to take over as the state's Chief Minister following recent delimitation votes. The suggestion has triggered intense political debate across party lines regarding future leadership configurations and potential alliance realignments. When asked about potential political alignments with the NCP(SP), senior BJP leader Devendra Fadnavis remarked that no formal proposals have been received so far, though the party would consider them if made. Political analysts are monitoring these developments closely amid reported strains between alliance partners.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSGdHUFJYN0s0VkpSa2tsZ2VXQ0RTRmZiTzNYLUQwZVAtUGdrSGxZVU5EemRlOVRyZVFmdzNjNEtObTBmQThBc19jTEFFemlwQXJKWW4yUU9vbFFLWXJlOVI0ZkZwakR5RWFtWTIxRHVraWN5QWt6UVNyWjgyUEZSa3VjUk5id3MzRGppclI0Zkw5NWNlWFJLRkZBTUU4VnV1enQ0Smd6bTFzOS1JTlZvZHdqRjJ3aGxHTmRfTnY0RTl5UUxpOGNzcW1QV1J1MXRTT3pJR05FM0w2SlZLQklHMFVzU0htSWdCZEgw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Karnataka BJP to oppose move to repeal anti-conversion law, labels CM Shivakumar as 'ambassador of Tipu Sultan' - Deccan Herald",
+      "newsletter_summary": "The Karnataka BJP has strongly condemned the state cabinet's move to repeal the anti-conversion law, with party leaders launching sharp verbal attacks against Deputy Chief Minister D.K. Shivakumar. Hindu outfits have also staged demonstrations across districts to protest proposed changes to religious freedom and cattle slaughter regulations.",
+      "deep_dive_audio_script": "Political tensions in Karnataka have escalated sharply as the state BJP unit vows to mount fierce opposition against the Congress government's move to repeal the anti-conversion law. BJP leaders launched sharp verbal attacks during protests, labeling senior government figures with contentious regional epithets over their legislative agenda. Concurrently, various Hindu outfits and grassroots groups staged demonstrations in districts like Kalaburagi against efforts to weaken cow protection and anti-conversion statutes. The ruling Congress administration maintains that the legislative revisions align with their electoral commitments, setting the stage for a stormy legislative session.",
+      "source_name": "Deccan Herald",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONTA4TnZ3TThCeTNQYkxzeFJrTFZFMGJfaTdwWHhmTlhrZDB5MFFtcTVTbDg1VFVUUXZHTEY4RDJENnFVSC1qdlJaRFFNSzkyRmFJNVhvcWVRRzVjYTgtYkJDLXMxUFU5QldCUFpZSnJxUnRfRUc1QktqUHpfQ05pejFBQ0cxZ0phbUJBelpaRDRhNjMtZ28zbzJnVTVIb2xmWGpuOFhJT1RrUlZHTzMyUDZnTkVKXzlldXp0T0F4eElvaUFjTkJuUGZwTEF1VjRpelB6M0FwM2c0eGVSNUhnczNHajYzWFV6RUd5dUZPSGJOUEE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat; 13 injured - videos - The Times of India",
+      "newsletter_summary": "Riyadh’s landmark Kingdom Tower sustained structural damage and 13 people were injured following a projectile strike attributed to Yemen's Houthi rebels. The attack occurred just hours after militant threats targeting capital infrastructure, coinciding with fresh international economic sanctions on Iran's oil network.",
+      "deep_dive_audio_script": "Security in the Middle East has spiked dramatically after a projectile strike hit Riyadh's iconic Kingdom Tower, resulting in 13 injuries and noticeable structural damage to the landmark skyscraper. Saudi authorities confirmed the attack, which came mere hours after Yemen's Houthi movement issued direct threats against key commercial and governmental infrastructure in the Saudi capital. The escalation coincides with renewed international pressure as Western nations double down on stringent sanctions targeting Iran's oil smuggling and energy networks. Regional defense systems remain on high alert as diplomatic and security officials assess the fallout from the strike.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcDVuTi1wWFM3WlIycjJkWEpWUHVhSGVSWXNtRVljS3ZUUkdEVWNwUXJtVDVfbklVMWx0ZEViaU1KcUtNNlhLLTFuRGZFN3JlV3Vsc0R5NkVqMkt3RnExR3BTWnRNb1ljS21oUzVlc3RfcllpeHZGcmlCVmVyMmlBa29yYlFrNzZzeXU3TUYzRnFXeTJWVFF1OTJRcnpxSXc1QXhSQ19QRFdwNTZnRnNORTNCaUhWX2hmelBZZUhlSzBtVU12Z0ZKMXA0ZmpoMVluMDlpTER2ZnVjQnVvLTdyRnFGRDRtN1pUUkpmNEdMVXZVY3dqaFdzNE9n?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Iran shuts govt offices, declares holiday for a day as blockade deepens fuel crisis - India Today",
+      "newsletter_summary": "Iran has ordered a nationwide shutdown of government offices and businesses, declaring a national holiday to conserve gas supplies amid a severe winter energy crisis. The emergency measures come alongside a major flu outbreak and escalating economic pressures from intense international blockades and sanctions.",
+      "deep_dive_audio_script": "Iran has instituted a sweeping nationwide shutdown, closing government offices and businesses while declaring a one-day national holiday to conserve natural gas reserves. The drastic measures are aimed at managing a severe winter energy shortage that has been exacerbated by ongoing geopolitical conflicts and foreign trade blockades. Hospitals and public health authorities are also struggling to contain a widespread flu outbreak that has strained municipal resources. International economic observers note that the combination of severe energy rationing and tightening Western oil sanctions has pushed the Iranian domestic economy into unprecedented strain.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNemdUZ2IwZzFhNGV1ejhaVjVGVll3T3NoN0RfQTdfejNPTlR3WXF1RkhDZ0tmSzAyZTlGRC1leFRvRGxZR0NCYnpzVUg3NjAwN2JCM19LcVA5eTMyN0J6Y1RWR1VxUEFhcjNXbjhUbE9va1loaDNPUnUzZGliZVY1bFBiX3ZZLWpfNlFWWnBsZ2VEYThER2xrdVU0SDlPR1lHbFY4MXVhUElMSkdyVTJNdFNfN0N6Si03ZHpIWkZMZWVxdU9fRTl1YThJbG9McnhNbmZjY3lHR1NqdjdpUUJHQ3dRc9IB6AFBVV95cUxQZnYwQkc2ZUVIamhjUkllR3NjMXdEMkgzNnpFZHFSMDJRSVhoSlBNY1UyOXpWaHNDTUJaWlJKQTNBU3lMZVJNYmJJQUs0cUlNTmxsOEtycUxOMlJ3NUhmNUJyUUFPYi1ZaWtXOGE0MEh5QjlJTUZKVUU4dXVieXl5MEF6eDJ1N0l6RnJON3p2TWlfU0I2YXFxVl82amREanVXcE9yRUQyQlktSDBVMWRTbFVIemZ1U0lsa01GRFpkLWpVYkJRcWt6OFhtenBwRjhzd0w3b003SjlfUEZtT0ZmUFEzWU5HSktn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "China puts US seismologist on trial despite Trump's repeated pleas to Xi for release - The Times of India",
+      "newsletter_summary": "A Chinese court has placed American seismologist Yulin Chen on trial on espionage charges in a closed-door proceeding in Beijing. The trial proceeded despite repeated personal pleas from U.S. President Donald Trump to Chinese leader Xi Jinping for the researcher's immediate release.",
+      "deep_dive_audio_script": "A Chinese court has proceeded with the closed-door trial of American seismologist Yulin Chen in Beijing on espionage-related charges, barring foreign diplomats from attending the proceedings. The trial moved forward despite repeated, high-level appeals from United States President Donald Trump urging Chinese leadership to release the detained researcher. Analysts view the timing of the trial, conducted just ahead of major international diplomatic summits, as a sensitive test of bilateral relations between Washington and Beijing. Friends and academic colleagues have expressed deep concern over the opaque nature of the legal proceedings.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcGc3M2l4R1FORzRBLUwxdzBqaGROV1VIMGZtQlN4R3ZJWlY2dFF2QnI1aEFsZTRVZXlCWldKTzhHNEh0elY2ZGpvVEZfUDVhUDFXTG1wYnBHa3FrSjFXQ1VwTDIwSlIwblZ6RHpLWGx5aGw1eERFSk1WSzJ2aFlhSjZ2U1R2ZnU4YUdTSGZwWm42UXZILTlvYklwRXRiaDBUTnVHVU1TcktTUnA3QzhrY0hxSEFmZk56WHNiaXhHUlZ5dG5FbTJvUTItRVZ6Z2xza1VkSnMxRXc2RTEzMzNMUjhzVWg2Yml0OWfSAe8BQVVfeXFMUF9mQTVYVmlOWEZPdmhSRjlXQVRBSlFZSWZ1bExWNXU4UkZGMVdpSVJjSUV4QXhHUDRHS3FpaV9PcDZxU0ZpOU9mRHJoRVRqUEk5YWN4Y3RXR1FnRFhJdHhJSmRDd1kzcktpV213OWRNLVJuY3hjM1BYcmN1eG5XejFuSUZBTmJ2aGg3WEd2MDdIMEdiWGl3WkpFcmJKMmlhYXVaU2poXzdWTkozUjRVb3NkWGd6d1didUJUdVBkQkw2RTZyUU80bXI0bkkxM3RyQU1majdqd1BXQWY3YTIwS1gtWUJBY0xMcEtkd0tMR1k?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "New US sanctions on Iran’s oil trade: What are they, whom do they target? - Al Jazeera",
+      "newsletter_summary": "The United States has rolled out a fresh package of economic sanctions targeting Iran's petroleum trade and clandestine maritime shipping networks. Treasury officials emphasize that the measures are designed to squeeze state revenues further, as officials state that Iran's economy is suffering from deep depression.",
+      "deep_dive_audio_script": "The United States government has announced a comprehensive package of new economic sanctions aimed directly at crippling Iran's petroleum export trade and associated shipping networks. Treasury and intelligence officials state that the measures specifically target intermediaries, vessels, and front companies involved in smuggling Iranian crude, including networks with Russian ties. U.S. officials maintain that global markets do not rely on Iranian supplies, while economic advisors describe the local Iranian economy as operating within a profound depression due to mounting external pressures. Energy markets are closely evaluating how these tighter restrictions will impact global crude pricing over the coming months.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3I5VGhDaUlpaWdyWGRDNloxSEJ4WkIyTGRqdXdwX3EyV3VqTHV5SXYzZElRc0FGS2IzMEdhcFAtWGctYXRGYjVqUW1xQ1lPcmJKLUFqREdWcUVPTUQyNUdJalJDZTEydGdnN21MdEZwZC12aDZ4azlneUI2LUdXOEl6SDh0d2dNYXUtWVhkR1FJWnl3RkNzMGN6clk2Rk5JdV9pTzZlYWd1TWRNUkZ30gG0AUFVX3lxTFAtNm1Dc2RMMU1jUy1SQnl6UEU4cVRNR0JhVW5XNGtyTEtmdHRxdUkyaGxJMDNhUngtNHhiZlVHSjA5VnFub3djVW96eTlNMzFNWVprSTNvTnlOcThQTF9zY0hmN09sUDVnalhPcmt6NUVtMlpVZ0o3RGlTSWlFWnF4VjRlN1RsVVJvYko1UVFKWFI2S1o0X0U5U2g3ZTc4MlRWRk8tYXMyeTgwR2ZUSS1OYnhMdA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision - BusinessLine",
+      "newsletter_summary": "Indian benchmark indices closed with modest gains on Tuesday, with the Sensex rising 105 points and the Nifty finishing above the 25,950 mark. Trading remained cautious as investors worldwide held back from major positions ahead of the highly anticipated United States Federal Reserve rate decision.",
+      "deep_dive_audio_script": "Indian equity markets wrapped up Tuesday's trading session with modest gains as investors maintained a cautious stance ahead of major global monetary policy announcements. The BSE Sensex finished up 105 points, while the broader Nifty 50 index managed to hold comfortably above the 25,950 threshold, supported by selective buying in IT and banking heavyweights. Market participants across Mumbai are keeping a close watch on incoming macroeconomic cues and the forthcoming United States Federal Reserve interest rate decision and dot plot projections. Analysts expect range-bound movement until clarity emerges from international central banks.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "US Fed Meeting Today Live Update: FOMC rate to 2027 dot plot hint; US markets open lower ahead of Kevin Warsh's speech - Livemint",
+      "newsletter_summary": "Global financial markets are on edge as the United States Federal Reserve convenes its policy meeting to determine interest rate trajectories and release updated economic projections through 2027. Wall Street equities opened lower ahead of scheduled remarks from key economic policymakers.",
+      "deep_dive_audio_script": "Global financial markets are laser-focused on Washington today as the United States Federal Reserve holds its crucial FOMC policy meeting. Investors are eagerly awaiting the central bank's final interest rate decision and updated dot plot projections extending out to 2027 for guidance on future monetary easing cycles. Ahead of the announcements and scheduled commentary from officials, Wall Street stock indices opened lower as traders priced in varying expectations of hawkish versus dovish outcomes. Currency and bond markets are bracing for notable volatility once the official FOMC statement is published.",
+      "source_name": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOaVpIUm9TWTFQNzZMRzNheEp0V3c5Vm51N1lVU1daN1B0alhSek04SmV0YmtLWnpqQUIxTVRGY05iTml1dFVabUZlT2EyWjBjcmdFZF9GcVl3cjYyMnFqZXNSREV3WEQ0Ui15bDRBR0dQc2ZSamZZWXd6aGE4UXZhQ1ozSlB5MF9hUnFZZ1dWVFUxQlFxdVZtOGI2RXZNaG5HNVdKWDVvSHRxNkhnbTEwcElFX0stZThSdDJiTURNM0E2QkZvSllqZzBtM01JUTJLVkhwMjN2TkRlYXg4X0VOZV9KNXF4QWozeG91UldyM1EtY241ZzRZclAxR1hnQlNqTkFCbndneEk0QjZ3aEJhc1ZJOFRaUF9KUHfSAZ8CQVVfeXFMUDgzdkMwMEpBNXpYck9VeWpQUkd2QVlQUHJFUjVUVjdUZ25SaVY5enc4MzVzSEQ3TnZxM19HMlFSUG9KRG5LVUNGQjhIeDJlSmRHUDlHSWVkWFIxaFQ3S29rZmxIMG9KY3UxYUxIWEJCcG5HWUs0dUVfTmk1MHY1REFyY0JGUDBMSE8yLUNiUzRFT2l1Nk9HUUNDTmJtZU96RGJxcVFfME5NMUt5dFFzQTFWZ0IyWmZwczY2S3cyVUxaMWhURWZoNHM1VGhPaXhEdjIySWtlckx3YVE0RmZHaGExcTVna2FhUElzQmRCbThIYi1iYlhoZ05lWmQ5aURvZTlFNVlxWnIwMWVzc1BHT2NRLWpCQTVBOVZkRFlOcnc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Gold And Silver Rates Live Updates On December 9: Gold, Silver Prices Fall Ahead Of US Fed Outcome; Check 18K, 22K, 24K Gold Prices In Metro Cities - NDTV Profit",
+      "newsletter_summary": "Domestic gold and silver prices experienced a downward correction in Indian markets ahead of the crucial United States Federal Reserve rate outcome. Bullion traders noted fluctuations across metro cities for 18k, 22k, and 24k gold jewellery following sharp rallies earlier in the week.",
+      "deep_dive_audio_script": "Precious metal prices in India saw a downward correction today, with both gold and silver rates retreating slightly ahead of the highly anticipated United States Federal Reserve policy outcome. Bullion traders across major metropolitan centers like Delhi, Mumbai, Chennai, and Bengaluru reported lower rates for 18k, 22k, and 24k gold jewellery following a sharp two-day rally earlier in the week. Analysts explain that bullion markets are experiencing profit-booking and cautious positioning as investors wait to see how dollar valuations respond to the central bank's interest rate announcements.",
+      "source_name": "NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQWmpKeGlGdk45NEsyS0dTRy1mcTlDR3AtZ2hCYTJlXzg3NUZvelJlRGdTX19DOVRWV0ZYNXBKRE5lRU5tLUF5MVJLRURXT0w1ZXp6T24zSEVxRUxNdGRvdG43Z0FxaWVUdGZIWERzV2xNbTUtSnZnUmstdkJ3eHx2VmNveFBiYVpNWHluVXNhZ2VoYm5veXYwaHd6Q3NIcUlnWmZ6SWlUZm5hVHA3T051bjBQUm1mRWN3SWZkZk40Vk1McFBQTVM0Z2g2S084RVA3cG9Pc1JGZ2NvN2ZTbzFFb0ZZaHdoRlg4RzR1WFVITGt5UGRkbURqLVAzYUVZR2RqNFZjU2dFa0dNNUdOZVZVTkZXWkV1Z9IBngJBVV95cUxQLWR0aFVCV0gyeFVNUDZMU1FjVFMxUV9iOWlvMVBqcEVTeWRfQ3R2R1ZhVnRQWnoySkFFZms5S2w0MmZocE92SXRYVVpJdDVPek9ZNWEzUzFtREVNMXlvdjhZalBTZ3piRE9Oeld6VHBiMEdUdmRlcTR4Q0ppc2cwaTFxSEdDaXFKdjg3ZnB0NnlDcjNubXBLRVlTM3JFdmFHTGdhclJWY24xRTQzRFdRa2w0RUx0TDA1MW1UOWhsX0xpV1hFX1FSeHY1SDhqaGFNX1FwNkVmdDFyaTk1UVViMjZaWkZvemFPaU5LV1A4NnNYTzhLQ2RQNTVsZ205R3ExWnJINDdQU3J4eFJHYzI0Y3laUzRXZTBFcGloLWV3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "Tata Sons to tell RBI it will list within six months of shareholder approval: Report - Moneycontrol.com",
+      "newsletter_summary": "Tata Sons is reportedly preparing to inform the Reserve Bank of India that it will execute its public stock listing within six months of securing shareholder approval. The proposed initial public offering may also involve strategic stake sales by various group companies.",
+      "deep_dive_audio_script": "Conglomerate giant Tata Sons is reportedly preparing to submit a formal timeline to the Reserve Bank of India, committing to complete its mandatory public stock market listing within six months of receiving shareholder approval. According to financial reports, the proposed initial public offering drill is already underway, with several group firms exploring potential stake sales as part of the massive share offer structure. As an upper-layer non-banking financial company under RBI regulations, Tata Sons must comply with public listing mandates, marking a monumental milestone for the salt-to-software empire.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONnlSaXVCUUhwOW41SFZlTzMwS0djQm5sRHROSXkzLWNaSnVseG1qMHktUTJyUWlqeGxHaHJKYU9BZE9zeXZlQ2xMUGJqeEVqRlJsRFNRQkdITTVWcjZ3NHVpOGQxdmxYVnR1d0JydVpTZ0tac3JFMWYtV1d6bVpDWjNNRlZ6WjdDTUJhb3l6WUZXUFlqRDNENS1LLVptNTQ1YkpYMGdReUhCMmdNZVl5ZTlqSU5JbzBDckFJc3FBUDN0aXpRekhaMHp5MGM1Q1ByRnRXdnVSSjdiV2RHQXA3ejZGdWQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Iran shuts govt offices, declares national holiday to conserve gas as winter crisis deepens - The Times of India",
+      "newsletter_summary": "Iran has declared a nationwide public holiday and closed government offices to curtail natural gas consumption during an intense winter energy emergency. The government is struggling to maintain basic services as cold weather intersects with heavy energy sanctions and health outbreaks.",
+      "deep_dive_audio_script": "In an urgent move to combat a worsening winter energy crisis, Iranian authorities have declared a nationwide public holiday, ordering the immediate closure of all government offices and non-essential businesses. The emergency shutdown is designed to drastically curtail natural gas consumption for heating as severe cold weather sweeps across the region. Officials noted that the energy shortfall is being heavily exacerbated by international trade restrictions and war-related strains on national supply lines, compounding difficulties for citizens already facing a widespread influenza outbreak.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdFo2OVY0QVpHVG5NaGZuM0EtbUNjS2xMQmpnMUNCUjFjbEI0YllpUmN2X29GeWI3Z1F1b1RRcEZmcFB2RllFZVVEaFBlYjZlb1FlcktlLW5TQ2hLR1B1TVJFdDBUdWRxRVZYckloNU9MZTE0U0lJNGRweWs3UHZFY3kzUlQ4X09yU1R0OFdVYlh1TzFWdVRDVG91SlpONzFsaEZ2ZlhyOGtJQmVRWG9sOS1rR0xRM3o1M0d1WmlEV1pDZ0FYS0dPdzVFM2RlNmpXcHEwR0ZTLUNGeXI3Z1RreF8yclc5ZHRnV0lVUjB2MmtDZFl6WTBOeEdXTU5zTHc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Houthis strike Saudi’s landmark Kingdom Tower; 13 injured in projectile attack | World News - Hindustan Times",
+      "newsletter_summary": "Thirteen people sustained injuries after a projectile launched by Yemen's Houthi movement struck the landmark Kingdom Tower in Riyadh. Saudi officials and international news agencies confirmed the attack, which marks a notable escalation in militant strikes targeting key Saudi capital infrastructure.",
+      "deep_dive_audio_script": "Security forces and emergency responders in Saudi Arabia have responded to a projectile attack that struck Riyadh's landmark Kingdom Tower, injuring at least 13 individuals. Yemeni Houthi military spokespersons claimed responsibility for targeting the high-profile skyscraper and the Jeddah port facility. The strike follows direct threats made against Saudi capital infrastructure and comes amidst heightened regional tensions over renewed Western oil sanctions against Iran. Emergency services quickly secured the surrounding commercial district as structural assessments got underway.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRnAxVGZpR25tMGstSDQzMkg2QWd1NWMtT1N1QlBHODhxbWdqTXE4Yldnc3gxMmh0VEhZVWtRSTZXcTF4cW11b3g5UGprLS1telNrTWJnblJETnpZWmhoNUNUN2dyNG9aMFBPb1NfVEN4RGVydS1iLUhQanFENVEtVmJIbHNIcGJyN2hicHV3RGF6N2VTX2owcFltYTRvNEFpN0NsVXg4M1k1Yl81S1ViVmJuTjV3NGRSSF9MbU1pQkpfRDFheDZsang0Vm5zMkp4MndfdTVYcmUxeW0xNmVTWE9qa0Jva0pIY2kw0gHwAUFVX3lxTE5Kc2EzUnVZVTRzZWNlMmtNeGdIZElKcWJXdzdxaDNnT0hzUXd5MjNOdXoyZURVa1QwemJsNWp4QTdmNDB5RTRBUmdXM2NJTjVTSW0xbTNhdnFzZlhscVdrc3p1N2gxM052VW5wMUU4aHp6VHBpSmJ4aUQtN2x3cTRuTjFHSmZrQVJ2Vzk2eXJ5SWhscXQzeWdJOVJhR0hobzM0dmc3dUdydEttZV9KemJrM2Q0VUVZT3Y0NEROdzNJdGdBeExTVEpaRklON0VubGZqbVo5M2pBd0gyejV0eXF4UFd6UXNUN3BtTXhYeUFleA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Jacky Liang’s 75-year-old mother in China still unaware of his death after fatal NYC subway attack; famil - The Times of India",
+      "newsletter_summary": "The elderly mother of Jacky Liang, the Chinese chef fatally beaten in a New York City subway attack, remains unaware of her son's tragic death. Meanwhile, legal proceedings continue for the teenage suspects involved, with one minor being prosecuted as an adult for murder.",
+      "deep_dive_audio_script": "The family of Jacky Liang, the Chinese chef who was tragically killed in a brutal New York City subway beating, has revealed that his 75-year-old mother in China remains entirely unaware of his death to protect her fragile health. As grief reverberates across communities, legal proceedings are advancing in New York courts regarding the teenagers charged in the attack. Prosecutors have chosen to prosecute one of the teenage suspects as an adult on murder charges, while legal experts analyze the differing fates awaiting the young defendants under state juvenile laws.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPZ1hJQzQ1RFhIVFNUOVI3dFZJNUdXWE53SnpGV2J6c3BEMlVPMlMyUXFDdXpnNVNLRjdSSlBtQUo2NGNOQnVhQmFhLUJtdWtReDZqa0o1eC1SS2Y3RkRPY3FiUlF4MTQwa1dBdzg2ZUVEalFjamVpV2s5Z2N3Yks1VHNqSWR4bXZvbUZmbnVZUUdCeUNaLWJFQmgwam85cFlyTGJvYUhoWUJVZlF1eF9jWURzVDRwbExzWjJxakN2TFl6d2RsV09Edi1jNXRDdi00SG1kR0s1UFZaOE9iWmM2ZXZtdUJVQ2pNY0IxWmRFSTNxYU9ZY01IS2xEMUJkVVVnSm5yMjBQUm9YT1BqdzV6S19wREJ4cDQzdHRUbmlNclhZWE9tRHdSMFNiaW1KYXVyOFR3YnNLMNIBvAJBVV95cUxNX3dRcFhRMzNMRXFTakFXaVY2MUdfcURGdXB3amF2cDNLalJzdnZZYnN0ZkV5X0VpNEVVdUo0dnBKTHlJWThZblFPRWhTTi1mY3BZZFBXUjcxN3UzRW1hZ3FoenNxZ1RrcGVvakJWMDVFVDZtQ0dFV2tjRW5SektJNzAzZUZjdXNCMzJpVXBlWHU3RnRJdHZEbGJ6THBuajFTeDVmVFJnWldFaE4yMjNiQl95M2NzVjRPYmY3dUtLbjBNekNkcTlTVTlSSE5BbDFuc2xmZ1Zsbll2NG9uZHlxMGIzb3ctR2UySDhXbnF3MEM5WXhiZE9lT2pDS0NZZHpaZnZwaXdxczRxdGZuOFkxNGw5djc5aVg3N2UxNF9xYTFOLXJURzFyQ1NYVXFWZ0NibzNaVjZqa3UydFI1?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Beirut roads reopen after ninth and largest day of Hezbollah protests - Al Jazeera",
+      "newsletter_summary": "Major roadways across Beirut have finally reopened following the ninth and largest day of demonstrations organized by Hezbollah supporters. The sustained protests over an explosive materials case have severely tested the political resolve of the Lebanese government amidst ongoing security concerns.",
+      "deep_dive_audio_script": "Major roadways and transit routes across Beirut have begun reopening following the conclusion of the ninth and largest day of street protests organized by Hezbollah supporters. The demonstrations, triggered by a contentious explosives case, brought parts of the Lebanese capital to a standstill and tested the political resolve of the defiant central government. Security forces reported minor clashes and injuries among military personnel during the unrest, though calm has gradually been restored as civic leaders urge de-escalation. The political standoff underscores Lebanon's precarious stability amid broader regional conflicts.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRkxQTEk3R3h3Zl95VDYxNTF0SXJOVEVGUFRDMy0wNmZnRUM5RjZLVUxhV0phbzR5SXhMR2RidkJvN3QxNVg2bGc1RG40LXlPMzFCWXBrYVRCLXVZSHlldjJ1UFdiWFEtVnVWOHFFQmlncEhOZFJPdVRvQ1pISDdpMlp6dEJ3a2UzV1FlUzl0SGVPam13bnprM1puZW45VHI5UlZLbDFWT2VXQ083MGtN0gG0AUFVX3lxTFBTYVh5cmtnMUtQcldnRVoyemxKOHlIZGhjRFVBZEhSV1lMc2YyMmltM1cwSzM0c21YQUU5RkdrM0lUbmlMeEI1N3NOeThSYmEyN2Y2MjRlc0tsQXNwYUlEUkJUWlQ4YllYdGpISkhQTHRFWHFTS1FfbjVuZjBrVzJtanFEWU80TmtqeXdfY0MyZ1FkTUxIVmdEMkxqRm9aa2dYczVlRmcwTGVOVmxvM2dOenVSaQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "China displays swarm and strike drones at air show as rivals assess capabilities - Reuters",
+      "newsletter_summary": "China has showcased advanced swarm and strike drone technology at a high-profile air show. Military analysts and international rivals are currently evaluating the strategic implications of these new capabilities, which represent a significant shift in regional aerial warfare tactics.",
+      "deep_dive_audio_script": "China has once again captured the attention of global military observers by unveiling a new fleet of swarm and strike drones at a major air show. These are not your typical hobbyist drones, but sophisticated systems designed for coordinated, high-intensity operations. By deploying these in a swarm formation, China is demonstrating a capability to overwhelm traditional air defense systems through sheer volume and synchronized movement. For military strategists across the globe, this is a critical development. Rivals are now scrambling to assess how these autonomous systems might change the balance of power in the Indo-Pacific region. The integration of artificial intelligence into these platforms suggests that the future of aerial combat is moving rapidly toward unmanned, networked warfare. As these technologies move from exhibition halls to potential deployment, the international community is watching closely to see how this shifts the tactical landscape and what countermeasures might be developed in response.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPbWpoVnNYSXdWSTdFbmRSNnFQLXA2QWFQQVpaOWFkblU0N3hQdU55R2M0VEFpSXljRjRTeGl4MWthLXo1QVBWbkNJMHpzNE0zbnFJOGZMZWJUYnZUTmhvaHV3dzNFelk1dnZFZGl5TkplZGJscVgtb29TbW1vb190QzZDMXZVSjh5MlBoYkoxd2RBV0pucXMzcjQ0YkVScjBSazY3LUtlU1VrVjF5S01uYkJQUGpfZ0VTcjdhNE5IUUg2dw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Pakistan senator Sherry Rehman invokes delimitation, tries to link India to Reko Diq attack - India Today",
+      "newsletter_summary": "Pakistan Senator Sherry Rehman has attempted to implicate India in the recent militant attack at the Reko Diq mining project. The Indian Ministry of External Affairs has officially rejected these allegations, labeling them as baseless and part of a recurring pattern of misinformation.",
+      "deep_dive_audio_script": "Diplomatic friction between India and Pakistan has intensified following comments made by Senator Sherry Rehman. The Pakistani official attempted to draw a connection between India and a violent attack at the Reko Diq mining site in Balochistan, an incident that resulted in the tragic deaths of two South African nationals. This accusation has been met with a swift and firm rebuttal from the Indian Ministry of External Affairs, which dismissed the claims as entirely baseless. The Reko Diq project, a massive nine point six billion dollar mining venture, has become a flashpoint for regional instability. By attempting to shift the narrative toward external interference, Pakistan is facing scrutiny over its own security management in the region. This incident highlights the fragile nature of cross-border relations and the ongoing struggle to maintain stability in areas critical to international investment. Analysts are now watching to see how this rhetoric impacts future diplomatic engagements between the two nations.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOVBKNmZ3RE1STzRKYTZKcjZFLTZoc2xnUjh0UGFsSHh1RXRlMmtOMzMzMUFUbjRteFNFSW5wLXhMTkVENGJrV3pGTU9MSU1QUjE2Zm5QR1NacURkdnpwbU5WMzhCWUg2TEZtWlU5MjI1OGpoWjZDRkNKWE9velM4Z0dseVZmWWFXX09EamVBbFZVSnJ3aDRYTzh2SmpkY1Q2WUh2NmY5U2xCVmN0SmtiV2ZYc3VwaUZmLVAxUmQ5RWtKWDlDV3FxQjhkNlZ0eHd5N000NHN0S2kyT2E3dUp6RWw1UFZlTnFlOXE3ZTNjcWvSAfYBQVVfeXFMTjZQYnBESnlremI4bmVYTDdrSjVpaDJHXzBLX3RwM3ZSUmQzQlJ3dXE4amNYOHBXdTJMaUI2SG5fWEgyOEtFMW5Yc2pmVDRHZm9mTHpTakswZFoyc2F0cndQRE1XaHlWMERwZURmMnQyZFdndmY2UnZQMnNKaXkwVnh0ZzNLZEpJdldZbUM3ZHJDVTZ2RWMtdzdadmJFZGpsamNfUjdNc2NIVkFYelV3Z3pJd3FiOWtiQ2FPS2I4MmVNOUZsRlVrU1hYZklHaXlPMlNULTFhY1NSOFVIejRiS3VfRkV3OUJPa0k0U08xQm5mQ1J5RFJB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Strongest El Nino Since 1950 May Persist Into 2027: Top Weather Agency - NDTV",
+      "newsletter_summary": "A leading weather agency has warned that the current El Nino event, the strongest since 1950, may continue through 2027. This prolonged climate phenomenon is expected to exacerbate global warming and disrupt weather patterns, posing significant risks to public health and agricultural stability worldwide.",
+      "deep_dive_audio_script": "The climate outlook for the coming year is looking increasingly grim as top weather agencies confirm that the current El Nino event is showing no signs of abating. In fact, it is projected to be the most intense episode since nineteen fifty and could potentially persist well into twenty twenty-seven. This is not just a matter of warmer temperatures; it is a fundamental shift in global weather systems that impacts everything from food security to public health. We are already seeing evidence of this, with carbon dioxide levels rising at an accelerated rate and extreme weather events becoming more frequent across the Americas. While some scientists suggest that this super El Nino might temporarily mask the underlying rate of planetary warming, the long-term consequences are severe. Governments and international relief organizations are now scrambling to update their contingency plans, as the prolonged duration of this event threatens to strain resources and infrastructure on a global scale.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLVQ0emJzaDMzSFhPNi1kS0FibWpKNGlTQ0UwQklEYWhEOUllMzhxSnNzM3hReHU5cDUzTHFhWC1BOGtuaGd1ZmVYTjNnQl93cjFoYWZHX0ZIYzVqX1NkWmt0NHpDc3hOX1NWRjJMc1pVNmZ4cmtvdnBsc3laWndia1lwcnR5bm9mOEFRTTRNd2tWSzN1WE0xUVhvZHBUNUktTGlJVzZObHlxY2lOb19Z0gG3AUFVX3lxTFB6VnJLZ25tNzBIaHM4LWJkRHhMRWxLV1N6MVRYQmUxb2x2WkgtYWhXNFZnRUNmdzdCRTY4dTdraFo0bU1pdHhrMDQzT1M4cVJCbndNTFRBYWRWa2ZOLVhELTFVVHljSWhURGhvVU0yb0FET1BkSlpjVWtDOG5lbEotMkJxMW81Q2FubG9nWHpIRmttSE1CQUtnUTdiVnMwRjF5NnJQTjc2UXlOeThBZzctTi1lUnFhMA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "A Qatari LNG tanker has caught fire following a projectile strike in the Strait of Hormuz. The incident involved a vessel carrying twenty-three Indian crew members, all of whom are reported to be safe according to government officials.",
+      "deep_dive_audio_script": "The Strait of Hormuz, one of the world's most critical maritime chokepoints, has become the site of a dangerous security incident. A Qatari LNG tanker was struck by an unknown projectile, causing a fire to break out on board. The situation was particularly concerning because the vessel was carrying twenty-three Indian nationals among its crew. Thankfully, official reports from the Indian government confirm that all crew members are safe and accounted for. This attack highlights the persistent vulnerability of commercial shipping in the region, where geopolitical tensions often spill over into maritime corridors. The Strait is a vital artery for global energy supplies, and any disruption here has immediate consequences for oil and gas prices worldwide. As authorities investigate the source of the projectile, the incident serves as a stark reminder of the risks faced by mariners in this volatile area, prompting calls for increased security and international cooperation to protect vital trade routes.",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTVkS0RPSHd3RE81OHJXX1MzTVp5ZTZhZWVoZUQtU2xZR1ZwV3c1Z1lIS0pEZXpTeTJZc2ZzMjFoWWV6Yy03NnZsTk5DMnFRTXJIRUJST1d4T0Q0bEdZS2VfTldlaHEyUVhHOGxiMFlUYWQtWjFGTUpRUVVGV3lxZVJJeTBJVzY1TGtoVjZXVzdPdFlDT0p4aWhRRUpobHIwME5XRmx5OWx6Y0N0TXpZT0V4SdIBuAFBVV95cUxNT0hlOVZTZDV2NkZSTnZIOWJtTjhiOVE0M29rUEx3YUFyOGIzWkxPcHgzc2dlVDB0VWFUSFFiSHlyekdwNC02TkUyeGVobGtLZndMVGlNSXRtYU9ub2pwVGc2YTlWSG9QNmtoendQNmNvNnlnZWJUNm1ZZGxndGU5MlJLcWdIdkRUeG1RM2xoMW9SazBJb2U4Mk5lbWJvbjNtZXdmaEhSRUNzSTZjcVNXbXpsQTZvLUNF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "To Fund Childcare, Free Buses, Mamdani Seeks $8 Billion Tax Hike On New York's Richest - NDTV",
+      "newsletter_summary": "New York Mayor Mamdani has proposed an eight billion dollar tax increase targeting the city's wealthiest individuals. The revenue is intended to finance expanded childcare services and free public bus transportation, a plan that has drawn sharp criticism from high-profile billionaire figures.",
+      "deep_dive_audio_script": "In a bold move that has ignited a firestorm of debate, New York Mayor Mamdani is pushing for an eight billion dollar tax hike aimed squarely at the city's wealthiest residents. The proposal is designed to fund two major social initiatives: universal childcare and free public bus transportation. The Mayor argues that this is a necessary step to reduce the cost of living for working-class families, but the plan has faced immediate pushback from the billionaire class. High-profile figures, including Elon Musk and Jeff Bezos, have been cited as being particularly concerned about the implications of such a tax policy. Mamdani claims these billionaires are terrified of the precedent this could set, suggesting a broader pressure campaign is underway to derail the proposal. As the debate intensifies, the city is left to weigh the benefits of expanded social services against the potential economic impact of taxing its most affluent citizens to fund them.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTlJZWU9fSW4xYkpTMXM1MlJxTF9XaUhlMEgxMXdZTTFEWEtRbDVzT0YzRVVWSGVpZTRsSGhsV0VERGw5RDBwZFlBNV94ZmYtOXVFaGFBZ1IxSEtuUXljNjBNVzhBTmh3aVRuMDhsQXU0WHpVZ2w2MUUzYUVwaVZ4eVAzRVNLTUMydDNQT295SGZ6U1A0eVZtZkRUVGxneTBuZnBVX3QyUTdPampURmFKenpDZVJiakJkblVBMVV5S2VURnEyREszUUJR0gHSAUFVX3lxTE5GNm9zXzhjS0NsRk1ZU2pQVWM2T2FULUI4blJZMDJqQkxjQXJfNmdKLUttazBkdWRLeld0UVFpWlJFTE40andaSTBId3RjTzZzeGJzaTEtSkJKcDJPY2NndnltMl9zRzNvYnJCTnBZZ2huSGVUNkJSOTNkNTFQX3dTSk1qMVlmMGJKcDZtVUdvZ3hsSmVmUnFWbjRtNWRhRHNFQktXQUFKN1c5N2Y1YWpiQi1MSjRTY1Y1b3hUSWJxUXVndE9TOWQ4aGthYnAyLUN1UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Arab News",
+      "newsletter_summary": "The United States has officially removed eight tankers linked to Iran from its sanctions list. This administrative action is widely viewed as a move to allow these vessels to be legally scrapped, as they have likely reached the end of their operational lifespan.",
+      "deep_dive_audio_script": "In a significant administrative shift, the United States has removed eight tankers associated with Iran from its sanctions list. While sanctions are typically used as a tool of geopolitical pressure, this specific move appears to be a practical measure aimed at facilitating the disposal of these vessels. These tankers are reportedly aging and no longer fit for service, and by removing them from the sanctions list, the U.S. is effectively clearing the path for them to be sent to ship-breaking yards. This is a nuanced development in the broader context of U.S.-Iran relations, where sanctions have long been a primary instrument of policy. By allowing these specific assets to be scrapped, the move may help clear up maritime congestion and address safety concerns associated with derelict vessels. It remains to be seen whether this signals any broader change in policy or if it is simply a targeted effort to manage the lifecycle of these specific ships.",
+      "source_name": "Arab News",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQczVJWXNGVmRwS2lITGpYX1lDZUozbDJ1eHZsQjlkbXVSQWNRaTdEU2dxMG1jUjNITnd6MTdMZi1HeTYzckRxUmJUTkQzNFNXOGNtYjAtTDdnOG9pUEdneTMzZTZ5Ty1VNTdnbWc0M2w4MFlDUTk0d3JpaERUQjBzN2Z6WHNzUGROUWhOM25Zd29MOUhTekt6ZTdPemJ1NzZ0ejVPb2RrS1kteFRBN2RxMjloZThCblY3SXBBTU00cVpMWUZPbWk3RFNEeVk?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 17
+  "current_slot": "Midday",
+  "new_stories_count": 26
 }
