@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 10, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC</span> <span>•</span> <span>US not scheduled to announce India trade deal in Miami despite progress, Rubio says - India Today</span> <span>•</span> <span>Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda - The Hindu</span> <span>•</span> <span>Israel&#x27;s Eisenkot set to oust Netanyahu after sealing deal with religious party - Reuters</span> <span>•</span> <span>TN Chief Wildlife Warden permitted hunting of escaped Vandalur tiger before HC intervention - The News Minute</span> <span>•</span> <span>JD-U national executive meet on Dec 13, Sanjay Jha may become party chief - Rediff.com</span> <span>•</span> <span>India-US ties: The turbulence, trade-offs and turnarounds | India News - Hindustan Times</span> <span>•</span> <span>Global Summit: TG Clinches ₹5.75 L Cr Investment in Just Two Days - Deccan Chronicle</span> <span>•</span> <span>China: Hopeful the EU will refrain from more restrictions on trade - Forex Factory</span> <span>•</span> <span>Supreme Court justices skeptical toward challenge to Trump&#x27;s third country deportation policy - as it happened - Reuters</span> <span>•</span> <span>Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K - Decrypt</span> <span>•</span> <span>Nvidia on Track to File Form 10-Q by Wednesday Deadline, Semafor Reports - marketscreener.com</span> <span>•</span> <span>US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters</span> <span>•</span> <span>13,000 Airbus jets at risk of engine shutdown due to faulty switches, regulator warns - India Today</span> <span>•</span> <span>National Guard patrols added to NYC subway after Chinese man fatally beaten - Al Jazeera</span> <span>•</span> <span>Australia says strong-arming social media firms is starting to work - Reuters</span> <span>•</span> <span>Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US - The Guardian</span> <span>•</span> <span>Afghanistan launches airstrikes on ISI facility in Pakistan’s Balochistan, says 24 killed or wounded - The Indian Express</span> <span>•</span> <span>LIVE! Why did FBI director Kash Patel make a secret visit to Russia? - Rediff.com</span> <span>•</span> <span>Hezbollah v the Lebanese state: Key flashpoints since 2008 - Al Jazeera</span> <span>•</span> <span>&#x27;Poorly orchestrated gimmicks&#x27;: India tears into Pakistan over Reko Diq mine attack allegations - Moneycontrol.com</span> <span>•</span> <span>New York City mayor Zohran Mamdani agrees with Elon Musk at &#x27;Tax the Rich&#x27; rally in Brooklyn, says: He is - The Times of India</span> <span>•</span> <span>Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC</span> <span>•</span> <span>US not scheduled to announce India trade deal in Miami despite progress, Rubio says - India Today</span> <span>•</span> <span>Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda - The Hindu</span> <span>•</span> <span>Israel&#x27;s Eisenkot set to oust Netanyahu after sealing deal with religious party - Reuters</span> <span>•</span> <span>TN Chief Wildlife Warden permitted hunting of escaped Vandalur tiger before HC intervention - The News Minute</span> <span>•</span> <span>JD-U national executive meet on Dec 13, Sanjay Jha may become party chief - Rediff.com</span> <span>•</span> <span>India-US ties: The turbulence, trade-offs and turnarounds | India News - Hindustan Times</span> <span>•</span> <span>Global Summit: TG Clinches ₹5.75 L Cr Investment in Just Two Days - Deccan Chronicle</span> <span>•</span> <span>China: Hopeful the EU will refrain from more restrictions on trade - Forex Factory</span> <span>•</span> <span>Supreme Court justices skeptical toward challenge to Trump&#x27;s third country deportation policy - as it happened - Reuters</span> <span>•</span> <span>Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K - Decrypt</span> <span>•</span> <span>Nvidia on Track to File Form 10-Q by Wednesday Deadline, Semafor Reports - marketscreener.com</span> <span>•</span> <span>US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters</span> <span>•</span> <span>13,000 Airbus jets at risk of engine shutdown due to faulty switches, regulator warns - India Today</span> <span>•</span> <span>National Guard patrols added to NYC subway after Chinese man fatally beaten - Al Jazeera</span> <span>•</span> <span>Australia says strong-arming social media firms is starting to work - Reuters</span> <span>•</span> <span>Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US - The Guardian</span> <span>•</span> <span>Afghanistan launches airstrikes on ISI facility in Pakistan’s Balochistan, says 24 killed or wounded - The Indian Express</span> <span>•</span> <span>LIVE! Why did FBI director Kash Patel make a secret visit to Russia? - Rediff.com</span> <span>•</span> <span>Hezbollah v the Lebanese state: Key flashpoints since 2008 - Al Jazeera</span> <span>•</span> <span>&#x27;Poorly orchestrated gimmicks&#x27;: India tears into Pakistan over Reko Diq mine attack allegations - Moneycontrol.com</span> <span>•</span> <span>New York City mayor Zohran Mamdani agrees with Elon Musk at &#x27;Tax the Rich&#x27; rally in Brooklyn, says: He is - The Times of India</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 10, 2026 · Morning Desk · 22 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-10.html" selected>2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Global trade talks advance, interest rates rise globally, and geopolitical tensions escalate across borders.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-10/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good morning, and welcome to your news briefing for December tenth, twenty twenty-six. Prime Minister Narendra Modi is reportedly turning ongoing trade tensions into strategic agreements, with high-level visits to Canada and the Czech Republic on the horizon. Meanwhile, U.S. State Secretary Marco Rubio clarifies that an official India-U.S. trade deal won&#x27;t be announced in Miami just yet, despite substantial progress being made during recent negotiations. In international politics, former Indian Prime Minister Deve Gowda has stressed that the vital Ganga Water Treaty must remain insulated from broader political friction between India and Bangladesh. Israel’s political landscape faces potential upheaval as opposition leader Gadi Eisenkot secures a crucial alliance to challenge Prime Minister Benjamin Netanyahu in the Knesset. Closer to home in Tamil Nadu, the hunt for an escaped tiger near Vandalur has sparked intense debate following initial wildlife warden permits for hunting prior to High Court intervention. In political leadership news, the Janata Dal United is gearing up for a national executive meeting on December thirteenth, where Sanjay Jha is widely expected to succeed Nitish Kumar as party chief. Telangana has made massive economic strides at its Global Summit, pulling in five point seven five lakh crore rupees in investments over just two days. On the monetary policy front, the U.S. Federal Reserve has raised interest rates by twenty five basis points, triggering cautious market reactions and pushing Bitcoin back above fifty thousand dollars. In corporate developments, tech giant Nvidia is reportedly on track to file its delayed Form ten-Q by the Wednesday deadline, amidst governance updates regarding executive compensation. Aviation safety regulators have issued urgent warnings affecting roughly thirteen thousand Airbus jets due to potentially faulty engine fire switches that risk uncommanded shutdowns. In New York, heightened security measures including National Guard patrols are rolling out across the subway system following a tragic violent attack. Finally, in regional conflicts, Afghanistan has launched retaliatory airstrikes targeting an ISI facility in Pakistan&#x27;s Balochistan province, escalating border hostilities significantly.
+
+India has strongly dismissed Pakistan&#x27;s allegations regarding the attack on the Reko Diq mine in Balochistan, labeling the claims as poorly orchestrated gimmicks and emphasizing that Islamabad is attempting to deflect attention from domestic issues through baseless accusations. Meanwhile, in New York City, newly elected Mayor Zohran Mamdani rallied in Brooklyn to champion an eight billion dollar tax the rich hike, drawing notable attention after finding surprising agreement with billionaire Elon Musk during the contentious debate.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 22 of 22 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Morning" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">CNBC</div>
+              <h2>Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC</h2>
+              <p>Prime Minister Narendra Modi is leveraging shifting global trade dynamics to forge new international agreements. He is scheduled to visit Canada, the Czech Republic, and other nations between December tenth and seventeenth, twenty twenty-six. India is actively seeking robust investment pledges from partners like Canada in exchange for enhanced market access.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_1.mp3" data-audio-title="Story #1: Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="Hot Topic" data-slot="Morning" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US not scheduled to announce India trade deal in Miami despite progress, Rubio says - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#2 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>US not scheduled to announce India trade deal in Miami despite progress, Rubio says - India Today</h2>
+              <p>U.S. State Secretary Marco Rubio stated that a formal trade deal with India will not be announced at the G20 gathering in Miami. However, Indian Foreign Secretary Vikram Misri confirmed that bilateral negotiations have made substantial progress and are nearing completion. Officials from both nations continue round-the-clock discussions to finalize terms.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_2.mp3" data-audio-title="Story #2: US not scheduled to announce India trade deal in Miami despite progress, Rubio says - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaXYtQ2c0dTRfRC10WmtwOEZkVW9LbVFnZFNvRkdwWXAwOUl5a3IyU3QwYmlTWXBFbzdPZmVOX1E1c2RLTUJvRWM4eU9iOFhfS2JRRVBseXp0NzQ0cEstdFVNeFhTWTNNWmhiejZoTENwcDBJVi16dEd4UkR5Q3Nqc05ZNGtBdGxVaElBRllLSFZNc2FQeFZIbkh3dmU2ZFRwbTg3SDBUbm92YVliczNIU2tCbjVTRC1JNmVIS1h0M0t3NmtzcTZhRkJPQ1hSMmh0R1pvVVFR0gHbAUFVX3lxTE1ObFE1X1dITy1XUmtYOURlTDduVnVyekg4Yk1UdjBMbW5DczlhdXlndnFXb2dudnZhVEdPSk9Ud1NXYVpQRC1xbGJuZ3I1T2F5bW82WFQ2WFhxdkJtZWRzbkxqZ2liSnBzWjBET3FDeE1sYW5iamNkalkxVFRqTDY4WUVSYkplMzRyZ0JyUERXd2hCNlY5Z1FQUmNYcmk5Y0tDbkhBdVRjbG5abzBKTGFSdGNtWW9RVmRwVUJKNDgyenN1dHk0VkdReG9WTWp6T2hwRUt0aTNPVWNmcw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="India" data-slot="Morning" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda - The Hindu</h2>
+              <p>Former Indian Prime Minister H.D. Deve Gowda warned that the Ganga Water Treaty must remain insulated from ongoing political friction between New Delhi and Dhaka. With the existing Ganges pact nearing expiration, Bangladesh has proposed a brand new treaty. Recent studies have highlighted historical water-sharing allocations, prompting renewed bilateral climate and strategic discussions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_3.mp3" data-audio-title="Story #3: Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPa2w0RnpTS3JWYzNDQVFmcjl4aDNGVzE4QVZQWktoUE50OUtWWG1ITGE1bzB2VVpmNDVMWjhGT3JRckZkRkRKeC1pQTVta0UyZ1M1TkN1SUgzR01qSE1aUmhlSVhHRGVZRndkR3Q2VjVJVlBXYnE2SUtjbU9HNGRGNFJOV1RCR1ZpR0J2MElxT1Jqa1FRdGtiY2l4VXFHRFdkYlVpTjJVc2NxUGk3TjlrTjdUWTNVVGVJcURPUkE5YmlkRFRsWnVZaDlXUnZwSmFCZlJtZ3RNelpGREVta1F5RUtHaWFVVE9wZ2tQbzFXMzbSAfcBQVVfeXFMTnpUcFV5UHpYcnVSWHpKN0FIb0pHTE5uMm5EdFVKc0plYWVRRms4UjRzQ0JyYVRoandKcTJ2VFhTOU9MSEZ3UWlsSEVCcWFqa0JHU1o0LUpWUUVpNk02QnpPcmxvWUdGRjlQRWxGZUVPQkI4aWpLNUV2YmJfa2dKQ1FBdVFRbVFZTm9TbDcxTzV1a2FsTlN1R3doWldaRm9VYzMzN2gtRExYWTFQNEtFMG9xZDNTeHlPTFJETkZSUGhBcmo4WVpGTVZpaGRiLUxyXzBtV2I2ZjZndy05QUZpT2NEd192ek5TdVVOaTJyc2FXN2Z5SG5URQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="World" data-slot="Morning" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Israel&#x27;s Eisenkot set to oust Netanyahu after sealing deal with religious party - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#4 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Israel&#x27;s Eisenkot set to oust Netanyahu after sealing deal with religious party - Reuters</h2>
+              <p>Israeli opposition leader Gadi Eisenkot is poised to unseat Prime Minister Benjamin Netanyahu after successfully securing a coalition agreement with a key religious party. Eisenkot faces an impending Knesset vote as Netanyahu calls for public protest rallies against the emerging government.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_4.mp3" data-audio-title="Story #4: Israel&#x27;s Eisenkot set to oust Netanyahu after sealing deal with religious party - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="Chennai &amp; Bengaluru" data-slot="Morning" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="TN Chief Wildlife Warden permitted hunting of escaped Vandalur tiger before HC intervention - The News Minute" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · Chennai &amp; Bengaluru</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The News Minute</div>
+              <h2>TN Chief Wildlife Warden permitted hunting of escaped Vandalur tiger before HC intervention - The News Minute</h2>
+              <p>The Tamil Nadu Chief Wildlife Warden initially authorized the hunting of an escaped tiger near Vandalur before the Madras High Court intervened. A massive multi-day search operation has faced significant challenges, including rugged terrain and logistical delays involving deployed elephants.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_5.mp3" data-audio-title="Story #5: TN Chief Wildlife Warden permitted hunting of escaped Vandalur tiger before HC intervention - The News Minute" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQakM5bVVwbGNiaFdJUGRGWWxsNFRaNWlQbDA4dVRuZlppc2YtU0tDYWlURUQ5eW5tYzFnalgwOFVlRmJJMFFJM0V2cF9pZjVNMWF0Q2xWSWwycmtrUGpUVlpvOGl3a19tVE10MTR1Xy1wY3pRRzJfUWduMUp2MF9ydmdURU5IOE1nQk9iNXY1cXhJdldsZHY1dVVIanRDeS13UzNXNVNZYURRZzJVd09lZVJNa3VER1FXNUZuTVE2WFF5Ul9oem5PcEdzTTk?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="India" data-slot="Morning" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="JD-U national executive meet on Dec 13, Sanjay Jha may become party chief - Rediff.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Rediff.com</div>
+              <h2>JD-U national executive meet on Dec 13, Sanjay Jha may become party chief - Rediff.com</h2>
+              <p>The Janata Dal United has scheduled its national executive and national council meetings in Patna for December thirteenth. Intense political speculation suggests that incumbent leader Nitish Kumar may step down and hand over party reins to Sanjay Jha.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_6.mp3" data-audio-title="Story #6: JD-U national executive meet on Dec 13, Sanjay Jha may become party chief - Rediff.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZDQtYWxxUV90VnVlcHBwMF9OcmZ4YXNIbGp0aENQNGNsWlJzQzh3NFNvWWFUYTEybmFnYVRRZFRocnZPbWhCSXIxTDEwMXFSOVAxck9xS05OMmJkTXpKUF9XWmxNbklFZXZDV09iZjNDcTJxZ0I3WFZlUk41NkFxQnBLUHpmZVhXX015VGxBV0NMdVp6c0xhaXJEQzdxR1ljd0ctMzh2aFJoc3c4ejdTUVVyNmtHaDlDN1A0ZXNxOFhWUFRUM1RneFdaMklnTnRQWFVmckdfYVc3NzU3VzBiS2lwcVZZNm42?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="India" data-slot="Morning" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India-US ties: The turbulence, trade-offs and turnarounds | India News - Hindustan Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Hindustan Times</div>
+              <h2>India-US ties: The turbulence, trade-offs and turnarounds | India News - Hindustan Times</h2>
+              <p>Foreign Secretary Vikram Misri briefed a parliamentary panel regarding ongoing negotiations and strategic trade-offs defining India-U.S. relations. The discussions covered broader bilateral ties, potential free trade agreements, and energy security risks stemming from regional disruptions in the Middle East.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_7.mp3" data-audio-title="Story #7: India-US ties: The turbulence, trade-offs and turnarounds | India News - Hindustan Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWF5TmtWNGFzWjlSRGg4WU1JQUQ2M2tKRl85QTl1YTNXaWxLWkgtSS1SRzlDYW5nZzZWajh2Q2l0ZGdYSzVLNS1HWEZranhKVFpRLW8tS0lCcE0zUS0tYU9aZk41djJEUVZxcDFWR0x4aW9YX2cxTXpoNEJDeDRVRHdQUGZfdlFaMGFnd041RlFUVzJseWYtemRpZ0dQTHNJQko1Mk5aX1JvaS1Mb2F5X2J1SVZhMEI30gG-AUFVX3lxTFBib05ic0tfbVNsYjVsSmZZVzJ2SVkwS3YzNEI3QkVIN0xOSjlURlZQeW96NmROa21PZFFRajBvOWxYN1JTd2R2aHlVR0hieURUeDFWQWZ4LVlhazBpX1RZX05hUG5MeFhPazBPeEV6UnM2Q2RONkFqZDh5YzBQVTBKNXkxTlRTQ0FZbmIxXzN1aXhDWXZUVVJtcngwX05lQ1Nra1QzekZldGhvYkJ2V2E4WERNRGhybzFXQXZJMHc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="Business &amp; Trends" data-slot="Morning" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Global Summit: TG Clinches ₹5.75 L Cr Investment in Just Two Days - Deccan Chronicle" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · Business &amp; Trends</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Deccan Chronicle</div>
+              <h2>Global Summit: TG Clinches ₹5.75 L Cr Investment in Just Two Days - Deccan Chronicle</h2>
+              <p>The Invest Telangana Global Summit 2026 successfully secured five point seven five lakh crore rupees in total investments over its first two days. The state also unveiled an ambitious vision for 2047, alongside a partnership with New Zealand&#x27;s Waikato University to explore a Hyderabad campus.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_8.mp3" data-audio-title="Story #8: Global Summit: TG Clinches ₹5.75 L Cr Investment in Just Two Days - Deccan Chronicle" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUk5wTENOLTNHSUFHTkxjZ0VUdmNBVWIyMHZpa0xIaVpYU05Eb3k2NTR4Wkg0RXFOdlgtS0JwNkZLSnBSWlBtQ3hiTkQzUThIOFJPSk1DTHF2dUFLUEpGT1ZUV2xLNk1oSkoyQm9SUmE2MkctVm9KRk83OFUtYmJkYnRjTkdHNXl4cFduazA2VzM1UkYzZmR2M01USE5iVk5BX2R3VG5RTzg5QmZ2cXd2OHc2ZGNxR21KS2RfWV9BVEpfbXFzOVJKa0tjUlYwUnE3bERnUzdXUWJXYnRZTDcwd183SXhPUjZXSlHSAe8BQVVfeXFMUEk2QzNlUUUxYUlfekxPSGdOaWd3SVlkcXZxSUlrVDJCMWJIYTZVa0JLNEJ1eU9xRmpzWDdiSk55UVdvZ1lpVTlXOERDa3o5NHQyQTBrdkw1cGc2bjhlTW1NTFVhYTI0eXhMMVVkRWVrcTJtYmNLcU5qR04tUjJvczRtckh1bWtLNnZaSVJ0eHZrUFdBbFdoN09KZ2lIcy0xaWJQNVR0azM5YndKeVNCanRTQ1JuZ0kwS0RtekVrT1dzYWxmTUJNdU9vbk1NX0R3SU9kOEFVWkQxbDlTZHF6RFRtZzFJbUh5X2s4amlFLUE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="China: Hopeful the EU will refrain from more restrictions on trade - Forex Factory" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Forex Factory</div>
+              <h2>China: Hopeful the EU will refrain from more restrictions on trade - Forex Factory</h2>
+              <p>Chinese officials expressed hope that the European Union will avoid imposing additional restrictions on bilateral trade. Meanwhile, global financial markets continue to process recent statements and policy pressures involving major central banks and trade partners.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_9.mp3" data-audio-title="Story #9: China: Hopeful the EU will refrain from more restrictions on trade - Forex Factory" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFRmQVBuQmtPOUVkcHpWRy1WNHFzWncxRGM2WUZfY0JCLWIyWHdtRGJFaVkxckt0aTRxZUd6bUJIU0RsZmZqREUxQ1JsdS1GbGltSnlXRmlWVnZUeVdGUThmaXFpRW1zT1ZQWnZqSE1VcUtrN2x3MzRxQ1lydEc4M1Y1VDY5N1RLOWJKdnNR0gGTAUFVX3lxTE5Wa0Yxb1VEbEtYWlJEazB4OXdJRTdGUXhMMkR1UDNsM3I2UkY3MHBoLThDQ2VtenZaWkhMYjRwVXYxVnJERTFmNVByYUx5WDREZjY3VVpnbmd3S0VxTE1iLXRfcWEyazB4c3N3MkltdmVVdlhEbXZFS1FqN2lkQUJOU1BkbEpJeUhBQUI3U0lCT1MwOA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="World" data-slot="Morning" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Supreme Court justices skeptical toward challenge to Trump&#x27;s third country deportation policy - as it happened - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Supreme Court justices skeptical toward challenge to Trump&#x27;s third country deportation policy - as it happened - Reuters</h2>
+              <p>U.S. Supreme Court justices expressed skepticism regarding legal challenges against the administration&#x27;s third-country deportation policy. While the court appears inclined to permit such removals, discussions centered on potential judicial limits to prevent severe rights violations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_10.mp3" data-audio-title="Story #10: Supreme Court justices skeptical toward challenge to Trump&#x27;s third country deportation policy - as it happened - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOFI1M2Rudk1MeXRCZW9na3VUcFlkb3VNVzlOd19fdTItd1NrdENIZ2JIaktuQTU1VExUM1BiRFBLZW1YS01oa3dZSEpXQndBckxEMFpGRHlINFlmV0RhU1RmcnBfMHRzenVvWjhJZHQwRU5raW1zYTJNV3liYUtBbncwTk9ubnphTThuN0E3dHhVVFZLRm1PUTc2a2VrVTdQYUlrNEFWLUJ4NTZuNXNmLWlJbHBUcE9RQzdz?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K - Decrypt" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Decrypt</div>
+              <h2>Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K - Decrypt</h2>
+              <p>The U.S. Federal Reserve raised benchmark interest rates by twenty-five basis points during its final meeting of the year, signaling potential further increases in twenty-fourty-seven. Following the announcement, cryptocurrency markets rallied with Bitcoin trading back above fifty thousand dollars.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_11.mp3" data-audio-title="Story #11: Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K - Decrypt" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZHNjZnk3WkxvMVhlNncyMEVUMUQtVjhEcDNCOVJ6NFhvQlpkbHBOY2pPUlVtQmRWZ3hXdmZPS3hSbjJvVUpDdlBlN0gta2N5ZGhpdU1vZGlyN2hVMGFEMnN3d0c1T3NOS2h1M1lWM0MxWXhOWjZFNFVJM3dMQ0QyS214TzVpMVZl?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Nvidia on Track to File Form 10-Q by Wednesday Deadline, Semafor Reports - marketscreener.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">marketscreener.com</div>
+              <h2>Nvidia on Track to File Form 10-Q by Wednesday Deadline, Semafor Reports - marketscreener.com</h2>
+              <p>Chipmaker Nvidia is reportedly on schedule to file its delayed Form ten-Q by Wednesday. The forthcoming filing discloses multiple securities lawsuits and reveals adjustments to executive compensation, including lowering CEO Jensen Huang&#x27;s salary to one dollar.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_12.mp3" data-audio-title="Story #12: Nvidia on Track to File Form 10-Q by Wednesday Deadline, Semafor Reports - marketscreener.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUJROFd6d2ZQYnBlWXgtOWFkNi1SWWN3c3drUmdUMkJrS0NfTUdzNmVqSW9mLWRTbk9WZVVrN01JcGlFaUc1dFcxRkdrY05rb040czZYRExCLTh1NGE1NFBfSml1bjdGbm5MUE03eW1GOGg0SWFzdk9ZMlBudHZ0TXhvRmxHV3l5Vk83aGpMV3BkSXBCaU5GTnZ0bEZTbWpnU3FmX1Y5c1FmVVJ2aENEdHFpRlJHb3NXMGw5Sy1PdW4ydw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters</h2>
+              <p>U.S. stock indices finished largely unchanged following the Federal Reserve&#x27;s rate hike decision, while Treasury yields fell. After-hours trading saw positive momentum for shares of Nvidia amid ongoing investor reactions to the central bank&#x27;s hawkish stance.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_13.mp3" data-audio-title="Story #13: US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="Business &amp; Trends" data-slot="Morning" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="13,000 Airbus jets at risk of engine shutdown due to faulty switches, regulator warns - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · Business &amp; Trends</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>13,000 Airbus jets at risk of engine shutdown due to faulty switches, regulator warns - India Today</h2>
+              <p>Aviation regulators have issued an urgent warning that over thirteen thousand Airbus aircraft face risks of uncommanded engine shutdowns mid-flight due to faulty fire switches. Transport authorities are urging airlines to rapidly identify and replace the defective components.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_14.mp3" data-audio-title="Story #14: 13,000 Airbus jets at risk of engine shutdown due to faulty switches, regulator warns - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUnNMNlhtbWJ4eGpNQWFTMWlFbnNVd3hMN2tlbGxhT1VQN1lOeEhUY2lvQ1hWaERfTFpGU2pQOE83VVZjc2R4cW92YkgxdHpaZFJWdkhlUmxTY3FpdGpKdmg4a2ZrUTlfVDl5WkdmWFQ3SUx1MU05SzVIRUFqYnF2SURvTWFNcXJVRkpsX2tOVVY4bnJSVmZnZnlYOVU1elBsU00wODY5azlxRkxIMzJaNjN2MHo5TnpMVkp2ZWF0dG9FRUVPdWtOaGlsWnVRSmZaTkHSAdcBQVVfeXFMT2pTbkE5NGotZGpURlR4cW1CM0dEMmwzbUlRSDN4U0VIeG1xUFBfOWFQZThCOU1qQUp2T0xCSkxUQlVUUTlQQnFTTWFRcmluTklWa2gyRHFuRlRwQm5wcjRBV3VSeF9tN2FXeXdGelFTTG9NWHpDZVlVYXVyQjJvT1dzR1pITEpLVklBR1BoRTJXZWYxeDRFSEF6OWZjOFJyRTIxUkRCczNwdjBsckU4NXdZcTNRZFBpNEE3U3FRamhkVWZ5dGRHWDhpQ1JnUW5abjI4bm9uYmc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="World" data-slot="Morning" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="National Guard patrols added to NYC subway after Chinese man fatally beaten - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>National Guard patrols added to NYC subway after Chinese man fatally beaten - Al Jazeera</h2>
+              <p>New York City authorities have deployed additional National Guard patrols across the subway network following the fatal beating of a Chinese man. The tragic incident has intensified public scrutiny regarding urban safety and juvenile crime accountability.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_15.mp3" data-audio-title="Story #15: National Guard patrols added to NYC subway after Chinese man fatally beaten - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNMWJWZm5kQXl3c2E0di0yQmFrTlVkYjRxZzJhYnlRMWM4V0l1M1hHb1BsNnl6Z1RMb0luai1ibldJcW1pNEZnT2FOQWxLOEU1Ymxpc0FhR0NRRmxMRzNXNEVfenVnVjRCbFUyYzRTVEt1WlZoX2ljXzQxYmRNbGthMmZaaVlkQVRZZ1NSZXA1OW9jbkgtTHlPMHRWdk5UcGtwUXBsMFFfT1U1Zmo3bTZsbVVnV1ZpOWPSAbwBQVVfeXFMT1U5Q1FBZEZaQm81MEN0VHlvaklJUVpManFmbThHaHVhTWxUSGdkTmk5YWZ3anBiUmtUUGw4VkROdU9iQ3g5QlhZVkxEeTNISi1wLVpaRFozOENGUjNVZ2FtajdobDk0M2N4YkRnTmVqXzg3M1I5VW9DRW15dkJablB0QTdPSXl6V2RQU1lQVUthZ2JDUGpzaXJxRDFHdnNFamFreWkwQUVZaXNzZnJSY3k4N1R6UEE5bDM1T3M?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Australia says strong-arming social media firms is starting to work - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#16 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Australia says strong-arming social media firms is starting to work - Reuters</h2>
+              <p>Australian officials reported that aggressive regulatory enforcement and legislative pressure on major social media corporations are beginning to yield positive compliance outcomes. The government continues to push for strict accountability regarding online safety and platform governance.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_16.mp3" data-audio-title="Story #16: Australia says strong-arming social media firms is starting to work - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUjlwNnJlNWgxb3JXa3RfakJ1aTdsczRPbDdpSE1xZEdaU2pwVHJWRVNRY0hvT0lNUW5FYVBRTGFzeWE1ZWJEWnB3dl9rcWFZaUNRN1NKLWVrbmpCYmxwNm44QWlZQ1dqRnFLLUItSWtaQ3N2SzJCQmExdEN5MHJxVnVuT19DVzRzTFU5TDU3WEJlRC1WUFFuRmUtU2tDLVdWQV9JN3dYRDBuUFZwNGlnYi1SZ0NWRTRJ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="World" data-slot="Morning" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US - The Guardian" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#17 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Guardian</div>
+              <h2>Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US - The Guardian</h2>
+              <p>U.S. officials criticized Ukrainian leadership, with Secretary Rubio calling President Zelenskyy ungrateful for questioning American support. Meanwhile, Kyiv stressed that sustained U.S. military presence in Europe remains vital for long-term regional deterrence against Russia.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_17.mp3" data-audio-title="Story #17: Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US - The Guardian" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPenJ1VDQzOE85dGh3bGdVZW95akZMd1F2OGR5dzQtMUpoNktoMURLcTdMT05MYk54dENLV1RzUE5yVHlOcnlNaFBoSVhZMEtTbkhLOVpfelBrSk5wMmUxYjl5OXpkM2lUbXY1MTFQZkRTNlB0U0Z6VXBHVEVjVFdQTV9tRHl6d2xKSDBMNkdZcjliS2VHd0JkazBtcG1xang0?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="World" data-slot="Morning" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Afghanistan launches airstrikes on ISI facility in Pakistan’s Balochistan, says 24 killed or wounded - The Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#18 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Indian Express</div>
+              <h2>Afghanistan launches airstrikes on ISI facility in Pakistan’s Balochistan, says 24 killed or wounded - The Indian Express</h2>
+              <p>Afghan forces launched retaliatory airstrikes targeting an ISI military intelligence facility in Pakistan&#x27;s Balochistan province, reporting twenty-four casualties. The cross-border raids follow recent deadly military strikes inside Afghanistan, significantly escalating bilateral tensions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_18.mp3" data-audio-title="Story #18: Afghanistan launches airstrikes on ISI facility in Pakistan’s Balochistan, says 24 killed or wounded - The Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZWwzRFZ3Rm5QczhmSDVQdnljZGJaQkdlTWRpNWNiNm95Mm42eXVlbjEzVXJFdmZVeThUTWotaTh2d05aajU5b1l5dDhfYVU0OUNRdGhuNzJRdDEtV3hhWFBPTHBESG1aZ2NkSjJMeXQxME1JYkN4clNPTmpDT1h2S2czU3RtenlyZnhBNUZSeHZEYU44T08yV0N1UlI0UXBzSTlnTm54MngwVU5pcVNHanJnUHFkRlVZZVQwQ2lscWotbURJOFUzWlI2dGhXaGhsdmtv0gHaAUFVX3lxTE1LWTBhc0VGY3JKQ19DdHBBcktCZHowODluT2dRRUUtSXJqOGtNRVNaeWd0ZWYzVV9nMzdjcEhQQ3FXeVIyQnJ2MVExeVY1czRpNTFhd0RqRXIzZVRLZ0JJc0I1dUowM2NFaTFyZlFxdmZNTm42eEhJNHNmWDMzRUxyMGt5bVlXMnctLWJSWVpsVnZRaVpyeXozQjhQS3lfbE1DNWdjVDJJbEowV002d1RmQ3AxRWFMM2dQajRSUGRMMWxzemtsVnNLWWNNLUVXb1J4aFlURjR0empB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="World" data-slot="Morning" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="LIVE! Why did FBI director Kash Patel make a secret visit to Russia? - Rediff.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#19 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Rediff.com</div>
+              <h2>LIVE! Why did FBI director Kash Patel make a secret visit to Russia? - Rediff.com</h2>
+              <p>FBI Director Kash Patel&#x27;s unannounced visit to Russia has drawn intense global media scrutiny and diplomatic speculation. In a separate foreign policy shift, Canada unveiled its new North Star strategy aimed at reducing strategic reliance on any single nation.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_19.mp3" data-audio-title="Story #19: LIVE! Why did FBI director Kash Patel make a secret visit to Russia? - Rediff.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMickFVX3lxTE80bG9YLVZjNGZoRzFtaEFpMHd5NTgzaUNFT2NJYVp6aHRwVFUyWnhCQWxxWFd1UUVSMXA2UXhvUDdyQktiZW1MR0MwTjZvaS1HNnA5aGduS1lLdTh4dXRiVVU3a3cyYUFTVHZfX3k2RXR6UQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-20" data-category="World" data-slot="Morning" data-story-id="20">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Hezbollah v the Lebanese state: Key flashpoints since 2008 - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#20 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Hezbollah v the Lebanese state: Key flashpoints since 2008 - Al Jazeera</h2>
+              <p>Political tensions in Lebanon escalated as Hezbollah supporters staged prolonged road blockades in Beirut in a major show of force against the government. The standoff resulted in widespread transit disruptions and minor injuries among security personnel.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_20.mp3" data-audio-title="Story #20: Hezbollah v the Lebanese state: Key flashpoints since 2008 - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPZEI0bU05amhORlJ1N0pmelZwam8zQXJVNXRsdnU1Z3dVNnMySDNUdDFnaUk1aHUxUWJ2UTZXQkY1YUJwelBKcHJRdW5sNGI3djVBVDJZQVBoUzVRYmpSWTNjbEJUOWhlNGRqM015NkRoVGpDU0F4V0RJQ2VST2tvZVJvaGUzbFoxUEhueXdfSUZjZ3c5SHRJU0RLdzc0MDTSAaQBQVVfeXFMTndKblQ2czA3dkNFcWJBYnBPQkt2TGJEbVhjeUtReG8zU3hOQktSMzlpZFd2ZkpQeTgtT1ZQb2hyRm9rdTRYM0ZtckNwODUzem5oUWVtT3duOF9QSnp6cmFjLUFFeTM0NGNyY2owWVk3Ti04TW9mZXR6OUtpRjVmU19xSmVDSmNmVVpnNWJQcWFUUjVGUlZoMVRKWGU2WE1oOXlmNzk?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-20" hidden></div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-21" data-category="Hot Topic" data-slot="Morning" data-story-id="21">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;Poorly orchestrated gimmicks&#x27;: India tears into Pakistan over Reko Diq mine attack allegations - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#21 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>&#x27;Poorly orchestrated gimmicks&#x27;: India tears into Pakistan over Reko Diq mine attack allegations - Moneycontrol.com</h2>
+              <p>India has firmly rejected Pakistan&#x27;s allegations regarding a recent attack in Balochistan&#x27;s Reko Diq mine region. The Ministry of External Affairs dismissed the claims as poorly orchestrated gimmicks designed to deflect domestic pressure, while Pakistani Prime Minister Sharif vowed to leave no stone unturned in pursuing the attackers.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_21.mp3" data-audio-title="Story #21: &#x27;Poorly orchestrated gimmicks&#x27;: India tears into Pakistan over Reko Diq mine attack allegations - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-21')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxONkJjWVR1SzVFRHRRbE01aV91YmlTM3BBbXpocjNHVDFoUC10Z0FfbVBiX0hJeUt4VEQtQ3k4QWRONjI4YnoweHlCMDU4UF9jYXRzTmlBeG9hSVgwZWFxQW50Wkw4clFXa1RjcUxvOWxOZS1tVmM0ZmVPa0tCWjJtOXZ5R2FBQ3ljWVhLZGNUTnQ5SVdGZ1pPQkNIbUVzZ19oc2oyVzdIUkg0cHA3bkxPNVRMS2JnemYyWFdSMWh0OVNPUy1WVUMybWVGWExCdE8tWmF6Z2pyWGEyUWZsV3ZybkNzb9IB6AFBVV95cUxOZDdzeVBIV0pXSHNMMVJSbVA0dm5oWkV0Qi1sQk42TGtDVFlmdDBjdDZrN240ZjhBMGJoTWkwQjJvdWY5VTdlS2w5T3ZTTVlpcGV3ZVM0RnlhVk5WSFlId1hIOGoyRndpVUtFRnFvdGZPbllHVm9OeEdzZUdpaElZMktZNEJYYTRNNnlWc1FyNWNQM3hScjNObG4xSkd6eVFHUzhVUWZRQ2VIY0NNZS01VXZJbGRUUlBqa1l5FkgzdlozLUZsTnNNOEdBekVmNzF5NXBhWVRBRWVkT0NoeTRvWEpCVmp3RWdX?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-21" hidden>India has strongly condemned and dismissed Pakistan&#x27;s recent allegations linking New Delhi to the attack on the Reko Diq mine in Balochistan. Indian officials described the accusations as poorly orchestrated gimmicks aimed at deflecting attention from internal governance challenges across the border. The Ministry of External Affairs made it clear that such baseless claims hold no merit. Meanwhile, leadership in Islamabad insists they are fully committed to hunting down the perpetrators responsible for the security breach at the massive mining project, escalating regional diplomatic tensions even further as international observers monitor the fallout closely.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-22" data-category="Hot Topic" data-slot="Morning" data-story-id="22">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="New York City mayor Zohran Mamdani agrees with Elon Musk at &#x27;Tax the Rich&#x27; rally in Brooklyn, says: He is - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#22 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>New York City mayor Zohran Mamdani agrees with Elon Musk at &#x27;Tax the Rich&#x27; rally in Brooklyn, says: He is - The Times of India</h2>
+              <p>New York City Mayor Zohran Mamdani rallied in Brooklyn to push for an eight billion dollar tax hike targeting billionaires. During the fiery speech, Mamdani surprisingly found common ground with billionaire Elon Musk, warning that corporate elites are terrified of rising progressive taxation.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-10/story_22.mp3" data-audio-title="Story #22: New York City mayor Zohran Mamdani agrees with Elon Musk at &#x27;Tax the Rich&#x27; rally in Brooklyn, says: He is - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-22')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitgNBVV95cUxQLVlFblViRWlyeEhnZDhRaFJfS0xpTTZacGxDVFhEWTFhY3BPa1FLSlBVLVRtSlpObVhMUDdXTDRXczF3Rm1haTI1OTk3bDFGLTFlNGlVU19WLWFvdWhGbDZNeG9xZUVtTU85YUpqTXpnUUZpcFhOeDl3dVRwaWkzX2UxeERGQ2d4VndoU0VrZm9ISnRseXY1M0k2bjh1TDFkY1Q3eWNqdFVMWXRmajZPendPTHlXeU1IakdfVl8yaVd1M2xhZy1hY19wNF9McHZNRlhQaURrclY0SkhhN19xWUU2NnBIRDR6bEJsMWt4eU5yYUdoRmpISC1kWkJJQ3J6cElrWFVpaHRrU0ozMS00TnJMVTlIOTQ5OTh6YTJzQjBqV2djN0pIaEtvaGFrd01TQ0ZMZTBjZjdnVklJbHNEbmx0cGRzc2R2LXdRVVN6OGlkOEE5REpKSUcxT3JHMDFNenpSRzR2MEdONmdWZ0huQnc2dU5NZEZ1UC04a3V3VTFtSGdyb1VXOWpTQlZjTU85Q1ZLc3o1SWZzYWIwSGJJUk5sWTJoSC1KeUhLOUxmNnM5OFVrSVHSAbsDQVVfeXFMTkdzVUdvY09kTUV5Y0ZNQTJXOC1LWV9jNS04STcxeEs1UWlFV0RHM3o0dmx4QzdVSlRNeHpSdFItMVN5TE5TWjFUQlFEWVNqclZGeUJuenU1ZnMtZldDTEpPV3pWdHpYVW5ZZ2k4T2VvVWp1b0Q0d1NSMjZYeEIwMWc4cXVYZzAzdHg3enhZQ1ZLV0t1dWRfWFl2LW4yb2JMWGVZSGJfeDYycmd1TEFndEhDM050SzQzZHdKbGVVSkNoZUZnSi1KTk5KdUV4c0xQZTE3REplWDZYbTItS0ktQlZJQWNwYkxiQnlHbjI3eHVBNHdTWWhEdmVFZFpmaDVlLXFGODZnZXpTT05XaXhtOElBVV9pNGlrYlVNaU5TLWxxbDB2YWNrZXJoOXJINUxTaWhvOTIwdXZFUUNDZXZjOGhndkhBN21idkNianpSRzE4aU1tLTQ1SFAwRFZKYjZNNlhpU1Y3RUdqU25ZSmlUZGVrS3h5MlRUV2Z3azZVa3RVcUo1QkNHREdBYXBGc0lPdnpzVDEyOXlCQ3NpT2Y1cjJpVlpkTDNScDZ3c21jbHU3MkpIZ2ZHQk5kSmM?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-22" hidden>New York City Mayor Zohran Mamdani took center stage at a high energy rally in Brooklyn to champion an ambitious eight billion dollar tax the rich legislative package. Addressing enthusiastic supporters, Mamdani argued that increased contributions from ultra high net worth individuals are essential to lowering daily living costs for working class residents. In a surprising twist during his remarks, the mayor pointed to unexpected alignment with billionaire Elon Musk regarding specific economic dynamics, while warning that corporate titans remain deeply unsettled by the aggressive municipal wealth redistribution strategy currently moving through local government channels.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Morning", "category": "Hot Topic", "headline": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India - CNBC", "newsletter_summary": "Prime Minister Narendra Modi is leveraging shifting global trade dynamics to forge new international agreements. He is scheduled to visit Canada, the Czech Republic, and other nations between December tenth and seventeenth, twenty twenty-six. India is actively seeking robust investment pledges from partners like Canada in exchange for enhanced market access.", "deep_dive_audio_script": "", "source_name": "CNBC", "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5", "image_url": null}, {"id": 2, "slot": "Morning", "category": "Hot Topic", "headline": "US not scheduled to announce India trade deal in Miami despite progress, Rubio says - India Today", "newsletter_summary": "U.S. State Secretary Marco Rubio stated that a formal trade deal with India will not be announced at the G20 gathering in Miami. However, Indian Foreign Secretary Vikram Misri confirmed that bilateral negotiations have made substantial progress and are nearing completion. Officials from both nations continue round-the-clock discussions to finalize terms.", "deep_dive_audio_script": "", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaXYtQ2c0dTRfRC10WmtwOEZkVW9LbVFnZFNvRkdwWXAwOUl5a3IyU3QwYmlTWXBFbzdPZmVOX1E1c2RLTUJvRWM4eU9iOFhfS2JRRVBseXp0NzQ0cEstdFVNeFhTWTNNWmhiejZoTENwcDBJVi16dEd4UkR5Q3Nqc05ZNGtBdGxVaElBRllLSFZNc2FQeFZIbkh3dmU2ZFRwbTg3SDBUbm92YVliczNIU2tCbjVTRC1JNmVIS1h0M0t3NmtzcTZhRkJPQ1hSMmh0R1pvVVFR0gHbAUFVX3lxTE1ObFE1X1dITy1XUmtYOURlTDduVnVyekg4Yk1UdjBMbW5DczlhdXlndnFXb2dudnZhVEdPSk9Ud1NXYVpQRC1xbGJuZ3I1T2F5bW82WFQ2WFhxdkJtZWRzbkxqZ2liSnBzWjBET3FDeE1sYW5iamNkalkxVFRqTDY4WUVSYkplMzRyZ0JyUERXd2hCNlY5Z1FQUmNYcmk5Y0tDbkhBdVRjbG5abzBKTGFSdGNtWW9RVmRwVUJKNDgyenN1dHk0VkdReG9WTWp6T2hwRUt0aTNPVWNmcw?oc=5", "image_url": null}, {"id": 3, "slot": "Morning", "category": "India", "headline": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda - The Hindu", "newsletter_summary": "Former Indian Prime Minister H.D. Deve Gowda warned that the Ganga Water Treaty must remain insulated from ongoing political friction between New Delhi and Dhaka. With the existing Ganges pact nearing expiration, Bangladesh has proposed a brand new treaty. Recent studies have highlighted historical water-sharing allocations, prompting renewed bilateral climate and strategic discussions.", "deep_dive_audio_script": "", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPa2w0RnpTS3JWYzNDQVFmcjl4aDNGVzE4QVZQWktoUE50OUtWWG1ITGE1bzB2VVpmNDVMWjhGT3JRckZkRkRKeC1pQTVta0UyZ1M1TkN1SUgzR01qSE1aUmhlSVhHRGVZRndkR3Q2VjVJVlBXYnE2SUtjbU9HNGRGNFJOV1RCR1ZpR0J2MElxT1Jqa1FRdGtiY2l4VXFHRFdkYlVpTjJVc2NxUGk3TjlrTjdUWTNVVGVJcURPUkE5YmlkRFRsWnVZaDlXUnZwSmFCZlJtZ3RNelpGREVta1F5RUtHaWFVVE9wZ2tQbzFXMzbSAfcBQVVfeXFMTnpUcFV5UHpYcnVSWHpKN0FIb0pHTE5uMm5EdFVKc0plYWVRRms4UjRzQ0JyYVRoandKcTJ2VFhTOU9MSEZ3UWlsSEVCcWFqa0JHU1o0LUpWUUVpNk02QnpPcmxvWUdGRjlQRWxGZUVPQkI4aWpLNUV2YmJfa2dKQ1FBdVFRbVFZTm9TbDcxTzV1a2FsTlN1R3doWldaRm9VYzMzN2gtRExYWTFQNEtFMG9xZDNTeHlPTFJETkZSUGhBcmo4WVpGTVZpaGRiLUxyXzBtV2I2ZjZndy05QUZpT2NEd192ek5TdVVOaTJyc2FXN2Z5SG5URQ?oc=5", "image_url": null}, {"id": 4, "slot": "Morning", "category": "World", "headline": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party - Reuters", "newsletter_summary": "Israeli opposition leader Gadi Eisenkot is poised to unseat Prime Minister Benjamin Netanyahu after successfully securing a coalition agreement with a key religious party. Eisenkot faces an impending Knesset vote as Netanyahu calls for public protest rallies against the emerging government.", "deep_dive_audio_script": "", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5", "image_url": null}, {"id": 5, "slot": "Morning", "category": "Chennai & Bengaluru", "headline": "TN Chief Wildlife Warden permitted hunting of escaped Vandalur tiger before HC intervention - The News Minute", "newsletter_summary": "The Tamil Nadu Chief Wildlife Warden initially authorized the hunting of an escaped tiger near Vandalur before the Madras High Court intervened. A massive multi-day search operation has faced significant challenges, including rugged terrain and logistical delays involving deployed elephants.", "deep_dive_audio_script": "", "source_name": "The News Minute", "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQakM5bVVwbGNiaFdJUGRGWWxsNFRaNWlQbDA4dVRuZlppc2YtU0tDYWlURUQ5eW5tYzFnalgwOFVlRmJJMFFJM0V2cF9pZjVNMWF0Q2xWSWwycmtrUGpUVlpvOGl3a19tVE10MTR1Xy1wY3pRRzJfUWduMUp2MF9ydmdURU5IOE1nQk9iNXY1cXhJdldsZHY1dVVIanRDeS13UzNXNVNZYURRZzJVd09lZVJNa3VER1FXNUZuTVE2WFF5Ul9oem5PcEdzTTk?oc=5", "image_url": null}, {"id": 6, "slot": "Morning", "category": "India", "headline": "JD-U national executive meet on Dec 13, Sanjay Jha may become party chief - Rediff.com", "newsletter_summary": "The Janata Dal United has scheduled its national executive and national council meetings in Patna for December thirteenth. Intense political speculation suggests that incumbent leader Nitish Kumar may step down and hand over party reins to Sanjay Jha.", "deep_dive_audio_script": "", "source_name": "Rediff.com", "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZDQtYWxxUV90VnVlcHBwMF9OcmZ4YXNIbGp0aENQNGNsWlJzQzh3NFNvWWFUYTEybmFnYVRRZFRocnZPbWhCSXIxTDEwMXFSOVAxck9xS05OMmJkTXpKUF9XWmxNbklFZXZDV09iZjNDcTJxZ0I3WFZlUk41NkFxQnBLUHpmZVhXX015VGxBV0NMdVp6c0xhaXJEQzdxR1ljd0ctMzh2aFJoc3c4ejdTUVVyNmtHaDlDN1A0ZXNxOFhWUFRUM1RneFdaMklnTnRQWFVmckdfYVc3NzU3VzBiS2lwcVZZNm42?oc=5", "image_url": null}, {"id": 7, "slot": "Morning", "category": "India", "headline": "India-US ties: The turbulence, trade-offs and turnarounds | India News - Hindustan Times", "newsletter_summary": "Foreign Secretary Vikram Misri briefed a parliamentary panel regarding ongoing negotiations and strategic trade-offs defining India-U.S. relations. The discussions covered broader bilateral ties, potential free trade agreements, and energy security risks stemming from regional disruptions in the Middle East.", "deep_dive_audio_script": "", "source_name": "Hindustan Times", "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWF5TmtWNGFzWjlSRGg4WU1JQUQ2M2tKRl85QTl1YTNXaWxLWkgtSS1SRzlDYW5nZzZWajh2Q2l0ZGdYSzVLNS1HWEZranhKVFpRLW8tS0lCcE0zUS0tYU9aZk41djJEUVZxcDFWR0x4aW9YX2cxTXpoNEJDeDRVRHdQUGZfdlFaMGFnd041RlFUVzJseWYtemRpZ0dQTHNJQko1Mk5aX1JvaS1Mb2F5X2J1SVZhMEI30gG-AUFVX3lxTFBib05ic0tfbVNsYjVsSmZZVzJ2SVkwS3YzNEI3QkVIN0xOSjlURlZQeW96NmROa21PZFFRajBvOWxYN1JTd2R2aHlVR0hieURUeDFWQWZ4LVlhazBpX1RZX05hUG5MeFhPazBPeEV6UnM2Q2RONkFqZDh5YzBQVTBKNXkxTlRTQ0FZbmIxXzN1aXhDWXZUVVJtcngwX05lQ1Nra1QzekZldGhvYkJ2V2E4WERNRGhybzFXQXZJMHc?oc=5", "image_url": null}, {"id": 8, "slot": "Morning", "category": "Business & Trends", "headline": "Global Summit: TG Clinches ₹5.75 L Cr Investment in Just Two Days - Deccan Chronicle", "newsletter_summary": "The Invest Telangana Global Summit 2026 successfully secured five point seven five lakh crore rupees in total investments over its first two days. The state also unveiled an ambitious vision for 2047, alongside a partnership with New Zealand's Waikato University to explore a Hyderabad campus.", "deep_dive_audio_script": "", "source_name": "Deccan Chronicle", "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUk5wTENOLTNHSUFHTkxjZ0VUdmNBVWIyMHZpa0xIaVpYU05Eb3k2NTR4Wkg0RXFOdlgtS0JwNkZLSnBSWlBtQ3hiTkQzUThIOFJPSk1DTHF2dUFLUEpGT1ZUV2xLNk1oSkoyQm9SUmE2MkctVm9KRk83OFUtYmJkYnRjTkdHNXl4cFduazA2VzM1UkYzZmR2M01USE5iVk5BX2R3VG5RTzg5QmZ2cXd2OHc2ZGNxR21KS2RfWV9BVEpfbXFzOVJKa0tjUlYwUnE3bERnUzdXUWJXYnRZTDcwd183SXhPUjZXSlHSAe8BQVVfeXFMUEk2QzNlUUUxYUlfekxPSGdOaWd3SVlkcXZxSUlrVDJCMWJIYTZVa0JLNEJ1eU9xRmpzWDdiSk55UVdvZ1lpVTlXOERDa3o5NHQyQTBrdkw1cGc2bjhlTW1NTFVhYTI0eXhMMVVkRWVrcTJtYmNLcU5qR04tUjJvczRtckh1bWtLNnZaSVJ0eHZrUFdBbFdoN09KZ2lIcy0xaWJQNVR0azM5YndKeVNCanRTQ1JuZ0kwS0RtekVrT1dzYWxmTUJNdU9vbk1NX0R3SU9kOEFVWkQxbDlTZHF6RFRtZzFJbUh5X2s4amlFLUE?oc=5", "image_url": null}, {"id": 9, "slot": "Morning", "category": "Finance & Markets", "headline": "China: Hopeful the EU will refrain from more restrictions on trade - Forex Factory", "newsletter_summary": "Chinese officials expressed hope that the European Union will avoid imposing additional restrictions on bilateral trade. Meanwhile, global financial markets continue to process recent statements and policy pressures involving major central banks and trade partners.", "deep_dive_audio_script": "", "source_name": "Forex Factory", "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFRmQVBuQmtPOUVkcHpWRy1WNHFzWncxRGM2WUZfY0JCLWIyWHdtRGJFaVkxckt0aTRxZUd6bUJIU0RsZmZqREUxQ1JsdS1GbGltSnlXRmlWVnZUeVdGUThmaXFpRW1zT1ZQWnZqSE1VcUtrN2x3MzRxQ1lydEc4M1Y1VDY5N1RLOWJKdnNR0gGTAUFVX3lxTE5Wa0Yxb1VEbEtYWlJEazB4OXdJRTdGUXhMMkR1UDNsM3I2UkY3MHBoLThDQ2VtenZaWkhMYjRwVXYxVnJERTFmNVByYUx5WDREZjY3VVpnbmd3S0VxTE1iLXRfcWEyazB4c3N3MkltdmVVdlhEbXZFS1FqN2lkQUJOU1BkbEpJeUhBQUI3U0lCT1MwOA?oc=5", "image_url": null}, {"id": 10, "slot": "Morning", "category": "World", "headline": "Supreme Court justices skeptical toward challenge to Trump's third country deportation policy - as it happened - Reuters", "newsletter_summary": "U.S. Supreme Court justices expressed skepticism regarding legal challenges against the administration's third-country deportation policy. While the court appears inclined to permit such removals, discussions centered on potential judicial limits to prevent severe rights violations.", "deep_dive_audio_script": "", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOFI1M2Rudk1MeXRCZW9na3VUcFlkb3VNVzlOd19fdTItd1NrdENIZ2JIaktuQTU1VExUM1BiRFBLZW1YS01oa3dZSEpXQndBckxEMFpGRHlINFlmV0RhU1RmcnBfMHRzenVvWjhJZHQwRU5raW1zYTJNV3liYUtBbncwTk9ubnphTThuN0E3dHhVVFZLRm1PUTc2a2VrVTdQYUlrNEFWLUJ4NTZuNXNmLWlJbHBUcE9RQzdz?oc=5", "image_url": null}, {"id": 11, "slot": "Morning", "category": "Finance & Markets", "headline": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K - Decrypt", "newsletter_summary": "The U.S. Federal Reserve raised benchmark interest rates by twenty-five basis points during its final meeting of the year, signaling potential further increases in twenty-fourty-seven. Following the announcement, cryptocurrency markets rallied with Bitcoin trading back above fifty thousand dollars.", "deep_dive_audio_script": "", "source_name": "Decrypt", "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZHNjZnk3WkxvMVhlNncyMEVUMUQtVjhEcDNCOVJ6NFhvQlpkbHBOY2pPUlVtQmRWZ3hXdmZPS3hSbjJvVUpDdlBlN0gta2N5ZGhpdU1vZGlyN2hVMGFEMnN3d0c1T3NOS2h1M1lWM0MxWXhOWjZFNFVJM3dMQ0QyS214TzVpMVZl?oc=5", "image_url": null}, {"id": 12, "slot": "Morning", "category": "Tech & AI", "headline": "Nvidia on Track to File Form 10-Q by Wednesday Deadline, Semafor Reports - marketscreener.com", "newsletter_summary": "Chipmaker Nvidia is reportedly on schedule to file its delayed Form ten-Q by Wednesday. The forthcoming filing discloses multiple securities lawsuits and reveals adjustments to executive compensation, including lowering CEO Jensen Huang's salary to one dollar.", "deep_dive_audio_script": "", "source_name": "marketscreener.com", "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUJROFd6d2ZQYnBlWXgtOWFkNi1SWWN3c3drUmdUMkJrS0NfTUdzNmVqSW9mLWRTbk9WZVVrN01JcGlFaUc1dFcxRkdrY05rb040czZYRExCLTh1NGE1NFBfSml1bjdGbm5MUE03eW1GOGg0SWFzdk9ZMlBudHZ0TXhvRmxHV3l5Vk83aGpMV3BkSXBCaU5GTnZ0bEZTbWpnU3FmX1Y5c1FmVVJ2aENEdHFpRlJHb3NXMGw5Sy1PdW4ydw?oc=5", "image_url": null}, {"id": 13, "slot": "Morning", "category": "Finance & Markets", "headline": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters", "newsletter_summary": "U.S. stock indices finished largely unchanged following the Federal Reserve's rate hike decision, while Treasury yields fell. After-hours trading saw positive momentum for shares of Nvidia amid ongoing investor reactions to the central bank's hawkish stance.", "deep_dive_audio_script": "", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5", "image_url": null}, {"id": 14, "slot": "Morning", "category": "Business & Trends", "headline": "13,000 Airbus jets at risk of engine shutdown due to faulty switches, regulator warns - India Today", "newsletter_summary": "Aviation regulators have issued an urgent warning that over thirteen thousand Airbus aircraft face risks of uncommanded engine shutdowns mid-flight due to faulty fire switches. Transport authorities are urging airlines to rapidly identify and replace the defective components.", "deep_dive_audio_script": "", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUnNMNlhtbWJ4eGpNQWFTMWlFbnNVd3hMN2tlbGxhT1VQN1lOeEhUY2lvQ1hWaERfTFpGU2pQOE83VVZjc2R4cW92YkgxdHpaZFJWdkhlUmxTY3FpdGpKdmg4a2ZrUTlfVDl5WkdmWFQ3SUx1MU05SzVIRUFqYnF2SURvTWFNcXJVRkpsX2tOVVY4bnJSVmZnZnlYOVU1elBsU00wODY5azlxRkxIMzJaNjN2MHo5TnpMVkp2ZWF0dG9FRUVPdWtOaGlsWnVRSmZaTkHSAdcBQVVfeXFMT2pTbkE5NGotZGpURlR4cW1CM0dEMmwzbUlRSDN4U0VIeG1xUFBfOWFQZThCOU1qQUp2T0xCSkxUQlVUUTlQQnFTTWFRcmluTklWa2gyRHFuRlRwQm5wcjRBV3VSeF9tN2FXeXdGelFTTG9NWHpDZVlVYXVyQjJvT1dzR1pITEpLVklBR1BoRTJXZWYxeDRFSEF6OWZjOFJyRTIxUkRCczNwdjBsckU4NXdZcTNRZFBpNEE3U3FRamhkVWZ5dGRHWDhpQ1JnUW5abjI4bm9uYmc?oc=5", "image_url": null}, {"id": 15, "slot": "Morning", "category": "World", "headline": "National Guard patrols added to NYC subway after Chinese man fatally beaten - Al Jazeera", "newsletter_summary": "New York City authorities have deployed additional National Guard patrols across the subway network following the fatal beating of a Chinese man. The tragic incident has intensified public scrutiny regarding urban safety and juvenile crime accountability.", "deep_dive_audio_script": "", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMWJWZm5kQXl3c2E0di0yQmFrTlVkYjRxZzJhYnlRMWM4V0l1M1hHb1BsNnl6Z1RMb0luai1ibldJcW1pNEZnT2FOQWxLOEU1Ymxpc0FhR0NRRmxMRzNXNEVfenVnVjRCbFUyYzRTVEt1WlZoX2ljXzQxYmRNbGthMmZaaVlkQVRZZ1NSZXA1OW9jbkgtTHlPMHRWdk5UcGtwUXBsMFFfT1U1Zmo3bTZsbVVnV1ZpOWPSAbwBQVVfeXFMT1U5Q1FBZEZaQm81MEN0VHlvaklJUVpManFmbThHaHVhTWxUSGdkTmk5YWZ3anBiUmtUUGw4VkROdU9iQ3g5QlhZVkxEeTNISi1wLVpaRFozOENGUjNVZ2FtajdobDk0M2N4YkRnTmVqXzg3M1I5VW9DRW15dkJablB0QTdPSXl6V2RQU1lQVUthZ2JDUGpzaXJxRDFHdnNFamFreWkwQUVZaXNzZnJSY3k4N1R6UEE5bDM1T3M?oc=5", "image_url": null}, {"id": 16, "slot": "Morning", "category": "Tech & AI", "headline": "Australia says strong-arming social media firms is starting to work - Reuters", "newsletter_summary": "Australian officials reported that aggressive regulatory enforcement and legislative pressure on major social media corporations are beginning to yield positive compliance outcomes. The government continues to push for strict accountability regarding online safety and platform governance.", "deep_dive_audio_script": "", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUjlwNnJlNWgxb3JXa3RfakJ1aTdsczRPbDdpSE1xZEdaU2pwVHJWRVNRY0hvT0lNUW5FYVBRTGFzeWE1ZWJEWnB3dl9rcWFZaUNRN1NKLWVrbmpCYmxwNm44QWlZQ1dqRnFLLUItSWtaQ3N2SzJCQmExdEN5MHJxVnVuT19DVzRzTFU5TDU3WEJlRC1WUFFuRmUtU2tDLVdWQV9JN3dYRDBuUFZwNGlnYi1SZ0NWRTRJ?oc=5", "image_url": null}, {"id": 17, "slot": "Morning", "category": "World", "headline": "Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US - The Guardian", "newsletter_summary": "U.S. officials criticized Ukrainian leadership, with Secretary Rubio calling President Zelenskyy ungrateful for questioning American support. Meanwhile, Kyiv stressed that sustained U.S. military presence in Europe remains vital for long-term regional deterrence against Russia.", "deep_dive_audio_script": "", "source_name": "The Guardian", "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPenJ1VDQzOE85dGh3bGdVZW95akZMd1F2OGR5dzQtMUpoNktoMURLcTdMT05MYk54dENLV1RzUE5yVHlOcnlNaFBoSVhZMEtTbkhLOVpfelBrSk5wMmUxYjl5OXpkM2lUbXY1MTFQZkRTNlB0U0Z6VXBHVEVjVFdQTV9tRHl6d2xKSDBMNkdZcjliS2VHd0JkazBtcG1xang0?oc=5", "image_url": null}, {"id": 18, "slot": "Morning", "category": "World", "headline": "Afghanistan launches airstrikes on ISI facility in Pakistan’s Balochistan, says 24 killed or wounded - The Indian Express", "newsletter_summary": "Afghan forces launched retaliatory airstrikes targeting an ISI military intelligence facility in Pakistan's Balochistan province, reporting twenty-four casualties. The cross-border raids follow recent deadly military strikes inside Afghanistan, significantly escalating bilateral tensions.", "deep_dive_audio_script": "", "source_name": "The Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZWwzRFZ3Rm5QczhmSDVQdnljZGJaQkdlTWRpNWNiNm95Mm42eXVlbjEzVXJFdmZVeThUTWotaTh2d05aajU5b1l5dDhfYVU0OUNRdGhuNzJRdDEtV3hhWFBPTHBESG1aZ2NkSjJMeXQxME1JYkN4clNPTmpDT1h2S2czU3RtenlyZnhBNUZSeHZEYU44T08yV0N1UlI0UXBzSTlnTm54MngwVU5pcVNHanJnUHFkRlVZZVQwQ2lscWotbURJOFUzWlI2dGhXaGhsdmtv0gHaAUFVX3lxTE1LWTBhc0VGY3JKQ19DdHBBcktCZHowODluT2dRRUUtSXJqOGtNRVNaeWd0ZWYzVV9nMzdjcEhQQ3FXeVIyQnJ2MVExeVY1czRpNTFhd0RqRXIzZVRLZ0JJc0I1dUowM2NFaTFyZlFxdmZNTm42eEhJNHNmWDMzRUxyMGt5bVlXMnctLWJSWVpsVnZRaVpyeXozQjhQS3lfbE1DNWdjVDJJbEowV002d1RmQ3AxRWFMM2dQajRSUGRMMWxzemtsVnNLWWNNLUVXb1J4aFlURjR0empB?oc=5", "image_url": null}, {"id": 19, "slot": "Morning", "category": "World", "headline": "LIVE! Why did FBI director Kash Patel make a secret visit to Russia? - Rediff.com", "newsletter_summary": "FBI Director Kash Patel's unannounced visit to Russia has drawn intense global media scrutiny and diplomatic speculation. In a separate foreign policy shift, Canada unveiled its new North Star strategy aimed at reducing strategic reliance on any single nation.", "deep_dive_audio_script": "", "source_name": "Rediff.com", "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80bG9YLVZjNGZoRzFtaEFpMHd5NTgzaUNFT2NJYVp6aHRwVFUyWnhCQWxxWFd1UUVSMXA2UXhvUDdyQktiZW1MR0MwTjZvaS1HNnA5aGduS1lLdTh4dXRiVVU3a3cyYUFTVHZfX3k2RXR6UQ?oc=5", "image_url": null}, {"id": 20, "slot": "Morning", "category": "World", "headline": "Hezbollah v the Lebanese state: Key flashpoints since 2008 - Al Jazeera", "newsletter_summary": "Political tensions in Lebanon escalated as Hezbollah supporters staged prolonged road blockades in Beirut in a major show of force against the government. The standoff resulted in widespread transit disruptions and minor injuries among security personnel.", "deep_dive_audio_script": "", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZEI0bU05amhORlJ1N0pmelZwam8zQXJVNXRsdnU1Z3dVNnMySDNUdDFnaUk1aHUxUWJ2UTZXQkY1YUJwelBKcHJRdW5sNGI3djVBVDJZQVBoUzVRYmpSWTNjbEJUOWhlNGRqM015NkRoVGpDU0F4V0RJQ2VST2tvZVJvaGUzbFoxUEhueXdfSUZjZ3c5SHRJU0RLdzc0MDTSAaQBQVVfeXFMTndKblQ2czA3dkNFcWJBYnBPQkt2TGJEbVhjeUtReG8zU3hOQktSMzlpZFd2ZkpQeTgtT1ZQb2hyRm9rdTRYM0ZtckNwODUzem5oUWVtT3duOF9QSnp6cmFjLUFFeTM0NGNyY2owWVk3Ti04TW9mZXR6OUtpRjVmU19xSmVDSmNmVVpnNWJQcWFUUjVGUlZoMVRKWGU2WE1oOXlmNzk?oc=5", "image_url": null}, {"id": 21, "slot": "Morning", "category": "Hot Topic", "headline": "'Poorly orchestrated gimmicks': India tears into Pakistan over Reko Diq mine attack allegations - Moneycontrol.com", "newsletter_summary": "India has firmly rejected Pakistan's allegations regarding a recent attack in Balochistan's Reko Diq mine region. The Ministry of External Affairs dismissed the claims as poorly orchestrated gimmicks designed to deflect domestic pressure, while Pakistani Prime Minister Sharif vowed to leave no stone unturned in pursuing the attackers.", "deep_dive_audio_script": "India has strongly condemned and dismissed Pakistan's recent allegations linking New Delhi to the attack on the Reko Diq mine in Balochistan. Indian officials described the accusations as poorly orchestrated gimmicks aimed at deflecting attention from internal governance challenges across the border. The Ministry of External Affairs made it clear that such baseless claims hold no merit. Meanwhile, leadership in Islamabad insists they are fully committed to hunting down the perpetrators responsible for the security breach at the massive mining project, escalating regional diplomatic tensions even further as international observers monitor the fallout closely.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONkJjWVR1SzVFRHRRbE01aV91YmlTM3BBbXpocjNHVDFoUC10Z0FfbVBiX0hJeUt4VEQtQ3k4QWRONjI4YnoweHlCMDU4UF9jYXRzTmlBeG9hSVgwZWFxQW50Wkw4clFXa1RjcUxvOWxOZS1tVmM0ZmVPa0tCWjJtOXZ5R2FBQ3ljWVhLZGNUTnQ5SVdGZ1pPQkNIbUVzZ19oc2oyVzdIUkg0cHA3bkxPNVRMS2JnemYyWFdSMWh0OVNPUy1WVUMybWVGWExCdE8tWmF6Z2pyWGEyUWZsV3ZybkNzb9IB6AFBVV95cUxOZDdzeVBIV0pXSHNMMVJSbVA0dm5oWkV0Qi1sQk42TGtDVFlmdDBjdDZrN240ZjhBMGJoTWkwQjJvdWY5VTdlS2w5T3ZTTVlpcGV3ZVM0RnlhVk5WSFlId1hIOGoyRndpVUtFRnFvdGZPbllHVm9OeEdzZUdpaElZMktZNEJYYTRNNnlWc1FyNWNQM3hScjNObG4xSkd6eVFHUzhVUWZRQ2VIY0NNZS01VXZJbGRUUlBqa1l5FkgzdlozLUZsTnNNOEdBekVmNzF5NXBhWVRBRWVkT0NoeTRvWEpCVmp3RWdX?oc=5", "image_url": null}, {"id": 22, "slot": "Morning", "category": "Hot Topic", "headline": "New York City mayor Zohran Mamdani agrees with Elon Musk at 'Tax the Rich' rally in Brooklyn, says: He is - The Times of India", "newsletter_summary": "New York City Mayor Zohran Mamdani rallied in Brooklyn to push for an eight billion dollar tax hike targeting billionaires. During the fiery speech, Mamdani surprisingly found common ground with billionaire Elon Musk, warning that corporate elites are terrified of rising progressive taxation.", "deep_dive_audio_script": "New York City Mayor Zohran Mamdani took center stage at a high energy rally in Brooklyn to champion an ambitious eight billion dollar tax the rich legislative package. Addressing enthusiastic supporters, Mamdani argued that increased contributions from ultra high net worth individuals are essential to lowering daily living costs for working class residents. In a surprising twist during his remarks, the mayor pointed to unexpected alignment with billionaire Elon Musk regarding specific economic dynamics, while warning that corporate titans remain deeply unsettled by the aggressive municipal wealth redistribution strategy currently moving through local government channels.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQLVlFblViRWlyeEhnZDhRaFJfS0xpTTZacGxDVFhEWTFhY3BPa1FLSlBVLVRtSlpObVhMUDdXTDRXczF3Rm1haTI1OTk3bDFGLTFlNGlVU19WLWFvdWhGbDZNeG9xZUVtTU85YUpqTXpnUUZpcFhOeDl3dVRwaWkzX2UxeERGQ2d4VndoU0VrZm9ISnRseXY1M0k2bjh1TDFkY1Q3eWNqdFVMWXRmajZPendPTHlXeU1IakdfVl8yaVd1M2xhZy1hY19wNF9McHZNRlhQaURrclY0SkhhN19xWUU2NnBIRDR6bEJsMWt4eU5yYUdoRmpISC1kWkJJQ3J6cElrWFVpaHRrU0ozMS00TnJMVTlIOTQ5OTh6YTJzQjBqV2djN0pIaEtvaGFrd01TQ0ZMZTBjZjdnVklJbHNEbmx0cGRzc2R2LXdRVVN6OGlkOEE5REpKSUcxT3JHMDFNenpSRzR2MEdONmdWZ0huQnc2dU5NZEZ1UC04a3V3VTFtSGdyb1VXOWpTQlZjTU85Q1ZLc3o1SWZzYWIwSGJJUk5sWTJoSC1KeUhLOUxmNnM5OFVrSVHSAbsDQVVfeXFMTkdzVUdvY09kTUV5Y0ZNQTJXOC1LWV9jNS04STcxeEs1UWlFV0RHM3o0dmx4QzdVSlRNeHpSdFItMVN5TE5TWjFUQlFEWVNqclZGeUJuenU1ZnMtZldDTEpPV3pWdHpYVW5ZZ2k4T2VvVWp1b0Q0d1NSMjZYeEIwMWc4cXVYZzAzdHg3enhZQ1ZLV0t1dWRfWFl2LW4yb2JMWGVZSGJfeDYycmd1TEFndEhDM050SzQzZHdKbGVVSkNoZUZnSi1KTk5KdUV4c0xQZTE3REplWDZYbTItS0ktQlZJQWNwYkxiQnlHbjI3eHVBNHdTWWhEdmVFZFpmaDVlLXFGODZnZXpTT05XaXhtOElBVV9pNGlrYlVNaU5TLWxxbDB2YWNrZXJoOXJINUxTaWhvOTIwdXZFUUNDZXZjOGhndkhBN21idkNianpSRzE4aU1tLTQ1SFAwRFZKYjZNNlhpU1Y3RUdqU25ZSmlUZGVrS3h5MlRUV2Z3azZVa3RVcUo1QkNHREdBYXBGc0lPdnpzVDEyOXlCQ3NpT2Y1cjJpVlpkTDNScDZ3c21jbHU3MkpIZ2ZHQk5kSmM?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
