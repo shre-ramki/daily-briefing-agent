@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 11, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset? - Al Jazeera</span> <span>•</span> <span>Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival - Live Law</span> <span>•</span> <span>Allahabad High Court Directs Withdrawal Of NSA Powers From Noida DM Medha Roopam, Calls Her Role Worthy... - Live Law</span> <span>•</span> <span>Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize - The Hindu</span> <span>•</span> <span>Telangana: Indian state races to fight spread of deadly Nipah virus - BBC</span> <span>•</span> <span>As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned - BBC</span> <span>•</span> <span>Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted ... - Live Law</span> <span>•</span> <span>One Family, Two Parties: Punjab&#x27;s Dynasties Divided On Campaign Trail For 2027 Assembly Polls - NDTV</span> <span>•</span> <span>Britain secures $717 million in India deals, presses for lower tariff on all Scotch - Reuters</span> <span>•</span> <span>Rat head in curry, cockroaches: Maharashtra FDA suspends 18 outlets, Zepto and BigBasket among them - Moneycontrol.com</span> <span>•</span> <span>UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees - Al Jazeera</span> <span>•</span> <span>Putin Invites Zelensky To Moscow For Peace Talks, Says Will &quot;Guarantee&quot; Safety - NDTV</span> <span>•</span> <span>Global temperatures exceed 2 degrees for first time on record - Al Jazeera</span> <span>•</span> <span>Iran closes some schools to save energy as Rubio defends US pressure - Al Jazeera</span> <span>•</span> <span>India&#x27;s SpiceJet seeks up to $195 million in relief, extends flight suspension - Reuters</span> <span>•</span> <span>India&#x27;s Tata Sons to tell RBI it will list within six months of shareholder approval, sources say - Reuters</span> <span>•</span> <span>Gold Rate Today December 10: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune &amp; Other Cities - BusinessLine</span> <span>•</span> <span>Whisky on the rocks in landmark free-trade agreement between India and United Kingdom - Telegraph India</span> <span>•</span> <span>North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests - The Times of India</span> <span>•</span> <span>How Houthi strikes on Saudi civilian targets signal desperation as military pressure mounts - Arab News</span> <span>•</span> <span>Germany’s far-right AfD now has a state government: What’s next? - Al Jazeera</span> <span>•</span> <span>Australia marks first year of world-first teen social media ban with mixed results - Reuters</span> <span>•</span> <span>Ro Khanna for US President? Support for Indian-origin tech millionaire Democrat grows - India Today</span> <span>•</span> <span>Chinese Chef Dies After 12-Year-Old Boy Stomps On His Head At New York Subway Station - NDTV</span> <span>•</span> <span>&#x27;A new really bad Iran&#x27;: 4 scenarios US military chief warned Trump aides about before war - The Times of India</span> <span>•</span> <span>Why the attack on Pakistan gold mine puts Munir’s security promise to the test - The Times of India</span> <span>•</span> <span>EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera</span> <span>•</span> <span>US Department of Labour&#x27;s proposal to increase H-1B visa workers mandated salaries by tens of thousands o - The Times of India</span> <span>•</span> <span>Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset? - Al Jazeera</span> <span>•</span> <span>Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival - Live Law</span> <span>•</span> <span>Allahabad High Court Directs Withdrawal Of NSA Powers From Noida DM Medha Roopam, Calls Her Role Worthy... - Live Law</span> <span>•</span> <span>Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize - The Hindu</span> <span>•</span> <span>Telangana: Indian state races to fight spread of deadly Nipah virus - BBC</span> <span>•</span> <span>As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned - BBC</span> <span>•</span> <span>Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted ... - Live Law</span> <span>•</span> <span>One Family, Two Parties: Punjab&#x27;s Dynasties Divided On Campaign Trail For 2027 Assembly Polls - NDTV</span> <span>•</span> <span>Britain secures $717 million in India deals, presses for lower tariff on all Scotch - Reuters</span> <span>•</span> <span>Rat head in curry, cockroaches: Maharashtra FDA suspends 18 outlets, Zepto and BigBasket among them - Moneycontrol.com</span> <span>•</span> <span>UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees - Al Jazeera</span> <span>•</span> <span>Putin Invites Zelensky To Moscow For Peace Talks, Says Will &quot;Guarantee&quot; Safety - NDTV</span> <span>•</span> <span>Global temperatures exceed 2 degrees for first time on record - Al Jazeera</span> <span>•</span> <span>Iran closes some schools to save energy as Rubio defends US pressure - Al Jazeera</span> <span>•</span> <span>India&#x27;s SpiceJet seeks up to $195 million in relief, extends flight suspension - Reuters</span> <span>•</span> <span>India&#x27;s Tata Sons to tell RBI it will list within six months of shareholder approval, sources say - Reuters</span> <span>•</span> <span>Gold Rate Today December 10: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune &amp; Other Cities - BusinessLine</span> <span>•</span> <span>Whisky on the rocks in landmark free-trade agreement between India and United Kingdom - Telegraph India</span> <span>•</span> <span>North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests - The Times of India</span> <span>•</span> <span>How Houthi strikes on Saudi civilian targets signal desperation as military pressure mounts - Arab News</span> <span>•</span> <span>Germany’s far-right AfD now has a state government: What’s next? - Al Jazeera</span> <span>•</span> <span>Australia marks first year of world-first teen social media ban with mixed results - Reuters</span> <span>•</span> <span>Ro Khanna for US President? Support for Indian-origin tech millionaire Democrat grows - India Today</span> <span>•</span> <span>Chinese Chef Dies After 12-Year-Old Boy Stomps On His Head At New York Subway Station - NDTV</span> <span>•</span> <span>&#x27;A new really bad Iran&#x27;: 4 scenarios US military chief warned Trump aides about before war - The Times of India</span> <span>•</span> <span>Why the attack on Pakistan gold mine puts Munir’s security promise to the test - The Times of India</span> <span>•</span> <span>EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera</span> <span>•</span> <span>US Department of Labour&#x27;s proposal to increase H-1B visa workers mandated salaries by tens of thousands o - The Times of India</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 11, 2026 · Evening Desk · 28 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-11.html" selected>2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Comprehensive evening briefing covering global political shifts, domestic rulings, economic deals, and public health updates.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-11/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good evening and welcome to your news briefing for December 11, 2026. Let us begin in Israel, where former IDF chief Gadi Eisenkot faces a high-stakes confidence vote in the Knesset that could potentially unseat Prime Minister Benjamin Netanyahu. Moving to India, the Supreme Court has barred the Thiruparankundram Sikandar Dargah from hoisting a flag at a disputed tree during the Urs festival, sparking varied minority reactions. In judicial news, the Allahabad High Court directed the withdrawal of NSA powers from Noida District Magistrate Medha Roopam after identifying personal bias in a journalist&#x27;s detention case. Meanwhile, Nobel Peace Prize laureate Navi Pillay drew on her apartheid-era experiences in South Africa while strongly condemning United States sanctions against the International Criminal Court. In public health, Telangana is racing to contain a deadly Nipah virus outbreak that has claimed five lives across Jagtial and Karimnagar districts, prompting neighboring states to issue health advisories. In international diplomacy, Prime Minister Narendra Modi&#x27;s visit to Canada has brought to light lingering concerns among Sikh activists who feel abandoned, even as Ottawa labels India a trusted partner in its new North Star foreign policy document. In West Bengal, the Supreme Court has sought a formal government response regarding allegations that deleted voters under the special information revision are being denied crucial social welfare benefits. On the political front in Punjab, prominent political families find themselves divided on the campaign trail as parties gear up for the upcoming 2027 assembly elections. Turning to trade and business, Britain has secured seven hundred seventeen million dollars in deals with India during a high-level ministerial trip while continuing to push for lower tariffs on Scotch whisky. Domestically, the Maharashtra Food and Drug Administration has cracked down on food safety by suspending eighteen establishments, including quick-commerce giants Zepto and BigBasket, following gruesome contamination discoveries. In European immigration policy, the United Kingdom has taken the unprecedented step of blocking visitor visas for Eritrean nationals due to the country&#x27;s refusal to accept deported citizens. In Eastern Europe, Russian President Vladimir Putin has invited Ukrainian President Volodymyr Zelensky to Moscow for peace talks, offering personal guarantees of safety. On the environmental front, global temperatures have exceeded two degrees Celsius above pre-industrial levels for the first time on record, alarming climate scientists worldwide. In energy-constrained Iran, authorities have closed several schools and government offices to conserve fuel amid mounting economic pressure and severe winter gas shortages. In aviation, India&#x27;s SpiceJet is seeking up to one hundred ninety-five million dollars in financial relief while extending its flight suspensions through December 17 amid severe operational headwinds. In corporate finance, Tata Sons is reportedly preparing to inform the Reserve Bank of India that it will pursue a public listing within six months of receiving mandatory shareholder approval. Precious metal markets show gold prices continuing to fluctuate across major Indian metropolitan cities like Delhi, Mumbai, and Chennai alongside silver. In international security, North Korea has launched fresh ballistic missiles for the second straight day, prompting sharp condemnation and security alerts from Japanese and South Korean authorities.
+
+Good evening. We begin with escalating tensions in the Middle East as Houthi strikes target Saudi civilian locations, including the Kingdom Tower and Jeddah port, leaving thirteen wounded and signaling rising desperation. In European politics, Germany faces a historic shift as the far-right Alternative for Germany secures its first state government in Saxony-Anhalt, challenging long-standing political firewalls. Meanwhile, Australia marks the one-year milestone of its pioneering social media ban for teenagers under sixteen, reporting mixed compliance results. In American politics, growing momentum surrounds Indian-origin tech millionaire Democrat Ro Khanna as potential twenty-eight presidential bids gain traction. In New York, a tragic subway incident involving a young suspect has resulted in formal murder charges and high-level diplomatic attention. In military developments, secret CENTCOM briefing notes reveal deep warnings given to Trump aides regarding flawed planning ahead of the Iran conflict. In South Asia, a deadly militant attack on a Balochistan gold mine has severely tested security guarantees, triggering retaliatory cross-border strikes between Pakistan and Afghanistan. Economically, the European Union is preparing a retaliatory trade kill-switch mechanism to counter potential economic warfare from Beijing. In US immigration news, the Department of Labour has cleared a major review proposing massive salary increases for H-1B visa holders, which will heavily impact skilled foreign professionals.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 28 of 28 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Evening" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset? - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset? - Al Jazeera</h2>
+              <p>Former IDF chief Gadi Eisenkot faces a critical vote of confidence in the Israeli Knesset. The legislative showdown threatens to unseat Prime Minister Benjamin Netanyahu. Observers are closely monitoring coalition alignments as political tensions peak.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_1.mp3" data-audio-title="Story #1: Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset? - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2l6bGNUSlhLeUpsQXE0bjFOVWV1ejNfckNkS2NvV1JqWS0tVE81aF9XaEJrekN0THVrYlRjNVFIM2lNMEszaWxMemdOR2Z1Zkp2Rmx1bldPeWVEVXVGekNzcFdTTUswWnZMSmkwU0JaYWpjbU12TkFESnhNenVpekhjRWFJeGhrZUsyaFVDSFZVc2lvT0pyVW5Nc1N0dENQQ2tQSXdfNDFVMXZGSkpUQtIBtgFBVV95cUxQaFZmSmNZOFBGeFM2WE93TzI5OWFHQWRZem5qMHZGR2U4TkwzUUU4YTB0cUE4VDNhREQyRnFXMkgtb2J1Ry1paXV4YXQ1bVBsZUFrbXRweUpkaFBIRFZjdEpaQVIwWWRidVZsaWhGQlcxSG9CSzFqdjRfN2swV2dDSXFiUWYxdXlMeHBhcUhPYlM2VzRfUmpMWE1OcV9oZjZlamRuMVBNa0lOM0Q3WWZSUFNMdXlZZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>Good evening. We begin in Israel, where former IDF chief Gadi Eisenkot faces a high-stakes confidence vote in the Knesset. This political showdown threatens to unseat Prime Minister Benjamin Netanyahu, marking a potentially historic shift in Israeli leadership. Analysts are closely watching coalition alignments as lawmakers deliberate. The outcome could reshape security policies and diplomatic engagements across the region. We will continue tracking how political factions position themselves ahead of the final tally.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="Hot Topic" data-slot="Evening" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival - Live Law" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#2 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Live Law</div>
+              <h2>Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival - Live Law</h2>
+              <p>The Supreme Court has barred the Thiruparankundram Sikandar Dargah from hoisting a flag at a disputed tree during the Urs festival. The interim order has drawn mixed reactions from minority rights groups and civil society organizations who express concern over religious site access.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_2.mp3" data-audio-title="Story #2: Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival - Live Law" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdVRyYUt0NE9tVTFMeUlUWnU2MWR5WldFWG1yMGdfaEplaGhiZHhWY1pLb2xtZEJMTnpKa3doNnVVWnZxbXZEaG05ZUJoWXdOamRRd0NGLUJDT1p4Sk05NV9VQUQ2NEszRjJ5MjRJOVZ1TGgtWVdMMk1RLTQzNGpjYWNuWDk5eXhQSWZDMXNEZjR4VTIzdzRvLVpKZTdNSGJPX3lPN2F6SzFCbGRXMktmN1NCazREZlVTbWRoVnpqOUlpWXBjNGdzStIBzgFBVV95cUxPR0lDbXNaeURkeWRSenBTT19vQVVET3RNZE14VkRoY05XODAzZGlER3U2Wndjb2hhdjR4NDZkV3B6ZEJTYk9WbVRDU284RXFLSDJMcXk2elZJcjR6OHRsd2stLVZoMFBST19qTmdQSE9Ud1JfVk9xSVg2Z1lfVjYzQjE4bHVJcnc1VUdUdTlYMFFSTVFoeEZROF9La0NRWGNJTlU3ZGt0TTNvVnhCSmExRXhiTFlrWDA4S1VFQmdHRjRHTV9NQkF2SkJrNWtWUQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Turning to the judiciary, the Supreme Court has issued an interim order barring the Thiruparankundram Sikandar Dargah from hoisting a flag at a disputed tree for the Urs festival. Civil rights groups, including the People&#x27;s Union for Civil Liberties, have expressed concern over the ruling, arguing it impacts minority confidence. Legal experts note that the dispute highlights ongoing sensitivities surrounding religious heritage sites across the country, with local authorities maintaining tight security measures.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="Hot Topic" data-slot="Evening" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Allahabad High Court Directs Withdrawal Of NSA Powers From Noida DM Medha Roopam, Calls Her Role Worthy... - Live Law" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#3 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Live Law</div>
+              <h2>Allahabad High Court Directs Withdrawal Of NSA Powers From Noida DM Medha Roopam, Calls Her Role Worthy... - Live Law</h2>
+              <p>The Allahabad High Court ordered the withdrawal of National Security Act detention powers from Noida District Magistrate Medha Roopam. The court cited personal bias in her handling of a local journalist&#x27;s detention case, emphasizing accountability at administrative levels.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_3.mp3" data-audio-title="Story #3: Allahabad High Court Directs Withdrawal Of NSA Powers From Noida DM Medha Roopam, Calls Her Role Worthy... - Live Law" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmZaeGt3T0Q3alVYVGJOS3M2c20xMGhjZHJRbFV4cTNmUHBNbzNyV1RVSnVpZVFOY1J2ODRxSndWSl9uNnRzSTgtVW9RcVpoLWwxU1l0N2l1SWM3emZnUlQ3TkdfdTZDMXRra21hdkRsSko2VV9iRWQ4bXRibTBYX1ZFa0Nrc2JpVmtGclVoNk92eWdZMTlyNUFnX3Rfd2RqTzV3RnpVQ2JuZVFJcnl5V1U5bVNubzhYZTZicdIBwgFBVV95cUxOSWZOZUVwTXdnOFUtMld0X04wM2Jzbmd5LUNpaWdzVWNqNlVwNWhsQXVOaDBoSFJ1N3VDaFV2amk2LXV2NmxQUFkzU1NLUFJVcmQ4ZjhfRkVpbWoxLUdWY0NYeUcwbjFPSEhGRHpNSU1lT3dESXd4MWlXQ0wwenp5Tm9kWjh6a0VBaUY0MjZJX1d3bjRkOXk4OWU4R3gxUXlpcm1fVlF5SGpOTU12bmRyVEU4c2tZSjdQal81Ny1QU05KUQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>In administrative accountability news, the Allahabad High Court has directed the Uttar Pradesh government to withdraw National Security Act detention powers from Noida District Magistrate Medha Roopam. The bench heavily criticized her handling of a journalist&#x27;s detention, citing clear personal bias and asserting that administrative responsibility rests squarely on the district magistrate&#x27;s table. The ruling marks a significant judicial check on executive detentions.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="Hot Topic" data-slot="Evening" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#4 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize - The Hindu</h2>
+              <p>Nobel Peace Prize laureate Navi Pillay reflected on her experiences growing up under apartheid in South Africa during her acceptance speech. She also used the platform to strongly condemn international sanctions imposed by major powers against the International Criminal Court.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_4.mp3" data-audio-title="Story #4: Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiggJBVV95cUxNYlp4Q1gtcU1sOXQ4MnhCNWtlZVRBaUZBZzVaMVg2Z2U1N3ltOU1qZmFCRWtzaTVxRkRSUTRkT1diNzhfQU8xWEpaZ2N0cTJrYy1tTzRwUHZSVWl1dkN0aFVHWXNFaHFvUk1mVEtLUkZ4YUFVeTFJTG5QbjJNS2tLVUtrOWp4MmRPR3lfaF9ZTXV4MjZod3dwaU1fa3RrUW1RM2pQUVNmN2pKNGNoNDY1aEEwZ1pOZzBEM2RBUnkxb1VZTEg1Z1NmV1F2UmJJS2YycW1MYUFndEVtRWJtUGV1NnlwQlhmNWhJOVVwZi1uZFJ3MDNaYzgzX3VMaDR4azNLRmc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>Reflecting on global justice, Nobel Peace Prize laureate Navi Pillay delivered a powerful acceptance speech drawing on her experiences living through apartheid in South Africa. She emphasized that systematic oppression can be dismantled through persistence. However, she also issued a stern rebuke against the United States, Russia, and China, accusing major global powers of attempting to undermine and crush the International Criminal Court through punitive sanctions.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="Fitness &amp; Health" data-slot="Evening" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Telangana: Indian state races to fight spread of deadly Nipah virus - BBC" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · Fitness &amp; Health</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">BBC</div>
+              <h2>Telangana: Indian state races to fight spread of deadly Nipah virus - BBC</h2>
+              <p>Telangana health authorities are battling a Nipah virus outbreak that has caused five fatalities across Jagtial and Karimnagar districts. Nearly seven hundred individuals have been placed under quarantine as neighboring states issue preventive guidelines.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_5.mp3" data-audio-title="Story #5: Telangana: Indian state races to fight spread of deadly Nipah virus - BBC" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUZXM0cmRzTXJXWXQ0MldLZ0ExUHhJV0h4NW4tSFR5YjN3SGsxRGxZYXZyLWdPRk44QzZoTERGN2Q3U2RNUkZobXg1REZCQnhPdWdzZ2o0Vk1iSWM?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>In public health developments, Telangana is racing to contain a dangerous Nipah virus outbreak following five reported fatalities in the Jagtial and Karimnagar districts. Health officials have placed nearly seven hundred exposed individuals under quarantine to prevent further transmission. Neighboring states, including Karnataka, have issued comprehensive health advisories urging citizens to remain vigilant without panicking. Medical experts continue to emphasize early detection and isolation protocols.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="India" data-slot="Evening" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned - BBC" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · India</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">BBC</div>
+              <h2>As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned - BBC</h2>
+              <p>Prime Minister Narendra Modi&#x27;s visit to Canada has sparked discussions regarding bilateral ties and diaspora concerns. While Ottawa officially designated India as a trusted partner in its new foreign policy document, local Sikh activists voiced feelings of political abandonment.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_6.mp3" data-audio-title="Story #6: As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned - BBC" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fX0QzQmVTQ0R1VThTeVFIRjJhbVRva2tQMmlPMHJBUGZwY0dXVWlaU1laSVVDdzhsRWpLNjF1eW1YVkR4OHRic3JuZXg0b1dyanRhaHFqNzFxRzQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>Turning to international relations, Prime Minister Narendra Modi&#x27;s diplomatic tour has reached Canada, where his arrival has elicited mixed reactions from the local diaspora. While Canadian officials formally labeled India a trusted partner in a newly unveiled foreign policy framework called North Star, several Sikh activists voiced feelings of political abandonment. Both governments continue to navigate complex bilateral sensitivities regarding security and educational partnerships.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="India" data-slot="Evening" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted ... - Live Law" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · India</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Live Law</div>
+              <h2>Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted ... - Live Law</h2>
+              <p>The Supreme Court has asked the West Bengal government to respond to a petition alleging that voters deleted under administrative revisions are being denied welfare benefits. The court is examining humanitarian concerns regarding access to essential medical and social support.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_7.mp3" data-audio-title="Story #7: Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted ... - Live Law" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMikwJBVV95cUxNMVd1S3JLYXZUTUJleUloeGNsUGI5NFNRUExWT0RXMjEwdGZpV0ozRUpxcVZiemNyeFdNZmFSdF83Qmt3WW9iOVdfN3k0N1VFSDFlSUVQMUtCWnlfTEZ2QUJNaE42ZWhyOE9oWVI2RXRQLXdLLVRrZzJTak9abGhRanN5YURqck5rcXktSFExQkhlNG5jTUdXMHJWS3dRQUZGUEw3dFF3bmU4UEVNbUljemxQcmJodFZUZU1qMXBjbll3eEh1TkNzTWhHalVWdTVMN3U4cjEteEFNa1QxTWlNVmpBcm1kb3Nuc3FjNDFDRkVha3dLbzlLcGVWQzJ3LVVJNzlKMjdkWnlsZXJocHZqVWpmd9IBmAJBVV95cUxOWHp4S1dwZVktbkVVV3VZUmF1RndJQkQwVmJONnBRQS1EWmpnSmJsTnhYQWxNWkRzTzU1ZHExY1VodklsVzFKVHhrRzRnRHlPT0xYUlgxRS1CXy13d3JXVk0zZEQ4cXQzbU5Bbno3ODFOb2VKaWIzYXBMMXFBRXZwOGh1ZGlfMHVlR1Z0ZngtUFlPblB2NDk3cWxtV1hTVXcySlJ1RGY4Uk5HRGl5ZGhxd2VMWHluQ3ZUMldPT29wQXg0cTlHNHdPOXhEcXJITmpNemtLX05uLWZYZWg2RFEtdTVQYnp4a2N4M21EcTNwd3h4UVR2OXdRd2QxN1I5MW9ya28tUDkweTVMeWxvV2ZKLTllNV9hSGVB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>In legal updates from eastern India, the Supreme Court has sought a formal response from the West Bengal government regarding allegations that individuals removed under special information revision lists are being denied essential social welfare benefits. Petitioners highlighted severe humanitarian consequences, including halted cancer treatments for affected citizens. The bench is reviewing whether administrative corrections should compromise basic welfare entitlements while appeals remain pending.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="India" data-slot="Evening" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="One Family, Two Parties: Punjab&#x27;s Dynasties Divided On Campaign Trail For 2027 Assembly Polls - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · India</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>One Family, Two Parties: Punjab&#x27;s Dynasties Divided On Campaign Trail For 2027 Assembly Polls - NDTV</h2>
+              <p>Punjab&#x27;s political landscape is witnessing unusual intra-family divisions as prominent political dynasties split across rival parties for the upcoming 2027 assembly elections. Pre-poll surveys indicate a fiercely contested multi-cornered race among major political formations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_8.mp3" data-audio-title="Story #8: One Family, Two Parties: Punjab&#x27;s Dynasties Divided On Campaign Trail For 2027 Assembly Polls - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxON0lKR1BaU3FBZDZsbG90VmprYnNKNktFdm1HVVRWaG5tODBNaHFIXzViUGJ0Q21oTDN5Y2lPdnljZS1kUlRPRFBYd3J3VnBnSGtXMHBJWHdhdDF0cEdmWDVZLUhBQUJHc05INVVFazg2UnBBWmo5QmJIWGp2cGlTb3VHMDM4bnBDX0hvX0ZvVGR5emFMWTZwUklVS1lwQTUwOHYteUJ0a0kzN0t0SHFDQ19yLTJVY2FsdjVkMklKOGJxUGpWN1dKVERwUQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>In political news from northern India, Punjab&#x27;s upcoming 2027 assembly elections are seeing fascinating intra-family dynamics unfold on the campaign trail. Prominent political dynasties have found themselves divided across rival parties, reflecting shifting loyalties and fierce competition. Recent pre-poll surveys point toward a tightly contested race among major contenders, keeping political analysts and voters engaged as manifestos and alliances take shape.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Britain secures $717 million in India deals, presses for lower tariff on all Scotch - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Britain secures $717 million in India deals, presses for lower tariff on all Scotch - Reuters</h2>
+              <p>The United Kingdom has secured seven hundred seventeen million dollars in commercial deals with India during a high-profile trade mission. British officials are continuing to press for reduced import tariffs on all categories of Scotch whisky under ongoing trade negotiations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_9.mp3" data-audio-title="Story #9: Britain secures $717 million in India deals, presses for lower tariff on all Scotch - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFFUX2g3S0wxUkRiSC1ZWjhMU3lCR0FlSWVFd3hSMV96TS1uQzZNcnRWR3FaaTV5TEpfRE5iVmhkVW1aQTZocUl5R2N4c2FGNl9aeUVtS0pqNWNrTk1DQUJCYW5yRUJLc0JiZHJLSHZNNmI5dmh3TkNkOXB1dVpGcUhLQ05PVXRBZjVRSWl3?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>Turning to international trade, the United Kingdom has successfully secured seven hundred seventeen million dollars in new business deals with India during a ministerial trade mission. British officials emphasized that the agreements will drive job creation in both nations while continuing to lobby for lower import tariffs across all varieties of Scotch whisky. The negotiations underscore deepening economic ties between London and New Delhi in clean energy and manufacturing sectors.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="Hot Topic" data-slot="Evening" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Rat head in curry, cockroaches: Maharashtra FDA suspends 18 outlets, Zepto and BigBasket among them - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#10 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>Rat head in curry, cockroaches: Maharashtra FDA suspends 18 outlets, Zepto and BigBasket among them - Moneycontrol.com</h2>
+              <p>The Maharashtra Food and Drug Administration suspended operating licenses for eighteen food establishments following severe hygiene violations. Authorities discovered contaminated items including a rat head in curry and cockroaches across major quick-commerce hubs and restaurants.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_10.mp3" data-audio-title="Story #10: Rat head in curry, cockroaches: Maharashtra FDA suspends 18 outlets, Zepto and BigBasket among them - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc3B6MkFPTjB3OHZQcVdBTkY5eTUyR255VVZjN3l3a1JRREszRUxWNEt0SEI3azlaMEo3NE12c3FYTG0xVm5GVXB2T0dpQktyN3hvcnl3U2VBeHRGdF9abWMtQ251ZlZxMnV4U0hEMFFVeEdDOERvVzRPNlp5X1Fid2tOZnlqOXhyTzJBeHpBWWVPWUVvX28ySlFBc2oyZW45WkdFVVp1OWc3Q2Q0d2lTRTdHQWluT09waTIzYm5hNVhGTWNYSVNqVWlEdXpGT01OdDJoOXRsMkswN0FDNU9jODdnaWg3dmvSAewBQVVfeXFMTnVza0FFT2IzMXI3d01rb2VVZmNVRy1LdHJWdXhIS0RNaU1yY0ZzR2RNYVlzTER0Q0prQm15WUJuTkVhOXlMYjFTQzVwejI0Y3dUN0U4UXFFS2VtXzFzMXk5LVZUVE42UFU1T0ZpSGtQQkVyNVN6LThEQVlJeHMwOVkwWXM5aWFJU3RHS0ZRUzNtMk82Ymx5MW9BcExZczZYWHhBUGFGR1piU1BMOWNOekhzM1ZJcFJoaTJYR0Zpel9Yb1NJYVEwWElIdExlVm9SckxPd1JyNG1WX1pUdXI2SlNKdXB2VnJ5aFdSemE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>In consumer safety news, the Maharashtra Food and Drug Administration has launched a sweeping crackdown, suspending operating licenses for eighteen food establishments and dark stores. Inspections uncovered shocking hygiene violations, including a rat&#x27;s head found in a mixed vegetable curry and cockroaches at prominent distribution hubs operated by quick-commerce firms like Zepto and BigBasket, alongside several upscale restaurants. Authorities reiterated zero tolerance for negligence in public food safety standards.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="World" data-slot="Evening" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees - Al Jazeera</h2>
+              <p>The United Kingdom has implemented an unprecedented ban blocking visitor visas for all citizens of Eritrea. The Home Office cited the Eritrean government&#x27;s persistent refusal to accept the return of deported nationals as the primary reason for the restriction.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_11.mp3" data-audio-title="Story #11: UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPQlpFc2Z0bEpnUUt5dTNVTE53eFN3aTlHOUR1Nm42MGwxTG5JYlRpR3BOR09xR1BkR3NEU1VBak52N0s1N0FrbDVDUTVDVlZ6TFlzbnJwTzY4OV81Y1RsRHNlay0tOU9qVGJMRzdoYklNbHBBLXcxWUExVWdOYVNZRzhra0pkdmFvUGl0M0w3UXVFUE5nbGJOUzg2M3d4S3RjYklnSnduN050QUVWV2Vmb0lZcGNTQdIBuwFBVV95cUxQa25mZEk2WVNfc2lzLWQ1Z0xzaDZQZTRjWEgzU1FId0t1Vl9OcVRjckpIa1JPamVGVHgtUWRUTl9fUlRmcXdDREtKbFRINkNqZ0cwZW0tNG5QSWRwRGRfTDhMS1huZTRQRk1CYzRUa1VhT0NiT1Q2cmZRYXg5bEZIVkJSZHZlT0ZBT2NabVdQQlhsUkJ4bkp0M2FBdGxiSE5xd0ZXcFJzMURTWWlEQ1NSMmFYVTcwNDRpeFI4?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>In European immigration updates, the United Kingdom has taken the unprecedented step of blocking visitor visas for all citizens of Eritrea. The Home Office announced that the restriction is a direct response to the Eritrean government&#x27;s refusal to accept the return of deported nationals. Immigration lawyers and policy experts note this marks the first time London has blanket-banned visitors from an entire nation over a dispute regarding migrant returns.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="World" data-slot="Evening" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Putin Invites Zelensky To Moscow For Peace Talks, Says Will &quot;Guarantee&quot; Safety - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Putin Invites Zelensky To Moscow For Peace Talks, Says Will &quot;Guarantee&quot; Safety - NDTV</h2>
+              <p>Russian President Vladimir Putin extended an invitation to Ukrainian President Volodymyr Zelensky to visit Moscow for direct peace talks. Putin stated that Russia would guarantee the Ukrainian leader&#x27;s personal safety during the proposed diplomatic visit.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_12.mp3" data-audio-title="Story #12: Putin Invites Zelensky To Moscow For Peace Talks, Says Will &quot;Guarantee&quot; Safety - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXk2Tmw3T0tMcEVndWtNdjlVOW9sRS1POGJNLWc5ZERNWjNwbjRvQXYyazEtcWFpcDBVaFR5a2dHWXFKSVBUblZHaTlDTEljaVdBVGhZLTFqT0NpbW04SHBfdnJiWXl0NkMzcUlaUk5pdU8tdDFuaTBMdUdTcHhwcjFLbUNwQ0hWY3dmcm5qbnF3UkJxT3NvR00zX25Idk9taTVRbmt2TFBPVFgzWi12MXVLclBEejg?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>In international diplomatic developments, Russian President Vladimir Putin has invited Ukrainian President Volodymyr Zelensky to Moscow for direct peace talks. Speaking to reporters, Putin stated that Moscow is prepared to guarantee personal safety for the Ukrainian leader should he choose to visit. While international observers analyze the offer, no formal timeline or preliminary agreement has yet been established between the warring nations to end the ongoing conflict.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="World" data-slot="Evening" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Global temperatures exceed 2 degrees for first time on record - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Global temperatures exceed 2 degrees for first time on record - Al Jazeera</h2>
+              <p>Global average temperatures have surpassed the critical two-degree threshold above pre-industrial levels for the first time in recorded history. Weather agencies and climate scientists have expressed profound concern over accelerating warming trends heading into the new year.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_13.mp3" data-audio-title="Story #13: Global temperatures exceed 2 degrees for first time on record - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0hlX0hkOUdyV2VWaGRFMEJtWDBpV2I2aUJMMEZBX3AtclpGbE5VdGtxNGVGNG9idUo5Z1p4LVFjWm5rY2psVUVzd3dyN1BhYWZqdFlCMjFTZk9La0ZFbF96UjkwYzFBNmQ5RDdzUGJjbWdpTVBfRHo2VEtCREJsbG9ESk1RZlRvZUh1Z25KdzZxRWpaYU9xR1AydXBLUm40X2NzYmFB0gGrAUFVX3lxTE1GT1E3UDlNVUdodFJYSzlGa3F0WDZfQkFMcHJrN2hHVWNUZlpQUzNGVGVrc1JVVGYwS0YxOVlBZkRMMVpub3lFeXZ6bTAzVGZLN216U1VVdmF0SnZWaWFLek45RllwUG9sbHNRa2gybWN1Z01CcHltaHVqczh5UWFXaFl6dEI2U044bXEtbTBhd2ZuYV9JVlVUdUhmdjFjRUp2aEozUDdPcnhjZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>Turning to environmental news, global average temperatures have exceeded two degrees Celsius above pre-industrial levels for the first time on record. Meteorological agencies and climate scientists worldwide have expressed profound concern over the milestone, warning that extreme weather events are likely to intensify. Forecasts indicate that upcoming years could break previous heat records, placing additional urgency on international climate mitigation commitments.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="World" data-slot="Evening" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iran closes some schools to save energy as Rubio defends US pressure - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Iran closes some schools to save energy as Rubio defends US pressure - Al Jazeera</h2>
+              <p>Iranian authorities have ordered the closure of several schools and public institutions to conserve dwindling energy supplies. The shutdowns come as regional conflicts strain domestic fuel resources and international diplomatic pressures persist.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_14.mp3" data-audio-title="Story #14: Iran closes some schools to save energy as Rubio defends US pressure - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHpneGZkUEI0VE1YdFpIdkhwN3pvcVJmRDV5UVRHdnoxeTdxSnM2SDJFaXpNOXVWLWN6RHhkbm12VWRoTGF4bXZPZDZYSUlPVjZFMF9xNUpMWmo4WnVJU0lHNTU3TFRWaTBIZm9zSGdaMU54eGdtaDdfbnFlOGlPSE5rSFV2YTY2VmpOeW1UOThURlB3X0JIMUxPMG9qMkNjU2dDMzBsUGxFeG13Nlpr0gG0AUFVX3lxTE8td083UmVremlkcy1VZ2VHV0xqM3dZd25ScUdWN25ZYkViV0tZeE16aG9POUNJU2cycDROQTdBQlNKNzVHYnNYUGxBUVdfcnRRT3VCUFdvemtLcnlfM1J5WWtmaTBwb0c3emZ5cnFVTHkwZWwta18zV2pUVVpiLV9kcXkxc25XME1aOXNYSGlfN1hUbVVTdkhCeGZnNzRjU0MzaWJiSGRlSDFhd0d3T3dyTjJTdA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>In energy news from the Middle East, Iranian authorities have ordered the closure of schools and government offices across multiple provinces to conserve electricity and fuel. The public shutdowns come as ongoing geopolitical tensions severely strain domestic energy grids and gas supplies. Meanwhile, international officials continue to defend economic pressure tactics aimed at curbing regional instability.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="Business &amp; Trends" data-slot="Evening" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India&#x27;s SpiceJet seeks up to $195 million in relief, extends flight suspension - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · Business &amp; Trends</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>India&#x27;s SpiceJet seeks up to $195 million in relief, extends flight suspension - Reuters</h2>
+              <p>Indian carrier SpiceJet has requested up to one hundred ninety-five million dollars in financial relief while extending its flight groundings through December 17. The airline is grappling with severe liquidity pressures and regulatory scrutiny.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_15.mp3" data-audio-title="Story #15: India&#x27;s SpiceJet seeks up to $195 million in relief, extends flight suspension - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOUFB6NDF4NElmd2NPQTczQkRoN1BNMUNJSnJJT1pmbGpuV1VHaFk2dlRvNWdVQXdjdzVvajdFR2FiUjhsbTRuQlV2b1NaNGFMOUFBX2dzTndjU3hyaHEwWFJSQmxkSFlIbE9UbzByczJ2ZTE3T0c0c2UzWm9sYTJGZUwzYW5nTEEzRl9NZ2dITW1tb2dXVGJpcGZHZXNjVG9DZ0xxazctNEkwMWlBeUdkYXJ5Y0RaTWllc2FoNjdocw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>In corporate aviation news, India&#x27;s SpiceJet is seeking up to one hundred ninety-five million dollars in emergency financial relief while extending the suspension of its scheduled flights through December 17. The carrier is facing intense liquidity pressures and regulatory hurdles, drawing comparisons to past domestic airline crises. Industry experts note that the ongoing grounding highlights the brutal financial realities confronting budget airlines in India&#x27;s competitive aviation market.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India&#x27;s Tata Sons to tell RBI it will list within six months of shareholder approval, sources say - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#16 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>India&#x27;s Tata Sons to tell RBI it will list within six months of shareholder approval, sources say - Reuters</h2>
+              <p>Tata Sons is reportedly preparing to inform the Reserve Bank of India that it will execute a public stock listing within six months of receiving shareholder approval. The move addresses regulatory requirements for upper-layer non-banking financial companies.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_16.mp3" data-audio-title="Story #16: India&#x27;s Tata Sons to tell RBI it will list within six months of shareholder approval, sources say - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRm1NdTZyR2xzWkVCWnZTLWdBUU1pVGJ1S1lRWmNRckpVTTFEX18za0o0eEx2SGJmZFpxbnBrSmptODg3THRTdGJLSVlnX2VFUHFCa2RPWTFLWmt2aGpTazhTLVA5N0Mxb2RPSU5iaGlUcEV1ZW81VHVSc0tvbTNKbEVCWENpVzlyb3RNMFgweERLRjlGa09pZUk4cll5U1NGZVB0cEs5RExSblFqTWZSQlZISk8yT1V1RDVz?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>In financial markets, conglomerate Tata Sons is reportedly preparing to inform the Reserve Bank of India that it will complete its mandated public stock listing within six months of receiving shareholder approval. The strategic move aligns with regulatory guidelines governing upper-layer non-banking financial companies. Market participants are closely watching the timeline as one of India&#x27;s largest business houses prepares for its public market debut.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Gold Rate Today December 10: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune &amp; Other Cities - BusinessLine" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#17 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">BusinessLine</div>
+              <h2>Gold Rate Today December 10: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune &amp; Other Cities - BusinessLine</h2>
+              <p>Gold and silver prices experienced downward corrections across major Indian cities including Delhi, Mumbai, and Chennai. Precious metal markets recorded notable dips in rates for standard eighteen-karat, twenty-two-karat, and twenty-four-karat gold.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_17.mp3" data-audio-title="Story #17: Gold Rate Today December 10: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune &amp; Other Cities - BusinessLine" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMilgJBVV95cUxPVkNJcDVsTjNfLUxGMWxWckNxR25Oa25kRDJ4amxEV0dMY1ZtU2tYSnZBaklkVUd2cWhGQjRqLVRnTEEtY29SVy1XV0liQW04MHhFOXJxRTM1WThyN1NqNE5rQUVxMFpGdFhJd2RYbXUxb3J2NnpQZVhLUVhRNmNFZzk0dklHQkVncENSUkxlQUhzMXdUcG5tRmZ0RjREOXV0SF9rNlFrX2dqZXJnZFNRRE5EY2dPY3FCZGQzX2xSa2thSVhMekktUG9sNGlCSTM4SXNoNW9pRGYtaUJqOG5EbS1HQnY0eDVvVXd5d29SS1JjdHhFSjM1TXBHSktqUFFqQXVyUVNFTVo2cjdRWjJJRUFxVEpXQdIBnAJBVV95cUxOdENORXFSNERndVp1M1JaRzRES3hpVmlSSUppT3BFS1U2azFZdTcyWkxiRkNjamJOc01JSUd1TTNvTll5WVNrbTJlalhCVXR1XzQ4VkJ2YU51RF9Uak1OVVpDbE0yU0tWcVhDS3lGcVFWbW5lWGdoNlJacUF6TXY5ZE9laXYwTFJwZUlJdUIzd3hER1MyNjJpT1lXNlBLa3FkalYzd09xREg4b0lGLUVTeW1HTHN3bWVWX2Z4T3pXbDlvWkxjSi1xYzBCM01lN21XZlk3ei1qenU1eEN4RG5HWHdVWFBHN2p2bzdoQ25aSXFoMTA5SUNVczhLRmtfTWhJUGltc2x6RkF6bG5JT2V0ZlpTM3BwVWJPRVVydg?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>In commodity market updates, gold and silver prices saw downward movement across major metropolitan centers including Delhi, Mumbai, Kolkata, Chennai, and Bengaluru. Precious metal traders reported slips in standard twenty-two-karat and twenty-four-karat gold rates alongside a two percent drop in silver. Investors continue to monitor bullion trends amid fluctuating international currency valuations and domestic demand patterns.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="Business &amp; Trends" data-slot="Evening" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Whisky on the rocks in landmark free-trade agreement between India and United Kingdom - Telegraph India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#18 · Business &amp; Trends</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Telegraph India</div>
+              <h2>Whisky on the rocks in landmark free-trade agreement between India and United Kingdom - Telegraph India</h2>
+              <p>Implementation discussions surrounding the India-UK free trade agreement have encountered minor customs hurdles regarding Scotch whisky tariffs. Both Indian and British trade bodies emphasize that the core intent of the landmark pact must guide the resolution.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_18.mp3" data-audio-title="Story #18: Whisky on the rocks in landmark free-trade agreement between India and United Kingdom - Telegraph India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxON0Fuc2ktUkRZVHZlT3JGYnFtS3Z0MU5WQ2hmb2xIVkVIbVo1QW1Zd0gxQ1V1cFIzV1gtdTk5SWU4bHNQY2xacGswZGxzRVh2RFpNUjk1dk9QYnlvS0YwbVRsLTB2anpGZU5lbGxiR1BEZXlkdDd6X01yeU5KTzRMMmsyLVlmTVZhUVB1R01oUWtuaGpjNkRFbFNpMzhFNmNTTWx2NzhaZkliLWZaOVlzMy13UVVPYktyVl9YcVJzRldMTXFad0hfblB3a1dnUnB0Nzc0?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>Examining trade pact developments, discussions regarding the landmark free trade agreement between India and the United Kingdom have faced minor customs friction over Scotch whisky tariff switches. Business councils from both nations emphasize that the original intent of the FTA must guide swift resolutions to any regulatory bottlenecks. Industry leaders remain optimistic that import processes will be streamlined smoothly.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="World" data-slot="Evening" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#19 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests - The Times of India</h2>
+              <p>North Korea launched another ballistic missile into eastern waters, marking the second consecutive day of weapons testing. Japanese and South Korean defense authorities issued urgent security alerts and strongly condemned the provocative actions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_19.mp3" data-audio-title="Story #19: North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-19')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMijwJBVV95cUxNYnpINEtjcmc3QV9ldW51ZWF0dG1XWk1kZjlrNDVpLXJEU3BTOXFGbEZZQW5jTWZKWklmMEl5T3NtYm1QYVVUZk1iVHVUOXFUT2REVzhILWxOZ2JrSk9aUmdHa28wcVdFeHZPc2tDanBiY1N6czQ1dFFDaThBLVdXT0trWk51Yk9KdDhJY1dQV1RveU4xR2NBSjRxUHIzd2J3MEpwdk5HYVZ0a2pTQ2RmaG1JcU56a2hGdVFCcWJJSjJjVFltTWhoQi1pOTgyc2FFZ25UeGNsQ215Y08wMWd6MS1HWnl6aUMzUUh5RHhtRkk0RTZQYW9GR25WbzA0bXpMY0w5SnRZUGtnSTBmWU1F?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden>In geopolitical security updates, North Korea has launched fresh ballistic missiles into the sea for the second consecutive day, prompting immediate security alarms in Japan and South Korea. Defense authorities in Seoul and Tokyo strongly condemned the ongoing missile tests, which follow recent regional diplomatic travels by North Korean leadership. Military forces remain on high alert as intelligence agencies analyze the trajectory and technical specifications of the projectiles.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-20" data-category="Hot Topic" data-slot="Evening" data-story-id="20">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="How Houthi strikes on Saudi civilian targets signal desperation as military pressure mounts - Arab News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#20 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Arab News</div>
+              <h2>How Houthi strikes on Saudi civilian targets signal desperation as military pressure mounts - Arab News</h2>
+              <p>Yemen’s Houthi movement launched targeted attacks on Riyadh landmarks, including the Kingdom Tower, and the Jeddah port, leaving thirteen people wounded. Analysts view these civilian-focused strikes as a sign of mounting military desperation as regional pressures intensify. Saudi authorities are currently reinforcing defensive measures across major urban centers.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_20.mp3" data-audio-title="Story #20: How Houthi strikes on Saudi civilian targets signal desperation as military pressure mounts - Arab News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-20')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0MybTkwdXRiVHhpZjN1aTNJWEY0UUVsSFM5OWhpTFFXTDhMZXlscTJJWFlFS2dNWkhrTkFYdWpTdDRJckpKaGc2UzB2Vl91SlpfQkgyLWY0a0x0aVlGVU1ERWZqQzY4b2FOS252bkp1Mmc3djJ4U3lrSEpfQ0hSXzBhRmczNmJ2NTR3c2dSM3o4RFJkd1dqVFoxUUJEQk9nRHQ0Z1dUUUhXbmQtaG5qdXg0VVZvcFozeGhTNjZROVdHUFhpREN3cE1Rb29LeWRyOUFn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-20" hidden>Good evening listeners. We start in the Middle East, where escalating attacks by Yemen’s Houthi movement have directly struck Saudi civilian and high-profile targets. Recent strikes hit a major Riyadh landmark, specifically the Kingdom Tower, along with the strategic Jeddah port, resulting in thirteen injuries. Experts and military analysts view these direct assaults on civilian infrastructure as clear indicators of desperation as coalition military pressure continues to mount. The attacks have triggered heightened alert levels across the kingdom, with authorities working swiftly to reinforce security and missile defense protocols around critical urban landmarks. As international diplomacy struggles to find a foothold, the region remains caught in deep uncertainties, testing the resilience of Saudi defenses and regional stability alike.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-21" data-category="Hot Topic" data-slot="Evening" data-story-id="21">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Germany’s far-right AfD now has a state government: What’s next? - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#21 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Germany’s far-right AfD now has a state government: What’s next? - Al Jazeera</h2>
+              <p>The far-right Alternative for Germany has successfully secured control of a state government in Saxony-Anhalt, shattering decades of mainstream political firewalls. The newly established regional administration has already moved to cancel contracts with regional public broadcasters. Mainstream political leaders have heavily criticized the breakthrough, raising concerns over future democratic norms.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_21.mp3" data-audio-title="Story #21: Germany’s far-right AfD now has a state government: What’s next? - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-21')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0sweUFTM09qY0lBQ1lsRUFWVjFyb2hJaXpWbmVzOFZLc1lEMjAxcUhFT0hnREFLWlI2LUhfVE9JQU5tWTRvbWk4a2Uxd0VPd1hjM09WNTc5N054TS04S1NyNEZ6QkJBR25XN0tBeEt1NmhBcVpvY19sSjdzd2lXYVZUeVZacWFNamJqaWFaZmJjQThISm0tZElFX2JOcVV5UGFMMNIBqgFBVV95cUxPYnJsUUZId3BON3Z5U2d6X2dlWnJzQWNjWWl1QURoSWtQQjBFQV9pQ1dnOFBucHdMZXJReEtGMm9FVkhZQ20tbFZPUm9oRktYdjJSMjlBeFdHV2FjY0ctSDhwVWU1c2dUUlBpVEczclZoUDNnam5YdlQ1YThhMzcyeDRWU2puc0wySkRxX0cwVUNieVhqMmxyRURuN1E5RlJCRWE5OUNHWXY2QQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-21" hidden>Shifting to European politics, Germany has entered uncharted territory as the far-right Alternative for Germany, known as the AfD, takes charge of its very first state government in Saxony-Anhalt. This monumental shift has effectively shattered the long-standing political firewall maintained by traditional parties to isolate extremist groups. Almost immediately upon taking office, the new state administration initiated moves to cancel regional public broadcaster contracts, sparking fierce national debates about press freedom and institutional independence. Mainstream leaders, including Friedrich Merz, have faced heavy criticism for failing to contain the rise of the far-right. Political analysts are closely watching to see whether this regional breakthrough will serve as a blueprint for national elections, fundamentally turning German politics upside down.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-22" data-category="Hot Topic" data-slot="Evening" data-story-id="22">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Australia marks first year of world-first teen social media ban with mixed results - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#22 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Australia marks first year of world-first teen social media ban with mixed results - Reuters</h2>
+              <p>Australia is evaluating the first anniversary of its world-first ban on social media use for teenagers under sixteen years old. Recent surveys indicate mixed compliance, with some data showing high numbers of minors still accessing platforms like Instagram and TikTok. Lawmakers continue to pressure tech firms to improve age verification measures.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_22.mp3" data-audio-title="Story #22: Australia marks first year of world-first teen social media ban with mixed results - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-22')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPNmdjcUF2QzkxOFJIWTdva3BGQno1UXhCXzBycWN0bXNvOEU2bFYtYklQWkZNdk5pc2R6Smg3djdFYlRsRXVmWHhPVmQ2OUxweWZXS19Xd2dMWHZ4R3VXQkpmaERzb25aZDlvemdYZFpVaEpWXzlHc0JycHg1NFZZT2g1REt4Z016ekx2Nm1Fak01SEplSkxUbzVhcy1JczdUZnZEQzVyZzRweVJIcnZaWll2bWxhZk5WYjU0TVBxLXpQc1pFLTJxdWowOVM?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-22" hidden>Turning to technology regulation, Australia is marking the completion of its first full year implementing a world-first social media ban for teenagers under sixteen years of age. The milestone has arrived with mixed results and ongoing debate among parents, policymakers, and tech companies. While the government maintains that strong-arming social media giants is beginning to yield compliance, independent surveys reveal that many children continue to access platforms like Instagram and TikTok nearly as much as before the ban. Disagreements persist between parents and teens regarding the effectiveness and overreach of the legislation. Lawmakers are now under pressure to refine age-verification technologies to ensure the rules achieve their intended mental health protections.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-23" data-category="Hot Topic" data-slot="Evening" data-story-id="23">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Ro Khanna for US President? Support for Indian-origin tech millionaire Democrat grows - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#23 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>Ro Khanna for US President? Support for Indian-origin tech millionaire Democrat grows - India Today</h2>
+              <p>Political momentum is steadily growing around Indian-origin tech millionaire Democrat Ro Khanna as a potential candidate for the twenty-eight US presidential race. Supporters and fellow lawmakers have increasingly encouraged the California representative to weigh a bid. Observers are comparing his progressive lane to other prominent Democratic figures.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_23.mp3" data-audio-title="Story #23: Ro Khanna for US President? Support for Indian-origin tech millionaire Democrat grows - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-23')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTEVkcXJrUVktcDVrek1GUVc5YzBmOTF2RWN5TFdaemVic1UtZDNIMzE2NUZrNzU0ZS10b09lUkQxdFdaNGVOX1d6cXV6UGNoWEpRSXZjaVh6OWlmVy1HRGU2SFpUaWt6NEFXRkxwWk1oRVRFcEF3UFotMFVRZEJiM3R4YlVkcnFwM2VOZGQ4U1RWUEQtb2hDWEdQdjJBTFNxY3Z4NURUZnktQUpXNGJTNjhlaDcwWkRqVFB5bm1GSGxLbmtlRU9qSlhGOXNGM0N0WXBYQV8yM0wwR3ZUeTlhbS1zd0RKemRNWk53ZVBLOW9oRS1WSHdZRGx30gH_AUFVX3lxTFBQeXlBd3Bjb081SWJsdE1WbXRoQXF3TlFqcFNfbVpEWVBPNE84emlWNHZxVXpwMUFyVmhsdHEycy0wc1FGWkFrLTM0TGhqNVNQRUF2ZkZKeXZra1hwazYyQk9nazJsSC1GM3VCaFVnRG5iMlhVU0RtZGt5MVdnTTM3dm9XaUxwNGt6NERLZy1tWVVCTFJQZ1N0QkVmbjZEamd3cW0zMHhPV3NMZDNLeFE4b1lYRzJ4RFJJT2RNbzJRajdBNjZnOEFRbFBhZHNJRUtsQldjSU1SSjQwV1ItVVZwaEtNS0VaeGEwX3BEazh1djExZ21yNmJKQTVHUDhvVQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-23" hidden>In American political news, support is visibly growing for Indian-origin tech millionaire and Democratic Congressman Ro Khanna as a prospective candidate for the twenty-eight presidential election. Discussions around a potential presidential bid have gained traction among progressive circles and fellow lawmakers, with supporters actively encouraging him to enter the race. Political analysts are debating whether Khanna can successfully carve out a distinct lane within the Democratic party, drawing comparisons to other high-profile progressive figures. As potential candidates begin positioning themselves early, Khanna&#x27;s background in technology policy and his legislative agenda are placing him firmly on the national radar.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-24" data-category="Hot Topic" data-slot="Evening" data-story-id="24">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Chinese Chef Dies After 12-Year-Old Boy Stomps On His Head At New York Subway Station - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#24 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Chinese Chef Dies After 12-Year-Old Boy Stomps On His Head At New York Subway Station - NDTV</h2>
+              <p>A Chinese chef has tragically died following a violent attack at a New York subway station where a young suspect stomped on his head. The youngest suspect involved in the assault has now been officially charged with murder. The high-profile case has drawn international attention, including diplomatic discussions and visa assistance for the victim&#x27;s family.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_24.mp3" data-audio-title="Story #24: Chinese Chef Dies After 12-Year-Old Boy Stomps On His Head At New York Subway Station - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-24')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQS2hFNGNYbmpKLVVwYlFHLXZ0cW4ycjR3QWROZEFJYlh6enhYak5MN01wMzliX2VZVzExZlZSQXktdlBtdDlRd281SkhGUEd2ckJTNldaTUFZVHd2T3M5N1AzMFVqa20zMWFpWDE5a19NRnl1NExDWGJBQWtSZzJteUtuM2lEYXJUWnNWeG9VTVlZaFhRU2tOUllIZlhBNnVfbnAySFl6eFpYUnlvRlNXZ1FWQXIyc2Z6WFotSHVydDFCRFJF0gHMAUFVX3lxTE5uTEtId0gzZlNFZF8xc1hjWjk3cVd2VXhJZWUxX0pXYmQ0SEQzOFRUOXRSM011N2QtVW1RU1F1ODkzc01uWmJWd2trUThnZlFPZ2xEZWtOUnNvRGxQZzVnay1SSnM0bDI3WVFVYjBwU3Y4WkdMVW02MUYydGlZcHY2TXJSMjdoSFktd3hmQkxBaEtxZ1FFbUJzSWptTFg3OTJWcE5RdGR6ejRXYU5wWlBqUlE2SDZ1bFdlYXBTTHlRMkpXcUoyV3FsOGdTeA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-24" hidden>A tragic crime in New York City has sparked international concern after a Chinese chef succumbed to injuries sustained when a young assailant stomped on his head at a subway station. Authorities have officially charged the youngest suspect, a twelve-year-old boy, with murder in connection with the brutal assault. The incident has ignited intense debates regarding juvenile crime, accountability, and safety within public transit systems. The case also drew high-level diplomatic notice, with reports indicating direct communication between international leaders to help secure emergency United States visas for the victim&#x27;s grieving family members who wish to travel and attend memorial proceedings.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-25" data-category="Hot Topic" data-slot="Evening" data-story-id="25">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;A new really bad Iran&#x27;: 4 scenarios US military chief warned Trump aides about before war - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#25 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>&#x27;A new really bad Iran&#x27;: 4 scenarios US military chief warned Trump aides about before war - The Times of India</h2>
+              <p>Secret briefing notes from the CENTCOM chief reveal that top US military leadership warned presidential aides about severe planning gaps prior to the Iran conflict. The documents outline four grim scenarios predicting a heavily destabilized post-war Iran. The revelations highlight deep miscalculations in military and strategic planning at the highest levels.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_25.mp3" data-audio-title="Story #25: &#x27;A new really bad Iran&#x27;: 4 scenarios US military chief warned Trump aides about before war - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-25')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMXZ1YVp6OGNNcWdYTWpEcEhRZ3duVldxcktLVzAwbDVvaHkxT3Vadjc0Y3Zzbmo4ek5XcTBhaENQQmE3Z1dtM2h5VzRyZnpOTzV5elFtZzVsQ1BtXzhMQ1hyc2t0azJWaUJwUEFMal9qVnJfRjlpOHJSUkpmdXFTQ1AzdEpsVjhiaFZVQVFlenBIcmhLcnNBT0hKeFMtUG5CZk85NHppYUszMFFQSkg0T2xDM3Npay12T3lsU00xMTJGTVc5LTc0ck9weDFIWUJiaVhmWWFQNXE2dU1uSW41a1I5RTR2WGJwTGQ0MFZXc9IB9AFBVV95cUxOdkxINGhUMk5wMVRRbDZEREtuOF9ZQ1lyb1FpaWZRbnVnSFBCQmItdlpENjdMMlYwcGRDR1p0TUJmcWdWTXMyTkp4YnpQZTA1WFgtNUFhVkhteWIwdUZpRGsySjNZcTRpUlVVamlrcVo0R2VFOEJoUVVZS2haaWJqM004aVNJcTdkUHRVYk5GcE04WFRMN043T2xINUM2a2J5cnFnTWUxcDNQWE5pYmlrbG1tZ2xQaWpxakV1X05MOElCOFBHUDM0WF9kdHpzTmtQTUlmYVE0Y25xallLT01jUnctSGZVdTlFdl80YlJSTldDYXJm?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-25" hidden>In military and geopolitical news, newly leaked secret briefing notes from the head of CENTCOM have exposed serious warnings given to American presidential aides about flawed war planning prior to the conflict with Iran. The top commander outlined four distressing scenarios warning of a new and deeply unstable Iran, emphasizing that the administration was severely underprepared for the post-war reality. These internal documents show how leadership pushed for far more rigorous strategic planning to avoid catastrophic outcomes in the Middle East. The revelations provide a rare and troubling look into how military advice was handled during critical pre-war decision-making processes.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-26" data-category="Hot Topic" data-slot="Evening" data-story-id="26">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Why the attack on Pakistan gold mine puts Munir’s security promise to the test - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#26 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Why the attack on Pakistan gold mine puts Munir’s security promise to the test - The Times of India</h2>
+              <p>A deadly militant attack on a prominent Balochistan gold mining project left eight people dead, including three foreign nationals. The incident poses a severe challenge to security guarantees made by military leadership, prompting strong official reactions. Meanwhile, neighboring Pakistan and Afghanistan have engaged in retaliatory cross-border strikes following the violence.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_26.mp3" data-audio-title="Story #26: Why the attack on Pakistan gold mine puts Munir’s security promise to the test - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-26')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSkRnMnlOSzRVakppYUx1WUtMUFJqQzhsR2pmN0MxWGplSzVSMEIwdDNDc0JXZ0JfejZPTjNOR18tdGt1VThBMUw1bW9SMzIwV2ZhYm1JZjU2c1QzVk1DYkNwMkVvZHhoN09KVWFvU2pkbTE0MTBKR3d3U0dMd0dwTjhiRzJMU1FKcGJITnpYZjdGT2JjQ3VZV3pyWUs3XzJiTGRKdjdFeGlxMzRrdHctLTdkZF8tMGxQQlM1MDBUUVNLQU81TUFyOEtTMzZrd3Blc3BoczdmU2JaMDJtNlFWX3JwbHp2Q0Rha3I3MWxxbGhBQW9f0gH6AUFVX3lxTFA0dUFfVWhCcVprU0l5c0doX0lIRTdzZFZsblRPdlZ4WFYzeDZzVkhTQWhhWjI5b2FkNDFsUnB3WWU4UHdqNTJueTZZVVdIaXRUS0w1YzZ2dy1HaS1FYU9KdjFoMGNiUUFJTEpJR0pUVzloQUhzLXpPUUlnZTZYcXBYc0d1UmtfSWhNaFRtVUFEZk4yV1VCSEkwNUMyQjZRdHNNT0llTGtrcFFkUmFBZkNSUWpsaWF2NlljbUNmUGE3VmNFWjJBQkVxNkRnSWtfYWZzaEU2SVlrcWtzVEs5Y2RuZXJaWWxLQzlLc2xHTmxwVTRadVlhZ0pzLXc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-26" hidden>Tensions in South Asia have spiked significantly following a devastating militant attack on the Reko Diq mining project in Balochistan, which resulted in eight deaths, including three foreign nationals. The brazen assault places military and political leadership under intense pressure, directly testing official security promises made to foreign investors and domestic stakeholders. Following the attack, regional stability deteriorated further as Pakistan and Afghanistan traded retaliatory airstrikes across their contested border. While Pakistani Prime Minister Sharif has vowed to bring the attackers to justice, India has firmly rejected baseless allegations from Islamabad regarding the incident, calling for accountability and questioning regional counter-terrorism commitments.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-27" data-category="Hot Topic" data-slot="Evening" data-story-id="27">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#27 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera</h2>
+              <p>The European Union is preparing a defensive economic instrument dubbed a trade kill-switch to counter potential economic coercion from Beijing. This mechanism would allow the bloc to swiftly restrict imports and impose retaliatory tariffs during escalating trade disputes. European officials emphasize that the tool serves as a strong deterrent against unilateral market disruptions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_27.mp3" data-audio-title="Story #27: EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-27')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGI1RldBRHY5TkhkbEJ0WlVqZ3RCYW1PNEhuQnZPOGxxV21vVERxYlkyVFliX1d3WGdOVGpicS1TdlZyRjBETFZFc3ltTnFMeGd0ZHV6emEyZWdDY0FrNUxTRG5qaHBwNlBuYTlQeVV4SG1UV0Q4M2hRVnczaDlFMWFIVGlYYUNqN2lRT2ZWWFJtYzdVUFlJOGVFVWJ6YXZlOWZF0gGoAUFVX3lxTFBZU2hhMmNnSjcxMFZDZG5rODRBSEN0N05qSlF1WWtOZG1pTWYyalpXZ05YVU1ZWkY3WXh6MkFUTnBrYVRYMjJhd28yX0laU1dNRFNhZ2tUZ0lzNlp5c0pWcVFjYllrYlY5TmZFXzIycVd4ZWNmekRMVldqMWJONTUxVXVxQmw0NnUxZ09GbW1SSk8yQVAyNHc5c1VnYVFZWWpuaENkclZGcQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-27" hidden>In international trade news, the European Union is finalizing a powerful defensive instrument designed to act as an economic kill-switch in the event of a full-scale trade war with China. The proposed mechanism grants Brussels the authority to swiftly deploy protective measures, restrict imports, and levy targeted tariffs if member states face economic coercion. European officials have framed the policy as a vital deterrent to safeguard industrial sectors against external pressure. Critics and commentators, however, warn that such aggressive trade defenses could accelerate protectionist cycles and further strain diplomatic relations between European economies and Beijing.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-28" data-category="Hot Topic" data-slot="Evening" data-story-id="28">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US Department of Labour&#x27;s proposal to increase H-1B visa workers mandated salaries by tens of thousands o - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#28 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>US Department of Labour&#x27;s proposal to increase H-1B visa workers mandated salaries by tens of thousands o - The Times of India</h2>
+              <p>A United States Department of Labour proposal aiming to significantly raise mandated salary requirements for H-1B visa holders has cleared White House review. If implemented, employers could face tens of thousands of dollars in increased wage obligations for foreign professionals. The potential overhaul has generated significant anxiety among tech professionals and outsourcing firms.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-11/story_28.mp3" data-audio-title="Story #28: US Department of Labour&#x27;s proposal to increase H-1B visa workers mandated salaries by tens of thousands o - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-28')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2wJBVV95cUxQTUxsVGFUMEVtNHotOGRlTHJVYmFQUk1PZ0ZoeWtVMTVrM214elQ2bGdDTFNVUkM3RUVwcGN5YVpZR0pvemhMQUxENVBGMzUwbHI0SUlhVk5Rb1NEcDZQTDlNV2RZVzhPeHlvWkh4QXBPdFNrd1RXYVdmWFBqbThhTldkQ3loU1IyT1IxZkIyRGJSTS1SNDBBTmMxcGtfQU5ZcVRGQTRnMDhsWVE4M0x5SWVRdzZMQ212M0JXakxKTWZqd1hDUVpPNEJEZ2gyUFluanBvSWQyQjNWMEY0MFZFRlVZaFlKMDNLZWJfVHFjR0w0SFlabElZaE9sblpwSnJUVV9BaXp4R1ZDSWZ6T2NuSU9nWk9DWUVjQnJaWko2enpsc3N0MUVaLU54MS0wSGlLVHAzVzhWc0x0YmlRWW5TOEk0eS1aZFJMMGNOTW5HVDltZTdIdUIwUUhmWdIB4AJBVV95cUxPTm1qVlpTamNBU0RxWk5FZ29DS1FmUUlpS0d2eXJ4WTlicV9HSVlzcUp0RVdFRllQaW0yQW8zODctZ0poOVZrMjQtbS1oU0tUUzR2VUxzREgyZHFkeWNZbWN5WERZelpRUUZOcWxnektSemphaUpEeExmanFUX0Y2WjNHWmNaQ0V5cFY2alhMSmZKUnUyWHU0ck9YSnVjamVpcnFfTHJLMFF2VXZTMDR0aTdtZlRoeVpBLXFYTTZiVjdWV3pMTmxSbUkzaVhOOWpodVppcUJIOG03ZjJTTmJsTkdsWDh3SEUtOWhQempoWkM1QVNuak5RdzRaM3BPQ3B2bnk2TVBSbVp3d3Izby05SUM5MGZDaVFSNUtTLWJBMTU1SlNMNnlaMzZfeXVGU3I5Mi1GX2x4U3dmdEFndlpXYWNVaGpWWUpuZmYyd2ZBRGs3NERGb2k2UU53TkJvc1Ji?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-28" hidden>Turning to US immigration policy, a major regulatory proposal by the Department of Labour to substantially increase mandated wage floors for H-1B visa workers has successfully cleared White House review. If finalized, the new rule would require sponsoring employers to raise salaries for foreign professionals by tens of thousands of dollars, fundamentally altering the economics of hiring skilled migrant labour. The proposed overhaul has sparked widespread concern among international workers, particularly Indian technology professionals, and corporate employers who rely heavily on the visa program. Advocates of the rule argue it protects local wages, while critics warn it could drive companies to relocate tech talent overseas.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Evening", "category": "Hot Topic", "headline": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset? - Al Jazeera", "newsletter_summary": "Former IDF chief Gadi Eisenkot faces a critical vote of confidence in the Israeli Knesset. The legislative showdown threatens to unseat Prime Minister Benjamin Netanyahu. Observers are closely monitoring coalition alignments as political tensions peak.", "deep_dive_audio_script": "Good evening. We begin in Israel, where former IDF chief Gadi Eisenkot faces a high-stakes confidence vote in the Knesset. This political showdown threatens to unseat Prime Minister Benjamin Netanyahu, marking a potentially historic shift in Israeli leadership. Analysts are closely watching coalition alignments as lawmakers deliberate. The outcome could reshape security policies and diplomatic engagements across the region. We will continue tracking how political factions position themselves ahead of the final tally.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2l6bGNUSlhLeUpsQXE0bjFOVWV1ejNfckNkS2NvV1JqWS0tVE81aF9XaEJrekN0THVrYlRjNVFIM2lNMEszaWxMemdOR2Z1Zkp2Rmx1bldPeWVEVXVGekNzcFdTTUswWnZMSmkwU0JaYWpjbU12TkFESnhNenVpekhjRWFJeGhrZUsyaFVDSFZVc2lvT0pyVW5Nc1N0dENQQ2tQSXdfNDFVMXZGSkpUQtIBtgFBVV95cUxQaFZmSmNZOFBGeFM2WE93TzI5OWFHQWRZem5qMHZGR2U4TkwzUUU4YTB0cUE4VDNhREQyRnFXMkgtb2J1Ry1paXV4YXQ1bVBsZUFrbXRweUpkaFBIRFZjdEpaQVIwWWRidVZsaWhGQlcxSG9CSzFqdjRfN2swV2dDSXFiUWYxdXlMeHBhcUhPYlM2VzRfUmpMWE1OcV9oZjZlamRuMVBNa0lOM0Q3WWZSUFNMdXlZZw?oc=5", "image_url": null}, {"id": 2, "slot": "Evening", "category": "Hot Topic", "headline": "Supreme Court Bars Thiruparankundram Sikandar Dargah From Hoisting Flag At Disputed Tree For Urs Festival - Live Law", "newsletter_summary": "The Supreme Court has barred the Thiruparankundram Sikandar Dargah from hoisting a flag at a disputed tree during the Urs festival. The interim order has drawn mixed reactions from minority rights groups and civil society organizations who express concern over religious site access.", "deep_dive_audio_script": "Turning to the judiciary, the Supreme Court has issued an interim order barring the Thiruparankundram Sikandar Dargah from hoisting a flag at a disputed tree for the Urs festival. Civil rights groups, including the People's Union for Civil Liberties, have expressed concern over the ruling, arguing it impacts minority confidence. Legal experts note that the dispute highlights ongoing sensitivities surrounding religious heritage sites across the country, with local authorities maintaining tight security measures.", "source_name": "Live Law", "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdVRyYUt0NE9tVTFMeUlUWnU2MWR5WldFWG1yMGdfaEplaGhiZHhWY1pLb2xtZEJMTnpKa3doNnVVWnZxbXZEaG05ZUJoWXdOamRRd0NGLUJDT1p4Sk05NV9VQUQ2NEszRjJ5MjRJOVZ1TGgtWVdMMk1RLTQzNGpjYWNuWDk5eXhQSWZDMXNEZjR4VTIzdzRvLVpKZTdNSGJPX3lPN2F6SzFCbGRXMktmN1NCazREZlVTbWRoVnpqOUlpWXBjNGdzStIBzgFBVV95cUxPR0lDbXNaeURkeWRSenBTT19vQVVET3RNZE14VkRoY05XODAzZGlER3U2Wndjb2hhdjR4NDZkV3B6ZEJTYk9WbVRDU284RXFLSDJMcXk2elZJcjR6OHRsd2stLVZoMFBST19qTmdQSE9Ud1JfVk9xSVg2Z1lfVjYzQjE4bHVJcnc1VUdUdTlYMFFSTVFoeEZROF9La0NRWGNJTlU3ZGt0TTNvVnhCSmExRXhiTFlrWDA4S1VFQmdHRjRHTV9NQkF2SkJrNWtWUQ?oc=5", "image_url": null}, {"id": 3, "slot": "Evening", "category": "Hot Topic", "headline": "Allahabad High Court Directs Withdrawal Of NSA Powers From Noida DM Medha Roopam, Calls Her Role Worthy... - Live Law", "newsletter_summary": "The Allahabad High Court ordered the withdrawal of National Security Act detention powers from Noida District Magistrate Medha Roopam. The court cited personal bias in her handling of a local journalist's detention case, emphasizing accountability at administrative levels.", "deep_dive_audio_script": "In administrative accountability news, the Allahabad High Court has directed the Uttar Pradesh government to withdraw National Security Act detention powers from Noida District Magistrate Medha Roopam. The bench heavily criticized her handling of a journalist's detention, citing clear personal bias and asserting that administrative responsibility rests squarely on the district magistrate's table. The ruling marks a significant judicial check on executive detentions.", "source_name": "Live Law", "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmZaeGt3T0Q3alVYVGJOS3M2c20xMGhjZHJRbFV4cTNmUHBNbzNyV1RVSnVpZVFOY1J2ODRxSndWSl9uNnRzSTgtVW9RcVpoLWwxU1l0N2l1SWM3emZnUlQ3TkdfdTZDMXRra21hdkRsSko2VV9iRWQ4bXRibTBYX1ZFa0Nrc2JpVmtGclVoNk92eWdZMTlyNUFnX3Rfd2RqTzV3RnpVQ2JuZVFJcnl5V1U5bVNubzhYZTZicdIBwgFBVV95cUxOSWZOZUVwTXdnOFUtMld0X04wM2Jzbmd5LUNpaWdzVWNqNlVwNWhsQXVOaDBoSFJ1N3VDaFV2amk2LXV2NmxQUFkzU1NLUFJVcmQ4ZjhfRkVpbWoxLUdWY0NYeUcwbjFPSEhGRHpNSU1lT3dESXd4MWlXQ0wwenp5Tm9kWjh6a0VBaUY0MjZJX1d3bjRkOXk4OWU4R3gxUXlpcm1fVlF5SGpOTU12bmRyVEU4c2tZSjdQal81Ny1QU05KUQ?oc=5", "image_url": null}, {"id": 4, "slot": "Evening", "category": "Hot Topic", "headline": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize - The Hindu", "newsletter_summary": "Nobel Peace Prize laureate Navi Pillay reflected on her experiences growing up under apartheid in South Africa during her acceptance speech. She also used the platform to strongly condemn international sanctions imposed by major powers against the International Criminal Court.", "deep_dive_audio_script": "Reflecting on global justice, Nobel Peace Prize laureate Navi Pillay delivered a powerful acceptance speech drawing on her experiences living through apartheid in South Africa. She emphasized that systematic oppression can be dismantled through persistence. However, she also issued a stern rebuke against the United States, Russia, and China, accusing major global powers of attempting to undermine and crush the International Criminal Court through punitive sanctions.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYlp4Q1gtcU1sOXQ4MnhCNWtlZVRBaUZBZzVaMVg2Z2U1N3ltOU1qZmFCRWtzaTVxRkRSUTRkT1diNzhfQU8xWEpaZ2N0cTJrYy1tTzRwUHZSVWl1dkN0aFVHWXNFaHFvUk1mVEtLUkZ4YUFVeTFJTG5QbjJNS2tLVUtrOWp4MmRPR3lfaF9ZTXV4MjZod3dwaU1fa3RrUW1RM2pQUVNmN2pKNGNoNDY1aEEwZ1pOZzBEM2RBUnkxb1VZTEg1Z1NmV1F2UmJJS2YycW1MYUFndEVtRWJtUGV1NnlwQlhmNWhJOVVwZi1uZFJ3MDNaYzgzX3VMaDR4azNLRmc?oc=5", "image_url": null}, {"id": 5, "slot": "Evening", "category": "Fitness & Health", "headline": "Telangana: Indian state races to fight spread of deadly Nipah virus - BBC", "newsletter_summary": "Telangana health authorities are battling a Nipah virus outbreak that has caused five fatalities across Jagtial and Karimnagar districts. Nearly seven hundred individuals have been placed under quarantine as neighboring states issue preventive guidelines.", "deep_dive_audio_script": "In public health developments, Telangana is racing to contain a dangerous Nipah virus outbreak following five reported fatalities in the Jagtial and Karimnagar districts. Health officials have placed nearly seven hundred exposed individuals under quarantine to prevent further transmission. Neighboring states, including Karnataka, have issued comprehensive health advisories urging citizens to remain vigilant without panicking. Medical experts continue to emphasize early detection and isolation protocols.", "source_name": "BBC", "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUZXM0cmRzTXJXWXQ0MldLZ0ExUHhJV0h4NW4tSFR5YjN3SGsxRGxZYXZyLWdPRk44QzZoTERGN2Q3U2RNUkZobXg1REZCQnhPdWdzZ2o0Vk1iSWM?oc=5", "image_url": null}, {"id": 6, "slot": "Evening", "category": "India", "headline": "As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned - BBC", "newsletter_summary": "Prime Minister Narendra Modi's visit to Canada has sparked discussions regarding bilateral ties and diaspora concerns. While Ottawa officially designated India as a trusted partner in its new foreign policy document, local Sikh activists voiced feelings of political abandonment.", "deep_dive_audio_script": "Turning to international relations, Prime Minister Narendra Modi's diplomatic tour has reached Canada, where his arrival has elicited mixed reactions from the local diaspora. While Canadian officials formally labeled India a trusted partner in a newly unveiled foreign policy framework called North Star, several Sikh activists voiced feelings of political abandonment. Both governments continue to navigate complex bilateral sensitivities regarding security and educational partnerships.", "source_name": "BBC", "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fX0QzQmVTQ0R1VThTeVFIRjJhbVRva2tQMmlPMHJBUGZwY0dXVWlaU1laSVVDdzhsRWpLNjF1eW1YVkR4OHRic3JuZXg0b1dyanRhaHFqNzFxRzQ?oc=5", "image_url": null}, {"id": 7, "slot": "Evening", "category": "India", "headline": "Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted ... - Live Law", "newsletter_summary": "The Supreme Court has asked the West Bengal government to respond to a petition alleging that voters deleted under administrative revisions are being denied welfare benefits. The court is examining humanitarian concerns regarding access to essential medical and social support.", "deep_dive_audio_script": "In legal updates from eastern India, the Supreme Court has sought a formal response from the West Bengal government regarding allegations that individuals removed under special information revision lists are being denied essential social welfare benefits. Petitioners highlighted severe humanitarian consequences, including halted cancer treatments for affected citizens. The bench is reviewing whether administrative corrections should compromise basic welfare entitlements while appeals remain pending.", "source_name": "Live Law", "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMVd1S3JLYXZUTUJleUloeGNsUGI5NFNRUExWT0RXMjEwdGZpV0ozRUpxcVZiemNyeFdNZmFSdF83Qmt3WW9iOVdfN3k0N1VFSDFlSUVQMUtCWnlfTEZ2QUJNaE42ZWhyOE9oWVI2RXRQLXdLLVRrZzJTak9abGhRanN5YURqck5rcXktSFExQkhlNG5jTUdXMHJWS3dRQUZGUEw3dFF3bmU4UEVNbUljemxQcmJodFZUZU1qMXBjbll3eEh1TkNzTWhHalVWdTVMN3U4cjEteEFNa1QxTWlNVmpBcm1kb3Nuc3FjNDFDRkVha3dLbzlLcGVWQzJ3LVVJNzlKMjdkWnlsZXJocHZqVWpmd9IBmAJBVV95cUxOWHp4S1dwZVktbkVVV3VZUmF1RndJQkQwVmJONnBRQS1EWmpnSmJsTnhYQWxNWkRzTzU1ZHExY1VodklsVzFKVHhrRzRnRHlPT0xYUlgxRS1CXy13d3JXVk0zZEQ4cXQzbU5Bbno3ODFOb2VKaWIzYXBMMXFBRXZwOGh1ZGlfMHVlR1Z0ZngtUFlPblB2NDk3cWxtV1hTVXcySlJ1RGY4Uk5HRGl5ZGhxd2VMWHluQ3ZUMldPT29wQXg0cTlHNHdPOXhEcXJITmpNemtLX05uLWZYZWg2RFEtdTVQYnp4a2N4M21EcTNwd3h4UVR2OXdRd2QxN1I5MW9ya28tUDkweTVMeWxvV2ZKLTllNV9hSGVB?oc=5", "image_url": null}, {"id": 8, "slot": "Evening", "category": "India", "headline": "One Family, Two Parties: Punjab's Dynasties Divided On Campaign Trail For 2027 Assembly Polls - NDTV", "newsletter_summary": "Punjab's political landscape is witnessing unusual intra-family divisions as prominent political dynasties split across rival parties for the upcoming 2027 assembly elections. Pre-poll surveys indicate a fiercely contested multi-cornered race among major political formations.", "deep_dive_audio_script": "In political news from northern India, Punjab's upcoming 2027 assembly elections are seeing fascinating intra-family dynamics unfold on the campaign trail. Prominent political dynasties have found themselves divided across rival parties, reflecting shifting loyalties and fierce competition. Recent pre-poll surveys point toward a tightly contested race among major contenders, keeping political analysts and voters engaged as manifestos and alliances take shape.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON0lKR1BaU3FBZDZsbG90VmprYnNKNktFdm1HVVRWaG5tODBNaHFIXzViUGJ0Q21oTDN5Y2lPdnljZS1kUlRPRFBYd3J3VnBnSGtXMHBJWHdhdDF0cEdmWDVZLUhBQUJHc05INVVFazg2UnBBWmo5QmJIWGp2cGlTb3VHMDM4bnBDX0hvX0ZvVGR5emFMWTZwUklVS1lwQTUwOHYteUJ0a0kzN0t0SHFDQ19yLTJVY2FsdjVkMklKOGJxUGpWN1dKVERwUQ?oc=5", "image_url": null}, {"id": 9, "slot": "Evening", "category": "Finance & Markets", "headline": "Britain secures $717 million in India deals, presses for lower tariff on all Scotch - Reuters", "newsletter_summary": "The United Kingdom has secured seven hundred seventeen million dollars in commercial deals with India during a high-profile trade mission. British officials are continuing to press for reduced import tariffs on all categories of Scotch whisky under ongoing trade negotiations.", "deep_dive_audio_script": "Turning to international trade, the United Kingdom has successfully secured seven hundred seventeen million dollars in new business deals with India during a ministerial trade mission. British officials emphasized that the agreements will drive job creation in both nations while continuing to lobby for lower import tariffs across all varieties of Scotch whisky. The negotiations underscore deepening economic ties between London and New Delhi in clean energy and manufacturing sectors.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFFUX2g3S0wxUkRiSC1ZWjhMU3lCR0FlSWVFd3hSMV96TS1uQzZNcnRWR3FaaTV5TEpfRE5iVmhkVW1aQTZocUl5R2N4c2FGNl9aeUVtS0pqNWNrTk1DQUJCYW5yRUJLc0JiZHJLSHZNNmI5dmh3TkNkOXB1dVpGcUhLQ05PVXRBZjVRSWl3?oc=5", "image_url": null}, {"id": 10, "slot": "Evening", "category": "Hot Topic", "headline": "Rat head in curry, cockroaches: Maharashtra FDA suspends 18 outlets, Zepto and BigBasket among them - Moneycontrol.com", "newsletter_summary": "The Maharashtra Food and Drug Administration suspended operating licenses for eighteen food establishments following severe hygiene violations. Authorities discovered contaminated items including a rat head in curry and cockroaches across major quick-commerce hubs and restaurants.", "deep_dive_audio_script": "In consumer safety news, the Maharashtra Food and Drug Administration has launched a sweeping crackdown, suspending operating licenses for eighteen food establishments and dark stores. Inspections uncovered shocking hygiene violations, including a rat's head found in a mixed vegetable curry and cockroaches at prominent distribution hubs operated by quick-commerce firms like Zepto and BigBasket, alongside several upscale restaurants. Authorities reiterated zero tolerance for negligence in public food safety standards.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc3B6MkFPTjB3OHZQcVdBTkY5eTUyR255VVZjN3l3a1JRREszRUxWNEt0SEI3azlaMEo3NE12c3FYTG0xVm5GVXB2T0dpQktyN3hvcnl3U2VBeHRGdF9abWMtQ251ZlZxMnV4U0hEMFFVeEdDOERvVzRPNlp5X1Fid2tOZnlqOXhyTzJBeHpBWWVPWUVvX28ySlFBc2oyZW45WkdFVVp1OWc3Q2Q0d2lTRTdHQWluT09waTIzYm5hNVhGTWNYSVNqVWlEdXpGT01OdDJoOXRsMkswN0FDNU9jODdnaWg3dmvSAewBQVVfeXFMTnVza0FFT2IzMXI3d01rb2VVZmNVRy1LdHJWdXhIS0RNaU1yY0ZzR2RNYVlzTER0Q0prQm15WUJuTkVhOXlMYjFTQzVwejI0Y3dUN0U4UXFFS2VtXzFzMXk5LVZUVE42UFU1T0ZpSGtQQkVyNVN6LThEQVlJeHMwOVkwWXM5aWFJU3RHS0ZRUzNtMk82Ymx5MW9BcExZczZYWHhBUGFGR1piU1BMOWNOekhzM1ZJcFJoaTJYR0Zpel9Yb1NJYVEwWElIdExlVm9SckxPd1JyNG1WX1pUdXI2SlNKdXB2VnJ5aFdSemE?oc=5", "image_url": null}, {"id": 11, "slot": "Evening", "category": "World", "headline": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees - Al Jazeera", "newsletter_summary": "The United Kingdom has implemented an unprecedented ban blocking visitor visas for all citizens of Eritrea. The Home Office cited the Eritrean government's persistent refusal to accept the return of deported nationals as the primary reason for the restriction.", "deep_dive_audio_script": "In European immigration updates, the United Kingdom has taken the unprecedented step of blocking visitor visas for all citizens of Eritrea. The Home Office announced that the restriction is a direct response to the Eritrean government's refusal to accept the return of deported nationals. Immigration lawyers and policy experts note this marks the first time London has blanket-banned visitors from an entire nation over a dispute regarding migrant returns.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQlpFc2Z0bEpnUUt5dTNVTE53eFN3aTlHOUR1Nm42MGwxTG5JYlRpR3BOR09xR1BkR3NEU1VBak52N0s1N0FrbDVDUTVDVlZ6TFlzbnJwTzY4OV81Y1RsRHNlay0tOU9qVGJMRzdoYklNbHBBLXcxWUExVWdOYVNZRzhra0pkdmFvUGl0M0w3UXVFUE5nbGJOUzg2M3d4S3RjYklnSnduN050QUVWV2Vmb0lZcGNTQdIBuwFBVV95cUxQa25mZEk2WVNfc2lzLWQ1Z0xzaDZQZTRjWEgzU1FId0t1Vl9OcVRjckpIa1JPamVGVHgtUWRUTl9fUlRmcXdDREtKbFRINkNqZ0cwZW0tNG5QSWRwRGRfTDhMS1huZTRQRk1CYzRUa1VhT0NiT1Q2cmZRYXg5bEZIVkJSZHZlT0ZBT2NabVdQQlhsUkJ4bkp0M2FBdGxiSE5xd0ZXcFJzMURTWWlEQ1NSMmFYVTcwNDRpeFI4?oc=5", "image_url": null}, {"id": 12, "slot": "Evening", "category": "World", "headline": "Putin Invites Zelensky To Moscow For Peace Talks, Says Will \"Guarantee\" Safety - NDTV", "newsletter_summary": "Russian President Vladimir Putin extended an invitation to Ukrainian President Volodymyr Zelensky to visit Moscow for direct peace talks. Putin stated that Russia would guarantee the Ukrainian leader's personal safety during the proposed diplomatic visit.", "deep_dive_audio_script": "In international diplomatic developments, Russian President Vladimir Putin has invited Ukrainian President Volodymyr Zelensky to Moscow for direct peace talks. Speaking to reporters, Putin stated that Moscow is prepared to guarantee personal safety for the Ukrainian leader should he choose to visit. While international observers analyze the offer, no formal timeline or preliminary agreement has yet been established between the warring nations to end the ongoing conflict.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXk2Tmw3T0tMcEVndWtNdjlVOW9sRS1POGJNLWc5ZERNWjNwbjRvQXYyazEtcWFpcDBVaFR5a2dHWXFKSVBUblZHaTlDTEljaVdBVGhZLTFqT0NpbW04SHBfdnJiWXl0NkMzcUlaUk5pdU8tdDFuaTBMdUdTcHhwcjFLbUNwQ0hWY3dmcm5qbnF3UkJxT3NvR00zX25Idk9taTVRbmt2TFBPVFgzWi12MXVLclBEejg?oc=5", "image_url": null}, {"id": 13, "slot": "Evening", "category": "World", "headline": "Global temperatures exceed 2 degrees for first time on record - Al Jazeera", "newsletter_summary": "Global average temperatures have surpassed the critical two-degree threshold above pre-industrial levels for the first time in recorded history. Weather agencies and climate scientists have expressed profound concern over accelerating warming trends heading into the new year.", "deep_dive_audio_script": "Turning to environmental news, global average temperatures have exceeded two degrees Celsius above pre-industrial levels for the first time on record. Meteorological agencies and climate scientists worldwide have expressed profound concern over the milestone, warning that extreme weather events are likely to intensify. Forecasts indicate that upcoming years could break previous heat records, placing additional urgency on international climate mitigation commitments.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0hlX0hkOUdyV2VWaGRFMEJtWDBpV2I2aUJMMEZBX3AtclpGbE5VdGtxNGVGNG9idUo5Z1p4LVFjWm5rY2psVUVzd3dyN1BhYWZqdFlCMjFTZk9La0ZFbF96UjkwYzFBNmQ5RDdzUGJjbWdpTVBfRHo2VEtCREJsbG9ESk1RZlRvZUh1Z25KdzZxRWpaYU9xR1AydXBLUm40X2NzYmFB0gGrAUFVX3lxTE1GT1E3UDlNVUdodFJYSzlGa3F0WDZfQkFMcHJrN2hHVWNUZlpQUzNGVGVrc1JVVGYwS0YxOVlBZkRMMVpub3lFeXZ6bTAzVGZLN216U1VVdmF0SnZWaWFLek45RllwUG9sbHNRa2gybWN1Z01CcHltaHVqczh5UWFXaFl6dEI2U044bXEtbTBhd2ZuYV9JVlVUdUhmdjFjRUp2aEozUDdPcnhjZw?oc=5", "image_url": null}, {"id": 14, "slot": "Evening", "category": "World", "headline": "Iran closes some schools to save energy as Rubio defends US pressure - Al Jazeera", "newsletter_summary": "Iranian authorities have ordered the closure of several schools and public institutions to conserve dwindling energy supplies. The shutdowns come as regional conflicts strain domestic fuel resources and international diplomatic pressures persist.", "deep_dive_audio_script": "In energy news from the Middle East, Iranian authorities have ordered the closure of schools and government offices across multiple provinces to conserve electricity and fuel. The public shutdowns come as ongoing geopolitical tensions severely strain domestic energy grids and gas supplies. Meanwhile, international officials continue to defend economic pressure tactics aimed at curbing regional instability.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHpneGZkUEI0VE1YdFpIdkhwN3pvcVJmRDV5UVRHdnoxeTdxSnM2SDJFaXpNOXVWLWN6RHhkbm12VWRoTGF4bXZPZDZYSUlPVjZFMF9xNUpMWmo4WnVJU0lHNTU3TFRWaTBIZm9zSGdaMU54eGdtaDdfbnFlOGlPSE5rSFV2YTY2VmpOeW1UOThURlB3X0JIMUxPMG9qMkNjU2dDMzBsUGxFeG13Nlpr0gG0AUFVX3lxTE8td083UmVremlkcy1VZ2VHV0xqM3dZd25ScUdWN25ZYkViV0tZeE16aG9POUNJU2cycDROQTdBQlNKNzVHYnNYUGxBUVdfcnRRT3VCUFdvemtLcnlfM1J5WWtmaTBwb0c3emZ5cnFVTHkwZWwta18zV2pUVVpiLV9kcXkxc25XME1aOXNYSGlfN1hUbVVTdkhCeGZnNzRjU0MzaWJiSGRlSDFhd0d3T3dyTjJTdA?oc=5", "image_url": null}, {"id": 15, "slot": "Evening", "category": "Business & Trends", "headline": "India's SpiceJet seeks up to $195 million in relief, extends flight suspension - Reuters", "newsletter_summary": "Indian carrier SpiceJet has requested up to one hundred ninety-five million dollars in financial relief while extending its flight groundings through December 17. The airline is grappling with severe liquidity pressures and regulatory scrutiny.", "deep_dive_audio_script": "In corporate aviation news, India's SpiceJet is seeking up to one hundred ninety-five million dollars in emergency financial relief while extending the suspension of its scheduled flights through December 17. The carrier is facing intense liquidity pressures and regulatory hurdles, drawing comparisons to past domestic airline crises. Industry experts note that the ongoing grounding highlights the brutal financial realities confronting budget airlines in India's competitive aviation market.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUFB6NDF4NElmd2NPQTczQkRoN1BNMUNJSnJJT1pmbGpuV1VHaFk2dlRvNWdVQXdjdzVvajdFR2FiUjhsbTRuQlV2b1NaNGFMOUFBX2dzTndjU3hyaHEwWFJSQmxkSFlIbE9UbzByczJ2ZTE3T0c0c2UzWm9sYTJGZUwzYW5nTEEzRl9NZ2dITW1tb2dXVGJpcGZHZXNjVG9DZ0xxazctNEkwMWlBeUdkYXJ5Y0RaTWllc2FoNjdocw?oc=5", "image_url": null}, {"id": 16, "slot": "Evening", "category": "Finance & Markets", "headline": "India's Tata Sons to tell RBI it will list within six months of shareholder approval, sources say - Reuters", "newsletter_summary": "Tata Sons is reportedly preparing to inform the Reserve Bank of India that it will execute a public stock listing within six months of receiving shareholder approval. The move addresses regulatory requirements for upper-layer non-banking financial companies.", "deep_dive_audio_script": "In financial markets, conglomerate Tata Sons is reportedly preparing to inform the Reserve Bank of India that it will complete its mandated public stock listing within six months of receiving shareholder approval. The strategic move aligns with regulatory guidelines governing upper-layer non-banking financial companies. Market participants are closely watching the timeline as one of India's largest business houses prepares for its public market debut.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRm1NdTZyR2xzWkVCWnZTLWdBUU1pVGJ1S1lRWmNRckpVTTFEX18za0o0eEx2SGJmZFpxbnBrSmptODg3THRTdGJLSVlnX2VFUHFCa2RPWTFLWmt2aGpTazhTLVA5N0Mxb2RPSU5iaGlUcEV1ZW81VHVSc0tvbTNKbEVCWENpVzlyb3RNMFgweERLRjlGa09pZUk4cll5U1NGZVB0cEs5RExSblFqTWZSQlZISk8yT1V1RDVz?oc=5", "image_url": null}, {"id": 17, "slot": "Evening", "category": "Finance & Markets", "headline": "Gold Rate Today December 10: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine", "newsletter_summary": "Gold and silver prices experienced downward corrections across major Indian cities including Delhi, Mumbai, and Chennai. Precious metal markets recorded notable dips in rates for standard eighteen-karat, twenty-two-karat, and twenty-four-karat gold.", "deep_dive_audio_script": "In commodity market updates, gold and silver prices saw downward movement across major metropolitan centers including Delhi, Mumbai, Kolkata, Chennai, and Bengaluru. Precious metal traders reported slips in standard twenty-two-karat and twenty-four-karat gold rates alongside a two percent drop in silver. Investors continue to monitor bullion trends amid fluctuating international currency valuations and domestic demand patterns.", "source_name": "BusinessLine", "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVkNJcDVsTjNfLUxGMWxWckNxR25Oa25kRDJ4amxEV0dMY1ZtU2tYSnZBaklkVUd2cWhGQjRqLVRnTEEtY29SVy1XV0liQW04MHhFOXJxRTM1WThyN1NqNE5rQUVxMFpGdFhJd2RYbXUxb3J2NnpQZVhLUVhRNmNFZzk0dklHQkVncENSUkxlQUhzMXdUcG5tRmZ0RjREOXV0SF9rNlFrX2dqZXJnZFNRRE5EY2dPY3FCZGQzX2xSa2thSVhMekktUG9sNGlCSTM4SXNoNW9pRGYtaUJqOG5EbS1HQnY0eDVvVXd5d29SS1JjdHhFSjM1TXBHSktqUFFqQXVyUVNFTVo2cjdRWjJJRUFxVEpXQdIBnAJBVV95cUxOdENORXFSNERndVp1M1JaRzRES3hpVmlSSUppT3BFS1U2azFZdTcyWkxiRkNjamJOc01JSUd1TTNvTll5WVNrbTJlalhCVXR1XzQ4VkJ2YU51RF9Uak1OVVpDbE0yU0tWcVhDS3lGcVFWbW5lWGdoNlJacUF6TXY5ZE9laXYwTFJwZUlJdUIzd3hER1MyNjJpT1lXNlBLa3FkalYzd09xREg4b0lGLUVTeW1HTHN3bWVWX2Z4T3pXbDlvWkxjSi1xYzBCM01lN21XZlk3ei1qenU1eEN4RG5HWHdVWFBHN2p2bzdoQ25aSXFoMTA5SUNVczhLRmtfTWhJUGltc2x6RkF6bG5JT2V0ZlpTM3BwVWJPRVVydg?oc=5", "image_url": null}, {"id": 18, "slot": "Evening", "category": "Business & Trends", "headline": "Whisky on the rocks in landmark free-trade agreement between India and United Kingdom - Telegraph India", "newsletter_summary": "Implementation discussions surrounding the India-UK free trade agreement have encountered minor customs hurdles regarding Scotch whisky tariffs. Both Indian and British trade bodies emphasize that the core intent of the landmark pact must guide the resolution.", "deep_dive_audio_script": "Examining trade pact developments, discussions regarding the landmark free trade agreement between India and the United Kingdom have faced minor customs friction over Scotch whisky tariff switches. Business councils from both nations emphasize that the original intent of the FTA must guide swift resolutions to any regulatory bottlenecks. Industry leaders remain optimistic that import processes will be streamlined smoothly.", "source_name": "Telegraph India", "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON0Fuc2ktUkRZVHZlT3JGYnFtS3Z0MU5WQ2hmb2xIVkVIbVo1QW1Zd0gxQ1V1cFIzV1gtdTk5SWU4bHNQY2xacGswZGxzRVh2RFpNUjk1dk9QYnlvS0YwbVRsLTB2anpGZU5lbGxiR1BEZXlkdDd6X01yeU5KTzRMMmsyLVlmTVZhUVB1R01oUWtuaGpjNkRFbFNpMzhFNmNTTWx2NzhaZkliLWZaOVlzMy13UVVPYktyVl9YcVJzRldMTXFad0hfblB3a1dnUnB0Nzc0?oc=5", "image_url": null}, {"id": 19, "slot": "Evening", "category": "World", "headline": "North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests - The Times of India", "newsletter_summary": "North Korea launched another ballistic missile into eastern waters, marking the second consecutive day of weapons testing. Japanese and South Korean defense authorities issued urgent security alerts and strongly condemned the provocative actions.", "deep_dive_audio_script": "In geopolitical security updates, North Korea has launched fresh ballistic missiles into the sea for the second consecutive day, prompting immediate security alarms in Japan and South Korea. Defense authorities in Seoul and Tokyo strongly condemned the ongoing missile tests, which follow recent regional diplomatic travels by North Korean leadership. Military forces remain on high alert as intelligence agencies analyze the trajectory and technical specifications of the projectiles.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYnpINEtjcmc3QV9ldW51ZWF0dG1XWk1kZjlrNDVpLXJEU3BTOXFGbEZZQW5jTWZKWklmMEl5T3NtYm1QYVVUZk1iVHVUOXFUT2REVzhILWxOZ2JrSk9aUmdHa28wcVdFeHZPc2tDanBiY1N6czQ1dFFDaThBLVdXT0trWk51Yk9KdDhJY1dQV1RveU4xR2NBSjRxUHIzd2J3MEpwdk5HYVZ0a2pTQ2RmaG1JcU56a2hGdVFCcWJJSjJjVFltTWhoQi1pOTgyc2FFZ25UeGNsQ215Y08wMWd6MS1HWnl6aUMzUUh5RHhtRkk0RTZQYW9GR25WbzA0bXpMY0w5SnRZUGtnSTBmWU1F?oc=5", "image_url": null}, {"id": 20, "slot": "Evening", "category": "Hot Topic", "headline": "How Houthi strikes on Saudi civilian targets signal desperation as military pressure mounts - Arab News", "newsletter_summary": "Yemen’s Houthi movement launched targeted attacks on Riyadh landmarks, including the Kingdom Tower, and the Jeddah port, leaving thirteen people wounded. Analysts view these civilian-focused strikes as a sign of mounting military desperation as regional pressures intensify. Saudi authorities are currently reinforcing defensive measures across major urban centers.", "deep_dive_audio_script": "Good evening listeners. We start in the Middle East, where escalating attacks by Yemen’s Houthi movement have directly struck Saudi civilian and high-profile targets. Recent strikes hit a major Riyadh landmark, specifically the Kingdom Tower, along with the strategic Jeddah port, resulting in thirteen injuries. Experts and military analysts view these direct assaults on civilian infrastructure as clear indicators of desperation as coalition military pressure continues to mount. The attacks have triggered heightened alert levels across the kingdom, with authorities working swiftly to reinforce security and missile defense protocols around critical urban landmarks. As international diplomacy struggles to find a foothold, the region remains caught in deep uncertainties, testing the resilience of Saudi defenses and regional stability alike.", "source_name": "Arab News", "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0MybTkwdXRiVHhpZjN1aTNJWEY0UUVsSFM5OWhpTFFXTDhMZXlscTJJWFlFS2dNWkhrTkFYdWpTdDRJckpKaGc2UzB2Vl91SlpfQkgyLWY0a0x0aVlGVU1ERWZqQzY4b2FOS252bkp1Mmc3djJ4U3lrSEpfQ0hSXzBhRmczNmJ2NTR3c2dSM3o4RFJkd1dqVFoxUUJEQk9nRHQ0Z1dUUUhXbmQtaG5qdXg0VVZvcFozeGhTNjZROVdHUFhpREN3cE1Rb29LeWRyOUFn?oc=5", "image_url": null}, {"id": 21, "slot": "Evening", "category": "Hot Topic", "headline": "Germany’s far-right AfD now has a state government: What’s next? - Al Jazeera", "newsletter_summary": "The far-right Alternative for Germany has successfully secured control of a state government in Saxony-Anhalt, shattering decades of mainstream political firewalls. The newly established regional administration has already moved to cancel contracts with regional public broadcasters. Mainstream political leaders have heavily criticized the breakthrough, raising concerns over future democratic norms.", "deep_dive_audio_script": "Shifting to European politics, Germany has entered uncharted territory as the far-right Alternative for Germany, known as the AfD, takes charge of its very first state government in Saxony-Anhalt. This monumental shift has effectively shattered the long-standing political firewall maintained by traditional parties to isolate extremist groups. Almost immediately upon taking office, the new state administration initiated moves to cancel regional public broadcaster contracts, sparking fierce national debates about press freedom and institutional independence. Mainstream leaders, including Friedrich Merz, have faced heavy criticism for failing to contain the rise of the far-right. Political analysts are closely watching to see whether this regional breakthrough will serve as a blueprint for national elections, fundamentally turning German politics upside down.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0sweUFTM09qY0lBQ1lsRUFWVjFyb2hJaXpWbmVzOFZLc1lEMjAxcUhFT0hnREFLWlI2LUhfVE9JQU5tWTRvbWk4a2Uxd0VPd1hjM09WNTc5N054TS04S1NyNEZ6QkJBR25XN0tBeEt1NmhBcVpvY19sSjdzd2lXYVZUeVZacWFNamJqaWFaZmJjQThISm0tZElFX2JOcVV5UGFMMNIBqgFBVV95cUxPYnJsUUZId3BON3Z5U2d6X2dlWnJzQWNjWWl1QURoSWtQQjBFQV9pQ1dnOFBucHdMZXJReEtGMm9FVkhZQ20tbFZPUm9oRktYdjJSMjlBeFdHV2FjY0ctSDhwVWU1c2dUUlBpVEczclZoUDNnam5YdlQ1YThhMzcyeDRWU2puc0wySkRxX0cwVUNieVhqMmxyRURuN1E5RlJCRWE5OUNHWXY2QQ?oc=5", "image_url": null}, {"id": 22, "slot": "Evening", "category": "Hot Topic", "headline": "Australia marks first year of world-first teen social media ban with mixed results - Reuters", "newsletter_summary": "Australia is evaluating the first anniversary of its world-first ban on social media use for teenagers under sixteen years old. Recent surveys indicate mixed compliance, with some data showing high numbers of minors still accessing platforms like Instagram and TikTok. Lawmakers continue to pressure tech firms to improve age verification measures.", "deep_dive_audio_script": "Turning to technology regulation, Australia is marking the completion of its first full year implementing a world-first social media ban for teenagers under sixteen years of age. The milestone has arrived with mixed results and ongoing debate among parents, policymakers, and tech companies. While the government maintains that strong-arming social media giants is beginning to yield compliance, independent surveys reveal that many children continue to access platforms like Instagram and TikTok nearly as much as before the ban. Disagreements persist between parents and teens regarding the effectiveness and overreach of the legislation. Lawmakers are now under pressure to refine age-verification technologies to ensure the rules achieve their intended mental health protections.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNmdjcUF2QzkxOFJIWTdva3BGQno1UXhCXzBycWN0bXNvOEU2bFYtYklQWkZNdk5pc2R6Smg3djdFYlRsRXVmWHhPVmQ2OUxweWZXS19Xd2dMWHZ4R3VXQkpmaERzb25aZDlvemdYZFpVaEpWXzlHc0JycHg1NFZZT2g1REt4Z016ekx2Nm1Fak01SEplSkxUbzVhcy1JczdUZnZEQzVyZzRweVJIcnZaWll2bWxhZk5WYjU0TVBxLXpQc1pFLTJxdWowOVM?oc=5", "image_url": null}, {"id": 23, "slot": "Evening", "category": "Hot Topic", "headline": "Ro Khanna for US President? Support for Indian-origin tech millionaire Democrat grows - India Today", "newsletter_summary": "Political momentum is steadily growing around Indian-origin tech millionaire Democrat Ro Khanna as a potential candidate for the twenty-eight US presidential race. Supporters and fellow lawmakers have increasingly encouraged the California representative to weigh a bid. Observers are comparing his progressive lane to other prominent Democratic figures.", "deep_dive_audio_script": "In American political news, support is visibly growing for Indian-origin tech millionaire and Democratic Congressman Ro Khanna as a prospective candidate for the twenty-eight presidential election. Discussions around a potential presidential bid have gained traction among progressive circles and fellow lawmakers, with supporters actively encouraging him to enter the race. Political analysts are debating whether Khanna can successfully carve out a distinct lane within the Democratic party, drawing comparisons to other high-profile progressive figures. As potential candidates begin positioning themselves early, Khanna's background in technology policy and his legislative agenda are placing him firmly on the national radar.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTEVkcXJrUVktcDVrek1GUVc5YzBmOTF2RWN5TFdaemVic1UtZDNIMzE2NUZrNzU0ZS10b09lUkQxdFdaNGVOX1d6cXV6UGNoWEpRSXZjaVh6OWlmVy1HRGU2SFpUaWt6NEFXRkxwWk1oRVRFcEF3UFotMFVRZEJiM3R4YlVkcnFwM2VOZGQ4U1RWUEQtb2hDWEdQdjJBTFNxY3Z4NURUZnktQUpXNGJTNjhlaDcwWkRqVFB5bm1GSGxLbmtlRU9qSlhGOXNGM0N0WXBYQV8yM0wwR3ZUeTlhbS1zd0RKemRNWk53ZVBLOW9oRS1WSHdZRGx30gH_AUFVX3lxTFBQeXlBd3Bjb081SWJsdE1WbXRoQXF3TlFqcFNfbVpEWVBPNE84emlWNHZxVXpwMUFyVmhsdHEycy0wc1FGWkFrLTM0TGhqNVNQRUF2ZkZKeXZra1hwazYyQk9nazJsSC1GM3VCaFVnRG5iMlhVU0RtZGt5MVdnTTM3dm9XaUxwNGt6NERLZy1tWVVCTFJQZ1N0QkVmbjZEamd3cW0zMHhPV3NMZDNLeFE4b1lYRzJ4RFJJT2RNbzJRajdBNjZnOEFRbFBhZHNJRUtsQldjSU1SSjQwV1ItVVZwaEtNS0VaeGEwX3BEazh1djExZ21yNmJKQTVHUDhvVQ?oc=5", "image_url": null}, {"id": 24, "slot": "Evening", "category": "Hot Topic", "headline": "Chinese Chef Dies After 12-Year-Old Boy Stomps On His Head At New York Subway Station - NDTV", "newsletter_summary": "A Chinese chef has tragically died following a violent attack at a New York subway station where a young suspect stomped on his head. The youngest suspect involved in the assault has now been officially charged with murder. The high-profile case has drawn international attention, including diplomatic discussions and visa assistance for the victim's family.", "deep_dive_audio_script": "A tragic crime in New York City has sparked international concern after a Chinese chef succumbed to injuries sustained when a young assailant stomped on his head at a subway station. Authorities have officially charged the youngest suspect, a twelve-year-old boy, with murder in connection with the brutal assault. The incident has ignited intense debates regarding juvenile crime, accountability, and safety within public transit systems. The case also drew high-level diplomatic notice, with reports indicating direct communication between international leaders to help secure emergency United States visas for the victim's grieving family members who wish to travel and attend memorial proceedings.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS2hFNGNYbmpKLVVwYlFHLXZ0cW4ycjR3QWROZEFJYlh6enhYak5MN01wMzliX2VZVzExZlZSQXktdlBtdDlRd281SkhGUEd2ckJTNldaTUFZVHd2T3M5N1AzMFVqa20zMWFpWDE5a19NRnl1NExDWGJBQWtSZzJteUtuM2lEYXJUWnNWeG9VTVlZaFhRU2tOUllIZlhBNnVfbnAySFl6eFpYUnlvRlNXZ1FWQXIyc2Z6WFotSHVydDFCRFJF0gHMAUFVX3lxTE5uTEtId0gzZlNFZF8xc1hjWjk3cVd2VXhJZWUxX0pXYmQ0SEQzOFRUOXRSM011N2QtVW1RU1F1ODkzc01uWmJWd2trUThnZlFPZ2xEZWtOUnNvRGxQZzVnay1SSnM0bDI3WVFVYjBwU3Y4WkdMVW02MUYydGlZcHY2TXJSMjdoSFktd3hmQkxBaEtxZ1FFbUJzSWptTFg3OTJWcE5RdGR6ejRXYU5wWlBqUlE2SDZ1bFdlYXBTTHlRMkpXcUoyV3FsOGdTeA?oc=5", "image_url": null}, {"id": 25, "slot": "Evening", "category": "Hot Topic", "headline": "'A new really bad Iran': 4 scenarios US military chief warned Trump aides about before war - The Times of India", "newsletter_summary": "Secret briefing notes from the CENTCOM chief reveal that top US military leadership warned presidential aides about severe planning gaps prior to the Iran conflict. The documents outline four grim scenarios predicting a heavily destabilized post-war Iran. The revelations highlight deep miscalculations in military and strategic planning at the highest levels.", "deep_dive_audio_script": "In military and geopolitical news, newly leaked secret briefing notes from the head of CENTCOM have exposed serious warnings given to American presidential aides about flawed war planning prior to the conflict with Iran. The top commander outlined four distressing scenarios warning of a new and deeply unstable Iran, emphasizing that the administration was severely underprepared for the post-war reality. These internal documents show how leadership pushed for far more rigorous strategic planning to avoid catastrophic outcomes in the Middle East. The revelations provide a rare and troubling look into how military advice was handled during critical pre-war decision-making processes.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMXZ1YVp6OGNNcWdYTWpEcEhRZ3duVldxcktLVzAwbDVvaHkxT3Vadjc0Y3Zzbmo4ek5XcTBhaENQQmE3Z1dtM2h5VzRyZnpOTzV5elFtZzVsQ1BtXzhMQ1hyc2t0azJWaUJwUEFMal9qVnJfRjlpOHJSUkpmdXFTQ1AzdEpsVjhiaFZVQVFlenBIcmhLcnNBT0hKeFMtUG5CZk85NHppYUszMFFQSkg0T2xDM3Npay12T3lsU00xMTJGTVc5LTc0ck9weDFIWUJiaVhmWWFQNXE2dU1uSW41a1I5RTR2WGJwTGQ0MFZXc9IB9AFBVV95cUxOdkxINGhUMk5wMVRRbDZEREtuOF9ZQ1lyb1FpaWZRbnVnSFBCQmItdlpENjdMMlYwcGRDR1p0TUJmcWdWTXMyTkp4YnpQZTA1WFgtNUFhVkhteWIwdUZpRGsySjNZcTRpUlVVamlrcVo0R2VFOEJoUVVZS2haaWJqM004aVNJcTdkUHRVYk5GcE04WFRMN043T2xINUM2a2J5cnFnTWUxcDNQWE5pYmlrbG1tZ2xQaWpxakV1X05MOElCOFBHUDM0WF9kdHpzTmtQTUlmYVE0Y25xallLT01jUnctSGZVdTlFdl80YlJSTldDYXJm?oc=5", "image_url": null}, {"id": 26, "slot": "Evening", "category": "Hot Topic", "headline": "Why the attack on Pakistan gold mine puts Munir’s security promise to the test - The Times of India", "newsletter_summary": "A deadly militant attack on a prominent Balochistan gold mining project left eight people dead, including three foreign nationals. The incident poses a severe challenge to security guarantees made by military leadership, prompting strong official reactions. Meanwhile, neighboring Pakistan and Afghanistan have engaged in retaliatory cross-border strikes following the violence.", "deep_dive_audio_script": "Tensions in South Asia have spiked significantly following a devastating militant attack on the Reko Diq mining project in Balochistan, which resulted in eight deaths, including three foreign nationals. The brazen assault places military and political leadership under intense pressure, directly testing official security promises made to foreign investors and domestic stakeholders. Following the attack, regional stability deteriorated further as Pakistan and Afghanistan traded retaliatory airstrikes across their contested border. While Pakistani Prime Minister Sharif has vowed to bring the attackers to justice, India has firmly rejected baseless allegations from Islamabad regarding the incident, calling for accountability and questioning regional counter-terrorism commitments.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSkRnMnlOSzRVakppYUx1WUtMUFJqQzhsR2pmN0MxWGplSzVSMEIwdDNDc0JXZ0JfejZPTjNOR18tdGt1VThBMUw1bW9SMzIwV2ZhYm1JZjU2c1QzVk1DYkNwMkVvZHhoN09KVWFvU2pkbTE0MTBKR3d3U0dMd0dwTjhiRzJMU1FKcGJITnpYZjdGT2JjQ3VZV3pyWUs3XzJiTGRKdjdFeGlxMzRrdHctLTdkZF8tMGxQQlM1MDBUUVNLQU81TUFyOEtTMzZrd3Blc3BoczdmU2JaMDJtNlFWX3JwbHp2Q0Rha3I3MWxxbGhBQW9f0gH6AUFVX3lxTFA0dUFfVWhCcVprU0l5c0doX0lIRTdzZFZsblRPdlZ4WFYzeDZzVkhTQWhhWjI5b2FkNDFsUnB3WWU4UHdqNTJueTZZVVdIaXRUS0w1YzZ2dy1HaS1FYU9KdjFoMGNiUUFJTEpJR0pUVzloQUhzLXpPUUlnZTZYcXBYc0d1UmtfSWhNaFRtVUFEZk4yV1VCSEkwNUMyQjZRdHNNT0llTGtrcFFkUmFBZkNSUWpsaWF2NlljbUNmUGE3VmNFWjJBQkVxNkRnSWtfYWZzaEU2SVlrcWtzVEs5Y2RuZXJaWWxLQzlLc2xHTmxwVTRadVlhZ0pzLXc?oc=5", "image_url": null}, {"id": 27, "slot": "Evening", "category": "Hot Topic", "headline": "EU set to unveil ‘kill switch’ in case of trade war with China - Al Jazeera", "newsletter_summary": "The European Union is preparing a defensive economic instrument dubbed a trade kill-switch to counter potential economic coercion from Beijing. This mechanism would allow the bloc to swiftly restrict imports and impose retaliatory tariffs during escalating trade disputes. European officials emphasize that the tool serves as a strong deterrent against unilateral market disruptions.", "deep_dive_audio_script": "In international trade news, the European Union is finalizing a powerful defensive instrument designed to act as an economic kill-switch in the event of a full-scale trade war with China. The proposed mechanism grants Brussels the authority to swiftly deploy protective measures, restrict imports, and levy targeted tariffs if member states face economic coercion. European officials have framed the policy as a vital deterrent to safeguard industrial sectors against external pressure. Critics and commentators, however, warn that such aggressive trade defenses could accelerate protectionist cycles and further strain diplomatic relations between European economies and Beijing.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGI1RldBRHY5TkhkbEJ0WlVqZ3RCYW1PNEhuQnZPOGxxV21vVERxYlkyVFliX1d3WGdOVGpicS1TdlZyRjBETFZFc3ltTnFMeGd0ZHV6emEyZWdDY0FrNUxTRG5qaHBwNlBuYTlQeVV4SG1UV0Q4M2hRVnczaDlFMWFIVGlYYUNqN2lRT2ZWWFJtYzdVUFlJOGVFVWJ6YXZlOWZF0gGoAUFVX3lxTFBZU2hhMmNnSjcxMFZDZG5rODRBSEN0N05qSlF1WWtOZG1pTWYyalpXZ05YVU1ZWkY3WXh6MkFUTnBrYVRYMjJhd28yX0laU1dNRFNhZ2tUZ0lzNlp5c0pWcVFjYllrYlY5TmZFXzIycVd4ZWNmekRMVldqMWJONTUxVXVxQmw0NnUxZ09GbW1SSk8yQVAyNHc5c1VnYVFZWWpuaENkclZGcQ?oc=5", "image_url": null}, {"id": 28, "slot": "Evening", "category": "Hot Topic", "headline": "US Department of Labour's proposal to increase H-1B visa workers mandated salaries by tens of thousands o - The Times of India", "newsletter_summary": "A United States Department of Labour proposal aiming to significantly raise mandated salary requirements for H-1B visa holders has cleared White House review. If implemented, employers could face tens of thousands of dollars in increased wage obligations for foreign professionals. The potential overhaul has generated significant anxiety among tech professionals and outsourcing firms.", "deep_dive_audio_script": "Turning to US immigration policy, a major regulatory proposal by the Department of Labour to substantially increase mandated wage floors for H-1B visa workers has successfully cleared White House review. If finalized, the new rule would require sponsoring employers to raise salaries for foreign professionals by tens of thousands of dollars, fundamentally altering the economics of hiring skilled migrant labour. The proposed overhaul has sparked widespread concern among international workers, particularly Indian technology professionals, and corporate employers who rely heavily on the visa program. Advocates of the rule argue it protects local wages, while critics warn it could drive companies to relocate tech talent overseas.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQTUxsVGFUMEVtNHotOGRlTHJVYmFQUk1PZ0ZoeWtVMTVrM214elQ2bGdDTFNVUkM3RUVwcGN5YVpZR0pvemhMQUxENVBGMzUwbHI0SUlhVk5Rb1NEcDZQTDlNV2RZVzhPeHlvWkh4QXBPdFNrd1RXYVdmWFBqbThhTldkQ3loU1IyT1IxZkIyRGJSTS1SNDBBTmMxcGtfQU5ZcVRGQTRnMDhsWVE4M0x5SWVRdzZMQ212M0JXakxKTWZqd1hDUVpPNEJEZ2gyUFluanBvSWQyQjNWMEY0MFZFRlVZaFlKMDNLZWJfVHFjR0w0SFlabElZaE9sblpwSnJUVV9BaXp4R1ZDSWZ6T2NuSU9nWk9DWUVjQnJaWko2enpsc3N0MUVaLU54MS0wSGlLVHAzVzhWc0x0YmlRWW5TOEk0eS1aZFJMMGNOTW5HVDltZTdIdUIwUUhmWdIB4AJBVV95cUxPTm1qVlpTamNBU0RxWk5FZ29DS1FmUUlpS0d2eXJ4WTlicV9HSVlzcUp0RVdFRllQaW0yQW8zODctZ0poOVZrMjQtbS1oU0tUUzR2VUxzREgyZHFkeWNZbWN5WERZelpRUUZOcWxnektSemphaUpEeExmanFUX0Y2WjNHWmNaQ0V5cFY2alhMSmZKUnUyWHU0ck9YSnVjamVpcnFfTHJLMFF2VXZTMDR0aTdtZlRoeVpBLXFYTTZiVjdWV3pMTmxSbUkzaVhOOWpodVppcUJIOG03ZjJTTmJsTkdsWDh3SEUtOWhQempoWkM1QVNuak5RdzRaM3BPQ3B2bnk2TVBSbVp3d3Izby05SUM5MGZDaVFSNUtTLWJBMTU1SlNMNnlaMzZfeXVGU3I5Mi1GX2x4U3dmdEFndlpXYWNVaGpWWUpuZmYyd2ZBRGs3NERGb2k2UU53TkJvc1Ji?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
