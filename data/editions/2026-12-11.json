@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-11",
   "date_label": "December 11, 2026",
-  "edition_tagline": "Morning briefing on global leadership shifts, domestic policy milestones, and international trade developments",
-  "master_briefing_script": "Good morning and welcome to your December eleventh news briefing. Starting on the global stage, Gadi Eisenkot has taken office as Israel's new prime minister following a landmark vote, replacing Benjamin Netanyahu. In India, fourteen states have successfully ratified the delimitation bill paving the way for the women's reservation quota, with presidential assent expected by December sixteenth. Meanwhile, in Chennai, a kumki elephant operation to capture an escaped tiger at Vandalur has been temporarily put on hold until compound wall construction is finished. In international diplomacy, Nobel Peace Prize laureate Navi Pillay has urged Europe to provide practical support to the International Criminal Court as it faces American sanctions. Prime Minister Narendra Modi received a grand welcome in the Czech Republic, where both nations elevated their ties to a strategic partnership with a five-year goal to triple bilateral trade. In trade news, India has released fifty thousand litres of seized Scotch whisky shipments as the United Kingdom presses for a full free trade agreement rollout. India and the United States have also launched a major new energy security partnership focusing on oil, gas, and critical minerals. In corporate and regional news, a Kerala furniture shop advertisement featuring controversial imagery sparked a major political row, leading to notices from rights bodies and police action. Nvidia chief executive Jensen Huang apologized for poor judgment regarding chip security during a closed-door hearing, announcing new safeguards to halt smuggling. Finally, the United States House of Representatives has passed a stopgap funding bill to avert an imminent government shutdown.",
+  "edition_tagline": "Morning briefing: US H-1B wage rules clear review, India-Canada diplomatic developments, global AI stock sell-off, and major corporate settlements.",
+  "master_briefing_script": "Good morning and welcome to your December eleventh morning briefing. We begin with a major update from Washington where a higher wage rule for H-1B visas has cleared White House review, posing a tougher job market for Indian tech professionals starting February. In diplomacy, Prime Minister Modi has kicked off a four-nation European and Canadian tour under the shadow of potential US tariffs, while a Canadian vision document names India a trusted partner. Turning to geopolitics and water security, the India-Bangladesh Ganga water treaty is set to expire without a new deal in sight. In Chennai, a tranquilised runaway tiger continues to elude forest teams, captivating internet audiences nationwide. In regional politics, Tamil Nadu Chief Minister Vijay sparked social media mockery after dozing off at a Norwegian Nobel event, prompting quick musical jabs from rivals. Pakistan has issued another warning to Netflix over the restriction of Indian shows. Meanwhile, Christian and Muslim leaders in Karnataka have welcomed the repeal of the state anti-conversion law. In international news, the US House backed a resolution to end the Iran war with four Republicans breaking ranks, and Thai Prime Minister Anutin Charnvirakul survived a crucial no-confidence vote. Cybersecurity news highlights a major global security flaw exposing passport data of world leaders, including Sam Altman. In trade and tech, President Trump announced the US will extend its trade truce with China, and Nvidia CEO Jensen Huang apologised for security lapses, pledging a complete overhaul of chip sales models to prevent smuggling. In corporate and financial news, Reliance Industries has agreed to pay the central government to settle long-standing Krishna-Godavari basin claims, earning high praise from the Supreme Court for mediation. SpiceJet shares have been suspended from trading on the BSE, leaving over four lakh retail shareholders in limbo. Finally, Asian stock markets tumbled overnight amid mounting worries over AI financing and US inflation data, lifting safe-haven bonds and the US dollar.",
   "stories": [
     {
       "id": 1,
@@ -531,8 +531,184 @@
       "source_name": "The Times of India",
       "source_url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOb0l5TEdwN2Y0dFRTRjRWQ0ViOWd2X0Z4MDdfNDdrUUx2WEUwSkhOVDVpODBDcVgtRDVqWlYycG50WTR5WWY2UUhxdnFITVhrcExldFZxblREV28tVzc0LVYtTEk5dWtXTmEwRzR4enlZQzhCS1h2YzZpLWwtNGJXaEdKcHFKSmtVcnA4dndseDFsVnp1bGxiWERTOWJFdDd1ZDY4bVZ5eXJTZVlPWTF1cVpoemhtYk91RnpyVmd6eURfZ3VZOWpqdktCTVRQbFk5WnFiRTMzVm9iRmtrY2JZRG9nSGtDN2dMaVdlby0wemVlV3didXEtSW9RSnhjT1RIQ3JieEItbWdoeEtJVGJ1UTBnMXpHUGJoYzZUMXM1WVNaUjdLY3kya19oYzRhTzJMWDF5QWFHaDdFU0JLYlpsS3F0TnMyc2xUZlVybzNFQlJQZWVaQ1FGbE11LWpCZU1mdU5JR0UydDU3aEU5UV9MRUc5a001dnJLT1NwYkVoRHNxMmNjMjNxV2FlakxJVHJk0gGWA0FVX3lxTE9YOF9HOVFGR2l3aUFlSlRkWVBXSUdDQ3lQSVBLcjdoMjFzdHRBRFc4MHI2ZjRXTXlad1AwVTZ2M1FMQ1Zmakh5NWFBWE04WmFpMkNxcnkzNDdpNUdfTkFsNkFWTndlWGRFS2xDRmhvQVB4bmQ1SEdCcThNaXJRTjYweGZuY1NQNmNSVWJWYUNSLUM3YVN5MUdIMGZJUzZpUFdVV1kxVzV6VnV1UHFoYmFIczhFMVgwRzBmWEVhdGxaM2FLRnYycnNzanNfeHlKUmFBeTNibnl4QkZqY2FUcWVLdVUwd1pBSE5EcFcxeENycEpsRVZiUEl1NXE4bnVTSU4xNUdOQklmbFNhUlE0MXhEOTZ5Wnhnck95NXg3RjZhNlE0NFBNQk82RVU1S3JvSXR5aWxuV1N6djFnNmItVktwRkdPYkRYNWtqSHZyVC1abEg0U3E2dTJJU19YT3ZJUHNHNk5OM1F6QV9XV1BTRjdJNWlLejlzOVYwWmlEdjN4b3FOc3RrWDQ4ZC12eUtoaHUwQzM4ZUE?oc=5",
       "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Higher wage rule for H-1Bs clears White House review; Indian workers to face tougher job market - The Times of India",
+      "newsletter_summary": "A higher prevailing wage rule for H-1B visa holders has successfully cleared White House review and will take effect in February 2027. The Department of Labor policy aims to raise minimum salary thresholds for foreign workers, putting major Indian IT firms and professionals under increased financial pressure.",
+      "deep_dive_audio_script": "Good morning. Starting with our top immigration story, a strict new prevailing wage rule for H-1B visas has cleared final White House review and is scheduled to take effect in February twenty twenty-seven. Implemented by the Department of Labor, the regulation significantly raises minimum salary requirements for foreign specialty workers. This change is expected to create a considerably tougher job market for Indian IT professionals and increase operational cost pressures for major outsourcing firms like Infosys and Tata Consultancy Services. Industry analysts recommend closely monitoring forthcoming compliance updates as companies adjust their compensation structures to meet the new federal mandates.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWmg5TTlZdHFUeHdKY3RqYmwySzNxalpPMXVFQVdFMmR4RnR0aFRrZU44Ukt3T1RuNUQxLTF3a1lva1ZPNVhEckZmRHJ0T2RZR3NNZ2RlRlhEV0lGZ3dFOUMxSXNuMnItSm1WNm5scFhyeWZ6YUpQalc3MW9NcUhfb0lnYUVXU2U1SkNOQ3N6QlI3UERVTEtBY3lTTE9KaXBORDI5QUJadG0xMVhzdnM0VXhIRnFWd2FrNVFuZGhDUWd4NVhSZXM5QW1lX0t3VVJIbmRObUpRNWJRUDlXdUtxM1FfbUV6WlNoWklVcmlDYUZJY09xdndwRA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "India trusted partner, says Canada’s vision document; Carney to skip Modi rally in Toronto amid protests - The Hindu",
+      "newsletter_summary": "Canada's new official vision document designates India as a trusted trading partner. However, Canadian political figures plan to skip Prime Minister Narendra Modi's scheduled Toronto rally amid local protests, highlighting ongoing diplomatic sensitivities during his high-stakes North American tour.",
+      "deep_dive_audio_script": "Moving to international diplomacy, Canada has released a strategic vision document formally recognizing India as a trusted trading partner. The diplomatic thaw comes nearly two years after severe bilateral expulsions. Even so, local political dynamics remain complex as Canadian officials navigate upcoming engagements during Prime Minister Modi's ongoing tour. Canadian minister statements emphasize economic cooperation, yet protests and scheduling adjustments surrounding public rallies underscore that normalization between Ottawa and New Delhi remains a delicate process requiring careful bilateral management.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdld3REZXS2paaDhqWmRYWjR0d1Q3SFFnMUR5TjVqTlFmMV9CdG40VUlFSXFYdnotcTdzWDlUWUZxY2FicmEyMWhFZ0s5WXU1VHdkeUJyQ21NeFFMaVZhSmxmWlpyQjNpY29HdFNwLTJWWXFVNXozcUhwR1V5VjZaaG1EWkE4eDQ5cUpWQ2IyY3JVUkRiTmF6ZWpXWnNOVlNCNEVMUkw2aEhBYWpELThwZTA5UWxFM2c0bXdKX1VYX0FxYWtMUS0xbzBUTncySXpHa0QxUmFrOGF5NV9wcGFFaW05dm1KS3R6OG1GcHBJdEJfSEFINi1CS3dkN2k?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Ganga: India-Bangladesh water treaty set to expire with no deal in sight - BBC",
+      "newsletter_summary": "The landmark 1996 Ganga Water Treaty between India and Bangladesh is approaching its expiration date without a renewed agreement in place. Recent political shifts and diplomatic deadlocks have complicated negotiations over water-sharing quotas between the two neighboring nations.",
+      "deep_dive_audio_script": "Shifting to environmental diplomacy, the bilateral Ganga water treaty between India and Bangladesh is set to expire shortly with no formal replacement agreement currently in sight. Originally signed in nineteen ninety-six, the pact governs crucial dry-season water sharing from the Ganges River at Farakka. Recent political transitions in Dhaka and ongoing diplomatic friction have stalled vital renewal talks. Experts warn that failing to secure a timely extension could escalate regional tensions over transboundary water management and impact agricultural livelihoods across the lower basin.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU1p4dUlzMTIwMTd1N0o1TlNRM3F0VFpTd1ZXdTBGRjhDYWY2dTdaSUZCcW1zMEF4Vng1R3o4anVuanpxd0ZWQ3JwY0VhbVdKalZyMXJxV2V3MXM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Escaped killer tiger becomes India’s latest internet sensation - CNN",
+      "newsletter_summary": "An escaped tiger from the Vandalur zoo in Tamil Nadu has captured widespread international attention and internet fame as search operations extend into their seventh day. Forest department teams continue tracking the elusive animal after an initial tranquiliser dart missed its mark.",
+      "deep_dive_audio_script": "In wildlife news from South India, a runaway tiger that escaped from the Vandalur zoo near Chennai has unexpectedly transformed into an internet sensation while remaining at large. Search and rescue operations entered their seventh consecutive day as forest department personnel deployed drones and thermal imaging. Although tranquiliser darts have been fired, the elusive feline continues to navigate thick surrounding bushes. Local authorities have maintained school closures in nearby zones as specialized veterinary teams race against the clock to ensure public safety.",
+      "source_name": "CNN",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUdzdkd6MXNuak4zMG1XV1hPZmRFMERIMVJzWUExQnBRNlVoU0NlWlQ0UnprU3ZHRGl3R09SSGlqNldBYzMzNUZJYWlicl9TUmVOOURKYmhSZGFOckhMSEN3MDJncVpHbjVRWk1CSHpucWE2MW4tejF3MFVVTm1fUXFsVlA4ZFoy?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow - Al Jazeera",
+      "newsletter_summary": "Prime Minister Narendra Modi has embarked on a multi-nation tour across Europe and Canada aimed at securing major bilateral trade agreements. The diplomatic push comes as nations worldwide prepare for potential protectionist trade policies and tariffs under the incoming US administration.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi has commenced a high-profile tour across Europe and Canada, with bilateral trade expansion at the forefront of his agenda. Traveling under the looming shadow of potential protectionist tariffs from Washington, New Delhi is actively strengthening strategic and economic partnerships. During a recent stop, India and the Czech Republic elevated their diplomatic ties to a strategic partnership with a five-year target to triple bilateral trade. Analysts note this proactive outreach highlights India's strategy to diversify economic alliances in an increasingly unpredictable global trade environment.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWNmZE1hVFFvM2dEMXkwMzJGNEttUzhyWmY0cUdYNHlDZ2lnTXRTNVVYVzFGZlB3WnNhZV9RTjZ3aUdGWFNGcWpQNF9weTdpdUk4T3o1NTU5U244U0UxczY3a2dHRWlFRHNQQ1o4LTlkdGd4aGcwSDhvNGtKZEZodmVOLWRQZmREYjZPWngxcEw2TUFCSGhCUTlGWmd4d1RFZWVkNl96Y0FSTWpoVVNnVk91QmI3WknSAbwBQVVfeXFMUHE4M0R6clFmeGh0dUN3TnRGdDRPS0ZpNmlFNVpkMlNMUzFDSGNJc2Q4QzZPUjJzYms4WC1qRE5sRG9ZYjdwc1FabWk4eDNvSjZwdkpQaVdkYlZjeFhlbFB0RHl1MHAxZUk1M2JXdWd0MWdWU2ppNE90dUd2Njl5MFd0S1pJSkFyX29jaEVmRXctZWlMTWV5SHFEV0VWRXBHVGt2cHl1QkduZE91dTlnVGhPbFRYM1ZvNENjblM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "'Alexa, play ... ': CM Vijay dozes off at Nobel event; EPS takes musical dig at TVK chief - The Times of India",
+      "newsletter_summary": "Tamil Nadu Chief Minister Vijay faced heavy political mockery after appearing to doze off during a Nobel Peace Prize-related event in Norway. Opposition leaders quickly seized on the moment, utilizing social media and musical jabs to target the newly minted party leader.",
+      "deep_dive_audio_script": "In regional political developments, Tamil Nadu Chief Minister Vijay became the target of sharp opposition ridicule following his visit to Norway. Photographers captured the TVK chief appearing to doze off during a high-profile event ahead of the Nobel Peace Prize ceremony. Rival leaders, including former Chief Minister Edappadi K Palaniswami, wasted no time launching musical and social media jabs at the administration. Supporters of the ruling party defended the official itinerary, arguing that grueling international schedules and heavy diplomatic engagements naturally lead to fatigue.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOW4zX3JMd3FxZmJLS21WaTN4MV9pcjNqOEpza1pwVllwNEdQWEppaXFfeF9GUWFTbEs2ZGJMMHk1Z0dSSFdiQVAyUTNCRkZTdEl0RzBMajZMRlg0c21GbndMZFFSTlRYa0hhak1IQWtBbEp6TlhnMEl0bUZUWlJ3WnR4eERTeDVsY2ZQaXUxaFYyem84bFoweDQtQkNzYV9MVW5pcXlaZV92aDk1a0xsZmI0SXBIZ0laSTZKLVZnVTZJZlQ0eG1rVjEtby1wOUNvaURiU002S2gzeXNBa0gxZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Pakistan telecom authority writes to Netflix again over restricting Indian shows | Web Series - Hindustan Times",
+      "newsletter_summary": "The Pakistan Telecommunication Authority has renewed its pressure on streaming giant Netflix regarding the geo-blocking and restriction of Indian web series. Islamabad's communications argue for equal regulatory treatment, reflecting ongoing tensions surrounding cross-border entertainment content.",
+      "deep_dive_audio_script": "Turning to digital media regulation, the Pakistan Telecommunication Authority has sent another formal communication to Netflix demanding explanations over the restriction of Indian shows. Islamabad's regulatory bodies have continuously pressed streaming platforms to apply equitable content standards, following local legal disputes regarding cross-border entertainment access. While regional courts and platforms navigate complex regional licensing agreements, the ongoing correspondence underscores how popular media distribution remains intertwined with geopolitical friction between neighboring South Asian nations.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPVkxxZFJobGV5MVYycF94UURURnFMY3A3TE9CRWF0OHl6SDRrYmJhOHQwbDk5Q0RTZHB1cjY5X05sX3NKS3ZSTldNS0UxRnJ1WUQxN1lXWlZVblF6TGxxZDFydFNHMFBrVUlEUDZHSHo1OVotaFFud1FfejJPM01kZFFPWjh0TXVzbFdEYWpVcVlJdlRadWFkX0NfNFEtV3EzWEJ1QlNKalVZekYxMVl5c2tWeTFtdmZyWTFmUUdJWnF3dFR4RjV0bi1Yd1c1NVhXMTVQMEJmOFRwSVNGLW9kT3plRU1aaUt0VkZGUnd4c25ySXYxMHFnLTRfY1ZWS0I5dWZMUk1SeExvdXhWZ3RfLUZnVlhFS1JhTmlZVGdmYW5DSnhFOHc3RkRkS1lDcUJNbXlOT08wakRLRnNV0gHCAkFVX3lxTE1JTDVmVDRPdmpMMDBVRDdSeThoalBRQnF1TzBwV1cyWkZXZlRmTkxPd1d0a3RDQTRIVURLejdyYkNlU2JfWnZjU2EyQmREMTZXWGE1cXZpU0V2d1h5M3dlMThVVC1TOEl0VE1yTkF4aFdGMnM0d2dOSTZ3N2VNbkhvRlJmanpqcms4MjlqektDcHQwMmpza0Fyb1NpYzRBRURwdUFOU2t1eDNSZTNIY05JRVhEczRBTEhBZEFQMmNMQjRpQ0RPOGhWR2FFNGsxQjF3a1lZMzJNbzVuUmU0emt0ZmI0ZFp6Nmxtam9uaDU3UEE4dmdlVERaV3c1Y01tOXFZZEtQSnhCR3A2V3Nxd0NpQi15Z0FzYmVHTmRqcEhYQkZCXzctVU1pT2toei1ybEE2ZWNFQ3dfM3dZeVFwa0swUWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Christian, Muslim leaders in Karnataka welcome repeal of anti-conversion law - The Hindu",
+      "newsletter_summary": "Christian and Muslim religious leaders in Karnataka have formally welcomed the state legislative assembly's decision to repeal the previous anti-conversion legislation. The repeal has drawn mixed political reactions, with opposition BJP lawmakers staging protests against several recent legislative bills.",
+      "deep_dive_audio_script": "In domestic legislative news, minority religious leaders representing Christian and Muslim communities in Karnataka have publicly welcomed the repeal of the state's controversial anti-conversion law. The legislative assembly's decision to scrap the statute marked a major policy shift for the ruling administration. However, the move has intensified political friction in the state capital, where opposition BJP legislators recently staged overnight protests inside the assembly opposing several newly passed bills relating to public property and organisational registration frameworks.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWHNUWS12UVdYWUtOeUxMN0cxVXV4dER6dkNEMkk0ZFFtbUF0aVU1T2pTSTRveXdpdHcxdFlnZV9taGNPT0NBbHNNMXp0NDJ4cUxpRk5WRnM5ZkJpS2Fwc0ZLT3B1MkM0NHJUaG9Fb1E5ZnNIelplamY1LVRoT21DMGdfR0xhenZ1Y2dKeVFNclU0ZzhlbDNZbDlfbnRZWEJrOWd0WWtXd0pHUUFhNVNMSkRBRldYekcxRlphQlY4R3I1TkJpbVpaYjdjNnRkUmRKdXJmd09vZjdmcm020gHjAUFVX3lxTE9SWWRnWU95WlljYnlsZUNhU25RTGlEQ01oY0FDdHY0and2UDRJNTlNMHJ2RUc4MEU0dWhia2RGRndVeEFEY1hGc2YxczNQTkdIS2l2ak1fQ2NvbkdqeFdxWnZoWEZfVjBnZWxYcjBETW1nZjBFbEU5WGpTdUhpSlU0X1A5WW1IbDlHM1Y4Um1lakw2cTdKUmVtTElTZnZ2UnprRUNJZXZCNXl1M0RkdWI4cEtick9LOWZUcnhscDFNREcySFhkemVtQ3FMWDMtZzNGUzhHQ1M5WmpJbWRQT3JmUjRz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US House backs resolution to end Iran war, four Republicans break ranks - The Times of India",
+      "newsletter_summary": "The United States House of Representatives passed a war powers resolution directing the administration to withdraw forces from the ongoing Iran conflict. Four Republican lawmakers broke party ranks to support the measure, reflecting growing bipartisan legislative pushback against executive military actions.",
+      "deep_dive_audio_script": "In international politics, the United States House of Representatives has voted in favor of a legislative resolution aimed at ending military engagement in Iran. In a notable display of bipartisan dissent, four Republican lawmakers broke party ranks to join Democrats in passing the war powers measure. The vote highlights intensifying legislative scrutiny over executive war-making authorities, arriving as lawmakers simultaneously negotiate broader federal funding bills to avert potential government shutdowns.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZWlWZUlkRkNhN2t3Q3ZxQ1VKaUNyclJha2owQ04tQVZ2LVVuVWMwNm42cFlVei1tUW0wcHJ1NE9kN25INlpZeU9POEMxMVBfRHQ1MXZ2b3pQdGM3Y0FwSEdGalplT2N3RDVFbVU4SFNUQkNNbEVicjFUTGs0V1Z3QTJRaW81dnV1NGVvWWsySldnREpadE9XSmNDSjI5VUFqUUFMaVV2THF5YXRRRVNQZnVEU2VzNHIyYjF2aGdaRXhqamZ5dm9tZ3JHTzZ3WkhjcFZWUklkWTM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Thai PM Anutin Charnvirakul survives no-confidence vote - Al Jazeera",
+      "newsletter_summary": "Thai Prime Minister Anutin Charnvirakul successfully survived a high-stakes no-confidence vote in parliament following a rigorous four-day debate. The opposition's censure motion had targeted the administration over corruption allegations and executive abuse of power.",
+      "deep_dive_audio_script": "Turning to Southeast Asia, Thai Prime Minister Anutin Charnvirakul has successfully survived a parliamentary no-confidence vote following a contentious four-day legislative debate. Opposition parties had brought the censure motion accusing the prime minister of corruption and abuse of power. Despite heated challenges from opposition factions seeking to dismantle the current political regime, the administration maintained its parliamentary majority, securing the prime minister's position for the immediate future.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNODJGUF83RFNMS3FVcGJ5ZkhpOEd1ZmZVczJFSFlTcWppVHZHSVVZZ2ItUnppMDdjaUJUaEt4cUdrd1dNd0o2dmRNYTNicmFiSUZaLWpKOEtiVHdCeG5Mc1owRlQtOE1Fa2ZCc3lrWDlDSU5reFRYWUdpMGRINDhmUG02RWZyWF9qaW9ONmdTVWQ5LUnSAZgBQVVfeXFMTU9FRDk5cFpxYjZDQWktS3dYWWcyQjhjb3k2NTNrUEMyVUZRRmFFYnlpZUttM3BUVURHdUQ0ZkN4R0JFMUIyc05GcmdELVM5M056NW1OOTNLZHFOZklBbmswSDIzd1JUNC1iX2tPMjhJY1U1cmVRVjB3cXNXWlVNbkFOR1l6MWRqRmVxZmU4VmJnMmpINUc4Vlg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Sam Altman, World Leaders' Passport Data Exposed In Security Flaws Across 6 Countries - NDTV",
+      "newsletter_summary": "Critical security vulnerabilities discovered across government immigration systems in six countries have exposed sensitive passport and travel records. High-profile figures, including OpenAI CEO Sam Altman and various international royals, were reportedly caught in the massive data breach.",
+      "deep_dive_audio_script": "In cybersecurity news, a series of severe technical flaws in government immigration systems across six countries have exposed the passport and travel data of millions of individuals. High-profile figures, including OpenAI chief Sam Altman and several international royal family members, were identified among those compromised. Cybersecurity researchers and investigative journalists revealed that vulnerable border databases inadvertently leaked sensitive travel documentation online, prompting urgent government probes and calls for stronger digital infrastructure safeguards worldwide.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWVB6ak1EYlRnVnhhaXV3b3ZwFnl4TUtUVmltQUlVWUN3SkFIcWJfZzE2S1JoUnBfeHkwZ3VsWVZaTzE5RllGd0lUOUxLeV95TllCVGhWNW9FZVJwR29JNjdPNnpPZEZVbTFfTW5SSWctT2p4M2pHV3lmVEdZLTlmTXoyOGRmNFdGOGNsc1pCWTZpVW1ZT09mdjNQejB3V0NESGk3QmdRb1Vva3BCQmVlTkpUaDBJNTVOUEVqMTYwTWM4d9IBygFBVV95cUxQZGFiZ2NMZGpfdTVwaGQ5Zlh3NHplVEtVc2VHV2swOE9ZM19jMzE5WWlSSnNDUUxObl9ROXJrQWlrc0pjQWo0TXV3TXZtSVRTNFQ0RkJkZEoyTkV6WTRMamR1cmEwRXUyVVVyLTVXeXV0VU9JVXVfYUdoejJTOUNrd09hVW1wX2xzTXQyNnp2bjdPYTRseXFrTURhckEwYV9zbmRYdGxCOFUwaWJVYzkzY044aXRSOWhWNkNMUWV1RHMzMmgwazI2VVd3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Trump says US will extend trade truce with China - Al Jazeera",
+      "newsletter_summary": "US President Donald Trump announced that Washington will extend its ongoing trade truce with China, easing immediate market concerns. The temporary agreement prevents an escalation of reciprocal tariffs between the world's two largest economies.",
+      "deep_dive_audio_script": "In global trade developments, US President Donald Trump announced that Washington will extend its existing trade truce with China. The decision provides a temporary reprieve for global financial markets by preventing an immediate escalation of retaliatory tariffs between the world's two superpowers. Economic analysts note that while the extension avoids immediate trade shocks, negotiations over long-term structural economic reforms and intellectual property protections remain complex and unresolved.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGc2OS1EbXpQWWFvX3ZGQlczODRDYlhKcGtnQlJwRFBNNlJIMkw1YWZPTXlYX3BYd3lkSnY1emdFeGgtMmtGcmxILU5US2RlLTVHSWtzbGdVbFZzMzdDejFSdFJ2YlBaUzRldUtsRmVzTUx1a2s0ODFhM0wzZkhpdF9QTnV3NWF2MGRLZkYzdDFLYi1j0gGaAUFVX3lxTE0tbFZHVDZ0LWtWb1R3djhoUlBVNWp0T2RhaDZwRE9ZSHdfYW8tYnY4Wm9ET0JFZ01JRnQxeTd1VFMyaEhfQngzOW5NdEtJWUN1NWlqSndsUUo3RVNpM3RFd1hNQlk1Ynl3N0I1TGdlYTM4M2RWb1FtV1FSTkp0bVdNd0UyZDNsTW5nd3BOcktlcnBENTdibmJIeUE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "\"Should've Been More Careful\": Jensen Huang Apologises For Security Lapse - NDTV",
+      "newsletter_summary": "Nvidia CEO Jensen Huang issued a public apology for recent security lapses following a closed-door congressional hearing. Huang also pledged a comprehensive overhaul of Nvidia's chip sales and distribution models to prevent unauthorized diversion and smuggling to restricted markets like China.",
+      "deep_dive_audio_script": "In technology and corporate governance news, Nvidia CEO Jensen Huang issued a direct apology for recent security lapses during a closed-door congressional hearing. Lawmakers grilled the tech executive over unauthorized semiconductor transfers and smuggling concerns. In response, Huang announced sweeping safeguards and a complete overhaul of Nvidia's sales model to ensure advanced artificial intelligence chips are strictly tracked and protected from unauthorized diversion to restricted international buyers.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNek1jWTluR3lfY1U0SzhDdWx5NnhhUWNJNFhLR0xyd0NLZkhZUnJnTkpaOHFBNHVvbU9BeE5nZjZSaGROeGNYaTFHYkVZdFlybGkzQjhWcTh3WHItSV90SlAybzR1VGozMk83d2xQVGJjMnBFWm5uOU1QZ19aQUk4bEhFUlBOeVczMHRONEppZlNISHZ1U0lNbjV30gGiAUFVX3lxTFB5QkFmREdmMHpScUVodUd0U0NCOHhaRFhoVkFfZ2hGRmhmQkM0V05wZEJKeEdIanpsQmw5Rl9fTng5QkU2SFNwV212aGxGYklzU2pXSWpFWWdGbUhFTjNJTDVzdkJ2WDhpcUJMc3JwcFk0dTVZYUlNckR2dC1fTHJJa05VY1hkRnJab1RvRERYaEtDQl9aX0wwNm5hNEV0MmFsdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Reliance Agrees To Pay Centre In Settlement Of KG Basin Claims, Supreme Court Lauds Mediation - Live Law",
+      "newsletter_summary": "Reliance Industries has agreed to pay an undisclosed sum to the central government to settle long-running gas migration disputes in the Krishna-Godavari basin. The Supreme Court lauded the success of the mediation process and encouraged major corporations to establish internal mediation cells.",
+      "deep_dive_audio_script": "In corporate legal news, Reliance Industries has reached a formal settlement with the central government regarding multi-billion dollar gas migration claims in the Krishna-Godavari basin. While the exact financial settlement amount remains confidential, the agreement successfully resolves a complex legal dispute spanning years. The Supreme Court lauded the mediation process that facilitated the resolution, actively encouraging other major corporations to establish internal mediation cells to resolve commercial disputes outside traditional litigation channels.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYU9nOTFYZVJFZmgzRFNyei01QmRnTWNEM0JwZVhmcWFLMF81WHZBSjd4VXpRQXc5Z0xKYm45YW9VY0RDdDBROFVNdnJzcmd3WnlZTVNvaUNlWHFCT05FYm1vdGFCM3U2eFRlS2VoUTQzNDdWV3JBRDhCeTZGWFVDS1RUcHd6V05yUWtvdW84UzYzdVp3RGJLRWt3bjdzSzJoR01tdlZCMEVwN0k0SUY1M285b1BVMXYwYnRsNGJYSnU5d05BTnBIc2V6b3NKTXfSAdQBQVVfeXFMTjJQOGdkT2xoSHBQb0FDa2V5bElZVm10VzlmRmhCbm16ZDNZX0xObWwtbUNrSjdzdUczYU9aYm83Y0djb013cW5lYU1NZlpZMVE5MEs3OXU0YjdnbWZuVC0xQkkwTFhtNFRpdWw4YVVkSzk2MTNJSWxYWkZnVFpxdURRa2NlN2tMSmppYzFGVXZUQ2htTTZuRkFkNEpjRk1ndXE4cWR3TnJHYXlSVmRocFVHTEMwWjRNUmg4WTh3M3E3T2lKTGlVSF9VLVEtX1VRbGxsVWU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "SpiceJet shares suspended from trading on BSE - What happens to 4.3 lakh retail shareholders? - CNBC TV18",
+      "newsletter_summary": "The Bombay Stock Exchange has suspended trading in shares of SpiceJet amid mounting financial turbulence and regulatory compliance issues. The suspension leaves over four lakh retail shareholders uncertain about their investments as the troubled airline seeks substantial financial relief.",
+      "deep_dive_audio_script": "Turning to market news, the Bombay Stock Exchange has officially suspended trading in shares of SpiceJet amid severe financial distress and regulatory compliance investigations. The suspension leaves approximately four hundred thirty thousand retail shareholders in deep uncertainty as the carrier struggles with prolonged flight suspensions, unpaid dues, and past governance lapses. Financial experts are closely monitoring whether the airline can secure emergency funding relief or navigate corporate restructuring to protect minority investor interests.",
+      "source_name": "CNBC TV18",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdmFtTGZnTXJKSXVqS0ZmX1V5bklFQmxLMGxKSy03UUNGdEdsbkRjNG43YzlXVmxENEN0Tm9oV0NxbktabzNhd25ZWVVobjRyZzBma1VMaUtVTG9BVU5rR0pkLXVOZmRXTE9PQjF6ajVOMFNVUHZ4Vy12RUtreTNidGlGWmN0TXVVbENMa3VMeDNaUG5HbndLX3FyYlBBakR1ZjRVR0p4S1psN1FiMExhakxNVFJ5cWppOEhwRE5vNFcxOHNRbGwyUW1zd280U0ZxV2ZQV011a2I0dGxGdkNj0gHkAUFVX3lxTE1nSUZ1RGlYY1VkM1RMU0dSaHh4OTA4NUg1bnh0SVlZZGljTzhsZ0hGRk5UTFR5TmdrbjJyczVXOGW4ZkdvM0RyOWZGRi04Sl9oOHdSU0dKSmhpZ05MSUtxM285d0ItUkpUOEFYZ0FFdGl1UE5yNTVoZWdlcy03a2ZaWm5VamhCZ1JmaF9xMEd6aTVXMFVkY1dsbklqMEV4XzZmbDJYS09rd19xLXNaaFVyRnEtWUk0WlEwVUxwVTlSbHNHZTA1WlcwWWhRQUpEaTdRaFYzVUdfTjdFb1RYUm9xWHdvdg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Stocks dive on AI financing worries, lifting bonds and dollar - Reuters",
+      "newsletter_summary": "Global stock markets tumbled sharply overnight as growing anxieties over artificial intelligence financing and hot US inflation data triggered a major sell-off. Investors rushed toward safe-haven assets, boosting government bonds and driving up the US dollar.",
+      "deep_dive_audio_script": "Concluding our morning briefing with global financial markets, equities experienced a sharp sell-off overnight driven by mounting investor anxieties over artificial intelligence financing models and persistent US inflation data. Asian and global tech stocks tumbled significantly as market participants reassessed high capital expenditure commitments. The risk-off sentiment triggered a strong flight to safety, lifting sovereign bond prices and strengthening the US dollar as investors brace for upcoming central bank policy decisions.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 20
+  "new_stories_count": 16
 }
