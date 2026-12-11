@@ -1,0 +1,219 @@
+{
+  "date_iso": "2026-12-12",
+  "date_label": "December 12, 2026",
+  "edition_tagline": "Your comprehensive evening briefing on major global diplomacy, domestic political shifts, economic developments, and international security updates.",
+  "master_briefing_script": "Good evening, and welcome to your daily news briefing for December 12, 2026. Starting with international politics, unseated Israeli prime minister Benjamin Netanyahu has called for mass protests against Gadi Eisenkot, who recently took over as the new prime minister. In Indian domestic politics, opposition leaders Akhilesh Yadav and Rahul Gandhi drew attention with Hare Ram and Hare Krishna chants during a Mathura rally, targeting core BJP voters in Uttar Pradesh. Meanwhile, in Maharashtra political circles, Devendra Fadnavis stated openness to an NCP-SP alliance, sparking buzz around Supriya Sule possibly taking the chief minister role. In bilateral relations, the India-Bangladesh Ganga water treaty has officially expired, leaving a diplomatic deadlock as renewal talks have yet to properly begin. In cybersecurity, Nigerian authorities confirmed a massive data breach exposing sensitive travel documents and passports of world leaders, including Prime Minister Narendra Modi. In the Middle East, the Saudi-led coalition successfully intercepted and destroyed two Houthi drones targeting Riyadh and the southern region. On the Russia-Ukraine front, President Trump announced that Vladimir Putin has agreed to a holiday ceasefire. In corporate and finance news, Sun Pharma completed a massive eleven point seven five billion dollar acquisition of Organon, establishing itself among the top twenty-five global pharmaceutical entities. Similarly, Mukesh Ambani's Reliance Industries agreed to pay one point seven billion dollars to settle a long-standing Krishna-Godavari basin gas dispute with the Indian government. The Reserve Bank of India canceled registration certificates for thirty-six non-banking financial companies. In Lebanon, tensions escalated as Hezbollah and government positions hardened over the refusal to surrender arms. In European security developments, the United States deployed radiation-detecting aircraft following an explosion at a Russian nuclear site that claimed six lives, including two scientists. In US federal politics, the Senate is advancing a short-term funding bill to avert a government shutdown. On the cultural and tourism front, Dholavira in Gujarat has been officially recognized as the Best Tourism Village for twenty-six by UN Tourism. In Iran, authorities announced a second nationwide shutdown on Saturday to combat severe natural gas shortages and a spreading flu outbreak. Lastly, Nobel laureate Navi Pillay strongly criticized the United States and Russia for attacks on the World Court, while the US House of Representatives passed a bipartisan resolution seeking to end military actions involving Iran.\n\nMoving to major global political developments, the far right has taken power in a German state for the first time since World War Two, marking a stunning breakthrough for the Alternative for Germany party in Saxony-Anhalt and shattering traditional political firewalls across the country. Meanwhile, in international security updates, the Canadian government has urged its citizens to avoid all travel to Pakistan following a deadly militant attack at the Reko Diq mine site in Balochistan that claimed multiple lives, including foreign nationals, prompting heightened caution and travel warnings globally.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot - Al Jazeera",
+      "newsletter_summary": "Ousted Israeli Prime Minister Benjamin Netanyahu is reportedly calling for nationwide protests against Gadi Eisenkot, who has assumed leadership. The political transition follows significant shifts in the Israeli parliament, with Eisenkot vowing to chart a new path forward amidst ongoing regional tensions.",
+      "deep_dive_audio_script": "Good evening. We begin today in Israel, where unseated prime minister Benjamin Netanyahu has publicly called for protests against his successor, Gadi Eisenkot. Following a dramatic shift in leadership, Netanyahu is positioning himself in fierce opposition and plotting a political comeback. Meanwhile, Eisenkot, whose family background and military history have commanded considerable attention, has promised to write a completely new chapter for the nation. Observers note that this brewing political confrontation could dramatically reshape the domestic landscape in Israel as the new administration attempts to consolidate power amid ongoing regional volatility. We will continue tracking how these protests unfold across major cities in the coming days.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHVKbzNXV1VhNDM1NE1ESHVkajdjeDRnc2J0M2ZHZFZfUDNKOXFfTnV0TGx0ek1vZTkzZlBFd0V4R1pLcFl2MFpJYk5VTGdYaFNubE1uQ0ladXRNT2FCRGtfZUxYWDNvY2hmcjlHa0htYkstNy1NYTRkVzM2ZG4xVnZydDUxckVuc3BtaTdyM3AyQ1ltVzRVZjNNWWJySkY2VFZta2ZaeVHSAa4BQVVfeXFMT0dEWmJEeS1IaTdOXzFlZmJsaDhrU05yU0czYTIwUFl4MWVqQkdXNV9mTGtDMW5TQ2JYYm9ySnJwTU14Y1BtSEM3Y2hOYUNQMFZXd2JPQUlZdTNaQnFfVTlFazNmX04tX29yT19xTktpY21sVkx6S2VIcVpka3J5QTlRX0lZa3NuU2pMQTlkN2ZuRUVjTUJnbHlQemN5RkZxbmNDMElyVmVZMS01UWFn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Evening",
+      "category": "India",
+      "headline": "Akhilesh Yadav-Rahul Gandhi's 'Hare Ram, Hare Krishna' Chants Target Core BJP Voters In UP - NDTV",
+      "newsletter_summary": "Opposition leaders Akhilesh Yadav and Rahul Gandhi utilized religious chants during a political rally in Mathura to connect with traditional voter bases in Uttar Pradesh. During the event, Gandhi also criticized the ruling administration on youth employment and promised to repeal the Banke Bihari Temple acquisition law.",
+      "deep_dive_audio_script": "Shifting to Indian domestic politics, opposition leaders Akhilesh Yadav and Rahul Gandhi made waves during a joint rally in Uttar Pradesh by incorporating Hare Ram and Hare Krishna chants into their speeches. Speaking in Mathura, Gandhi strongly criticized the central government, claiming that policies under Prime Minister Narendra Modi have ruined the future of the nation's youth and accusing authorities of vote manipulation. In addition to targeting core political demographics, Gandhi made a specific electoral promise to scrap the Banke Bihari Temple acquisition law if the Congress party comes to power in the state. Political analysts see this rhetoric as a direct effort to challenge the ruling party's hold on traditional religious constituencies ahead of upcoming electoral battles in Uttar Pradesh.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjVnY1lBSTYtWFRzREw5NG83em1icUVmWEI1YzF5bEcwUkRjRVZpN0o5TEt4UTJIYzFmY3pEY0VqeFp6bVJzajRqWkQxMDNZOU1WbDhwbl9rd0tVNUhJUHNCOHRKRTM2dWo2N3cxOFI3MWZWR3ljb1Y0ejliRzVEbGI0QlJfYl9NK2lvUXhZMmFhald6cTdvT2ktQWlCbnFJSDdwc0xwWXl4MXlkM3pKTGJxLVludHFKSGNKTF9TWGZWX0pqU1dxQV91NElORlM0QlVHYmRyc0VObUNYVHQxamxMSm10LW5IQ1lEVzFB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Evening",
+      "category": "India",
+      "headline": "Supriya Sule Maharashtra CM Buzz: Fadnavis Open To NCP (SP) Joining Mahayuti, Party Leaders Rally Behind 'T - News18",
+      "newsletter_summary": "Political speculation in Maharashtra has intensified after senior BJP leader Devendra Fadnavis expressed openness toward the NCP (SP) joining the ruling Mahayuti coalition. Reports suggest that discussions involve positioning Supriya Sule as chief minister, causing mixed reactions among existing alliance partners.",
+      "deep_dive_audio_script": "In Maharashtra, political corridors are buzzing with speculation following comments from senior Bharatiya Janata Party leader Devendra Fadnavis indicating openness to the Nationalist Congress Party faction led by Sharad Pawar joining the ruling Mahayuti alliance. According to reports, a potential realignment could involve positioning Supriya Sule as the state's chief minister in exchange for the party joining forces with the current government. This development has reportedly created friction and unease within the existing coalition partners, including the Shinde Sena and other factions, who are concerned about shrinking political space and power dynamics within the state administration. Leaders from various camps are currently holding discussions as political alignments continue to evolve rapidly in Mumbai.",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWmZlamxoR29tQ2pWUWR2WmMwMnVUalR3MDNXWG1SREQzV0E5QUd4dDkxa1FCR1dka3otSXVTdDhPbnNjam8wZy15Y1NCTlNrN1h5ckpEUWwyT28xcVVmVW1BejFOa01ENTI5RlV3YVlKZkMxUDA2dHAzbG42OXJZQVNJNkRoME1qaV9zUTFrajZ3NzZQNE5iRjlfMTB5UjFJLW1MYjIxdkNfM25panJrTllXVFJId2xrZF8zUTdIN01CWmRZckhhSGx6d2NTQVhnRmRlalhzQU9vN041eUlsV3RpdmxJVVo20gHuAUFVX3lxTE9uR0dnMGxPeGtpWTJTWC0wMjVncURzcE9iWGgxVnQ0RU0ybWJ4WTBlZnIzVVdrOUZBYlNIOVczNDZWSmYtRmlGN1ptU1hVVzNUV3hldi1SaDNTRV9sckk2dEpHSTVibm5JU2VDWDlUVWRUcGplS1RBWlF5ajFlY2VIQko1RGlYcTdoMDloOC1IS0pkeTM0RUIyLXQza3hsQzdmdnBXV1dyUk0xT3Rza2FRX0tlZGd5em94QURXUkdVWVJJNVVQb09XSjRiT2lWRjFnQW90S3p4U2ZMOWlTcG50VU9FNjlXc3ZmZTE4MEE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "India-Bangladesh Ganga treaty expires; deadlock continues - The Hindu",
+      "newsletter_summary": "The landmark India-Bangladesh Ganga water sharing treaty has officially expired without a renewal agreement in place. While diplomatic discussions remain deadlocked, experts emphasize that water flow to Bangladesh will continue as both nations work toward a new framework.",
+      "deep_dive_audio_script": "Turning to international diplomacy, the long-standing Ganga water sharing treaty between India and Bangladesh has officially expired, and a diplomatic deadlock currently persists regarding its renewal. The landmark agreement, which has governed water distribution for decades, lapsed while formal talks between the two neighboring countries have yet to fully commence. Experts and political figures have urged that vital water resource agreements should not fall victim to broader political differences. Meanwhile, environmental analysts indicate that water flow downstream toward Bangladesh is expected to continue uninterrupted while both governments negotiate a revised framework incorporating necessary guarantee clauses from earlier pacts.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkFSczFPOElvTHZpUGFvaUxydkVXM0E2a25vdG9Pd05uVWpoVU04Sjdvb0hNU2ZROG9Bc2ZsXzcyemI3N2V6VTNoZHFwT0VrVHVYUGk3S2M0MGFnLURKMXNWeGI3X012WEtmdjFobl9jYWNuYTFzeWVMdERZTGxYT1kxYVNtdkp3bGhuTEFTSlJjaElnZWhRaHZwa0QwTEhiZWpYTnVQeXhoSDZjRHF5Y1ZfSlVUd9IBvAFBVV95cUxPVzBSVmlRZjd3dy1tU3RzMWUwUmRyM1JwTkZFNkxuaGVRYlBuM1oyUzJodU80VElqdy1zdUF0eG1IWlZPaldlNUV5VTE0UXZKUUdGRUp5Q1J6QnhlUXh1UktCempmZWVScHhCWVpkbmw4ekVzaFItN1V5a2dzb2Q3cEVPNUd2VF83ZmM3UTlmQ1Q3U0w3WG1zdzJQY01KNmZON3RHWTY3ZEQ1ZHY1eVZDYnhybUhPQVpHTVFfTA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Evening",
+      "category": "Tech & AI",
+      "headline": "Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s - The Hindu",
+      "newsletter_summary": "Nigerian authorities have verified a significant cybersecurity breach involving border control systems that leaked international travel documents. The compromised data reportedly includes passport details of high-profile global figures such as Indian Prime Minister Narendra Modi, UK royals, and technology leaders.",
+      "deep_dive_audio_script": "In cybersecurity news, authorities in Nigeria have officially confirmed a massive and severe data breach affecting international border management systems. The security failure resulted in the online exposure of confidential travel documents and passport details belonging to several high-profile world leaders and public figures, including Indian Prime Minister Narendra Modi, members of the British royal family, and prominent technology executives. Security experts have warned that the leak presents significant international security implications and highlights vulnerabilities in digitized state border infrastructure. Governments and intelligence agencies worldwide are currently assessing the extent of the exposure to prevent potential misuse of the leaked identification data.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOaUZJTnBiSEVlRUpfN214Z0tISmliVVJseHJaYUJaaEFRTTh2NDNadkpNVVNjaUtiTTQ5ZGY4dFBqYlZ5MUtHcW1jd3RPbFZTRjRpUGlOaTVOcnRUOHN0b0NEQXlQamdOQmtzUVNqdWprQl9RRWdWcGFSQWN1cWJpS2QweVdQd3c4WDBOTUgtcnJlbUIxc0d3WklPSW04V29OVnRaV1VFNGd2eVVINGk2Z3d1bnhzRDJlYnZ6TmpSZ0dNRVdMWVJkVnpQVUtIR09pMFRmQVJ1cEp0SWhSWGpLb3ZSSkoxUGpvTWFrdDNwOVNtWGZfWHYw0gH-AUFVX3lxTE1HVDc4M3Fid0FRZEtHN1U4bENEUzU3UFFQbWNYUm9XU0Nnb3JPV0d6NWhvaXZSajBYZXE4RUdVUTRCVk82Qi1MT1Q1R3cybjVsaVA5YnlGV21pUnVDcm5hWV9NLUxhWS1YNnA0ZTROWThUV3VHSFBydWJFai1WNUt1NFd4bzk5eDZ6NHdJRWhvUVc3WmV3di1kZW94YlZpMGZNdWttNjZSdF81Q3V6cU1VOHZxdHd4aDNwOFN6Z2NGbGFLSkVYenJpbkktYk5Xcks2WDRId2xELTdwbGNpb3hPeWtRX2dXWVFqeVNTOV9wNUpGd0tQazhtRzVrVzV3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Coalition destroys two Houthi drones targeting Riyadh, southern region - Arab News",
+      "newsletter_summary": "The Saudi-led coalition successfully intercepted and destroyed two explosive-laden drones launched toward Riyadh and the southern region. The incident follows heightened regional threats against critical infrastructure, including major Saudi ports and capital towers.",
+      "deep_dive_audio_script": "Moving to security developments in the Middle East, the Saudi-led coalition announced the successful interception and destruction of two hostile drones targeting the capital city of Riyadh and the southern region of the kingdom. This aerial attack follows a series of direct threats from Yemen-based Houthi forces aimed at iconic skyscrapers, commercial towers, and critical port infrastructure in Saudi Arabia. Regional defense forces remain on high alert as coalition forces bolster security measures to protect civilian areas and strategic economic installations from ongoing drone and missile incursions originating across the border.",
+      "source_name": "Arab News",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORjdlSnR0emZyVHpHQ0dxa2U5ai1PV1V2MlNwdHJldERnNUFUay1TOU1peERPcjB6YkZFLTNOMzhKdGExbl9NdlRPNldZdGJvMFNrdzlvNERyQmF4dFk3c2NkdXRobFhLazFNWlF3d3dVUWMzN0JVYl92aUp2aXZ2YW52SWlpdUJrdUxHS0hZamw0Qm9WQ0hWRWNjRF85TVIwdjdTMjFMQ3lsMTllTWNqTERRZ19RZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Trump says Russia's Putin has agreed to a holiday ceasefire - Reuters",
+      "newsletter_summary": "US President Trump announced that Russian leader Vladimir Putin has agreed to implement a holiday ceasefire in Ukraine. The development follows high-level phone discussions between the leaders addressing the ongoing conflict and potential temporary cessation of hostilities.",
+      "deep_dive_audio_script": "In international diplomacy, United States President Trump stated that Russian President Vladimir Putin has agreed to implement a temporary holiday ceasefire concerning the ongoing war in Ukraine. The agreement emerged following direct telephone talks between the two leaders aimed at negotiating a pause in hostilities during the festive season. While international observers and diplomatic teams are carefully examining the terms and enforcement mechanisms of the proposed ceasefire, the announcement marks a notable development in diplomatic efforts surrounding the protracted conflict in Eastern Europe.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Evening",
+      "category": "Finance & Markets",
+      "headline": "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - Moneycontrol.com",
+      "newsletter_summary": "Sun Pharmaceutical Industries has finalized its massive eleven point seven five billion dollar acquisition of Organon. The major transaction successfully establishes the Indian pharmaceutical giant among the top twenty-five global healthcare companies worldwide.",
+      "deep_dive_audio_script": "In corporate finance, Sun Pharmaceutical Industries has officially completed its multi-billion-dollar acquisition of Organon, valued at eleven point seven five billion dollars. This monumental transaction successfully integrates international portfolios and catapults Sun Pharma into the elite tier of the top twenty-five global pharmaceutical entities. Industry analysts note that the strategic merger significantly expands the company's global footprint, enhances its product pipeline, and strengthens its competitive position across international healthcare and pharmaceutical markets. Integration teams are already beginning the process of combining operations to realize projected synergies.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObWZ6R2k2ekRwSzliRGhVQzNvRkh1RTlNTDNjVXhCZmxBdzNsTUE4aERGNGdWTnhmVll3X2gzYzN2eHg0OTdNRF9TRlZYNGdaclpzdmtsWk85OU1WdHJ4ZllnNUg3M0Mxa2pCVW1scm9peVFsRklRT0MtNHNTcUN6ZmlOcDA4YzBsU1NpTk8yZlZjaFRoQnA0eFZ1NFZ0Qmd3NzNwN2FVTjAxcnF0ajU5dU9EX3NHYm5jc2Zld3ZkM3JhUVRWT1VWV2oydnNMT1BpNmxKTEZNUG1NMFhO0gHiAUFVX3lxTE92SU1QcjRoM1JyMXBKcC1zdVV4dDI1WmxSZUFkR1ZpRi1EclU5XzRZVU5YVjdncmZQMlRsblhFSHZTcUcwQTRNZ0tHcjRPbkF1MmhZNE1FdFJEM1BMdzF2S1FWN0NmVUJ3anpjQmZpaWJVZlpMOF92al9NelBtLVcxeV94bFRzdy1fbFQ0SU42M0QyLUYwOEdjNnJqR3dZNzRoZU9mR2ZtVkNUckZpdXZBLW5lWU9kS3NHOGNSSWhVQzltWHU3MVM4UzNDZTZyVWV2UUhSMC11N00tVkJsYXJ0REE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Evening",
+      "category": "Finance & Markets",
+      "headline": "Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dispute - Forbes",
+      "newsletter_summary": "Reliance Industries, led by billionaire Mukesh Ambani, has agreed to pay one point seven billion dollars to settle a long-standing Krishna-Godavari basin gas dispute with the central government. The Supreme Court lauded the mediation process that led to an amicable resolution.",
+      "deep_dive_audio_script": "Turning to corporate and legal developments in India, billionaire Mukesh Ambani's Reliance Industries has agreed to pay one point seven billion dollars to the central government to fully resolve the prolonged Krishna-Godavari basin gas migration dispute. The Supreme Court of India praised the successful mediation process that allowed both parties to arrive at an amicable settlement, bringing an end to years of complex litigation. Legal experts highlight that the resolution removes a major financial overhang for Reliance Industries while securing substantial compensation for the national exchequer. Both the government and corporate representatives submitted formal filings confirming the successful closure of the dispute.",
+      "source_name": "Forbes",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFJrUWZHM1lHOEFlOU15OGtQcmV2dkNpdldJQThLdlk5V2ZQckFlV0dDVERwYzV2XzU0V0lMT21keVdmd3FwSHhSVnFzYUwwU2lOaFp1djRwZjZJa3lrN2RPenVXUjg2MldzbzF0OTZOWDZUOGU3R1Z1SXdyeHlITnZEYWxTZ1dydGdMQzJrcmpCRmZNRlJZMHZ2UnZ0dlFndUwyTXBzdTViUGZSWmFKT0tzd1hfa0tkWURVV0NRNjl0Q1h2YXBCaG41ZkdvOFRYYWlJ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Evening",
+      "category": "Finance & Markets",
+      "headline": "RBI Cancels Registration Certificate For 36 NBFCs: Check Full List - NDTV Profit",
+      "newsletter_summary": "The Reserve Bank of India has canceled the registration certificates of thirty-six non-banking financial companies across the country. The regulatory action is part of ongoing efforts to enforce compliance and streamline the financial sector.",
+      "deep_dive_audio_script": "In banking and regulatory news, the Reserve Bank of India has announced the cancellation of registration certificates for thirty-six non-banking financial companies. The central bank implemented these regulatory cancellations as part of its ongoing supervisory mandate to clean up the financial sector and ensure strict adherence to statutory norms. Affected entities are barred from conducting financial intermediation activities following the revocation. Financial analysts advise investors and borrowers to verify the updated regulatory status of lending institutions against the official list published by the central banking authority.",
+      "source_name": "NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU25FZWY1c1ZsUG9lY2ViQTNUdktlYi1UNkx4SHdwRXZfbVVOWEltdzU3MWFvNWtJRkc5ZXR3V0x3STE1VWpVR2tEdVhxcmFBN0xNTnBnV0tEaEdQcEJncGVOcjRpUVNoVTVSZWo0MWlWZzlYV3NDLUx4aUNCUHNMdENKX2M0aFBDamd4MHdxaElqS2ZzTWs4QTVmWWo2WTdmY24xRlo0U0k0NS1NVlZV0gG3AUFVX3lxTE5rZG1zQ0toYW42UVNseEo2dFB6TzcwYnZNaFV3VVFIdVFvb0pSSWRzcTlJaVZ2UWtRQW1pZEdiMWFKcm43TW9OejQ2di1DUnd1bEtYdkRacVRTNjJKSEdoNkxfaDFUMmJEYUM3NEI2Vk9VV2hPSWw4S0FScHJZY0lxdmhkVjh2c0d2MzZIZm5OOE1GLV9ld2ZENjk3NEt3b2JtTTluemFVVTBJZTR3WFBCR1NmQWoyUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Walking a fine line: Hezbollah and government positions harden in Lebanon - Al Jazeera",
+      "newsletter_summary": "Political tensions in Lebanon have escalated as Hezbollah and government authorities adopt increasingly rigid positions regarding the disarmament of the group. Protests and road blockades by supporters highlight the growing domestic friction amid international pressure.",
+      "deep_dive_audio_script": "In regional security updates from Lebanon, political positions between government authorities and Hezbollah have hardened significantly over demands to disarm the militant group. Supporters of Hezbollah recently staged widespread protests and blocked key roads for hours in a powerful show of force against state-backed initiatives. International actors, including Western governments, have been pushing for a stringent crackdown on armed non-state actors within the country. However, domestic analysts warn that these competing pressures are pushing Lebanon toward a critical political showdown, threatening fragile stability as government and militia leaders refuse to compromise.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHBmUVJhLURLenhJYUhzODd0d1U0VFVlM192Y1RSQXZhWU9Nbm05dnJncWNiZkx0MjQ5LUh4emxscnhPeEd3UkM0aFBHSTBzWFZtVkpEaVFnNVNsdEhXN05uTWlJOHFXcUY1LXhRa2pCTWJSTURqS3pFY0dRMHBiSE5DMGZUclRYdm1WbVRZRkTSAZYBQVVfeXFMT2ZFalQ4ZFhKUDNkMUVscWVOLXNEanRyMU9LWmo0STFaUC1iazY1eHVfM3l6S0dFcWFWQ1hCMGJqdzQwZzc2VUV5TUNHc0ZKWG9ZQ0p0VlFhRU9KemVMUHppdGZHbkFEWW5TVkRKVE9NLUE1SVlaTk9SV1dOUmY2enVGRGdoeTJtWC1MSVpZQlRpaFF3Y2h3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "US deploys radiation-detecting aircraft to Europe after explosion at Russian nuclear site: Report - The Times of India",
+      "newsletter_summary": "The United States has deployed specialized radiation-detecting aircraft to Europe following a deadly explosion at a Russian nuclear facility. The blast reportedly claimed the lives of six individuals, including prominent scientists working on experimental military technologies.",
+      "deep_dive_audio_script": "Turning to international security, the United States has deployed specialized radiation-detecting reconnaissance aircraft to Europe following a catastrophic explosion at a nuclear testing site in Russia. Investigative reports and official documents indicate that the blast resulted in the deaths of six people, among them leading scientists who were developing experimental military technologies. Although authorities are monitoring atmospheric radiation levels closely across the region, international intelligence agencies are attempting to verify the precise nature of the accident and assess any potential transboundary environmental hazards resulting from the nuclear site explosion.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM2NFUUtUby0zTFUtSFkzNGlCRHduUnBXQ1ZGTExiZWdOUTEwUHNISkp5bnJqNFAteWZ3TVhJUGNIc3Bjb21iQTAzejdrWnJTZjZNWEJMeUFHZUluY2ljanlvZnk3WE9ranc2Y0NGeHRnZVU5ZVMyMkhFV0h4c1g3d002cFFXb21rY3RYZms4VnRFOUVONlRaTDlhNXJ0SUVwZDJLNmdFX3FaVm0xNHA0MnNlYVU0djBEWGxrZWdqQW9sbW9sa1MzaXJ0MDRtR1ZzbXFkNUswNmtNemJDczBnNDRtVU4yQjB1UW54dDF5NHZoNFZMTGN6d1g2eVUtcGJa?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "With a potential shutdown looming, Senate will vote on government funding bill - Forex Factory",
+      "newsletter_summary": "The United States Senate is scheduled to vote on a short-term government funding bill to avert an impending federal shutdown. Lawmakers are working urgently to pass the legislation before funding deadlines expire.",
+      "deep_dive_audio_script": "In United States federal politics, the Senate is moving closer to a critical vote on a short-term government funding bill designed to avert an impending federal shutdown. Lawmakers in Washington have been locked in intense negotiations to secure enough bipartisan support to keep federal agencies operational before funding deadlines expire. While congressional leaders express cautious optimism about passing the stopgap measure, financial markets and government employees are closely monitoring the legislative proceedings to ensure continuity of public services and avoid economic disruptions.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWks2N3VPRDA0YTlsaTAtN1hVVU1uUDV0Q09QdDh4Ui1vckpDOEU3a3RSSldJRUpmWjNjS1NBVWJLUGVBcHRSdGM1YjNXNGF1LWd6Q2RXb0U0c3AzT3ZmQnBjOUNPQUJJMWh2am5RU1FiNmNfcUxLWnJxSzFHWF9xUy1mNXpwYTMtZ0I5N0piOGJFclE1X2xR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Evening",
+      "category": "India",
+      "headline": "Dholavira in Gujarat recognised as ‘Best Tourism Village 2026’ by UN Tourism - The Hindu",
+      "newsletter_summary": "The Harappan site of Dholavira in Gujarat has been officially honored as the Best Tourism Village for twenty-six by UN Tourism. The global recognition highlights community-led efforts in preserving cultural heritage and promoting sustainable rural tourism.",
+      "deep_dive_audio_script": "In positive cultural news from India, the ancient Harappan archaeological site of Dholavira in Gujarat has been officially recognized as the Best Tourism Village for twenty-six by UN Tourism. Selected from communities worldwide advancing sustainable tourism for rural development, Dholavira was praised for its exceptional preservation of Indus Valley civilization heritage and community-led tourism initiatives. State officials and heritage conservationists welcomed the international accolade, noting it will significantly boost cultural tourism, draw global history enthusiasts, and support sustainable economic growth in the surrounding rural region of Kutch.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1o4SXZEYVZZX3hWV2hKMW03ZlJaMUlZVDVWb1JzZGE5aE9UcFJyM0diY08ycFJFdnliNXdwbnJRSlZtNnlpOVdCdm81TU02Rkw3X09SYXVmX0prU2NTMzRoY3VCcFZocHl4Wkxsam5JQ1dCeFg3UkZYZ0NiTDdxVFQwS0NLMzRCZFNpUkFoMDZLQkFNMjJOc29ORmJxSnp4Tm9WZTlHM2JKTmZGeGFsTE1ybU1KNGl0T1BFbENzemRKQ2N5aFF4LVc0bWtjbF9ubkFUZnluT0TSAd8BQVVfeXFMTVN4ZE1ZcXV3RWdyWTZmV3ZZT1dvNy1GLW9feUhYY2xXamd1azdsbUd2OFlWckowQmVtS0x5RjNLMTFHUW5PUURQVHMxTk1IRmpfQWg3LXpvZk1JSy1vMnBOMXplZUVuMnpaY081Z09NVlIxWUZueWpfV1NxWk1ySlNldXZhZDZ6ZWVxWG9USTFzRVJBQkJ3OHRVTWF6WERFM3hTbXlWeVVkY09lT0puM0EyMm1TTklmRzNrSE1aU0tqWWFSUU5qN2RlUjJiZ2xnMXIyMkdaSV9Vd0V4cGlZcw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
+      "newsletter_summary": "Iranian authorities have declared a nationwide public holiday and closure on Saturday to manage severe natural gas shortages and a spreading flu outbreak. The emergency measures are designed to curb energy consumption and protect public health.",
+      "deep_dive_audio_script": "Turning to international developments, authorities in Iran have announced a second consecutive nationwide shutdown scheduled for Saturday to cope with severe domestic natural gas shortages and a rapidly spreading flu outbreak. Government offices, schools, and non-essential businesses will remain closed to curb heavy energy consumption and alleviate pressure on heating grids as winter temperatures drop. Despite holding some of the world's largest natural gas reserves, Iran has faced persistent distribution challenges. Officials hope the emergency closures will conserve energy supplies and reduce public health risks amid the seasonal illness surge.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "\"Disgraceful\": Nobel Laureate Navi Pillay Slams US, Russia Over World Court Attacks - NDTV",
+      "newsletter_summary": "Nobel Peace Prize laureate Navi Pillay has strongly criticized the United States and Russia for launching attacks against the World Court. Pillay condemned the political pressure placed on international judicial institutions during her recent acceptance remarks.",
+      "deep_dive_audio_script": "In global human rights news, Nobel Peace Prize laureate Navi Pillay delivered a sharp critique against major world powers, condemning recent political attacks by the United States and Russia against the World Court. Speaking during her acceptance engagements, Pillay labeled the attempts to undermine international judicial independence as disgraceful. The remarks drew significant international attention, highlighting ongoing friction between global superpowers and international accountability mechanisms. Leaders and civil rights organizations have debated the implications of these judicial confrontations on the future of global diplomacy and the rule of law.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWxPRkIxOVgxaERJS2tXWXlYLWY5RjNUaWh6R0JEVTVpTW10RGZHTkZ3elVqRGo2TkNMb2s2Q2ZlVHJ0QmNCcWtXTGl1SUxGeGVPZnMyU1JhZ0NNbHZ3YVVQTldRdTRieFlLM0lZWnQ2UTFwRXBQeWVUQ2JRUzNhV25uRFlXZWpoRXZ2YV96M3pvNVJDUGtRNS00cGdlOC00eUJEVUpoNE81NjUy0gG0AUFVX3lxTE56a2wyYzF4WV9yaTB2X3oyZl9VRWxlOUZWN0Rud2pPU016SWZvUkFOWkVHZWlHNngzdGVwZWdyaUhLbTN5X0QxOUdRbjNqemtnUGZqWkdXWmlZRjFOQ1c3Nnd1cnVtQmN2UEVrZDZTRjlJSElBckYwaDNZSi1nRGF6d1JSdXhZUE9OVm12SXpJcExTV3Z5TVZ1VUtib2tLa0xLQmpPZEw2bnowbUs3MGR4TDlGVw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "US House votes again to end war on Iran, with support of four Republicans - Al Jazeera",
+      "newsletter_summary": "The United States House of Representatives has passed a bipartisan resolution directing the executive branch to withdraw military forces from conflict with Iran. Four Republican lawmakers crossed party lines to support the war powers measure.",
+      "deep_dive_audio_script": "Concluding our evening briefing with US legislative developments, the House of Representatives has successfully passed a war powers resolution directing the withdrawal of United States forces from military conflict with Iran. The legislative measure gained crucial bipartisan momentum when four Republican lawmakers joined Democratic colleagues to rebuke presidential military authorities. The vote reflects deepening congressional concerns regarding unauthorized foreign engagements and budgetary priorities. The resolution now heads to further legislative review as lawmakers continue asserting constitutional oversight over foreign military operations in the Middle East.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAboBQVVfeXFMTUdqSWZWenh0WnAtVktwa3I0RWhWLVJOd3VuOHJpUXlIZDVXdWl1ZThIaVJucE0zdWZwbnZfQUl2OVZhNUNmb1ptUjhEZEdWdDBxa3M5YjFnemp0UEQ4Ni1KN2Q1amRnRXNjaTUybV92Y2VJTHU0cFBmVE9WRDV0SWpUZlZFdEdVQzMtc0U0dzctOGViQjdXSmdMLVVKRlBwQkUzbUZoSXdYUlRlUEZtdXJJUTFOX3l0clhR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Far right takes power in German state for first time since World War Two - BBC",
+      "newsletter_summary": "The far-right Alternative for Germany party has taken power in a German state for the first time since World War Two, winning a historic victory in Saxony-Anhalt. The breakthrough shatters decades of political firewalls established by mainstream parties and immediately triggers regional moves to cancel public broadcaster contracts.",
+      "deep_dive_audio_script": "In a momentous and highly controversial political development, the far-right Alternative for Germany party has officially taken power in a German state for the first time since World War Two. This stunning electoral victory in Saxony-Anhalt has shattered the long-standing political firewall maintained by mainstream parties, sending shockwaves through Berlin and European capitals alike. Critics and political analysts are deeply concerned about the democratic implications, especially as the newly empowered regional government moves swiftly to cancel contracts with public broadcasters. Mainstream leaders are facing intense scrutiny over how this breakthrough was enabled, signaling a profound shift in Germany's political landscape as far-right populist movements gain institutional leverage.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "'High degree of caution': Canada urges citizens to 'avoid all travels' to Pakistan after Riko Diq attack - The Times of India",
+      "newsletter_summary": "Canada has advised its citizens to avoid all travel to Pakistan following a militant attack at the Reko Diq mine in Balochistan. The violent incident resulted in eight deaths, including foreign nationals, placing mounting pressure on local security forces and international investment projects.",
+      "deep_dive_audio_script": "International travel advisories have escalated sharply as Canada urges its citizens to avoid all travel to Pakistan following a deadly militant assault on the Reko Diq mine in Balochistan. The attack resulted in eight fatalities, including foreign workers and South African nationals, dealing a severe blow to regional security and major economic projects. In response to the escalating violence, foreign governments are implementing stringent travel restrictions, while Pakistani authorities face intense pressure from international investors to secure critical infrastructure and restore confidence in the region's stability amidst ongoing security challenges.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUVVQWTZ5aEtoZGRwOGlPaFpXb25QVlhBVFRkcUp6T2YxcG52YlJQZ1RZNW5UcFZIRmFtWXh5U1ZzbW5KVkNUd1YzYlctRjR0dGlSSWRxZk13d3dybVlVUDNzRUN2eW9iY2xkNnBORWR3TlJia0N2TTJsU2hlRDlUTXZxS0plNUFFMm5DS0s4dE1keUxiTkFNTUxqbG1qc2x2TWJxQ1ZsTU04enlFc2c2OHZiX19FZXEyOXU5SjdkcUFpdVl5a3Ryb0Q0ODdtbDJTNHJEdVMwV2xxVUhPc3dlNFI2X3d2b3RJc1E5TFV0NGMwV0JGSWRyZWFuQUlvZDRjdm5hekQ0YmZGcDlxc2c?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Evening",
+  "new_stories_count": 19
+}

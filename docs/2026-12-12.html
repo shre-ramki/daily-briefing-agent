@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 12, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>Unseated Israeli PM Netanyahu calls for protests against Eisenkot - Al Jazeera</span> <span>•</span> <span>Akhilesh Yadav-Rahul Gandhi&#x27;s &#x27;Hare Ram, Hare Krishna&#x27; Chants Target Core BJP Voters In UP - NDTV</span> <span>•</span> <span>Supriya Sule Maharashtra CM Buzz: Fadnavis Open To NCP (SP) Joining Mahayuti, Party Leaders Rally Behind &#x27;T - News18</span> <span>•</span> <span>India-Bangladesh Ganga treaty expires; deadlock continues - The Hindu</span> <span>•</span> <span>Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s - The Hindu</span> <span>•</span> <span>Coalition destroys two Houthi drones targeting Riyadh, southern region - Arab News</span> <span>•</span> <span>Trump says Russia&#x27;s Putin has agreed to a holiday ceasefire - Reuters</span> <span>•</span> <span>Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - Moneycontrol.com</span> <span>•</span> <span>Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dispute - Forbes</span> <span>•</span> <span>RBI Cancels Registration Certificate For 36 NBFCs: Check Full List - NDTV Profit</span> <span>•</span> <span>Walking a fine line: Hezbollah and government positions harden in Lebanon - Al Jazeera</span> <span>•</span> <span>US deploys radiation-detecting aircraft to Europe after explosion at Russian nuclear site: Report - The Times of India</span> <span>•</span> <span>With a potential shutdown looming, Senate will vote on government funding bill - Forex Factory</span> <span>•</span> <span>Dholavira in Gujarat recognised as ‘Best Tourism Village 2026’ by UN Tourism - The Hindu</span> <span>•</span> <span>Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters</span> <span>•</span> <span>&quot;Disgraceful&quot;: Nobel Laureate Navi Pillay Slams US, Russia Over World Court Attacks - NDTV</span> <span>•</span> <span>US House votes again to end war on Iran, with support of four Republicans - Al Jazeera</span> <span>•</span> <span>Far right takes power in German state for first time since World War Two - BBC</span> <span>•</span> <span>&#x27;High degree of caution&#x27;: Canada urges citizens to &#x27;avoid all travels&#x27; to Pakistan after Riko Diq attack - The Times of India</span> <span>•</span> <span>Unseated Israeli PM Netanyahu calls for protests against Eisenkot - Al Jazeera</span> <span>•</span> <span>Akhilesh Yadav-Rahul Gandhi&#x27;s &#x27;Hare Ram, Hare Krishna&#x27; Chants Target Core BJP Voters In UP - NDTV</span> <span>•</span> <span>Supriya Sule Maharashtra CM Buzz: Fadnavis Open To NCP (SP) Joining Mahayuti, Party Leaders Rally Behind &#x27;T - News18</span> <span>•</span> <span>India-Bangladesh Ganga treaty expires; deadlock continues - The Hindu</span> <span>•</span> <span>Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s - The Hindu</span> <span>•</span> <span>Coalition destroys two Houthi drones targeting Riyadh, southern region - Arab News</span> <span>•</span> <span>Trump says Russia&#x27;s Putin has agreed to a holiday ceasefire - Reuters</span> <span>•</span> <span>Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - Moneycontrol.com</span> <span>•</span> <span>Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dispute - Forbes</span> <span>•</span> <span>RBI Cancels Registration Certificate For 36 NBFCs: Check Full List - NDTV Profit</span> <span>•</span> <span>Walking a fine line: Hezbollah and government positions harden in Lebanon - Al Jazeera</span> <span>•</span> <span>US deploys radiation-detecting aircraft to Europe after explosion at Russian nuclear site: Report - The Times of India</span> <span>•</span> <span>With a potential shutdown looming, Senate will vote on government funding bill - Forex Factory</span> <span>•</span> <span>Dholavira in Gujarat recognised as ‘Best Tourism Village 2026’ by UN Tourism - The Hindu</span> <span>•</span> <span>Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters</span> <span>•</span> <span>&quot;Disgraceful&quot;: Nobel Laureate Navi Pillay Slams US, Russia Over World Court Attacks - NDTV</span> <span>•</span> <span>US House votes again to end war on Iran, with support of four Republicans - Al Jazeera</span> <span>•</span> <span>Far right takes power in German state for first time since World War Two - BBC</span> <span>•</span> <span>&#x27;High degree of caution&#x27;: Canada urges citizens to &#x27;avoid all travels&#x27; to Pakistan after Riko Diq attack - The Times of India</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 12, 2026 · Evening Desk · 19 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-12.html" selected>2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Your comprehensive evening briefing on major global diplomacy, domestic political shifts, economic developments, and international security updates.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-12/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good evening, and welcome to your daily news briefing for December 12, 2026. Starting with international politics, unseated Israeli prime minister Benjamin Netanyahu has called for mass protests against Gadi Eisenkot, who recently took over as the new prime minister. In Indian domestic politics, opposition leaders Akhilesh Yadav and Rahul Gandhi drew attention with Hare Ram and Hare Krishna chants during a Mathura rally, targeting core BJP voters in Uttar Pradesh. Meanwhile, in Maharashtra political circles, Devendra Fadnavis stated openness to an NCP-SP alliance, sparking buzz around Supriya Sule possibly taking the chief minister role. In bilateral relations, the India-Bangladesh Ganga water treaty has officially expired, leaving a diplomatic deadlock as renewal talks have yet to properly begin. In cybersecurity, Nigerian authorities confirmed a massive data breach exposing sensitive travel documents and passports of world leaders, including Prime Minister Narendra Modi. In the Middle East, the Saudi-led coalition successfully intercepted and destroyed two Houthi drones targeting Riyadh and the southern region. On the Russia-Ukraine front, President Trump announced that Vladimir Putin has agreed to a holiday ceasefire. In corporate and finance news, Sun Pharma completed a massive eleven point seven five billion dollar acquisition of Organon, establishing itself among the top twenty-five global pharmaceutical entities. Similarly, Mukesh Ambani&#x27;s Reliance Industries agreed to pay one point seven billion dollars to settle a long-standing Krishna-Godavari basin gas dispute with the Indian government. The Reserve Bank of India canceled registration certificates for thirty-six non-banking financial companies. In Lebanon, tensions escalated as Hezbollah and government positions hardened over the refusal to surrender arms. In European security developments, the United States deployed radiation-detecting aircraft following an explosion at a Russian nuclear site that claimed six lives, including two scientists. In US federal politics, the Senate is advancing a short-term funding bill to avert a government shutdown. On the cultural and tourism front, Dholavira in Gujarat has been officially recognized as the Best Tourism Village for twenty-six by UN Tourism. In Iran, authorities announced a second nationwide shutdown on Saturday to combat severe natural gas shortages and a spreading flu outbreak. Lastly, Nobel laureate Navi Pillay strongly criticized the United States and Russia for attacks on the World Court, while the US House of Representatives passed a bipartisan resolution seeking to end military actions involving Iran.
+
+Moving to major global political developments, the far right has taken power in a German state for the first time since World War Two, marking a stunning breakthrough for the Alternative for Germany party in Saxony-Anhalt and shattering traditional political firewalls across the country. Meanwhile, in international security updates, the Canadian government has urged its citizens to avoid all travel to Pakistan following a deadly militant attack at the Reko Diq mine site in Balochistan that claimed multiple lives, including foreign nationals, prompting heightened caution and travel warnings globally.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 19 of 19 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Evening" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Unseated Israeli PM Netanyahu calls for protests against Eisenkot - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Unseated Israeli PM Netanyahu calls for protests against Eisenkot - Al Jazeera</h2>
+              <p>Ousted Israeli Prime Minister Benjamin Netanyahu is reportedly calling for nationwide protests against Gadi Eisenkot, who has assumed leadership. The political transition follows significant shifts in the Israeli parliament, with Eisenkot vowing to chart a new path forward amidst ongoing regional tensions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_1.mp3" data-audio-title="Story #1: Unseated Israeli PM Netanyahu calls for protests against Eisenkot - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHVKbzNXV1VhNDM1NE1ESHVkajdjeDRnc2J0M2ZHZFZfUDNKOXFfTnV0TGx0ek1vZTkzZlBFd0V4R1pLcFl2MFpJYk5VTGdYaFNubE1uQ0ladXRNT2FCRGtfZUxYWDNvY2hmcjlHa0htYkstNy1NYTRkVzM2ZG4xVnZydDUxckVuc3BtaTdyM3AyQ1ltVzRVZjNNWWJySkY2VFZta2ZaeVHSAa4BQVVfeXFMT0dEWmJEeS1IaTdOXzFlZmJsaDhrU05yU0czYTIwUFl4MWVqQkdXNV9mTGtDMW5TQ2JYYm9ySnJwTU14Y1BtSEM3Y2hOYUNQMFZXd2JPQUlZdTNaQnFfVTlFazNmX04tX29yT19xTktpY21sVkx6S2VIcVpka3J5QTlRX0lZa3NuU2pMQTlkN2ZuRUVjTUJnbHlQemN5RkZxbmNDMElyVmVZMS01UWFn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>Good evening. We begin today in Israel, where unseated prime minister Benjamin Netanyahu has publicly called for protests against his successor, Gadi Eisenkot. Following a dramatic shift in leadership, Netanyahu is positioning himself in fierce opposition and plotting a political comeback. Meanwhile, Eisenkot, whose family background and military history have commanded considerable attention, has promised to write a completely new chapter for the nation. Observers note that this brewing political confrontation could dramatically reshape the domestic landscape in Israel as the new administration attempts to consolidate power amid ongoing regional volatility. We will continue tracking how these protests unfold across major cities in the coming days.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="India" data-slot="Evening" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Akhilesh Yadav-Rahul Gandhi&#x27;s &#x27;Hare Ram, Hare Krishna&#x27; Chants Target Core BJP Voters In UP - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#2 · India</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Akhilesh Yadav-Rahul Gandhi&#x27;s &#x27;Hare Ram, Hare Krishna&#x27; Chants Target Core BJP Voters In UP - NDTV</h2>
+              <p>Opposition leaders Akhilesh Yadav and Rahul Gandhi utilized religious chants during a political rally in Mathura to connect with traditional voter bases in Uttar Pradesh. During the event, Gandhi also criticized the ruling administration on youth employment and promised to repeal the Banke Bihari Temple acquisition law.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_2.mp3" data-audio-title="Story #2: Akhilesh Yadav-Rahul Gandhi&#x27;s &#x27;Hare Ram, Hare Krishna&#x27; Chants Target Core BJP Voters In UP - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjVnY1lBSTYtWFRzREw5NG83em1icUVmWEI1YzF5bEcwUkRjRVZpN0o5TEt4UTJIYzFmY3pEY0VqeFp6bVJzajRqWkQxMDNZOU1WbDhwbl9rd0tVNUhJUHNCOHRKRTM2dWo2N3cxOFI3MWZWR3ljb1Y0ejliRzVEbGI0QlJfYl9NK2lvUXhZMmFhald6cTdvT2ktQWlCbnFJSDdwc0xwWXl4MXlkM3pKTGJxLVludHFKSGNKTF9TWGZWX0pqU1dxQV91NElORlM0QlVHYmRyc0VObUNYVHQxamxMSm10LW5IQ1lEVzFB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Shifting to Indian domestic politics, opposition leaders Akhilesh Yadav and Rahul Gandhi made waves during a joint rally in Uttar Pradesh by incorporating Hare Ram and Hare Krishna chants into their speeches. Speaking in Mathura, Gandhi strongly criticized the central government, claiming that policies under Prime Minister Narendra Modi have ruined the future of the nation&#x27;s youth and accusing authorities of vote manipulation. In addition to targeting core political demographics, Gandhi made a specific electoral promise to scrap the Banke Bihari Temple acquisition law if the Congress party comes to power in the state. Political analysts see this rhetoric as a direct effort to challenge the ruling party&#x27;s hold on traditional religious constituencies ahead of upcoming electoral battles in Uttar Pradesh.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="India" data-slot="Evening" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Supriya Sule Maharashtra CM Buzz: Fadnavis Open To NCP (SP) Joining Mahayuti, Party Leaders Rally Behind &#x27;T - News18" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · India</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">News18</div>
+              <h2>Supriya Sule Maharashtra CM Buzz: Fadnavis Open To NCP (SP) Joining Mahayuti, Party Leaders Rally Behind &#x27;T - News18</h2>
+              <p>Political speculation in Maharashtra has intensified after senior BJP leader Devendra Fadnavis expressed openness toward the NCP (SP) joining the ruling Mahayuti coalition. Reports suggest that discussions involve positioning Supriya Sule as chief minister, causing mixed reactions among existing alliance partners.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_3.mp3" data-audio-title="Story #3: Supriya Sule Maharashtra CM Buzz: Fadnavis Open To NCP (SP) Joining Mahayuti, Party Leaders Rally Behind &#x27;T - News18" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWmZlamxoR29tQ2pWUWR2WmMwMnVUalR3MDNXWG1SREQzV0E5QUd4dDkxa1FCR1dka3otSXVTdDhPbnNjam8wZy15Y1NCTlNrN1h5ckpEUWwyT28xcVVmVW1BejFOa01ENTI5RlV3YVlKZkMxUDA2dHAzbG42OXJZQVNJNkRoME1qaV9zUTFrajZ3NzZQNE5iRjlfMTB5UjFJLW1MYjIxdkNfM25panJrTllXVFJId2xrZF8zUTdIN01CWmRZckhhSGx6d2NTQVhnRmRlalhzQU9vN041eUlsV3RpdmxJVVo20gHuAUFVX3lxTE9uR0dnMGxPeGtpWTJTWC0wMjVncURzcE9iWGgxVnQ0RU0ybWJ4WTBlZnIzVVdrOUZBYlNIOVczNDZWSmYtRmlGN1ptU1hVVzNUV3hldi1SaDNTRV9sckk2dEpHSTVibm5JU2VDWDlUVWRUcGplS1RBWlF5ajFlY2VIQko1RGlYcTdoMDloOC1IS0pkeTM0RUIyLXQza3hsQzdmdnBXV1dyUk0xT3Rza2FRX0tlZGd5em94QURXUkdVWVJJNVVQb09XSjRiT2lWRjFnQW90S3p4U2ZMOWlTcG50VU9FNjlXc3ZmZTE4MEE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>In Maharashtra, political corridors are buzzing with speculation following comments from senior Bharatiya Janata Party leader Devendra Fadnavis indicating openness to the Nationalist Congress Party faction led by Sharad Pawar joining the ruling Mahayuti alliance. According to reports, a potential realignment could involve positioning Supriya Sule as the state&#x27;s chief minister in exchange for the party joining forces with the current government. This development has reportedly created friction and unease within the existing coalition partners, including the Shinde Sena and other factions, who are concerned about shrinking political space and power dynamics within the state administration. Leaders from various camps are currently holding discussions as political alignments continue to evolve rapidly in Mumbai.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="World" data-slot="Evening" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India-Bangladesh Ganga treaty expires; deadlock continues - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#4 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>India-Bangladesh Ganga treaty expires; deadlock continues - The Hindu</h2>
+              <p>The landmark India-Bangladesh Ganga water sharing treaty has officially expired without a renewal agreement in place. While diplomatic discussions remain deadlocked, experts emphasize that water flow to Bangladesh will continue as both nations work toward a new framework.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_4.mp3" data-audio-title="Story #4: India-Bangladesh Ganga treaty expires; deadlock continues - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkFSczFPOElvTHZpUGFvaUxydkVXM0E2a25vdG9Pd05uVWpoVU04Sjdvb0hNU2ZROG9Bc2ZsXzcyemI3N2V6VTNoZHFwT0VrVHVYUGk3S2M0MGFnLURKMXNWeGI3X012WEtmdjFobl9jYWNuYTFzeWVMdERZTGxYT1kxYVNtdkp3bGhuTEFTSlJjaElnZWhRaHZwa0QwTEhiZWpYTnVQeXhoSDZjRHF5Y1ZfSlVUd9IBvAFBVV95cUxPVzBSVmlRZjd3dy1tU3RzMWUwUmRyM1JwTkZFNkxuaGVRYlBuM1oyUzJodU80VElqdy1zdUF0eG1IWlZPaldlNUV5VTE0UXZKUUdGRUp5Q1J6QnhlUXh1UktCempmZWVScHhCWVpkbmw4ekVzaFItN1V5a2dzb2Q3cEVPNUd2VF83ZmM3UTlmQ1Q3U0w3WG1zdzJQY01KNmZON3RHWTY3ZEQ1ZHY1eVZDYnhybUhPQVpHTVFfTA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>Turning to international diplomacy, the long-standing Ganga water sharing treaty between India and Bangladesh has officially expired, and a diplomatic deadlock currently persists regarding its renewal. The landmark agreement, which has governed water distribution for decades, lapsed while formal talks between the two neighboring countries have yet to fully commence. Experts and political figures have urged that vital water resource agreements should not fall victim to broader political differences. Meanwhile, environmental analysts indicate that water flow downstream toward Bangladesh is expected to continue uninterrupted while both governments negotiate a revised framework incorporating necessary guarantee clauses from earlier pacts.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="Tech &amp; AI" data-slot="Evening" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · Tech &amp; AI</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s - The Hindu</h2>
+              <p>Nigerian authorities have verified a significant cybersecurity breach involving border control systems that leaked international travel documents. The compromised data reportedly includes passport details of high-profile global figures such as Indian Prime Minister Narendra Modi, UK royals, and technology leaders.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_5.mp3" data-audio-title="Story #5: Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxOaUZJTnBiSEVlRUpfN214Z0tISmliVVJseHJaYUJaaEFRTTh2NDNadkpNVVNjaUtiTTQ5ZGY4dFBqYlZ5MUtHcW1jd3RPbFZTRjRpUGlOaTVOcnRUOHN0b0NEQXlQamdOQmtzUVNqdWprQl9RRWdWcGFSQWN1cWJpS2QweVdQd3c4WDBOTUgtcnJlbUIxc0d3WklPSW04V29OVnRaV1VFNGd2eVVINGk2Z3d1bnhzRDJlYnZ6TmpSZ0dNRVdMWVJkVnpQVUtIR09pMFRmQVJ1cEp0SWhSWGpLb3ZSSkoxUGpvTWFrdDNwOVNtWGZfWHYw0gH-AUFVX3lxTE1HVDc4M3Fid0FRZEtHN1U4bENEUzU3UFFQbWNYUm9XU0Nnb3JPV0d6NWhvaXZSajBYZXE4RUdVUTRCVk82Qi1MT1Q1R3cybjVsaVA5YnlGV21pUnVDcm5hWV9NLUxhWS1YNnA0ZTROWThUV3VHSFBydWJFai1WNUt1NFd4bzk5eDZ6NHdJRWhvUVc3WmV3di1kZW94YlZpMGZNdWttNjZSdF81Q3V6cU1VOHZxdHd4aDNwOFN6Z2NGbGFLSkVYenJpbkktYk5Xcks2WDRId2xELTdwbGNpb3hPeWtRX2dXWVFqeVNTOV9wNUpGd0tQazhtRzVrVzV3?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>In cybersecurity news, authorities in Nigeria have officially confirmed a massive and severe data breach affecting international border management systems. The security failure resulted in the online exposure of confidential travel documents and passport details belonging to several high-profile world leaders and public figures, including Indian Prime Minister Narendra Modi, members of the British royal family, and prominent technology executives. Security experts have warned that the leak presents significant international security implications and highlights vulnerabilities in digitized state border infrastructure. Governments and intelligence agencies worldwide are currently assessing the extent of the exposure to prevent potential misuse of the leaked identification data.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="World" data-slot="Evening" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Coalition destroys two Houthi drones targeting Riyadh, southern region - Arab News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Arab News</div>
+              <h2>Coalition destroys two Houthi drones targeting Riyadh, southern region - Arab News</h2>
+              <p>The Saudi-led coalition successfully intercepted and destroyed two explosive-laden drones launched toward Riyadh and the southern region. The incident follows heightened regional threats against critical infrastructure, including major Saudi ports and capital towers.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_6.mp3" data-audio-title="Story #6: Coalition destroys two Houthi drones targeting Riyadh, southern region - Arab News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxORjdlSnR0emZyVHpHQ0dxa2U5ai1PV1V2MlNwdHJldERnNUFUay1TOU1peERPcjB6YkZFLTNOMzhKdGExbl9NdlRPNldZdGJvMFNrdzlvNERyQmF4dFk3c2NkdXRobFhLazFNWlF3d3dVUWMzN0JVYl92aUp2aXZ2YW52SWlpdUJrdUxHS0hZamw0Qm9WQ0hWRWNjRF85TVIwdjdTMjFMQ3lsMTllTWNqTERRZ19RZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>Moving to security developments in the Middle East, the Saudi-led coalition announced the successful interception and destruction of two hostile drones targeting the capital city of Riyadh and the southern region of the kingdom. This aerial attack follows a series of direct threats from Yemen-based Houthi forces aimed at iconic skyscrapers, commercial towers, and critical port infrastructure in Saudi Arabia. Regional defense forces remain on high alert as coalition forces bolster security measures to protect civilian areas and strategic economic installations from ongoing drone and missile incursions originating across the border.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="World" data-slot="Evening" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump says Russia&#x27;s Putin has agreed to a holiday ceasefire - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Trump says Russia&#x27;s Putin has agreed to a holiday ceasefire - Reuters</h2>
+              <p>US President Trump announced that Russian leader Vladimir Putin has agreed to implement a holiday ceasefire in Ukraine. The development follows high-level phone discussions between the leaders addressing the ongoing conflict and potential temporary cessation of hostilities.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_7.mp3" data-audio-title="Story #7: Trump says Russia&#x27;s Putin has agreed to a holiday ceasefire - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>In international diplomacy, United States President Trump stated that Russian President Vladimir Putin has agreed to implement a temporary holiday ceasefire concerning the ongoing war in Ukraine. The agreement emerged following direct telephone talks between the two leaders aimed at negotiating a pause in hostilities during the festive season. While international observers and diplomatic teams are carefully examining the terms and enforcement mechanisms of the proposed ceasefire, the announcement marks a notable development in diplomatic efforts surrounding the protracted conflict in Eastern Europe.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - Moneycontrol.com</h2>
+              <p>Sun Pharmaceutical Industries has finalized its massive eleven point seven five billion dollar acquisition of Organon. The major transaction successfully establishes the Indian pharmaceutical giant among the top twenty-five global healthcare companies worldwide.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_8.mp3" data-audio-title="Story #8: Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxObWZ6R2k2ekRwSzliRGhVQzNvRkh1RTlNTDNjVXhCZmxBdzNsTUE4aERGNGdWTnhmVll3X2gzYzN2eHg0OTdNRF9TRlZYNGdaclpzdmtsWk85OU1WdHJ4ZllnNUg3M0Mxa2pCVW1scm9peVFsRklRT0MtNHNTcUN6ZmlOcDA4YzBsU1NpTk8yZlZjaFRoQnA0eFZ1NFZ0Qmd3NzNwN2FVTjAxcnF0ajU5dU9EX3NHYm5jc2Zld3ZkM3JhUVRWT1VWV2oydnNMT1BpNmxKTEZNUG1NMFhO0gHiAUFVX3lxTE92SU1QcjRoM1JyMXBKcC1zdVV4dDI1WmxSZUFkR1ZpRi1EclU5XzRZVU5YVjdncmZQMlRsblhFSHZTcUcwQTRNZ0tHcjRPbkF1MmhZNE1FdFJEM1BMdzF2S1FWN0NmVUJ3anpjQmZpaWJVZlpMOF92al9NelBtLVcxeV94bFRzdy1fbFQ0SU42M0QyLUYwOEdjNnJqR3dZNzRoZU9mR2ZtVkNUckZpdXZBLW5lWU9kS3NHOGNSSWhVQzltWHU3MVM4UzNDZTZyVWV2UUhSMC11N00tVkJsYXJ0REE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>In corporate finance, Sun Pharmaceutical Industries has officially completed its multi-billion-dollar acquisition of Organon, valued at eleven point seven five billion dollars. This monumental transaction successfully integrates international portfolios and catapults Sun Pharma into the elite tier of the top twenty-five global pharmaceutical entities. Industry analysts note that the strategic merger significantly expands the company&#x27;s global footprint, enhances its product pipeline, and strengthens its competitive position across international healthcare and pharmaceutical markets. Integration teams are already beginning the process of combining operations to realize projected synergies.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dispute - Forbes" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Forbes</div>
+              <h2>Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dispute - Forbes</h2>
+              <p>Reliance Industries, led by billionaire Mukesh Ambani, has agreed to pay one point seven billion dollars to settle a long-standing Krishna-Godavari basin gas dispute with the central government. The Supreme Court lauded the mediation process that led to an amicable resolution.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_9.mp3" data-audio-title="Story #9: Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dispute - Forbes" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFJrUWZHM1lHOEFlOU15OGtQcmV2dkNpdldJQThLdlk5V2ZQckFlV0dDVERwYzV2XzU0V0lMT21keVdmd3FwSHhSVnFzYUwwU2lOaFp1djRwZjZJa3lrN2RPenVXUjg2MldzbzF0OTZOWDZUOGU3R1Z1SXdyeHlITnZEYWxTZ1dydGdMQzJrcmpCRmZNRlJZMHZ2UnZ0dlFndUwyTXBzdTViUGZSWmFKT0tzd1hfa0tkWURVV0NRNjl0Q1h2YXBCaG41ZkdvOFRYYWlJ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>Turning to corporate and legal developments in India, billionaire Mukesh Ambani&#x27;s Reliance Industries has agreed to pay one point seven billion dollars to the central government to fully resolve the prolonged Krishna-Godavari basin gas migration dispute. The Supreme Court of India praised the successful mediation process that allowed both parties to arrive at an amicable settlement, bringing an end to years of complex litigation. Legal experts highlight that the resolution removes a major financial overhang for Reliance Industries while securing substantial compensation for the national exchequer. Both the government and corporate representatives submitted formal filings confirming the successful closure of the dispute.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="RBI Cancels Registration Certificate For 36 NBFCs: Check Full List - NDTV Profit" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV Profit</div>
+              <h2>RBI Cancels Registration Certificate For 36 NBFCs: Check Full List - NDTV Profit</h2>
+              <p>The Reserve Bank of India has canceled the registration certificates of thirty-six non-banking financial companies across the country. The regulatory action is part of ongoing efforts to enforce compliance and streamline the financial sector.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_10.mp3" data-audio-title="Story #10: RBI Cancels Registration Certificate For 36 NBFCs: Check Full List - NDTV Profit" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPU25FZWY1c1ZsUG9lY2ViQTNUdktlYi1UNkx4SHdwRXZfbVVOWEltdzU3MWFvNWtJRkc5ZXR3V0x3STE1VWpVR2tEdVhxcmFBN0xNTnBnV0tEaEdQcEJncGVOcjRpUVNoVTVSZWo0MWlWZzlYV3NDLUx4aUNCUHNMdENKX2M0aFBDamd4MHdxaElqS2ZzTWs4QTVmWWo2WTdmY24xRlo0U0k0NS1NVlZV0gG3AUFVX3lxTE5rZG1zQ0toYW42UVNseEo2dFB6TzcwYnZNaFV3VVFIdVFvb0pSSWRzcTlJaVZ2UWtRQW1pZEdiMWFKcm43TW9OejQ2di1DUnd1bEtYdkRacVRTNjJKSEdoNkxfaDFUMmJEYUM3NEI2Vk9VV2hPSWw4S0FScHJZY0lxdmhkVjh2c0d2MzZIZm5OOE1GLV9ld2ZENjk3NEt3b2JtTTluemFVVTBJZTR3WFBCR1NmQWoyUQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>In banking and regulatory news, the Reserve Bank of India has announced the cancellation of registration certificates for thirty-six non-banking financial companies. The central bank implemented these regulatory cancellations as part of its ongoing supervisory mandate to clean up the financial sector and ensure strict adherence to statutory norms. Affected entities are barred from conducting financial intermediation activities following the revocation. Financial analysts advise investors and borrowers to verify the updated regulatory status of lending institutions against the official list published by the central banking authority.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="World" data-slot="Evening" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Walking a fine line: Hezbollah and government positions harden in Lebanon - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Walking a fine line: Hezbollah and government positions harden in Lebanon - Al Jazeera</h2>
+              <p>Political tensions in Lebanon have escalated as Hezbollah and government authorities adopt increasingly rigid positions regarding the disarmament of the group. Protests and road blockades by supporters highlight the growing domestic friction amid international pressure.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_11.mp3" data-audio-title="Story #11: Walking a fine line: Hezbollah and government positions harden in Lebanon - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHBmUVJhLURLenhJYUhzODd0d1U0VFVlM192Y1RSQXZhWU9Nbm05dnJncWNiZkx0MjQ5LUh4emxscnhPeEd3UkM0aFBHSTBzWFZtVkpEaVFnNVNsdEhXN05uTWlJOHFXcUY1LXhRa2pCTWJSTURqS3pFY0dRMHBiSE5DMGZUclRYdm1WbVRZRkTSAZYBQVVfeXFMT2ZFalQ4ZFhKUDNkMUVscWVOLXNEanRyMU9LWmo0STFaUC1iazY1eHVfM3l6S0dFcWFWQ1hCMGJqdzQwZzc2VUV5TUNHc0ZKWG9ZQ0p0VlFhRU9KemVMUHppdGZHbkFEWW5TVkRKVE9NLUE1SVlaTk9SV1dOUmY2enVGRGdoeTJtWC1MSVpZQlRpaFF3Y2h3?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>In regional security updates from Lebanon, political positions between government authorities and Hezbollah have hardened significantly over demands to disarm the militant group. Supporters of Hezbollah recently staged widespread protests and blocked key roads for hours in a powerful show of force against state-backed initiatives. International actors, including Western governments, have been pushing for a stringent crackdown on armed non-state actors within the country. However, domestic analysts warn that these competing pressures are pushing Lebanon toward a critical political showdown, threatening fragile stability as government and militia leaders refuse to compromise.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="World" data-slot="Evening" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US deploys radiation-detecting aircraft to Europe after explosion at Russian nuclear site: Report - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>US deploys radiation-detecting aircraft to Europe after explosion at Russian nuclear site: Report - The Times of India</h2>
+              <p>The United States has deployed specialized radiation-detecting aircraft to Europe following a deadly explosion at a Russian nuclear facility. The blast reportedly claimed the lives of six individuals, including prominent scientists working on experimental military technologies.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_12.mp3" data-audio-title="Story #12: US deploys radiation-detecting aircraft to Europe after explosion at Russian nuclear site: Report - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMigAJBVV95cUxPM2NFUUtUby0zTFUtSFkzNGlCRHduUnBXQ1ZGTExiZWdOUTEwUHNISkp5bnJqNFAteWZ3TVhJUGNIc3Bjb21iQTAzejdrWnJTZjZNWEJMeUFHZUluY2ljanlvZnk3WE9ranc2Y0NGeHRnZVU5ZVMyMkhFV0h4c1g3d002cFFXb21rY3RYZms4VnRFOUVONlRaTDlhNXJ0SUVwZDJLNmdFX3FaVm0xNHA0MnNlYVU0djBEWGxrZWdqQW9sbW9sa1MzaXJ0MDRtR1ZzbXFkNUswNmtNemJDczBnNDRtVU4yQjB1UW54dDF5NHZoNFZMTGN6d1g2eVUtcGJa?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>Turning to international security, the United States has deployed specialized radiation-detecting reconnaissance aircraft to Europe following a catastrophic explosion at a nuclear testing site in Russia. Investigative reports and official documents indicate that the blast resulted in the deaths of six people, among them leading scientists who were developing experimental military technologies. Although authorities are monitoring atmospheric radiation levels closely across the region, international intelligence agencies are attempting to verify the precise nature of the accident and assess any potential transboundary environmental hazards resulting from the nuclear site explosion.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="World" data-slot="Evening" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="With a potential shutdown looming, Senate will vote on government funding bill - Forex Factory" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Forex Factory</div>
+              <h2>With a potential shutdown looming, Senate will vote on government funding bill - Forex Factory</h2>
+              <p>The United States Senate is scheduled to vote on a short-term government funding bill to avert an impending federal shutdown. Lawmakers are working urgently to pass the legislation before funding deadlines expire.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_13.mp3" data-audio-title="Story #13: With a potential shutdown looming, Senate will vote on government funding bill - Forex Factory" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOWks2N3VPRDA0YTlsaTAtN1hVVU1uUDV0Q09QdDh4Ui1vckpDOEU3a3RSSldJRUpmWjNjS1NBVWJLUGVBcHRSdGM1YjNXNGF1LWd6Q2RXb0U0c3AzT3ZmQnBjOUNPQUJJMWh2am5RU1FiNmNfcUxLWnJxSzFHWF9xUy1mNXpwYTMtZ0I5N0piOGJFclE1X2xR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>In United States federal politics, the Senate is moving closer to a critical vote on a short-term government funding bill designed to avert an impending federal shutdown. Lawmakers in Washington have been locked in intense negotiations to secure enough bipartisan support to keep federal agencies operational before funding deadlines expire. While congressional leaders express cautious optimism about passing the stopgap measure, financial markets and government employees are closely monitoring the legislative proceedings to ensure continuity of public services and avoid economic disruptions.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="India" data-slot="Evening" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Dholavira in Gujarat recognised as ‘Best Tourism Village 2026’ by UN Tourism - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · India</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Dholavira in Gujarat recognised as ‘Best Tourism Village 2026’ by UN Tourism - The Hindu</h2>
+              <p>The Harappan site of Dholavira in Gujarat has been officially honored as the Best Tourism Village for twenty-six by UN Tourism. The global recognition highlights community-led efforts in preserving cultural heritage and promoting sustainable rural tourism.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_14.mp3" data-audio-title="Story #14: Dholavira in Gujarat recognised as ‘Best Tourism Village 2026’ by UN Tourism - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1o4SXZEYVZZX3hWV2hKMW03ZlJaMUlZVDVWb1JzZGE5aE9UcFJyM0diY08ycFJFdnliNXdwbnJRSlZtNnlpOVdCdm81TU02Rkw3X09SYXVmX0prU2NTMzRoY3VCcFZocHl4Wkxsam5JQ1dCeFg3UkZYZ0NiTDdxVFQwS0NLMzRCZFNpUkFoMDZLQkFNMjJOc29ORmJxSnp4Tm9WZTlHM2JKTmZGeGFsTE1ybU1KNGl0T1BFbENzemRKQ2N5aFF4LVc0bWtjbF9ubkFUZnluT0TSAd8BQVVfeXFMTVN4ZE1ZcXV3RWdyWTZmV3ZZT1dvNy1GLW9feUhYY2xXamd1azdsbUd2OFlWckowQmVtS0x5RjNLMTFHUW5PUURQVHMxTk1IRmpfQWg3LXpvZk1JSy1vMnBOMXplZUVuMnpaY081Z09NVlIxWUZueWpfV1NxWk1ySlNldXZhZDZ6ZWVxWG9USTFzRVJBQkJ3OHRVTWF6WERFM3hTbXlWeVVkY09lT0puM0EyMm1TTklmRzNrSE1aU0tqWWFSUU5qN2RlUjJiZ2xnMXIyMkdaSV9Vd0V4cGlZcw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>In positive cultural news from India, the ancient Harappan archaeological site of Dholavira in Gujarat has been officially recognized as the Best Tourism Village for twenty-six by UN Tourism. Selected from communities worldwide advancing sustainable tourism for rural development, Dholavira was praised for its exceptional preservation of Indus Valley civilization heritage and community-led tourism initiatives. State officials and heritage conservationists welcomed the international accolade, noting it will significantly boost cultural tourism, draw global history enthusiasts, and support sustainable economic growth in the surrounding rural region of Kutch.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="World" data-slot="Evening" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters</h2>
+              <p>Iranian authorities have declared a nationwide public holiday and closure on Saturday to manage severe natural gas shortages and a spreading flu outbreak. The emergency measures are designed to curb energy consumption and protect public health.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_15.mp3" data-audio-title="Story #15: Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>Turning to international developments, authorities in Iran have announced a second consecutive nationwide shutdown scheduled for Saturday to cope with severe domestic natural gas shortages and a rapidly spreading flu outbreak. Government offices, schools, and non-essential businesses will remain closed to curb heavy energy consumption and alleviate pressure on heating grids as winter temperatures drop. Despite holding some of the world&#x27;s largest natural gas reserves, Iran has faced persistent distribution challenges. Officials hope the emergency closures will conserve energy supplies and reduce public health risks amid the seasonal illness surge.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="World" data-slot="Evening" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&quot;Disgraceful&quot;: Nobel Laureate Navi Pillay Slams US, Russia Over World Court Attacks - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#16 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>&quot;Disgraceful&quot;: Nobel Laureate Navi Pillay Slams US, Russia Over World Court Attacks - NDTV</h2>
+              <p>Nobel Peace Prize laureate Navi Pillay has strongly criticized the United States and Russia for launching attacks against the World Court. Pillay condemned the political pressure placed on international judicial institutions during her recent acceptance remarks.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_16.mp3" data-audio-title="Story #16: &quot;Disgraceful&quot;: Nobel Laureate Navi Pillay Slams US, Russia Over World Court Attacks - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWxPRkIxOVgxaERJS2tXWXlYLWY5RjNUaWh6R0JEVTVpTW10RGZHTkZ3elVqRGo2TkNMb2s2Q2ZlVHJ0QmNCcWtXTGl1SUxGeGVPZnMyU1JhZ0NNbHZ3YVVQTldRdTRieFlLM0lZWnQ2UTFwRXBQeWVUQ2JRUzNhV25uRFlXZWpoRXZ2YV96M3pvNVJDUGtRNS00cGdlOC00eUJEVUpoNE81NjUy0gG0AUFVX3lxTE56a2wyYzF4WV9yaTB2X3oyZl9VRWxlOUZWN0Rud2pPU016SWZvUkFOWkVHZWlHNngzdGVwZWdyaUhLbTN5X0QxOUdRbjNqemtnUGZqWkdXWmlZRjFOQ1c3Nnd1cnVtQmN2UEVrZDZTRjlJSElBckYwaDNZSi1nRGF6d1JSdXhZUE9OVm12SXpJcExTV3Z5TVZ1VUtib2tLa0xLQmpPZEw2bnowbUs3MGR4TDlGVw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>In global human rights news, Nobel Peace Prize laureate Navi Pillay delivered a sharp critique against major world powers, condemning recent political attacks by the United States and Russia against the World Court. Speaking during her acceptance engagements, Pillay labeled the attempts to undermine international judicial independence as disgraceful. The remarks drew significant international attention, highlighting ongoing friction between global superpowers and international accountability mechanisms. Leaders and civil rights organizations have debated the implications of these judicial confrontations on the future of global diplomacy and the rule of law.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="World" data-slot="Evening" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US House votes again to end war on Iran, with support of four Republicans - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#17 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>US House votes again to end war on Iran, with support of four Republicans - Al Jazeera</h2>
+              <p>The United States House of Representatives has passed a bipartisan resolution directing the executive branch to withdraw military forces from conflict with Iran. Four Republican lawmakers crossed party lines to support the war powers measure.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_17.mp3" data-audio-title="Story #17: US House votes again to end war on Iran, with support of four Republicans - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAboBQVVfeXFMTUdqSWZWenh0WnAtVktwa3I0RWhWLVJOd3VuOHJpUXlIZDVXdWl1ZThIaVJucE0zdWZwbnZfQUl2OVZhNUNmb1ptUjhEZEdWdDBxa3M5YjFnemp0UEQ4Ni1KN2Q1amRnRXNjaTUybV92Y2VJTHU0cFBmVE9WRDV0SWpUZlZFdEdVQzMtc0U0dzctOGViQjdXSmdMLVVKRlBwQkUzbUZoSXdYUlRlUEZtdXJJUTFOX3l0clhR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>Concluding our evening briefing with US legislative developments, the House of Representatives has successfully passed a war powers resolution directing the withdrawal of United States forces from military conflict with Iran. The legislative measure gained crucial bipartisan momentum when four Republican lawmakers joined Democratic colleagues to rebuke presidential military authorities. The vote reflects deepening congressional concerns regarding unauthorized foreign engagements and budgetary priorities. The resolution now heads to further legislative review as lawmakers continue asserting constitutional oversight over foreign military operations in the Middle East.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="Hot Topic" data-slot="Evening" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Far right takes power in German state for first time since World War Two - BBC" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#18 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">BBC</div>
+              <h2>Far right takes power in German state for first time since World War Two - BBC</h2>
+              <p>The far-right Alternative for Germany party has taken power in a German state for the first time since World War Two, winning a historic victory in Saxony-Anhalt. The breakthrough shatters decades of political firewalls established by mainstream parties and immediately triggers regional moves to cancel public broadcaster contracts.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_18.mp3" data-audio-title="Story #18: Far right takes power in German state for first time since World War Two - BBC" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>In a momentous and highly controversial political development, the far-right Alternative for Germany party has officially taken power in a German state for the first time since World War Two. This stunning electoral victory in Saxony-Anhalt has shattered the long-standing political firewall maintained by mainstream parties, sending shockwaves through Berlin and European capitals alike. Critics and political analysts are deeply concerned about the democratic implications, especially as the newly empowered regional government moves swiftly to cancel contracts with public broadcasters. Mainstream leaders are facing intense scrutiny over how this breakthrough was enabled, signaling a profound shift in Germany&#x27;s political landscape as far-right populist movements gain institutional leverage.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="Hot Topic" data-slot="Evening" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;High degree of caution&#x27;: Canada urges citizens to &#x27;avoid all travels&#x27; to Pakistan after Riko Diq attack - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#19 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>&#x27;High degree of caution&#x27;: Canada urges citizens to &#x27;avoid all travels&#x27; to Pakistan after Riko Diq attack - The Times of India</h2>
+              <p>Canada has advised its citizens to avoid all travel to Pakistan following a militant attack at the Reko Diq mine in Balochistan. The violent incident resulted in eight deaths, including foreign nationals, placing mounting pressure on local security forces and international investment projects.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-12/story_19.mp3" data-audio-title="Story #19: &#x27;High degree of caution&#x27;: Canada urges citizens to &#x27;avoid all travels&#x27; to Pakistan after Riko Diq attack - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-19')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMijgJBVV95cUxOUVVQWTZ5aEtoZGRwOGlPaFpXb25QVlhBVFRkcUp6T2YxcG52YlJQZ1RZNW5UcFZIRmFtWXh5U1ZzbW5KVkNUd1YzYlctRjR0dGlSSWRxZk13d3dybVlVUDNzRUN2eW9iY2xkNnBORWR3TlJia0N2TTJsU2hlRDlUTXZxS0plNUFFMm5DS0s4dE1keUxiTkFNTUxqbG1qc2x2TWJxQ1ZsTU04enlFc2c2OHZiX19FZXEyOXU5SjdkcUFpdVl5a3Ryb0Q0ODdtbDJTNHJEdVMwV2xxVUhPc3dlNFI2X3d2b3RJc1E5TFV0NGMwV0JGSWRyZWFuQUlvZDRjdm5hekQ0YmZGcDlxc2c?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden>International travel advisories have escalated sharply as Canada urges its citizens to avoid all travel to Pakistan following a deadly militant assault on the Reko Diq mine in Balochistan. The attack resulted in eight fatalities, including foreign workers and South African nationals, dealing a severe blow to regional security and major economic projects. In response to the escalating violence, foreign governments are implementing stringent travel restrictions, while Pakistani authorities face intense pressure from international investors to secure critical infrastructure and restore confidence in the region&#x27;s stability amidst ongoing security challenges.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Evening", "category": "Hot Topic", "headline": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot - Al Jazeera", "newsletter_summary": "Ousted Israeli Prime Minister Benjamin Netanyahu is reportedly calling for nationwide protests against Gadi Eisenkot, who has assumed leadership. The political transition follows significant shifts in the Israeli parliament, with Eisenkot vowing to chart a new path forward amidst ongoing regional tensions.", "deep_dive_audio_script": "Good evening. We begin today in Israel, where unseated prime minister Benjamin Netanyahu has publicly called for protests against his successor, Gadi Eisenkot. Following a dramatic shift in leadership, Netanyahu is positioning himself in fierce opposition and plotting a political comeback. Meanwhile, Eisenkot, whose family background and military history have commanded considerable attention, has promised to write a completely new chapter for the nation. Observers note that this brewing political confrontation could dramatically reshape the domestic landscape in Israel as the new administration attempts to consolidate power amid ongoing regional volatility. We will continue tracking how these protests unfold across major cities in the coming days.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHVKbzNXV1VhNDM1NE1ESHVkajdjeDRnc2J0M2ZHZFZfUDNKOXFfTnV0TGx0ek1vZTkzZlBFd0V4R1pLcFl2MFpJYk5VTGdYaFNubE1uQ0ladXRNT2FCRGtfZUxYWDNvY2hmcjlHa0htYkstNy1NYTRkVzM2ZG4xVnZydDUxckVuc3BtaTdyM3AyQ1ltVzRVZjNNWWJySkY2VFZta2ZaeVHSAa4BQVVfeXFMT0dEWmJEeS1IaTdOXzFlZmJsaDhrU05yU0czYTIwUFl4MWVqQkdXNV9mTGtDMW5TQ2JYYm9ySnJwTU14Y1BtSEM3Y2hOYUNQMFZXd2JPQUlZdTNaQnFfVTlFazNmX04tX29yT19xTktpY21sVkx6S2VIcVpka3J5QTlRX0lZa3NuU2pMQTlkN2ZuRUVjTUJnbHlQemN5RkZxbmNDMElyVmVZMS01UWFn?oc=5", "image_url": null}, {"id": 2, "slot": "Evening", "category": "India", "headline": "Akhilesh Yadav-Rahul Gandhi's 'Hare Ram, Hare Krishna' Chants Target Core BJP Voters In UP - NDTV", "newsletter_summary": "Opposition leaders Akhilesh Yadav and Rahul Gandhi utilized religious chants during a political rally in Mathura to connect with traditional voter bases in Uttar Pradesh. During the event, Gandhi also criticized the ruling administration on youth employment and promised to repeal the Banke Bihari Temple acquisition law.", "deep_dive_audio_script": "Shifting to Indian domestic politics, opposition leaders Akhilesh Yadav and Rahul Gandhi made waves during a joint rally in Uttar Pradesh by incorporating Hare Ram and Hare Krishna chants into their speeches. Speaking in Mathura, Gandhi strongly criticized the central government, claiming that policies under Prime Minister Narendra Modi have ruined the future of the nation's youth and accusing authorities of vote manipulation. In addition to targeting core political demographics, Gandhi made a specific electoral promise to scrap the Banke Bihari Temple acquisition law if the Congress party comes to power in the state. Political analysts see this rhetoric as a direct effort to challenge the ruling party's hold on traditional religious constituencies ahead of upcoming electoral battles in Uttar Pradesh.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjVnY1lBSTYtWFRzREw5NG83em1icUVmWEI1YzF5bEcwUkRjRVZpN0o5TEt4UTJIYzFmY3pEY0VqeFp6bVJzajRqWkQxMDNZOU1WbDhwbl9rd0tVNUhJUHNCOHRKRTM2dWo2N3cxOFI3MWZWR3ljb1Y0ejliRzVEbGI0QlJfYl9NK2lvUXhZMmFhald6cTdvT2ktQWlCbnFJSDdwc0xwWXl4MXlkM3pKTGJxLVludHFKSGNKTF9TWGZWX0pqU1dxQV91NElORlM0QlVHYmRyc0VObUNYVHQxamxMSm10LW5IQ1lEVzFB?oc=5", "image_url": null}, {"id": 3, "slot": "Evening", "category": "India", "headline": "Supriya Sule Maharashtra CM Buzz: Fadnavis Open To NCP (SP) Joining Mahayuti, Party Leaders Rally Behind 'T - News18", "newsletter_summary": "Political speculation in Maharashtra has intensified after senior BJP leader Devendra Fadnavis expressed openness toward the NCP (SP) joining the ruling Mahayuti coalition. Reports suggest that discussions involve positioning Supriya Sule as chief minister, causing mixed reactions among existing alliance partners.", "deep_dive_audio_script": "In Maharashtra, political corridors are buzzing with speculation following comments from senior Bharatiya Janata Party leader Devendra Fadnavis indicating openness to the Nationalist Congress Party faction led by Sharad Pawar joining the ruling Mahayuti alliance. According to reports, a potential realignment could involve positioning Supriya Sule as the state's chief minister in exchange for the party joining forces with the current government. This development has reportedly created friction and unease within the existing coalition partners, including the Shinde Sena and other factions, who are concerned about shrinking political space and power dynamics within the state administration. Leaders from various camps are currently holding discussions as political alignments continue to evolve rapidly in Mumbai.", "source_name": "News18", "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWmZlamxoR29tQ2pWUWR2WmMwMnVUalR3MDNXWG1SREQzV0E5QUd4dDkxa1FCR1dka3otSXVTdDhPbnNjam8wZy15Y1NCTlNrN1h5ckpEUWwyT28xcVVmVW1BejFOa01ENTI5RlV3YVlKZkMxUDA2dHAzbG42OXJZQVNJNkRoME1qaV9zUTFrajZ3NzZQNE5iRjlfMTB5UjFJLW1MYjIxdkNfM25panJrTllXVFJId2xrZF8zUTdIN01CWmRZckhhSGx6d2NTQVhnRmRlalhzQU9vN041eUlsV3RpdmxJVVo20gHuAUFVX3lxTE9uR0dnMGxPeGtpWTJTWC0wMjVncURzcE9iWGgxVnQ0RU0ybWJ4WTBlZnIzVVdrOUZBYlNIOVczNDZWSmYtRmlGN1ptU1hVVzNUV3hldi1SaDNTRV9sckk2dEpHSTVibm5JU2VDWDlUVWRUcGplS1RBWlF5ajFlY2VIQko1RGlYcTdoMDloOC1IS0pkeTM0RUIyLXQza3hsQzdmdnBXV1dyUk0xT3Rza2FRX0tlZGd5em94QURXUkdVWVJJNVVQb09XSjRiT2lWRjFnQW90S3p4U2ZMOWlTcG50VU9FNjlXc3ZmZTE4MEE?oc=5", "image_url": null}, {"id": 4, "slot": "Evening", "category": "World", "headline": "India-Bangladesh Ganga treaty expires; deadlock continues - The Hindu", "newsletter_summary": "The landmark India-Bangladesh Ganga water sharing treaty has officially expired without a renewal agreement in place. While diplomatic discussions remain deadlocked, experts emphasize that water flow to Bangladesh will continue as both nations work toward a new framework.", "deep_dive_audio_script": "Turning to international diplomacy, the long-standing Ganga water sharing treaty between India and Bangladesh has officially expired, and a diplomatic deadlock currently persists regarding its renewal. The landmark agreement, which has governed water distribution for decades, lapsed while formal talks between the two neighboring countries have yet to fully commence. Experts and political figures have urged that vital water resource agreements should not fall victim to broader political differences. Meanwhile, environmental analysts indicate that water flow downstream toward Bangladesh is expected to continue uninterrupted while both governments negotiate a revised framework incorporating necessary guarantee clauses from earlier pacts.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkFSczFPOElvTHZpUGFvaUxydkVXM0E2a25vdG9Pd05uVWpoVU04Sjdvb0hNU2ZROG9Bc2ZsXzcyemI3N2V6VTNoZHFwT0VrVHVYUGk3S2M0MGFnLURKMXNWeGI3X012WEtmdjFobl9jYWNuYTFzeWVMdERZTGxYT1kxYVNtdkp3bGhuTEFTSlJjaElnZWhRaHZwa0QwTEhiZWpYTnVQeXhoSDZjRHF5Y1ZfSlVUd9IBvAFBVV95cUxPVzBSVmlRZjd3dy1tU3RzMWUwUmRyM1JwTkZFNkxuaGVRYlBuM1oyUzJodU80VElqdy1zdUF0eG1IWlZPaldlNUV5VTE0UXZKUUdGRUp5Q1J6QnhlUXh1UktCempmZWVScHhCWVpkbmw4ekVzaFItN1V5a2dzb2Q3cEVPNUd2VF83ZmM3UTlmQ1Q3U0w3WG1zdzJQY01KNmZON3RHWTY3ZEQ1ZHY1eVZDYnhybUhPQVpHTVFfTA?oc=5", "image_url": null}, {"id": 5, "slot": "Evening", "category": "Tech & AI", "headline": "Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s - The Hindu", "newsletter_summary": "Nigerian authorities have verified a significant cybersecurity breach involving border control systems that leaked international travel documents. The compromised data reportedly includes passport details of high-profile global figures such as Indian Prime Minister Narendra Modi, UK royals, and technology leaders.", "deep_dive_audio_script": "In cybersecurity news, authorities in Nigeria have officially confirmed a massive and severe data breach affecting international border management systems. The security failure resulted in the online exposure of confidential travel documents and passport details belonging to several high-profile world leaders and public figures, including Indian Prime Minister Narendra Modi, members of the British royal family, and prominent technology executives. Security experts have warned that the leak presents significant international security implications and highlights vulnerabilities in digitized state border infrastructure. Governments and intelligence agencies worldwide are currently assessing the extent of the exposure to prevent potential misuse of the leaked identification data.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOaUZJTnBiSEVlRUpfN214Z0tISmliVVJseHJaYUJaaEFRTTh2NDNadkpNVVNjaUtiTTQ5ZGY4dFBqYlZ5MUtHcW1jd3RPbFZTRjRpUGlOaTVOcnRUOHN0b0NEQXlQamdOQmtzUVNqdWprQl9RRWdWcGFSQWN1cWJpS2QweVdQd3c4WDBOTUgtcnJlbUIxc0d3WklPSW04V29OVnRaV1VFNGd2eVVINGk2Z3d1bnhzRDJlYnZ6TmpSZ0dNRVdMWVJkVnpQVUtIR09pMFRmQVJ1cEp0SWhSWGpLb3ZSSkoxUGpvTWFrdDNwOVNtWGZfWHYw0gH-AUFVX3lxTE1HVDc4M3Fid0FRZEtHN1U4bENEUzU3UFFQbWNYUm9XU0Nnb3JPV0d6NWhvaXZSajBYZXE4RUdVUTRCVk82Qi1MT1Q1R3cybjVsaVA5YnlGV21pUnVDcm5hWV9NLUxhWS1YNnA0ZTROWThUV3VHSFBydWJFai1WNUt1NFd4bzk5eDZ6NHdJRWhvUVc3WmV3di1kZW94YlZpMGZNdWttNjZSdF81Q3V6cU1VOHZxdHd4aDNwOFN6Z2NGbGFLSkVYenJpbkktYk5Xcks2WDRId2xELTdwbGNpb3hPeWtRX2dXWVFqeVNTOV9wNUpGd0tQazhtRzVrVzV3?oc=5", "image_url": null}, {"id": 6, "slot": "Evening", "category": "World", "headline": "Coalition destroys two Houthi drones targeting Riyadh, southern region - Arab News", "newsletter_summary": "The Saudi-led coalition successfully intercepted and destroyed two explosive-laden drones launched toward Riyadh and the southern region. The incident follows heightened regional threats against critical infrastructure, including major Saudi ports and capital towers.", "deep_dive_audio_script": "Moving to security developments in the Middle East, the Saudi-led coalition announced the successful interception and destruction of two hostile drones targeting the capital city of Riyadh and the southern region of the kingdom. This aerial attack follows a series of direct threats from Yemen-based Houthi forces aimed at iconic skyscrapers, commercial towers, and critical port infrastructure in Saudi Arabia. Regional defense forces remain on high alert as coalition forces bolster security measures to protect civilian areas and strategic economic installations from ongoing drone and missile incursions originating across the border.", "source_name": "Arab News", "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORjdlSnR0emZyVHpHQ0dxa2U5ai1PV1V2MlNwdHJldERnNUFUay1TOU1peERPcjB6YkZFLTNOMzhKdGExbl9NdlRPNldZdGJvMFNrdzlvNERyQmF4dFk3c2NkdXRobFhLazFNWlF3d3dVUWMzN0JVYl92aUp2aXZ2YW52SWlpdUJrdUxHS0hZamw0Qm9WQ0hWRWNjRF85TVIwdjdTMjFMQ3lsMTllTWNqTERRZ19RZw?oc=5", "image_url": null}, {"id": 7, "slot": "Evening", "category": "World", "headline": "Trump says Russia's Putin has agreed to a holiday ceasefire - Reuters", "newsletter_summary": "US President Trump announced that Russian leader Vladimir Putin has agreed to implement a holiday ceasefire in Ukraine. The development follows high-level phone discussions between the leaders addressing the ongoing conflict and potential temporary cessation of hostilities.", "deep_dive_audio_script": "In international diplomacy, United States President Trump stated that Russian President Vladimir Putin has agreed to implement a temporary holiday ceasefire concerning the ongoing war in Ukraine. The agreement emerged following direct telephone talks between the two leaders aimed at negotiating a pause in hostilities during the festive season. While international observers and diplomatic teams are carefully examining the terms and enforcement mechanisms of the proposed ceasefire, the announcement marks a notable development in diplomatic efforts surrounding the protracted conflict in Eastern Europe.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5", "image_url": null}, {"id": 8, "slot": "Evening", "category": "Finance & Markets", "headline": "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - Moneycontrol.com", "newsletter_summary": "Sun Pharmaceutical Industries has finalized its massive eleven point seven five billion dollar acquisition of Organon. The major transaction successfully establishes the Indian pharmaceutical giant among the top twenty-five global healthcare companies worldwide.", "deep_dive_audio_script": "In corporate finance, Sun Pharmaceutical Industries has officially completed its multi-billion-dollar acquisition of Organon, valued at eleven point seven five billion dollars. This monumental transaction successfully integrates international portfolios and catapults Sun Pharma into the elite tier of the top twenty-five global pharmaceutical entities. Industry analysts note that the strategic merger significantly expands the company's global footprint, enhances its product pipeline, and strengthens its competitive position across international healthcare and pharmaceutical markets. Integration teams are already beginning the process of combining operations to realize projected synergies.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObWZ6R2k2ekRwSzliRGhVQzNvRkh1RTlNTDNjVXhCZmxBdzNsTUE4aERGNGdWTnhmVll3X2gzYzN2eHg0OTdNRF9TRlZYNGdaclpzdmtsWk85OU1WdHJ4ZllnNUg3M0Mxa2pCVW1scm9peVFsRklRT0MtNHNTcUN6ZmlOcDA4YzBsU1NpTk8yZlZjaFRoQnA0eFZ1NFZ0Qmd3NzNwN2FVTjAxcnF0ajU5dU9EX3NHYm5jc2Zld3ZkM3JhUVRWT1VWV2oydnNMT1BpNmxKTEZNUG1NMFhO0gHiAUFVX3lxTE92SU1QcjRoM1JyMXBKcC1zdVV4dDI1WmxSZUFkR1ZpRi1EclU5XzRZVU5YVjdncmZQMlRsblhFSHZTcUcwQTRNZ0tHcjRPbkF1MmhZNE1FdFJEM1BMdzF2S1FWN0NmVUJ3anpjQmZpaWJVZlpMOF92al9NelBtLVcxeV94bFRzdy1fbFQ0SU42M0QyLUYwOEdjNnJqR3dZNzRoZU9mR2ZtVkNUckZpdXZBLW5lWU9kS3NHOGNSSWhVQzltWHU3MVM4UzNDZTZyVWV2UUhSMC11N00tVkJsYXJ0REE?oc=5", "image_url": null}, {"id": 9, "slot": "Evening", "category": "Finance & Markets", "headline": "Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dispute - Forbes", "newsletter_summary": "Reliance Industries, led by billionaire Mukesh Ambani, has agreed to pay one point seven billion dollars to settle a long-standing Krishna-Godavari basin gas dispute with the central government. The Supreme Court lauded the mediation process that led to an amicable resolution.", "deep_dive_audio_script": "Turning to corporate and legal developments in India, billionaire Mukesh Ambani's Reliance Industries has agreed to pay one point seven billion dollars to the central government to fully resolve the prolonged Krishna-Godavari basin gas migration dispute. The Supreme Court of India praised the successful mediation process that allowed both parties to arrive at an amicable settlement, bringing an end to years of complex litigation. Legal experts highlight that the resolution removes a major financial overhang for Reliance Industries while securing substantial compensation for the national exchequer. Both the government and corporate representatives submitted formal filings confirming the successful closure of the dispute.", "source_name": "Forbes", "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUFJrUWZHM1lHOEFlOU15OGtQcmV2dkNpdldJQThLdlk5V2ZQckFlV0dDVERwYzV2XzU0V0lMT21keVdmd3FwSHhSVnFzYUwwU2lOaFp1djRwZjZJa3lrN2RPenVXUjg2MldzbzF0OTZOWDZUOGU3R1Z1SXdyeHlITnZEYWxTZ1dydGdMQzJrcmpCRmZNRlJZMHZ2UnZ0dlFndUwyTXBzdTViUGZSWmFKT0tzd1hfa0tkWURVV0NRNjl0Q1h2YXBCaG41ZkdvOFRYYWlJ?oc=5", "image_url": null}, {"id": 10, "slot": "Evening", "category": "Finance & Markets", "headline": "RBI Cancels Registration Certificate For 36 NBFCs: Check Full List - NDTV Profit", "newsletter_summary": "The Reserve Bank of India has canceled the registration certificates of thirty-six non-banking financial companies across the country. The regulatory action is part of ongoing efforts to enforce compliance and streamline the financial sector.", "deep_dive_audio_script": "In banking and regulatory news, the Reserve Bank of India has announced the cancellation of registration certificates for thirty-six non-banking financial companies. The central bank implemented these regulatory cancellations as part of its ongoing supervisory mandate to clean up the financial sector and ensure strict adherence to statutory norms. Affected entities are barred from conducting financial intermediation activities following the revocation. Financial analysts advise investors and borrowers to verify the updated regulatory status of lending institutions against the official list published by the central banking authority.", "source_name": "NDTV Profit", "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU25FZWY1c1ZsUG9lY2ViQTNUdktlYi1UNkx4SHdwRXZfbVVOWEltdzU3MWFvNWtJRkc5ZXR3V0x3STE1VWpVR2tEdVhxcmFBN0xNTnBnV0tEaEdQcEJncGVOcjRpUVNoVTVSZWo0MWlWZzlYV3NDLUx4aUNCUHNMdENKX2M0aFBDamd4MHdxaElqS2ZzTWs4QTVmWWo2WTdmY24xRlo0U0k0NS1NVlZV0gG3AUFVX3lxTE5rZG1zQ0toYW42UVNseEo2dFB6TzcwYnZNaFV3VVFIdVFvb0pSSWRzcTlJaVZ2UWtRQW1pZEdiMWFKcm43TW9OejQ2di1DUnd1bEtYdkRacVRTNjJKSEdoNkxfaDFUMmJEYUM3NEI2Vk9VV2hPSWw4S0FScHJZY0lxdmhkVjh2c0d2MzZIZm5OOE1GLV9ld2ZENjk3NEt3b2JtTTluemFVVTBJZTR3WFBCR1NmQWoyUQ?oc=5", "image_url": null}, {"id": 11, "slot": "Evening", "category": "World", "headline": "Walking a fine line: Hezbollah and government positions harden in Lebanon - Al Jazeera", "newsletter_summary": "Political tensions in Lebanon have escalated as Hezbollah and government authorities adopt increasingly rigid positions regarding the disarmament of the group. Protests and road blockades by supporters highlight the growing domestic friction amid international pressure.", "deep_dive_audio_script": "In regional security updates from Lebanon, political positions between government authorities and Hezbollah have hardened significantly over demands to disarm the militant group. Supporters of Hezbollah recently staged widespread protests and blocked key roads for hours in a powerful show of force against state-backed initiatives. International actors, including Western governments, have been pushing for a stringent crackdown on armed non-state actors within the country. However, domestic analysts warn that these competing pressures are pushing Lebanon toward a critical political showdown, threatening fragile stability as government and militia leaders refuse to compromise.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHBmUVJhLURLenhJYUhzODd0d1U0VFVlM192Y1RSQXZhWU9Nbm05dnJncWNiZkx0MjQ5LUh4emxscnhPeEd3UkM0aFBHSTBzWFZtVkpEaVFnNVNsdEhXN05uTWlJOHFXcUY1LXhRa2pCTWJSTURqS3pFY0dRMHBiSE5DMGZUclRYdm1WbVRZRkTSAZYBQVVfeXFMT2ZFalQ4ZFhKUDNkMUVscWVOLXNEanRyMU9LWmo0STFaUC1iazY1eHVfM3l6S0dFcWFWQ1hCMGJqdzQwZzc2VUV5TUNHc0ZKWG9ZQ0p0VlFhRU9KemVMUHppdGZHbkFEWW5TVkRKVE9NLUE1SVlaTk9SV1dOUmY2enVGRGdoeTJtWC1MSVpZQlRpaFF3Y2h3?oc=5", "image_url": null}, {"id": 12, "slot": "Evening", "category": "World", "headline": "US deploys radiation-detecting aircraft to Europe after explosion at Russian nuclear site: Report - The Times of India", "newsletter_summary": "The United States has deployed specialized radiation-detecting aircraft to Europe following a deadly explosion at a Russian nuclear facility. The blast reportedly claimed the lives of six individuals, including prominent scientists working on experimental military technologies.", "deep_dive_audio_script": "Turning to international security, the United States has deployed specialized radiation-detecting reconnaissance aircraft to Europe following a catastrophic explosion at a nuclear testing site in Russia. Investigative reports and official documents indicate that the blast resulted in the deaths of six people, among them leading scientists who were developing experimental military technologies. Although authorities are monitoring atmospheric radiation levels closely across the region, international intelligence agencies are attempting to verify the precise nature of the accident and assess any potential transboundary environmental hazards resulting from the nuclear site explosion.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM2NFUUtUby0zTFUtSFkzNGlCRHduUnBXQ1ZGTExiZWdOUTEwUHNISkp5bnJqNFAteWZ3TVhJUGNIc3Bjb21iQTAzejdrWnJTZjZNWEJMeUFHZUluY2ljanlvZnk3WE9ranc2Y0NGeHRnZVU5ZVMyMkhFV0h4c1g3d002cFFXb21rY3RYZms4VnRFOUVONlRaTDlhNXJ0SUVwZDJLNmdFX3FaVm0xNHA0MnNlYVU0djBEWGxrZWdqQW9sbW9sa1MzaXJ0MDRtR1ZzbXFkNUswNmtNemJDczBnNDRtVU4yQjB1UW54dDF5NHZoNFZMTGN6d1g2eVUtcGJa?oc=5", "image_url": null}, {"id": 13, "slot": "Evening", "category": "World", "headline": "With a potential shutdown looming, Senate will vote on government funding bill - Forex Factory", "newsletter_summary": "The United States Senate is scheduled to vote on a short-term government funding bill to avert an impending federal shutdown. Lawmakers are working urgently to pass the legislation before funding deadlines expire.", "deep_dive_audio_script": "In United States federal politics, the Senate is moving closer to a critical vote on a short-term government funding bill designed to avert an impending federal shutdown. Lawmakers in Washington have been locked in intense negotiations to secure enough bipartisan support to keep federal agencies operational before funding deadlines expire. While congressional leaders express cautious optimism about passing the stopgap measure, financial markets and government employees are closely monitoring the legislative proceedings to ensure continuity of public services and avoid economic disruptions.", "source_name": "Forex Factory", "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWks2N3VPRDA0YTlsaTAtN1hVVU1uUDV0Q09QdDh4Ui1vckpDOEU3a3RSSldJRUpmWjNjS1NBVWJLUGVBcHRSdGM1YjNXNGF1LWd6Q2RXb0U0c3AzT3ZmQnBjOUNPQUJJMWh2am5RU1FiNmNfcUxLWnJxSzFHWF9xUy1mNXpwYTMtZ0I5N0piOGJFclE1X2xR?oc=5", "image_url": null}, {"id": 14, "slot": "Evening", "category": "India", "headline": "Dholavira in Gujarat recognised as ‘Best Tourism Village 2026’ by UN Tourism - The Hindu", "newsletter_summary": "The Harappan site of Dholavira in Gujarat has been officially honored as the Best Tourism Village for twenty-six by UN Tourism. The global recognition highlights community-led efforts in preserving cultural heritage and promoting sustainable rural tourism.", "deep_dive_audio_script": "In positive cultural news from India, the ancient Harappan archaeological site of Dholavira in Gujarat has been officially recognized as the Best Tourism Village for twenty-six by UN Tourism. Selected from communities worldwide advancing sustainable tourism for rural development, Dholavira was praised for its exceptional preservation of Indus Valley civilization heritage and community-led tourism initiatives. State officials and heritage conservationists welcomed the international accolade, noting it will significantly boost cultural tourism, draw global history enthusiasts, and support sustainable economic growth in the surrounding rural region of Kutch.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1o4SXZEYVZZX3hWV2hKMW03ZlJaMUlZVDVWb1JzZGE5aE9UcFJyM0diY08ycFJFdnliNXdwbnJRSlZtNnlpOVdCdm81TU02Rkw3X09SYXVmX0prU2NTMzRoY3VCcFZocHl4Wkxsam5JQ1dCeFg3UkZYZ0NiTDdxVFQwS0NLMzRCZFNpUkFoMDZLQkFNMjJOc29ORmJxSnp4Tm9WZTlHM2JKTmZGeGFsTE1ybU1KNGl0T1BFbENzemRKQ2N5aFF4LVc0bWtjbF9ubkFUZnluT0TSAd8BQVVfeXFMTVN4ZE1ZcXV3RWdyWTZmV3ZZT1dvNy1GLW9feUhYY2xXamd1azdsbUd2OFlWckowQmVtS0x5RjNLMTFHUW5PUURQVHMxTk1IRmpfQWg3LXpvZk1JSy1vMnBOMXplZUVuMnpaY081Z09NVlIxWUZueWpfV1NxWk1ySlNldXZhZDZ6ZWVxWG9USTFzRVJBQkJ3OHRVTWF6WERFM3hTbXlWeVVkY09lT0puM0EyMm1TTklmRzNrSE1aU0tqWWFSUU5qN2RlUjJiZ2xnMXIyMkdaSV9Vd0V4cGlZcw?oc=5", "image_url": null}, {"id": 15, "slot": "Evening", "category": "World", "headline": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters", "newsletter_summary": "Iranian authorities have declared a nationwide public holiday and closure on Saturday to manage severe natural gas shortages and a spreading flu outbreak. The emergency measures are designed to curb energy consumption and protect public health.", "deep_dive_audio_script": "Turning to international developments, authorities in Iran have announced a second consecutive nationwide shutdown scheduled for Saturday to cope with severe domestic natural gas shortages and a rapidly spreading flu outbreak. Government offices, schools, and non-essential businesses will remain closed to curb heavy energy consumption and alleviate pressure on heating grids as winter temperatures drop. Despite holding some of the world's largest natural gas reserves, Iran has faced persistent distribution challenges. Officials hope the emergency closures will conserve energy supplies and reduce public health risks amid the seasonal illness surge.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5", "image_url": null}, {"id": 16, "slot": "Evening", "category": "World", "headline": "\"Disgraceful\": Nobel Laureate Navi Pillay Slams US, Russia Over World Court Attacks - NDTV", "newsletter_summary": "Nobel Peace Prize laureate Navi Pillay has strongly criticized the United States and Russia for launching attacks against the World Court. Pillay condemned the political pressure placed on international judicial institutions during her recent acceptance remarks.", "deep_dive_audio_script": "In global human rights news, Nobel Peace Prize laureate Navi Pillay delivered a sharp critique against major world powers, condemning recent political attacks by the United States and Russia against the World Court. Speaking during her acceptance engagements, Pillay labeled the attempts to undermine international judicial independence as disgraceful. The remarks drew significant international attention, highlighting ongoing friction between global superpowers and international accountability mechanisms. Leaders and civil rights organizations have debated the implications of these judicial confrontations on the future of global diplomacy and the rule of law.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWxPRkIxOVgxaERJS2tXWXlYLWY5RjNUaWh6R0JEVTVpTW10RGZHTkZ3elVqRGo2TkNMb2s2Q2ZlVHJ0QmNCcWtXTGl1SUxGeGVPZnMyU1JhZ0NNbHZ3YVVQTldRdTRieFlLM0lZWnQ2UTFwRXBQeWVUQ2JRUzNhV25uRFlXZWpoRXZ2YV96M3pvNVJDUGtRNS00cGdlOC00eUJEVUpoNE81NjUy0gG0AUFVX3lxTE56a2wyYzF4WV9yaTB2X3oyZl9VRWxlOUZWN0Rud2pPU016SWZvUkFOWkVHZWlHNngzdGVwZWdyaUhLbTN5X0QxOUdRbjNqemtnUGZqWkdXWmlZRjFOQ1c3Nnd1cnVtQmN2UEVrZDZTRjlJSElBckYwaDNZSi1nRGF6d1JSdXhZUE9OVm12SXpJcExTV3Z5TVZ1VUtib2tLa0xLQmpPZEw2bnowbUs3MGR4TDlGVw?oc=5", "image_url": null}, {"id": 17, "slot": "Evening", "category": "World", "headline": "US House votes again to end war on Iran, with support of four Republicans - Al Jazeera", "newsletter_summary": "The United States House of Representatives has passed a bipartisan resolution directing the executive branch to withdraw military forces from conflict with Iran. Four Republican lawmakers crossed party lines to support the war powers measure.", "deep_dive_audio_script": "Concluding our evening briefing with US legislative developments, the House of Representatives has successfully passed a war powers resolution directing the withdrawal of United States forces from military conflict with Iran. The legislative measure gained crucial bipartisan momentum when four Republican lawmakers joined Democratic colleagues to rebuke presidential military authorities. The vote reflects deepening congressional concerns regarding unauthorized foreign engagements and budgetary priorities. The resolution now heads to further legislative review as lawmakers continue asserting constitutional oversight over foreign military operations in the Middle East.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAboBQVVfeXFMTUdqSWZWenh0WnAtVktwa3I0RWhWLVJOd3VuOHJpUXlIZDVXdWl1ZThIaVJucE0zdWZwbnZfQUl2OVZhNUNmb1ptUjhEZEdWdDBxa3M5YjFnemp0UEQ4Ni1KN2Q1amRnRXNjaTUybV92Y2VJTHU0cFBmVE9WRDV0SWpUZlZFdEdVQzMtc0U0dzctOGViQjdXSmdMLVVKRlBwQkUzbUZoSXdYUlRlUEZtdXJJUTFOX3l0clhR?oc=5", "image_url": null}, {"id": 18, "slot": "Evening", "category": "Hot Topic", "headline": "Far right takes power in German state for first time since World War Two - BBC", "newsletter_summary": "The far-right Alternative for Germany party has taken power in a German state for the first time since World War Two, winning a historic victory in Saxony-Anhalt. The breakthrough shatters decades of political firewalls established by mainstream parties and immediately triggers regional moves to cancel public broadcaster contracts.", "deep_dive_audio_script": "In a momentous and highly controversial political development, the far-right Alternative for Germany party has officially taken power in a German state for the first time since World War Two. This stunning electoral victory in Saxony-Anhalt has shattered the long-standing political firewall maintained by mainstream parties, sending shockwaves through Berlin and European capitals alike. Critics and political analysts are deeply concerned about the democratic implications, especially as the newly empowered regional government moves swiftly to cancel contracts with public broadcasters. Mainstream leaders are facing intense scrutiny over how this breakthrough was enabled, signaling a profound shift in Germany's political landscape as far-right populist movements gain institutional leverage.", "source_name": "BBC", "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5", "image_url": null}, {"id": 19, "slot": "Evening", "category": "Hot Topic", "headline": "'High degree of caution': Canada urges citizens to 'avoid all travels' to Pakistan after Riko Diq attack - The Times of India", "newsletter_summary": "Canada has advised its citizens to avoid all travel to Pakistan following a militant attack at the Reko Diq mine in Balochistan. The violent incident resulted in eight deaths, including foreign nationals, placing mounting pressure on local security forces and international investment projects.", "deep_dive_audio_script": "International travel advisories have escalated sharply as Canada urges its citizens to avoid all travel to Pakistan following a deadly militant assault on the Reko Diq mine in Balochistan. The attack resulted in eight fatalities, including foreign workers and South African nationals, dealing a severe blow to regional security and major economic projects. In response to the escalating violence, foreign governments are implementing stringent travel restrictions, while Pakistani authorities face intense pressure from international investors to secure critical infrastructure and restore confidence in the region's stability amidst ongoing security challenges.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUVVQWTZ5aEtoZGRwOGlPaFpXb25QVlhBVFRkcUp6T2YxcG52YlJQZ1RZNW5UcFZIRmFtWXh5U1ZzbW5KVkNUd1YzYlctRjR0dGlSSWRxZk13d3dybVlVUDNzRUN2eW9iY2xkNnBORWR3TlJia0N2TTJsU2hlRDlUTXZxS0plNUFFMm5DS0s4dE1keUxiTkFNTUxqbG1qc2x2TWJxQ1ZsTU04enlFc2c2OHZiX19FZXEyOXU5SjdkcUFpdVl5a3Ryb0Q0ODdtbDJTNHJEdVMwV2xxVUhPc3dlNFI2X3d2b3RJc1E5TFV0NGMwV0JGSWRyZWFuQUlvZDRjdm5hekQ0YmZGcDlxc2c?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
