@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-11",
   "date_label": "December 11, 2026",
-  "edition_tagline": "Morning briefing: US H-1B wage rules clear review, India-Canada diplomatic developments, global AI stock sell-off, and major corporate settlements.",
-  "master_briefing_script": "Good morning and welcome to your December eleventh morning briefing. We begin with a major update from Washington where a higher wage rule for H-1B visas has cleared White House review, posing a tougher job market for Indian tech professionals starting February. In diplomacy, Prime Minister Modi has kicked off a four-nation European and Canadian tour under the shadow of potential US tariffs, while a Canadian vision document names India a trusted partner. Turning to geopolitics and water security, the India-Bangladesh Ganga water treaty is set to expire without a new deal in sight. In Chennai, a tranquilised runaway tiger continues to elude forest teams, captivating internet audiences nationwide. In regional politics, Tamil Nadu Chief Minister Vijay sparked social media mockery after dozing off at a Norwegian Nobel event, prompting quick musical jabs from rivals. Pakistan has issued another warning to Netflix over the restriction of Indian shows. Meanwhile, Christian and Muslim leaders in Karnataka have welcomed the repeal of the state anti-conversion law. In international news, the US House backed a resolution to end the Iran war with four Republicans breaking ranks, and Thai Prime Minister Anutin Charnvirakul survived a crucial no-confidence vote. Cybersecurity news highlights a major global security flaw exposing passport data of world leaders, including Sam Altman. In trade and tech, President Trump announced the US will extend its trade truce with China, and Nvidia CEO Jensen Huang apologised for security lapses, pledging a complete overhaul of chip sales models to prevent smuggling. In corporate and financial news, Reliance Industries has agreed to pay the central government to settle long-standing Krishna-Godavari basin claims, earning high praise from the Supreme Court for mediation. SpiceJet shares have been suspended from trading on the BSE, leaving over four lakh retail shareholders in limbo. Finally, Asian stock markets tumbled overnight amid mounting worries over AI financing and US inflation data, lifting safe-haven bonds and the US dollar.",
+  "edition_tagline": "Midday briefing: India-EU trade deal, global leadership shifts, and key corporate developments.",
+  "master_briefing_script": "Good afternoon. In our Midday edition, Prime Minister Modi’s Canada visit faces scrutiny over allegations regarding a Sikh dissident’s death. Meanwhile, India has deployed drones and elephants to track an escaped tiger, causing school closures. In the US, new H-1B visa wage rules will impact Indian professionals starting February. Israel sees a major shift as Gadi Eisenkot replaces Benjamin Netanyahu as Prime Minister. The Supreme Court has transferred the Twisha Sharma death case to Delhi and granted bail to her mother-in-law. In the Maldives, Cyclone Kaani has made a rare landfall, though damage remains minimal. Rahul Gandhi has launched his Uttar Pradesh poll campaign in Mathura with sharp attacks on the BJP. A tragic incident in Hyderabad saw a student die after being forced to perform squats as punishment. A Delhi University professor has been arrested following his wife’s death, with dowry harassment suspected. On the trade front, the India-EU Free Trade Agreement is set for signing on December 16. In lighter news, the internet-famous baby monkey Punch has died in Japan. Benjamin Netanyahu, now in opposition, has issued a defiant message to Iran. A massive data breach has exposed passport details of high-profile figures, including Harry and Meghan. Saudi Crown Prince Mohammed bin Salman is skipping the G20 summit due to Houthi conflict concerns. SpiceJet is seeking relief from the Securities Appellate Tribunal to avoid trading suspension. Reliance Industries will pay one point eight billion dollars to settle a long-standing gas dispute. Gold prices have dropped by three thousand nine hundred eighty rupees to one lakh twenty-seven thousand two hundred. Finally, Boeing is laying off five hundred workers to focus on essential operations.",
   "stories": [
     {
       "id": 1,
@@ -707,8 +707,206 @@
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Narendra Modi’s Canada visit dogged by allegations of Sikh dissident’s killing - The Guardian",
+      "newsletter_summary": "Prime Minister Narendra Modi’s visit to Canada is being overshadowed by ongoing allegations regarding the killing of a Sikh dissident. The diplomatic trip aims to finalize several bilateral agreements, though the controversy remains a significant point of tension during his four-nation tour.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi is currently on a high-stakes four-nation tour, but his arrival in Canada is being met with significant diplomatic friction. The visit is being heavily impacted by persistent allegations surrounding the death of a Sikh dissident, a topic that continues to strain relations between New Delhi and Ottawa. While the primary objective of the trip is to sign a series of critical trade and bilateral agreements, the shadow of these accusations looms large. Observers are watching closely to see how the Prime Minister navigates these sensitive discussions while attempting to secure economic partnerships. It is a complex balancing act for the Indian delegation, as they aim to project a message of growth and cooperation despite the intense scrutiny from international media and local political groups. Stay tuned as we track whether these trade talks can move forward effectively amidst the ongoing diplomatic noise surrounding the visit.",
+      "source_name": "The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSjdzLUpHazBBdDdHOERMbmMxa3Q4VHhQTVAxTExHQ05TdnVpZEx0QkpHQXdJbE9FQmtkSTIxUzdGcjNzWFdsQ3doM2lWMVVncFNKZWlWRzZjWnhELWhrZ0tRbjhrUDRsMXhxMDBzNy1lN2NNNldOS1E3eFhrM2JwdExOQzdmU1dwNGpZNVUweXI?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "India deploys drones, elephants and special forces in the hunt for an escaped tiger - Reuters",
+      "newsletter_summary": "Authorities have launched a massive search operation using drones, trained elephants, and special forces to capture an escaped tiger near Vandalur. The incident has forced local schools and colleges to remain closed as officials prioritize public safety during the ongoing rescue mission.",
+      "deep_dive_audio_script": "The search for an escaped tiger near Vandalur has turned into a massive, multi-agency operation. Authorities have deployed a sophisticated mix of technology and traditional methods, including high-tech drones to scan the terrain and trained elephants to navigate the dense forest areas. Special forces are also on the ground, working around the clock to track the animal, which is reportedly injured. The situation has caused significant alarm in the region, leading to the closure of schools and colleges as a precautionary measure to ensure student safety. Officials are urging residents to remain vigilant while the search continues. This is a rare and dangerous situation, and the primary goal remains the safe tranquilization and capture of the tiger without further harm to the animal or the public. We will continue to provide updates as the operation progresses and authorities work to restore normalcy to the affected areas.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "India news: US raises H-1B visa wage requirements, Indian professionals likely to be affected - DW.com",
+      "newsletter_summary": "The United States has announced an increase in prevailing wage requirements for H-1B visa holders, set to take effect in February 2027. The policy change is designed to protect domestic workers but is expected to significantly impact Indian professionals and increase operational costs for US firms.",
+      "deep_dive_audio_script": "A major change is coming for Indian professionals working in the United States. The Department of Labor has officially raised the prevailing wage requirements for H-1B visa holders, a move that will take effect in February twenty-twenty-seven. This policy shift is part of a broader effort by the administration to protect domestic workers by ensuring that foreign talent is not hired at lower salary tiers. For many Indian tech workers, this means a higher bar for visa eligibility and potential salary adjustments. US companies are already bracing for the impact, as the new rules will lead to higher payroll costs for their foreign workforce. Industry experts suggest that this could reshape recruitment strategies for major firms that rely heavily on H-1B talent. We are closely monitoring how this will affect the pipeline of Indian talent heading to the US and what it means for the long-term competitiveness of the tech sector.",
+      "source_name": "DW.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFc1MDI3ZlFfSE4wM2RQc2U5eU1EWEQ1THVCT2U2S1hGUHVEeVZnbUJaa2JfdTMxblBsVnF2MGs0YmwwT1J5Y2NQYkotMHdmejNtRlZxQUJZbE0xd193TlYtWUJIak10MU94UVdzbUhSYnhIaGE2a3Z2bWJmNGdzSmlRbkdYbTVyZFVfT2ZBb244X3BERFJOQkRDbDNJMExzWDJJSko4S1Y?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 68,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "World reacts as Eisenkot ousts Netanyahu as Israeli PM - Al Jazeera",
+      "newsletter_summary": "Gadi Eisenkot has officially replaced Benjamin Netanyahu as the Prime Minister of Israel following a transition meeting. The political shift has triggered widespread international reaction as the new administration prepares to take charge of the country's governance and security policies.",
+      "deep_dive_audio_script": "The political landscape in Israel has undergone a historic shift. Gadi Eisenkot has officially ousted Benjamin Netanyahu as the Prime Minister, marking the end of a long and often controversial era in Israeli politics. The transition was confirmed following a ninety-minute handover meeting that has drawn global attention. World leaders are now closely watching to see how Eisenkot will approach the country's complex security challenges and regional alliances. Netanyahu, who has been a dominant figure for years, is now moving into the role of opposition leader, where he has already signaled his intent to remain active in national discourse. The swearing-in process was described by observers as intense, reflecting the deep divisions within the current political climate. As the new government settles in, the international community is waiting to see if this change will lead to a shift in Israel’s foreign policy, particularly regarding its stance on regional threats and ongoing conflicts.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNXhURkh5UV9Oa3ZkTVlVQS1hVjU2d093Z0ZfaVFCT2lWVVp5OHNWaTdKSFBCTkhnWXpLOFZkZ2tpQWZ1dGhkOGVXcWtJZnlwNGVKVDlvc0haaGdQenoyUmxnWUN1UUgzUzJILWdiZlZVRm9CZjNSS0JjNTliOHZKbnExeDFrcDN3dnJKR3FTUGlaYkZFczZ4YXlyc9IBoAFBVV95cUxPd0VWTklWMERHS2M1ZUhSSFpJZUMwcE44TnRsNUNKbGJRWDlMckdjMzJVdXdpZ1VrSXJWZ08wSWxadmZYM3JPU1N1Ti00dVExRnJZeGRDYVBQQk9heURISUlFSllSdkhIRk9HMm90NWFsN1dKaWllUHFoYmVsQUo1Wnljc18tNURqeHh4cGJlc0lOVjYyeVV4cWZsbVhRcE9H?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Supreme Court Transfers Twisha Sharma Death Case Trial To Delhi, Grants Bail To Mother-in-Law Giribala... - Live Law",
+      "newsletter_summary": "The Supreme Court has ordered the transfer of the Twisha Sharma dowry-death case trial from its original jurisdiction to Delhi. Additionally, the apex court granted bail to the victim's mother-in-law, Giribala Singh, as legal proceedings continue.",
+      "deep_dive_audio_script": "In a significant legal development, the Supreme Court has intervened in the Twisha Sharma death case. The apex court has ordered the transfer of the trial to Delhi, a move aimed at ensuring a fair and impartial judicial process. Along with this transfer, the court has granted bail to Giribala Singh, the mother-in-law of the deceased and a former district judge. The case, which involves serious allegations of dowry harassment, has been under intense public and media scrutiny. By moving the trial, the Supreme Court is addressing concerns regarding the integrity of the proceedings. This decision marks a crucial step in the ongoing quest for justice for Twisha Sharma. Legal experts are noting that the court's involvement underscores the gravity of the charges and the need for a transparent trial. We will continue to follow the court proceedings as the case moves to the capital for further hearings.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV0gwZW8wTzdycV9mb2dUdGlNUUVaQUxSZlRNc3VuQU9Dc01KcndEWmc4bHVpQW0wU3VrdXdnTmpnVzB6T3ZhbmJSeUpKaWk3cFByR0R6OG0xSndsckJLWmhpQ2pxMG5ZaTJ5ZC1rREZuQ3lCWkFjMDdKSzhzVWc4ZVVRX3ZCbTRhMGNsY1FEZzl3VFlXODFsRTNpalBvZzdMa0Z1ZjI4cmdMa3lCQzNvNFRPX1JhZlVhVGpxb2piRG5PaDNuUXNNblRPYzNKQURRWWo1UEw2MUJ4Y19mZWxxMHIyUdIB6AFBVV95cUxNMHR0Vm8zUENHb0RmQjV1bGNvcDRRQk1ldW1zeEJKRnliNVh6cTFHa0NYdlM0Z0NFckNhLUtnSkRyRUZ1ZjVaX3lIM1dxQkw4QVgzUWxDNm1pdGRWcFNQeEFWVDhVQkVPZjdtNjNrVDdOOC15R3lZZHJISmtJdEpOcEdLTkFpQ2dPMWRUeUlubzZYRFdHTTFyVWVVNlF5RW55bngwbVdmOWxzOHNMTnk4TXN2UUNSMVJQc1MzS2MxVVpZU3E5bEE2dXBwb3kwVEMzTG9tX3QxMHhQX0w4ajhrWThIZGIyMXkx?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 70,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported - AP News",
+      "newsletter_summary": "Cyclone Kaani has made a rare landfall in the Maldives, marking the first such event in 148 years. Despite the historic nature of the storm and a state of disaster declaration, authorities report no significant damage to the islands.",
+      "deep_dive_audio_script": "The Maldives has experienced a rare and historic weather event as Cyclone Kaani made landfall, the first such occurrence in one hundred forty-eight years. The approach of the cyclone prompted the President to declare a state of disaster, as the nation prepared for potential devastation. However, reports coming in now indicate that the islands have largely been spared, with no significant damage reported so far. The storm, which formed near the equator, was a highly unusual meteorological phenomenon for this region. Residents and tourists alike had been on high alert, with many sharing updates on social media as the cyclone approached. While the immediate threat has passed, authorities are continuing to monitor the situation to ensure that all infrastructure remains stable. It is a relief for the island nation, which is particularly vulnerable to extreme weather events, to have emerged from this rare cyclone without major loss or destruction.",
+      "source_name": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTWdKZFlieG5jYVlVMkY1dml3UFM1M01kUVpQN3VySmlKWS13R3hrRkkxVG1RcmY2cGQzNUFubHRGTUdfcWVzQUNoS1VoYmU4V2R6Q1NpdFNJQWlOOGJRWnQxM0E1Um1UNEJEbXJqbGlXMEJkM0hjSV9VNjVTdkFBVlA4QVBlM0ltWGtrTW1KRGYxeVJ1V2F3ZHdaOXpIZC1hWGc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 71,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "From 'vote chori' to delimitation and Ayodhya donations: Rahul Gandhi sounds UP poll bugle in Mathura | India News - Hindustan Times",
+      "newsletter_summary": "Rahul Gandhi officially launched his election campaign in Mathura, Uttar Pradesh, with a fierce critique of the BJP. He addressed several contentious issues, including alleged corruption, delimitation concerns, and the management of donations for the Ayodhya temple.",
+      "deep_dive_audio_script": "Rahul Gandhi has officially sounded the poll bugle in Uttar Pradesh, choosing Mathura as the stage for his latest political offensive. In a fiery speech, he launched a direct attack on the BJP, covering a wide range of issues from alleged electoral malpractice to the management of donations for the Ayodhya temple. Gandhi accused the ruling party of corruption and claimed that they have been working for the benefit of industrialists rather than the common people. He also raised concerns regarding the delimitation process, framing it as a battle of ideologies that will define the future of the state. The rally drew a significant crowd, signaling the start of a high-intensity campaign season in Uttar Pradesh. As the political temperature rises, all eyes are on how the BJP will respond to these accusations. This marks a pivotal moment in the opposition's strategy to challenge the ruling party's dominance in the region.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQb2t1OU5pVWhGZGNuX1E0U0NucUJXVHUwUklUMEhtNnQ1N1EydWt5NklWb0lremlUQkYyVWdxTE5rYUhRTFQ2NjFackVlVnlDWEJTRWYtbkVWVGQwWEtNWDh2eFI4MHZEQ3RtMTdDQlpaZTVoT3VFUW8zbE4tRXV1bWhXTmg3alFoTUNIOW5lc2lHZGU4U1pRa2xvalZ6Y3R3ODVzUkc1SnRJNmNTZFNRbmJGT3Y0T1BrckhVLTh1cjc0Tkg3a2hKUmFwOU90MDFGb2RkMlJsU2JSd3Rqc2M1dlhaMXBRZjFwSFFJanRQNmXSAfYBQVVfeXFMTTFrU0hXRkFJOTZjSUZLWFpPQTZaUFFGVWZyd2ZiNHROTy1ka2hOcUVtbHNhbHNrQVhNR014dVI3dkJRVkV0VkJIdjVNdVJvZVEySlkyTWt5dUxZQ1llT1Y2eWExTlR5U3FSVkF0RUd4TWJuQ1VwcjlTcHJVcndSQllPTDZ0ZGdfS3JUdFNwOFRSZGZLNWFtUV9fMjV2LWthWXVDMW42SHU0MFZobHl1S1hGbkJweEd3M21QbzVVdEhJR0tYTG5SMURKWHJtWWpHX1VJX0o4NUZtazI3VmxBdnY2TjJPSVdmNU5QWDUwVlJ4VEh2S0F3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 72,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Class 10 Student Dies Allegedly After Being Forced To Do Squats As Punishment In Hyderabad - NDTV",
+      "newsletter_summary": "A 16-year-old Class 10 student in Hyderabad has died after allegedly being forced to perform squats as punishment for arriving late to school. The incident has sparked outrage, with authorities investigating the circumstances surrounding the fatal punishment.",
+      "deep_dive_audio_script": "A tragic incident has emerged from Hyderabad, where a sixteen-year-old Class 10 student has died after being subjected to a harsh physical punishment. Reports indicate that the student was forced to perform squats for arriving late to school, which allegedly led to a fatal cardiac arrest. The incident has sent shockwaves through the community and raised serious questions about disciplinary practices in educational institutions. Families and activists are now demanding accountability from the school administration, calling for a thorough investigation into the events that led to this loss of life. Authorities have launched a probe to determine if there was negligence on the part of the school staff. This heartbreaking event serves as a grim reminder of the need for safer and more humane disciplinary policies in schools across the country. We will keep you updated as the investigation unfolds and more details become available regarding this devastating case.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1VGamhlUWcyQU1vaVpjRVhFaFQ0ZGhSSXliTEtLZXVPNzU3T3J6R2c1Y3I5alp6Q1BUY1QyX3gwZlUxcldPeUtEM1lHYndiNUx0RFIwVk5YTjB2LVpnazhmUHpHOTJ3clBDdDhoeDROdk1HZmg1ZkYtOGpZelhpVmI3bjJub29UZkszODdReUhNdjZEbDBVeVJ5XzhuSGs4WFlfQ2I0VHV3bUJnWFZQQVZEVGJRUWYtTTJqMDVUTdIBxwFBVV95cUxPenhOaW12U1lOM3NoZVdmTUR0OFFnR0lyS0JSeUFJaW1KM0pOV1pMWjFDOHJmblBMd1dBdGF1UzQ3Slc3S3JWQUl1alh3NHpObWtTek05ci1jbkR3MG9ZckJ3SGF6OW1GOEJZenFhaUpRWnJtXzVhRVl3QUFPMXZQNmZiNXN2QVdlVGxQU0ZkWm81ZlFQZFU4dmtRa05oNEsxQU04WkZvU0lVMTREV3hub3AyeHFiV2Y3ZXpnYk5TUzVpZVp3ZXBv?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 73,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "DU professor arrested after wife found dead seven months into marriage - The Hindu",
+      "newsletter_summary": "A Delhi University professor has been arrested following the death of his wife, who was found dead just seven months into their marriage. The victim's family has alleged dowry harassment, claiming the husband demanded two crore rupees to purchase a house.",
+      "deep_dive_audio_script": "A disturbing case of alleged dowry harassment has come to light in Delhi, involving a professor from Delhi University. The professor has been arrested after his wife was found dead at their home, only seven months after they were married. The victim's father has come forward with serious allegations, claiming that the husband had been pressuring the woman for two crore rupees to buy a house. The family believes this constant harassment led to the tragic outcome. Police are currently investigating the circumstances surrounding the death, treating it as a potential dowry-related suicide. This case has reignited the conversation about the prevalence of dowry demands and the systemic issues that continue to plague society despite strict laws. As the investigation proceeds, the academic community and the public are watching closely to see how the legal system handles these grave allegations. We will continue to track this story as more information emerges from the police investigation.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVFlLemhEVGhtTWFZUnpobVNtRVhJbkRraVNMbHJMYmRrVFNBOFNzbC1RUGtRUm5LRTBOc0tFQ1Q4a05uaXhxd19NNU1yNnE2SW45VWlEcDlYbEhxS0hiRjQ4bHZyRk5PZFdVS0xjb2lBRVcxUWwtZ0lEZ1dYUGJrRzlLWlNkaHZKVFlEYTItcWJRVkJoSFk3c25NUVlJenctUWc2NHlaQjJ2RVFvdllSbWJxclhxY29JQ3p5N29yUzN3UnpFYzRnelgyczdBT1VTNkHSAdgBQVVfeXFMT29mTHNSRkVDUEJSdkJUVmNON2k1MGVJdXVLYkcyczlRWlhuajJlLUI4ZUZlVUh5dDFVclRNNm5OSHN0Q0RhWkdsdnVNN1dCRmtHTGVyUi05aWhxUmJKY0YySXJYVnN0OUhQT05NWXV5Sk1GVEZDbE1wdzhLMEFKOFlWa2QzZjRfRVRkdHZCNWwyT3hSdk1GRHFXcm02X0JMVHloR1l1Ny1aV0xENUV3QktqdDd5UHFjbHByUVFtWkd3WnVQMXdoZTVTN2tPRXc2Nkl4MjVQWmxB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 74,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "India-EU FTA clears final hurdle, EU Council confirms December 16 as signing date - The Hindu",
+      "newsletter_summary": "The India-EU Free Trade Agreement has cleared its final regulatory hurdle, with the EU Council confirming that the deal is scheduled for signing on December 16. This historic agreement is expected to significantly boost trade relations between India and the European Union.",
+      "deep_dive_audio_script": "A major milestone has been reached in international trade. The India-EU Free Trade Agreement has officially cleared its final hurdle, with the European Union Council confirming that the signing ceremony is set for December sixteenth. This agreement is being hailed as a historic development that will open up new avenues for economic cooperation between India and the European bloc. For businesses, this means reduced tariffs and easier access to markets, which is expected to provide a significant boost to trade volumes. French companies, in particular, have expressed rising confidence in the Indian market, as noted in recent business reports. As the signing date approaches, both sides are preparing to implement the terms of the deal, which has been under negotiation for a considerable period. This agreement is seen as a strategic move to strengthen economic ties and diversify trade partnerships. We will be covering the signing event live as it happens next week.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFB3SlBnenBqemZNbmRkT3ZZSmFwdm9uLUdaNWpiYjc5OXU2VmJjNFlBbUdPTFNPeTQ5U2JQb3BuOFVWQ2YyR1piVldvYl9uX1BJR0tTSWFRZU1vSFhqSHAwUWNMeE5ka2hTRloxZjVpbjBCVWRZd1B2Sk41eXY3cWc3Zzk4Z2xqRkR5TGdJb3JMbGNReVBEXy1QRG5ZeVVHQ2UzeHNrYUpQdTBLZ3ZQWjlPTmNDaXRrN0JHYnlfVnBqVXM1Z1VrSjBrbTR1eHFWa0FLYmRR0gHcAUFVX3lxTE45Q3lMNndVU05fbnFIY1BGbF9jRy1MUjJJSlZWTURUN2s2SGFaR0JfRmdCamt3b3ByckpQVGtQVGdJYVR4ZHFOQ2NGdV9PWDg0Z0ktaklFaUZsTVdTcG00dGR5cGxwcm9XMmJGQWRtUmJEbjZUeWtUazVQd3BDLVFzMXREQXQwMUlweFRybXRheTdXS1cydHhaSF96WVBRakZ5bWdpZ3VpSjVqb3phYXl4c2hvZnNQcUxILWN5cDk4emc1d1ptV3JVZWdYVW1Da2pMX0ZrYU1xWHphYXY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 75,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Baby monkey Punch, global internet sensation, dies in Japan: zoo - The Hindu",
+      "newsletter_summary": "Punch, the baby monkey who became a global internet sensation for his bond with a cuddly toy, has died at the age of one in a Japanese zoo. The news has triggered an outpouring of grief from fans worldwide.",
+      "deep_dive_audio_script": "The world is mourning the loss of a tiny internet star. Punch, the baby monkey who captured hearts across the globe with his adorable bond with a cuddly toy, has died at the age of one in a Japanese zoo. Punch became a viral sensation, with videos of him cuddling his toy being shared millions of times, bringing joy to people everywhere. The zoo announced the news of his passing, which has since sparked an outpouring of grief and tributes from fans in every corner of the world. Even the local mayor shared a heartfelt message, stating that the city would deeply miss the little monkey who brought so much happiness. It is a reminder of how animals can touch our lives in unexpected ways, even from thousands of miles away. Rest in peace, little Punch, you will be remembered by millions who found comfort in your gentle spirit.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLThnc01uZHVhQlBsV0ZXLXBzMjZIaTBNTndVS3dQamlzN1hHQ2Y1R3lPTUFnaDJSS0ZXMi05czNzb3VxdVlNV1BzdHEwUkxzSmFTeWpTSzYtRHNjUUxTTUw4YTBHaWhzUEVteW1WeWNOXzdnRWFKSmpKSFdiSklZaDY5NTNwYTk3Z2J1Vmtna2lxN3VJTGZpa3ZmLXVsWHQ2Z1dQMFlMQW1Mb2F4TzFCS0pCVkxZQmxFam5WUzdSdENWWlXSAcoBQVVfeXFMTnA4WGhnWWNZZ2doeWhocW1PekhqYXRTWEZqM29qbUlZaE03d2NCNzJMTmcwNjhhLW4ycDNKd2tFVlNOUEdFcWlBZ1Z3cHl6VW1ISnRSZkdYQ3BGZ0VWN0VGRDQwdExDZTVXUjBobUVWNGc4bG9ESXZLcTlLbkpBWEZXNkFzODZZNkhwenJULWxVR1FneFppblhpbGhHcTRXbWQ0RGZWaFNqTUNuTTItWWlGZVNzTGRGMEZBdVJBRnlqY25oSXVLeHFHZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 76,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "\"Not Going Anywhere\": Netanyahu's Big Message To Iran After Losing PM Post - NDTV",
+      "newsletter_summary": "Following his exit as Israel's Prime Minister, Benjamin Netanyahu has issued a defiant message to Iran. He emphasized that he remains a key political figure and will continue to advocate for a firm stance against regional threats.",
+      "deep_dive_audio_script": "Benjamin Netanyahu is not stepping away from the political stage. In his first interview since losing the Prime Minister post, he issued a strong and defiant message to Iran, signaling that he remains a major player in Israeli politics. Netanyahu stated that he is not going anywhere and will continue to be a vocal advocate for a hardline approach against what he describes as regional threats. He also indicated that he would support the new government if they choose to take decisive action against Iran. His comments have been seen as a clear signal to his supporters and adversaries alike that his influence on national security policy is far from over. As the new administration takes charge, Netanyahu's role as the leader of the opposition will be critical in shaping the ongoing debate over Israel's foreign policy. We will continue to track his statements and their impact on the regional security landscape.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHFFbHlnRXIyUVhUQWg1WXV3YlNaX2gxZ25QQl9qakZhX2QxUVJjS0NaUk4tRDRUSVJpQ0JrdVJJd3E1OENtZjlna0ZHZjZmQXFhOExGQjVGTWI0SlRfOGtNUnZMZldvWXhjNDU5MDNGSTljS3V4ekxtNW0zWk5SRTF3MnYyMVZuSlpvd3hyZC1TN1B5R3hQS1Z6cENBZi1PUXJFN0VRdDBFUUJST0hwVm4zUU5tNndBNzA4VA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 77,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Harry and Meghan among millions whose passport data may have been breached - Reuters",
+      "newsletter_summary": "A massive cybersecurity breach has exposed the passport and travel data of millions of individuals, including Prince Harry and Meghan Markle. Security researchers have identified flaws in government immigration systems that allowed unauthorized access to sensitive personal information.",
+      "deep_dive_audio_script": "A major cybersecurity incident has compromised the sensitive data of millions of people worldwide, including high-profile figures like Prince Harry and Meghan Markle. Security researchers have uncovered significant flaws in government immigration systems that left passport details and travel histories exposed to hackers. The breach also affected other prominent individuals, such as Sam Altman and Bill Gates. This incident highlights the growing vulnerability of government databases to sophisticated cyberattacks. Experts are warning that the exposed information could be used for identity theft and other malicious activities. Governments are now under immense pressure to address these security gaps and protect the personal data of their citizens. The scale of this breach is alarming, and it serves as a wake-up call for authorities to prioritize cybersecurity in their digital infrastructure. We will continue to monitor the situation as more details emerge about the extent of the data exposure and the steps being taken to secure these systems.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 78,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Saudi Crown Prince To Skip G20 Summit Amid Houthi Conflict - NDTV",
+      "newsletter_summary": "Saudi Crown Prince Mohammed bin Salman will skip the upcoming G20 summit to remain in the Kingdom. His decision comes as the country deals with escalating security concerns and Houthi attacks, requiring his direct oversight.",
+      "deep_dive_audio_script": "Saudi Crown Prince Mohammed bin Salman has decided to skip the upcoming G20 summit, choosing instead to remain in the Kingdom to oversee security operations. This decision comes at a time of heightened tensions, as the country faces an escalation in Houthi attacks. The Crown Prince is prioritizing the security of the nation, and his presence is deemed essential for managing the current conflict. This move has drawn attention from the international community, as the G20 summit is a key platform for global diplomacy. Observers note that the security situation in the region has become a primary concern for the Saudi leadership, necessitating a shift in focus from international summits to domestic and regional defense. We will continue to monitor the situation in the region and provide updates on how this decision impacts Saudi Arabia's diplomatic engagements on the global stage. The focus remains on the Kingdom's efforts to protect its borders and ensure stability.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTXpiLTgzNElKa3RlYXRndnlWUE1oUW93S1o4Q1NzamlHeGY3NGdVREdTcGlSdWpkUElwSjB1THhlaXpmYW9BMzRsUzR3bDA2UHRUWFBJVTY2UWRsLThaSFdUd2Jvc1hyN3Y3OWlYbW9UZFJ1YkROY0xvOWswZEpDZmZ1dnlXY25Gb1d0OUVscjdQSnpuYWRkRlF5LTJNd3hsM2pJVG04X3dURGFHODc5cXNPQWFTOGN5UXZv?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 79,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "SpiceJet seeks relief from SAT, says trading suspension may hurt fundraise - Business Standard",
+      "newsletter_summary": "SpiceJet has approached the Securities Appellate Tribunal seeking relief, arguing that the recent suspension of its share trading could severely jeopardize its ongoing fundraising efforts. The airline is currently fighting to stabilize its operations amidst financial challenges.",
+      "deep_dive_audio_script": "SpiceJet is facing a critical moment as it fights for financial survival. The airline has approached the Securities Appellate Tribunal, or SAT, seeking urgent relief after its share trading was suspended. SpiceJet argues that this suspension is a major hurdle that could derail its current fundraising efforts, which are essential for the company's future. The airline has been dealing with turbulent financial conditions, and this latest development adds another layer of complexity to its recovery plan. Market regulators are keeping a close watch on the situation, as the airline struggles to maintain its operations. Investors and stakeholders are waiting to see if the tribunal will grant the requested relief, which could be a lifeline for the company. We will continue to follow this story closely, as the outcome will have significant implications for the airline's ability to continue its services and regain financial stability in a highly competitive aviation market.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYmZuNGZIYUxjXzRjcXNCeW5QbXZhMmQ2UVFCZnBucmRHV2tUenVpMnAtb09xRXhrX2xNZHhYSDBiY0k0QVZWQjVrQ29lVmZkenhrMEpadFR0ZFZ4Z09VNmxySnFFRTU3bFJOMHpkU0tQYVZ2c2FxRnFRQ1RYMVNIajJlUGJUUHp0OWduZjA4NHpabnBhOTVrTkg3WWFvVXpUc082ZDV0WWpWYUlfYmhFeXBjME4tandYajhDWlc0UnEzUmk0S0J0XzRFSXZoSGdHMUHSAdcBQVVfeXFMUF9vS29BOFRzVWkyMl81YjR4bHRNQUFkSUFWOHJBTmFyelpNV1J0aHdiVTZDdUp4OHFNRmprMGREOFpSV1pFUGtDQ3F6LUl2Q0ZldS1kandIUmtIX2tTSFdtUGIybjZuUjdrcXhhVWJGWDVPdWNRUXVzYXhtdUVKdkEyNUU0N2s5RllmTUV3cUd2RTFyWjBOU1dBSm16RXNhWWhNRVUyQVdpdEk0VGlpUlRFeUc2TUhZMkZpVHoyQld6OXJFRS1FSHRwOGpENmdmeDlzSzg5LW8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 80,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "Reliance Industries has agreed to pay 1.8 billion dollars to settle a decade-long gas migration dispute with the Indian government. The settlement, reached through mediation, has been lauded by the Supreme Court as a positive resolution to the long-standing legal battle.",
+      "deep_dive_audio_script": "A major legal and financial chapter has come to a close for Reliance Industries. The company has agreed to pay one point eight billion dollars to settle a decade-long dispute with the Indian government regarding gas migration in the Krishna-Godavari basin. This settlement, which was reached through mediation, marks the end of a long and complex legal battle that has been closely watched by the energy sector. The Supreme Court has lauded the move, highlighting the effectiveness of mediation in resolving high-stakes corporate disputes. This payment will resolve all outstanding claims related to the case, providing clarity for both Reliance and the government. It is a significant financial commitment, but it allows the company to move forward and focus on its future energy projects. We will continue to track the impact of this settlement on the energy market and what it means for future corporate-government legal resolutions in India.",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0tjU1BCUFBYYjJKRG9NT0l2T3BEUVRMOHhGQ0JzcURFWXlzZUFQbFF6Nm9DajZHOElhbk1CVU1Bc2h6RVRoQkFON2c2WFZUQjY5VWhHV1lzTmVGamxFVjZvSElaM0Zyd1c1bjU0bWpSTTJ3Ym9OQWQ3WjBtampTdzFJdzJ5UGdWaHJmVTBSWGpyeGJOQnRxMGZCY0ZCRHc5Y0lNR1lzWWZ5R2FxV1BZdGN5Q3JFVldGbEQwMNIBwgFBVV95cUxNLThZbWducHI4NXJiRU83YTdFdFdEdTdCMDlaeXlJSjF4XzY5QVVNcy1zVGswb1R6UEVnNDV5Z1VzZktwUHZ1aTJHZ2ZSeWxtYlNsdlZxYXUzb1hBR08zREVYdjF4YTAyUkQ4dDVzUmxMX3JvMnlOdDBubTF4UXRkNWRyR3ZMRlJBd2liN25ac0huVE1MQTZpM1lLblBUVThuenpUVFk5Zzdvc2xPdEZ3eTZ1QVZ2X1RKVE5DT3Vaa0pjZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 81,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Gold Rate Today: 24K Gold Falls ₹3,980 to ₹1,27,200 - HDFC Sky",
+      "newsletter_summary": "Gold prices have seen a sharp decline, with 24K gold falling by 3,980 rupees to reach 1,27,200 rupees. The drop reflects broader market trends as investors monitor fluctuations in precious metal values across major Indian cities.",
+      "deep_dive_audio_script": "Investors in precious metals are seeing a significant shift in the market today. The price of 24-karat gold has fallen by three thousand nine hundred eighty rupees, bringing the rate down to one lakh twenty-seven thousand two hundred rupees. This decline is being observed across major cities, including Delhi, Hyderabad, Chennai, and Bengaluru. Market analysts suggest that this drop is part of a broader trend in the commodities market, influenced by global factors and local demand. For those looking to invest in gold or purchase jewelry, this price adjustment is a notable development. We are tracking the latest data from the Indian Bullion and Jewellers Association to keep you informed on how these prices are moving throughout the day. Whether this is a temporary dip or the start of a longer trend remains to be seen, but for now, it is a significant move that is catching the attention of market participants everywhere.",
+      "source_name": "HDFC Sky",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNGZMbmhHRm50N1pTcjdtb0stTWpYbGZFR1VwY1RZX3B1NWc4dmZPYUhlQ0xQZHhPWXFiZEYzcy01d0lqLW1oWHo2NXJpSW45WUVXbExJdkJlazI0SVZDQUZRUnFyVnhLRThva1daQmd4TG53SjUxdHV1TzV3d0NmenFJbWhSWlZRRzh6T3JqUElGbVdnNjJXUGV5S3d2V3BoTFM2VXNrTDRvVzNCYkpxbVhiS2dmSVZ6cVV0SG02Zzl1cDAtcDBUYnhYS2U0Ynp1bGJNNUZzeE9iM0RDa1o0cTdJUTlIZFR4aTl0ek1PTmhzWEJRaE9QZDFhWlE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 82,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "'Retaining Only Essential Employees': Boeing Lays Off 500 Workers - NDTV",
+      "newsletter_summary": "Boeing has announced the layoff of 500 workers as part of a strategy to retain only essential employees. The company is currently navigating production challenges, particularly with its 737 MAX program, as it works to stabilize its manufacturing operations.",
+      "deep_dive_audio_script": "Boeing is making difficult decisions as it struggles to overcome ongoing production challenges. The aerospace giant has announced that it is laying off five hundred workers, stating that it is focusing on retaining only essential employees. This move comes as the company faces significant delays and factory issues, particularly with its 737 MAX program. Boeing is working hard to ramp up production and stabilize its operations, but these layoffs highlight the pressure the company is under to improve efficiency and cut costs. The decision has sparked concern among the workforce and industry observers, who are watching to see how these changes will impact the company's long-term goals. We will continue to follow the situation at Boeing as they work to address these manufacturing hurdles and regain their footing in the aviation market. It is a challenging time for the company, and these workforce adjustments are a clear sign of the current difficulties.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVhad2hKZERFMlVXZVMzR0VnUUp6T2w2Z2dtQzJibTJyXzhpWGlVQzNoUWhfc1dqaW1oemwyeGRvR1BLWG8zY2hkMUxoM2h5VlRxeHNDcFNhMTBFSzJ0TkkxRTR4R2RFQ0JRbXNHUDVodkN5dXlHajF1M1E5eWlDc243UzFPSHE3VGVDUXl2dm1JNkVRRlZ5RW9FeU1pMnZ5dFYyaEg1MWxDUkRGXzBTMDIwSQ?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 16
+  "current_slot": "Midday",
+  "new_stories_count": 18
 }
