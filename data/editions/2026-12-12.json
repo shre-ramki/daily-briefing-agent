@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-12",
   "date_label": "December 12, 2026",
-  "edition_tagline": "Your comprehensive evening briefing on major global diplomacy, domestic political shifts, economic developments, and international security updates.",
-  "master_briefing_script": "Good evening, and welcome to your daily news briefing for December 12, 2026. Starting with international politics, unseated Israeli prime minister Benjamin Netanyahu has called for mass protests against Gadi Eisenkot, who recently took over as the new prime minister. In Indian domestic politics, opposition leaders Akhilesh Yadav and Rahul Gandhi drew attention with Hare Ram and Hare Krishna chants during a Mathura rally, targeting core BJP voters in Uttar Pradesh. Meanwhile, in Maharashtra political circles, Devendra Fadnavis stated openness to an NCP-SP alliance, sparking buzz around Supriya Sule possibly taking the chief minister role. In bilateral relations, the India-Bangladesh Ganga water treaty has officially expired, leaving a diplomatic deadlock as renewal talks have yet to properly begin. In cybersecurity, Nigerian authorities confirmed a massive data breach exposing sensitive travel documents and passports of world leaders, including Prime Minister Narendra Modi. In the Middle East, the Saudi-led coalition successfully intercepted and destroyed two Houthi drones targeting Riyadh and the southern region. On the Russia-Ukraine front, President Trump announced that Vladimir Putin has agreed to a holiday ceasefire. In corporate and finance news, Sun Pharma completed a massive eleven point seven five billion dollar acquisition of Organon, establishing itself among the top twenty-five global pharmaceutical entities. Similarly, Mukesh Ambani's Reliance Industries agreed to pay one point seven billion dollars to settle a long-standing Krishna-Godavari basin gas dispute with the Indian government. The Reserve Bank of India canceled registration certificates for thirty-six non-banking financial companies. In Lebanon, tensions escalated as Hezbollah and government positions hardened over the refusal to surrender arms. In European security developments, the United States deployed radiation-detecting aircraft following an explosion at a Russian nuclear site that claimed six lives, including two scientists. In US federal politics, the Senate is advancing a short-term funding bill to avert a government shutdown. On the cultural and tourism front, Dholavira in Gujarat has been officially recognized as the Best Tourism Village for twenty-six by UN Tourism. In Iran, authorities announced a second nationwide shutdown on Saturday to combat severe natural gas shortages and a spreading flu outbreak. Lastly, Nobel laureate Navi Pillay strongly criticized the United States and Russia for attacks on the World Court, while the US House of Representatives passed a bipartisan resolution seeking to end military actions involving Iran.\n\nMoving to major global political developments, the far right has taken power in a German state for the first time since World War Two, marking a stunning breakthrough for the Alternative for Germany party in Saxony-Anhalt and shattering traditional political firewalls across the country. Meanwhile, in international security updates, the Canadian government has urged its citizens to avoid all travel to Pakistan following a deadly militant attack at the Reko Diq mine site in Balochistan that claimed multiple lives, including foreign nationals, prompting heightened caution and travel warnings globally.",
+  "edition_tagline": "Comprehensive morning briefing on global diplomacy, domestic political developments, economic updates, and major international security events.",
+  "master_briefing_script": "Good morning and welcome to your daily news briefing for December twelfth, twenty twenty-six. Starting with international diplomacy, Indian Prime Minister Narendra Modi and Canadian counterpart Mark Carney are working to mend bilateral ties, with Modi crediting Carney for new momentum during a massive rally in Toronto following the signing of vital pacts on skilled workers and trade. In domestic politics, Congress leader Rahul Gandhi vowed to scrap the controversial Banke Bihari Temple acquisition law if his party wins power in Uttar Pradesh, while addressing supporters in Mathura alongside Akhilesh Yadav. In economic news, Union Finance Minister Nirmala Sitharaman has arrived in Sikkim to lead a comprehensive review meeting with public sector banks to evaluate regional credit growth and financial inclusion. Meanwhile, the Enforcement Directorate arrested a Punjab radiologist after uncovering a massive four hundred seventeen crore rupee illegal prescription drug ring operated through de-addiction and rehabilitation centres. In the northeast, the Nagaland Legislative Assembly has referred the Register of Indigenous Inhabitants of Nagaland Bill to a Select Committee following specific suggestions from the Union Centre. Turning to global security and conflict, a tragic shooting at a Milwaukee mosque left one person dead alongside the teenage suspect in what authorities termed a targeted attack, while the U.S. imposed a fresh wave of sanctions on Iran's oil trade as CENTCOM reports massive revenue losses. In Ukraine, a devastating series of Russian strikes killed dozens, including a deadly attack in Zaporizhzhia and a car bomb in Kyiv that killed a senior military commander, even as President-elect Donald Trump announced a prospective holiday ceasefire agreement. In New York, a seventeen-year-old was indicted following the tragic death of a Chinese chef who was fatally assaulted at a subway station. Finally, eighty-five-year-old Indian-origin jurist Navi Pillay made history by accepting the Nobel Peace Prize in Oslo, wearing a traditional red sari in honor of her heritage.",
   "stories": [
     {
       "id": 1,
@@ -212,8 +212,162 @@
       "source_name": "The Times of India",
       "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUVVQWTZ5aEtoZGRwOGlPaFpXb25QVlhBVFRkcUp6T2YxcG52YlJQZ1RZNW5UcFZIRmFtWXh5U1ZzbW5KVkNUd1YzYlctRjR0dGlSSWRxZk13d3dybVlVUDNzRUN2eW9iY2xkNnBORWR3TlJia0N2TTJsU2hlRDlUTXZxS0plNUFFMm5DS0s4dE1keUxiTkFNTUxqbG1qc2x2TWJxQ1ZsTU04enlFc2c2OHZiX19FZXEyOXU5SjdkcUFpdVl5a3Ryb0Q0ODdtbDJTNHJEdVMwV2xxVUhPc3dlNFI2X3d2b3RJc1E5TFV0NGMwV0JGSWRyZWFuQUlvZDRjdm5hekQ0YmZGcDlxc2c?oc=5",
       "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "How Canada's Carney and India's Modi are mending ruptured ties - BBC",
+      "newsletter_summary": "Indian Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney are working to mend strained bilateral ties during Modi's official visit. At a high-energy rally in Toronto, Modi credited Carney for creating new momentum, following the signing of key bilateral agreements covering skilled workers, students, and trade.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney are actively working to mend previously ruptured diplomatic ties. During his visit to Canada, Modi addressed a massive gathering in Toronto where he credited Carney for injecting fresh momentum into the bilateral partnership. The two nations previously signed crucial pacts focusing on skilled workers, international students, and enhanced trade cooperation.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rNlRaSTl1Wmx6ZGdwaGUwTElmbnlKaWE5dTRqTUVoTWliZHVBelhpalNMTkNoZllsWEhzR2ozYkRlQ1hhTmNPSXN3VHJISzBPNFQ3LUxUeEVGdms?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Rahul vows to scrap Banke Bihari Temple acquisition law if Congress wins in UP - India Today",
+      "newsletter_summary": "Congress leader Rahul Gandhi campaigned in Mathura, Uttar Pradesh, promising to scrap the controversial Banke Bihari Temple acquisition law if his party comes to power. Accompanied by Samajwadi Party leader Akhilesh Yadav, Gandhi also focused his address on youth unemployment, agrarian issues, and broader electoral reforms.",
+      "deep_dive_audio_script": "Congress leader Rahul Gandhi has made a significant political promise during his campaign launch in Mathura, Uttar Pradesh. Gandhi vowed to completely scrap the controversial Banke Bihari Temple acquisition law if the Congress party forms the next state government. Sharing the stage with Akhilesh Yadav, Gandhi heavily criticized state policies, turning the focus heavily toward local governance, jobs, and farmers.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcjNSbnpyb0d5ckthZWtERGg3VkdLVzVJUGhFZlV0NEtLVzlJM2hxTm5FaHJjMG9jbGdOdHdsOEhtaHd4TEhpRUJjRU5IaFNZanh5QUlFaUVURkNXbkk1NjNRbHhvOXRFZEg0a0FudTh0UG1OWXhRUG83YzM4cnZNQU56bkhqNFM1OW9vQndNWmhBYV8wZDVYOVYyS0lVd3lNV1o5MmxrNnJKZGdFMVFRZzczWDl6UDB3Z2ZBWC1qWGltR1luejItOEhhUnRrTjA3elVaMGV4NzdTcW11amVxTkdCbERzd9IB6wFBVV95cUxNTU9NeTdGV3YyZVNwV3c3RmM3MW1lM3VScFNzQjRHMDJ5UTJlWFZiTXBRQldoYkRVeldqT3NFS0FfWTFsNXJaTllscUpUU3pnRlFxbDJkX2l2SnQ5QWV5XzF2d1hib0MxT3EtQXZFbTVXSzVoa1NwX1FUYVI2bmhfZGMxa1pxWlVOYmNpc3ZabnBhMm80YW1HZmFmZUNIZVZjZzZtVzF5R2FXdVd5Wk5XMENQc0YycXR6Njg4OWt5RkY2MDlrZlByM3hfVlhFRVRHWUk4NFk1dXFLSExsaTBoaUtHNFp0RE44bUpn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Nirmala Sitharaman Arrives In Sikkim For Public Sector Banks Review Meeting - NDTV",
+      "newsletter_summary": "Union Finance Minister Nirmala Sitharaman arrived in Sikkim to lead a high-level review meeting with executives of public sector banks. The sessions focus on evaluating regional credit disbursement, enhancing financial inclusion initiatives, and assessing the overall banking health across northeastern states.",
+      "deep_dive_audio_script": "Union Finance Minister Nirmala Sitharaman has arrived in Sikkim to conduct a vital review meeting with leaders of public sector banks. The high-level discussions center on assessing regional credit flow, driving financial inclusion deeper into remote areas, and evaluating the overall performance and health of banking institutions operating across the northeastern region.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWhZZnhGSkxsT2lmNFpRdTFxekJRQ21oTDNBN2RIZTJOMkF4VmFkcjdHOUJwTjMtZkJ5d1ptc2lLcU9HUDBseEg0dGdLZkFfSnR5S1ZCNWUtdkNoMkx5T0xEWkFoTU0zUDhJRHhTTTNLWm1DQU0xVWJNeFpISjlOSW9GbkxmNHdDSFp2YVptZjUyRlhGRG56d3JVR0RVcjZkdnEtVmZTcHN0TDY0Y3Y2TGZLOUZUNEZtUmxiZm44LS16QU3SAcsBQVVfeXFMT2xXZ054elpnQmE3WGwzMGdZMFNzaWxMeVVDWlp4RHU5RHBkZWtfR3NjdDRBLVVTYUFaRk5VOXlhMnl2Z1ZwdEV0YUJGM0lFSmtZWU1CVGdWcnZoWDFtbDlPRi1pM0h4ZjQ4eGdKZW15eXNpSFpqRm15TWJmRGJ4TUltelRFQjE5d1Iwa2UwRjBrby1mYnZ0MW0xWFY2bEZ4ZXFKTmtrR0REWXotMzlaWFlwdV9VM0J1UFhLSE5rRUtxTUs4blpVTWljenM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "How Punjab Doctor Turned Rehab Centres Into Rs 417-Crore Drug Racket - NDTV",
+      "newsletter_summary": "The Enforcement Directorate arrested a Punjab radiologist and doctor for allegedly operating a massive four hundred seventeen crore rupee illegal prescription drug syndicate. The accused funneled illicit sales through supposedly legitimate de-addiction and rehabilitation facilities across the region.",
+      "deep_dive_audio_script": "Federal investigators have cracked down on a staggering pharmaceutical racket in Punjab, resulting in the arrest of a doctor and radiologist. The Enforcement Directorate revealed that the accused amassed four hundred seventeen crores of rupees through the illegal sale of restricted prescription de-addiction drugs, cleverly operating the syndicate through rehabilitation centers.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZDF4RmJ6VkV2d25DNzlWMzdPcWwwTXZfckJ4WVpDX3RvZkkxOEtkNzhYRkowY3V1LVR4b0J4d0tVcC14TUpsSjVVYzEybWlEY01acllLMVNZdlFxbGdpU1FEYVFhcTZIcWhvWTU1SHFvZXN2T3JQV2NUM3RKaV9qMExwc3ZjUkFRSTEwNnRPT19zQ0dXU3otWlpFYVJhMDZFOGVGb1V2elFkc3hNTkHSAbYBQVVfeXFMTVJEb203QUJRVnpyZk16ZjBqZlVacmNsZ25VNWRJYmktQ2NWbjQ3WkgwZE9xdjN1ZENLTnZxOWI4UlRWLVNrSWlhd1hSQ1R3bi1hOVd4dHo2aHlRSnp4Nms0YS1KLWs5OWZUazh5S0NQNG5KTGtiRUhnUmVKOUt2N2pENHBOb0t5TVI2ZkoxNmpYdURGTHM2Y1h5R3FQcHktU21GdnFZQ2RHOFdtVXc2Ui1NUUl4bWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Nagaland Legislative Assembly refers RIIN Bill to Select Committee after Centre's suggestion - Eastern Mirror",
+      "newsletter_summary": "The Nagaland Legislative Assembly officially referred the Register of Indigenous Inhabitants of Nagaland Bill to a Select Committee. The move follows specific legislative suggestions and guidance provided by the Union Centre regarding the controversial demographic registry.",
+      "deep_dive_audio_script": "In the northeast, the Nagaland Legislative Assembly has decided to refer the highly debated Register of Indigenous Inhabitants of Nagaland Bill to a Select Committee. This parliamentary step was taken following official suggestions from the Union Centre, ensuring that lawmakers can carefully review community concerns and legal frameworks before advancing the legislation.",
+      "source_name": "Eastern Mirror",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcEJRUV9KbmNyS0JhWWJPY00tSDNTTHJvT0VzMmRrN05YUFZPTEhlVVVQNExKTmgtUE40dENocTdNMF84Y1dGVUxpVnZMelExajZZQUZhQnJCN1RQMlJfNFZNdGRfM1NCODRGLVlvYTdtZVktdnJjQXY2N2c2aVkxeXdQU2lSMjRxQkJKQ3doMEVUZjdmUVNKY1FKNmRqM3FJYWlyanhwU1IxR2xrbjBzUTZncURhbVdaLXMyZFR0ck9vTmRJRmdxdQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "1 Killed In Shooting At US' Milwaukee Mosque, Teen Suspect Also Dead - NDTV",
+      "newsletter_summary": "One person was killed and multiple others injured during a shooting at an Islamic centre and mosque in Milwaukee, United States. Local authorities confirmed that the teenage suspect was also found dead at the scene following what investigators described as a targeted attack.",
+      "deep_dive_audio_script": "A violent incident has shaken the Muslim community in Milwaukee, United States, after a shooting at a local mosque left one person dead. Law enforcement confirmed that the teenage suspect was also found dead inside the facility. Investigators are treating the shooting as a targeted attack against the Islamic centre, sparking widespread local concern.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkxtc1dESmZWQkp1TkZKcy1pcWEwck9INWpRN2tZN25DNVpIU25WWVhUaE1CM2pvUFFjZS1NUVRmUEx2V1RXbVoxNGMtajFOWGZCZ2ZLZ3pVYXhBMU8xMmRkb2play1rbUlNMHRNYllyZkFFbWFvTTBXaFItQXhDODBmeTJYbnlYZDNOODliZjB4Rl96NHlBVWVsQnQ1aEx2V2ppU3dyNnFhUdIBsgFBVV95cUxOQ3ZBdlJGb3F3OFhqRVhYWVRRVGlZV1F1cWxBYmlFTlRSRjVENTZ3NDBXd1pqcGtCeUF5VWxTaUN3ejlUc05FcmR5b2xMa2VGbWJaSEpuQzdqMEVjcEMyeV9ZeERNRnk4YzhGVDdwdzFmcXRmNEw2WlhGdldkOHprOVpMNi11NGxPb3czMHcxcGZIY1pZVWlYSjBkXzc5SmhaN2JFVUlyYnM2dUZ5Wl9rM2Rn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Iran's Oil Trade Faces a Fresh Wave of U.S. Sanctions - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "Iran's petroleum sector faces intensified pressure as the United States implements a fresh wave of strict oil trade sanctions. CENTCOM reports indicate that ongoing naval enforcement and economic restrictions have already deprived Tehran of tens of billions of dollars in crucial oil revenues.",
+      "deep_dive_audio_script": "Global energy markets are reacting to a fresh wave of United States sanctions targeting Iran's remaining oil trade channels. According to CENTCOM officials, stringent enforcement and seaborne economic pressure have successfully deprived Tehran of over thirty-five billion dollars in oil revenue, severely straining the nation's financial and economic stability.",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNW5vUXp6ZjVDUWhwdGREX3lBZlhhOHMwMjlCb0htclc4dTdMdkZrUkxvdWtoMlFENGVpSVlUd2NmRUFMN2dobU40dElzbThOYzRZUmJETkk3NU5uTkVPNm0xTzhzVkZWQmtLSTFUZlRSWlZ0M196cHRDUWdfcWl2UW5SdVVYVE5tMzBjb3dYdTNvR0RQamFoa9IBngFBVV95cUxPQ0lwZmVGT0RUeEl2amdnRC1rdVNqaFJrS01neXBnNDZPd3RxQUo3ckxBcFVSSkIwZmhvQ3M2Ml9JR3NQdzB2eVc1TThRN29VZ25sTm9pYmV1QXg0VGhfcmJCWnFMSWwtbnRQWThKYUhsd3hQempIc09ZR2lOREJRb2JPMXk0NWpEWmlLSFp3cGM5NVEwV0wxV1YzQ280UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine - Al Jazeera",
+      "newsletter_summary": "A powerful car bomb explosion in Kyiv killed four people, including a senior military commander, in a high-profile assassination. Simultaneously, widespread Russian missile and bus strikes across Ukraine resulted in dozens of civilian fatalities, particularly in Zaporizhzhia.",
+      "deep_dive_audio_script": "The conflict in Ukraine has escalated sharply with a brazen car bomb explosion in downtown Kyiv that killed four individuals, including a senior military commander. In a coordinated wave of violence, heavy Russian strikes targeted public transport and urban centers across the country, leaving dozens dead and injuring many more in regions like Zaporizhzhia.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZG9iZ2U1SHY5S3ZQdU9rTWlON3A0X1pZRTFGM3FLcUI1M2lONEJlOG5IdERoN25DUURsUVNHQXBVVlAyUGI2Q1dHczVJU1BGblN1UXV6SmprLWZJdGlSbDlES09qNHhyRWd6LUw4Uk9ZVTZRRUtKSmdUdkYzcmlsZTlKc2ZUZ3RFd1FubkozREJwM3h1QXduUEw0ejVLbVViMFdTSmc2MnNjeXPSAbABQVVfeXFMUFB6S1FwU2VwLUM5YWJ6bWRMZFdBTF9rQWxKczh3d055Q1laWnBONVM0ZEM4MGJkN0I4WkNfdHAyV1hpYmk0N3BCYWk5N0xFTkJRTFdLVl9VRVprOFkwb1ZBTUltM3BfTnBKZXpRbzAyaWcyMDhaYUtrVUVyQk5RSFBvNVpMaFlfMlpVWDdsaUtiYWlPLXVEck9ocUxJYVRqbWxab1BDTVoxOXpxWGE2Skk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "Financial firm Goldman Sachs projects that Gulf oil exports will continue to rise despite ongoing regional maritime attacks. The optimistic supply outlook, alongside political shifts in Washington and Israel, drove oil prices lower toward weekly losses amid hopes of de-escalation.",
+      "deep_dive_audio_script": "Despite ongoing maritime security threats, financial analysts at Goldman Sachs expect Gulf oil exports to increase steadily in the coming weeks. However, overall crude prices experienced downward pressure, heading toward a weekly loss as strong supply projections and rising rig counts outweighed ongoing geopolitical risk concerns.",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWxtdmtIVS1zVnhMNThqU01MNXRUZWZYY185bXd5RzhzaGI4SHNMUm9mb0hPWUV2QnNnR1haMFhRclBjY2lhSm9sejJHbzVSV1FUTHEyTmpQNFd5U25IWnd5NFExUVFWbGZPdDRqU2tadEF5QWF2RGM4Rkc2Z2IwOEJDMWxwaE5VTmNReFp3b3JRSHZoVm1McVd2TmhxUVBtdnNvX1lOQWthNXUwZW5yMFJab0XSAboBQVVfeXFMTWJKVHp0S1pwQnBGTlpLcXdOSDJIeU9IOFlIZXRDRW41R0tMTy05UUNybXNtYkZYRGtwalRvenp2d2VaSkxZYzZqVldUMmliVjM3TWMyTk9JMEc0UU9ibVNqWEZ4b0M0TjZBOGJxR3BMYjhnMEdHN0ZtbFhLc25aWUljWlZSdExjcm5NSHZ0ZnJUZTdMZ09meVY3R3g3bVF3T1VqWVJFWWdVbTF1Q1lSSXBqMWcxWXp1Y0N3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "20 Killed, 11 Injured In Russian Strike On Ukraine's Zaporizhzhia - NDTV",
+      "newsletter_summary": "A devastating Russian missile strike on Ukraine's Zaporizhzhia region left at least twenty people dead and eleven others injured. Ukrainian leadership strongly condemned the attack on civilian transport infrastructure as international bodies tally rising casualty figures nationwide.",
+      "deep_dive_audio_script": "The humanitarian toll in Ukraine mounted significantly following a deadly Russian strike on the Zaporizhzhia region, which claimed at least twenty lives and injured eleven others. President Volodymyr Zelenskyy and international officials condemned the missile attack on civilian transit buses, highlighting an escalating wave of strikes causing dozens of casualties across the country.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVlI0YWJEQlFVaXE1bTF3VjN0cG14M2I2RTgwbTV1R29jVGRmVG9pcDZELVZEamNtNUx4T2dval96LXZPX1RJMkEzcmJ3NWMtNXNvUmJOLWZ0dUFCUFdzSXdUQ0xscndKS0RmRDdZUmFMNWZSVThjbG55aE1nYnNOVFNSQkk1RTRvNnplaHUzTWozSU9xMGtlZzdpOFZyemhySzhtZnlLd9IBrwFBVV95cUxPMWJWaFdWdFd6SlJvSkw3MGYzenNYMjFDMFczbkNtdEliT0pCM1QxV2t6SEg3VURBZ0NYX3pvNGYtUy16WE1Ba0hkVktnZE4zdkNqaVdvUS03YVVJMjVfajVuZ0Y4azNGRnBxNlB2RG9XOWJsVU9sRzNfYXFIMXVudjNqdkdENVBwUnh4cER4THNMM0FmN1o1ZUJjWl8wRGdISmJiS3NVSG83TjY2Ynk4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Chinese Chef Dies After 12-Year-Old Boy Stomps On His Head At New York Subway Station - NDTV",
+      "newsletter_summary": "A Chinese chef tragically passed away after sustaining severe head injuries from an assault at a New York City subway station. Authorities subsequently indicted a seventeen-year-old suspect on murder charges in connection with the brutal attack.",
+      "deep_dive_audio_script": "A tragic subway attack in New York City has claimed the life of a Chinese chef who suffered fatal head trauma following a violent assault at a transit station. Local law enforcement and prosecutors have pursued formal indictments in the case, arresting a seventeen-year-old suspect on murder charges as public safety debates intensify across the city.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS2hFNGNYbmpKLVVwYlFHLXZ0cW4ycjR3QWROZEFJYlh6enhYak5MN01wMzliX2VZVzExZlZSQXktdlBtdDlRd281SkhGUEd2ckJTNldaTUFZVHd2T3M5N1AzMFVqa20zMWFpWDE5a19NRnl1NExDWGJBQWtSZzJteUtuM2lEYXJUWnNWeG9VTVlZaFhRU2tOUllIZlhBNnVfbnAySFl6eFpYUnlvRlNXZ1FWQXIyc2Z6WFotSHVydDFCRFJF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "World News Updates: Donald Trump announces holiday ceasefire deal between Russia and Ukraine - The Indian Express",
+      "newsletter_summary": "U.S. President-elect Donald Trump announced a brokered holiday ceasefire agreement intended to pause fighting between Russia and Ukraine over Christmas and New Year. Both Moscow and Kyiv have signaled conditional support for the temporary halt to avoid ongoing military escalation.",
+      "deep_dive_audio_script": "There is a glimmer of diplomatic hope in Eastern Europe as President-elect Donald Trump announced a proposed holiday ceasefire between Russia and Ukraine. Both Russian and Ukrainian leadership have signaled willingness to back the temporary Christmas and New Year truce, with Kyiv noting an urgent desire to avoid returning to intense active warfare during the holidays.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUo4NjEzdHFXV3BmTWZ6MWxwWVdQT3RadHp2a0dCdlpNVzFaWi1YYW5OUlh2WklYQ3JQSHVBMVVkZlBDTTZweTNseXcwOG41alh4NUNlX3FHVVRzUkRZdExmT19GZHlndkVjOHNjRnlTam9hM29SUGtUMTdNYlM2OVkyZnFub2sweVBNUlE3dWI2WjhIaWtNT1VBdzlIRV9tRWJrdTl4Njl4Nmc5Y05NYVZmZzRPYVk5eGgzTEFOcW8yVTRyT1pncWtn0gHQAUFVX3lxTE55djFYRFgwQlRDcjdZaUQ2MC0xWkV4VjkxaWxZZXl0bkpqMFR2eUQxeUtwY0t6OEM4aEFzTTVmYm9SOVEwUFpQSXpyeWxOWWVaNDJkalJobmVCWGN6T2JXRTZlR1BuTWozSFRLVHNMM2J0Y3NpMFNIb2hNX1JfczM3cjVZeFRJRmhrVEFXa3N2a2FwSTlXWEZ1V2RoUlNHbm11Q2l4WHJ5R2tJMWRrRkZ6N2xiekZkeEFia0ZiUGZwSlozT2V5Y0s2TldrTlozNGk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "IRGC rejected US offer of $200m-$300m in Gulf-funded medicine, US offer included proposed 72-hour pause in Iran attacks on ships - Axios - Forex Factory",
+      "newsletter_summary": "Iran's Islamic Revolutionary Guard Corps rejected a U.S. humanitarian proposal offering two to three hundred million dollars in Gulf-funded medicine. The diplomatic outreach also sought a seventy-two-hour halt to Iranian attacks on commercial shipping lanes in the Gulf.",
+      "deep_dive_audio_script": "Tensions in the Middle East remain high after Iran's Islamic Revolutionary Guard Corps rejected a substantial U.S. humanitarian proposal. The diplomatic offer included up to three hundred million dollars in Gulf-funded medical supplies alongside a proposed seventy-two-hour pause in Iranian attacks on commercial shipping vessels, but Tehran ultimately turned down the terms.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1lIaEJhTEVOSXJ0dU1OYlgyTlh3ZzZKYVp4cVVBbXJkU2FQYk04dU8tb1RrS1ZKczB3TGk0TWNCWkVYc25feXdhZ0doUTIzdnpPTWp0OWd3allYYnY1V2xvVjBBakFGQkF2dFBFWTBudXpSM1k0X3ZVcTdHTEo5NFp6d3Y4aGdMdk9ZUjQzLXU4bHRMVG1N0gGcAUFVX3lxTE9HRDlZa2pQdkJvVUk1T3FBcFdTUFFLcFYtVnFnOG15Y3NiVU9FVld6UkpCc2ZjWUxZNXkzSkZQRGFLdjIzMGZNRTl6SUZRQmFrcjl6cjd4aGRuOGR0dnpWamlGVEtmQWZWNnZVOGZCQmIwTVptc1BlZ0hQaTcyWGFsbGF0dC1wcGVuTUtJMVVsUF9GcDVJSHdCYTdINw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Meet Navi Pillay, the 85-year-old Indian-origin Nobel Peace Prize winner who scripted history in a red si - The Times of India",
+      "newsletter_summary": "Eighty-five-year-old Indian-origin jurist Navi Pillay made history by accepting the Nobel Peace Prize in Oslo. Wearing a traditional red sari in tribute to her ancestral roots, Pillay was celebrated for her lifelong global advocacy in human rights and international justice.",
+      "deep_dive_audio_script": "Eighty-five-year-old Indian-origin jurist Navi Pillay made global history by accepting the prestigious Nobel Peace Prize in Oslo. Dressed in a striking traditional red sari that honored her ancestral Tamil Nadu heritage, Pillay was celebrated for her decades-long dedication to international human rights, justice, and accountability across the world.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOMlhQVzJDckMxQ21EdldXNE9wclZjdEk2TDR6VVU1dUd3QzhWSGNXdU45d0dTY1YyR1hwNU90RjZsSHVxc2FiN1o1dnRrMkJlWjk4dVp2cDB2bHVHcDlTVTBuVnF1UUdqTWQxWm9VUVBjVXc0dTNaTjNHYXB5V1J4NFNVLUY2UXNWenBHanJaVkZXblZTb1hjMVJTaE5GUWZvNGdIUDBqdEN2ekdadHhfSzVHa3JWczZEWFVKejhYb3d0c3NQeC1fODA2TXdRb3FCWlQ2ZVN3RFItbU5KYkc2cVJhbjYzX3Q2YkkyMGF1STdfLUxZMkFoRGlWNVpEWTJCcGhNMWxqWmFpcVliMTAtektCYU9sRVNyZk1MYUFvN0dYQzZxRUM4eGVEcmJYMmdoRjVqVjdhTGdzZ215Ym5FSEVqdERXcEptNFlTd0NrVEg0UHBhUlpFOUxiYksxaXBBcy1QSWJXbkpvUXJnY2ExaDhGdFQzU1NGclk4LUQ5Yi1rUDFT?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Evening",
-  "new_stories_count": 19
+  "current_slot": "Morning",
+  "new_stories_count": 14
 }
