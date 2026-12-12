@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 13, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>India-US Trade Deal Live Updates: Ahead Of PM Modi&#x27;s US Visit, NDTV Exclusive With Envoy Sergio Gor - NDTV</span> <span>•</span> <span>‘Next PM of Israel’: Netanyahu changes his X bio after losing power to Eisenkot - The Times of India</span> <span>•</span> <span>Self-reliance boost: First fully indigenous AK-203 rifle handed over to Rajnath Singh | India News - Hindustan Times</span> <span>•</span> <span>Nipah cases rise to 7 in Telangana, 299 under home quarantine and 280 in hospital isolation; Haryana issu - The Times of India</span> <span>•</span> <span>Amit Shah&#x27;s birthday call to Sharad Pawar amid buzz over BJP, NCP-SP joining hands - India Today</span> <span>•</span> <span>Viral Video: Wild Buffalo Rampage Kills Woman And Injures 4 In Guwahati - NDTV</span> <span>•</span> <span>Belgium government collapses, PM Bart De Wever resigns after coalition rejects his budget proposals - The Times of India</span> <span>•</span> <span>Pregnant woman and husband among six killed in Israeli attacks on Gaza - Al Jazeera</span> <span>•</span> <span>Iran&#x27;s Khamenei rejects calls to act as top Shi&#x27;ite Muslim authority - Reuters</span> <span>•</span> <span>WhatsApp, Telegram users in India to face SIM binding rule from January 2027 - Gulf News</span> <span>•</span> <span>US agency investigated Alice Huang in August 2025, weeks later she left MegaSpeed after a power struggle; - The Times of India</span> <span>•</span> <span>Gold prices on course to log worst year since 2013 as prices crash 15%. What should bullion investors do i - The Economic Times</span> <span>•</span> <span>Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration - Business Standard</span> <span>•</span> <span>Gadi Eisenkot Offers Hope For Fresh Start In US-Israel Ties - NDTV</span> <span>•</span> <span>US tells Cuban officials to flee in exile to Turkey or face invasion: Report - Middle East Eye</span> <span>•</span> <span>US Senate passes bill to avert government shutdown, sending it to Trump - Al Jazeera</span> <span>•</span> <span>U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’ - The Hindu</span> <span>•</span> <span>Putin agrees to Dec 31-Jan 2 holiday truce in Ukraine, 3,404 prisoners to be swapped: Trump - India Today</span> <span>•</span> <span>Mourners pay tribute to Punch the lonely monkey in Japan - Al Jazeera</span> <span>•</span> <span>Iran rejects $300 million US humanitarian aid offer despite growing health crisis - The Economic Times</span> <span>•</span> <span>Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters</span> <span>•</span> <span>Baloch Republican Guards Release Drone Strike Footage, Claim Attacks On Pakistani Forces | Exclusive - News18</span> <span>•</span> <span>Trump to host Xi for dinner at end of G20 summit - Reuters</span> <span>•</span> <span>India-US Trade Deal Live Updates: Ahead Of PM Modi&#x27;s US Visit, NDTV Exclusive With Envoy Sergio Gor - NDTV</span> <span>•</span> <span>‘Next PM of Israel’: Netanyahu changes his X bio after losing power to Eisenkot - The Times of India</span> <span>•</span> <span>Self-reliance boost: First fully indigenous AK-203 rifle handed over to Rajnath Singh | India News - Hindustan Times</span> <span>•</span> <span>Nipah cases rise to 7 in Telangana, 299 under home quarantine and 280 in hospital isolation; Haryana issu - The Times of India</span> <span>•</span> <span>Amit Shah&#x27;s birthday call to Sharad Pawar amid buzz over BJP, NCP-SP joining hands - India Today</span> <span>•</span> <span>Viral Video: Wild Buffalo Rampage Kills Woman And Injures 4 In Guwahati - NDTV</span> <span>•</span> <span>Belgium government collapses, PM Bart De Wever resigns after coalition rejects his budget proposals - The Times of India</span> <span>•</span> <span>Pregnant woman and husband among six killed in Israeli attacks on Gaza - Al Jazeera</span> <span>•</span> <span>Iran&#x27;s Khamenei rejects calls to act as top Shi&#x27;ite Muslim authority - Reuters</span> <span>•</span> <span>WhatsApp, Telegram users in India to face SIM binding rule from January 2027 - Gulf News</span> <span>•</span> <span>US agency investigated Alice Huang in August 2025, weeks later she left MegaSpeed after a power struggle; - The Times of India</span> <span>•</span> <span>Gold prices on course to log worst year since 2013 as prices crash 15%. What should bullion investors do i - The Economic Times</span> <span>•</span> <span>Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration - Business Standard</span> <span>•</span> <span>Gadi Eisenkot Offers Hope For Fresh Start In US-Israel Ties - NDTV</span> <span>•</span> <span>US tells Cuban officials to flee in exile to Turkey or face invasion: Report - Middle East Eye</span> <span>•</span> <span>US Senate passes bill to avert government shutdown, sending it to Trump - Al Jazeera</span> <span>•</span> <span>U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’ - The Hindu</span> <span>•</span> <span>Putin agrees to Dec 31-Jan 2 holiday truce in Ukraine, 3,404 prisoners to be swapped: Trump - India Today</span> <span>•</span> <span>Mourners pay tribute to Punch the lonely monkey in Japan - Al Jazeera</span> <span>•</span> <span>Iran rejects $300 million US humanitarian aid offer despite growing health crisis - The Economic Times</span> <span>•</span> <span>Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters</span> <span>•</span> <span>Baloch Republican Guards Release Drone Strike Footage, Claim Attacks On Pakistani Forces | Exclusive - News18</span> <span>•</span> <span>Trump to host Xi for dinner at end of G20 summit - Reuters</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 13, 2026 · Evening Desk · 23 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-13.html" selected>2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Evening news briefing covering trade updates, political shifts, defense milestones, health crises, and international diplomacy.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-13/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good evening. Welcome to your daily news briefing for December thirteenth, twenty twenty-six. We begin with high-level trade discussions as India and the United States edge closer to a major trade agreement ahead of Prime Minister Narendra Modi&#x27;s US visit, with US Ambassador Sergio Gor highlighting strong bilateral momentum. In Israeli politics, Gadi Eisenkot has taken over as the new leader, prompting Benjamin Netanyahu to update his social media bio while regional strikes continue. India&#x27;s defense sector achieved a major milestone with the handover of the first fully indigenous AK-203 rifle, named SHER, directly to Defence Minister Rajnath Singh. Public health authorities are monitoring a rising Nipah virus situation in Telangana, where cases have reached seven alongside hundreds in quarantine, while Haryana issues strict health alerts. In domestic politics, Amit Shah extended birthday greetings to Sharad Pawar, sparking intense political speculation over potential new alliances in Maharashtra. A tragic wildlife incident shook Guwahati as a wild buffalo rampage left one woman dead and several injured before being tranquilised. In Europe, the Belgian government collapsed after Prime Minister Bart De Wever resigned following the coalition&#x27;s rejection of his budget proposals. In the Middle East, ongoing Israeli air strikes in Gaza resulted in multiple casualties, while Iran&#x27;s Supreme Leader Ayatollah Khamenei rejected calls to take on top Shiite authority status and also turned down a three-hundred-million-dollar US humanitarian aid offer. Meanwhile, new regulations in India will mandate SIM binding for popular messaging apps like WhatsApp and Telegram starting in January twenty twenty-seven. In corporate and financial news, a US agency investigation into Alice Huang preceded her departure from MegaSpeed, while gold prices head toward their worst year since twenty thirteen with a fifteen percent crash, and Sun Pharma completed its massive eleven point seven five billion dollar Organon buyout. In global security developments, the US reportedly urged Cuban officials to take exile or face potential military intervention, the US Senate passed a bill to avert a government shutdown, and President Trump announced that Vladimir Putin agreed to a holiday truce in Ukraine from December thirty-first to January second alongside a major prisoner swap. Finally, mourners in Japan paid tribute to Punch the lonely monkey, who sadly passed away following a parasitic infection.
+
+Good evening. We begin with a severe crisis in Pakistan, where escalating security fears and a deadly hostage-taking incident have severely damaged Barrick Gold corporation&#x27;s ambitions at the Reko Diq copper and gold mining project in Balochistan. Operations and foreign investment goals face unprecedented threats as safety concerns mount. In a related escalation within the region, the Baloch Republican Guards released drone strike footage following ambushes on military convoys and infrastructure, resulting in multiple casualties and deepening the overall security crisis across the province. Turning to international diplomacy, United States President Donald Trump is scheduled to host Chinese President Xi Jinping for a high-stakes dinner at the conclusion of the upcoming G20 summit, where global trade agreements and economic governance will take center stage.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 23 of 23 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Evening" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India-US Trade Deal Live Updates: Ahead Of PM Modi&#x27;s US Visit, NDTV Exclusive With Envoy Sergio Gor - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>India-US Trade Deal Live Updates: Ahead Of PM Modi&#x27;s US Visit, NDTV Exclusive With Envoy Sergio Gor - NDTV</h2>
+              <p>India and the United States are moving closer to a significant trade agreement ahead of Prime Minister Narendra Modi&#x27;s upcoming US visit. US Ambassador Sergio Gor highlighted the robust diplomatic engagement between the two nations, with officials hinting at a potential breakthrough soon.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_1.mp3" data-audio-title="Story #1: India-US Trade Deal Live Updates: Ahead Of PM Modi&#x27;s US Visit, NDTV Exclusive With Envoy Sergio Gor - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxObGc4di0zNElkM2lxVktWOWtGeXp6aWRqZVQycms0ejlUSncwdlVFUGJvTGxUQXM5WnJGS1FWVjc0MHJ6akc1R09NZ0VFeTl6V3o3WVJPT3BpOXhyVk85R2NydkFrZGcxSFVhTzRybWYxOVlOanpYTTFSZVM3YW1SUGlSdzFMRzJ1RDhBNWhxWEFTWEtXQVBDTXdFY2NaX3cwRHV5ODVVZ3R3RTExZVlaWC1YcHZHZkFCVUNGVUtlRF9WTXN1M0ZKRjJYUWdqakFRTWFhT29GeE5UQWliWklJ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>Diplomatic momentum between India and the United States has reached a critical juncture as preparations ramp up for Prime Minister Narendra Modi&#x27;s upcoming visit to Washington. In an exclusive interview, US Ambassador Sergio Gor emphasized the strength of the bilateral relationship, noting that high-level communication channels remain wide open. Economic analysts and trade experts are closely watching for concrete announcements, particularly regarding tariffs and market access. With discussions centering around mutual economic growth, officials on both sides suggest a major trade breakthrough could be unveiled during upcoming international summits, signaling a new chapter in strategic cooperation between the two democracies.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="Hot Topic" data-slot="Evening" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘Next PM of Israel’: Netanyahu changes his X bio after losing power to Eisenkot - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#2 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>‘Next PM of Israel’: Netanyahu changes his X bio after losing power to Eisenkot - The Times of India</h2>
+              <p>Longtime Israeli leader Benjamin Netanyahu has updated his social media biography after losing power to Gadi Eisenkot. The political handover marks a significant leadership shift in Israel, drawing international reactions and setting a new tone for regional governance.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_2.mp3" data-audio-title="Story #2: ‘Next PM of Israel’: Netanyahu changes his X bio after losing power to Eisenkot - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ1FLM2VPTEdKc3BTbUdGa0Y3S2U0dHpQM01TNlZJME1DSnNudnJ6SlpYNjhCSFhHcG5FeGNVZ1BFbmhkWFBlZE5fRUViMG5tdVF4VDNVRHdOYjMtX1VuTnFlVk0xUG1jS0YzWm41Q1ZNeTFlQTJBRUtHNE9DRUpmR3N1MFRsTXR0enRRX2NmYkNMRDhMakY5YS1hY3NIRDBsdEpnN2lLWnBkUzdpQ1dyLWR3MGdyVVlmWEx1bWFYUklTaEZJa3lRTW4yb0tSUGg3SVlvbXk1TS14blljUDU5a1hFR2lCZWpNOTNDaQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>A dramatic political transition has unfolded in Israel as Gadi Eisenkot assumes national leadership, replacing long-serving Prime Minister Benjamin Netanyahu. Following the power shift, Netanyahu updated his social media biography, signaling a definitive end to his current tenure despite reported remarks during the handover. International leaders have responded promptly to the change in Jerusalem, with US officials and regional stakeholders evaluating what the new administration means for ongoing security challenges and diplomatic efforts in the Middle East. Observers note that Eisenkot&#x27;s leadership style could pave the way for fresh approaches to domestic policy and foreign relations.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="India" data-slot="Evening" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Self-reliance boost: First fully indigenous AK-203 rifle handed over to Rajnath Singh | India News - Hindustan Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · India</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Hindustan Times</div>
+              <h2>Self-reliance boost: First fully indigenous AK-203 rifle handed over to Rajnath Singh | India News - Hindustan Times</h2>
+              <p>India achieved complete indigenization of the AK-203 assault rifle, with the first fully domestic unit handed over to Defence Minister Rajnath Singh. Officially named SHER, the milestone highlights the country&#x27;s push toward self-reliance in military hardware and defense manufacturing.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_3.mp3" data-audio-title="Story #3: Self-reliance boost: First fully indigenous AK-203 rifle handed over to Rajnath Singh | India News - Hindustan Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM2Q1VFJIZ1ZDSnBYTmlrR29hcS1RTGpCSS1ITlNMYUUxNE5mR2ZIc3FtNFVsZDdKRXdlMjJXNFRNRUhSUnJqSmtOaHY5R3VYM3JRclV4cDk5V0xuLVFQUWFYRElsWm5rbllYTWR4a1JTVTNCNjJ2a3U5amtTV0cxVzNrR1NwLWxhM1lmZk1aaDRMbjMwbkZrUFYzdUlJN2h6WnNTRFNpRmxVbXQ5OVV0bWlkdEhya0RUdmZNWTVJU0MxSW92ZnFDUk4xMWNNLVhVYU5WN1NGUmFucm5jc0Vn0gHkAUFVX3lxTE42ZWRjbFdSQ2RLajFPeHBuSTlzX2t1Zl9qRE56TEU5R2hkbDZQVWtva2k1bk1kNjBXVFhKcl90eEJWTmM5cEVMQ21ndXlXeXQ2NGxLUk5lb1VOWURnRjBsSWJNQ2JxdVV6QTdEdHdlLUNSQTh5Wm1oRUM0MldmNXpPYTVoelAwWjVkeGdQaUlrUFdVVU1XcEN5a1NvdDFnVnIyb0hDdURaeXR1dF9LekZsOFE2eEgtbzN4N0ZNT29RcVN5VGdIQTgzVVN1NUVCVFp4enJkOWZZTFdRQVo1NW5LU3BrOA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>India&#x27;s defense manufacturing sector has achieved a historic milestone with the successful production of the first fully indigenous AK-203 assault rifle. Defence Minister Rajnath Singh formally received the inaugural unit, which has been proudly named SHER. This achievement marks one hundred percent indigenization, meaning India no longer relies on external suppliers for this crucial infantry weapon. Defense ministry officials highlighted that the Korwa ordnance factory in Uttar Pradesh executed the manufacturing flawlessly, reinforcing the nation&#x27;s broader strategic vision of self-reliance and boosting indigenous defense capabilities to meet modern security demands.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="Fitness &amp; Health" data-slot="Evening" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Nipah cases rise to 7 in Telangana, 299 under home quarantine and 280 in hospital isolation; Haryana issu - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#4 · Fitness &amp; Health</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Nipah cases rise to 7 in Telangana, 299 under home quarantine and 280 in hospital isolation; Haryana issu - The Times of India</h2>
+              <p>Telangana reported a rise in Nipah virus cases to seven, prompting nearly three hundred people into home quarantine and hundreds more into hospital isolation. Neighboring Haryana has also issued strict health alerts following fatalities among residents returning from Telangana.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_4.mp3" data-audio-title="Story #4: Nipah cases rise to 7 in Telangana, 299 under home quarantine and 280 in hospital isolation; Haryana issu - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi9gJBVV95cUxQNWc4UVY2OUtNQXhGSjdueFZuQXZWWVNpbl9DNlc3ajVkUnR4Vk80Z2M0cFZobzRiWUN0UnRwSk02VWpDZ3I2cWNyUzl1YkF1S2w3V1hHWHdOTk5XRmlSX0lOamUwaVU3Ym5iemxRS28xUGFwUEpreldDUjA3bHhyM2lJck9GNHJWYVhNQm8ybFI1anpMVl9fTldvN1pBSHE1TzlZbXBUbmp1SDJ2Z1phT3A5ajVMQmJVRnl6WFA0RzNPNUl3SnlmOThxWkxkNWJWem5ZTk9JSVhBV0dnOFh4ZUhkREpMLW0xM3dwckFSelZicnVialFiM3lGdXBfSGxPdk5HbnZuV05mcXhta2FYZkZZQWg1RDFDa3Q3SDRiRjN2dUt2ZlpFaE1EREJUZHZLTVVweE9ZRS02OGh2ZF9tT0s2UklFNEk2ZnBKQ0RyaEx0TW5zRi1YcVk2YmlONUdwR19YR2xMY0NMV05nQTcxWkc5bTNFdw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>Public health officials are maintaining high vigilance as Nipah virus cases in Telangana climbed to a total of seven. The local administration has placed two hundred and ninety-nine individuals under home quarantine and two hundred and eighty patients in hospital isolation to curb further transmission. The situation has triggered nationwide awareness, with Haryana issuing urgent health advisories after three fatalities were reported among individuals returning from Telangana. Medical teams are actively conducting contact tracing, testing bat samples through the National Institute of Virology, and distributing personal protective equipment to ensure containment.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="India" data-slot="Evening" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Amit Shah&#x27;s birthday call to Sharad Pawar amid buzz over BJP, NCP-SP joining hands - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · India</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>Amit Shah&#x27;s birthday call to Sharad Pawar amid buzz over BJP, NCP-SP joining hands - India Today</h2>
+              <p>Union Home Minister Amit Shah placed a birthday telephone call to veteran politician Sharad Pawar, sparking intense political speculation across Maharashtra. The cordial exchange has fueled discussions regarding shifting political equations and potential future alignments between political factions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_5.mp3" data-audio-title="Story #5: Amit Shah&#x27;s birthday call to Sharad Pawar amid buzz over BJP, NCP-SP joining hands - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFBoSklzRm1tQjhBLWJGS1hmZThvck03TF9RQUNpZGs3cW85YzlIWHFLRG80OTRMWUN4X3VTOW52OVhHZGgyVEhKZk9GSmN4RG5USjczZHBISTlIUHRGSmhCN3VtbmVYdjlOZnZ1cVlNVW9NckdnV0NhV2k1anFnSy15NktoWUd0MldvaDBoR0hJQktoZEw4TGRRT2QwWVh5V1lvRmV0OGRoeE9wWVFNQzE5WW5Ec1lkUGlMUTJkeGg5QjNiYnhwSEI5OG7SAdIBQVVfeXFMTWpQeXl6R3p3bUlseFFMNnl4Y0JPOW54WUZ6c1RHdlY5ckZEWmFRRlVsdzF2ZlV2VDZrLU5pdnk3Sl9LcVkyalpFMEkyWTVMSVN1YWdCNHp3S09kUk90NUJSWEFpWHBVcTdrZ29tNFdMeXpZZllCeXkxNy02blRlQTlBNmtVLVNwbVJWUVBodF9oMlJ4ckxMaTExZWN6a3pRMUhxNTFYc3RoMVBXbDVId254Z0hyVDBYTUdxQTZZazMzSG5SclN5MDZjU2ZydnFHV1RB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>Political circles in Maharashtra are abuzz following a birthday telephone call from Union Home Minister Amit Shah to Nationalist Congress Party-Sharadchandra Pawar chief Sharad Pawar. Prime Minister Narendra Modi and industrialist Gautam Adani also extended warm greetings, prompting intense speculation regarding changing political equations in the state. While leaders within the NCP camp debate the merits of forming a third front or cooperating with the ruling coalition, analysts are monitoring these high-level interactions closely. The birthday exchanges underscore the fluid nature of state politics as parties position themselves for upcoming electoral contests.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="Chennai &amp; Bengaluru" data-slot="Evening" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Viral Video: Wild Buffalo Rampage Kills Woman And Injures 4 In Guwahati - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · Chennai &amp; Bengaluru</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Viral Video: Wild Buffalo Rampage Kills Woman And Injures 4 In Guwahati - NDTV</h2>
+              <p>A wild buffalo went on a destructive rampage through the Jalukbari area of Guwahati, resulting in the tragic death of one woman and injuries to four others. Forest department officials and local police managed to tranquilize the animal after hours of panic.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_6.mp3" data-audio-title="Story #6: Viral Video: Wild Buffalo Rampage Kills Woman And Injures 4 In Guwahati - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPanlkNllfOWxYMlJKcS16RzlrOHF2Qm1XTXVoTGtNdkg2OTNMdFFaNFFaZTh1bFlDcEdnWjk2dHpBYWVYbTgzQ294ek5Kc0ZabFdJbUNrSUhHNjh5Y0pNRVRTM05GYzdDalJwTzE5ZGVvUUxxbHNGWUF0ZVRNSFVoWlRvMTJsZFdnVmVGT2ptWVo4LU10ODU0TE04eDV2Rkk4SjAtWkdzNGxRTFpDN1U0VQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>Panic gripped the Jalukbari locality in Guwahati after a stray wild buffalo entered residential streets and triggered a chaotic rampage. The animal charged at pedestrians and damaged multiple vehicles before taking temporary shelter near a local petrol pump. Tragically, one woman lost her life, and four other residents sustained injuries during the harrowing incident. Forest department personnel, alongside local law enforcement, rushed to the scene and successfully tranquilized the animal after several tense hours of rescue operations, bringing the situation under control.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="World" data-slot="Evening" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Belgium government collapses, PM Bart De Wever resigns after coalition rejects his budget proposals - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Belgium government collapses, PM Bart De Wever resigns after coalition rejects his budget proposals - The Times of India</h2>
+              <p>The Belgian government collapsed after Prime Minister Bart De Wever officially resigned following the ruling coalition&#x27;s rejection of his proposed cost-cutting budget. Political leaders are now facing a severe deadlock over fiscal reforms and future governance.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_7.mp3" data-audio-title="Story #7: Belgium government collapses, PM Bart De Wever resigns after coalition rejects his budget proposals - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMigwJBVV95cUxQRC1MM0pSTTdraFJ1RlZFelRGTkZfb2g0U2d6UmgyTUtNSjBhc3MyZlViU1phV0pJQlVGSnhSS0ZORm1YTEdhV2ZSeWlhVDBmOWlDYVVuQUFrOFVFcUdmRGZqb2lNLWxHRTVEd0g3VkcxX3ItaGdvMV9UU2hZNFdsOUVkQmFENVh0c3I5UWdvZFZuSUFkeDY0QWJNRDlSR0k5U0VKdktPemhPZHN4YWNrYkM5MXFvUEMxampjYXp6bXg4QnhxdWh2OU1LaG5qeG5KZ2xCS00wLXRuZ2dMWV9JMTg4eFhNbEE1QUphcW53WDhPTC1ibktmUE44czdsZENwMWxn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>Political instability has hit Western Europe as the Belgian government officially collapsed following the resignation of Prime Minister Bart De Wever. The crisis was triggered when coalition partners rejected the prime minister&#x27;s proposed austerity and cost-cutting budget measures designed to tackle fiscal deficits. Efforts to break the budget deadlock failed, leaving the nation without a functioning executive leadership. Political parties are now entering emergency consultations to determine whether a new coalition can be formed or if snap elections will be called to resolve the legislative stalemate.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="World" data-slot="Evening" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Pregnant woman and husband among six killed in Israeli attacks on Gaza - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Pregnant woman and husband among six killed in Israeli attacks on Gaza - Al Jazeera</h2>
+              <p>Recent Israeli military strikes across Gaza resulted in the deaths of six people, including a pregnant woman and her husband. Emergency medical workers and local hospitals continue to respond to escalating violence in the region.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_8.mp3" data-audio-title="Story #8: Pregnant woman and husband among six killed in Israeli attacks on Gaza - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNZm1SVUZvSk1mc2pEeEl6enhXOGMweUhReXhzU3QzZWFFdGJUNTNTb0k5VW55OElpYmZ5RHB0Z2ZpLWtJbi1WbVVFUnlENnVXMExTYkZDQkVEZkpmX3BNajlldnl6Y1BuWkR0ZTRpXw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>Ongoing military engagements in Gaza have led to further civilian casualties, with local health officials reporting at least six deaths from recent Israeli air strikes. Among the victims were a pregnant woman and her husband, highlighting the severe toll the conflict continues to take on families. Medical personnel at local hospitals worked desperately to save an unborn child via emergency delivery amidst the devastation. International humanitarian organizations have renewed urgent calls for restraint and protection of civilian infrastructure as regional tensions persist.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="World" data-slot="Evening" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iran&#x27;s Khamenei rejects calls to act as top Shi&#x27;ite Muslim authority - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Iran&#x27;s Khamenei rejects calls to act as top Shi&#x27;ite Muslim authority - Reuters</h2>
+              <p>Iran&#x27;s Supreme Leader Ayatollah Ali Khamenei has declined recent clerical pushes to assume the role of top Shiite Muslim authority, known as Marja. He instead encouraged followers to emulate other senior religious scholars.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_9.mp3" data-audio-title="Story #9: Iran&#x27;s Khamenei rejects calls to act as top Shi&#x27;ite Muslim authority - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>In religious developments from Tehran, Iran&#x27;s Supreme Leader Ayatollah Ali Khamenei has officially rejected calls from certain clerical circles to act as the primary Marja, or top Shiite Muslim authority. During consultations on clerical status, the Supreme Leader urged followers to continue looking toward other senior scholars for religious emulation. Analysts suggest this decision maintains the traditional separation of political leadership and supreme religious jurisprudence within Iran&#x27;s clerical hierarchy, steering clear of consolidating additional theological titles under the state&#x27;s highest office.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="Tech &amp; AI" data-slot="Evening" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="WhatsApp, Telegram users in India to face SIM binding rule from January 2027 - Gulf News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · Tech &amp; AI</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Gulf News</div>
+              <h2>WhatsApp, Telegram users in India to face SIM binding rule from January 2027 - Gulf News</h2>
+              <p>Telecom authorities in India are moving forward with digital fraud prevention measures, introducing SIM binding requirements for messaging apps like WhatsApp and Telegram starting in January 2027. The rule ensures accounts remain linked to active physical SIM cards.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_10.mp3" data-audio-title="Story #10: WhatsApp, Telegram users in India to face SIM binding rule from January 2027 - Gulf News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMHg2cEdwempkT2pmWU1RcFphT0c1WG05bU9ROG14eWVBSmZXMVFsUVF6ZGRoS3k4MUNRUmpYcjkyb01MbmpsYTFjMW5uRGgyTEZsNWpMckNTUUFFZE1kMHhEa3I2eXIzS3dpZDR4aVdaM1lsSTRsZTd6T1JaR1pxUGdKQ2lXeHotSVg5Z181cXkxRUR2SUx3dm13c3E1SWFTajZZVm9JUFVhVno2dDJ6ekJ3STZsMVpfb2JIa3BDbG1PMmvSAdgBQVVfeXFMUGNPcVR0Y2dvalhva3VjaFZiNjZiX21JSUNjZnJDRVdtZGg0N1cwcktUSUpydFcxVUlwVlVpOEtJSlRVN3RZeXFOYzI2NjRTYi1yVGtjc0sxR25jelJSaTdkc3lqckNkampIcmJGazBCRDVlbmRCMzRvTFo5QXpGb0pDY3U0U0c4elFfdTdpSWgxOWZIQUtXWWwxRkpWRDNJTEFEMWktWVhvQ19jMWd1cnZJQWE3Zms5V3hNcGRxRWlfbFZwSHp2TWo3eGo4Z3c1UG5OcWF6TzhT?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>Digital communication standards in India are set to tighten significantly as authorities prepare to implement SIM binding regulations for messaging platforms like WhatsApp and Telegram by January twenty twenty-seven. Designed to curb rampant digital fraud and cyber scams, the mandate ensures that active accounts remain strictly tied to the physical SIM card inserted in the user&#x27;s device. While initial industry discussions involved stricter cutoff measures, the finalized framework focuses on strengthening authentication for new and existing accounts without disrupting essential connectivity, providing a safer digital ecosystem for millions of Indian smartphone users.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="Business &amp; Trends" data-slot="Evening" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US agency investigated Alice Huang in August 2025, weeks later she left MegaSpeed after a power struggle; - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · Business &amp; Trends</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>US agency investigated Alice Huang in August 2025, weeks later she left MegaSpeed after a power struggle; - The Times of India</h2>
+              <p>Investigations by US federal agencies into executive Alice Huang in August 2025 preceded her departure from technology firm MegaSpeed following an internal power struggle. Legal filings and Department of Justice indictments shed light on technology diversion allegations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_11.mp3" data-audio-title="Story #11: US agency investigated Alice Huang in August 2025, weeks later she left MegaSpeed after a power struggle; - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2gJBVV95cUxPb0VUbHN2TkNESGRTSzRDQmJSV3VLeG5VTGxIZkxBaGpyV3JkbXU1V2YxYXZ0Y1dQRDdjRnJrU1poMmwyNEFzVEh1VUczOERKVWRrNEZFYmJWa0JuWFQ0SWdLb2FXUEZhNVJZOW1BRUx5ODR6SXgtWkRyR25kR1pJallzR054N3ZnYUk3eXBNWXY2blpxWXdFeHpPbi1BZU0tLXlqaXpEUnQxTm1Za192eWd4YkpDd2kxeUUwT0VIejJxQjR2YWlPd1lPWjYxR3JXNkVOUGVTcjBBQ0RoczVnQ3gtc1FVYU9GUDhoazBwTnR3b3hpRTZyajlIek00aEg0cllPRVZYRTNtLTRwZDV6dmxVeWZ3ZWxNMzJPNjBadEpJUU0xSWtLN3lqdUE1b3Y4QV9MOWRiOE8wRWdRU0ZHVmhxTFVoMzBGWmhvQkw4alNRVS1FYmpYb1Jn0gHfAkFVX3lxTE1Yd0R3Y2ppX29QRFMxWDN0eC1GY21RMnYzVVoxUDZUemJRamVfblNtTDZGWlQyYzJpMVNyMUUyZC1LMHAyQWlSbW5hSC1MN2p3Mk5SYnFEdHJZX1pQRmxJOGt6ZjJDMnI5eGV0V3FQYVRiaC1SWTYzR2QyeWdtb3FoVjlEdks3dzBrZnh4R0JaMDVMTlJQcUVfNzg1ZnZPSWVRUm05QnVxRWZWb1UyZ2JvYkNBVGFUTkNQeXUxYWU1dENLOUpKem5DZEtEcEZEYzV2eUloel9MRnZoNTRKSmlYRHJRWmhFR2I1cVRzeFRpS3JJTnFXcGdacFgyWE1heTRvQjhaUnZhRUdsc1RSOGExNjVaS2pDVXJvenhncW5wcXhZcVZQeHJaWXFBTmlqWWtyWERsbTkyRWxudDNrWjVpc3RmTmxaY1hQallmS2dFVncxODdoNjRTWDNYOHZqOA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>Corporate governance and international technology security are in focus following revelations regarding a US federal investigation into executive Alice Huang. Regulatory scrutiny intensified in August twenty twenty-five, culminating in Huang&#x27;s departure from MegaSpeed after a severe internal power struggle. Subsequent US Department of Justice indictments detailed allegations involving the conspiracy to divert sensitive US technology overseas. Business analysts note that the case highlights growing regulatory vigilance over executive leadership transitions and cross-border technology transfers within multinational technology firms.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Gold prices on course to log worst year since 2013 as prices crash 15%. What should bullion investors do i - The Economic Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Economic Times</div>
+              <h2>Gold prices on course to log worst year since 2013 as prices crash 15%. What should bullion investors do i - The Economic Times</h2>
+              <p>Gold prices are heading toward their worst annual performance since 2013, having suffered a steep 15 percent crash over the past year. Bullion investors are reassessing their portfolios as market analysts search for a definitive price bottom.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_12.mp3" data-audio-title="Story #12: Gold prices on course to log worst year since 2013 as prices crash 15%. What should bullion investors do i - The Economic Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMimAJBVV95cUxONGI1QmE3ZEtrbGo0VnpDY1BrUzVYSGtrVHV2UU9nMGRNRXBmbmhJT3JYam9NWmlxZUl4UHRXZEdlaWlwNWQxMTUxMjI5TEluWmlHZkFhajZGcFpJMTJ0dWdON0ZyR0h2ZnBDRElETE5JVVJqZ2tSNjF3a1BjMGZtZEtZd3Q3SnE2eEUzeldzTEIxQnJyZnBVWmtRTFhCZmJNa19OYkJvRHlta1N3QVB6WHczSmw0Z2hvN0FLODM4VDEzWW53THJuLWVzS3Fvcm9MZTVKeHhNMkZXanVGVnN6SkR2TEszSUVxMHlXRk53N1I2eHVCNmk1TzE3MzItUXNQT3BoMmlUZ0ZEd2dWWTU3WGktdkZOUUFf0gGeAkFVX3lxTE5jaldmeTYtN3dnanRQekRfYWd0Yy1FaTJHYzdZRXh3eVRIUExfSllVLTV1WlJQdkg1UUNrMDJ2X1VjalJVbklRRUpEWF9MV1VPMXl0Y0c0X1p5ZmxYaDFMV0JXWXJEQzhJdUJVZ3dFZjJUbFRJNFhVZEE4VEhiZlg5bUFBcjNocGtzSi1IR3lJMlJpTHU3ZXRneEhfbXVqdUtLX2VSaFo0d2cxZzdPZnp5MWJGbE1OM1J3ekxOUmZHeHVuSkxGcDhiMzByU3VsSVBad2VTRUJTSjRzX1BTX3I3NGwtVTRvTnVVWjEzQ1p1Q3A4eHVvTUNETFpsR2UydXp6b0w4SnNldFdfaGEtSzRXNzVnQnBudlhVSV9QOFE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>Precious metals markets are experiencing significant turbulence as gold prices head toward their steepest annual decline since twenty thirteen, recording a dramatic fifteen percent crash. Investors and bullion traders are frantically recalibrating their portfolios as market analysts attempt to identify a reliable price bottom amidst ongoing macroeconomic headwinds. While industry bodies suggest potential recovery up to twenty percent in the coming year, sustained consumer demand from key markets like China remains vital to counteract current downward pressures and support future valuations.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Business &amp; Trends" data-slot="Evening" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration - Business Standard" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · Business &amp; Trends</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Business Standard</div>
+              <h2>Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration - Business Standard</h2>
+              <p>Sun Pharma successfully completed its massive 11.75 billion dollar acquisition of Organon, creating a top-tier global pharmaceutical entity. Corporate leadership is now turning its attention toward seamless operational integration and realizing synergistic growth.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_13.mp3" data-audio-title="Story #13: Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration - Business Standard" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR3ZVa1hRQnlyZ3pqWUpYNW1OTVpXOFk0TE0zeXg3MEczM012UjhqOE5pS09UNm5jWEtJOHFJbFRqME5uTUdmOFFzX3E5XzRnc0FnMHI5dzJhLUhDcHg4clNheldMUWVvVHhYVzVQU1ZUWHNaTDVnWV9BNzBSdTc2VFgyand2WW9GcEhTQnVMMm9BMDZyQW1lSXBhZkFIcldpaG5oUnE1ZGxkaHJkN1pKbEd1OWl6SXI4VnlIQi1yT3JyVnB4VXBWUDladFhmdXN4cUp5NG53VG_SAd4BQVVfeXFMTmxjcmI5Q3dOX0w1bTc2cXRHVFlHb0RFdGxUTVVFZWd3UlpQdTFNR0k2Mi1wcmVTeGlNbXZobmt2MThuUzZlUjUxVjVxUEFfMlMxMTF6cE1hQ0RnT2syeXRBR1JjREtGSk9JU3l3WHh1RndFYm5FNVZvaUJ1bW9LU2dFejlCZkRMaVBUUFdJbVlNWF9WbV9qZ1A2VXZ4SnhNM2lvaXRjenN0d0NtXzF3eldlU0VhLXZLd3pocEdsMWt5bnhXUVR3d0xreVZqNWVnVHBocm02UWdtWlZ5dzZn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>Pharmaceutical giant Sun Pharma has successfully finalized its monumental eleven point seven five billion dollar buyout of Organon, establishing itself among the top twenty-five global pharmaceutical entities. With the acquisition officially closed, executive management has shifted focus entirely toward operational integration and streamlining global product portfolios. Legal advisors from prominent firms assisted in navigating the complex cross-border transaction. Market analysts expect the merged entity to leverage enhanced research capabilities and expand its international market footprint significantly in the coming quarters.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="World" data-slot="Evening" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Gadi Eisenkot Offers Hope For Fresh Start In US-Israel Ties - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Gadi Eisenkot Offers Hope For Fresh Start In US-Israel Ties - NDTV</h2>
+              <p>The ascension of Gadi Eisenkot as Israel&#x27;s new leader has generated optimism among international diplomats for revitalized US-Israel relations. Observers anticipate renewed collaboration on strategic defense and regional stability initiatives.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_14.mp3" data-audio-title="Story #14: Gadi Eisenkot Offers Hope For Fresh Start In US-Israel Ties - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPVjBoblVMU1VDQi1LeWNzNzgyeEtPdFRBME9rc1gwbmYybTBVRjFVcmhQRVEwdUk2WjZma1gtNkN3bFlObzAwZWdPN1U5LTdYa3hlMFd4WWVOSnZ3bElCaGdvR2lnd09jN1czbzU2bGdtOXFyb01Uc1pDcndNaklqTTZZTXB1dEk0cko0MXZpWjU3TUEzdHdhRW00N0FCQkJpb2fSAaoBQVVfeXFMUGc3d2dwUVpYMmZheFdNNW1ValJJOTZzSXpvclhkdHdEMUJ1clBWTW5OR3JvbXYwNVdLSzFSbzBKYklMTVdiaTN2a2sxYnF4RkxScWpIaGFPaHAtMUs5ZVJidHFPUHo4dmVaNjRnR3VmdEt4bDBTUm5XWTVBSkcyQ2dDeUFYX0xIZmtkdW5LSHdmM3dCQW1haktxd29KVXNxbzBFVjhPd25wTkE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>The political rise of Gadi Eisenkot as Israel&#x27;s new leader has sparked widespread optimism in Washington for a revitalized chapter in US-Israel diplomatic relations. Following months of political strain under the previous administration, American officials view Eisenkot&#x27;s leadership as an opportunity to reset strategic cooperation and align on regional security frameworks. Foreign policy experts note that his pragmatic background could facilitate smoother dialogue regarding defense coordination and diplomatic initiatives across the Middle East, offering a constructive path forward for both allied nations.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="World" data-slot="Evening" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US tells Cuban officials to flee in exile to Turkey or face invasion: Report - Middle East Eye" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Middle East Eye</div>
+              <h2>US tells Cuban officials to flee in exile to Turkey or face invasion: Report - Middle East Eye</h2>
+              <p>Reports indicate that the United States has escalated pressure on Cuban leadership, urging officials to accept exile in Turkey or face potential military intervention. The hardline diplomatic stance has triggered international concern and regional alarm.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_15.mp3" data-audio-title="Story #15: US tells Cuban officials to flee in exile to Turkey or face invasion: Report - Middle East Eye" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPZkd5WkJGc012aDNlSDh4RTNMblVza2RZX3lWWXVUVG1ubGdSYzZLWXEyT1pfeUpkSVJVS2dobVNwNW8xWW4zVkowN3U3V3NVUlZGbDRHRlhLVmhFeUZRWl81YTBWZVRtUGhXUmFCc3NSdXdaOVZQeGtVTzZ6dHdmUVZRc1cweTZBc0EtaUI5UHo4RVh0d0tSX09VVjhIWi01NmRj?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>Geopolitical tensions in the Caribbean have intensified following reports that the United States has issued an ultimatum to Cuban officials, demanding they seek exile in Turkey or face potential military intervention. The Trump administration&#x27;s escalating pressure campaign aims to force a dramatic leadership transition in Havana. International observers and regional governments have expressed deep concern over the aggressive posture, while defense analysts monitor troop movements and diplomatic cables closely to assess the likelihood of military action before the end of the month.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="World" data-slot="Evening" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US Senate passes bill to avert government shutdown, sending it to Trump - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#16 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>US Senate passes bill to avert government shutdown, sending it to Trump - Al Jazeera</h2>
+              <p>The US Senate successfully passed a temporary funding bill designed to avert a federal government shutdown, sending the legislation to President Trump for final signature. Lawmakers acted swiftly to ensure uninterrupted federal operations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_16.mp3" data-audio-title="Story #16: US Senate passes bill to avert government shutdown, sending it to Trump - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzlwZ204YWx6a1N4OFZYZ2hOVjFrUkdaUHBwenRmQkhjWnBSaXh6MEExWHBKR043cjlObFg4S0lacF9qb2htR2NVYkh5YWFwMVRYVXJGZUppT3J4NDh1czJuSmZxZFRKVXJvVGg3MTMzS1JlaEl2dUxQSFJETGFOaDBBZEpwOUUzLTI2Z3FIR2pFbzJGZUd5T2JVcGNILUE0V3JqcDF3NFFXLWZDRy1zZTJB0gG3AUFVX3lxTE81dDNiWE1hZ1I1UE9IWEd5Z2FEMFlFZmlWRS14YWVIdTNzaElRbzZ3Wl9NZHNtTnJ2MzU0VzFCeGxUdnRFR1gwMHFLYkl4ZHBIVDRuU0Z6WVZOQ1UyNy1lNmdIZUFxUzJ3ejgzd1NBYTg1VFBFOFRKTEFzdFNRNngyUmEwbUlPOWFEcnNidkxhVkZWdWxnTU95R0w0d3l2bGdkNXhrcnI2SnFSWWkyMDA5WlhGQVQyWQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>Legislative gridlock in Washington was temporarily averted as the US Senate passed a crucial spending bill designed to keep the federal government fully funded and prevent an imminent shutdown. Lawmakers worked through procedural hurdles to secure bipartisan approval before transmitting the legislation to President Trump for his signature. The stopgap measure ensures continuous operation of federal agencies and public services, granting congressional budget negotiators additional time to finalize comprehensive spending packages for the remainder of the fiscal year.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="World" data-slot="Evening" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’ - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#17 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’ - The Hindu</h2>
+              <p>A 19-year-old gunman carried out a targeted shooting at a mosque in Milwaukee, Wisconsin, killing one person and injuring another. Authorities investigating the suspect uncovered neo-Nazi tracts intended to incite a wider racial conflict.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_17.mp3" data-audio-title="Story #17: U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’ - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTF6bDF1T1pwNTRzU1pGbmVhd29LQ1lOTElYbE1ETU5MQ25pbm5zTjhXRzU2ZEhkVDhadFBTS3JNWHVqVDMxSDR4dzhpZVN2VTVhZVNUUGJ3Mm5uY1pXX2lURlFIdzlKcExlVFljcXRCczBZQnF4OU9UTHhfTTZDcDBUMk83ZXVvWUVEUkdKcVJmRVU4YUY5ODM2aG53d2xvcWVQWEdGaG40cFR0Q2FMRVc5Y0Y?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>Communities in Milwaukee are mourning following a horrific and targeted shooting at a local mosque that left one person dead and another injured. Law enforcement officers apprehended the nineteen-year-old suspect at the scene, subsequently uncovering extremist neo-Nazi literature and manifestos intended to incite racial violence. Community leaders and civil rights organizations have condemned the hate crime, praising the heroic actions of security guards who intervened to prevent further loss of life while federal authorities pursue domestic terrorism charges.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="World" data-slot="Evening" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Putin agrees to Dec 31-Jan 2 holiday truce in Ukraine, 3,404 prisoners to be swapped: Trump - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#18 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>Putin agrees to Dec 31-Jan 2 holiday truce in Ukraine, 3,404 prisoners to be swapped: Trump - India Today</h2>
+              <p>Russian President Vladimir Putin agreed to a holiday ceasefire in Ukraine spanning from December 31 to January 2, alongside a substantial prisoner exchange involving 3,404 detainees, according to US President Donald Trump.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_18.mp3" data-audio-title="Story #18: Putin agrees to Dec 31-Jan 2 holiday truce in Ukraine, 3,404 prisoners to be swapped: Trump - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNWlUdlNmeHNad0pkY2pWOHdra2hMQjIxNExmTjMwWURwaHBnb3dyc3RIWGJ3M3RqbGE3dHRiVjlLem03N0owQWFBbWRMQUt0b1VfTXNRMFZkUW16QUMwSmlDRERpQ1ltdV85WVJnWmdSSU1nNjNHTzlBVXJVZnlycDNGbjJxS2stWnF6LTM0UU00RmE5Y00tOG1LczVBQ052NWxTZkN2UDZpaW5LdU0zZXQ0dVRmNmVOXzFrZWlzckQ1Qmo1SW5yV0cxMHNxQTdlNVNzSDY4WkNXOGtwMUHSAeMBQVVfeXFMT1FLUlFUNTFiZGJEZGU2MXE1d01FVGdIeU1OeFpvenVSWmNtbC1MWFk0dDFfdGNJZEJsSHppQ2E2cDI4V001TFVlc25tNmdETlRiNkpER3I5c1pDT2pDTHAwd2cyZFN6enlPZDdHZWdYUzkxTGlvb3U0anN4QVhMV1doZVNMaDBFYW81QUhBRUoxazczSHdQay0zLUk2WW5UcjBod3QtQm5iYXNnTmtqWGNjb3l6Rm5CZ2FxVGZrelNSS0hYUTNJYzRZZWQ5N016MFNCMHBUWUlHdDV2MEJ1b2pfWG8?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>A potential diplomatic breakthrough in the ongoing Ukraine conflict emerged after US President Donald Trump announced that Russian President Vladimir Putin agreed to a holiday ceasefire spanning from December thirty-first to January second. Additionally, both sides have agreed to a major humanitarian prisoner swap involving three thousand four hundred and four detainees. European leaders and Ukrainian officials have cautiously welcomed the holiday truce as a constructive window for diplomacy, though significant sticking points regarding long-term peace terms remain ahead of future negotiations.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="Books &amp; Music" data-slot="Evening" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Mourners pay tribute to Punch the lonely monkey in Japan - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#19 · Books &amp; Music</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Mourners pay tribute to Punch the lonely monkey in Japan - Al Jazeera</h2>
+              <p>Mourners in Japan gathered to pay heartfelt tributes following the death of Punch, a viral macaque famous for his attachment to a stuffed toy orangutan. Zoo officials confirmed the monkey passed away due to a parasitic infection.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_19.mp3" data-audio-title="Story #19: Mourners pay tribute to Punch the lonely monkey in Japan - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-19')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOSE5xWGU0dkF1dWhyQWZ6WWxRUjdrUGdkQVZxMmxvdFRlTUE4bDlhQ3JHNEJqY1oyMEhKdlB1YXpkVDNYSlQzMmlHMVFaY1hVa2NrWm1DeW83TnBvWmRmdF94dldaRWhQUTZVMkQ3SVdrOUF4R2dBeThjZ0V3cjliem1TaHFJRWJQQnlxdWg4OGRfT0cyZkhXbjJhZHprVHfSAaQBQVVfeXFMT0EyTTk4UTN2akxXbVFtZmduQ3lYVXhlSnRMc05sUWhIMGRuU0ROZ2RRT1VVMVhLaUNrVHpFSTdPbENXZzdPcm9PaC1XNV9zX1pzRWdselN6SkZIYlhyVnBZc2dEcFlMVEpUNENGTGdrbkRKRkZGdlpLVkxjNDdFcTBpN19RZ3I0aGRUTmVWRTVSMGFMRmhDSjJSNTBKQkxjZkttTDg?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden>Animal lovers across Japan and around the world are mourning the passing of Punch, a macaque who captured global attention through his viral companionship with a stuffed toy orangutan. Zoo officials confirmed that the beloved monkey succumbed to a parasitic infection after receiving intensive veterinary care. Following the announcement, visitors gathered at the facility to leave flowers and tributes. The loss has also reignited discussions among animal welfare organizations regarding the ethics and welfare standards of keeping primates in captivity.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-20" data-category="World" data-slot="Evening" data-story-id="20">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iran rejects $300 million US humanitarian aid offer despite growing health crisis - The Economic Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#20 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Economic Times</div>
+              <h2>Iran rejects $300 million US humanitarian aid offer despite growing health crisis - The Economic Times</h2>
+              <p>Iran&#x27;s government rejected a three-hundred-million-dollar US humanitarian aid offer intended to alleviate severe medical shortages and an ongoing flu outbreak. Tehran criticized the proposal amid broader economic sanctions and health system strains.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_20.mp3" data-audio-title="Story #20: Iran rejects $300 million US humanitarian aid offer despite growing health crisis - The Economic Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-20')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxONEtYNEhVaFpocVk2dWRsN29aRy1FQ1RwRUx5MDRRVDRSb0MyZ09sNkI5cmRTYkhldnJrV3JxM21EQnZEcVQ2ZzgwbW9xUDhpWXZxNmFDNm9vV0FpVHlkaHNqaF9mUkpRamoxQm9XWUxSNlVrMTktZGdCZWR0ZDZGMmIxd0pMMTdENUp3bXhGUXJ5WG1ESGlzWUt5YkZGRU9RS0drWk4tTXcxMl9tM0RVSG10NVp5R2x4REZwcTFUM00tMmE5dTRCZmtnVzM5dnVHTzNZVFBMUzdhMTRiLVdBQ0xSZGFpQlhUbmxYdFlnZG4tSUNDeklJ0gH8AUFVX3lxTE5pckRFLUhOMGRmdEJnazVNZzl4Ykk4bXljQkVtbTNkemRaSFY5dnllTHRWZDdickRObXkzRzZqQ2RFWXh1b1RoUTQ5NWplODZYX21JS3d2dmFHTTQwYWt5UXMxT2tfTE9IOTQ2YmlHTFdfZEh6Xy1pZkt5TXNiR3AzYnZYU1pPZFB4dzQ0WTZXSkJGdUdPWS00S2RneThQUGNaeDNSYXBPVkZRWTdUcFM2ak5RcUNDaUt3VVNXZTE5ZFNJOXRWVUdhanVKUjRUajJDdkk1QXFLdF8zazhtMEdieFllbFN0R1NMOWdLZHZmdndiM1BfaU1MdjNMTw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-20" hidden>Despite facing a severe domestic health crisis, escalating flu outbreaks, and widespread energy shutdowns, the Iranian government has officially rejected a three-hundred-million-dollar humanitarian aid offer from the United States. Tehran dismissed the proposed medical assistance, citing political objections and ongoing economic pressure from Western sanctions that officials blame for degrading the nation&#x27;s healthcare infrastructure. Humanitarian groups have expressed deep concern over the refusal, warning that ordinary citizens continue to bear the heaviest burden of the deepening medical shortages and systemic failures.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-21" data-category="Hot Topic" data-slot="Evening" data-story-id="21">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#21 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters</h2>
+              <p>Barrick Gold corporation&#x27;s ambitions at the Reko Diq copper and gold mining project in Pakistan&#x27;s Balochistan province have suffered a severe blow following escalating security fears and a hostage-taking incident. The deadly attack has raised serious questions regarding foreign investment safety, prompting international travel warnings and threatening the country&#x27;s broader economic goals.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_21.mp3" data-audio-title="Story #21: Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-21')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPVURuNjkzZkZ1RGpnZHZuMm5ZMnM2WTFWSU5QanB5RTIyMEljWE9fVFRSanJwQWFTaVZXY0VQd1JKdXE2Rzg4eEZCM0dJdmluOGFlZGllU2s3YzBYLWNRSE55bE44bjFwRGdnQXp3REJPVk9rdTlvdnZVdE1TUHZmR3lNbmZyMU1SdDdNVzBMZzI2SWlLckZRR3RBMmIxOTlva2NlMkxuRGkzSlFmNjBZQnFUa0pYdXNKdWtNNjF2bGxvT3FhWTFpNXRpVHVrWjQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-21" hidden>The ambitious Reko Diq copper and gold mining project in Pakistan has hit a major roadblock following severe security failures and a hostage-taking incident. Barrick Gold corporation&#x27;s dreams of tapping into massive mineral riches in Balochistan are now severely dashed as the region grapples with intense violence. Following the deadly attack, international partners and foreign investors are expressing deep alarm over the safety of infrastructure projects in the country. Governments abroad have urged their citizens to exercise extreme caution or avoid travel to Pakistan entirely. This crisis deals a heavy blow to Pakistan&#x27;s efforts to attract foreign direct investment and revitalize its struggling economy through major resource extraction initiatives.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-22" data-category="Hot Topic" data-slot="Evening" data-story-id="22">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Baloch Republican Guards Release Drone Strike Footage, Claim Attacks On Pakistani Forces | Exclusive - News18" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#22 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">News18</div>
+              <h2>Baloch Republican Guards Release Drone Strike Footage, Claim Attacks On Pakistani Forces | Exclusive - News18</h2>
+              <p>The Baloch Republican Guards have released exclusive drone strike footage claiming responsibility for multiple attacks against Pakistani military forces and infrastructure. The latest violence includes military convoy ambushes and strikes on mineral trucks, intensifying the ongoing security crisis in Balochistan.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_22.mp3" data-audio-title="Story #22: Baloch Republican Guards Release Drone Strike Footage, Claim Attacks On Pakistani Forces | Exclusive - News18" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-22')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxONjlhTlM4UldzT2N1blVVa213dkYwMUpBRlA2U0owaXY1b0VoVjdKcmU0MUJKWHBEczlCUnlhVEQ3NkhEa3JqQXh3WUlIeWIyM0F2SktmWUJYeW00MVRLOHotYmxlQXNRWUpKajlzVXlTbmRuSndiMVd0ZDFXeVpvOUFWcVVUOVdBejI5U1N2b0R0b3R1bjltek9kclZzSU9PbWlkazh5TkJnVzkwaHk0S0NLdGlCdzh2R3dRZUVJUXpzMXA4VkN2UldzZ011ZzVod29oMGpadW1USEhOWkHSAeMBQVVfeXFMT3h6cDRVMFQwVlpqTWtjdjZPXzNpdHdxMWh3OTRiZ29kd1ZjUnBwN2ZFYTFCRk5iUVhBV3prVnJRTDVINXNDTFJzSXktRHZnY1NhOEZncThmVlFGVGpTbktLTkFRNmlEY085Q2k5YmkyeEV5VkpHZnY1ejEwNWE5XzJtO3d4SmFzVno5YjNyblhhSkVRTWFPY3BJcThHTUcwVkZSOC1pVXJUWGw0YXhlQ1laZHczQnBnOVlTZFlsdm14T1o3NC1yOHNCVFZxNWo0cFhSVXhvWVFteXBjeXhoMHNNbUE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-22" hidden>The security situation in Pakistan&#x27;s Balochistan region has deteriorated further as the Baloch Republican Guards released exclusive drone strike footage documenting attacks on military forces. Multiple armed clashes, including deadly ambushes on military convoys and targeted assaults on rail tracks and mineral trucks, have resulted in significant casualties among security personnel. Militant groups in the region have claimed responsibility for dozens of coordinated strikes across the province. This escalation highlights the growing military capability of insurgent factions and poses a direct challenge to state control over critical infrastructure and natural resource corridors in the restive region.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-23" data-category="World" data-slot="Evening" data-story-id="23">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump to host Xi for dinner at end of G20 summit - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#23 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Trump to host Xi for dinner at end of G20 summit - Reuters</h2>
+              <p>United States President Donald Trump is set to host Chinese President Xi Jinping for a private dinner at the conclusion of the upcoming G20 summit. The high-level meeting is expected to address critical global economic governance issues, bilateral trade agreements, and ongoing geopolitical tensions between the two superpowers.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-13/story_23.mp3" data-audio-title="Story #23: Trump to host Xi for dinner at end of G20 summit - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-23')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-23" hidden>International diplomacy takes center stage as United States President Donald Trump prepares to host Chinese President Xi Jinping for a special dinner at the conclusion of the G20 summit. Analysts are closely watching the upcoming encounter for potential breakthroughs on trade truce extensions, tariffs, and global economic stability. While Beijing has confirmed President Xi&#x27;s attendance at the summit, expectations remain measured regarding concrete trade concessions. In addition to the dinner with Xi, President Trump is slated to hold bilateral discussions with other world leaders, including Turkish President Recep Tayyip Erdogan, as part of a packed diplomatic schedule.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Evening", "category": "Hot Topic", "headline": "India-US Trade Deal Live Updates: Ahead Of PM Modi's US Visit, NDTV Exclusive With Envoy Sergio Gor - NDTV", "newsletter_summary": "India and the United States are moving closer to a significant trade agreement ahead of Prime Minister Narendra Modi's upcoming US visit. US Ambassador Sergio Gor highlighted the robust diplomatic engagement between the two nations, with officials hinting at a potential breakthrough soon.", "deep_dive_audio_script": "Diplomatic momentum between India and the United States has reached a critical juncture as preparations ramp up for Prime Minister Narendra Modi's upcoming visit to Washington. In an exclusive interview, US Ambassador Sergio Gor emphasized the strength of the bilateral relationship, noting that high-level communication channels remain wide open. Economic analysts and trade experts are closely watching for concrete announcements, particularly regarding tariffs and market access. With discussions centering around mutual economic growth, officials on both sides suggest a major trade breakthrough could be unveiled during upcoming international summits, signaling a new chapter in strategic cooperation between the two democracies.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObGc4di0zNElkM2lxVktWOWtGeXp6aWRqZVQycms0ejlUSncwdlVFUGJvTGxUQXM5WnJGS1FWVjc0MHJ6akc1R09NZ0VFeTl6V3o3WVJPT3BpOXhyVk85R2NydkFrZGcxSFVhTzRybWYxOVlOanpYTTFSZVM3YW1SUGlSdzFMRzJ1RDhBNWhxWEFTWEtXQVBDTXdFY2NaX3cwRHV5ODVVZ3R3RTExZVlaWC1YcHZHZkFCVUNGVUtlRF9WTXN1M0ZKRjJYUWdqakFRTWFhT29GeE5UQWliWklJ?oc=5", "image_url": null}, {"id": 2, "slot": "Evening", "category": "Hot Topic", "headline": "‘Next PM of Israel’: Netanyahu changes his X bio after losing power to Eisenkot - The Times of India", "newsletter_summary": "Longtime Israeli leader Benjamin Netanyahu has updated his social media biography after losing power to Gadi Eisenkot. The political handover marks a significant leadership shift in Israel, drawing international reactions and setting a new tone for regional governance.", "deep_dive_audio_script": "A dramatic political transition has unfolded in Israel as Gadi Eisenkot assumes national leadership, replacing long-serving Prime Minister Benjamin Netanyahu. Following the power shift, Netanyahu updated his social media biography, signaling a definitive end to his current tenure despite reported remarks during the handover. International leaders have responded promptly to the change in Jerusalem, with US officials and regional stakeholders evaluating what the new administration means for ongoing security challenges and diplomatic efforts in the Middle East. Observers note that Eisenkot's leadership style could pave the way for fresh approaches to domestic policy and foreign relations.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ1FLM2VPTEdKc3BTbUdGa0Y3S2U0dHpQM01TNlZJME1DSnNudnJ6SlpYNjhCSFhHcG5FeGNVZ1BFbmhkWFBlZE5fRUViMG5tdVF4VDNVRHdOYjMtX1VuTnFlVk0xUG1jS0YzWm41Q1ZNeTFlQTJBRUtHNE9DRUpmR3N1MFRsTXR0enRRX2NmYkNMRDhMakY5YS1hY3NIRDBsdEpnN2lLWnBkUzdpQ1dyLWR3MGdyVVlmWEx1bWFYUklTaEZJa3lRTW4yb0tSUGg3SVlvbXk1TS14blljUDU5a1hFR2lCZWpNOTNDaQ?oc=5", "image_url": null}, {"id": 3, "slot": "Evening", "category": "India", "headline": "Self-reliance boost: First fully indigenous AK-203 rifle handed over to Rajnath Singh | India News - Hindustan Times", "newsletter_summary": "India achieved complete indigenization of the AK-203 assault rifle, with the first fully domestic unit handed over to Defence Minister Rajnath Singh. Officially named SHER, the milestone highlights the country's push toward self-reliance in military hardware and defense manufacturing.", "deep_dive_audio_script": "India's defense manufacturing sector has achieved a historic milestone with the successful production of the first fully indigenous AK-203 assault rifle. Defence Minister Rajnath Singh formally received the inaugural unit, which has been proudly named SHER. This achievement marks one hundred percent indigenization, meaning India no longer relies on external suppliers for this crucial infantry weapon. Defense ministry officials highlighted that the Korwa ordnance factory in Uttar Pradesh executed the manufacturing flawlessly, reinforcing the nation's broader strategic vision of self-reliance and boosting indigenous defense capabilities to meet modern security demands.", "source_name": "Hindustan Times", "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM2Q1VFJIZ1ZDSnBYTmlrR29hcS1RTGpCSS1ITlNMYUUxNE5mR2ZIc3FtNFVsZDdKRXdlMjJXNFRNRUhSUnJqSmtOaHY5R3VYM3JRclV4cDk5V0xuLVFQUWFYRElsWm5rbllYTWR4a1JTVTNCNjJ2a3U5amtTV0cxVzNrR1NwLWxhM1lmZk1aaDRMbjMwbkZrUFYzdUlJN2h6WnNTRFNpRmxVbXQ5OVV0bWlkdEhya0RUdmZNWTVJU0MxSW92ZnFDUk4xMWNNLVhVYU5WN1NGUmFucm5jc0Vn0gHkAUFVX3lxTE42ZWRjbFdSQ2RLajFPeHBuSTlzX2t1Zl9qRE56TEU5R2hkbDZQVWtva2k1bk1kNjBXVFhKcl90eEJWTmM5cEVMQ21ndXlXeXQ2NGxLUk5lb1VOWURnRjBsSWJNQ2JxdVV6QTdEdHdlLUNSQTh5Wm1oRUM0MldmNXpPYTVoelAwWjVkeGdQaUlrUFdVVU1XcEN5a1NvdDFnVnIyb0hDdURaeXR1dF9LekZsOFE2eEgtbzN4N0ZNT29RcVN5VGdIQTgzVVN1NUVCVFp4enJkOWZZTFdRQVo1NW5LU3BrOA?oc=5", "image_url": null}, {"id": 4, "slot": "Evening", "category": "Fitness & Health", "headline": "Nipah cases rise to 7 in Telangana, 299 under home quarantine and 280 in hospital isolation; Haryana issu - The Times of India", "newsletter_summary": "Telangana reported a rise in Nipah virus cases to seven, prompting nearly three hundred people into home quarantine and hundreds more into hospital isolation. Neighboring Haryana has also issued strict health alerts following fatalities among residents returning from Telangana.", "deep_dive_audio_script": "Public health officials are maintaining high vigilance as Nipah virus cases in Telangana climbed to a total of seven. The local administration has placed two hundred and ninety-nine individuals under home quarantine and two hundred and eighty patients in hospital isolation to curb further transmission. The situation has triggered nationwide awareness, with Haryana issuing urgent health advisories after three fatalities were reported among individuals returning from Telangana. Medical teams are actively conducting contact tracing, testing bat samples through the National Institute of Virology, and distributing personal protective equipment to ensure containment.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQNWc4UVY2OUtNQXhGSjdueFZuQXZWWVNpbl9DNlc3ajVkUnR4Vk80Z2M0cFZobzRiWUN0UnRwSk02VWpDZ3I2cWNyUzl1YkF1S2w3V1hHWHdOTk5XRmlSX0lOamUwaVU3Ym5iemxRS28xUGFwUEpreldDUjA3bHhyM2lJck9GNHJWYVhNQm8ybFI1anpMVl9fTldvN1pBSHE1TzlZbXBUbmp1SDJ2Z1phT3A5ajVMQmJVRnl6WFA0RzNPNUl3SnlmOThxWkxkNWJWem5ZTk9JSVhBV0dnOFh4ZUhkREpMLW0xM3dwckFSelZicnVialFiM3lGdXBfSGxPdk5HbnZuV05mcXhta2FYZkZZQWg1RDFDa3Q3SDRiRjN2dUt2ZlpFaE1EREJUZHZLTVVweE9ZRS02OGh2ZF9tT0s2UklFNEk2ZnBKQ0RyaEx0TW5zRi1YcVk2YmlONUdwR19YR2xMY0NMV05nQTcxWkc5bTNFdw?oc=5", "image_url": null}, {"id": 5, "slot": "Evening", "category": "India", "headline": "Amit Shah's birthday call to Sharad Pawar amid buzz over BJP, NCP-SP joining hands - India Today", "newsletter_summary": "Union Home Minister Amit Shah placed a birthday telephone call to veteran politician Sharad Pawar, sparking intense political speculation across Maharashtra. The cordial exchange has fueled discussions regarding shifting political equations and potential future alignments between political factions.", "deep_dive_audio_script": "Political circles in Maharashtra are abuzz following a birthday telephone call from Union Home Minister Amit Shah to Nationalist Congress Party-Sharadchandra Pawar chief Sharad Pawar. Prime Minister Narendra Modi and industrialist Gautam Adani also extended warm greetings, prompting intense speculation regarding changing political equations in the state. While leaders within the NCP camp debate the merits of forming a third front or cooperating with the ruling coalition, analysts are monitoring these high-level interactions closely. The birthday exchanges underscore the fluid nature of state politics as parties position themselves for upcoming electoral contests.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFBoSklzRm1tQjhBLWJGS1hmZThvck03TF9RQUNpZGs3cW85YzlIWHFLRG80OTRMWUN4X3VTOW52OVhHZGgyVEhKZk9GSmN4RG5USjczZHBISTlIUHRGSmhCN3VtbmVYdjlOZnZ1cVlNVW9NckdnV0NhV2k1anFnSy15NktoWUd0MldvaDBoR0hJQktoZEw4TGRRT2QwWVh5V1lvRmV0OGRoeE9wWVFNQzE5WW5Ec1lkUGlMUTJkeGg5QjNiYnhwSEI5OG7SAdIBQVVfeXFMTWpQeXl6R3p3bUlseFFMNnl4Y0JPOW54WUZ6c1RHdlY5ckZEWmFRRlVsdzF2ZlV2VDZrLU5pdnk3Sl9LcVkyalpFMEkyWTVMSVN1YWdCNHp3S09kUk90NUJSWEFpWHBVcTdrZ29tNFdMeXpZZllCeXkxNy02blRlQTlBNmtVLVNwbVJWUVBodF9oMlJ4ckxMaTExZWN6a3pRMUhxNTFYc3RoMVBXbDVId254Z0hyVDBYTUdxQTZZazMzSG5SclN5MDZjU2ZydnFHV1RB?oc=5", "image_url": null}, {"id": 6, "slot": "Evening", "category": "Chennai & Bengaluru", "headline": "Viral Video: Wild Buffalo Rampage Kills Woman And Injures 4 In Guwahati - NDTV", "newsletter_summary": "A wild buffalo went on a destructive rampage through the Jalukbari area of Guwahati, resulting in the tragic death of one woman and injuries to four others. Forest department officials and local police managed to tranquilize the animal after hours of panic.", "deep_dive_audio_script": "Panic gripped the Jalukbari locality in Guwahati after a stray wild buffalo entered residential streets and triggered a chaotic rampage. The animal charged at pedestrians and damaged multiple vehicles before taking temporary shelter near a local petrol pump. Tragically, one woman lost her life, and four other residents sustained injuries during the harrowing incident. Forest department personnel, alongside local law enforcement, rushed to the scene and successfully tranquilized the animal after several tense hours of rescue operations, bringing the situation under control.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPanlkNllfOWxYMlJKcS16RzlrOHF2Qm1XTXVoTGtNdkg2OTNMdFFaNFFaZTh1bFlDcEdnWjk2dHpBYWVYbTgzQ294ek5Kc0ZabFdJbUNrSUhHNjh5Y0pNRVRTM05GYzdDalJwTzE5ZGVvUUxxbHNGWUF0ZVRNSFVoWlRvMTJsZFdnVmVGT2ptWVo4LU10ODU0TE04eDV2Rkk4SjAtWkdzNGxRTFpDN1U0VQ?oc=5", "image_url": null}, {"id": 7, "slot": "Evening", "category": "World", "headline": "Belgium government collapses, PM Bart De Wever resigns after coalition rejects his budget proposals - The Times of India", "newsletter_summary": "The Belgian government collapsed after Prime Minister Bart De Wever officially resigned following the ruling coalition's rejection of his proposed cost-cutting budget. Political leaders are now facing a severe deadlock over fiscal reforms and future governance.", "deep_dive_audio_script": "Political instability has hit Western Europe as the Belgian government officially collapsed following the resignation of Prime Minister Bart De Wever. The crisis was triggered when coalition partners rejected the prime minister's proposed austerity and cost-cutting budget measures designed to tackle fiscal deficits. Efforts to break the budget deadlock failed, leaving the nation without a functioning executive leadership. Political parties are now entering emergency consultations to determine whether a new coalition can be formed or if snap elections will be called to resolve the legislative stalemate.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRC1MM0pSTTdraFJ1RlZFelRGTkZfb2g0U2d6UmgyTUtNSjBhc3MyZlViU1phV0pJQlVGSnhSS0ZORm1YTEdhV2ZSeWlhVDBmOWlDYVVuQUFrOFVFcUdmRGZqb2lNLWxHRTVEd0g3VkcxX3ItaGdvMV9UU2hZNFdsOUVkQmFENVh0c3I5UWdvZFZuSUFkeDY0QWJNRDlSR0k5U0VKdktPemhPZHN4YWNrYkM5MXFvUEMxampjYXp6bXg4QnhxdWh2OU1LaG5qeG5KZ2xCS00wLXRuZ2dMWV9JMTg4eFhNbEE1QUphcW53WDhPTC1ibktmUE44czdsZENwMWxn?oc=5", "image_url": null}, {"id": 8, "slot": "Evening", "category": "World", "headline": "Pregnant woman and husband among six killed in Israeli attacks on Gaza - Al Jazeera", "newsletter_summary": "Recent Israeli military strikes across Gaza resulted in the deaths of six people, including a pregnant woman and her husband. Emergency medical workers and local hospitals continue to respond to escalating violence in the region.", "deep_dive_audio_script": "Ongoing military engagements in Gaza have led to further civilian casualties, with local health officials reporting at least six deaths from recent Israeli air strikes. Among the victims were a pregnant woman and her husband, highlighting the severe toll the conflict continues to take on families. Medical personnel at local hospitals worked desperately to save an unborn child via emergency delivery amidst the devastation. International humanitarian organizations have renewed urgent calls for restraint and protection of civilian infrastructure as regional tensions persist.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZm1SVUZvSk1mc2pEeEl6enhXOGMweUhReXhzU3QzZWFFdGJUNTNTb0k5VW55OElpYmZ5RHB0Z2ZpLWtJbi1WbVVFUnlENnVXMExTYkZDQkVEZkpmX3BNajlldnl6Y1BuWkR0ZTRpXw?oc=5", "image_url": null}, {"id": 9, "slot": "Evening", "category": "World", "headline": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters", "newsletter_summary": "Iran's Supreme Leader Ayatollah Ali Khamenei has declined recent clerical pushes to assume the role of top Shiite Muslim authority, known as Marja. He instead encouraged followers to emulate other senior religious scholars.", "deep_dive_audio_script": "In religious developments from Tehran, Iran's Supreme Leader Ayatollah Ali Khamenei has officially rejected calls from certain clerical circles to act as the primary Marja, or top Shiite Muslim authority. During consultations on clerical status, the Supreme Leader urged followers to continue looking toward other senior scholars for religious emulation. Analysts suggest this decision maintains the traditional separation of political leadership and supreme religious jurisprudence within Iran's clerical hierarchy, steering clear of consolidating additional theological titles under the state's highest office.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5", "image_url": null}, {"id": 10, "slot": "Evening", "category": "Tech & AI", "headline": "WhatsApp, Telegram users in India to face SIM binding rule from January 2027 - Gulf News", "newsletter_summary": "Telecom authorities in India are moving forward with digital fraud prevention measures, introducing SIM binding requirements for messaging apps like WhatsApp and Telegram starting in January 2027. The rule ensures accounts remain linked to active physical SIM cards.", "deep_dive_audio_script": "Digital communication standards in India are set to tighten significantly as authorities prepare to implement SIM binding regulations for messaging platforms like WhatsApp and Telegram by January twenty twenty-seven. Designed to curb rampant digital fraud and cyber scams, the mandate ensures that active accounts remain strictly tied to the physical SIM card inserted in the user's device. While initial industry discussions involved stricter cutoff measures, the finalized framework focuses on strengthening authentication for new and existing accounts without disrupting essential connectivity, providing a safer digital ecosystem for millions of Indian smartphone users.", "source_name": "Gulf News", "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMHg2cEdwempkT2pmWU1RcFphT0c1WG05bU9ROG14eWVBSmZXMVFsUVF6ZGRoS3k4MUNRUmpYcjkyb01MbmpsYTFjMW5uRGgyTEZsNWpMckNTUUFFZE1kMHhEa3I2eXIzS3dpZDR4aVdaM1lsSTRsZTd6T1JaR1pxUGdKQ2lXeHotSVg5Z181cXkxRUR2SUx3dm13c3E1SWFTajZZVm9JUFVhVno2dDJ6ekJ3STZsMVpfb2JIa3BDbG1PMmvSAdgBQVVfeXFMUGNPcVR0Y2dvalhva3VjaFZiNjZiX21JSUNjZnJDRVdtZGg0N1cwcktUSUpydFcxVUlwVlVpOEtJSlRVN3RZeXFOYzI2NjRTYi1yVGtjc0sxR25jelJSaTdkc3lqckNkampIcmJGazBCRDVlbmRCMzRvTFo5QXpGb0pDY3U0U0c4elFfdTdpSWgxOWZIQUtXWWwxRkpWRDNJTEFEMWktWVhvQ19jMWd1cnZJQWE3Zms5V3hNcGRxRWlfbFZwSHp2TWo3eGo4Z3c1UG5OcWF6TzhT?oc=5", "image_url": null}, {"id": 11, "slot": "Evening", "category": "Business & Trends", "headline": "US agency investigated Alice Huang in August 2025, weeks later she left MegaSpeed after a power struggle; - The Times of India", "newsletter_summary": "Investigations by US federal agencies into executive Alice Huang in August 2025 preceded her departure from technology firm MegaSpeed following an internal power struggle. Legal filings and Department of Justice indictments shed light on technology diversion allegations.", "deep_dive_audio_script": "Corporate governance and international technology security are in focus following revelations regarding a US federal investigation into executive Alice Huang. Regulatory scrutiny intensified in August twenty twenty-five, culminating in Huang's departure from MegaSpeed after a severe internal power struggle. Subsequent US Department of Justice indictments detailed allegations involving the conspiracy to divert sensitive US technology overseas. Business analysts note that the case highlights growing regulatory vigilance over executive leadership transitions and cross-border technology transfers within multinational technology firms.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPb0VUbHN2TkNESGRTSzRDQmJSV3VLeG5VTGxIZkxBaGpyV3JkbXU1V2YxYXZ0Y1dQRDdjRnJrU1poMmwyNEFzVEh1VUczOERKVWRrNEZFYmJWa0JuWFQ0SWdLb2FXUEZhNVJZOW1BRUx5ODR6SXgtWkRyR25kR1pJallzR054N3ZnYUk3eXBNWXY2blpxWXdFeHpPbi1BZU0tLXlqaXpEUnQxTm1Za192eWd4YkpDd2kxeUUwT0VIejJxQjR2YWlPd1lPWjYxR3JXNkVOUGVTcjBBQ0RoczVnQ3gtc1FVYU9GUDhoazBwTnR3b3hpRTZyajlIek00aEg0cllPRVZYRTNtLTRwZDV6dmxVeWZ3ZWxNMzJPNjBadEpJUU0xSWtLN3lqdUE1b3Y4QV9MOWRiOE8wRWdRU0ZHVmhxTFVoMzBGWmhvQkw4alNRVS1FYmpYb1Jn0gHfAkFVX3lxTE1Yd0R3Y2ppX29QRFMxWDN0eC1GY21RMnYzVVoxUDZUemJRamVfblNtTDZGWlQyYzJpMVNyMUUyZC1LMHAyQWlSbW5hSC1MN2p3Mk5SYnFEdHJZX1pQRmxJOGt6ZjJDMnI5eGV0V3FQYVRiaC1SWTYzR2QyeWdtb3FoVjlEdks3dzBrZnh4R0JaMDVMTlJQcUVfNzg1ZnZPSWVRUm05QnVxRWZWb1UyZ2JvYkNBVGFUTkNQeXUxYWU1dENLOUpKem5DZEtEcEZEYzV2eUloel9MRnZoNTRKSmlYRHJRWmhFR2I1cVRzeFRpS3JJTnFXcGdacFgyWE1heTRvQjhaUnZhRUdsc1RSOGExNjVaS2pDVXJvenhncW5wcXhZcVZQeHJaWXFBTmlqWWtyWERsbTkyRWxudDNrWjVpc3RmTmxaY1hQallmS2dFVncxODdoNjRTWDNYOHZqOA?oc=5", "image_url": null}, {"id": 12, "slot": "Evening", "category": "Finance & Markets", "headline": "Gold prices on course to log worst year since 2013 as prices crash 15%. What should bullion investors do i - The Economic Times", "newsletter_summary": "Gold prices are heading toward their worst annual performance since 2013, having suffered a steep 15 percent crash over the past year. Bullion investors are reassessing their portfolios as market analysts search for a definitive price bottom.", "deep_dive_audio_script": "Precious metals markets are experiencing significant turbulence as gold prices head toward their steepest annual decline since twenty thirteen, recording a dramatic fifteen percent crash. Investors and bullion traders are frantically recalibrating their portfolios as market analysts attempt to identify a reliable price bottom amidst ongoing macroeconomic headwinds. While industry bodies suggest potential recovery up to twenty percent in the coming year, sustained consumer demand from key markets like China remains vital to counteract current downward pressures and support future valuations.", "source_name": "The Economic Times", "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxONGI1QmE3ZEtrbGo0VnpDY1BrUzVYSGtrVHV2UU9nMGRNRXBmbmhJT3JYam9NWmlxZUl4UHRXZEdlaWlwNWQxMTUxMjI5TEluWmlHZkFhajZGcFpJMTJ0dWdON0ZyR0h2ZnBDRElETE5JVVJqZ2tSNjF3a1BjMGZtZEtZd3Q3SnE2eEUzeldzTEIxQnJyZnBVWmtRTFhCZmJNa19OYkJvRHlta1N3QVB6WHczSmw0Z2hvN0FLODM4VDEzWW53THJuLWVzS3Fvcm9MZTVKeHhNMkZXanVGVnN6SkR2TEszSUVxMHlXRk53N1I2eHVCNmk1TzE3MzItUXNQT3BoMmlUZ0ZEd2dWWTU3WGktdkZOUUFf0gGeAkFVX3lxTE5jaldmeTYtN3dnanRQekRfYWd0Yy1FaTJHYzdZRXh3eVRIUExfSllVLTV1WlJQdkg1UUNrMDJ2X1VjalJVbklRRUpEWF9MV1VPMXl0Y0c0X1p5ZmxYaDFMV0JXWXJEQzhJdUJVZ3dFZjJUbFRJNFhVZEE4VEhiZlg5bUFBcjNocGtzSi1IR3lJMlJpTHU3ZXRneEhfbXVqdUtLX2VSaFo0d2cxZzdPZnp5MWJGbE1OM1J3ekxOUmZHeHVuSkxGcDhiMzByU3VsSVBad2VTRUJTSjRzX1BTX3I3NGwtVTRvTnVVWjEzQ1p1Q3A4eHVvTUNETFpsR2UydXp6b0w4SnNldFdfaGEtSzRXNzVnQnBudlhVSV9QOFE?oc=5", "image_url": null}, {"id": 13, "slot": "Evening", "category": "Business & Trends", "headline": "Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration - Business Standard", "newsletter_summary": "Sun Pharma successfully completed its massive 11.75 billion dollar acquisition of Organon, creating a top-tier global pharmaceutical entity. Corporate leadership is now turning its attention toward seamless operational integration and realizing synergistic growth.", "deep_dive_audio_script": "Pharmaceutical giant Sun Pharma has successfully finalized its monumental eleven point seven five billion dollar buyout of Organon, establishing itself among the top twenty-five global pharmaceutical entities. With the acquisition officially closed, executive management has shifted focus entirely toward operational integration and streamlining global product portfolios. Legal advisors from prominent firms assisted in navigating the complex cross-border transaction. Market analysts expect the merged entity to leverage enhanced research capabilities and expand its international market footprint significantly in the coming quarters.", "source_name": "Business Standard", "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR3ZVa1hRQnlyZ3pqWUpYNW1OTVpXOFk0TE0zeXg3MEczM012UjhqOE5pS09UNm5jWEtJOHFJbFRqME5uTUdmOFFzX3E5XzRnc0FnMHI5dzJhLUhDcHg4clNheldMUWVvVHhYVzVQU1ZUWHNaTDVnWV9BNzBSdTc2VFgyand2WW9GcEhTQnVMMm9BMDZyQW1lSXBhZkFIcldpaG5oUnE1ZGxkaHJkN1pKbEd1OWl6SXI4VnlIQi1yT3JyVnB4VXBWUDladFhmdXN4cUp5NG53VG_SAd4BQVVfeXFMTmxjcmI5Q3dOX0w1bTc2cXRHVFlHb0RFdGxUTVVFZWd3UlpQdTFNR0k2Mi1wcmVTeGlNbXZobmt2MThuUzZlUjUxVjVxUEFfMlMxMTF6cE1hQ0RnT2syeXRBR1JjREtGSk9JU3l3WHh1RndFYm5FNVZvaUJ1bW9LU2dFejlCZkRMaVBUUFdJbVlNWF9WbV9qZ1A2VXZ4SnhNM2lvaXRjenN0d0NtXzF3eldlU0VhLXZLd3pocEdsMWt5bnhXUVR3d0xreVZqNWVnVHBocm02UWdtWlZ5dzZn?oc=5", "image_url": null}, {"id": 14, "slot": "Evening", "category": "World", "headline": "Gadi Eisenkot Offers Hope For Fresh Start In US-Israel Ties - NDTV", "newsletter_summary": "The ascension of Gadi Eisenkot as Israel's new leader has generated optimism among international diplomats for revitalized US-Israel relations. Observers anticipate renewed collaboration on strategic defense and regional stability initiatives.", "deep_dive_audio_script": "The political rise of Gadi Eisenkot as Israel's new leader has sparked widespread optimism in Washington for a revitalized chapter in US-Israel diplomatic relations. Following months of political strain under the previous administration, American officials view Eisenkot's leadership as an opportunity to reset strategic cooperation and align on regional security frameworks. Foreign policy experts note that his pragmatic background could facilitate smoother dialogue regarding defense coordination and diplomatic initiatives across the Middle East, offering a constructive path forward for both allied nations.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVjBoblVMU1VDQi1LeWNzNzgyeEtPdFRBME9rc1gwbmYybTBVRjFVcmhQRVEwdUk2WjZma1gtNkN3bFlObzAwZWdPN1U5LTdYa3hlMFd4WWVOSnZ3bElCaGdvR2lnd09jN1czbzU2bGdtOXFyb01Uc1pDcndNaklqTTZZTXB1dEk0cko0MXZpWjU3TUEzdHdhRW00N0FCQkJpb2fSAaoBQVVfeXFMUGc3d2dwUVpYMmZheFdNNW1ValJJOTZzSXpvclhkdHdEMUJ1clBWTW5OR3JvbXYwNVdLSzFSbzBKYklMTVdiaTN2a2sxYnF4RkxScWpIaGFPaHAtMUs5ZVJidHFPUHo4dmVaNjRnR3VmdEt4bDBTUm5XWTVBSkcyQ2dDeUFYX0xIZmtkdW5LSHdmM3dCQW1haktxd29KVXNxbzBFVjhPd25wTkE?oc=5", "image_url": null}, {"id": 15, "slot": "Evening", "category": "World", "headline": "US tells Cuban officials to flee in exile to Turkey or face invasion: Report - Middle East Eye", "newsletter_summary": "Reports indicate that the United States has escalated pressure on Cuban leadership, urging officials to accept exile in Turkey or face potential military intervention. The hardline diplomatic stance has triggered international concern and regional alarm.", "deep_dive_audio_script": "Geopolitical tensions in the Caribbean have intensified following reports that the United States has issued an ultimatum to Cuban officials, demanding they seek exile in Turkey or face potential military intervention. The Trump administration's escalating pressure campaign aims to force a dramatic leadership transition in Havana. International observers and regional governments have expressed deep concern over the aggressive posture, while defense analysts monitor troop movements and diplomatic cables closely to assess the likelihood of military action before the end of the month.", "source_name": "Middle East Eye", "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZkd5WkJGc012aDNlSDh4RTNMblVza2RZX3lWWXVUVG1ubGdSYzZLWXEyT1pfeUpkSVJVS2dobVNwNW8xWW4zVkowN3U3V3NVUlZGbDRHRlhLVmhFeUZRWl81YTBWZVRtUGhXUmFCc3NSdXdaOVZQeGtVTzZ6dHdmUVZRc1cweTZBc0EtaUI5UHo4RVh0d0tSX09VVjhIWi01NmRj?oc=5", "image_url": null}, {"id": 16, "slot": "Evening", "category": "World", "headline": "US Senate passes bill to avert government shutdown, sending it to Trump - Al Jazeera", "newsletter_summary": "The US Senate successfully passed a temporary funding bill designed to avert a federal government shutdown, sending the legislation to President Trump for final signature. Lawmakers acted swiftly to ensure uninterrupted federal operations.", "deep_dive_audio_script": "Legislative gridlock in Washington was temporarily averted as the US Senate passed a crucial spending bill designed to keep the federal government fully funded and prevent an imminent shutdown. Lawmakers worked through procedural hurdles to secure bipartisan approval before transmitting the legislation to President Trump for his signature. The stopgap measure ensures continuous operation of federal agencies and public services, granting congressional budget negotiators additional time to finalize comprehensive spending packages for the remainder of the fiscal year.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzlwZ204YWx6a1N4OFZYZ2hOVjFrUkdaUHBwenRmQkhjWnBSaXh6MEExWHBKR043cjlObFg4S0lacF9qb2htR2NVYkh5YWFwMVRYVXJGZUppT3J4NDh1czJuSmZxZFRKVXJvVGg3MTMzS1JlaEl2dUxQSFJETGFOaDBBZEpwOUUzLTI2Z3FIR2pFbzJGZUd5T2JVcGNILUE0V3JqcDF3NFFXLWZDRy1zZTJB0gG3AUFVX3lxTE81dDNiWE1hZ1I1UE9IWEd5Z2FEMFlFZmlWRS14YWVIdTNzaElRbzZ3Wl9NZHNtTnJ2MzU0VzFCeGxUdnRFR1gwMHFLYkl4ZHBIVDRuU0Z6WVZOQ1UyNy1lNmdIZUFxUzJ3ejgzd1NBYTg1VFBFOFRKTEFzdFNRNngyUmEwbUlPOWFEcnNidkxhVkZWdWxnTU95R0w0d3l2bGdkNXhrcnI2SnFSWWkyMDA5WlhGQVQyWQ?oc=5", "image_url": null}, {"id": 17, "slot": "Evening", "category": "World", "headline": "U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’ - The Hindu", "newsletter_summary": "A 19-year-old gunman carried out a targeted shooting at a mosque in Milwaukee, Wisconsin, killing one person and injuring another. Authorities investigating the suspect uncovered neo-Nazi tracts intended to incite a wider racial conflict.", "deep_dive_audio_script": "Communities in Milwaukee are mourning following a horrific and targeted shooting at a local mosque that left one person dead and another injured. Law enforcement officers apprehended the nineteen-year-old suspect at the scene, subsequently uncovering extremist neo-Nazi literature and manifestos intended to incite racial violence. Community leaders and civil rights organizations have condemned the hate crime, praising the heroic actions of security guards who intervened to prevent further loss of life while federal authorities pursue domestic terrorism charges.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTF6bDF1T1pwNTRzU1pGbmVhd29LQ1lOTElYbE1ETU5MQ25pbm5zTjhXRzU2ZEhkVDhadFBTS3JNWHVqVDMxSDR4dzhpZVN2VTVhZVNUUGJ3Mm5uY1pXX2lURlFIdzlKcExlVFljcXRCczBZQnF4OU9UTHhfTTZDcDBUMk83ZXVvWUVEUkdKcVJmRVU4YUY5ODM2aG53d2xvcWVQWEdGaG40cFR0Q2FMRVc5Y0Y?oc=5", "image_url": null}, {"id": 18, "slot": "Evening", "category": "World", "headline": "Putin agrees to Dec 31-Jan 2 holiday truce in Ukraine, 3,404 prisoners to be swapped: Trump - India Today", "newsletter_summary": "Russian President Vladimir Putin agreed to a holiday ceasefire in Ukraine spanning from December 31 to January 2, alongside a substantial prisoner exchange involving 3,404 detainees, according to US President Donald Trump.", "deep_dive_audio_script": "A potential diplomatic breakthrough in the ongoing Ukraine conflict emerged after US President Donald Trump announced that Russian President Vladimir Putin agreed to a holiday ceasefire spanning from December thirty-first to January second. Additionally, both sides have agreed to a major humanitarian prisoner swap involving three thousand four hundred and four detainees. European leaders and Ukrainian officials have cautiously welcomed the holiday truce as a constructive window for diplomacy, though significant sticking points regarding long-term peace terms remain ahead of future negotiations.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNWlUdlNmeHNad0pkY2pWOHdra2hMQjIxNExmTjMwWURwaHBnb3dyc3RIWGJ3M3RqbGE3dHRiVjlLem03N0owQWFBbWRMQUt0b1VfTXNRMFZkUW16QUMwSmlDRERpQ1ltdV85WVJnWmdSSU1nNjNHTzlBVXJVZnlycDNGbjJxS2stWnF6LTM0UU00RmE5Y00tOG1LczVBQ052NWxTZkN2UDZpaW5LdU0zZXQ0dVRmNmVOXzFrZWlzckQ1Qmo1SW5yV0cxMHNxQTdlNVNzSDY4WkNXOGtwMUHSAeMBQVVfeXFMT1FLUlFUNTFiZGJEZGU2MXE1d01FVGdIeU1OeFpvenVSWmNtbC1MWFk0dDFfdGNJZEJsSHppQ2E2cDI4V001TFVlc25tNmdETlRiNkpER3I5c1pDT2pDTHAwd2cyZFN6enlPZDdHZWdYUzkxTGlvb3U0anN4QVhMV1doZVNMaDBFYW81QUhBRUoxazczSHdQay0zLUk2WW5UcjBod3QtQm5iYXNnTmtqWGNjb3l6Rm5CZ2FxVGZrelNSS0hYUTNJYzRZZWQ5N016MFNCMHBUWUlHdDV2MEJ1b2pfWG8?oc=5", "image_url": null}, {"id": 19, "slot": "Evening", "category": "Books & Music", "headline": "Mourners pay tribute to Punch the lonely monkey in Japan - Al Jazeera", "newsletter_summary": "Mourners in Japan gathered to pay heartfelt tributes following the death of Punch, a viral macaque famous for his attachment to a stuffed toy orangutan. Zoo officials confirmed the monkey passed away due to a parasitic infection.", "deep_dive_audio_script": "Animal lovers across Japan and around the world are mourning the passing of Punch, a macaque who captured global attention through his viral companionship with a stuffed toy orangutan. Zoo officials confirmed that the beloved monkey succumbed to a parasitic infection after receiving intensive veterinary care. Following the announcement, visitors gathered at the facility to leave flowers and tributes. The loss has also reignited discussions among animal welfare organizations regarding the ethics and welfare standards of keeping primates in captivity.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSE5xWGU0dkF1dWhyQWZ6WWxRUjdrUGdkQVZxMmxvdFRlTUE4bDlhQ3JHNEJqY1oyMEhKdlB1YXpkVDNYSlQzMmlHMVFaY1hVa2NrWm1DeW83TnBvWmRmdF94dldaRWhQUTZVMkQ3SVdrOUF4R2dBeThjZ0V3cjliem1TaHFJRWJQQnlxdWg4OGRfT0cyZkhXbjJhZHprVHfSAaQBQVVfeXFMT0EyTTk4UTN2akxXbVFtZmduQ3lYVXhlSnRMc05sUWhIMGRuU0ROZ2RRT1VVMVhLaUNrVHpFSTdPbENXZzdPcm9PaC1XNV9zX1pzRWdselN6SkZIYlhyVnBZc2dEcFlMVEpUNENGTGdrbkRKRkZGdlpLVkxjNDdFcTBpN19RZ3I0aGRUTmVWRTVSMGFMRmhDSjJSNTBKQkxjZkttTDg?oc=5", "image_url": null}, {"id": 20, "slot": "Evening", "category": "World", "headline": "Iran rejects $300 million US humanitarian aid offer despite growing health crisis - The Economic Times", "newsletter_summary": "Iran's government rejected a three-hundred-million-dollar US humanitarian aid offer intended to alleviate severe medical shortages and an ongoing flu outbreak. Tehran criticized the proposal amid broader economic sanctions and health system strains.", "deep_dive_audio_script": "Despite facing a severe domestic health crisis, escalating flu outbreaks, and widespread energy shutdowns, the Iranian government has officially rejected a three-hundred-million-dollar humanitarian aid offer from the United States. Tehran dismissed the proposed medical assistance, citing political objections and ongoing economic pressure from Western sanctions that officials blame for degrading the nation's healthcare infrastructure. Humanitarian groups have expressed deep concern over the refusal, warning that ordinary citizens continue to bear the heaviest burden of the deepening medical shortages and systemic failures.", "source_name": "The Economic Times", "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONEtYNEhVaFpocVk2dWRsN29aRy1FQ1RwRUx5MDRRVDRSb0MyZ09sNkI5cmRTYkhldnJrV3JxM21EQnZEcVQ2ZzgwbW9xUDhpWXZxNmFDNm9vV0FpVHlkaHNqaF9mUkpRamoxQm9XWUxSNlVrMTktZGdCZWR0ZDZGMmIxd0pMMTdENUp3bXhGUXJ5WG1ESGlzWUt5YkZGRU9RS0drWk4tTXcxMl9tM0RVSG10NVp5R2x4REZwcTFUM00tMmE5dTRCZmtnVzM5dnVHTzNZVFBMUzdhMTRiLVdBQ0xSZGFpQlhUbmxYdFlnZG4tSUNDeklJ0gH8AUFVX3lxTE5pckRFLUhOMGRmdEJnazVNZzl4Ykk4bXljQkVtbTNkemRaSFY5dnllTHRWZDdickRObXkzRzZqQ2RFWXh1b1RoUTQ5NWplODZYX21JS3d2dmFHTTQwYWt5UXMxT2tfTE9IOTQ2YmlHTFdfZEh6Xy1pZkt5TXNiR3AzYnZYU1pPZFB4dzQ0WTZXSkJGdUdPWS00S2RneThQUGNaeDNSYXBPVkZRWTdUcFM2ak5RcUNDaUt3VVNXZTE5ZFNJOXRWVUdhanVKUjRUajJDdkk1QXFLdF8zazhtMEdieFllbFN0R1NMOWdLZHZmdndiM1BfaU1MdjNMTw?oc=5", "image_url": null}, {"id": 21, "slot": "Evening", "category": "Hot Topic", "headline": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters", "newsletter_summary": "Barrick Gold corporation's ambitions at the Reko Diq copper and gold mining project in Pakistan's Balochistan province have suffered a severe blow following escalating security fears and a hostage-taking incident. The deadly attack has raised serious questions regarding foreign investment safety, prompting international travel warnings and threatening the country's broader economic goals.", "deep_dive_audio_script": "The ambitious Reko Diq copper and gold mining project in Pakistan has hit a major roadblock following severe security failures and a hostage-taking incident. Barrick Gold corporation's dreams of tapping into massive mineral riches in Balochistan are now severely dashed as the region grapples with intense violence. Following the deadly attack, international partners and foreign investors are expressing deep alarm over the safety of infrastructure projects in the country. Governments abroad have urged their citizens to exercise extreme caution or avoid travel to Pakistan entirely. This crisis deals a heavy blow to Pakistan's efforts to attract foreign direct investment and revitalize its struggling economy through major resource extraction initiatives.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVURuNjkzZkZ1RGpnZHZuMm5ZMnM2WTFWSU5QanB5RTIyMEljWE9fVFRSanJwQWFTaVZXY0VQd1JKdXE2Rzg4eEZCM0dJdmluOGFlZGllU2s3YzBYLWNRSE55bE44bjFwRGdnQXp3REJPVk9rdTlvdnZVdE1TUHZmR3lNbmZyMU1SdDdNVzBMZzI2SWlLckZRR3RBMmIxOTlva2NlMkxuRGkzSlFmNjBZQnFUa0pYdXNKdWtNNjF2bGxvT3FhWTFpNXRpVHVrWjQ?oc=5", "image_url": null}, {"id": 22, "slot": "Evening", "category": "Hot Topic", "headline": "Baloch Republican Guards Release Drone Strike Footage, Claim Attacks On Pakistani Forces | Exclusive - News18", "newsletter_summary": "The Baloch Republican Guards have released exclusive drone strike footage claiming responsibility for multiple attacks against Pakistani military forces and infrastructure. The latest violence includes military convoy ambushes and strikes on mineral trucks, intensifying the ongoing security crisis in Balochistan.", "deep_dive_audio_script": "The security situation in Pakistan's Balochistan region has deteriorated further as the Baloch Republican Guards released exclusive drone strike footage documenting attacks on military forces. Multiple armed clashes, including deadly ambushes on military convoys and targeted assaults on rail tracks and mineral trucks, have resulted in significant casualties among security personnel. Militant groups in the region have claimed responsibility for dozens of coordinated strikes across the province. This escalation highlights the growing military capability of insurgent factions and poses a direct challenge to state control over critical infrastructure and natural resource corridors in the restive region.", "source_name": "News18", "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONjlhTlM4UldzT2N1blVVa213dkYwMUpBRlA2U0owaXY1b0VoVjdKcmU0MUJKWHBEczlCUnlhVEQ3NkhEa3JqQXh3WUlIeWIyM0F2SktmWUJYeW00MVRLOHotYmxlQXNRWUpKajlzVXlTbmRuSndiMVd0ZDFXeVpvOUFWcVVUOVdBejI5U1N2b0R0b3R1bjltek9kclZzSU9PbWlkazh5TkJnVzkwaHk0S0NLdGlCdzh2R3dRZUVJUXpzMXA4VkN2UldzZ011ZzVod29oMGpadW1USEhOWkHSAeMBQVVfeXFMT3h6cDRVMFQwVlpqTWtjdjZPXzNpdHdxMWh3OTRiZ29kd1ZjUnBwN2ZFYTFCRk5iUVhBV3prVnJRTDVINXNDTFJzSXktRHZnY1NhOEZncThmVlFGVGpTbktLTkFRNmlEY085Q2k5YmkyeEV5VkpHZnY1ejEwNWE5XzJtO3d4SmFzVno5YjNyblhhSkVRTWFPY3BJcThHTUcwVkZSOC1pVXJUWGw0YXhlQ1laZHczQnBnOVlTZFlsdm14T1o3NC1yOHNCVFZxNWo0cFhSVXhvWVFteXBjeXhoMHNNbUE?oc=5", "image_url": null}, {"id": 23, "slot": "Evening", "category": "World", "headline": "Trump to host Xi for dinner at end of G20 summit - Reuters", "newsletter_summary": "United States President Donald Trump is set to host Chinese President Xi Jinping for a private dinner at the conclusion of the upcoming G20 summit. The high-level meeting is expected to address critical global economic governance issues, bilateral trade agreements, and ongoing geopolitical tensions between the two superpowers.", "deep_dive_audio_script": "International diplomacy takes center stage as United States President Donald Trump prepares to host Chinese President Xi Jinping for a special dinner at the conclusion of the G20 summit. Analysts are closely watching the upcoming encounter for potential breakthroughs on trade truce extensions, tariffs, and global economic stability. While Beijing has confirmed President Xi's attendance at the summit, expectations remain measured regarding concrete trade concessions. In addition to the dinner with Xi, President Trump is slated to hold bilateral discussions with other world leaders, including Turkish President Recep Tayyip Erdogan, as part of a packed diplomatic schedule.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>

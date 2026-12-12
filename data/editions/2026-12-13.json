@@ -1,0 +1,263 @@
+{
+  "date_iso": "2026-12-13",
+  "date_label": "December 13, 2026",
+  "edition_tagline": "Evening news briefing covering trade updates, political shifts, defense milestones, health crises, and international diplomacy.",
+  "master_briefing_script": "Good evening. Welcome to your daily news briefing for December thirteenth, twenty twenty-six. We begin with high-level trade discussions as India and the United States edge closer to a major trade agreement ahead of Prime Minister Narendra Modi's US visit, with US Ambassador Sergio Gor highlighting strong bilateral momentum. In Israeli politics, Gadi Eisenkot has taken over as the new leader, prompting Benjamin Netanyahu to update his social media bio while regional strikes continue. India's defense sector achieved a major milestone with the handover of the first fully indigenous AK-203 rifle, named SHER, directly to Defence Minister Rajnath Singh. Public health authorities are monitoring a rising Nipah virus situation in Telangana, where cases have reached seven alongside hundreds in quarantine, while Haryana issues strict health alerts. In domestic politics, Amit Shah extended birthday greetings to Sharad Pawar, sparking intense political speculation over potential new alliances in Maharashtra. A tragic wildlife incident shook Guwahati as a wild buffalo rampage left one woman dead and several injured before being tranquilised. In Europe, the Belgian government collapsed after Prime Minister Bart De Wever resigned following the coalition's rejection of his budget proposals. In the Middle East, ongoing Israeli air strikes in Gaza resulted in multiple casualties, while Iran's Supreme Leader Ayatollah Khamenei rejected calls to take on top Shiite authority status and also turned down a three-hundred-million-dollar US humanitarian aid offer. Meanwhile, new regulations in India will mandate SIM binding for popular messaging apps like WhatsApp and Telegram starting in January twenty twenty-seven. In corporate and financial news, a US agency investigation into Alice Huang preceded her departure from MegaSpeed, while gold prices head toward their worst year since twenty thirteen with a fifteen percent crash, and Sun Pharma completed its massive eleven point seven five billion dollar Organon buyout. In global security developments, the US reportedly urged Cuban officials to take exile or face potential military intervention, the US Senate passed a bill to avert a government shutdown, and President Trump announced that Vladimir Putin agreed to a holiday truce in Ukraine from December thirty-first to January second alongside a major prisoner swap. Finally, mourners in Japan paid tribute to Punch the lonely monkey, who sadly passed away following a parasitic infection.\n\nGood evening. We begin with a severe crisis in Pakistan, where escalating security fears and a deadly hostage-taking incident have severely damaged Barrick Gold corporation's ambitions at the Reko Diq copper and gold mining project in Balochistan. Operations and foreign investment goals face unprecedented threats as safety concerns mount. In a related escalation within the region, the Baloch Republican Guards released drone strike footage following ambushes on military convoys and infrastructure, resulting in multiple casualties and deepening the overall security crisis across the province. Turning to international diplomacy, United States President Donald Trump is scheduled to host Chinese President Xi Jinping for a high-stakes dinner at the conclusion of the upcoming G20 summit, where global trade agreements and economic governance will take center stage.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "India-US Trade Deal Live Updates: Ahead Of PM Modi's US Visit, NDTV Exclusive With Envoy Sergio Gor - NDTV",
+      "newsletter_summary": "India and the United States are moving closer to a significant trade agreement ahead of Prime Minister Narendra Modi's upcoming US visit. US Ambassador Sergio Gor highlighted the robust diplomatic engagement between the two nations, with officials hinting at a potential breakthrough soon.",
+      "deep_dive_audio_script": "Diplomatic momentum between India and the United States has reached a critical juncture as preparations ramp up for Prime Minister Narendra Modi's upcoming visit to Washington. In an exclusive interview, US Ambassador Sergio Gor emphasized the strength of the bilateral relationship, noting that high-level communication channels remain wide open. Economic analysts and trade experts are closely watching for concrete announcements, particularly regarding tariffs and market access. With discussions centering around mutual economic growth, officials on both sides suggest a major trade breakthrough could be unveiled during upcoming international summits, signaling a new chapter in strategic cooperation between the two democracies.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObGc4di0zNElkM2lxVktWOWtGeXp6aWRqZVQycms0ejlUSncwdlVFUGJvTGxUQXM5WnJGS1FWVjc0MHJ6akc1R09NZ0VFeTl6V3o3WVJPT3BpOXhyVk85R2NydkFrZGcxSFVhTzRybWYxOVlOanpYTTFSZVM3YW1SUGlSdzFMRzJ1RDhBNWhxWEFTWEtXQVBDTXdFY2NaX3cwRHV5ODVVZ3R3RTExZVlaWC1YcHZHZkFCVUNGVUtlRF9WTXN1M0ZKRjJYUWdqakFRTWFhT29GeE5UQWliWklJ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "‘Next PM of Israel’: Netanyahu changes his X bio after losing power to Eisenkot - The Times of India",
+      "newsletter_summary": "Longtime Israeli leader Benjamin Netanyahu has updated his social media biography after losing power to Gadi Eisenkot. The political handover marks a significant leadership shift in Israel, drawing international reactions and setting a new tone for regional governance.",
+      "deep_dive_audio_script": "A dramatic political transition has unfolded in Israel as Gadi Eisenkot assumes national leadership, replacing long-serving Prime Minister Benjamin Netanyahu. Following the power shift, Netanyahu updated his social media biography, signaling a definitive end to his current tenure despite reported remarks during the handover. International leaders have responded promptly to the change in Jerusalem, with US officials and regional stakeholders evaluating what the new administration means for ongoing security challenges and diplomatic efforts in the Middle East. Observers note that Eisenkot's leadership style could pave the way for fresh approaches to domestic policy and foreign relations.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ1FLM2VPTEdKc3BTbUdGa0Y3S2U0dHpQM01TNlZJME1DSnNudnJ6SlpYNjhCSFhHcG5FeGNVZ1BFbmhkWFBlZE5fRUViMG5tdVF4VDNVRHdOYjMtX1VuTnFlVk0xUG1jS0YzWm41Q1ZNeTFlQTJBRUtHNE9DRUpmR3N1MFRsTXR0enRRX2NmYkNMRDhMakY5YS1hY3NIRDBsdEpnN2lLWnBkUzdpQ1dyLWR3MGdyVVlmWEx1bWFYUklTaEZJa3lRTW4yb0tSUGg3SVlvbXk1TS14blljUDU5a1hFR2lCZWpNOTNDaQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Evening",
+      "category": "India",
+      "headline": "Self-reliance boost: First fully indigenous AK-203 rifle handed over to Rajnath Singh | India News - Hindustan Times",
+      "newsletter_summary": "India achieved complete indigenization of the AK-203 assault rifle, with the first fully domestic unit handed over to Defence Minister Rajnath Singh. Officially named SHER, the milestone highlights the country's push toward self-reliance in military hardware and defense manufacturing.",
+      "deep_dive_audio_script": "India's defense manufacturing sector has achieved a historic milestone with the successful production of the first fully indigenous AK-203 assault rifle. Defence Minister Rajnath Singh formally received the inaugural unit, which has been proudly named SHER. This achievement marks one hundred percent indigenization, meaning India no longer relies on external suppliers for this crucial infantry weapon. Defense ministry officials highlighted that the Korwa ordnance factory in Uttar Pradesh executed the manufacturing flawlessly, reinforcing the nation's broader strategic vision of self-reliance and boosting indigenous defense capabilities to meet modern security demands.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM2Q1VFJIZ1ZDSnBYTmlrR29hcS1RTGpCSS1ITlNMYUUxNE5mR2ZIc3FtNFVsZDdKRXdlMjJXNFRNRUhSUnJqSmtOaHY5R3VYM3JRclV4cDk5V0xuLVFQUWFYRElsWm5rbllYTWR4a1JTVTNCNjJ2a3U5amtTV0cxVzNrR1NwLWxhM1lmZk1aaDRMbjMwbkZrUFYzdUlJN2h6WnNTRFNpRmxVbXQ5OVV0bWlkdEhya0RUdmZNWTVJU0MxSW92ZnFDUk4xMWNNLVhVYU5WN1NGUmFucm5jc0Vn0gHkAUFVX3lxTE42ZWRjbFdSQ2RLajFPeHBuSTlzX2t1Zl9qRE56TEU5R2hkbDZQVWtva2k1bk1kNjBXVFhKcl90eEJWTmM5cEVMQ21ndXlXeXQ2NGxLUk5lb1VOWURnRjBsSWJNQ2JxdVV6QTdEdHdlLUNSQTh5Wm1oRUM0MldmNXpPYTVoelAwWjVkeGdQaUlrUFdVVU1XcEN5a1NvdDFnVnIyb0hDdURaeXR1dF9LekZsOFE2eEgtbzN4N0ZNT29RcVN5VGdIQTgzVVN1NUVCVFp4enJkOWZZTFdRQVo1NW5LU3BrOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Evening",
+      "category": "Fitness & Health",
+      "headline": "Nipah cases rise to 7 in Telangana, 299 under home quarantine and 280 in hospital isolation; Haryana issu - The Times of India",
+      "newsletter_summary": "Telangana reported a rise in Nipah virus cases to seven, prompting nearly three hundred people into home quarantine and hundreds more into hospital isolation. Neighboring Haryana has also issued strict health alerts following fatalities among residents returning from Telangana.",
+      "deep_dive_audio_script": "Public health officials are maintaining high vigilance as Nipah virus cases in Telangana climbed to a total of seven. The local administration has placed two hundred and ninety-nine individuals under home quarantine and two hundred and eighty patients in hospital isolation to curb further transmission. The situation has triggered nationwide awareness, with Haryana issuing urgent health advisories after three fatalities were reported among individuals returning from Telangana. Medical teams are actively conducting contact tracing, testing bat samples through the National Institute of Virology, and distributing personal protective equipment to ensure containment.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQNWc4UVY2OUtNQXhGSjdueFZuQXZWWVNpbl9DNlc3ajVkUnR4Vk80Z2M0cFZobzRiWUN0UnRwSk02VWpDZ3I2cWNyUzl1YkF1S2w3V1hHWHdOTk5XRmlSX0lOamUwaVU3Ym5iemxRS28xUGFwUEpreldDUjA3bHhyM2lJck9GNHJWYVhNQm8ybFI1anpMVl9fTldvN1pBSHE1TzlZbXBUbmp1SDJ2Z1phT3A5ajVMQmJVRnl6WFA0RzNPNUl3SnlmOThxWkxkNWJWem5ZTk9JSVhBV0dnOFh4ZUhkREpMLW0xM3dwckFSelZicnVialFiM3lGdXBfSGxPdk5HbnZuV05mcXhta2FYZkZZQWg1RDFDa3Q3SDRiRjN2dUt2ZlpFaE1EREJUZHZLTVVweE9ZRS02OGh2ZF9tT0s2UklFNEk2ZnBKQ0RyaEx0TW5zRi1YcVk2YmlONUdwR19YR2xMY0NMV05nQTcxWkc5bTNFdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Evening",
+      "category": "India",
+      "headline": "Amit Shah's birthday call to Sharad Pawar amid buzz over BJP, NCP-SP joining hands - India Today",
+      "newsletter_summary": "Union Home Minister Amit Shah placed a birthday telephone call to veteran politician Sharad Pawar, sparking intense political speculation across Maharashtra. The cordial exchange has fueled discussions regarding shifting political equations and potential future alignments between political factions.",
+      "deep_dive_audio_script": "Political circles in Maharashtra are abuzz following a birthday telephone call from Union Home Minister Amit Shah to Nationalist Congress Party-Sharadchandra Pawar chief Sharad Pawar. Prime Minister Narendra Modi and industrialist Gautam Adani also extended warm greetings, prompting intense speculation regarding changing political equations in the state. While leaders within the NCP camp debate the merits of forming a third front or cooperating with the ruling coalition, analysts are monitoring these high-level interactions closely. The birthday exchanges underscore the fluid nature of state politics as parties position themselves for upcoming electoral contests.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFBoSklzRm1tQjhBLWJGS1hmZThvck03TF9RQUNpZGs3cW85YzlIWHFLRG80OTRMWUN4X3VTOW52OVhHZGgyVEhKZk9GSmN4RG5USjczZHBISTlIUHRGSmhCN3VtbmVYdjlOZnZ1cVlNVW9NckdnV0NhV2k1anFnSy15NktoWUd0MldvaDBoR0hJQktoZEw4TGRRT2QwWVh5V1lvRmV0OGRoeE9wWVFNQzE5WW5Ec1lkUGlMUTJkeGg5QjNiYnhwSEI5OG7SAdIBQVVfeXFMTWpQeXl6R3p3bUlseFFMNnl4Y0JPOW54WUZ6c1RHdlY5ckZEWmFRRlVsdzF2ZlV2VDZrLU5pdnk3Sl9LcVkyalpFMEkyWTVMSVN1YWdCNHp3S09kUk90NUJSWEFpWHBVcTdrZ29tNFdMeXpZZllCeXkxNy02blRlQTlBNmtVLVNwbVJWUVBodF9oMlJ4ckxMaTExZWN6a3pRMUhxNTFYc3RoMVBXbDVId254Z0hyVDBYTUdxQTZZazMzSG5SclN5MDZjU2ZydnFHV1RB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Evening",
+      "category": "Chennai & Bengaluru",
+      "headline": "Viral Video: Wild Buffalo Rampage Kills Woman And Injures 4 In Guwahati - NDTV",
+      "newsletter_summary": "A wild buffalo went on a destructive rampage through the Jalukbari area of Guwahati, resulting in the tragic death of one woman and injuries to four others. Forest department officials and local police managed to tranquilize the animal after hours of panic.",
+      "deep_dive_audio_script": "Panic gripped the Jalukbari locality in Guwahati after a stray wild buffalo entered residential streets and triggered a chaotic rampage. The animal charged at pedestrians and damaged multiple vehicles before taking temporary shelter near a local petrol pump. Tragically, one woman lost her life, and four other residents sustained injuries during the harrowing incident. Forest department personnel, alongside local law enforcement, rushed to the scene and successfully tranquilized the animal after several tense hours of rescue operations, bringing the situation under control.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPanlkNllfOWxYMlJKcS16RzlrOHF2Qm1XTXVoTGtNdkg2OTNMdFFaNFFaZTh1bFlDcEdnWjk2dHpBYWVYbTgzQ294ek5Kc0ZabFdJbUNrSUhHNjh5Y0pNRVRTM05GYzdDalJwTzE5ZGVvUUxxbHNGWUF0ZVRNSFVoWlRvMTJsZFdnVmVGT2ptWVo4LU10ODU0TE04eDV2Rkk4SjAtWkdzNGxRTFpDN1U0VQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Belgium government collapses, PM Bart De Wever resigns after coalition rejects his budget proposals - The Times of India",
+      "newsletter_summary": "The Belgian government collapsed after Prime Minister Bart De Wever officially resigned following the ruling coalition's rejection of his proposed cost-cutting budget. Political leaders are now facing a severe deadlock over fiscal reforms and future governance.",
+      "deep_dive_audio_script": "Political instability has hit Western Europe as the Belgian government officially collapsed following the resignation of Prime Minister Bart De Wever. The crisis was triggered when coalition partners rejected the prime minister's proposed austerity and cost-cutting budget measures designed to tackle fiscal deficits. Efforts to break the budget deadlock failed, leaving the nation without a functioning executive leadership. Political parties are now entering emergency consultations to determine whether a new coalition can be formed or if snap elections will be called to resolve the legislative stalemate.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRC1MM0pSTTdraFJ1RlZFelRGTkZfb2g0U2d6UmgyTUtNSjBhc3MyZlViU1phV0pJQlVGSnhSS0ZORm1YTEdhV2ZSeWlhVDBmOWlDYVVuQUFrOFVFcUdmRGZqb2lNLWxHRTVEd0g3VkcxX3ItaGdvMV9UU2hZNFdsOUVkQmFENVh0c3I5UWdvZFZuSUFkeDY0QWJNRDlSR0k5U0VKdktPemhPZHN4YWNrYkM5MXFvUEMxampjYXp6bXg4QnhxdWh2OU1LaG5qeG5KZ2xCS00wLXRuZ2dMWV9JMTg4eFhNbEE1QUphcW53WDhPTC1ibktmUE44czdsZENwMWxn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Pregnant woman and husband among six killed in Israeli attacks on Gaza - Al Jazeera",
+      "newsletter_summary": "Recent Israeli military strikes across Gaza resulted in the deaths of six people, including a pregnant woman and her husband. Emergency medical workers and local hospitals continue to respond to escalating violence in the region.",
+      "deep_dive_audio_script": "Ongoing military engagements in Gaza have led to further civilian casualties, with local health officials reporting at least six deaths from recent Israeli air strikes. Among the victims were a pregnant woman and her husband, highlighting the severe toll the conflict continues to take on families. Medical personnel at local hospitals worked desperately to save an unborn child via emergency delivery amidst the devastation. International humanitarian organizations have renewed urgent calls for restraint and protection of civilian infrastructure as regional tensions persist.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZm1SVUZvSk1mc2pEeEl6enhXOGMweUhReXhzU3QzZWFFdGJUNTNTb0k5VW55OElpYmZ5RHB0Z2ZpLWtJbi1WbVVFUnlENnVXMExTYkZDQkVEZkpmX3BNajlldnl6Y1BuWkR0ZTRpXw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
+      "newsletter_summary": "Iran's Supreme Leader Ayatollah Ali Khamenei has declined recent clerical pushes to assume the role of top Shiite Muslim authority, known as Marja. He instead encouraged followers to emulate other senior religious scholars.",
+      "deep_dive_audio_script": "In religious developments from Tehran, Iran's Supreme Leader Ayatollah Ali Khamenei has officially rejected calls from certain clerical circles to act as the primary Marja, or top Shiite Muslim authority. During consultations on clerical status, the Supreme Leader urged followers to continue looking toward other senior scholars for religious emulation. Analysts suggest this decision maintains the traditional separation of political leadership and supreme religious jurisprudence within Iran's clerical hierarchy, steering clear of consolidating additional theological titles under the state's highest office.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Evening",
+      "category": "Tech & AI",
+      "headline": "WhatsApp, Telegram users in India to face SIM binding rule from January 2027 - Gulf News",
+      "newsletter_summary": "Telecom authorities in India are moving forward with digital fraud prevention measures, introducing SIM binding requirements for messaging apps like WhatsApp and Telegram starting in January 2027. The rule ensures accounts remain linked to active physical SIM cards.",
+      "deep_dive_audio_script": "Digital communication standards in India are set to tighten significantly as authorities prepare to implement SIM binding regulations for messaging platforms like WhatsApp and Telegram by January twenty twenty-seven. Designed to curb rampant digital fraud and cyber scams, the mandate ensures that active accounts remain strictly tied to the physical SIM card inserted in the user's device. While initial industry discussions involved stricter cutoff measures, the finalized framework focuses on strengthening authentication for new and existing accounts without disrupting essential connectivity, providing a safer digital ecosystem for millions of Indian smartphone users.",
+      "source_name": "Gulf News",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMHg2cEdwempkT2pmWU1RcFphT0c1WG05bU9ROG14eWVBSmZXMVFsUVF6ZGRoS3k4MUNRUmpYcjkyb01MbmpsYTFjMW5uRGgyTEZsNWpMckNTUUFFZE1kMHhEa3I2eXIzS3dpZDR4aVdaM1lsSTRsZTd6T1JaR1pxUGdKQ2lXeHotSVg5Z181cXkxRUR2SUx3dm13c3E1SWFTajZZVm9JUFVhVno2dDJ6ekJ3STZsMVpfb2JIa3BDbG1PMmvSAdgBQVVfeXFMUGNPcVR0Y2dvalhva3VjaFZiNjZiX21JSUNjZnJDRVdtZGg0N1cwcktUSUpydFcxVUlwVlVpOEtJSlRVN3RZeXFOYzI2NjRTYi1yVGtjc0sxR25jelJSaTdkc3lqckNkampIcmJGazBCRDVlbmRCMzRvTFo5QXpGb0pDY3U0U0c4elFfdTdpSWgxOWZIQUtXWWwxRkpWRDNJTEFEMWktWVhvQ19jMWd1cnZJQWE3Zms5V3hNcGRxRWlfbFZwSHp2TWo3eGo4Z3c1UG5OcWF6TzhT?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Evening",
+      "category": "Business & Trends",
+      "headline": "US agency investigated Alice Huang in August 2025, weeks later she left MegaSpeed after a power struggle; - The Times of India",
+      "newsletter_summary": "Investigations by US federal agencies into executive Alice Huang in August 2025 preceded her departure from technology firm MegaSpeed following an internal power struggle. Legal filings and Department of Justice indictments shed light on technology diversion allegations.",
+      "deep_dive_audio_script": "Corporate governance and international technology security are in focus following revelations regarding a US federal investigation into executive Alice Huang. Regulatory scrutiny intensified in August twenty twenty-five, culminating in Huang's departure from MegaSpeed after a severe internal power struggle. Subsequent US Department of Justice indictments detailed allegations involving the conspiracy to divert sensitive US technology overseas. Business analysts note that the case highlights growing regulatory vigilance over executive leadership transitions and cross-border technology transfers within multinational technology firms.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPb0VUbHN2TkNESGRTSzRDQmJSV3VLeG5VTGxIZkxBaGpyV3JkbXU1V2YxYXZ0Y1dQRDdjRnJrU1poMmwyNEFzVEh1VUczOERKVWRrNEZFYmJWa0JuWFQ0SWdLb2FXUEZhNVJZOW1BRUx5ODR6SXgtWkRyR25kR1pJallzR054N3ZnYUk3eXBNWXY2blpxWXdFeHpPbi1BZU0tLXlqaXpEUnQxTm1Za192eWd4YkpDd2kxeUUwT0VIejJxQjR2YWlPd1lPWjYxR3JXNkVOUGVTcjBBQ0RoczVnQ3gtc1FVYU9GUDhoazBwTnR3b3hpRTZyajlIek00aEg0cllPRVZYRTNtLTRwZDV6dmxVeWZ3ZWxNMzJPNjBadEpJUU0xSWtLN3lqdUE1b3Y4QV9MOWRiOE8wRWdRU0ZHVmhxTFVoMzBGWmhvQkw4alNRVS1FYmpYb1Jn0gHfAkFVX3lxTE1Yd0R3Y2ppX29QRFMxWDN0eC1GY21RMnYzVVoxUDZUemJRamVfblNtTDZGWlQyYzJpMVNyMUUyZC1LMHAyQWlSbW5hSC1MN2p3Mk5SYnFEdHJZX1pQRmxJOGt6ZjJDMnI5eGV0V3FQYVRiaC1SWTYzR2QyeWdtb3FoVjlEdks3dzBrZnh4R0JaMDVMTlJQcUVfNzg1ZnZPSWVRUm05QnVxRWZWb1UyZ2JvYkNBVGFUTkNQeXUxYWU1dENLOUpKem5DZEtEcEZEYzV2eUloel9MRnZoNTRKSmlYRHJRWmhFR2I1cVRzeFRpS3JJTnFXcGdacFgyWE1heTRvQjhaUnZhRUdsc1RSOGExNjVaS2pDVXJvenhncW5wcXhZcVZQeHJaWXFBTmlqWWtyWERsbTkyRWxudDNrWjVpc3RmTmxaY1hQallmS2dFVncxODdoNjRTWDNYOHZqOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Evening",
+      "category": "Finance & Markets",
+      "headline": "Gold prices on course to log worst year since 2013 as prices crash 15%. What should bullion investors do i - The Economic Times",
+      "newsletter_summary": "Gold prices are heading toward their worst annual performance since 2013, having suffered a steep 15 percent crash over the past year. Bullion investors are reassessing their portfolios as market analysts search for a definitive price bottom.",
+      "deep_dive_audio_script": "Precious metals markets are experiencing significant turbulence as gold prices head toward their steepest annual decline since twenty thirteen, recording a dramatic fifteen percent crash. Investors and bullion traders are frantically recalibrating their portfolios as market analysts attempt to identify a reliable price bottom amidst ongoing macroeconomic headwinds. While industry bodies suggest potential recovery up to twenty percent in the coming year, sustained consumer demand from key markets like China remains vital to counteract current downward pressures and support future valuations.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxONGI1QmE3ZEtrbGo0VnpDY1BrUzVYSGtrVHV2UU9nMGRNRXBmbmhJT3JYam9NWmlxZUl4UHRXZEdlaWlwNWQxMTUxMjI5TEluWmlHZkFhajZGcFpJMTJ0dWdON0ZyR0h2ZnBDRElETE5JVVJqZ2tSNjF3a1BjMGZtZEtZd3Q3SnE2eEUzeldzTEIxQnJyZnBVWmtRTFhCZmJNa19OYkJvRHlta1N3QVB6WHczSmw0Z2hvN0FLODM4VDEzWW53THJuLWVzS3Fvcm9MZTVKeHhNMkZXanVGVnN6SkR2TEszSUVxMHlXRk53N1I2eHVCNmk1TzE3MzItUXNQT3BoMmlUZ0ZEd2dWWTU3WGktdkZOUUFf0gGeAkFVX3lxTE5jaldmeTYtN3dnanRQekRfYWd0Yy1FaTJHYzdZRXh3eVRIUExfSllVLTV1WlJQdkg1UUNrMDJ2X1VjalJVbklRRUpEWF9MV1VPMXl0Y0c0X1p5ZmxYaDFMV0JXWXJEQzhJdUJVZ3dFZjJUbFRJNFhVZEE4VEhiZlg5bUFBcjNocGtzSi1IR3lJMlJpTHU3ZXRneEhfbXVqdUtLX2VSaFo0d2cxZzdPZnp5MWJGbE1OM1J3ekxOUmZHeHVuSkxGcDhiMzByU3VsSVBad2VTRUJTSjRzX1BTX3I3NGwtVTRvTnVVWjEzQ1p1Q3A4eHVvTUNETFpsR2UydXp6b0w4SnNldFdfaGEtSzRXNzVnQnBudlhVSV9QOFE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Evening",
+      "category": "Business & Trends",
+      "headline": "Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration - Business Standard",
+      "newsletter_summary": "Sun Pharma successfully completed its massive 11.75 billion dollar acquisition of Organon, creating a top-tier global pharmaceutical entity. Corporate leadership is now turning its attention toward seamless operational integration and realizing synergistic growth.",
+      "deep_dive_audio_script": "Pharmaceutical giant Sun Pharma has successfully finalized its monumental eleven point seven five billion dollar buyout of Organon, establishing itself among the top twenty-five global pharmaceutical entities. With the acquisition officially closed, executive management has shifted focus entirely toward operational integration and streamlining global product portfolios. Legal advisors from prominent firms assisted in navigating the complex cross-border transaction. Market analysts expect the merged entity to leverage enhanced research capabilities and expand its international market footprint significantly in the coming quarters.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR3ZVa1hRQnlyZ3pqWUpYNW1OTVpXOFk0TE0zeXg3MEczM012UjhqOE5pS09UNm5jWEtJOHFJbFRqME5uTUdmOFFzX3E5XzRnc0FnMHI5dzJhLUhDcHg4clNheldMUWVvVHhYVzVQU1ZUWHNaTDVnWV9BNzBSdTc2VFgyand2WW9GcEhTQnVMMm9BMDZyQW1lSXBhZkFIcldpaG5oUnE1ZGxkaHJkN1pKbEd1OWl6SXI4VnlIQi1yT3JyVnB4VXBWUDladFhmdXN4cUp5NG53VG_SAd4BQVVfeXFMTmxjcmI5Q3dOX0w1bTc2cXRHVFlHb0RFdGxUTVVFZWd3UlpQdTFNR0k2Mi1wcmVTeGlNbXZobmt2MThuUzZlUjUxVjVxUEFfMlMxMTF6cE1hQ0RnT2syeXRBR1JjREtGSk9JU3l3WHh1RndFYm5FNVZvaUJ1bW9LU2dFejlCZkRMaVBUUFdJbVlNWF9WbV9qZ1A2VXZ4SnhNM2lvaXRjenN0d0NtXzF3eldlU0VhLXZLd3pocEdsMWt5bnhXUVR3d0xreVZqNWVnVHBocm02UWdtWlZ5dzZn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Gadi Eisenkot Offers Hope For Fresh Start In US-Israel Ties - NDTV",
+      "newsletter_summary": "The ascension of Gadi Eisenkot as Israel's new leader has generated optimism among international diplomats for revitalized US-Israel relations. Observers anticipate renewed collaboration on strategic defense and regional stability initiatives.",
+      "deep_dive_audio_script": "The political rise of Gadi Eisenkot as Israel's new leader has sparked widespread optimism in Washington for a revitalized chapter in US-Israel diplomatic relations. Following months of political strain under the previous administration, American officials view Eisenkot's leadership as an opportunity to reset strategic cooperation and align on regional security frameworks. Foreign policy experts note that his pragmatic background could facilitate smoother dialogue regarding defense coordination and diplomatic initiatives across the Middle East, offering a constructive path forward for both allied nations.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVjBoblVMU1VDQi1LeWNzNzgyeEtPdFRBME9rc1gwbmYybTBVRjFVcmhQRVEwdUk2WjZma1gtNkN3bFlObzAwZWdPN1U5LTdYa3hlMFd4WWVOSnZ3bElCaGdvR2lnd09jN1czbzU2bGdtOXFyb01Uc1pDcndNaklqTTZZTXB1dEk0cko0MXZpWjU3TUEzdHdhRW00N0FCQkJpb2fSAaoBQVVfeXFMUGc3d2dwUVpYMmZheFdNNW1ValJJOTZzSXpvclhkdHdEMUJ1clBWTW5OR3JvbXYwNVdLSzFSbzBKYklMTVdiaTN2a2sxYnF4RkxScWpIaGFPaHAtMUs5ZVJidHFPUHo4dmVaNjRnR3VmdEt4bDBTUm5XWTVBSkcyQ2dDeUFYX0xIZmtkdW5LSHdmM3dCQW1haktxd29KVXNxbzBFVjhPd25wTkE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "US tells Cuban officials to flee in exile to Turkey or face invasion: Report - Middle East Eye",
+      "newsletter_summary": "Reports indicate that the United States has escalated pressure on Cuban leadership, urging officials to accept exile in Turkey or face potential military intervention. The hardline diplomatic stance has triggered international concern and regional alarm.",
+      "deep_dive_audio_script": "Geopolitical tensions in the Caribbean have intensified following reports that the United States has issued an ultimatum to Cuban officials, demanding they seek exile in Turkey or face potential military intervention. The Trump administration's escalating pressure campaign aims to force a dramatic leadership transition in Havana. International observers and regional governments have expressed deep concern over the aggressive posture, while defense analysts monitor troop movements and diplomatic cables closely to assess the likelihood of military action before the end of the month.",
+      "source_name": "Middle East Eye",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZkd5WkJGc012aDNlSDh4RTNMblVza2RZX3lWWXVUVG1ubGdSYzZLWXEyT1pfeUpkSVJVS2dobVNwNW8xWW4zVkowN3U3V3NVUlZGbDRHRlhLVmhFeUZRWl81YTBWZVRtUGhXUmFCc3NSdXdaOVZQeGtVTzZ6dHdmUVZRc1cweTZBc0EtaUI5UHo4RVh0d0tSX09VVjhIWi01NmRj?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "US Senate passes bill to avert government shutdown, sending it to Trump - Al Jazeera",
+      "newsletter_summary": "The US Senate successfully passed a temporary funding bill designed to avert a federal government shutdown, sending the legislation to President Trump for final signature. Lawmakers acted swiftly to ensure uninterrupted federal operations.",
+      "deep_dive_audio_script": "Legislative gridlock in Washington was temporarily averted as the US Senate passed a crucial spending bill designed to keep the federal government fully funded and prevent an imminent shutdown. Lawmakers worked through procedural hurdles to secure bipartisan approval before transmitting the legislation to President Trump for his signature. The stopgap measure ensures continuous operation of federal agencies and public services, granting congressional budget negotiators additional time to finalize comprehensive spending packages for the remainder of the fiscal year.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSzlwZ204YWx6a1N4OFZYZ2hOVjFrUkdaUHBwenRmQkhjWnBSaXh6MEExWHBKR043cjlObFg4S0lacF9qb2htR2NVYkh5YWFwMVRYVXJGZUppT3J4NDh1czJuSmZxZFRKVXJvVGg3MTMzS1JlaEl2dUxQSFJETGFOaDBBZEpwOUUzLTI2Z3FIR2pFbzJGZUd5T2JVcGNILUE0V3JqcDF3NFFXLWZDRy1zZTJB0gG3AUFVX3lxTE81dDNiWE1hZ1I1UE9IWEd5Z2FEMFlFZmlWRS14YWVIdTNzaElRbzZ3Wl9NZHNtTnJ2MzU0VzFCeGxUdnRFR1gwMHFLYkl4ZHBIVDRuU0Z6WVZOQ1UyNy1lNmdIZUFxUzJ3ejgzd1NBYTg1VFBFOFRKTEFzdFNRNngyUmEwbUlPOWFEcnNidkxhVkZWdWxnTU95R0w0d3l2bGdkNXhrcnI2SnFSWWkyMDA5WlhGQVQyWQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’ - The Hindu",
+      "newsletter_summary": "A 19-year-old gunman carried out a targeted shooting at a mosque in Milwaukee, Wisconsin, killing one person and injuring another. Authorities investigating the suspect uncovered neo-Nazi tracts intended to incite a wider racial conflict.",
+      "deep_dive_audio_script": "Communities in Milwaukee are mourning following a horrific and targeted shooting at a local mosque that left one person dead and another injured. Law enforcement officers apprehended the nineteen-year-old suspect at the scene, subsequently uncovering extremist neo-Nazi literature and manifestos intended to incite racial violence. Community leaders and civil rights organizations have condemned the hate crime, praising the heroic actions of security guards who intervened to prevent further loss of life while federal authorities pursue domestic terrorism charges.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTF6bDF1T1pwNTRzU1pGbmVhd29LQ1lOTElYbE1ETU5MQ25pbm5zTjhXRzU2ZEhkVDhadFBTS3JNWHVqVDMxSDR4dzhpZVN2VTVhZVNUUGJ3Mm5uY1pXX2lURlFIdzlKcExlVFljcXRCczBZQnF4OU9UTHhfTTZDcDBUMk83ZXVvWUVEUkdKcVJmRVU4YUY5ODM2aG53d2xvcWVQWEdGaG40cFR0Q2FMRVc5Y0Y?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Putin agrees to Dec 31-Jan 2 holiday truce in Ukraine, 3,404 prisoners to be swapped: Trump - India Today",
+      "newsletter_summary": "Russian President Vladimir Putin agreed to a holiday ceasefire in Ukraine spanning from December 31 to January 2, alongside a substantial prisoner exchange involving 3,404 detainees, according to US President Donald Trump.",
+      "deep_dive_audio_script": "A potential diplomatic breakthrough in the ongoing Ukraine conflict emerged after US President Donald Trump announced that Russian President Vladimir Putin agreed to a holiday ceasefire spanning from December thirty-first to January second. Additionally, both sides have agreed to a major humanitarian prisoner swap involving three thousand four hundred and four detainees. European leaders and Ukrainian officials have cautiously welcomed the holiday truce as a constructive window for diplomacy, though significant sticking points regarding long-term peace terms remain ahead of future negotiations.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNWlUdlNmeHNad0pkY2pWOHdra2hMQjIxNExmTjMwWURwaHBnb3dyc3RIWGJ3M3RqbGE3dHRiVjlLem03N0owQWFBbWRMQUt0b1VfTXNRMFZkUW16QUMwSmlDRERpQ1ltdV85WVJnWmdSSU1nNjNHTzlBVXJVZnlycDNGbjJxS2stWnF6LTM0UU00RmE5Y00tOG1LczVBQ052NWxTZkN2UDZpaW5LdU0zZXQ0dVRmNmVOXzFrZWlzckQ1Qmo1SW5yV0cxMHNxQTdlNVNzSDY4WkNXOGtwMUHSAeMBQVVfeXFMT1FLUlFUNTFiZGJEZGU2MXE1d01FVGdIeU1OeFpvenVSWmNtbC1MWFk0dDFfdGNJZEJsSHppQ2E2cDI4V001TFVlc25tNmdETlRiNkpER3I5c1pDT2pDTHAwd2cyZFN6enlPZDdHZWdYUzkxTGlvb3U0anN4QVhMV1doZVNMaDBFYW81QUhBRUoxazczSHdQay0zLUk2WW5UcjBod3QtQm5iYXNnTmtqWGNjb3l6Rm5CZ2FxVGZrelNSS0hYUTNJYzRZZWQ5N016MFNCMHBUWUlHdDV2MEJ1b2pfWG8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Evening",
+      "category": "Books & Music",
+      "headline": "Mourners pay tribute to Punch the lonely monkey in Japan - Al Jazeera",
+      "newsletter_summary": "Mourners in Japan gathered to pay heartfelt tributes following the death of Punch, a viral macaque famous for his attachment to a stuffed toy orangutan. Zoo officials confirmed the monkey passed away due to a parasitic infection.",
+      "deep_dive_audio_script": "Animal lovers across Japan and around the world are mourning the passing of Punch, a macaque who captured global attention through his viral companionship with a stuffed toy orangutan. Zoo officials confirmed that the beloved monkey succumbed to a parasitic infection after receiving intensive veterinary care. Following the announcement, visitors gathered at the facility to leave flowers and tributes. The loss has also reignited discussions among animal welfare organizations regarding the ethics and welfare standards of keeping primates in captivity.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSE5xWGU0dkF1dWhyQWZ6WWxRUjdrUGdkQVZxMmxvdFRlTUE4bDlhQ3JHNEJqY1oyMEhKdlB1YXpkVDNYSlQzMmlHMVFaY1hVa2NrWm1DeW83TnBvWmRmdF94dldaRWhQUTZVMkQ3SVdrOUF4R2dBeThjZ0V3cjliem1TaHFJRWJQQnlxdWg4OGRfT0cyZkhXbjJhZHprVHfSAaQBQVVfeXFMT0EyTTk4UTN2akxXbVFtZmduQ3lYVXhlSnRMc05sUWhIMGRuU0ROZ2RRT1VVMVhLaUNrVHpFSTdPbENXZzdPcm9PaC1XNV9zX1pzRWdselN6SkZIYlhyVnBZc2dEcFlMVEpUNENGTGdrbkRKRkZGdlpLVkxjNDdFcTBpN19RZ3I0aGRUTmVWRTVSMGFMRmhDSjJSNTBKQkxjZkttTDg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Iran rejects $300 million US humanitarian aid offer despite growing health crisis - The Economic Times",
+      "newsletter_summary": "Iran's government rejected a three-hundred-million-dollar US humanitarian aid offer intended to alleviate severe medical shortages and an ongoing flu outbreak. Tehran criticized the proposal amid broader economic sanctions and health system strains.",
+      "deep_dive_audio_script": "Despite facing a severe domestic health crisis, escalating flu outbreaks, and widespread energy shutdowns, the Iranian government has officially rejected a three-hundred-million-dollar humanitarian aid offer from the United States. Tehran dismissed the proposed medical assistance, citing political objections and ongoing economic pressure from Western sanctions that officials blame for degrading the nation's healthcare infrastructure. Humanitarian groups have expressed deep concern over the refusal, warning that ordinary citizens continue to bear the heaviest burden of the deepening medical shortages and systemic failures.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONEtYNEhVaFpocVk2dWRsN29aRy1FQ1RwRUx5MDRRVDRSb0MyZ09sNkI5cmRTYkhldnJrV3JxM21EQnZEcVQ2ZzgwbW9xUDhpWXZxNmFDNm9vV0FpVHlkaHNqaF9mUkpRamoxQm9XWUxSNlVrMTktZGdCZWR0ZDZGMmIxd0pMMTdENUp3bXhGUXJ5WG1ESGlzWUt5YkZGRU9RS0drWk4tTXcxMl9tM0RVSG10NVp5R2x4REZwcTFUM00tMmE5dTRCZmtnVzM5dnVHTzNZVFBMUzdhMTRiLVdBQ0xSZGFpQlhUbmxYdFlnZG4tSUNDeklJ0gH8AUFVX3lxTE5pckRFLUhOMGRmdEJnazVNZzl4Ykk4bXljQkVtbTNkemRaSFY5dnllTHRWZDdickRObXkzRzZqQ2RFWXh1b1RoUTQ5NWplODZYX21JS3d2dmFHTTQwYWt5UXMxT2tfTE9IOTQ2YmlHTFdfZEh6Xy1pZkt5TXNiR3AzYnZYU1pPZFB4dzQ0WTZXSkJGdUdPWS00S2RneThQUGNaeDNSYXBPVkZRWTdUcFM2ak5RcUNDaUt3VVNXZTE5ZFNJOXRWVUdhanVKUjRUajJDdkk1QXFLdF8zazhtMEdieFllbFN0R1NMOWdLZHZmdndiM1BfaU1MdjNMTw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters",
+      "newsletter_summary": "Barrick Gold corporation's ambitions at the Reko Diq copper and gold mining project in Pakistan's Balochistan province have suffered a severe blow following escalating security fears and a hostage-taking incident. The deadly attack has raised serious questions regarding foreign investment safety, prompting international travel warnings and threatening the country's broader economic goals.",
+      "deep_dive_audio_script": "The ambitious Reko Diq copper and gold mining project in Pakistan has hit a major roadblock following severe security failures and a hostage-taking incident. Barrick Gold corporation's dreams of tapping into massive mineral riches in Balochistan are now severely dashed as the region grapples with intense violence. Following the deadly attack, international partners and foreign investors are expressing deep alarm over the safety of infrastructure projects in the country. Governments abroad have urged their citizens to exercise extreme caution or avoid travel to Pakistan entirely. This crisis deals a heavy blow to Pakistan's efforts to attract foreign direct investment and revitalize its struggling economy through major resource extraction initiatives.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVURuNjkzZkZ1RGpnZHZuMm5ZMnM2WTFWSU5QanB5RTIyMEljWE9fVFRSanJwQWFTaVZXY0VQd1JKdXE2Rzg4eEZCM0dJdmluOGFlZGllU2s3YzBYLWNRSE55bE44bjFwRGdnQXp3REJPVk9rdTlvdnZVdE1TUHZmR3lNbmZyMU1SdDdNVzBMZzI2SWlLckZRR3RBMmIxOTlva2NlMkxuRGkzSlFmNjBZQnFUa0pYdXNKdWtNNjF2bGxvT3FhWTFpNXRpVHVrWjQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Baloch Republican Guards Release Drone Strike Footage, Claim Attacks On Pakistani Forces | Exclusive - News18",
+      "newsletter_summary": "The Baloch Republican Guards have released exclusive drone strike footage claiming responsibility for multiple attacks against Pakistani military forces and infrastructure. The latest violence includes military convoy ambushes and strikes on mineral trucks, intensifying the ongoing security crisis in Balochistan.",
+      "deep_dive_audio_script": "The security situation in Pakistan's Balochistan region has deteriorated further as the Baloch Republican Guards released exclusive drone strike footage documenting attacks on military forces. Multiple armed clashes, including deadly ambushes on military convoys and targeted assaults on rail tracks and mineral trucks, have resulted in significant casualties among security personnel. Militant groups in the region have claimed responsibility for dozens of coordinated strikes across the province. This escalation highlights the growing military capability of insurgent factions and poses a direct challenge to state control over critical infrastructure and natural resource corridors in the restive region.",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONjlhTlM4UldzT2N1blVVa213dkYwMUpBRlA2U0owaXY1b0VoVjdKcmU0MUJKWHBEczlCUnlhVEQ3NkhEa3JqQXh3WUlIeWIyM0F2SktmWUJYeW00MVRLOHotYmxlQXNRWUpKajlzVXlTbmRuSndiMVd0ZDFXeVpvOUFWcVVUOVdBejI5U1N2b0R0b3R1bjltek9kclZzSU9PbWlkazh5TkJnVzkwaHk0S0NLdGlCdzh2R3dRZUVJUXpzMXA4VkN2UldzZ011ZzVod29oMGpadW1USEhOWkHSAeMBQVVfeXFMT3h6cDRVMFQwVlpqTWtjdjZPXzNpdHdxMWh3OTRiZ29kd1ZjUnBwN2ZFYTFCRk5iUVhBV3prVnJRTDVINXNDTFJzSXktRHZnY1NhOEZncThmVlFGVGpTbktLTkFRNmlEY085Q2k5YmkyeEV5VkpHZnY1ejEwNWE5XzJtO3d4SmFzVno5YjNyblhhSkVRTWFPY3BJcThHTUcwVkZSOC1pVXJUWGw0YXhlQ1laZHczQnBnOVlTZFlsdm14T1o3NC1yOHNCVFZxNWo0cFhSVXhvWVFteXBjeXhoMHNNbUE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Trump to host Xi for dinner at end of G20 summit - Reuters",
+      "newsletter_summary": "United States President Donald Trump is set to host Chinese President Xi Jinping for a private dinner at the conclusion of the upcoming G20 summit. The high-level meeting is expected to address critical global economic governance issues, bilateral trade agreements, and ongoing geopolitical tensions between the two superpowers.",
+      "deep_dive_audio_script": "International diplomacy takes center stage as United States President Donald Trump prepares to host Chinese President Xi Jinping for a special dinner at the conclusion of the G20 summit. Analysts are closely watching the upcoming encounter for potential breakthroughs on trade truce extensions, tariffs, and global economic stability. While Beijing has confirmed President Xi's attendance at the summit, expectations remain measured regarding concrete trade concessions. In addition to the dinner with Xi, President Trump is slated to hold bilateral discussions with other world leaders, including Turkish President Recep Tayyip Erdogan, as part of a packed diplomatic schedule.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Evening",
+  "new_stories_count": 23
+}
