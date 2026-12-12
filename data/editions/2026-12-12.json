@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-12",
   "date_label": "December 12, 2026",
-  "edition_tagline": "Global passport leaks, US wage rule changes, and regional political realignments lead today's morning briefing.",
-  "master_briefing_script": "Good morning, and welcome to your daily briefing for December 12, 2026. Authorities in India have launched an extensive search involving drones, elephants, and commandos to track down a tiger that escaped in Vandalur, while Haryana has stepped up surveillance following three unexplained deaths among returnees from Telangana. In international politics, Israel has a new prime minister as Gadi Eisenkot takes power and meets with Benjamin Netanyahu, whose corruption trial remains in focus. In Bihar, family tensions surface as Rohini Acharya makes a tense phone call following a cross-voting incident, and Supriya Sule urges regional parties to hold both the Congress and BJP accountable. Weather-wise, unseasonal winter rain has finally cooled Delhi and the National Capital Region after a spell of record warmth. Diplomatically, the Ganga Water Treaty has lapsed, prompting urgent discussions on future water-sharing arrangements between India and Bangladesh, while the US Congress has successfully passed a funding bill to avert a Christmas government shutdown. In local security and cyber developments, a tragic mosque shooting in Milwaukee has left one dead in a targeted attack, and a massive global passport data exposure has compromised high-profile figures including Sam Altman and British royals. Furthermore, the US has raised H-1B wage floors, impacting employers and foreign workers alike. Financial markets see retail gold and silver prices fluctuating alongside strong tech stock rebounds on Wall Street. In New York, legal controversies continue as a judge rules on the housing of a 13-year-old suspect in a subway attack. Finally, Australia's Prime Minister is set to meet artificial intelligence CEOs following a surge in cyberattacks, and troubling reports emerge from Bangladesh regarding the assault of a Hindu youth.",
+  "edition_tagline": "Midday News Briefing: Trade deals, key constitutional amendments, economic forecasts, and global developments",
+  "master_briefing_script": "Welcome to the midday edition of your daily news briefing. Prime Minister Narendra Modi has commenced the Ottawa leg of his four-nation tour, with India and Canada actively eyeing a comprehensive trade deal. Meanwhile, President Droupadi Murmu has granted assent to the Constitutional Amendment and Delimitation Acts, paving the way for the implementation of the women reservation law. In West Bengal, Trinamool leader Abhishek Banerjee's convoy was attacked at Joka, sparking sharp political reactions. In national politics, a Congress leader issued a second apology for a controversial Jinnah remark, drawing heavy criticism from Amit Shah. In Uttar Pradesh, a Samajwadi MLA's support for the delimitation bill caused a stir in the assembly, drawing a sharp jibe from Chief Minister Yogi Adityanath. Water diplomacy remains in focus as the Ganga Water Treaty expires without immediate renewal talks between India and Bangladesh. Tragedy struck Maharashtra where five workers lost their lives following a chemical unit gas leak. In Bihar politics, Rohini Acharya slammed Misha Bharti over an ongoing RJD cross-voting row. On the international trade front, European Commission President Ursula von der Leyen confirmed that the historic India-EU Free Trade Agreement is set to be signed next week. In tragic international news, an explosion at a Serbian explosives factory left eleven people dead and over sixteen hundred injured. Cash-strapped Pakistan has controversially allowed foreign hunters to pay massive permit fees to hunt its national animal, the Markhor. In the Middle East, the death toll from a strike on a Houthi-run prison has climbed to forty-one. Financially, Tata Trusts and Tata Sons are seeking legal opinion on the Reserve Bank of India's proposed non-banking financial company rules. ICRA estimates that the upcoming eighth Pay Commission salary and pension hikes could cost the central government zero point four to zero point six percent of gross domestic product in fiscal year twenty-eight. Finally, plunging gold rates have triggered widespread loan defaults, leaving thousands of borrowers at risk of losing their pledged family jewellery.",
   "stories": [
     {
       "id": 1,
@@ -553,8 +553,173 @@
       "source_name": "The Times of India",
       "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc0lHV2NjNFprdkF4bkNjLTBkUW9wTktXMXprQ0R3TDZVQVNmdk1meXBCS1Qxb2ZpNnpHbnJ6M3BQa3NRdXk5eEo2dkxrcTd4ZlRJdTZZTnZ0T1pBRUh1VjZLS1I3SlFFdDlXbUZQR1U0bTdKTzluNUswcmFPajhJTlpZZ0loRS04S1M1em83VG5xNEFkWmlWNW9pS3kwSE1xdG9jTUpJdHFEdEhueUV5SWsxcmpmQk8wdkJGOWJGTGxnakI5UFdkSGFKemdGWjA0ekVNbG1kQmFJYzB5QjE5bQ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "PM Modi four-nation tour LIVE: India, Canada eye trade deal as Modi begins Ottawa leg - The Hindu",
+      "newsletter_summary": "Prime Minister Narendra Modi has arrived in Ottawa for the Canadian leg of his four-nation diplomatic tour. Discussions focus on establishing a renewed bilateral trade deal and strengthening bilateral economic ties. Modi also lauded the Indian diaspora in Canada, highlighting key achievements of his administration.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi has commenced the Ottawa leg of his high-stakes four-nation tour, with Indian and Canadian officials actively discussing a potential bilateral trade deal. Addressing the Indian diaspora during his visit, Prime Minister Modi praised their contributions and highlighted key governance achievements of his administration. Strategic analysts view this visit as a crucial reset in diplomatic and economic ties between New Delhi and Ottawa. As negotiations progress, both governments are keen to finalize frameworks that boost bilateral commerce and cooperation in key technology sectors.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQWHIxWGQ0akFPN2xZNTJTdTA2WktxNmVlY0wxUEZhSnZGR0hXTVRMTzloTUdtNkJ2dHhEcXNJWjc1UEJyb1JzSFBoMkxmam9NNHJTbVp2WkVwYXlDQllzV1VSQzlvaWRyRnZpWE9LdFBCT2FHS0FqbUZVNGJTQmxiamxDcmd2aUdHZ3pRd01ZN2FJeU5FaHhGY1Z2ZTZlVHQ0NmNMcDVMbFVJN0dlTHIzRURRaFN4MDhSZDduWTZPVmhzb0Z6Rkg4N3Z2MGIxZzF4Zy12S1Z0emZhQzBaYkRmMXNERERrakRQbGtWZnFGdWhzaS1ISHMxcXVXbFd1VTRHbG1ubkMyWEUta1FITEdJ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "President Murmu gives assent to bills for fresh delimitation to implement women’s reservation law - The Hindu",
+      "newsletter_summary": "President Droupadi Murmu has officially given her assent to the Constitution 107th Amendment and Delimitation Acts. This legislative milestone paves the way for fresh constituency delimitation required to finally implement the landmark women reservation law across the country. The move has drawn widespread political discussion regarding its future democratic implications.",
+      "deep_dive_audio_script": "President Droupadi Murmu has officially granted assent to the critical legislation required to implement the historic women reservation law in India. The newly approved Constitution one hundred seventh Amendment and accompanying Delimitation Acts lay the legal foundation for redrawing electoral constituencies nationwide. This legislative action ensures that the long-awaited thirty-three percent reservation for women in legislative bodies can finally move forward. Political parties across the spectrum are now preparing for the complex delimitation process, which will fundamentally reshape India's electoral map ahead of future general elections.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPXzZPQWxpNERqTVNTVHV3MDRBT2IxdjNSV3R3Z0p0QUZucW1RNGloakgwM2pNMnhkSjJ1dGtCNlJIRGJ4TTMybHhoZXB1b0lwNGg5bVRrdGozbzV5dmZUOF9yekYwSnVoWGNkWmJCdjc0ZFBuNE0tVkc1YzRrdUYwRjFLRU5kcWlfY3g5THhlUWd3NE5KVExUa1BjR25ZRWhNM2g1ZG53QkhhbGpKcnfSAbQBQVVfeXFMUDVNeWNUa0NnYWVuNWR5SnM0ZVZ2Ri1hNGVJVm00bkxMdzIzbnkzd1NieU1mQk1McjJTWU43ZjVvSjVYTFNjR3gxdFo3YWtXTkI0bURXTWM1WkM0WXE0WDlOM1dsOFRwbFNuUnpYRVV6WXFQSkxHZElWaG13UFhWZGFSNFRtZGhKSkNMTGdfVTR0cmt0M1VXMVdzazdSR1lnQ3JwejRGdEtoQ0MzZWtfNjgtMHdJ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Trinamool leader Abhishek Banerjee’s convoy attacked at Joka - The Hindu",
+      "newsletter_summary": "A convoy belonging to Trinamool Congress leader Abhishek Banerjee was attacked at Joka in West Bengal. The incident has intensified political friction in the state, with opposing parties trading accusations over law and order. Police have launched an active investigation into the vehicle damage and security lapse.",
+      "deep_dive_audio_script": "Tensions have escalated sharply in West Bengal following an attack on Trinamool Congress leader Abhishek Banerjee's convoy at Joka. Investigators are currently examining red stains and structural damage found on the leader's vehicle while probing the exact sequence of security lapses. The ruling party and opposition groups have exchanged fierce accusations, with leaders demanding strict accountability. Law enforcement authorities have stepped up patrols in the area as political protests continue to mount across the state.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuU05fY0N0c0NNTlp4Qm51akktLUZ6TFRiZ1k1SUR1MjZKRUZnMURoOW1YLTlOS0Jxckx0a2NMcFRESEQzUGk1WFdQQlNxVGNaN0dnVTdaMTQ4NXAwTDZ1Zm9FT0RUVzNlTklwTHFTX0NFUdIBeEFVX3lxTE1IUVMwazNHYnNNX0M1RklQUFVNRExNMmthcEZJcnBLaWw5NWlfa0Z0N3BRNGFlMHNobTlSLTdEa2YzbEVBS3MyaC1sbzNCMV92bmVNMkJ6WmxZM2ZHWXIxdlRKdDZqcVFfd1RFcDZvRVQzNldrclZtVw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Congress Leader's 2nd Apology For Jinnah \"Slip\", Amit Shah's \"Rahul Baba\" Dig - NDTV",
+      "newsletter_summary": "Congress leader Rajendra Pal Gautam has issued a second public apology following a controversial remark regarding Muhammad Ali Jinnah made during a rally in Uttar Pradesh. Union Home Minister Amit Shah strongly criticized the opposition, demanding accountability for statements glorifying historical figures. The controversy has dominated political discourse in northern India.",
+      "deep_dive_audio_script": "A major political storm has erupted following a controversial remark made by Congress leader Rajendra Pal Gautam during a party rally in Mathura. After facing intense backlash, the leader issued a second public apology for what he termed a slip of the tongue regarding Jinnah. Union Home Minister Amit Shah seized upon the incident, launching a fierce verbal attack and demanding that the Congress leadership take strict punitive action against those who glorify historical figures. The controversy has added fuel to an already heated electoral narrative in Uttar Pradesh.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdEVRQ19hM1lUbklEX2lQSldtbGF6amRROFBOUlM5OXdqdVdJWldXb09aTkhyX3BYTU9NM2tNLTc3eVk5RnVPRjBtejRYaUxPS3QyZ01hNERSNlFQT1FsTUZhbkJjQ0U4UzhRengzRGxqZkdDb3ZfQnVhcVZWZERHTHhQMC1KbnBFM2pPNjdyQ1JYd05FRFFiQ2JHV1NDN3ZvUmVCaEN0MDE2T0xXOGs2NU9LVVl5Mm5fb3dBZ1ctUDJkMXhPOHVwSm5fVjN4TEp2OGZXTUZPdUJSM2NC?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Samajwadi MLA Supports Delimitation, Draws Yogi Adityanath's 'Heed' Jibe - NDTV",
+      "newsletter_summary": "During a stormy winter session of the Uttar Pradesh Assembly, a Samajwadi Party MLA openly supported the delimitation and women reservation bills, creating internal friction within the opposition. Chief Minister Yogi Adityanath welcomed the support with a pointed political jibe. The unexpected cross-alignment left the Samajwadi leadership red-faced.",
+      "deep_dive_audio_script": "The winter session of the Uttar Pradesh Assembly witnessed dramatic scenes when a Samajwadi Party MLA broke ranks to actively support the national delimitation and women reservation bills. Chief Minister Yogi Adityanath seized the moment to welcome the endorsement while delivering a sharp political jibe at the opposition camp. The unexpected move caused visible embarrassment to Samajwadi Party leaders who have been divided on the legislative measures. Observers note that this floor dissent highlights growing fractures within regional opposition strategies.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2V5Nzk4NEd2elVMa2Nvem40RTBnWlc5WUg0MlpoUmxyOHN5UjBzSkZRSzViZVprSmJnVGd2RHNuWDhBVVNSSXdWd1FjYkp6Q3NuaVdIUlJGd3Z6WGVZQ3VybnpBcmtFQnFybjVQYlpOczdoN0NvMmdmYm8zR0F6dTl4QXVoZGtXTTh6bTZLUGVTeEp1MVZTN0FTUnU2WjFqcDBJSWs2RmZTbDFveWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Water woes in India and Bangladesh - The Economist",
+      "newsletter_summary": "Water management challenges between India and Bangladesh have entered a critical phase following the expiration of the Ganga Water Treaty. Environmental experts and diplomats stress that urgent renewal talks are required to prevent long-term diplomatic friction and ecological strain. Both nations face mounting pressure to secure sustainable basin agreements.",
+      "deep_dive_audio_script": "Diplomatic and environmental circles are closely monitoring bilateral relations between India and Bangladesh following the recent lapse of the historic Ganga Water Treaty. Water resource experts have emphasized that formal renewal talks cannot be delayed any further without risking severe ecological and agricultural consequences in the shared basin. Editorial commentary highlights the urgent need for robust water diplomacy to navigate seasonal shortages and prevent friction. Negotiators from both countries are under pressure to formulate a renewed framework that addresses equitable distribution and climate challenges.",
+      "source_name": "The Economist",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcllDZnBFTjdtMW1ZMTdfTFNib0Q1MzRnTldvbTExRE96XzhxRFUwY25ZaUNpVmVYVURFeXJSbG5sZHlIaEZicGtzNVJjazQ4bGppblFJN3F5XzhQdkdUbWpsZ2IyOU02SzFORy1oUWFyQTdrdE5NYzNaWGVhOEpVM2JvcEcweGw4XzBaS2JBaUZrVl9WZ2Vz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Five workers dead after gas leak at Maharashtra chemical unit - The Hindu",
+      "newsletter_summary": "Tragedy struck a chemical manufacturing unit in Maharashtra after a sudden toxic gas leak resulted in the deaths of five workers. Local authorities and emergency response teams rushed to the site to contain the hazard. An inquiry has been ordered to investigate industrial safety compliance at the plant.",
+      "deep_dive_audio_script": "A fatal industrial accident in Maharashtra has claimed the lives of five workers following an accidental gas leak at a chemical manufacturing facility. Emergency rescue teams and local administration rushed to the industrial site to evacuate personnel and neutralize the toxic hazard. State officials have ordered a comprehensive safety audit and a formal inquiry into the operational protocols of the plant. Labor unions have reiterated demands for stricter enforcement of industrial safety standards to prevent such tragic accidents.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOem1SYzFQQldaYUNvamFPaVJGa3F3QXZ0dXNUS3ZZVlRPNzBIcjVyamQyeU9CVnBxUXctTkcwUmxJS0RDOUZHMmIweFJ4QlB5YzhxSnBEdDhiREtNM24wRFFXaHp4X2YwOWZfV2RnOV93NkZfaEE5NUFYOEdBeWlQQnRzTnpQaGE5TFlsMUdtci16anlzb0hjd0tlRWFWRG9ITmxGN092MWFQRVNLNlBheDJYc1U5NE5CNWNxeTBiMXFRUWljTGJ2RnFUc9IB0gFBVV95cUxOVExzYUZyQmxyNkFkOXhDWVEwTTBQZmpQRGxoZjRFMU5qbXpvNG5nU1Z1d3dyTWtFYW9MZnEwbEc3bnFDSl9pQ2Q1dTlTMl9PRTNkMG1fZDJQTU5DbTBfeTN3VUlxd1dkT2c2bGNsZ3UwSVZKRkRTLTRxbGVXdVY5NEpwZzFpcEFUQVJwQ3VvMGhGQTJMMmJhQlBEVHg4eHJFaEpxTi1RdWhlTGRkZUpsNWRjS3M4RzkxUDVzakxLNjczd0t5Q1NWNE5DWEFYaG9FUWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Rohini Acharya slams Misha Bharti over RJD cross-voting row, recalls ‘confrontation’ on call | India News - Hindustan Times",
+      "newsletter_summary": "Internal tensions within the Rashtriya Janata Dal have broken into the open as Rohini Acharya publicly criticized Misha Bharti over a recent cross-voting controversy. Acharya recalled a tense telephone confrontation between family members regarding party discipline. The public feud has created significant embarrassment for the party leadership.",
+      "deep_dive_audio_script": "Family and political tensions within the Rashtriya Janata Dal have spilled into the public domain following an open clash between Rohini Acharya and Misha Bharti. Rohini Acharya publicly criticized her sister over the recent cross-voting controversy, recalling a tense telephone confrontation regarding party discipline during legislative votes. Senior party leaders have been working behind the scenes to manage the fallout from the dispute. Critics and rival parties have seized upon the intra-party discord to question the leadership's grip on the organization.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYWJVaDNuVk96dElGSzc1UUlrLUJwcHpDcTV4bEtNdUM3NUc1aUt1SUViMUtUN1pRM01LNVY3N3BJUjFWMkJ1eWFYM1BYUWxEd190M1RIaVp5YXNfWTVySUNUSTE3dnoyQjhfSWJZOEJlN01CWGkzSDRHbEFGekxXSEQxQ09XTjZjWWpudTZJaF9ESXJabXZWR2hybno1Wjl3WkxUbHBmcVNnSmQ0MDRHY2FJT1A3WnpkU18tWUFGSEp1NVB2N2NCbTBuVk9XVXQxblBSbGdkVmNXY2h4RVRRYWVFUmowc2FUSmRmUFZobURRQWlyMjEtbkZvSVpPSnZ0QXpIeHp4Y2lBMFpHejNhQklGYUFubUVLdE5DatIBogJBVV95cUxPYVExR2VBUUR6bV9CZ2E0LWNjWDdQcjVZYkRkX3pqZ2kwNDZnRGJxVXR4amxrQnVBLWV5R21CeS1DZEpIUDNHM2tfRjNad09QRll1RXRVcXBVM2dyZERMX1NROW5VLWZjYWRNYWxBaEVERW5DSnRyU1R3SEhtd1dOejJzM3o1OFo2LXNXdko5dkpVREt1RFExT1BKa1RTYmF6U1VtX01jZm5UbzBXX1JPQ2l2TVhoTlNvOElIVl9tU2tNeVA1clVsczUtMkw4bW5GQ3UyNG84SmgyTE5YT25QYjFFdkYyaXZFNmIxWDROSEY1M3FFRVdPX0U0YWRrc3l6NEI0ZGV4ZGI2WHd6Sm53c3NEcXdvaUo5UktLNUVlVnpOQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "India-EU FTA to be signed next week, confirms Ursula von der Leyen ahead of Modi’s Brussels visit | India News - Hindustan Times",
+      "newsletter_summary": "European Commission President Ursula von der Leyen has confirmed that the historic India-European Union Free Trade Agreement will be signed next week. The announcement follows final approvals from the European Council ahead of Prime Minister Modi's scheduled visit to Brussels. Business leaders have expressed high optimism for future trade expansion.",
+      "deep_dive_audio_script": "In a major boost to international trade, European Commission President Ursula von der Leyen has officially confirmed that the landmark India-European Union Free Trade Agreement will be signed next week. The Council of the European Union has already greenlit the signature for the historic pact ahead of Prime Minister Narendra Modi's upcoming visit to Brussels. Business chambers and trade barometers report soaring confidence among European companies looking to expand operations in India. The comprehensive agreement is expected to significantly reduce tariffs and deepen economic cooperation across multiple strategic sectors.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPaVo2QXItcWgwOTZ5dWRpR3Roa1hNMk9VX2U0c3IzZlNfOFh1cHlhQmhIUjZrbFJxV3pkZk5teXJpcXpicWhiTGF6NkxnaGQ5QjVBUFhGbm5TWWp1ektQUnpmRUlFSDJIU0ppYzVxNWZvbnZiYnRfSWZaVXdySmQ1SnJJQWprVUhzeEJIVDlYMWVFamtvTzZ1cVdtTnVhQzFPTFBReTZOS0NyQ1RZbjhZd3h1aWhoMW1odEN2WnpTZlhwSjRoWlN2SWlkVXEtQ2VRdlBxR3l3SjIxeWNNeWtsVHZCTTVMQmVwSk1LdnNxOGRNdHZGMS12VzRqYnVYaXZZUWJaUkFid2VUWXk5VVVOVVN1X2pSU2l4WWlKeHhYd9IBpAJBVV95cUxPX2ViR1ZERWk0NExNa0dnMVpvWVl2aXBMa1hRWnNPS0FMdXc1d3h0WjZVRFZ6NkliV2U3WDFZNGxaaGQ1OWRTbU1QMlVWYmdwYWlBWmJwNG9tSXNTanRLUjVFLTBhRkozeUYyNTV1aTBTSFczdlpIZExRS0R0bGQtdlhVNW9mbHJTMGxJNGlfdHdjME1PVjk2ZzEybmNzN2twdjhiMGdEM0dLRlYycjNYcVNURnExVzZYSEZGMGZFTmlEcTR2NHhaS1EzdUltcUZFa2VVbEtDNmJjTlZHcXk4T2hHckM0OU5kWTlwMTAtZndUQ193Yi1Xb05DaE85dFExcElkRW9RQ2NRRmFnOVROa3lSVjNpd0RIQzRGVnd0OWk3d21N?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "11 killed, over 1,600 injured in huge blast at Serbian explosives factory - The Hindu",
+      "newsletter_summary": "An enormous explosion at an explosives factory in Serbia has left eleven people dead and more than sixteen hundred others injured. Emergency rescue teams deployed heavy equipment to search the damaged defense facility for survivors. Official investigations into the cause of the catastrophic blast are currently underway.",
+      "deep_dive_audio_script": "A catastrophic explosion at a major explosives and defense manufacturing facility in Serbia has resulted in eleven fatalities and left over sixteen hundred people injured. Emergency services and rescue units faced immense challenges deploying personnel to the blast site due to secondary hazards and widespread structural damage. Regional hospitals were overwhelmed with casualties suffering from blast injuries and chemical exposure. Serbian authorities have launched an immediate high-level investigation to determine the exact cause of the devastating industrial disaster.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTlhKV2t5dUVYYU1XWWpiQ1p5WmlqQW1GVlV4UGo4N1U4b01yRzEteG5GcVRQNVlRVERER2FYRTdwWUVad0VQSHd6Ry1KZmZfZ3FiZTJEdFpoV3RuM2hPY0ZtVWVJT2tQQ3Q5QkhYNzBiRUFIRmpkY3F2bXpVUGMzSHVjUGtfZ1FvUkRqOUZSU2JjeXMtc1Y2bmlyQWlyZE0xaU1YVHFTQUtqeUlhWURiYUw5aG5HdHJJRnF2WXjDT3BTM3NJM2ttZ3REb1dxbzJOZFM0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Cash-Strapped Pakistan Allows Foreigners To Hunt Its National Animal - NDTV",
+      "newsletter_summary": "Facing severe financial constraints, Pakistan has authorized trophy hunting permits for foreigners to hunt the Markhor, its rare national animal. The controversial program has fetched millions of rupees in government revenue. Animal conservationists have raised concerns over the commercialization of endangered species management.",
+      "deep_dive_audio_script": "Struggling with severe economic difficulties, the government in Pakistan has turned to controversial trophy hunting permits for foreigners targeting the Markhor, its national animal. Official reports indicate that the auction permits have generated substantial revenue, fetching record amounts exceeding eleven crore rupees. While cash-strapped authorities defend the income as vital for conservation funding, wildlife experts and environmentalists have strongly condemned the practice. Critics argue that trading national wildlife heritage for foreign currency compromises long-term ecological preservation efforts.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDVJbjlOT2otRk15TjZxWHBxc2x4aTR4TVM0ZjZpS2RGMFdSanU3clgyT2NuMzc1MG9GZXlWWnZaMVg3cDYwZHgtRjB1dnRoQ2pmbHhiZ1hDSmE2bk1ydVZUQlcwb3ZxNEcwZmdhTGt0N3ZQWnNPa0JzR1VJZWx4RENneFJRUlFZMXNxSU5DOG5WeHNZRHVLZlBONlpxOFpVUzhKX1RSakktVnA4ZXfSAbYBQVVfeXFMUGtCRGozNkgwakswRE9WakN3bkgtSHNVOTdtWVZNYjRVdGdXZDRVQUR1OThDUjl2cFRUd2VzbWwxWmRrb3ZDblFscFlvT3NJWFNtNm14TWhRWUNSVGhyYmxYMHQ5TEQ0MTAtZlZzc2tja1J4MUNtR0VFTzBBbnh4cVo2b2FId2FKU3hYaGxEZS1sdHgyQUdYR2xtQXBQYmdiTDdRT0FwZjVxeGxkT0RFNW9LU1NoY2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Death toll from strike on Houthi-run prison climbs to 41, and more Mideast news - AP News",
+      "newsletter_summary": "The death toll following an airstrike on a Houthi-run prison facility has climbed to forty-one amidst escalating regional conflict. Relief organizations are struggling to deliver medical aid to wounded detainees in affected areas. International monitors continue to urge restraint across warring factions in the Middle East.",
+      "deep_dive_audio_script": "Regional conflict in the Middle East has intensified further as the confirmed death toll from an airstrike on a Houthi-run prison facility in Yemen rose to forty-one. Emergency health authorities and humanitarian agencies are struggling to provide urgent medical treatment to dozens of wounded detainees amid ongoing security threats. Concurrently, drone attacks and airstrikes have affected critical infrastructure in regions like Aden and Sanaa. International diplomats continue frantic efforts to broker ceasefires and prevent a wider humanitarian catastrophe across the region.",
+      "source_name": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Tata Trusts, Tata Sons seek legal opinion on RBI’s proposed NBFC rules: Report - Moneycontrol.com",
+      "newsletter_summary": "Tata Trusts and Tata Sons have reportedly sought legal counsel regarding the Reserve Bank of India's newly proposed regulatory framework for non-banking financial companies. The draft rules propose stricter ownership scrutiny and prior approval requirements for appointing trustees. Legal experts are evaluating the potential long-term governance impact on philanthropic trust structures.",
+      "deep_dive_audio_script": "Corporate circles are closely analyzing reports that Tata Trusts and Tata Sons are actively seeking legal opinions on the Reserve Bank of India's proposed non-banking financial company regulations. The central bank's draft rules aim to tighten ownership structures and mandate prior regulatory approval for appointing trustees in specified financial entities. Legal experts are currently reviewing how these proposed norms might impact existing governance and trust configurations. Industry stakeholders await formal clarifications from the Reserve Bank as consultations on the regulatory draft continue.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM1VpTmpULWRscjV0QWVINXFpSk1tc2JNbVFydDVVS0U2MWxILTRWUlB1LVZ5UjZZUzNUUm5kQWtqYVJmZzQyTjRicVlRSFdQTVhHWFV0RERTdEZOUDZvdFBOX3kyNWFiRmI0Z3FFcFNRc01aWDk4c1hZREl0MlFsTDl3amxKRkVVRzczeGVfWFFNN2Y5OHpwRWh5RjJ2cFlBWDgwaEFMUFRmV3ItMlh3VFQxeENLZ04xbmd1cWt1cGNhRG1fOTAwU1pPQVVzUdIB0wFBVV95cUxQUUdfTXZsbktkQUVoeXJIaG8xME9JcHRnS1ZtVTZDZHpXUzVGQmEwbEJtVXB0UFB1VXA1My0xY2JYUmc0QjhOTG5QMlEyLUdldWxzSWtENHRKNmZuaUhBeFJCRGE4N2JJWlVhLXpFbmxOcXE4QWhLS205OFJ6MUhCQkRNWERrdEc2Tm14MU4xVzcyeDA1ZDhZbVA3VHg4b0ZZQ0ctTGFfcjV5dHV0dHZUVDVTRmsxazF1Y1paYlVZOG91U3k1SWthTzMyNFdtLTNjT2Vr?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "8th Pay Commission salary and pension hikes could cost Centre 0.4-0.6% of GDP in FY28; Icra estimates imp - The Times of India",
+      "newsletter_summary": "Economic rating agency ICRA has estimated that the implementation of the eighth Pay Commission salary and pension recommendations could cost the central government between zero point four and zero point six percent of gross domestic product in fiscal year twenty-eight. Economists are assessing the resultant fiscal deficit implications and potential inflationary pressures. Preparations for structural wage revisions remain a key macroeconomic focus.",
+      "deep_dive_audio_script": "A new macroeconomic assessment by rating agency ICRA indicates that the upcoming eighth Pay Commission recommendations could impose a fiscal cost of zero point four to zero point six percent of gross domestic product in fiscal year twenty-eight. The projected salary and pension revisions will require careful fiscal management by the central government to maintain deficit targets. Economists are analyzing how the massive injection of disposable income might influence domestic inflation trends and consumer demand. Policymakers are expected to balance employee welfare against broader fiscal consolidation goals in upcoming budgetary cycles.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQT0FJN2lkNTdrenJtM01PTVdPV3cySXRYOWxLbWFrdmxrY0RVQmExWUFoZmFSd0xaUmJUOHE2TGN1M1IwblpKbHdNSnFvcEppM3o3alozbWNJWUxHU2V6UFNLbjh1emhhQ0dEZ01MV3dubm9PMkJJRDNZc3otU3pDeENsMmxnaTU0V1pFZWY4aFdHZ2Q0ZWFpcHBwOVREekl2aHR0aDhaX21UbHd2bDNmRkN5emNpUUlLNm5KQi15NTY3LTloT181a1RVLThSVGx4SjlPWTNMcUtmN01yREp6cWZacGVwcEpCVjVDNkZZR0JuaUZFS0JJOEgwdzlLdmlqeXVrNGZYRXo4TUxtQnJfWlVxMVN4MHNQMURYLV9DZkJmWGxwajBxaFNpRlBuejlyZ3ctUkpuamRKOHROWmRJWkZ4bDNEOE5NTDdtVGlYTTJWNWhTeURLRGg3SHhFLXBlMi00cDRWcWUwSWJUb1plSXBkMVZLbkhxYk1OaWw4aldPR2xPZ0FCWnNKa1l3bGFTdnFCU9IBmgNBVV95cUxNQXRCWGRrRkRzQXVkZk9zYzVWcURfNU40Smx2dzZOMnZDQ1dUdGJNV3Y1WGJUYUxHVzdMaFB2OTBYLWF1QzFFLThLX2R6RVByWHBPbWdSYW9rOXRKUWx2ZS1ZQUw2UTZ2a3psY2xXbi1ZbkxtYVB4T1h5X2UtLThzcmRHRkhpY2p2eXV1dGhFNldTdmtmUU1MN3dOTTVuM0h4Vl9OZEEtaTRnc0NReTNUX0J1RVE5S0JTaDcyNnRPZzNGa1JURGNzcnRNbk0zOVpsZFpaMEFhYU5BUHNneVRiX2k5VUE4NFhqUlpoMm1ERkVxMmZiX0MyMEhBTWZ6T3BuWTZSTm1ibnVmbVdpVFJrV0ZjTkZBU2FBQzFFZ2dBWjhBTVV0cUM3dE1oTjhPdkxsRkE1NVB3ZTAwVEt0VHpENDdjZzZkVkM0Y2ZkRUhXaWMtMTZRcmhXUHB0SjAxWGFSMVNvQjBQUEc5X2o4UUVmd3lWcllKXzBzMF92ZDVBcHJvcUhzWEpxSVU1TW9yUTFuOXp3RHdxZENOQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Thousands May Lose Pledged Jewellery As Gold Rates Cause Loan Defaults - NDTV Profit",
+      "newsletter_summary": "A sharp decline in gold prices has triggered widespread loan defaults among borrowers who pledged family gold as collateral. Financial institutions and NBFCs have begun issuing public auction notices to recover outstanding dues. Industry analysts warn that further price drops could impact institutional asset recoveries.",
+      "deep_dive_audio_script": "Recent volatility and a downward trend in gold market rates have triggered a surge in gold loan defaults across financial institutions. Thousands of retail borrowers who pledged family jewellery as collateral are now facing the risk of losing their assets as lenders initiate auction proceedings. Banking analysts note that falling collateral values make loan recovery increasingly difficult for non-banking financial companies. Borrowers are rushing to service interest dues or redeem their pledged ornaments as public auction notices fill daily newspapers.",
+      "source_name": "NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZHdnVzQ4VW1PRjgzTS1SWjNWb3Y4OG1FYWdfTDVYSTEzV0NfbGRPbEdrcmcwSmN0RUktLXZGT0FhQmNLREFXZ0wxcmo0RUl2VDYzNVJONHY0TE85M3RSamMxR3BVMTduVGhNSmxVSnd1RHF5WU5iczJmWkxscy1kNE5VUGJreWNFbFUzcjUydDN0NlFmSjFtalVOUkU2NmZUSkxKQ3RpMk92RG83LWs2eXNxbE1Od9IBvgFBVV95cUxOM0NDTlBGZzRSVFY0dkZfM3VvazRqcnFpUXZmY3pKS3NIZFJjc1I3aDJHaWFNZUFYYTY1cm10cFVxdWZRUTRDcmwxYXUwUUdqdldkejZwa1RaVjh0Z0NyUk41YTBLdlZaVnNveWRJcDVHS1NWeVhyVVJFSFZ5aUNHSnRhSW10UHdrOTlIOGczS29ld3Q5QlM1dHJpWTlSeS1CN0RLR2FvUUJfVTZnRHYzZWVySFhXcmNpckVIelpB?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 17
+  "current_slot": "Midday",
+  "new_stories_count": 15
 }
