@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-12",
   "date_label": "December 12, 2026",
-  "edition_tagline": "Comprehensive morning briefing on global diplomacy, domestic political developments, economic updates, and major international security events.",
-  "master_briefing_script": "Good morning and welcome to your daily news briefing for December twelfth, twenty twenty-six. Starting with international diplomacy, Indian Prime Minister Narendra Modi and Canadian counterpart Mark Carney are working to mend bilateral ties, with Modi crediting Carney for new momentum during a massive rally in Toronto following the signing of vital pacts on skilled workers and trade. In domestic politics, Congress leader Rahul Gandhi vowed to scrap the controversial Banke Bihari Temple acquisition law if his party wins power in Uttar Pradesh, while addressing supporters in Mathura alongside Akhilesh Yadav. In economic news, Union Finance Minister Nirmala Sitharaman has arrived in Sikkim to lead a comprehensive review meeting with public sector banks to evaluate regional credit growth and financial inclusion. Meanwhile, the Enforcement Directorate arrested a Punjab radiologist after uncovering a massive four hundred seventeen crore rupee illegal prescription drug ring operated through de-addiction and rehabilitation centres. In the northeast, the Nagaland Legislative Assembly has referred the Register of Indigenous Inhabitants of Nagaland Bill to a Select Committee following specific suggestions from the Union Centre. Turning to global security and conflict, a tragic shooting at a Milwaukee mosque left one person dead alongside the teenage suspect in what authorities termed a targeted attack, while the U.S. imposed a fresh wave of sanctions on Iran's oil trade as CENTCOM reports massive revenue losses. In Ukraine, a devastating series of Russian strikes killed dozens, including a deadly attack in Zaporizhzhia and a car bomb in Kyiv that killed a senior military commander, even as President-elect Donald Trump announced a prospective holiday ceasefire agreement. In New York, a seventeen-year-old was indicted following the tragic death of a Chinese chef who was fatally assaulted at a subway station. Finally, eighty-five-year-old Indian-origin jurist Navi Pillay made history by accepting the Nobel Peace Prize in Oslo, wearing a traditional red sari in honor of her heritage.",
+  "edition_tagline": "Global passport leaks, US wage rule changes, and regional political realignments lead today's morning briefing.",
+  "master_briefing_script": "Good morning, and welcome to your daily briefing for December 12, 2026. Authorities in India have launched an extensive search involving drones, elephants, and commandos to track down a tiger that escaped in Vandalur, while Haryana has stepped up surveillance following three unexplained deaths among returnees from Telangana. In international politics, Israel has a new prime minister as Gadi Eisenkot takes power and meets with Benjamin Netanyahu, whose corruption trial remains in focus. In Bihar, family tensions surface as Rohini Acharya makes a tense phone call following a cross-voting incident, and Supriya Sule urges regional parties to hold both the Congress and BJP accountable. Weather-wise, unseasonal winter rain has finally cooled Delhi and the National Capital Region after a spell of record warmth. Diplomatically, the Ganga Water Treaty has lapsed, prompting urgent discussions on future water-sharing arrangements between India and Bangladesh, while the US Congress has successfully passed a funding bill to avert a Christmas government shutdown. In local security and cyber developments, a tragic mosque shooting in Milwaukee has left one dead in a targeted attack, and a massive global passport data exposure has compromised high-profile figures including Sam Altman and British royals. Furthermore, the US has raised H-1B wage floors, impacting employers and foreign workers alike. Financial markets see retail gold and silver prices fluctuating alongside strong tech stock rebounds on Wall Street. In New York, legal controversies continue as a judge rules on the housing of a 13-year-old suspect in a subway attack. Finally, Australia's Prime Minister is set to meet artificial intelligence CEOs following a surge in cyberattacks, and troubling reports emerge from Bangladesh regarding the assault of a Hindu youth.",
   "stories": [
     {
       "id": 1,
@@ -366,8 +366,195 @@
       "source_name": "The Times of India",
       "source_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOMlhQVzJDckMxQ21EdldXNE9wclZjdEk2TDR6VVU1dUd3QzhWSGNXdU45d0dTY1YyR1hwNU90RjZsSHVxc2FiN1o1dnRrMkJlWjk4dVp2cDB2bHVHcDlTVTBuVnF1UUdqTWQxWm9VUVBjVXc0dTNaTjNHYXB5V1J4NFNVLUY2UXNWenBHanJaVkZXblZTb1hjMVJTaE5GUWZvNGdIUDBqdEN2ekdadHhfSzVHa3JWczZEWFVKejhYb3d0c3NQeC1fODA2TXdRb3FCWlQ2ZVN3RFItbU5KYkc2cVJhbjYzX3Q2YkkyMGF1STdfLUxZMkFoRGlWNVpEWTJCcGhNMWxqWmFpcVliMTAtektCYU9sRVNyZk1MYUFvN0dYQzZxRUM4eGVEcmJYMmdoRjVqVjdhTGdzZ215Ym5FSEVqdERXcEptNFlTd0NrVEg0UHBhUlpFOUxiYksxaXBBcy1QSWJXbkpvUXJnY2ExaDhGdFQzU1NGclk4LUQ5Yi1rUDFT?oc=5",
       "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "India searches for escaped tiger with drones, elephants and commandos - DW.com",
+      "newsletter_summary": "Authorities in India have deployed drones, trained elephants, and special commandos to track down a tiger that escaped in the Vandalur area. The Madras High Court has been briefed on the operation, emphasizing that tranquilization and capture remain the primary objectives as a team of seven veterinarians stands ready.",
+      "deep_dive_audio_script": "Authorities in India have launched a massive and complex operation to capture a tiger that recently escaped in the Vandalur region. Teams are utilizing high-tech drones, trained elephants, and specialized commandos to comb the dense terrain. The Madras High Court has been closely monitoring the situation, clarifying that the ongoing search mission prioritizes tranquilization and safe capture rather than lethal force. A dedicated team of seven veterinarians remains fully equipped on standby with tranquilizer darts to secure the animal the moment it is located.",
+      "source_name": "DW.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3N2aFJWMjcwNDNWWVQ0T0NXczc3NHdTR19QdzZyRzRqSl9tYWt0QXoyc2xFWGR2ZExKM3Vzd3dLOEd4dEk1Nm9pQVNUZ01RSUJ3UnYzZk9DTmRnTUQ1bUkyX0FfQVZiUjJMTU5YbDBWc2xPcG05bGlvTHNzclJ1UE4yaUNtdGpNaHhxay1PQk82am5NM0R1Tkkxc245TGl3Rk5r0gGjAUFVX3lxTE5XSmlyY1VZOFdnMTcyN3ZGTmFteUxWVFZxdzFtZm1JM1NYYzVFbDFhbUJ5aEs1UDlnS2lBNUQ0bF85OHBQRnN3QnV5aFZZdTdVd3FhUU9PR1pURUJoSVBiVjhUUGJydTZKLWM5LVA4TG9tbnRwLUJMQVhLUk1IS192TmxTdWNfS1FyVm1vZEdmZFFEQ2JHd203QUN1VGhUZzN1eEk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Haryana steps up surveillance after three deaths among people returning from Telangana - The Hindu",
+      "newsletter_summary": "Haryana health authorities have heightened surveillance after three residents died following their return from Telangana, sparking fears of a potential Nipah virus outbreak. State officials have issued strict advisories and are closely analyzing medical samples, even as Telangana reports that local samples have tested negative.",
+      "deep_dive_audio_script": "Haryana is on high alert following the tragic deaths of three individuals who recently returned from Telangana, prompting intense scrutiny over potential Nipah virus exposure. State health officials have swiftly issued comprehensive advisories to medical centers across the region. While authorities in Telangana report that sixty-seven local samples have tested negative, Haryana's medical teams are leaving nothing to chance, collecting bat and human samples to thoroughly investigate the cluster and prevent any potential viral spread.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQnNCQ2NSMGJaU0daR2x5d3pyaXZCTEI2RERuczVBczRaOV9FNkpUNFUxcWJHVmVBalhMNE40bXVIdGtDd1hWRElaWDhCQ3ZtWEplaHFBN3JUSGNvSUFucFRHNU5QZmFyMzZQcjF6RHBubTFUV19CY1hDQmdMLXBqREhLdGJSaVFST2xNNlB1Uzl0RG04WG1RZDc3enpKMUtOb2VJUlVwOTNfOUNBZTR5Mkp4QjNFUkhKWm9XU01mcU9CYlJnbUVkWTU2d1pUVm1pdlltMG8zb3h6RTFYUVHSAeQBQVVfeXFMTnVwZngxUEEzRFIzQm1KX2RXZnlYWkxvRHl1RkJOaDVsVWhuRHFyZVB4SW43c1JtSmdWd2VxbzNxdnNpNFRwZnMzVndWTG1OOHBWZFJPM25HNjZjUkg5LWwxVWxRc0RJX1Fubm1kWDR3Z2xhMjRmQ1k0UGhwbmdnUUtNVUJuTVl6VDBwRXZFdlhqUUVXRmdaRWoyTTktWkh0bUJfOGZaclJHa2doel9NNkRtb1JGZ3dkNEgyYnRNME1pZjBoRGVVaVpFM3BoUWhHeXUyZlBWYms2MFJSY3lnOHdqcVNK?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power - Reuters",
+      "newsletter_summary": "Gadi Eisenkot has assumed office as Israel's new prime minister, holding an initial meeting with predecessor Benjamin Netanyahu. Eisenkot immediately vowed to strengthen the country's military apparatus amidst a newly formed government that marks a significant political shift in the nation's leadership.",
+      "deep_dive_audio_script": "Israel has entered a new political chapter as Gadi Eisenkot officially steps into office as the country's prime minister. On his very first day in power, Eisenkot held high-level discussions with his predecessor, Benjamin Netanyahu, while vowing to significantly bolster the nation's military readiness. The sweeping transition follows an intense political upheaval and a controversial swearing-in ceremony, raising widespread questions regarding how the new administration will reshape domestic governance and navigate ongoing regional security challenges moving forward.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVU9taWplSHBxMXZoMDlxeVNoX1dBNk1PNFBFNl9Fd2RYendlem9uczBERzl0UUlPdE1lSTYyMjdmeWhGeXA3V09zNEdSZ01IRlN5dTRQU2M4VG53NG0zenlqUy1GZWl1OXY0UHZENUIzNkpSNGhWWVJPWFJ5d1dXaWJUaThuZUVESHJZRXlXVF84QnRuVzhvdXc4MG1QQU5Ba2R2Ums1QW56ZFR6WnVR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Exclusive: Rohini Acharya And Sister Misa's Terse Phone Call After Cross-Voting - NDTV",
+      "newsletter_summary": "Political tensions have escalated within Bihar following a high-profile cross-voting incident involving the Rashtriya Janata Dal. A terse phone call between Rohini Acharya and her sister Misa has highlighted internal party friction over recent legislative decisions and the enduring political legacy of Lalu Prasad.",
+      "deep_dive_audio_script": "Intense political friction has surfaced within Bihar following a dramatic cross-voting incident that sent shockwaves through the Rashtriya Janata Dal. Reports highlight a remarkably tense phone call between Rohini Acharya and her sister Misa as family members clashed over party discipline and legislative voting patterns. The fallout has reignited broader debates concerning the political legacy of Lalu Prasad and the future direction of the opposition bloc amid ongoing disputes regarding key parliamentary legislation.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN2pQNjVZLW5qcnJ1cl9LQmlUTWRMQS1Mb2k1QjlDRE5aeFRZdGhVWE8wWFhPNGZaZHljcGM3eTR1TGxXUHlwOHBkMm1pTDFKWTlLdjF3TnZZS21wUHJtMzF2YW84azNzXzlENzJINm9RNHRWNlBfQjhpUkljVFFsSzlZNmRRUjU1MFRrVTBvc20tbGMwc1lwX2NITmxpTTI2TEE5OFB3N2Z0SnFtbW1OM0JDdEpGOFhLZDUzTDctaDAtQjM1b3QxUzRNcmM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Sule urges party leaders to question Cong, BJP both - Rediff.com",
+      "newsletter_summary": "NCP(SP) leader Supriya Sule has called upon regional party leaders to maintain political independence by holding both the Congress and the BJP accountable. Her remarks underscore growing unease within opposition ranks and hint at the formation of a potential third front.",
+      "deep_dive_audio_script": "Nationalist Congress Party leader Supriya Sule has delivered a sharp message regarding political accountability within India's opposition alliances. Speaking to party leaders, Sule urged regional factions to aggressively question the policies and mistakes of both the ruling Bharatiya Janata Party and the Congress party. This unity pitch highlights underlying rifts within the broader opposition coalition and signals that regional parties may seek to chart an independent path to challenge national heavyweights.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkFxSXhFaEpvS0lQdTBpckVIMHkxYkpiaUxab3FHSVVOajg1dE1yWDlpQ25ncThqR1NHbkRINjV3LWJ3TzVMNG5BVzNkbE9fYUo0ODFIdG94Vk9UTnBLN0ZvTGZ4N2NlN3BRY2V5NUFqMDFVR1BESHZJTURVRGhacHVsRUNDN1VvcF93Y09URUVrdk16aS1iY0I1c1NQWFFwdUJ6bGduNTBqUTVrbUVjWkVrUG4wWlF1NkRaM1pkN1gxYnpoYk1QWTJBRlA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "December Rain Cools Delhi-NCR After Record Warmth, More Expected Today - NDTV",
+      "newsletter_summary": "Unseasonal December rainfall has brought a welcome drop in temperatures across Delhi and the National Capital Region following a spell of record-breaking warmth. Meteorological forecasts predict additional showers and dense fog in the coming hours, which may further impact local air quality.",
+      "deep_dive_audio_script": "Residents across Delhi and the National Capital Region finally experienced a sharp drop in temperatures as unseasonal December rain swept through the area. The unexpected downpour follows weeks of record-breaking winter warmth that had kept the region uncomfortably mild. Meteorological officials predict that additional rain and heavy overcast skies will persist throughout the day, bringing much-needed relief from pollution while prompting dense fog warnings across northern India.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONmkyUzlwR1Z6X2R4aFhjUkMwczZXblZ4WUNZWjFMV2YyaUpzaDNFZTBxY21jbk1fdW1lMkNGNkotQTFxZFEzQlhmR3I3M1V4RzRZWk82akdoWVpmbVJLTzVfWVZOY2M1Mjd0Y29vTGM4NEZuMXd3RnRlSmhaN0FMc0s2dUV6anVhSFV4YU1Pdk1aTnFyTWtMZUhLN2dnM3ZVMHEzdkhpSVY3dw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "What next after lapse of Ganga Water Treaty? | Explained - The Hindu",
+      "newsletter_summary": "The bilateral Ganga Water Treaty between India and Bangladesh has officially expired without an immediate renewal agreement in place. Water experts and diplomats are now urging prompt bilateral talks to prevent severe agricultural disruptions during the upcoming dry season.",
+      "deep_dive_audio_script": "Diplomatic and environmental circles are closely examining the implications of the Ganga Water Treaty's official expiration between India and Bangladesh. With the landmark agreement having lapsed without a renewal mechanism ready, experts warn that downstream communities in Bangladesh face severe uncertainty during the approaching dry season. Environmental analysts and policy makers are emphasizing that both nations must immediately resume bilateral negotiations to establish a sustainable water-sharing framework that protects regional agriculture and ecosystems.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1UyQ1B6V3R5cWpqelRVejg1MXpCajdNRDJaUHY5bEJoSi1TdHQ0NzVIaGZoLVUyTGx1UU04Wlp4Q2tfV0dMUl9kQWNCeEF1VVVhalBXcnkxaUVGdWk0RWo0UER2cmJrSWVJbnFoMGxuYkN3dmc4RHg3UFlpS2FLSU1LOGE2dW5TMlVMVURVRC1FV250NWVfZ2NUSG5vQ1dWeTEtOHZZUERXOWd3N0dwMEJB0gG4AUFVX3lxTE5pOG1jdlRENnRwbjNOVW9RdTluSkY5X2tmTkhuOHhrak44ZUxyZngwZzlVZU84NGRmbDRNRVdsRS1VQmRSLUgxOXFLTjNSN2QwSVJpNDB1RmtFWUE3S0VhZkpWNW05X1djRnJNcko5eDBiem9PdkhoMGJ4QlRPbGpRRFExX0RnTmFRX0tlc1BlX3pYQlFkekl6WndnVEtDZDhaZUU2bC1QM1RrbTJuZU9YY09wYnM0Q00?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "US Congress passes funding bill to avert Christmas shutdown - Gulf News",
+      "newsletter_summary": "The United States Congress has successfully passed a short-term funding bill, averting a potential government shutdown right before the Christmas holidays. The legislation secures federal operations and has been sent forward to the executive branch for final enactment.",
+      "deep_dive_audio_script": "Legislators in the United States Congress have successfully averted a disruptive federal government shutdown by passing a crucial stopgap funding bill just in time for the Christmas holidays. The bipartisan measure ensures uninterrupted government services and agency operations through the end of the year. Following swift approval in both the Senate and the House of Representatives, the legislation was immediately cleared to be signed into law, providing fiscal stability and preventing holiday travel and administrative chaos.",
+      "source_name": "Gulf News",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVp3ZUFOMTlEQ2wtZlE4SXQ5Ymd1Mm5iMVRaRG83WWcwOEdIRDUzMm9WX1ZGZUd1MVgxOVdlTkY5OHZ6SEFYaVBKU0pvczZKdUNvMzl6Ylc0NGk4ZE42VDRfUHd3ZldmLVZqTWFkQ3Z4NlZhaGJpcWJoRTJqU1JjYzZHTzhWeVVMeUJsTGhRSHJmZk54ODBuZklTOTVuSzNvZ2pMNU1iOFMwV1XSAb4BQVVfeXFMUFNBU3RtbmZ2alRsNFh4ajNXdE9EdlNOQkg5Z3ZtSmxNOFVmSlZGdjZ3Um9WNHgzQ2hoTms2bnRkY0MxV0oyRmZZdHNfOHdkOThobno0U3JnRDNZNGEyMnhNRWxzbUN6dnIwdU9HVi12WGJwTURvaVlVVmFSVEcwclJ5Qmsybkp5cWVxR0FMak9UdEtfVVF6aUJ0QnJmel9kT25nUkMzaGFQVHhPV0JpdG5LNjlpREhZNklZNXNBZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "U.S. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’ - The Hindu",
+      "newsletter_summary": "A 19-year-old gunman wearing tactical gear carried out a targeted shooting at an Islamic center in Milwaukee, killing one person and injuring another. The suspect was subsequently found dead at the scene following what law enforcement officials have classified as a hate crime.",
+      "deep_dive_audio_script": "A violent and targeted shooting at a Milwaukee mosque has left one person dead and another seriously injured. Law enforcement officials confirmed that a nineteen-year-old suspect wearing tactical gear and bearing extremist symbols opened fire in what investigators are formally treating as a targeted hate crime against the Muslim community. The gunman was later found unconscious and dead at the scene, prompting an outpouring of grief, heightened security measures, and demands for stronger protections around places of worship across the United States.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTF6bDF1T1pwNTRzU1pGbmVhd29LQ1lOTElYbE1ETU5MQ25pbm5zTjhXRzU2ZEhkVDhadFBTS3JNWHVqVDMxSDR4dzhpZVN2VTVhZVNUUGJ3Mm5uY1pXX2lURlFIdzlKcExlVFljcXRCczBZQnF4OU9UTHhfTTZDcDBUMk83ZXVvWUVEUkdKcVJmRVU4YUY5ODM2aG53d2xvcWVQWEdGaG40cFR0Q2FMRVc5Y0bSAbsBQVVfeXFMUGo4U1RvX012VnlaUUhLSG44X2dYODFsUFRFLUlydmlTZktmU0Fncm5YNWRfTmdmaE5HTF82UWtWa3YyYWlHblFrXy14N0dmUi1ZOXA1bnRITHExUUJvM1JPM001QklxMjZFeDVaZ1lEZE43SVRmNC1HZGFNMVVqYWpBSXRBWGxuN2tOd3Y4RVhWc3VIQVFYT1FkWFpoOWJXZzU5d3V6SnJwbW5OUU11NlRXOGNRNU9fNkRqaw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Harry, Meghan, Altman: What we know about the global passport data exposure - Al Jazeera",
+      "newsletter_summary": "A major cybersecurity breach has exposed sensitive passport and diplomatic visa data of high-profile global figures, including Prince Harry, Meghan Markle, and OpenAI CEO Sam Altman. Cybersecurity agencies worldwide, including India's MeitY, have launched urgent probes into the border security vulnerabilities.",
+      "deep_dive_audio_script": "A massive global cybersecurity incident has exposed sensitive passport and travel records belonging to high-profile international figures, including British royals Prince Harry and Meghan Markle, alongside tech leaders like Sam Altman and Bill Gates. The massive data leak stems from severe border cybersecurity vulnerabilities, prompting immediate government investigations across multiple nations. In India, the Ministry of Electronics and Information Technology has launched a formal probe after diplomatic visa details of prominent leaders were discovered within the exposed database.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNakx0Mk1VRS1SaVNqenFBRlI0NldrN0UyVUhxOV9JY3N6Qy0yUzVVRl9ldVFOS1BDaVFobXFzTW1IMGxXMWt5ZlZPZ01veW5qb29YU3ZxdF9QaEp3TU50SjhUa2RRRXNPRzhIN2QxY3c4N1ZXQTJoY09zQWxoMTVBUHVOZ3VjSDNYaUJVb1BfY05hZGEyMFZOQ1lxTzhIXzMwLS12azUxMWpkTy1oVHRvLThTaULSAboBQVVfeXFMTk56ZElXVFN6dEdXeXlldlRlUTVDRF9xTlhqOHFFVG5VLWlCVmlieDhpbWdTTDNiY3o1Z1dHTDU3QmtGemh5aFhsLVdCZkdBYVFnYThkY3l6LWQwVVdxNWRsbGxKUEpMY0s1aDR1WGQtQjZaUEZPSUIzdktWUFg2VTlnWm1SM1d0LTlYdlF6MTJkOGktcWhXeDlTbDRBWmhfNWRiX3N4eVVrMUhLV05USy04MDVzMW8zcEd3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "US raises H-1B wage floors: How much more could employers pay? - The Economic Times",
+      "newsletter_summary": "The United States has officially announced higher minimum wage requirements for foreign guest workers holding H-1B visas, effective this February. The regulatory change is expected to significantly increase employment and retention costs for major technology firms and Indian IT service providers.",
+      "deep_dive_audio_script": "The United States government has finalized a significant upward adjustment to minimum wage requirements for foreign workers holding H-1B visas, with the new rules scheduled to take effect in February. Employers, particularly major technology corporations and Indian IT service firms, will face substantially higher personnel costs when hiring new talent or retaining existing skilled professionals. Industry analysts note that these stricter wage mandates are designed to protect domestic labor markets but will compel firms to restructure their compensation models.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYTR1QzlCUUU5bEpsb0VIaWNDcnNwaXhjd20ybjl1d0pDN1dRdzR0XzRqTmMyaUNaOGtEdnBSaGtSVzBFWktFcVFhbmVXV0szTDROeHhWWlpoR2JQODZQbGNicjR5RDlySzZ5NGtwTklRMXNHYTBZUkhMUVI1Uzh3MjdiWGpfYTYydFI1dVdubEdSR05FazZtOWxWYm44OG03NkRmdEdIM3dhTFFQNVlkOGRaZE9CdE41MGt5LWJhTVJhbDhj?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
+      "newsletter_summary": "Retail gold and silver prices across major Indian cities including Delhi, Mumbai, and Kolkata have experienced notable corrections. Investors and prospective buyers are closely tracking the latest retail rates for 24-karat and 22-karat gold following recent bullion market volatility.",
+      "deep_dive_audio_script": "Precious metal markets in India are seeing substantial price adjustments as retail rates for gold and silver fluctuate across major metropolitan centers like Delhi, Mumbai, and Kolkata. Following a period of sharp volatility and recent crashes in domestic bullion trading, consumers are carefully evaluating retail rates for twenty-four karat and twenty-two karat gold jewellery. Market experts advise buyers to cross-verify rates with official Indian Bullion and Jewellers Association benchmarks before making major purchases.",
+      "source_name": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPU0dRS0pKb0ZtZk0ydlhQYkNFdXlwWWNEUVV0XzBJZl9vazdGWTVLc1pqOEVlWE5sRkV4bldQZUpqcktGbGxXMmhKU3NJNjJ1R3ZaTnN5SFFnelRVMGE4bHAwcmdkN1JPMDEzRk9qWTFSamd0XzhHWlBTN0R0LWxFbUQ1UlZVcHI1YjhvbW0tR2pnNFVsN3pULWxTeVBqb2xURVlQUG9PNlg5WC04a2FWWFRqMDZ5ZDFuUDJwWTBRdFlCdnN3VjZjYmwtbFBreXk2VXh6R2otUG51eGNTYm04OE1OQWFMLVo4R21ZUnVXNkl4UTNZTUM0MlplSFhYV1Y2QnZOWURwQUcxZ9IBjwJBVV95cUxPSy1MbV9YUG9oN0V4RjhzVU8yeU5Cd2Qyc0x4R1VfWm4yQjE4a2VjVVRDZzFpQTZoaUpSYXlfZTZlQTVLeFZGRHZwdEFiZkFHaVJqQktMc3p5VnB1QXVxc05JdFFPZTBLNndTSVlScEpWemdaWDRNQ290SXppeEVFTkE4NWJMVlFjdG9SU1B0dmktclpKUFFvS19obldkSVFHRkVQblVtd3g1SlFGYVhuR1RtN25IMkRQSmJ3YkxOaG5XZ21feFRlU2Zyb1JhajNORkhHRHFHRkFlNl9GT2tJQW5qMHhMdzhXcUFORVhIS1YtSjA5eTZiX1VUcFlGT3N5dTYzb0lpUTNXWDJ3Q3dv?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound; Airline Shares Soar as Oil Prices Sink - Investopedia",
+      "newsletter_summary": "Wall Street wrapped up a turbulent trading week with the S&P 500 and Nasdaq closing higher, driven by a strong rebound in semiconductor stocks like Nvidia and Broadcom. Meanwhile, airline shares surged as global oil prices experienced a notable decline.",
+      "deep_dive_audio_script": "Wall Street concluded a turbulent trading week on a positive note as major indices rebounded following recent interest rate and artificial intelligence jitters. The S&P 500 and the Nasdaq posted solid gains, buoyed by a powerful recovery in leading semiconductor stocks including Nvidia and Broadcom. Simultaneously, airline shares soared across the board as global crude oil prices sank, providing much-needed relief to transport and logistics sectors after weeks of intense market volatility.",
+      "source_name": "Investopedia",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEV3UUJQM0daSU9MRjlEaUloTmhidDlWelFqb0dTTmdhemVGRlhwbDIzenQ4Q21XOVAycUxIaTBtbG13cElHb3gzRTR4LUxnelBKemRNa1h6QTdqYjRYLTAzRzE5ZVo0WjJrbXF5TkxpZDFhTUJ3V21MdVZsUHQ3VFpDLXhfcjE5bHIyeXNYVzVfUnNqOWtvaUJ3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "NYC subway attack: Judge allows 13-year-old accused to stay at group home he can walk in and out of - The Times of India",
+      "newsletter_summary": "A New York judge has permitted a 13-year-old accused in a fatal subway attack to reside in a residential group home with minimal confinement. The controversial judicial decision has reignited public debate regarding juvenile justice handling of violent crimes.",
+      "deep_dive_audio_script": "A New York judge has issued a controversial ruling permitting a thirteen-year-old youth accused in a brutal subway attack to reside in a residential group home where he has unsupervised entry and exit privileges. The legal decision has sparked intense public outrage and renewed fierce debates regarding accountability within the juvenile justice system. Legal experts and victims' advocates are questioning the adequacy of residential placement facilities in handling violent youth offenses.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdlUyT09CVHg3eFZZTzJ4THExNVBNOGpVVV8xYnkwc3pyS1V0UndvTkFOU0M1OUx0WXVRRHJYVHdEM2JRLTd4UnVmZ1hybHFjVkZLX0NCakl1ZkJSNG1lcVZBU24yeHVaejNfdFdwU3I1a3NJX01Vc2ZhendCWmNXRklNTDRveDUwQ2U4VHRmand4cnBEQVAzMnZUT045Tjl5ZGdDYTItN1l1SjJtendLMXRHSjRWZXZXdVVIaDZISy02aWJVUkVQN19mWE4wdWE0Vmk0TjNOaExpN1dyaFRPc0xzcDJGLUZJNVdMMEtwLW1LQ1R6WFZpa1lVZU9PUdIBgwJBVV95cUxPLVFycFZpaDdvOVFjZzBVLTNjNmV6U3piVXNTQWRQYTRRVGFNZUQxYWc3Z0JkbWpzTE03T1hHYmlBTEVUX1ZoNEI1dHpkdHFjbFBNNTNaeE91cWtaclppTXZKeVZ1VW5xY2pJODA4TTkzRFN3QndBUGpIZU1neTBSU3doLWVNdDVIck44Ri13YnFkeFBwdk0ySjlGd3RMMjZHTVRVWjhWUkJVd0x3UXlKTlJLdUZESGxuV1VlN1E4a1dmLTVRZ2N3X1VMRDdOWFRUYzhUanBnSGhTRGlPOGxMZzZ3NEUxX2xBRE5hOW1PUnJCNmpPOEhvSm43cnJ5QlRpa180?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Will Benjamin Netanyahu go to jail? What Bibi's exit means for his corruption trial and possible... - Moneycontrol.com",
+      "newsletter_summary": "Following Benjamin Netanyahu's departure from the Israeli prime minister's office, legal analysts are evaluating the future trajectory of his ongoing corruption trials. Without executive immunity, questions surrounding potential imprisonment and international arrest warrants have intensified.",
+      "deep_dive_audio_script": "Benjamin Netanyahu's departure from the Israeli premiership has triggered intense speculation regarding the future of his long-running corruption trials. Legal scholars are analyzing whether the loss of executive office will accelerate court proceedings or increase the likelihood of conviction and possible prison time. Additionally, human rights observers are examining whether his political exit impacts potential international legal scrutiny, making this a critical turning point in Israeli jurisprudence.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPN2JVdHdPVDVjX2tvb2F0aXdCRURSWVNNVm5MZENRalF5allaRE9WNW1rVXZaN05hMEwweVRzN2h1ZjlKVjdJajk1WjUwaHNwZEhQeUpVQVcycFVKVzJ5ZGMyc1J2RUE2NV91bVA0S0hCNDFQQk1Jb3NlTmNZWmxuNG1JeTJSUUI0NUs3ZDlBUkI1dGZmT0JqUjAzUUM0RTg0MEpVZnpyUzhJQThPZU8wQ09uUlJ4dkg3UVZwMWpxQ2hsMlBtY0VXc1l2aERGQmlQVHhjb2JtNzhpaUFvRnpHVEpUQjg3OGlHYXZxNXQ2dW9VSkNuNFV5LXRUNUjSAYICQVVfeXFMUHhrcVF0bFloME8tdzdfcGtuT0JpRkIzT3Z0VUFkenJoc0ZVY2FHSDR1ZEx3ZTFvdUJ5NGQ5aWdrQVkySHJleFRWSW1SM1Baa2tUSjFqalprZ2JnNTRfTlZrTllFN2FKM19wRnBVV3ZfdGpZSDhwUzI0UHFvMEFBX0luQXRjN0lXQzB2VjRVZ0pQMGk1bk5qeXRHN0VCODZHaXZ2dGdKX1JTVHlfNTZGZW15M0tnZGg5b3FMdk1LUEtvaXVtVkRKLVYyTUdHblpNdDRTNlNQckxNYUF2UGRYdFI2TWUzaUk3WEFmenFLMTI2UW54cnR5RFR0SzdHNHhZb0lR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Australia PM to meet AI CEOs as cyberattack surge threatens economy - Reuters",
+      "newsletter_summary": "Australian Prime Minister Anthony Albanese has scheduled high-level meetings with artificial intelligence chief executives to address a severe national cyberattack surge. Recent breaches targeting major retail, banking, and government entities have raised urgent economic security concerns.",
+      "deep_dive_audio_script": "Australian Prime Minister Anthony Albanese is holding emergency meetings with artificial intelligence executives as the country grapples with an unprecedented wave of crippling cyberattacks. Recent high-profile breaches affecting major supermarkets, retail chains, and banking institutions have severely threatened national economic stability and consumer data security. Government officials are urgently collaborating with tech leaders to deploy advanced defensive measures and fortify Australia's critical digital infrastructure against escalating foreign and domestic cyber threats.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Video: Hindu youth assaulted by mob in Bangladesh, targeted with slurs - The Times of India",
+      "newsletter_summary": "Video footage has emerged from Bangladesh showing a Hindu youth being brutally assaulted by a hostile mob amidst religious slurs. The violent incident has drawn sharp condemnation and heightened concerns regarding the safety of minority communities in the region.",
+      "deep_dive_audio_script": "Disturbing video footage has surfaced from Bangladesh documenting the violent assault of a young Hindu student by an aggressive mob amidst abusive religious slurs. The incident, which occurred following conversations regarding historical events, has sparked widespread outrage and severe anxiety regarding the safety and security of minority populations. Human rights advocates are calling for immediate police action and accountability to curb the rising tide of mob violence and targeted harassment across the country.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc0lHV2NjNFprdkF4bkNjLTBkUW9wTktXMXprQ0R3TDZVQVNmdk1meXBCS1Qxb2ZpNnpHbnJ6M3BQa3NRdXk5eEo2dkxrcTd4ZlRJdTZZTnZ0T1pBRUh1VjZLS1I3SlFFdDlXbUZQR1U0bTdKTzluNUswcmFPajhJTlpZZ0loRS04S1M1em83VG5xNEFkWmlWNW9pS3kwSE1xdG9jTUpJdHFEdEhueUV5SWsxcmpmQk8wdkJGOWJGTGxnakI5UFdkSGFKemdGWjA0ekVNbG1kQmFJYzB5QjE5bQ?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 14
+  "new_stories_count": 17
 }
