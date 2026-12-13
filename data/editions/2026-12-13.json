@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-13",
   "date_label": "December 13, 2026",
-  "edition_tagline": "Morning intelligence briefing covering wildlife updates, diplomatic invites, defense logistics, political controversies, border security, trade policy, foreign leadership shifts, corporate governance, and financial markets.",
-  "master_briefing_script": "Good morning and welcome to your December thirteenth news briefing. Starting with wildlife conservation in India, the escaped tiger from Vandalur zoo has been safely captured alive after a nine-day search operation involving drones and elephants, and it will permanently reside in a rehabilitation centre rather than being exhibited. Moving to international diplomacy, Sri Lankan President Anura Dissanayake has been officially invited as the chief guest for India's Republic Day celebrations in January 2027. In defense matters, the United Kingdom has withdrawn its offer to sell second-hand C-130J transport aircraft to the Indian Air Force after India showed no interest in purchasing used military hardware. In domestic politics, Bihar MLA Anant Singh has claimed that his daughter's Instagram account was hacked after viral posts alleging cheating and a broken marriage surfaced just seventeen days after her wedding. Turning to national security along the border, Border Security Force troops successfully foiled a major infiltration bid in Jammu and Kashmir's Samba sector, detecting a one-hundred-fifty-metre cross-border tunnel following intense gunfire and an explosion. In corporate and economic policy news, US politician JD Vance delivered a sharp warning to top Fortune one hundred CEOs in Florida, urging them to halt heavy H-1B visa hiring practices like IBM and warning against growing economic inequality. In Middle Eastern geopolitics, Israelis held rival mass demonstrations across the country following a dramatic political shift where new government leadership unseated long-serving leader Benjamin Netanyahu. On the global economic front, US President Trump is slated to sign a major trade deal with Vietnam and host Chinese President Xi Jinping for a private dinner at the ongoing G20 summit. In corporate governance developments, Venu Srinivasan has officially exited the board of the Sir Ratan Tata Trust following the expiry of his term. Meanwhile, the Reserve Bank of India has released draft rules for non-banking financial companies requiring prior approval for trustee appointments, directly impacting trust-held structures. Finally, in financial markets, ICICI Direct has released fresh stock picks including Sudarshan Chemical, ITC Hotels, and State Bank of India, projecting potential gains of up to twenty-seven percent.",
+  "edition_tagline": "Midday briefing covering major trade pacts, political transitions, and global updates.",
+  "master_briefing_script": "Hello and welcome to your Midday news briefing for December thirteenth, twenty twenty-six. We begin with major international trade news as Canada clinches a comprehensive deal with India featuring farm tariff concessions and investment pledges. Meanwhile, Prime Minister Modi is on a four-nation tour, heading to the United States to meet President Trump and attend the G20 leaders meeting. In domestic politics, Sanjay Jha is set to take over as JD(U) chief, succeeding former Bihar Chief Minister Nitish Kumar. In wildlife updates, an escaped tiger in India has finally been captured after an intensive eight-day search operation near Chennai. Along the international border in Jammu and Kashmir, security forces detected a cross-border tunnel in Samba amid heightened operations. Serbia has declared national mourning following a deadly factory blast that raised the death toll to thirteen. In organizational news, Nitin Nabin has reconstituted the BJP National Executive Committee, retaining senior leaders while bringing in new faces. In regional political shifts, five NCP-SP MLAs led by Uttam Jankar approached Chief Minister Fadnavis seeking entry into the Mahayuti government. In weather-related news, rescue teams successfully evacuated over one thousand tourists trapped by heavy snow at Zoji La during a ten-hour operation. Legal experts and judges, including Justice Manmohan, have flagged serious AI risks such as profiling judges and advising opposing sides in disputes. On the global diplomatic front, President Trump announced that Vladimir Putin will join the G20 via video link, drawing criticism from Ukraine. In Israel, Eisenkot announced a formal inquiry into the security failures of October seventh. In security news, a tragic mosque shooting in Milwaukee was live-streamed, sparking intense platform scrutiny. Back in economic policy, the CII flagged over sixty thousand crore rupees in underspent schemes for Budget twenty-seven. Gold prices experienced a volatile year, falling thirty-one percent from their peak. Reliance Industries and the Centre settled a thirteen-year Krishna-Godavari basin gas dispute for sixteen thousand three hundred seventy-one crore rupees. Finally, Goldman Sachs is eyeing junior banker hiring cuts as automation gains ground.\n\nWelcome back for your midday update. We begin in Israel, where political landscape changes have brought Gadi Eisenkot to power, effectively ending Benjamin Netanyahu's long tenure. In the United States, thousands have rallied across the country in honor of Jacky Liang following a tragic NYC subway attack, while Vice President JD Vance delivered a striking message at a G20 summit preview, declaring that the era of globalism is over. Concurrently, the US government has raised H-1B minimum salary levels, significantly altering hiring costs and impacting skilled Indian workers. In British politics, former Prime Minister Rishi Sunak has hinted at contesting the twenty twenty nine general election from his Yorkshire seat. Meanwhile, Middle Eastern tensions escalate as the Houthis claim strikes on Saudi oil sites following a deadly prison bombing in Yemen. In municipal news, an entire police force in Oklahoma resigned after bodycam footage revealed an officer using a taser on a seventy-year-old woman. On Capitol Hill, the US Senate successfully passed a stopgap funding bill to avert a government shutdown, sending it directly to President Trump's desk. Finally, in Europe, tens of thousands of demonstrators took to the streets across Germany to protest against the far-right Alternative for Germany party.",
   "stories": [
     {
       "id": 1,
@@ -476,8 +476,338 @@
       "source_name": "Business Standard",
       "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEFwVXphZWhNWklzczEzRUoyUjBxdUt4a1F0MDhiZ0dveUFYY0l4SXR4VWF2WUJoR1l6V1MxTHhOaDF3d18tR0c3UXpkZHRuZTN5X3prZlBfZWtyTEhSZXN5Rk5sVTJKU18zMjlhekYyb2NOZU96UDdmQTQ4Y0dNakY0c2Mtb1lKQWxOcjhJRmFVejVYUjFrdDhTbE50cnp2eVIyc2RjQllScXd5X2tfemdNNzVsLUZJYk5RX0NDel9OYXQwWjBQUW8tZEtqR1QzeThuQm1kNNIB3AFBVV95cUxQVi1LRmZIdkNWTG9SNEtzOGtYRjgtcG9EOWRIdENsaFIwbjNJT0R3Q1puTkprRU1BcU11SmlPZ0FWamMtNkJoYm9aTnZueVlwWVpGbm5JUHBESHZsbGFjeWIxLWVXSTlrUUIwV1F0UVRtcDNFVTNpNXZmd1lMTTExYmc3cFBpUmxxM2YyRlY0YU5jZG44VnN2QlQtdHVPbzBCRmVSU2piODVydS1vNE9teFhpOG9CVm9GbHR5WFM1REJtTkVONWl3anlTc3NmV3BlanBKWlQtWHVzMDNk?oc=5",
       "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Canada clinches India trade deal with farm tariff concessions, investment pledges - CNBC",
+      "newsletter_summary": "Canada has finalized a major trade agreement with India, securing key agricultural tariff concessions alongside significant investment pledges. The pact marks a deepening bilateral partnership encompassing trade, security, energy, and cultural exchange under Prime Minister Carney and Prime Minister Modi.",
+      "deep_dive_audio_script": "Canada has successfully clinched a landmark trade deal with India, securing critical agricultural tariff concessions and robust investment pledges. Prime Minister Carney and Indian leaders have advanced a comprehensive bilateral partnership spanning trade, security, energy, and cultural cooperation. This agreement follows intense negotiations aimed at opening up markets and establishing new joint task forces to tackle transnational challenges between the two nations.",
+      "source_name": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVNmLUJjUUJFcHdEVEVDQ3JFRWtFNEZRUHpXUTRRWnZNRXhNMmxsRExFMXhsZkVGeVk4STA3d2JNaFpYbmxydHI5MDBXMm9IOHJxVWF6LWNRUktuU21fY1RSMWJ4cVJVc1loeFdrUTVWVzEtNWlNY3VxaFY3cmxzUTVZbG8wMERUUmVmS3RPa2lHd2NwMzB6amllclUwSkXSAaQBQVVfeXFMTUkzcUdIMnk3bTFxTHQyM0MzMVFMU1hUU0ZBQ1VlNW1ncV9FdVVIcjhBYW11c25UZHZOQzFTaTQ0RXFFTFZoSFNBdVJUaXFTa1dGZXZqRUIwNkQwV3pnU3ZkODEtWGJGdWRrejdoSTFYWnk3aVN1N1JzUXFJeHlIdGctQ1RVcnZMeU04Tl9qMG5kX0h6RUNTM3Y1eUVfdlg4VUw5dEU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S. - The Hindu",
+      "newsletter_summary": "Prime Minister Narendra Modi has embarked on a four-nation tour highlighted by an upcoming meeting with U.S. President Donald Trump and participation in the G20 leaders' summit. Officials from both nations have emphasized that artificial intelligence and high-tech cooperation remain core pillars of strengthening bilateral ties.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi is currently on a high-profile four-nation tour, with key stops including the United States to meet President Donald Trump and attend the G20 leaders summit. Diplomats and envoys have highlighted that artificial intelligence and high-tech sectors will anchor the expanding strategic partnership between India and the United States, following extensive consensus reached by trade negotiators ahead of the visit.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNM1lOZ2VaN2dHLW9faEZrLTVTYzdWMUJuU0QtZHAwSmV2ZURFTmljNF9zNzlveWs5X0QzanZzQ0txdzFPQ3NWMGVqMGFwNHc5bk5aQmJsbjlXZjIwVkNZeWVLejRaWTFPLVc4dXN0ZzJQb0hfdjF2ejN2Y0RCMGdzVHZFaTdrRXFLLVEtYXpMeFpRQjRIdzN3eUhJQm1yTXhteVp6ejdZWDVLbGNMcVFpU05xb2I0emVRa2NUWTRpM3kwUkxKQXBIM0hwNHBycVFva1FDSEl4bEtDLTFSU1dkUnZCQUI0ZGhiUHY0QW1veHBqZFdrdGJYNXdERkJHWFBLRXJZeVA3MA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Sanjay Jha to take over as JD(U) chief, to succeed ex-Bihar CM Nitish Kumar - The Times of India",
+      "newsletter_summary": "Sanjay Kumar Jha is set to assume the role of national president of the Janata Dal United, succeeding veteran leader and former Bihar Chief Minister Nitish Kumar. The leadership transition marks a new chapter for the party as it navigates upcoming political realignments.",
+      "deep_dive_audio_script": "In major domestic political developments, Sanjay Kumar Jha is stepping up as the new national president of the Janata Dal United, taking over the reins from former Bihar Chief Minister Nitish Kumar. Party leaders have affirmed that Nitish Kumar remains an undisputed guiding force for the organization, while Jha prepares to steer the party through upcoming electoral cycles and administrative shifts.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeWh6MV9TLTR5U0U3VWM0YXRzYnE3bi0xY1FqNnVQUWFoVkZ5dUp1czc4U1R5OElWV1lrUU5VXzA5ZEl0ZGhCZHllc0pHQUlaTnF6X1JpWlNyMGdzQ1prdGlwVTFuUkNtZHUwbVVfR2FlZ2FnblhXQXBwZFpPeExrU2dxMXFiMF9XSnlhZkg3QVk3Smo5VUFMby15R2t5U182MTlMR0JNMFp5cGE4Q1JLYjNqSUNPVzg3aEpJS1drc3k5ZnZqTWwzMTA0T3d2ZzhXV0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Escaped tiger captured in India after eight-day search - Al Jazeera",
+      "newsletter_summary": "Forest department teams successfully recaptured an escaped tiger on the outskirts of Chennai following an intense eight-day search operation. Wildlife authorities confirmed that the animal will be housed permanently in a rehabilitation center rather than being exhibited in a zoo.",
+      "deep_dive_audio_script": "After an extensive and challenging eight-day search operation on the outskirts of Chennai, forest department teams successfully tracked and captured the escaped tiger. Wildlife officials stated that the animal, which triggered widespread public concern, will not be exhibited in any zoo facility and will instead spend the remainder of its life in a secure specialized rehabilitation center.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2ZfclpqZ0FVem5EbGFNSmg0cVYyWXgzMDRfUzhTWFJUTV9FYXFPdEY0WmRNcXNoZGN2X0xsdjNWTE9yRWh2Wm5sS1FURDNVUmlRZld4YUFESlJFQlFmSjg3SzJMd2NEbVY1b1pkNUc0d2NZcHFIWlluVVNBbElQYUFkTER3S200bFpKdWp6VENLWmhXSlVHZGFtNk3SAaIBQVVfeXFMTXlwZ1B2QXp1MWtpRm1xamhDbzFic3VqeVVXd3RIVnJaVTZXZkFJa19xVEx3MHpndWNCNTY2ajE0WUFoc0xjRHF3Vktha0ozMVFSQU56dGY1Q2pqcTVPbmlhVzRfUDF2dHhTUWttQ1lYbTdMbmQ4U2l3Wl9rMGt2b09PZ1o1QVhOVkk2UFVtR2V1YUNJVE5Kdi1RUUpKLWhGblVn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Cross-border tunnel detected along International Border amid intensified search operation in J&K's Samba - The Hindu",
+      "newsletter_summary": "Border Security Force personnel uncovered a one hundred fifty-meter-long cross-border tunnel along the International Border in Jammu and Kashmir's Samba sector. The discovery came during an intensified anti-infiltration operation following gunfire and explosions in the area.",
+      "deep_dive_audio_script": "Security forces in Jammu and Kashmir have uncovered a one hundred fifty-meter-long cross-border tunnel along the International Border in the Samba sector. The Border Security Force detected the underground passage during a major anti-infiltration operation that followed intense firing and explosions, highlighting ongoing vigilance against cross-border security threats.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRzI2aVd5M3VKeDEzdWlxVk1Sc1g1RjRjOW5MaG9GTk5SUVZyZklyaEVXblBMenBzWHBYRmhtcU1lM0RxNFI2NjV0REhOb1RObS11WURad1FYbWZPNXBVM2pRMkhnMVc5aUVaeEx3U3NaQ3lLRGNhT0hwNUU5U25YM2lhNUZvY25YcldZYlpyMTZLUFhxME5EbmdFVTNGajJmY0Y3X2g4QXJEQ1Mxd3RDZGxIbDgyYXpQRVlKZXZZd2JrQ2s2QkJfa3prWFZKV1FINzRvYWRsTGNERS11Q24tMGwwQk1nc2xJeTRlOW5rNGVnYnfSAfoBQVVfeXFMUGEtdUJaU0ZCM21QbzNrcTQ2SDc1NXJha1cxektGYnhzLXZfX0hXVjZWQkRuSTFfTXVoOUI1emdGc2lpMzNhdG1SUEFBdUhHN296NmVkQlBLc0ZlQUY2NzZNU1huQ2xCX01Fa0ZNZVBNZUtHX2E5YVgtdWtCd2hVYVJ3eUI1V2tqRFFqdnlkOXRGaU9WNHZzVVNKbDlSUF8zSTRGbC1EZHV0TXVOQ1IydHRpN1dOTlJmRDJMb08tOTc3eVpOb0NmVmM1TnFYZ0Z2aFZhcVU2NE5mbGpraUVPN0FZRUF2UUhrZjlxYzk2Z1dISk16NVFFRklFZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Serbia begins national mourning after deadly factory blast - Euronews",
+      "newsletter_summary": "Serbia has entered a period of national mourning following a catastrophic explosion at an explosives manufacturing facility. The death toll from the tragic incident has climbed to thirteen, prompting urgent investigations into workplace safety and operational causes.",
+      "deep_dive_audio_script": "Serbia has officially entered a period of national mourning following a devastating explosion at a munitions and explosives manufacturing plant. With the death toll rising to thirteen, survivors and officials are grappling with the tragedy while investigators work to determine the exact causes behind the deadly blast that shook the region.",
+      "source_name": "Euronews",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRE4tMEdkYTROc0E3MjFRcHRWck9jVElWQnE5Z085Um5TV3BCM0UtQWVhSERVbTYxcHRvcy1iTktMQjZrZVRQWE1DYXBQUmh1alZhaEVYTC1pSjBkNFVpMjhJYjdramZCcFVoYi1GcElDNlNUTDJmNEZ5YWo4U2JDcjB0ZHdFV242QXBkaG50S2xTMXNEbE9Lakln?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Nitin Nabin reconstitutes BJP National Executive Committee; brings in Nadda, retains Modi, Shah & Advani - The New Indian Express",
+      "newsletter_summary": "Nitin Nabin has announced the reconstitution of the BJP National Executive Committee, retaining senior stalwarts such as Narendra Modi, Amit Shah, and L.K. Advani. The updated panel also introduces new political figures, including JP Nadda, Raghav Chadha, and Harbhajan Singh.",
+      "deep_dive_audio_script": "In organizational restructuring, Nitin Nabin has reconstituted the Bharatiya Janata Party National Executive Committee. The newly framed committee retains foundational stalwarts like Narendra Modi, Amit Shah, and L.K. Advani, while welcoming notable new entrants including JP Nadda, Raghav Chadha, and cricketer turned politician Harbhajan Singh.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUVczSHZaOHNlUVN0YTlRZEl1NzRXVnVYcFQxWm1kRi1wTFJtYkhwVExOc3RrYnljeVhUZ1AzSmFtYUx4QTJOSGU1WWsxRE96NzlhYzBsVW9aRzQ5aXAyczR6dDd1czUtWk0tMjl6dHptcXJqdGlOc1QwcmFwOW1WUnREZWw5YnFWRWJERGFmcmxVWFAzSHpqSDZ6Y2xPcW81b0IyNmJ6QmdsaDhod2hWdVFrTXlxdWFxb0FXZjBlQzlKNFAwSDhUejlZaTdqRjVnZEhqNFd2cU85bFJNeWJSVjJ5Z0vSAfIBQVVfeXFMTVhpUE1QTndCdWFWYklMc19tMHd6blBvVmk4d0gyUDNzdWEzdTlpcGpoT2JLcDBHOFhfc25aeVRXOC16alNaTmRQY0RqM0JJYWVKYm1vLV9GYjVVWU9ZbVExWlFXYmxoV2lVREQwN21ONmZ4Ym15cmszYmFNTnM4Q2xFTk1FRUI2NVNad04zSFgteDZpcVdTSnJaZWpWX25PWGpCQ3RDM0JPVG1TWFQ2Y25hWUpNMFF1ZTFVX1FJaFNwUjBFVDNoYWRVR0pGeWFncTdBNS1pczFnbExLVE5oc2lMMVRFSjh1Z0JwMklsbFh4NUE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Five NCP-SP MLAs led by Uttam Jankar approach CM Fadnavis seeking entry into Mahayuti government - The New Indian Express",
+      "newsletter_summary": "Five Nationalist Congress Party Sharadchandra Pawar MLAs, led by Uttam Jankar, have approached Chief Minister Devendra Fadnavis to seek entry into the ruling Mahayuti government. The move follows ongoing political discussions and speculation regarding high-level opposition alignments in Maharashtra.",
+      "deep_dive_audio_script": "Political dynamics in Maharashtra are shifting as five NCP-SP MLAs, spearheaded by Uttam Jankar, approached Chief Minister Devendra Fadnavis to request entry into the ruling Mahayuti coalition. This development comes amid widespread discussions and reports regarding potential high-level political realignments within the state legislature.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdU1DMUZyd2VoSjJteU93RE5sdUcxTmZhNzJaUUE0OVBOeEhaZE9HeG9jM1ZqS3NVaE9WOHRvYVZTeTlibEhLdGJ4N0FZbjRYQnpJcHFvc1pyb3N6R1ZoN1dqbk8wWFlxcjF6Wkc3SndMM0VhQUYxQnB0cF9aTXRJSThXVkVNdkFfRnVncTRXcWZJZHZaSktDWmpmMVRyZndvZ01HckxWUEtoNjB1c0pOYzdWS1ZlOEt3dEJKRDhjbDJydmdsX0k1ZzlJOW5kMTFBWEM1UTRhVkZKaHA2U2VqZHp0YkVHTkZsXy0yalpKcGhUZ9IB_wFBVV95cUxOclpMOEppWkp2Q3lyR2JqZm9mVHFpNVAwTFpHdDhpbWVOcmh3THdwVWVkbXg5ak9IbERmR2doY0FoZUhwZVNDem9sQkkwVmQ5WTZodjhxMnpoTFhGanktd1UxOWhQRjdYbl83RW5LN0pnb2NkSVdpdUZTM2I3WVVCbklOQnNJbFRMOXdjSFZ0YmY5b0ZkNllBME1jYmJlYUQ5S3hYcTlPZk5ocUw5bnZtQXFnU0hPRGFXclVoRjRFY1pobGxoVFB3NlJXOFJscmlqZG1Ba0x1Yk5QcWZlOFFoYllvQ0g5RENMWEFBLWIzVWpIZWZreGVIeXpjb1BreW8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Freezing Temperature, 10-Hour Op: How 1,000 Tourists Were Rescued From Snow-Covered Zoji La - NDTV",
+      "newsletter_summary": "Emergency rescue teams successfully evacuated over one thousand tourists trapped by heavy snowfall at Zoji La in freezing temperatures. The complex operation lasted ten hours, restoring connectivity along critical mountain corridors after severe winter weather disruptions.",
+      "deep_dive_audio_script": "Emergency responders and local authorities successfully rescued more than one thousand tourists who were stranded due to heavy snowfall at Zoji La. Operating in freezing sub-zero temperatures, the rescue teams executed a grueling ten-hour operation to bring all stranded individuals to safety and clear vital high-altitude highway stretches.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGx6MDdBVTRpU0w4eHlaZUI2c3lCV1NFT21JcmI5LXZoV0JmQmFJUm8xNHFmemxjeHRIcVhoa3ZsOF9OSGVyZWliOU51TTFONGFCbHJfeDVQb29jeVpFdFkwS09SeHhqV1JUVENLMy1zVVI2ZjFFZkZBRWFlT2tXdjQtMWxxdkFrcjk1M3ZtbGdrVmNlX2plZU0xLTdQNGR0aUQ5bVN6ZTJ0SHdhZ2Z2SE1rbmozUVhKRzFTeXhNVm3SAcgBQVVfeXFMUFc4dEprdTdYT3BiVHk3eWNpODRObmdiTUFSdFFFNDdZdTNjekZYN3JFUzdxS1dNUE1ZazRpZzdxVFZoWUY2bGtzdmJtRy1xY0s0cThRX2lTSkN3UFZwcmFuRTJEY2N6OVVDWGxkcTJncGMtXzFVSGhiWk1iZG1vUVh3bnMxYmg3ZDNDZk9vSEs3SEt2blh3azZtX2x2NlVmRzZGcTFRYVlhcXpDOHNJTzAybDdmdTNkZDM3S0Q4NEFiZXBvLTJYckc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "Same AI Can Advise Both Sides In A Dispute; Can Be Used To Profile Judges: Justice Manmohan Flags... - Live Law",
+      "newsletter_summary": "Justice Manmohan and other legal luminaries have raised critical concerns regarding the unregulated use of artificial intelligence in the legal profession. Speakers highlighted risks such as AI advising opposing parties in a dispute and being utilized to profile judges.",
+      "deep_dive_audio_script": "Speaking at a legal conference, Justice Manmohan and fellow jurists highlighted emerging risks associated with artificial intelligence in the judicial system. They cautioned that the same AI tools could potentially advise opposing parties in a legal dispute and be misused to profile judges, emphasizing the urgent need for robust regulatory frameworks.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSG1EUTZiR1MtcHlReGxOQmstb0JjOVhBd29FSFNiUERnLXFieHYwUjRqbDJEeXZUbHdpckZVVFo2ZzlHRHY5S2x0N3ZhYVA1YmE2WEtvMjVaZm8yOWNRUTFDa25MU3Nqd2RDaWwwSzA1T1lhb0NYQnZ6QTRMeThUdWF3ZVcyQUF2ZWxDbDN3RjJLOHhacmlaZ2NmckLSAaIBQVVfeXFMUGI5SVdzZ2dYalBncmtmRFlPSWpMbFg2VlI4UHNoQkt3X2l0M2ZRaGZFd1hEeWtmT002YndzdktteFA2TDdBYnVEcTEzWlh1eG0wb1MzdW5EeVR1TVd6cW9WYjRPM0gyMm15Z0N4aHNCLUdmQVpRb1VmcE1qQWw1cXJFYTJNZGNKTUlpa1BOcFFCdGx5YXd2SGRiLVFLbUhuWDJn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion - Al Jazeera",
+      "newsletter_summary": "President Trump announced that Russian leader Vladimir Putin will participate in the upcoming G20 summit via video link. Ukrainian President Volodymyr Zelenskyy sharply criticized Ukraine's exclusion from the forum, urging international partners not to overlook ongoing hostilities.",
+      "deep_dive_audio_script": "U.S. President Donald Trump has confirmed that Russian President Vladimir Putin will participate in the upcoming G20 summit via video link. The announcement drew immediate condemnation from Ukrainian President Volodymyr Zelenskyy, who slammed Ukraine's exclusion from the high-level international gathering and reminded global leaders of the ongoing conflict.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEpyelpaeURvdm1JeUNtT01zZi1lbFRwZFdNblVTQmx3bTJ1MGxzejhfQlpSZXl4YmdiOENBSkpwVFdiVnRUMjA0WF8wcUNWRlcwT3ZzUUFjSUJaUmFKNWdZU0U2T0RheDhJZXdmeHVWQmNBUHNKVWJxZjdOdWpkQ3VnY1hEWnBHa093WkxxWDV3WTRuU1ZMTHc0Rm9NazhKQXphRVhnNVlJWklYcVRYejNuWdIBuAFBVV95cUxQRFZqWWV2VDAyRFFWNFlqYUN5aE9pajJNbjdKVm1fX1pYU0F5c3B2cVJvaVlIWXJwR1h5MGhOVjdZMlgyX1hnSkt0SmpKbE5JNGc2OXhtNVR0OXVRSTUxSEdkbG83eHhfUEw1LUZMTG5na3QwZkRmRlh4UG9YQ1dKek4zV0dPU2V3ODk3YWJSVkIxd1ZKSGIwUkhXRFJSUm1aN0VvWkJiekRYRmpaU0xzWHNKcFBGOWVl?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Eisenkot announces Israeli inquiry into Oct. 7 security failures, and other Mideast news - AP News",
+      "newsletter_summary": "Israeli political figures announced the formation of a state commission of inquiry to investigate the security failures surrounding the October seventh attacks. The inquiry aims to establish accountability as part of wider political and administrative updates in the region.",
+      "deep_dive_audio_script": "In Middle East developments, Israeli leaders have announced the establishment of a formal state commission of inquiry to thoroughly investigate the security failures of October seventh. The inquiry panel is set to be approved by the cabinet, marking a significant step toward institutional accountability and review following the unprecedented security breach.",
+      "source_name": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45Q21TbHNjVTMxUzBXdEZ2cngwTzVsemRaNFVZWFN6LVBhX2lfM1JBSUR0ZzRnWW9qcGFMMHJNWFVkdUJFOTFNcjdzWm5PQlR1Q2VfUEx1T19tMnBxUkdOVTJKZVFBWUtrdTY1aGI4ZmNrRExNOTFrS0xvZlU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Video: Milwaukee mosque shooter live-streamed attack on social media - The Times of India",
+      "newsletter_summary": "Police reported that a gunman live-streamed a targeted and deadly attack at an Islamic center in Milwaukee that left one person dead and another wounded. The incident has triggered intense scrutiny over social media platforms amplifying perpetrator manifestos and videos.",
+      "deep_dive_audio_script": "Law enforcement authorities in Milwaukee have confirmed that a targeted shooting at an Islamic center resulted in one fatality and multiple injuries, with the gunman live-streaming the attack on social media. The tragedy has sparked widespread outrage and renewed international debate regarding how digital platforms handle and amplify violent manifestos and footage.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYzRpdS1mVUNGM3FZdDRWQ1VnVFVab0RReG01dGhVZHBTWUFjQjNwU2dFSE00TWFmaXU3d19VcFBaMENhMFJxMkFHVFZ2MFRnNlpXNDFvQXZMd1puQWxJa25RQTd5ZXdLcFpaa2EyZmRBU0NzUGo3U1Eyby1BamJTcGhiX0hzYU9hbXU3aDRQLW1mV2FyRTR1V1JRZm5rSVZZWk9KbUlCcjVVMHp3RkhOTGVRX0VJcnp6Y1VoRm9xVmVnd2NFNFNMYzRjQWFTY2hsT0g5ZA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Video: Israel's Ben Gvir Sprayed With Water Cannon During Tel Aviv Protest - NDTV",
+      "newsletter_summary": "Israeli minister Ben Gvir was sprayed with a water cannon during anti-government protests in Tel Aviv amid heightened political demonstrations. Clashes and arrests occurred as demonstrators blocked major highways and voiced fierce opposition to current administration policies.",
+      "deep_dive_audio_script": "Tensions flared in Tel Aviv as anti-government protesters clashed with security forces, leading to Minister Ben Gvir being sprayed with a water cannon during demonstrations. Dozens of arrests were reported as right-wing and anti-government protesters blocked major highways for hours, reflecting deep political divisions within the country.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM1dXU1RmYVo0cjFsZnlub0ZKOWkxdTlWa1puRk93aDVjUHJFRUJTcGwzN0dlbXc2VkFPelV2aW5sUlFRbmtZdExNel9lT3h2N0VCNFpHVzZNN0tWVFZSeGwtTUFLNVVxck1GdS1Pcnp3NkdEVDJoYWo0amRQRmFZN0RlbW53SWttWDFXUXlpZV9YS3NDSkJERVpwbXozWlRhc0RTWlJpcS1CYW54SVd6a2NpNU5sMmFMWGN5UDNnNlJ3MXV3WmtReUZaNXAyWTJIamNDcmNfWjZ6bU9saDdR0gHnAUFVX3lxTFBMbW1rWEVBdnVlX2RnTGVVVVdKNWpuRTF3cnBwRldhS1lGRXFyYnFHN0swbXYtVnlKWXhlY04zZllqRlEyTndld1VLZ0hrU0NvRmR3a0NxUDJUc2VQUXdQSktRbDRXMkk1X2ZYeFVrYUtGQUUzVmFXdUFvQmQzTWpESVA4WUhPU1REc2lLV1lLX2cwRndUN0wyakZvSDBFZjAydFlsUGxkc3R5Tkhic29iNDdvZF95MzNsaG9aaGFiUDczRWRydFJyQVR0Y3RQeE10VmhpUnFYRHI0WXlySG5sZFptQUdEUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Budget 2027: CII flags over Rs 60,000 crore that could be freed up by reviewing schemes that underspend - Moneycontrol.com",
+      "newsletter_summary": "The Confederation of Indian Industry has flagged over sixty thousand crore rupees that could be unlocked for Budget twenty-seven through a review of underspent government schemes. Industry leaders recommended reallocating these funds toward productive capital expenditure and growth initiatives.",
+      "deep_dive_audio_script": "Ahead of the upcoming Union Budget twenty-seven, the Confederation of Indian Industry has identified over sixty thousand crore rupees that could be freed up by reviewing government welfare and development schemes that consistently underspend. Industry experts suggest reallocating these funds toward productive capital expenditure and economic growth rather than broad fiscal cuts.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa3pERjNtQTgxdjdiR0tVV3dSOXBTNVdZc3ZXeGE4TDJCTnVQQzRiYWRMUFJqR2l6TVA0eTFsNXZEdFF4eVdRUjRld2RjUVg4QW9ocFBlOV8wR1I5X2U4STlodmFmTmg2MmtTdGdlU0YyNC1nOF9RTFN3VFNCdW0yZWlLUWRJR2loM0hqYm9PS1lxTDdwOUN4Q2pwN1RlbGNQazdWYWtETW81Ykl4YjlWN0lYeEdMTkNlOU5ONmV0amhBZ0FtY056b3plQmRJYUlodzdYZmpwaXdpR09Td05QZVh2NzEyVkVkY3pSY2VOamnSAfYBQVVfeXFMUC03UmJmWjFCV3VXWVp2VEVmNkV4dnZ1N1pXdVNMeGl3bHFBUjBXUWtsSUwyOXFSSHZqOEhkNEsyc3Y5TlJWNHZoZHFZbTFHQXFQYUVuekgwUFF4anJJb1pURE51SGxpSmhIS1EzbzJZLXhYbGtSdFZRUllYUTROQS13TTZsVG1CUWxXUGVuOTIzbm5oOUhmVXR4TWpNOFJsQXp5YTNacVRQOTdiM3h4OE1QSkdmWGM2MjhfbWkyMlBiNkdGM0NaMHBmTUtUMW9VazVFNlQyTTJlV3BKSzF1SlFUMlJ1cjYwWUU2ZDlweWlZTVo1MU1n?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Gold's 2026 roller coaster: Prices fall 31% from peak - How often has gold crashed but still ended year with gains? - Livemint",
+      "newsletter_summary": "Gold prices experienced significant volatility in twenty twenty-six, tumbling thirty-one percent from their record peaks. Despite the steep correction, analysts are examining historical trends to evaluate whether the precious metal can maintain annual gains amid shifting macroeconomic headwinds.",
+      "deep_dive_audio_script": "Precious metals investors witnessed a wild roller coaster ride in twenty twenty-six, with gold prices plunging thirty-one percent from their all-time peaks. Market analysts are now examining historical price cycles to understand how frequently gold experiences sharp corrections yet still manages to close out the year with net gains.",
+      "source_name": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcEhxT3V6cEdDcXppNFM1NFBuS2d3X3NRZlVYd2lZUC1DNVBXU2ppQW9sMG5sbk9URkRuVEF0YnhzdC1RaWEzZmExbjhIQ3NRczhhVVUzU2JORHF6NE1sam1OS2tFZTI5SnVHU0ZhMTZxYkg1T0FwVFZNZGlobGpJcGR6UG9GcGdOWEJlV080cHRmVmxHeGxFMjJlallfTXpmd2ZETTd1ci1qT1lENDZFWEJQcWZtNldCdVhqMlRLZnpLQzdSTGNFZ1UzZ284OTUyY0dXNUJXc3pUemIxczB1Nm55aWp6UU5vOXhzYVpWc19rdEFONHZaNWkyUlNwMkVUWHVF0gGIAkFVX3lxTE9yWTZ3Q1FwSXd0cUVlU3hrenBQNU1IdkRNT3dmZUg4N0MwTzhCYzhpb3BmajE1Y19CRVNidnBuU2U5SC0wTzBhSV9HZHFBZks1Y2JOSndjMVJxeGZhSWdHTHk2YVhJNG1FUE51d2c0NTJ3MGxvbDRSLWN3WXA3QjNzcVJ5N3Y4QWtMYzV2U0pqa01GNGxuWnR5ZDVJN0QtMlVaV016LUVNVUxCS0k1eFhqTVdKRG4zazZrNXM3N1NTN2JVVnp6bGdOR0t6a21VZklxZHhZMlBqLVU3bkRzaFFEd2lZM2JmOUhudzFTc0htVUhFejBabW1JdkJNRnVPQ3pyN2NaTHVNcQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "What was behind the 13-year long RIL’s dispute with ONGC at KG Basin? | Explained - The Hindu",
+      "newsletter_summary": "Reliance Industries agreed to pay the central government sixteen thousand three hundred seventy-one crore rupees to settle a thirteen-year-old dispute over gas migration in the Krishna-Godavari basin. The mediation settlement brings a definitive end to ONGC's long-standing legal battle.",
+      "deep_dive_audio_script": "A thirteen-year-old legal dispute between Reliance Industries and state-run ONGC over gas migration in the Krishna-Godavari basin has finally concluded. Reliance has agreed to pay the central government sixteen thousand three hundred seventy-one crore rupees, equivalent to roughly one point seven seven billion dollars, through a successful mediation settlement.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNU1ta21nVm9BQWVkTlgycFczNUdQbGt1cEF0NDREOU9YVVJjanZxbWg5alNSSnVZLUh6QTNPdTFFZlFvLTg1VUNSRjhZZ0tZb0JWMXh1S1N0Rm94b21WdndGbFdZY281VExKYTI4M3VheFBlRVZKQlRkaGFrQTJ1c2RFWFZ3MGI0YjlISV9JVDRFRGNaSUJjS1JGSHBtaEQtMkItRm1iRVVaM3E4VlZ5WXVrdmdlcVZocmx2OVJicnVpaFR4MC1RU2IxU1lnMkpNRXlOTHBqTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold - Bloomberg",
+      "newsletter_summary": "Goldman Sachs is reportedly considering reductions in junior banker hiring as artificial intelligence automation drives significant operational savings. The financial institution is evaluating how generative tools and AI co-workers streamline analytical workflows traditionally performed by young analysts.",
+      "deep_dive_audio_script": "Wall Street giant Goldman Sachs is reportedly weighing reductions in its junior banker hiring pipeline as artificial intelligence tools deliver substantial productivity savings. The firm is increasingly relying on automated systems to handle financial modeling and data analysis, signaling a shift in how major financial institutions staff entry-level analytical roles.",
+      "source_name": "Bloomberg",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN3Y2cUJuQlBYYXpqNlZBTE1kOE1LcnpxMzl3bXR1VnViaHhKQVIydlJ0R2puTGVreVNteWl1VDZodGpzTnFuRXR6cGhYTFlyU0JpbGVQVzQyQjdoXzZCb1dfbnU0cy1URGVfQ2lsd1B1d0dKWkpLUS15NTQ2WUpILVdUTVpsUXIyeFFUcGx1SmtFLTN2TFZ2ZDZjQVdodDlqbjNtS1l2dkFfZlVfYUo5WHJ3NA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "How X amplified Milwaukee mosque shooter’s video, manifesto - Al Jazeera",
+      "newsletter_summary": "Media investigations revealed how the social media platform X actively amplified the manifesto and live-streamed video of the Milwaukee mosque shooter. The incident has intensified global criticism regarding content moderation and the rapid spread of violent extremist material online.",
+      "deep_dive_audio_script": "Digital rights researchers and media outlets have highlighted how social media platform X algorithms inadvertently amplified the manifesto and live-streamed video linked to the Milwaukee mosque shooter. The rapid dissemination of this extremist material has intensified global calls for stricter platform accountability and more robust content moderation standards.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOenoxZXlJanl3a3o0Q2doalJGNmFUNVJGQlhWbzgyUUZFWWFzdFpWYm45YXlkNDBUaDNiV3JBZUlxdDVhMzd3YTZKX0gyY3A3SERYenJQNEw2VVY1TzF6S0NRMWZkNU9Oai1EVG5KRExqdVVsdmh4Z1h5S3g0V0d1RnR4aDRiUGxkSUV4SmtZcHdyREVzOUZZemZubEp1VEM10gGmAUFVX3lxTE8wZXNKRWdVa3dOSFJaNC1yenFrUXYzVldyUWIxN01fbV9LLXVLZjMzWDQ5VzlXVS1BVHBabU1VUk1TWFFXd1ZIanoyWEJ0bHFob21JeGhZUFl2Ni04OHZGNV9GUi13cFNTcF8takFQNUxaM2lncFIxcUZsaXBDdlIxYjd0UjNFcVZOaDJWVFVvS0J4V1FmNnYzV2p5Mm15b1Y3cTA4M2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Trump Raises Voice In Tense Call With Zelenskyy, Urges Him To Travel To Moscow For Talks With Putin - News18",
+      "newsletter_summary": "Reports surfaced that U.S. President Donald Trump raised his voice during a tense phone call with Ukrainian President Volodymyr Zelenskyy, urging him to travel to Moscow for direct talks with Vladimir Putin. The exchange occurred on the eve of the G20 summit amid intense pressure for a negotiated peace deal.",
+      "deep_dive_audio_script": "According to diplomatic reports, U.S. President Donald Trump engaged in a tense phone call with Ukrainian President Volodymyr Zelenskyy, during which he strongly urged Zelenskyy to travel to Moscow for direct negotiations with Vladimir Putin. The heated exchange underscores mounting pressure from Washington on Kyiv to pursue a negotiated settlement ahead of the G20 summit.",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbUh0cjdBUlVxUndTTVB4a1BBOVJEZzR5LXg5NDcyWVlGX1RSQndDRm1IMUJlbkZKa1pQbDhQSWQ1bHhtcEIxVlFmUFk1eFcxVUxPaVpyaWFGR3BpdFBuLWdKbkVSVWg2NFJrU01tTTMxUDZ3eFIxOUpwaE80ZWdYVU5xY2lQemNYN1FCTjBkQjN0am1ZdDhVektyRHZyX3hTclE4WnBWMkY5Mk5rckVpaC130gG3AUFVX3lxTE9GU3IxTmtUNUMtd3VxMkRicXNmbnJ1NFEyd2xHVHFqcGN1NTVBMzFpVGRzMEhvSy1yc2xYUks1bnZhSUFzYXlKX2lyM1M0SzVVQTdPTzB1QXNEWEZ3WFV5Q1R0ZFZjVHNGSk44X2FYOThMT3dTS01qN1o4RktUVWJ6MjFqWGI4NlJ1RlhSdS1peHNadlRFNWZwY1J0UlFOVmYzR3RXUjFQYjA4NlJ4X2piVk5ZdkIxbw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Eisenkot and his coalition | The man who brought down ‘King Bibi’ - The Hindu",
+      "newsletter_summary": "Gadi Eisenkot has assumed office as Israel's new prime minister following a major political realignment that unseated longtime leader Benjamin Netanyahu. The swearing-in ceremony has drawn intense public attention, with hundreds gathering in Tel Aviv for pro-government rallies as the new administration attempts to navigate deep national divisions.",
+      "deep_dive_audio_script": "Welcome to our deep dive on Israeli politics, where Gadi Eisenkot has officially taken over as the country's new prime minister, bringing an end to the long era of Benjamin Netanyahu. The political transition has sparked intense reactions across the region, with hundreds of citizens gathering in Tel Aviv to rally in support of the incoming coalition government. Political analysts are closely watching to see whether Eisenkot can successfully bridge deep societal divides and manage complex domestic and international pressures following what observers described as a tense swearing-in ceremony.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObUFBME5iekJ6NzUtVGFhNWZYN2VocWJjZUdTMWxvVUNBc1hkSHZQaW0tMTdYblpnOEduZVZaMl81VXpjbFhabFZmYnVnUUtSOGlnWXZyZzdieEdWRUI0UGJTOTUxQzhNaWZIZDBvamZBZ05BVE9nUkFia1AwMGsxWUhHX1BFXzhJTkJGYUxTTFJQSFpEeURTbFA3dF9UdkFNMkVhN1JzMXpZT1B3a3F3RnNTTXNyX3paT182YnN6YVNkV3PSAcoBQVVfeXFMTkdWbk1DakRCODdPNnZ6SWpBdFVhc2lKMDFXd0JBWWxrWG9QVC11bklkRFBYbG1wWFE0Q3BqWFFFMjZhdGpmbGRSZXExdzBBNFo3WlIxc3MyRUFNOHdRMEI0X3RReWJPZUZiY2hVazBRZERlenlhcklBSXdCcDgtQjhRZERTVWhWNzlKcDR1SWxQcFQ3S3ZreEtzUXRnamlsYk90aWRBWGl3a1pWeXFQTXhULWZBOHNoS0Q2cDBSZERWVnRYbTNaQXAzZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang - Al Jazeera",
+      "newsletter_summary": "Thousands of demonstrators participated in nationwide rallies across the United States to honor Jacky Liang, a Chinese chef who was killed in a brutal New York City subway attack. The victim's family has arrived in the US, calling for community unity as Asian-American communities grapple with the broader implications of the violence.",
+      "deep_dive_audio_script": "Across the United States, thousands of people have taken to the streets to honor the memory of Jacky Liang, a Chinese immigrant and chef who lost his life in a brutal subway attack in New York City. The tragedy has deeply affected Asian communities nationwide, prompting widespread discussions about safety and justice. Liang's family has recently arrived in the country, publicly calling for unity as memorial rallies continue to draw large crowds in major American cities.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTnpJeHFVeWlzbVZoTGZ1TERrTHQ4ZnlPZkhHVnJ1REYzT3o2ZW5ZTXFHUE5sVjJqemFvSlU0dE45ZU9odThkenNuSDFhVkJ3OWVXSE5Fa2QzR0RrMDI1NEg1UlpCR3pZVnFFajRDT1h4WVEzcE9CMmZwcm95amNSM0xxZWNrNGxUVXVJSUlXdHphVVdyU0ZCWHAxYlVVUFFtZzZRel8yaElSRUhvZS1rdWxkaEJWZ9IBuwFBVV95cUxOVWljMEhkSGFNcFBtWmhKcDVPV0dSYURJSVVlS1c3NkpMckhOd1NPa05uUkhRRXFibmptZjRvNVEyaXBkOW5UdFVsV2YxeEVmbjZ4TWFGVmE3SlNoY21wTVA1OGdmXzVubVNSeXJvOTFpcVN2bnQzRlpqaG5MLW5yUVBheHFDanFCX0JKWlRYRC12UGRnR2JBZXZJTi16TUNxNzRTN0lPeDF6ZGhTYklRcVB3dEszWWN0U0NF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "\"Era Of Globalism Is Over\": JD Vance's Big Message Ahead Of G20 Summit - NDTV",
+      "newsletter_summary": "US Vice President JD Vance addressed Fortune 100 executives ahead of the G20 summit, asserting that the era of globalism has ended. Vance urged corporate leaders to revamp hiring models and encouraged greater employee stock ownership while highlighting the administration's hardline stance on immigration.",
+      "deep_dive_audio_script": "In economic policy news, US Vice President JD Vance delivered a blunt message to top corporate executives gathered ahead of the G20 summit, declaring firmly that the era of globalism is over. Speaking to leaders in Florida, Vance argued that the administration's approach to immigration has won the political argument, while also urging major companies to alter their foreign hiring practices and offer more stock ownership options directly to their workers. The remarks have set a confrontational tone for global economic discussions at the summit.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVR1NFcyUERVX1FwN2g2U2E0c2l2LUI3cHN6Mi04Qkk4dXFib1NhRWx3cWtmQUlFdjNRWHRjWlhkcFBBUTJIeFRHWm9VQW1oWFZQZ192SWgxZV9wQWJZRTcwN0hoaWRVUER1REwteklsQnEyaGJRSndkRXc1UGZ2S0FrRk5rSG9STWJIWFdOcE0waWdZc3Zob3RUR0ZJWFFUVXc0VmRrcnpNYUnSAbMBQVVfeXFMT3htMDNSMERibjRmN2ZYTXdpaFFUSXU0blVHck4xczZsYjRyOHFGWVVDTC03Q092ME1qU2EwQ3JmbWc2Sml5eHlQWkVXQzM1WXlqUmJiMVV6Q3BjdEZvVWNLVUp0U0puVzJsVzhkODV3c1lVSk9sZnVTcGhZdkJ4ektxNkpCcHFzZVBRM3RpSE5RX1FiZmJTOXJjbTJzSE16eUtBUnExbzJwamZsdHNLY08zMWs?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Explainer: What to expect from this week's G20 summit - Reuters",
+      "newsletter_summary": "World leaders are gathering for the annual G20 summit, with the United States promoting a back-to-basics economic agenda. Discussions are expected to focus heavily on new drivers for global economic growth, amidst notable cabinet debates surrounding international technology policies and AI chips.",
+      "deep_dive_audio_script": "Global leaders have converged for this week's G20 summit, which promises intense diplomatic and economic negotiations. The United States has signaled a back-to-basics approach to international cooperation, shifting away from sprawling multilateral deals. Analysts note that discussions will center on finding new drivers of global economic growth, although internal cabinet disagreements regarding advanced artificial intelligence chips are expected to overshadow some of the official proceedings.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 68,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "US hikes H-1B salary levels: How this raises hiring costs, affects Indian workers - The Indian Express",
+      "newsletter_summary": "The United States government has announced a hike in minimum salary requirements for H-1B visa holders, driving up sponsorship costs for employers. The regulatory change, set to take effect in February 2027, is expected to heavily impact Indian professionals, students, and green card applicants.",
+      "deep_dive_audio_script": "Turning to labor markets, the United States government has officially increased minimum salary thresholds for H-1B visa workers, a move that will significantly raise hiring and sponsorship costs for tens of thousands of American employers. Scheduled to take effect in February twenty twenty-seven, this policy adjustment is projected to heavily impact skilled Indian professionals, international students, and applicants navigating the green card process as companies reevaluate their reliance on foreign talent.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeWJqRUlvSWxYdU0tRDA3MTVWLWxVckJ0R3MwNkZZd1hrOFBNcGRuSTJERHJEQVdFbURXakt4VzNjWlRBM0xwNzNQUUxRakxjc2pQMGEyVlVRWUdlWElLUkRueG1icTJabGdFZXJIREJ4Y3JKQUxiMmxyeGFNYnBBUm8zOEFYYnNjSFNFYUZfRi1kODk2OXZsTGlFaXlnczBhQzBUbDNlaXFWeVo1TWVTUXZ1c3MzSl83Zmo5Q08ySFhndGVDT3fSAcwBQVVfeXFMTlJ4UWhtWVRDaGZ3WnVPRjlDZVdHcFVORU1LTDNINFZCSVRXUkZGdVdrUmNudU40cXZlWEJyWU1YZWx4WFNHZXBrVE96dkNIZXNMb0IwNmN2QnRVemVFUS05RFg1a1BOc1RqdXJib1FfeDJJQXlOREVYZlhXWVpxUVJCVkt2dUFrZTRRdXBzb3hwNjZIREVnUkZmRFRhR0FLZnRxUGQ4QllaMlJpcnJnU19GUXBmWDZHLXNvYlVRMV9zSjlzdnlxVzBHT3Z5?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Rishi Sunak hints at contesting 2029 UK general election, says voters' support made decision easy - The Times of India",
+      "newsletter_summary": "Former UK Prime Minister Rishi Sunak has strongly hinted at running in the 2029 general election. Reflecting on his political career, Sunak expressed gratitude for the ongoing support from his constituents in North Yorkshire.",
+      "deep_dive_audio_script": "In British politics, former Prime Minister Rishi Sunak has indicated that he plans to contest the twenty twenty-nine UK general election. Speaking about his deep ties to his constituency, Sunak stated that the unwavering support of voters in North Yorkshire made his decision an easy one. He reflected on how his local community has shaped his identity and career, signaling his continued commitment to parliamentary politics despite his party's previous electoral defeat.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaHVEZWpaakpUY2pOcEVEamxhTlFiRlRVR0Vrd1JmaDlocXZMQjV5b3Q5Y0VwNExNNEVhbG1lT3EwWEpDSlNhNTk0LWtsdWZLYzM4akFiamZnNHRjcUdSbzRqd3diRnd4ZXpWUUVaSXl1YW1NbmtwdWdvTGdJUzdaSHg4UVoxaDBRX3BoSmRycnNfaXVMM2ZYTzVBVGZNa3dkYzhnTXVxaHlFZTRCSWs1YjA2Z29fZm5XT2J2R2VRVWxfQ1RUNFdTRC0zMmtFMmhKZDhQcnhXWEQyOW95NHRuSlRpakFfMHZYNHR3SnVlam1FaVhSS0VGMXVB0gH_AUFVX3lxTE1YclBrWHJ2Nlk0VUxUSjVWV1QwLUZRbFZNY0F6Yk41bWJUQ3ZLZXFYejJYUU95aWFkdy14cUswZ1ExUF9iQWhmWUx1RzBYTTYtRTFIaTkwODFyRXhFR2dGWkpuNTNEaUZpSndVNUN3MjAyYXktejVWVGd6elkzS2xBY1B4QWxBQTh3clkwT3M3YVVKUkVNajNhcUl0UjlnYUZWMEpkalYyZmxKcUlOTERpM0hXdTVzbXZRdHFMa3BxNmZnT3UwNjgzMlTxNDRQeXBadHZoLVVia3NRTERQbkhpRGZ4TVhwbUY0aklVelZ2bjB1UWZxSjVUY0JGWVVYTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 70,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison - The Times of Israel",
+      "newsletter_summary": "Yemen's Houthi movement has claimed responsibility for missile and drone strikes targeting critical oil installations in Saudi Arabia. The attacks follow a deadly airstrike on a prison facility in Yemen, significantly escalating cross-border hostilities between the coalition forces and the militant group.",
+      "deep_dive_audio_script": "Tensions in the Middle East have escalated sharply as Yemen's Houthi movement claimed responsibility for a series of drone and missile strikes targeting critical oil infrastructure in Saudi Arabia. The military escalation comes in direct retaliation for a deadly bombing at a prison in Yemen. Regional monitors report that Saudi coalition air defenses successfully intercepted several incoming projectiles, but the renewed exchanges threaten to derail fragile peace efforts in the war-torn nation.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnFqMEJOY0tpeXNYTmdFalJXdWJUcG0xWXNqNHZMd2hRUWI2Ri0wUmNoTnJqaGtFa1RpOFV2X0o5VWNhUVdTcUhGVkJMcm1lYWJJZi1uWFB0X19yMV9JNy1lQWF3ZDFqVnhjZlV6QTV5eC1yRWRyWHBESFh0dU53MUxnNEhoWmhSWlNteVhRSGdpWVJsWFhnMXRWNTlfQ29jVmxTaC1JT0FoUzg5RHo5MW5n0gG3AUFVX3lxTFBKeThkdHBuV3BFaGZsY1RZOFdXTWk5ZzNoMEZjSXJsSnFacWg2TEtXUHFKYUFPVzByNVNMWndvenlFaGlkc09Zb19GcFpydUtYWUhqdWRFVHhyUWw1NWNiUF9VNHV6cmxFeGhndUNVQUE1VEVPdHltbnEwOWx0LXFTemRyeFMwRk5ST0tfWmtNaXZTd0dxRTFpeXNTVVhmZndoYmxQYzNBZFlLSi14aHc1WldOeXJVQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 71,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Entire police force quits after officer pepper-sprays, tasers 70-year-old woman in Oklahoma - India Today",
+      "newsletter_summary": "The entire police department in Howe, Oklahoma, has resigned following widespread public backlash over a controversial traffic stop. Bodycam footage showed an officer pepper-spraying and tasering a 70-year-old woman, prompting an active Federal Bureau of Investigation probe into the incident.",
+      "deep_dive_audio_script": "In local US news that has sparked national outrage, the entire police force of a small town in Oklahoma has resigned en masse. The mass resignation follows the release of shocking bodycam footage showing an officer using pepper spray and a taser on a seventy-year-old woman during a routine traffic stop. The incident has drawn severe condemnation from civil rights advocates, and federal authorities have launched a formal investigation into the department's conduct.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMG03anlXb3gxSXBNd2RfY2U2RU8yQVJXR2ZVenNheVRxTlJDeXJhMWw2ajRlOFdGNzVBODlMQlpkWmNPa0d6bXhjVVpJUTVrajhmS0JzUTJfM0NibG5JYk9QcGdVbDljU0tCVFJyY0JRWkNpbk13Y1lzY3BlcWpIQWZvdnlZQzJkeEZnLTRmWjdJTmFsYzlQRmxlOUlhUUh0Nmp4T2pVZjBOdV9kUEdIcEc1ZFMxVTFjWXBTQkhieTdSN05lV3NSVHZmZm9JQdIB0wFBVV95cUxNc0lWOW4zeW1nbzkxb2NYamxaQ190ZHJvNGpFb25yYVZlNjZLLWhfLV9oTHRhOUZZRkRucEoyaEJfQmZTU0RRSWNFRHA3FkJ5VFJMVURRb1NDWlU2cGgwUzlhY2pmQUdyZlpYSmJDclUxX1RyZnpVNXFJTXhubWp1ekt1QzVMU0hZMjYxbVhxdm83OUlYU0pOZjFOZ2hzazZhdzRqWDRTamtFaTlFU0N0cllFQWxza3lfc0ZsYlRZT1JZdzFMUmJ6bWUtd1RjRV9EUlA4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 72,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "US Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature - Forex Factory",
+      "newsletter_summary": "The United States Senate has approved a stopgap funding bill designed to avert a federal government shutdown. The legislation was swiftly transmitted to President Trump, who signed the measure into law after intense budget negotiations exposed deep legislative divides.",
+      "deep_dive_audio_script": "On Capitol Hill, the United States Senate has successfully passed a stopgap funding bill to avert an imminent federal government shutdown. The bipartisan measure was quickly rushed through legislative hurdles and sent to President Trump's desk, where it was signed into law. While the short-term agreement keeps federal agencies funded, lawmakers acknowledged that bitter budget brawls exposed deep ideological divides among Republicans that will resurface in future fiscal debates.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTXBYUm5hbnphTzJNVk9HaUJHTDJCUkpTOWJ4UFNnZ2VkVWJaV0ZpX1ZpVGQ2aHkzTDFpYndiMXJzUTNtUGZINUxyc0hteDJZaTM3QVd2R3AzdXlRbl85Tlh6Ti00UmJuTkN2S2J3QVdGeDd5ZlpLMTNIdHpib0tYWTgtWDRkR1YzdHZTSnFLQ0VETjNO0gGaAUFVX3lxTFBHeXF5T3NoWWZudjNlMkZfcUNrRU1BSDk1WUJ6a2JEZzYwMDdWNEswLUdYS19YNWZCeTBMQlF1NVRVRE9yT0JCNHhwU2pXUkR0ajJuLUZzX3pac1ZaT3dfdzNZbXBtN2hfaEVVUVpjSkZnc20wVVFnbkl1N3B2VThiOEpBbzFla2hvZWVxRkNWMGs2cngySlpKZHc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 73,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Tens of thousands rally against far-right AfD across Germany - Al Jazeera",
+      "newsletter_summary": "Tens of thousands of protesters took to the streets across Germany in coordinated demonstrations against the far-right Alternative for Germany party. The mass mobilization reflects growing public polarization following recent political developments and the formation of controversial nationalist cabinets.",
+      "deep_dive_audio_script": "In European politics, tens of thousands of demonstrators have staged massive rallies across Germany to protest against the rising influence of the far-right Alternative for Germany party, commonly known as the AfD. The nationwide protests were organized in response to growing political polarization and concerns over nationalist rhetoric within recent governmental formations. Civil society groups and mainstream political parties have emphasized the importance of maintaining democratic safeguards against extremist movements.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa0FCQlFnc2dDbEg3SVd0dElkN0g1TVRYaFJjNUZwZFFRVnItSGFTNlNsdGFqNnBJMTV1cEJuTjl5TkQ4blBaU0JweUR0TUk5N2ltRDdKd1pKU3lfdlZ1LWpKR00tM2I0THJCY2tNb09UclNwQzE5cXhqOVd5LWdwc0lsTjFjNUUtV1BGQ2xSazVUcWRneUxsbk9Sd1JXWVdBZjRzatIBqgFBVV95cUxNamxhcnUzaG5XVmJHdG9YdHl5dEhSOFNoeUZfblUxWk5Pa1hINTE5czBXYnVWMlpDdHBlNnVodWNtNkhYWHZkMEYzSWtBMDhfOWxYdUhScUxEeU1Jam5fWVBxV2lvWGhyUU9vWkpaWHFMOFo2RV9sSzFXdThnMmNqYm5wUncxNWpHU1l6dmVDODRVMjBWSjg1Nm52Z29rdmU0MkZPaHNxV2ZWdw?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 11
+  "current_slot": "Midday",
+  "new_stories_count": 30
 }
