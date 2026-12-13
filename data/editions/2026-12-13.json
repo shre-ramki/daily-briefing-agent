@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-13",
   "date_label": "December 13, 2026",
-  "edition_tagline": "Evening news briefing covering trade updates, political shifts, defense milestones, health crises, and international diplomacy.",
-  "master_briefing_script": "Good evening. Welcome to your daily news briefing for December thirteenth, twenty twenty-six. We begin with high-level trade discussions as India and the United States edge closer to a major trade agreement ahead of Prime Minister Narendra Modi's US visit, with US Ambassador Sergio Gor highlighting strong bilateral momentum. In Israeli politics, Gadi Eisenkot has taken over as the new leader, prompting Benjamin Netanyahu to update his social media bio while regional strikes continue. India's defense sector achieved a major milestone with the handover of the first fully indigenous AK-203 rifle, named SHER, directly to Defence Minister Rajnath Singh. Public health authorities are monitoring a rising Nipah virus situation in Telangana, where cases have reached seven alongside hundreds in quarantine, while Haryana issues strict health alerts. In domestic politics, Amit Shah extended birthday greetings to Sharad Pawar, sparking intense political speculation over potential new alliances in Maharashtra. A tragic wildlife incident shook Guwahati as a wild buffalo rampage left one woman dead and several injured before being tranquilised. In Europe, the Belgian government collapsed after Prime Minister Bart De Wever resigned following the coalition's rejection of his budget proposals. In the Middle East, ongoing Israeli air strikes in Gaza resulted in multiple casualties, while Iran's Supreme Leader Ayatollah Khamenei rejected calls to take on top Shiite authority status and also turned down a three-hundred-million-dollar US humanitarian aid offer. Meanwhile, new regulations in India will mandate SIM binding for popular messaging apps like WhatsApp and Telegram starting in January twenty twenty-seven. In corporate and financial news, a US agency investigation into Alice Huang preceded her departure from MegaSpeed, while gold prices head toward their worst year since twenty thirteen with a fifteen percent crash, and Sun Pharma completed its massive eleven point seven five billion dollar Organon buyout. In global security developments, the US reportedly urged Cuban officials to take exile or face potential military intervention, the US Senate passed a bill to avert a government shutdown, and President Trump announced that Vladimir Putin agreed to a holiday truce in Ukraine from December thirty-first to January second alongside a major prisoner swap. Finally, mourners in Japan paid tribute to Punch the lonely monkey, who sadly passed away following a parasitic infection.\n\nGood evening. We begin with a severe crisis in Pakistan, where escalating security fears and a deadly hostage-taking incident have severely damaged Barrick Gold corporation's ambitions at the Reko Diq copper and gold mining project in Balochistan. Operations and foreign investment goals face unprecedented threats as safety concerns mount. In a related escalation within the region, the Baloch Republican Guards released drone strike footage following ambushes on military convoys and infrastructure, resulting in multiple casualties and deepening the overall security crisis across the province. Turning to international diplomacy, United States President Donald Trump is scheduled to host Chinese President Xi Jinping for a high-stakes dinner at the conclusion of the upcoming G20 summit, where global trade agreements and economic governance will take center stage.",
+  "edition_tagline": "Morning briefing: India-Canada and US trade talks, domestic security updates, and global market trends",
+  "master_briefing_script": "Good morning. Here is your comprehensive briefing for December thirteenth, twenty twenty-six. Prime Minister Narendra Modi and Canadian counterpart Mark Carney have officially announced a landmark India-Canada trade deal, targeting fifty billion dollars in bilateral commerce by twenty thirty. Meanwhile, US President Donald Trump expressed optimism regarding ongoing India-US trade negotiations ahead of their upcoming bilateral meeting in Miami on the sidelines of the G twenty summit. In domestic security, Tamil Nadu Forest Minister confirmed that the escaped Vandalur tiger has been safely recaptured alive after an extensive search operation. In West Bengal, TMC MP Abhishek Banerjee's convoy was targeted with bricks and stones, leading to sharp political clashes as the party blamed the BJP for the life-threatening attack. Along the Pakistan border in Jammu and Kashmir, the BSF successfully foiled a major infiltration attempt in the Samba sector amid intense gunfire and a blast. High in the mountains, rescue operations are actively underway for over eight hundred people and two hundred vehicles stranded on the Srinagar-Leh highway due to heavy snowfall, with Sonamarg recording minus ten point one degrees Celsius. In international labor and tech policy, US Vice President JD Vance issued a stern warning against recruiting cheap foreign labor, coinciding with new US minimum wage regulations for H-one-B visa workers that could impact Indian IT firms. Back in India, authorities have tightened SIM-binding regulations for messaging platforms like WhatsApp, mandating strict linkage for new accounts from January first to curb digital fraud. Finally, in financial markets, analysts and industry bodies suggest that the worst may be over for gold, with projections indicating potential gains of up to twenty percent next year despite heading toward its weakest performance since twenty thirteen.",
   "stories": [
     {
       "id": 1,
@@ -256,8 +256,107 @@
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
       "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Modi, Carney announce India-Canada trade deal and a new era in ties - The Hindu",
+      "newsletter_summary": "Prime Minister Narendra Modi and Canadian counterpart Mark Carney have announced a major bilateral trade agreement, heralding a new era in diplomatic and economic ties. The pact aims to expand commercial cooperation and sets an ambitious trade target of fifty billion dollars by twenty thirty.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi and Canadian counterpart Mark Carney have officially announced a comprehensive India-Canada trade deal, marking a major turning point in bilateral relations. Negotiators finalized terms aimed at boosting economic exchange across key sectors while establishing sensible protections. Leaders have set a robust target of fifty billion dollars in bilateral trade by the year twenty thirty. This agreement also emphasizes enhanced cooperation against terrorism and reinforces Ottawa's strategic role in the Indo-Pacific region, signaling a renewed partnership between the two nations following years of diplomatic friction. Observers note that consumers and businesses can expect greater market access as implementation rolls out over the coming months.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZjl3OG9BWUFEQl9wOExkc0RjU1phdnRMMjE3dG9qYTZfcGVCdEFxTGNSYlR3MWlDbFh2bWhLTUZhbE10VmY5QWtlWDFMM0tneVYxNnJLN0htYUVmMXgxRUo4U2hpdkNvb3g3U284dFk2bHpKQ3ZpdktQWlBoSndhb3h2QWdPNGEwSFFOYjByTWxoV2Y2cl9sNkxyaFNzWmV2VDBIbElzVUNTRG9XTDQyaUtiTkE0UXYxdm1KQUEyNEx6TlN6NUFwSNIBzwFBVV95cUxOQ0MwbHFxMlFFUldmU1VkSXBJYVFrRS12VVZCWWFDTDgyRHoxWktudExiOXI2Z3RxaHkyQW1ncVdKNmc2dWh2aEVoNHFrNFRWS01URjVpVVRIR1lERkRVUDZUUlhMQTZTTHEzVjFMTTRnajZaeE9lWWdHeDBvTXNzdG9oM2J5b0JPM2lTaEpjMF9hamZRQXl4RjlaQWZyYjBiVEQxckRhUHVuZW91TGo0bVFWbE8zMGRxOThpeWNPbDdsWVJPY3Q0SmJOaENDMVk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "\"Going Fine\": Trump Optimistic About Progress In India-US Trade Talks - NDTV",
+      "newsletter_summary": "US President Donald Trump has expressed optimism regarding ongoing trade discussions with India, confirming plans for a bilateral meeting with Prime Minister Narendra Modi in Miami. US officials indicate that positive news regarding a comprehensive trade deal could emerge soon.",
+      "deep_dive_audio_script": "United States President Donald Trump has voiced strong optimism regarding the trajectory of trade talks with India, describing negotiations as going quite well. Speaking ahead of a scheduled four-nation tour by Prime Minister Narendra Modi, Trump confirmed that a bilateral meeting is locked in for Miami on the sidelines of the upcoming G twenty leaders meeting. US diplomatic representatives have added that concrete announcements concerning the trade framework could be released in the near future. Both administrations are working to iron out outstanding tariff and market access issues to strengthen economic ties between the two democracies.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMklGaTByVDVPbm9zYUMtdFVxcFFZZjhZMDdkdVN1SFVnV1UzUndYQWpQM2tvSzN1bE5YSzlSbWxOby1hRm9hSFRqU1I2UnpqejNzTloxdVZ5Z2daRG5TUmlXN1hkUkp1Ujd3YV9hZmpabS1aRzREN0xtRVhsYkp2V2tHRzlUdW1yZDNrZ0tGdUxLZ0NuTllwTEg1M29BOV9WMS10THB2YVFmMXJPVTNtakZrS3Q?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Escaped Vandalur tiger ‘safely recaptured alive’: T.N. Forest Minister - The Hindu",
+      "newsletter_summary": "Tamil Nadu Forest authorities successfully recaptured the escaped Vandalur tiger alive after days of intensive search operations. State ministers confirmed that tranquilizer protocols and tactical teams were deployed to secure the animal without any civilian casualties.",
+      "deep_dive_audio_script": "The Tamil Nadu Forest Minister has confirmed that the tiger which escaped from the Vandalur zoo has been safely recaptured alive following a massive multi-day hunt. Wildlife teams utilized specialized tracking equipment and professional darting techniques to subdue the big cat in a dense forested perimeter. The incident had triggered local anxiety and prompted strict safety advisories across neighboring localities. Forest officials have announced an internal review to investigate how the animal managed to breach its enclosure, ensuring accountability and preventing any future security lapses at the zoological park.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbW1wYnRCc0l4eWQwYmRIaTdxSWxxTG10T1NCaFZlWXFwWFJocDFOaU5EUFdWVDhvTWtaTjVmeHlmSG1pTWE5ZjY5WnNLbjVxOUVGX1BNYU42T0ZVMXY5ZkJtYkFnMVlzRHhXdS15UWtrVkVxLVBOZEhackZnaFQwVHRLT25YdFRpdnp4NEJMR2tLdUR6ZDUzZUs5bGZzalQ4M1AxSy1HdlN2dUtYWjNoYUFSU2VST1JBZ1RYTi12elNxNFA4V0djcXkwd3RPWlY4V29fRGtneTNvNUFxSEkxLdIB5wFBVV95cUxQVXhvYVNubDBicS1TSVZSbkpacG9JYVdaeXQ1STBhNG1SY0VpQ0FfU3lwcGJqZDlESW1BRXhMTXV0a1pPdi1aQU5HMEU5dHN6MjM1bWRjWDd0bE1fM2RZQlBUMmtoLXRWNGpjUGJlVjFTQlpwQTVwWS1LVEJUT1FHUjR1QU16czk0X1NwQ0h1M1dpamtxa1AyeVlqb3Z3MjUzVDFIZ1VXOGN0bVl3dk0zSTJDd29jRDRaM3plaEQ4ZTRiOEhZNTRsSjUwZllweEU2WHhmUFMyZ2hwQU1oVUxtVnA5dGNFRFE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Bricks, stones hurled at Abhishek Banerjee's convoy as TMC blames BJP for 'life-threatening' attack - The New Indian Express",
+      "newsletter_summary": "Trinamool Congress MP Abhishek Banerjee's convoy was attacked with bricks and stones, prompting severe political condemnation from party leadership. The TMC accused BJP supporters of orchestrating a life-threatening assault, while opposition figures dismissed the allegations as political drama.",
+      "deep_dive_audio_script": "Tensions escalated in West Bengal after bricks and stones were hurled at the motorcade carrying Trinamool Congress leader and MP Abhishek Banerjee. Senior TMC figures immediately condemned the incident, characterizing it as a deliberate and life-threatening attack orchestrated by political rivals. Chief Minister Mamata Banerjee and party loyalists staged strong protests, demanding immediate legal action against those responsible. Meanwhile, opposition BJP leaders hit back, denying involvement and questioning the security arrangements surrounding the convoy. Police forces have stepped up deployment in the affected districts to maintain public order and prevent further clashes.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVGU0TExySEM0czIwQTlBRFM5bDZlQ3dKbjB5RzhQTGEtRnUxZHZYSXN4WmdiVHlXX3lPNnBZQlNEUFVLeFBZbjhOdVpiMnp1VVM4SnJJQjRSV20wZ2ZHQ1JEUm9VdHExd2s0RmxqTVJTeHlRV1NvN1lOcGVfWlpCakFCai01Tm9pTXk4a2xYVmFzVHF6el91LVhhemJrdXk5S2Jhcll6TTl3dnVsdlBUVjZ6a1R5X1d0X3gtTlNNY0dtUFJ0MjEwenVOX2hqVUhSTlFPRXkwVzBlTEtPblNzajk5dHprZjlaclJpMklfQmrSAf4BQVVfeXFMTmEtOHN1VHloRFNWLVB0X2hiN1RPVHpzNUk4UGppaVVvY2QyOFRfcW9hcXd1djVuSDMtaXFzRUZsNVZCci0zTjhISmMwVDlMYS1rWmMyLWxsTXZXa0hFcjhvUUdRVGFJZ1daYV9DZkRzTzlGdVV6bmF3R1habUk4aXc0UlozM1luQUU4QVpoNTVKb0FxZVNNMmNtVGUtUlVKOUE5NEIycTdtc0xOVUhGbEFZUTNTUnNNUXZfWnZlN29VZDdpd1BvREtMdVNfYm8tQzI4eU5XX2ttOW53ZzZUcHc4OTc3ODJIVmdOMFZBbXpBdmZDS1FnQ205cm00bGc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Firing, blast reported after BSF foils infiltration bid along Pak border in Samba - India Today",
+      "newsletter_summary": "Border Security Force personnel successfully intercepted and foiled a major infiltration attempt along the International Border in the Samba sector. Troops opened fire and reported an explosion, forcing operatives back into Pakistani territory as high-alert security measures remain in place.",
+      "deep_dive_audio_script": "Alert personnel of the Border Security Force successfully thwarted a major infiltration attempt along the international border in the Samba sector of Jammu and Kashmir. Troops detected suspicious movement during the early hours, prompting heavy retaliatory fire and triggering a blast near the fence. Senior security officials confirmed that the infiltration bid was completely foiled, though search operations continued across the Gaghwal sector to ensure no rogue elements crossed over. Security grids across the international border remain on maximum alert amid ongoing intelligence inputs regarding potential cross-border threats.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR1h6V1hUY0lzci15aU81WjY2TWFzaWQ5ZkM4dDR0RzlNMWxQWklsWlMycFlGNkp3OFkxZ0ZQX1NJT2JxbFI3Y0VrY2dkU1J5YkRPT1hJa3BPdTl2ZDlyaUN3c3pRRGpreURrQi1XdUJFNHBKQk1JVFpGNlJPNFJ4Z3Axa1pkanByT2JPUG1rVTJabUJHbkFXNVJXOHBUSWt1bGFBeEkwZ2RoclBUSjhCQ3ZndHltOVBCS29JQjJ0VE1KRXRyWGNTZHBkQ3V1SnJJeVRDak1IQURHVkNDQVFIRlVn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "800 people, 200 vehicles stranded on Srinagar-Leh highway amid heavy snowfall; rescue operation underway - The Times of India",
+      "newsletter_summary": "Heavy snowfall near the Zoji La pass left over eight hundred travelers and two hundred vehicles stranded on the Srinagar-Leh highway. Local authorities and rescue teams have mobilized equipment to clear snow accumulation and evacuate stranded individuals to safety.",
+      "deep_dive_audio_script": "Heavy winter snowfall near the strategic Zoji La pass has left more than eight hundred people and two hundred vehicles stranded along the vital Srinagar-Leh highway. Local civil administration and emergency rescue teams launched operations immediately, deploying snow-clearing machinery and medical personnel to assist affected travelers. Temperatures across the Kashmir valley plunged significantly, with Sonamarg recording minus ten point one degrees Celsius. Authorities have advised citizens and tourists to avoid high-altitude mountain passes until weather conditions stabilize and roads are fully cleared.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTkRvZlNGVkFpZEk5ZkR6RW1ZbEp4RkJFRnlDeHJ4NkJZLUVjVGJzaUFLcElHcUc5ZlBHWGdpWjZoWEVaaEhpdTdfNnpPUk14NlJQNnl1Y0VCWFlKVGx1ay02clNVOGhXcm1xcmxkX201Z3ZORDRfUzVVVnZPVzJDSl9iLTlvWG80WTk5Y3UxTExfaHduYnBobldXRC1ZeWRKWTFHUG1VSHhfVW1VaTJrUm1XRnJwVVY3ekJjYUk5MXpObHhMb2duQjRWUnhqbGVVMW9rbWVFd01UWDJkMlBWZVZTVERwYjc2NktWUFRLUU9SemVOcl9wU2FHNXdTMHl2UEp6S0E2RXFuUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "\"Hire Americans\": JD Vance Warns Against Recruiting Cheap Foreign Labour - NDTV",
+      "newsletter_summary": "US Vice President JD Vance has cautioned corporations against hiring cheap foreign labor, urging them to prioritize domestic workers. This warning coincides with Washington's implementation of new minimum wage regulations for H-one-B visa holders, which could raise operational costs for Indian IT firms.",
+      "deep_dive_audio_script": "United States Vice President JD Vance has issued a direct warning to corporate employers against recruiting cheap foreign labor, urging firms to focus on hiring American workers instead. This protectionist stance aligns with the US government raising minimum salary requirements for H-one-B visa professionals, a rule set to take effect in February. Industry analysts point out that these regulatory adjustments will significantly increase employment costs for foreign technology companies and Indian IT service providers retaining existing skilled personnel. Congressional proposals are also examining potential restrictions on visa portability to further tighten immigration parameters.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObXkzVW1UUVFzTzNmNG93VmFDSHplRlpWYndJSXRJOF9acHpPaWxoazBYMlRJazZMeWUwN2toUXRkYUlVZXBXR1cwUHg2N3Z5M2RZXzBiTUJtRnhxSkVhR05oUVo0OFlXVXc5dFhhMDA5QUxVeWpGZUstWkhZaWZtdGNta211Ui0zSDUwXzh3clFfLVZkQ3N2bEJsSmdsSnYyMk0way0tMTUzZHl2Zl9R0gG3AUFVX3lxTE1ycXpCOUxfRzhqaTQwazh3LUhkeVpoWmZuck1tYVExZUcyRjdIdF9tc1B5cVVNWkg3S2drUmljdnVfNUZQbU1jX05YeWp1VkVGbW4xZk1GSGlQaGpXVkVORXpsT3NDR1I4amREblNFZDN3QWxXZ1dsQUhKNW1PeXhiS2FxT1hsRzN3Y2tyYW5qS1E1RnFjTXpQQUdCMHJDd1MtTGFjM1VkcjJqNUUwRF95T19DRW11Yw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback - Reuters",
+      "newsletter_summary": "The Indian government has tightened digital fraud prevention regulations, mandating strict SIM linkage for new WhatsApp accounts starting January first. While messaging apps will not cease functioning entirely upon SIM removal, the tighter binding rules mark a notable tightening of digital security protocols.",
+      "deep_dive_audio_script": "India has implemented tighter SIM-binding guidelines for popular messaging applications like WhatsApp as part of broader efforts to curb digital fraud. Starting January first, new accounts will require strict SIM linkage to verify user identities. Although earlier fears that apps would completely stop working if a SIM card was removed have been mitigated, the new mandates establish a rigorous compliance framework for tech giants operating in the country. Cybersecurity experts view these measures as a crucial step in preventing cybercrime, though platforms must adapt their onboarding infrastructure to meet the updated regulatory requirements.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZERHNjRqR0R3MzdmU3ctR1gtV05WVldKaDAteGN5b2RjTE84ZVM3NnVZdkpjUWRyeF81NlFmSHJWMVJodGlWVjlZRTlaTHM3RF9sNEhxWU9wM0xKZkJIMjBSTkNWREtTZWVyRU9RT2poTUlvR2k1Q0pxbDJRZFMtVW1acExmZWFWNFo3b0JJcnFGTkdZa0R3UmhZTmFRb3lHYk5hdWRVZ3k5R3JHV0lzbzgtY09vSzNnemJvb3g4M3BtV0xzY3h0SzNYZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "'The Worst May Be Over': Should You Buy Gold Now? What 2027 Price Forecasts Show - NDTV Profit",
+      "newsletter_summary": "Gold markets are heading toward their weakest annual performance since twenty thirteen, prompting investors to search for market bottoms. However, industry forecasts and global councils suggest prices could rebound by up to twenty percent next year, supported by steady international demand.",
+      "deep_dive_audio_script": "Gold is currently heading toward its worst annual performance since twenty thirteen, leaving investors searching for a definitive market bottom. Despite recent headwinds, industry bodies and precious metals analysts suggest that the worst may be over for the bullion market. Price forecasts for twenty seven indicate potential gains of up to twenty percent, bolstered by strong consumer demand in markets like China and persistent macroeconomic uncertainties. Financial experts advise investors to evaluate portfolio allocations carefully as market conditions transition toward a potential recovery phase next year.",
+      "source_name": "NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNG0tQllYcDB2RnRBYlRsbW16X05IeG9TWTVIeVg4cXd5eEUxY0piaWRjZkxTWTU4VlpZRnU1VkFvQjhrejlJQi1TSERNR1VVUk5fSHdPeGo1NjVPRXlTRDZNemxNRnc4R1ZQRTZfUjlndzBFTDZBZTJUZWZ4OXN5VWpLTnZualRfOUtRUzVZQnh4N0I2ZDU1ZmxGOGhXOTJPX1FOaUE2aS1LYVVVVmRqRXl0MmV6SG1f0gHAAUFVX3lxTFA5WTc5WkZWRHVaa1lYbjdCNmxmQ190VTVwVzhNQXB2WHJPMHJmRmRsMExjTWlBMEczLVlUNy1sdkZBeGtMclRxWF9ldGo2UkJiOHlCNVVEeGYyNjlnZ3lNbUlqaXZabC1yMkphWlVCeXRFdzMtWU03aUZzS2IyeERrMGhaVG02QzJyT1A2Vk9kMWNadmRjNjZ3OTVKRG94bmtpSC1TekpsTHhyS1RKRnlrVENGTUdGWEdiWUo1WGM2OQ?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Evening",
-  "new_stories_count": 23
+  "current_slot": "Morning",
+  "new_stories_count": 9
 }
