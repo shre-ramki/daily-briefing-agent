@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-13",
   "date_label": "December 13, 2026",
-  "edition_tagline": "Midday briefing covering major trade pacts, political transitions, and global updates.",
-  "master_briefing_script": "Hello and welcome to your Midday news briefing for December thirteenth, twenty twenty-six. We begin with major international trade news as Canada clinches a comprehensive deal with India featuring farm tariff concessions and investment pledges. Meanwhile, Prime Minister Modi is on a four-nation tour, heading to the United States to meet President Trump and attend the G20 leaders meeting. In domestic politics, Sanjay Jha is set to take over as JD(U) chief, succeeding former Bihar Chief Minister Nitish Kumar. In wildlife updates, an escaped tiger in India has finally been captured after an intensive eight-day search operation near Chennai. Along the international border in Jammu and Kashmir, security forces detected a cross-border tunnel in Samba amid heightened operations. Serbia has declared national mourning following a deadly factory blast that raised the death toll to thirteen. In organizational news, Nitin Nabin has reconstituted the BJP National Executive Committee, retaining senior leaders while bringing in new faces. In regional political shifts, five NCP-SP MLAs led by Uttam Jankar approached Chief Minister Fadnavis seeking entry into the Mahayuti government. In weather-related news, rescue teams successfully evacuated over one thousand tourists trapped by heavy snow at Zoji La during a ten-hour operation. Legal experts and judges, including Justice Manmohan, have flagged serious AI risks such as profiling judges and advising opposing sides in disputes. On the global diplomatic front, President Trump announced that Vladimir Putin will join the G20 via video link, drawing criticism from Ukraine. In Israel, Eisenkot announced a formal inquiry into the security failures of October seventh. In security news, a tragic mosque shooting in Milwaukee was live-streamed, sparking intense platform scrutiny. Back in economic policy, the CII flagged over sixty thousand crore rupees in underspent schemes for Budget twenty-seven. Gold prices experienced a volatile year, falling thirty-one percent from their peak. Reliance Industries and the Centre settled a thirteen-year Krishna-Godavari basin gas dispute for sixteen thousand three hundred seventy-one crore rupees. Finally, Goldman Sachs is eyeing junior banker hiring cuts as automation gains ground.\n\nWelcome back for your midday update. We begin in Israel, where political landscape changes have brought Gadi Eisenkot to power, effectively ending Benjamin Netanyahu's long tenure. In the United States, thousands have rallied across the country in honor of Jacky Liang following a tragic NYC subway attack, while Vice President JD Vance delivered a striking message at a G20 summit preview, declaring that the era of globalism is over. Concurrently, the US government has raised H-1B minimum salary levels, significantly altering hiring costs and impacting skilled Indian workers. In British politics, former Prime Minister Rishi Sunak has hinted at contesting the twenty twenty nine general election from his Yorkshire seat. Meanwhile, Middle Eastern tensions escalate as the Houthis claim strikes on Saudi oil sites following a deadly prison bombing in Yemen. In municipal news, an entire police force in Oklahoma resigned after bodycam footage revealed an officer using a taser on a seventy-year-old woman. On Capitol Hill, the US Senate successfully passed a stopgap funding bill to avert a government shutdown, sending it directly to President Trump's desk. Finally, in Europe, tens of thousands of demonstrators took to the streets across Germany to protest against the far-right Alternative for Germany party.",
+  "edition_tagline": "Major international trade pacts, political realignments, and escalating geopolitical conflicts headline today's evening briefing.",
+  "master_briefing_script": "Good evening. Welcome to today's news briefing. We begin with major international trade news as Canada and India agree to cut or eliminate most bilateral tariffs under Prime Minister Carney, deepening partnerships across trade, energy, and security. In domestic news, at least sixty workers are feared trapped following a devastating coal mine blast in West Bengal. Meanwhile, political landscapes shift as the BJP reconstitutes its national executive to blend youth and veterans, welcoming figures like Raghav Chadha and Saina Nehwal. In Bihar, Sanjay Kumar Jha takes over as the new national president of the JD(U) following Nitish Kumar stepping back. In Uttar Pradesh, an alliance partner minister broke down over reservation demands, drawing sharp political jibes from Akhilesh Yadav. Mamata Banerjee and key TMC leaders have been booked following protests over an attack on Abhishek Banerjee's convoy in West Bengal. In Gujarat, the Deputy Chief Minister promised strict punishment in a gurdwara demolition row, with four individuals already arrested. Internationally, President Donald Trump described the deadly Milwaukee mosque shooting as a terrible thing while global attention turns to his upcoming G20 summit in Miami, where Russian President Vladimir Putin will join virtually and trade deals take center stage. Business news brings us Marriott investing fifty crore rupees into OYO parent PRISM's upcoming initial public offering. In the automotive sector, Ultraviolette prepares to launch its Tesseract electric scooter in India next month. Tragically, six individuals were killed following a military helicopter crash in Indonesia. In the Middle East, Israel's Eisenkot is establishing an inquiry into October seventh attack failures, while former Foreign Minister Lapid brands violent West Bank settlers as terrorists. Protests erupt in Tel Aviv as Netanyahu supporters demand the ouster of the new government. Finally, Yemen's Houthis claim fresh attacks on the Jeddah port and a Saudi oil pipeline as regional tensions widen.",
   "stories": [
     {
       "id": 1,
@@ -806,8 +806,217 @@
       "source_name": "Al Jazeera",
       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa0FCQlFnc2dDbEg3SVd0dElkN0g1TVRYaFJjNUZwZFFRVnItSGFTNlNsdGFqNnBJMTV1cEJuTjl5TkQ4blBaU0JweUR0TUk5N2ltRDdKd1pKU3lfdlZ1LWpKR00tM2I0THJCY2tNb09UclNwQzE5cXhqOVd5LWdwc0lsTjFjNUUtV1BGQ2xSazVUcWRneUxsbk9Sd1JXWVdBZjRzatIBqgFBVV95cUxNamxhcnUzaG5XVmJHdG9YdHl5dEhSOFNoeUZfblUxWk5Pa1hINTE5czBXYnVWMlpDdHBlNnVodWNtNkhYWHZkMEYzSWtBMDhfOWxYdUhScUxEeU1Jam5fWVBxV2lvWGhyUU9vWkpaWHFMOFo2RV9sSzFXdThnMmNqYm5wUncxNWpHU1l6dmVDODRVMjBWSjg1Nm52Z29rdmU0MkZPaHNxV2ZWdw?oc=5",
       "image_url": null
+    },
+    {
+      "id": 74,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Canada and India will cut or eliminate most bilateral tariffs, Carney says - BBC",
+      "newsletter_summary": "Canada and India have agreed to cut or eliminate most bilateral tariffs, according to Prime Minister Carney. The joint statement outlines a deepening partnership spanning trade, security, energy, and culture. Both nations have also announced a dedicated task force on transnational crime ahead of their annual summit.",
+      "deep_dive_audio_script": "Canada and India have reached a major milestone as Prime Minister Carney announced plans to cut or eliminate most bilateral tariffs between the two countries. This comprehensive joint statement from the Ministry of External Affairs highlights a significantly deepened partnership that spans trade, security, energy, and cultural exchanges. In addition to tariff reductions, both nations are establishing a specialized task force to combat transnational crime and have agreed to regular annual summit meetings to maintain diplomatic momentum.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdzJjSTZNSzcyQTlvWTgydzhOZ2k0c21KamhvSzFHSkoxcW5VTlEyYW1kbG1EZS1DY2IzQ0xlS1A0YXdwN1pSOVRwcVFvbnZzUlNGNzFVOEZ1OWs?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 75,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "At Least 60 Workers Feared Trapped After Coal Mine Blast In Bengal - NDTV",
+      "newsletter_summary": "At least sixty workers are feared trapped underground following a severe coal mine explosion in West Bengal. Rescue operations are currently underway at the site as authorities rush emergency teams to locate survivors. Further updates on casualties and rescue efforts are awaited.",
+      "deep_dive_audio_script": "Emergency responders in West Bengal are facing a critical situation after a major coal mine blast left at least sixty workers feared trapped underground. Rescue teams have been rushed to the site to clear debris and locate potential survivors amid extremely hazardous conditions. Local authorities are coordinating frantic relief efforts, and further official updates regarding casualties and the extent of the damage are expected shortly.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS1huMTg4ai1BUmMzRTFjTjVjb1lNNE1va0YwY0o2ME42bU9WbUJlUE93TktEcDJ4eGRPNlM1XzVuSFBrLUdLSFVVdF9rMWh5U29ZdFpxV0ZfeEc3OTVWYi1kZG1yc055d0g3ZDNVSHZlcjkwV3RlbFhzblYtQlRVNDlmVi1lZmx4YnRMaG9GYUp2Vk9qVkdCU1lianJfazNZWW0tUmh3TUtKZUNub1VIVE1nLXdqbmZQbVVr?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 76,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "BJP’s new national executive a mix of youth and veterans - The Hindu",
+      "newsletter_summary": "The Bharatiya Janata Party has reconstituted its national executive committee, blending experienced veterans with fresh political faces. Notable new entrants include Raghav Chadha, who recently parted ways with AAP, alongside sports personalities like Harbhajan Singh and Saina Nehwal.",
+      "deep_dive_audio_script": "The Bharatiya Janata Party has unveiled its newly reconstituted national executive committee, showcasing a strategic blend of seasoned political veterans and fresh young faces. Among the prominent new entrants are Raghav Chadha, who joined following his departure from the Aam Aadmi Party, alongside celebrated sports icons Harbhajan Singh and Saina Nehwal. Political analysts view this diverse reshuffle as a key balancing act ahead of upcoming state assembly elections.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX3JzWDY4aTJfdFBtVWE5VS0xX2MxRlNNYTN3dG5SWWdMUzZsN0VRV3I0b0wtMk4wSV9tUmtsdDE5NEJybWdXMTdhQmFaZE1YejBXTmV5NkYybUNNMUpzbjNDZXdzOGNzZTdzaEI4YXRFc2x1WHpxSlc1V0JyVEVIUVZqaUlMVHdHNGJFclZOWFZ4eFpxbF9RcVVFY1FoZF9HZmRnTHA5MlLSAa8BQVVfeXFMT052VGZSLUVyNHhUVktxNFB0dE5RWkNna0NmNms4anJ1TmhKanQ2YTBUZGVUd0lFQW9FZFM3NFFSUlhXZnRQT093dWhrMFB2cXdjTThoNG1wWlB4blJJR1cwcEtNMkVOdkp1YjdDODIyUlBkNFV2WlRlbDdqU3h2V1E2VEl2YVNJWnZrM3RwSXdxQ09QOFFUTjlLM1l0T295bS1kSTAxemhxZVM4TUVEcw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 77,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Sanjay Kumar Jha is new JD(U) national president; Nishant Kumar likely to get bigger role after January 14 - The Hindu",
+      "newsletter_summary": "Sanjay Kumar Jha has officially taken charge as the national president of the Janata Dal United. Outgoing leader Nitish Kumar stepped back in a ceremonial handover while keeping his son out of immediate party posts, though Nishant Kumar is slated for a larger role after January fourteenth.",
+      "deep_dive_audio_script": "Leadership changes are underway in Bihar as Sanjay Kumar Jha takes over the reins as the new national president of the Janata Dal United. In a symbolic handover ceremony, Nitish Kumar stepped back from the top post while keeping his son out of immediate party positions, though reports suggest Nishant Kumar may assume a larger organizational role after January fourteenth. Jha emphasized that the party will remain firmly guided by Nitish Kumar's foundational principles.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZTI5ME5TOHk2dGpXNUs2cVFRRTNQVXh1dEJjdkpFM2JEaXZOT1liQm1felJ6VTZzVkt0X2cyVWl3ZlJZZlQwQzhGcWJ5X3NxLVR0OFpRT25pVmo5akZHZ0YwYndpbWpiaXljN0F0UXpBbEYwemtZSWRSTG9wY3ZfdzVsTFNDVHh1UlRNUWpjRTF4SFdQdjhmclNfbmxZV25xWC0wVVFOWXIxbEpUaUtnb3g4MjRDUWRuc1k4OVZfdEx1X3lNbnZ3MlRCdkpYRXBaWHhjZmJqRE96aE5TbE5rSTNvdFlJa1dsd3ZkXzE5cmN1THBFSlFRMHVROWPSAYMCQVVfeXFMTVdRQ1VkNXFIREV2VEdEOURVZWhZd0pVZ0JPM2ZOZjZISllrRWZCRGhwTGNBblBYMU9uc3NBWERmY3lPcFZrbF9Vcl96SlNkVEl3Q0w5eHNmSWNjajZFUTJKeGNILU1DT00ySW02OTlVMnhqQlNYeHNyMEtwdWJIZS1raW5JNkVyZU5Dc3AwdTlmSU1xZDNqelJNa29iZFg0cXdYN0MxWE53YzBvZ3RVNVRGMGxpWG42d3MycFdiVnpjME9IMWM0bV9qM1B6T054SVVPUU16OUNGRTVEa3BzSnFuNV82Uk01ekh0NHZCUzBCN3llaDZhQmdCYURtNl96dEdWbw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 78,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Video: UP minister breaks down over Nishad quota demand; Akhilesh takes a dig - The Times of India",
+      "newsletter_summary": "Tensions have escalated between the BJP and its Uttar Pradesh ally, the Nishad Party, after minister Sanjay Nishad broke down publicly over reservation demands for the Majhwar and Turha communities. Samajwadi Party leader Akhilesh Yadav quickly seized the moment to take political digs at the ruling coalition.",
+      "deep_dive_audio_script": "Political friction is building within the ruling alliance in Uttar Pradesh after state minister Sanjay Nishad broke down publicly during a press conference addressing the long-pending reservation demands for the Majhwar and Turha communities. The Nishad Party has issued a firm warning to the BJP regarding caste quotas ahead of upcoming assembly elections. Meanwhile, opposition leader Akhilesh Yadav capitalized on the emotional outburst, publicly urging voters to turn against the ruling coalition.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU0VrUTFHVmhSQmxmOE1qSnRSMC1veURCNXhkRFlxWGFKYkQ2ZGNQN1d3TnBPdWJleUY0aE1lSlV6NThVdDFLYVhCWllhZkNDVGVLamZpaE1aUnBxU2NmT0dHOVBTT0RTRDBXWmdUYWdUS2w3NnZpYng2RzV1RUs3dzVRUGNFbEVhd3ZrSDhlQWMtNTVOUmw2TXZkakwwdHZxWTJMcnhlRVplU3dkbDlfY1ltM05Vd2ZCLWZSQ0JGX3RiV2JoSnI2SGNpVVl3WmN5ZFROWllhQ3RWdzg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 79,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Mamata Banerjee, TMC leaders booked after protest over Abhishek Banerjee convoy attack | India News - Hindustan Times",
+      "newsletter_summary": "West Bengal Chief Minister Mamata Banerjee and several senior Trinamool Congress leaders have been officially booked by police following a roadblock protest. The demonstration was organized in response to an earlier physical attack involving bricks and eggs thrown at TMC MP Abhishek Banerjee's convoy.",
+      "deep_dive_audio_script": "Police in West Bengal have registered cases against Chief Minister Mamata Banerjee and several prominent Trinamool Congress leaders following a disruptive road-blocking protest. The demonstration was triggered by fury over an attack on MP Abhishek Banerjee's convoy, where unidentified assailants hurled bricks and eggs at the vehicles. The escalating political tensions in the state have sparked intense debate surrounding law and order and anti-BJP opposition unity.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3FQMF9BZTN1T1JIVVhHVlZPZ2FLTU54SGpBYzVaNXRyZVBVekxWUm1LSmhOcllnSkhPM3Brb1doREhwYnRpdVJZXzB4YlRlMmR3LUxwSVNGY1dmUDRXZTZueHNCTjMzU3hKQzRORElYNEJyVVp1VnRyOWRGdmFpU0JXRDBHdVdnR21DSkNHc2xFRUVwN3d6U2ozNlY5OV9yNHVn0gGoAUFVX3lxTE91bXBSeGVTTDhzRXI5RzZITjhOU185MndUdG5CMGdWSWt3Rm1MTzR1ek1FdEVqRmI4TDBpcFcyMFpwMm1TRnZhZjNLWU85NFZDTUFzNmtZalRka3pJM0UwT1ZSLTZwbl95THFnR0wtV0xITS1jU2JueVBrWjJaMVZMdDNpbFNBbm1MRVQ3a3BVdGdsVk5uRmI1NnJMdTU0UDMybjJxNk9WOQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 80,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "\"No one responsible for sacrilege will be spared\": Gujarat Dy CM promises Akal Takht Jathedar; 4 arrested over gurdwara demolition - ANI News",
+      "newsletter_summary": "Gujarat's Deputy Chief Minister assured the Akal Takht Jathedar that no individual responsible for a recent sacrilege incident will be spared after a gurdwara demolition in the state. Police have already arrested four people in connection with the demolition, prompting visits from various political delegations.",
+      "deep_dive_audio_script": "Gujarat authorities are moving swiftly to quell outrage following the demolition of a local gurdwara, with the Deputy Chief Minister personally assuring the Akal Takht Jathedar that absolute justice will be served and no one responsible for sacrilege will escape punishment. Police have confirmed the arrest of four suspects linked to the demolition. The incident has drawn sharp reactions from across political lines, prompting multiple delegations to visit the state to monitor the situation closely.",
+      "source_name": "ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSG9sX0Frb21nRzhERlc0cWJHakRFakFrcmluLUJGcDdxbWZoU0ExOEtRcEYxVmVQT21idFREZG5IU3Q0NlEwNVgzZnA1SENreHNvYjNJSjBjeHNuZm1TbGt5eWJRUllUcFVJWXoyR1F1Vm5yM1V0MU1mcW55NjZIWEVnSGNEdEdGV1dibE5xbXpfTjZRVHhWYWVWdFdmaTRKTmVWeVpWNE1LQWdiN25pNGpTektsTjhVbDd1NmJDY2YyeGpTTkRjVmNLYkZFUVZPSzFUa2hvQ3JNbm1VN2VkdV_DYjEtbnA4dGFUT0tIUWY0bmVfU3RRSjJEWXdhQzZJc0ZTcFBvS19OWmhNMUlHNjFDaWtBdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 81,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Trump says Milwaukee mosque shooting ‘terrible thing’ - Al Jazeera",
+      "newsletter_summary": "US President Donald Trump has condemned the deadly shooting at an Islamic center in Milwaukee as a terrible thing. The targeted attack left one nineteen-year-old dead and another wounded. Authorities noted that the suspect appeared to have been radicalized by online manifestos and fringe reports.",
+      "deep_dive_audio_script": "United States President Donald Trump has publicly condemned the tragic shooting at an Islamic center in Milwaukee as a terrible thing. The targeted attack, carried out by a nineteen-year-old gunman, left one person dead and another wounded before law enforcement intervened. Investigators are currently probing how online manifestos and extremist fringe reports may have inspired the gunman, raising renewed concerns about digital radicalization and safety at religious institutions.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkxOUWVJcTVsRmc5bG1HRm5OaktHWE4xeWV4YTFwZDFVRm82NlRqQmFIbkp1TkZsc196MmNPLUUtOHNhTVhYckwzdmM4c3RKWVZUcVpvOWJ1dHpXaWY4R3dNYmJmRjRJNUJXTnhtX0xoTVRoNVRtMTRVaGNWQlBkZEQ5aS1nSmg1UjlvZzBnVDdPaDcwRWtCLdIBngFBVV95cUxOaFc2dFBzNngwWHZkVUVGSC1QQzNUMTFIVGhJazFFRXVoSGxpQ0Q1MWFGY1MxNGhobkt4YWlTbFFrdHFlMzZ6Rm1SN1A0SkVMbEFpQnJ2c0R3NUh2Rmw3S1NLMm1zZ05lb2g1OE9YdnJBaWNUSkRXbW8xZ3ZqWlZWQ2xESFNqdmdMUFJXdnM1T3dRVUhmX2N5ZXBob3hKdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 82,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Putin On Zoom, Dinner With Xi, India Trade Deal Buzz: What To Expect At Trump's G20 Summit - NDTV",
+      "newsletter_summary": "As preparations wrap up for the upcoming G20 summit hosted by US President Donald Trump in Miami, several high-profile diplomatic engagements are anticipated. Russian President Vladimir Putin will participate virtually via Zoom, while bilateral trade discussions involving China and India take center stage.",
+      "deep_dive_audio_script": "Anticipation is running high ahead of the G20 summit in Miami, which will be hosted by United States President Donald Trump. Kremlin officials confirmed that Russian President Vladimir Putin will participate virtually via video link, while in-person engagements include a high-stakes dinner with Chinese leader Xi Jinping. Observers are also watching closely for major announcements regarding international trade deals, particularly concerning India and expanding global partnerships.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXdPZkVTMXFucEY5cE1rbi13ZWlOV2hfVVdDSFVkZm10SmlUVlJidUppOUR0LW8yN194ZGU3eXFxbTlubjl1blpxc3lIbmVhSHg4NFNwTWxISGpCdW1oN3VoYlNsSVRSWVVrWGZCeEhyRTFwUnlPSkhxQnNSbmVkTnJkTjVyT3lPQ0FIMkpvZ2pCRfR3MGRreWhreWViT1B0YVNXTXhaOC0wUVNwSE83TGFkM3RKSlNVbE4yNWpkT2tzTENaeUHSAc4BQVVfeXFMTVBZUEZFQmVWOXNaUjducEp0SDEzS2FNVFFJRFIyTTJUbG9iWE50X0dCOUtIeXBWNXpacmE2LXRuY19WT2xrZ1pRWjRWbkxqc0pENHNoOS1ZNG9IaWFtN2JZeDBYRHIzTXR6TlFxdVg5WGVVaGdnSGJIVWUyQ2NBbEFrQmhyWnR3bFF4TnV2bDcxTS1xempFalh2N0R5b3ZUaUFuT2diQ2VkQnJZQnBrWm1WaDA2bmY3czJuZ2xoc3U5bkNYN0xheGI2RW05UkE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 83,
+      "slot": "Evening",
+      "category": "Business & Trends",
+      "headline": "Marriott joins OYO parent PRISM’s IPO with Rs 50 Cr investment - Entrackr",
+      "newsletter_summary": "Global hospitality giant Marriott has joined the investor syndicate for OYO parent company PRISM's upcoming initial public offering with a strategic fifty crore rupee investment. The move aligns with PRISM's stated post-IPO strategy to prioritize organic growth and aggressive debt reduction over acquisitions.",
+      "deep_dive_audio_script": "International hospitality major Marriott has made a strategic fifty crore rupee investment to join the upcoming initial public offering of OYO parent company PRISM. According to industry insiders, this backing strengthens investor confidence as founder Ritesh Agarwal steers the firm toward public markets. PRISM has indicated that post-IPO proceeds will be channeled primarily toward strengthening organic growth and cutting down corporate debt rather than pursuing major buyouts.",
+      "source_name": "Entrackr",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTFFWNkdsMWxpTWdUZlBwdTNJZFNtSjJWSkNuYXlIMjNMVjVydGt1NGNvWk91VmZYNi1sdmx5eUhOb1lIRGhfX2JRMmNBbUUwVlhrcDFVWTJlQ2M3ZkpMMEtaQll4VlQ5ZFh4TTNLbkV3Z1NoMERQaDFrakg5cGdaVE1nZjl1M0lvQ1R1d3FzYXEwNVZoU0otU1l4WHnSAZwBQVVfeXFMTkxRVjZHbDFsaU1nVGZQcHUzSWRTbUoyVkpDbmF5SDIzTFY1cnRrdTRjb1pPdVZmWDYtbHZseXlITm9ZSERoX19iUTJjQW1FMFZYa3AxVVkyZUNjN2ZKTDBLWkJZeFZUOWRYeE0zS25Fd2dTaDBEUGgxa2pIOXBnWlRNZ2Y5dTNJb0NUdXdxc2FxMDVWaFNKLVNZeFh5?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 84,
+      "slot": "Evening",
+      "category": "Tech & AI",
+      "headline": "Ultraviolette Tesseract Electric Scooter India Launch Next Month - BikeAdvice",
+      "newsletter_summary": "Ultraviolette is gearing up to launch its highly anticipated Tesseract electric scooter in the Indian market next month. The upcoming two-wheeler promises advanced performance metrics and cutting-edge design features tailored for urban Indian commuters looking for premium electric mobility.",
+      "deep_dive_audio_script": "Electric vehicle enthusiasts have a new launch to look forward to as Ultraviolette prepares to roll out its Tesseract electric scooter in India next month. Building on the brand's reputation for high-performance electric motorcycles, the new scooter aims to bring advanced powertrain technology and futuristic design elements to the urban Indian EV segment. Detailed specifications and pricing are expected to be officially revealed closer to the launch date.",
+      "source_name": "BikeAdvice",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMy01NTNGam8ySFZNNHFjU1JtVU5vTTRVTmxIblJQckxFMUtLWngzTWtuR3U3WXQwbVdyUUdaRkkzTDF1cEltU1F3TFItRUhwYU92S3R0SldUZEFTaXZwNWN1dnNZODgyMWtZMVVsTC15Q2xjRGpIcjlwbVlZLWdPSm1jNXU5Q2p6MG1QQkFqS28?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 85,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "6 Killed, 1 Injured After Military Helicopter Crashes In Indonesia - NDTV",
+      "newsletter_summary": "A tragic military helicopter crash in Indonesia has resulted in the deaths of six individuals, with one person sustaining serious injuries. Rescue teams were swiftly deployed to the crash site to secure the area and provide emergency medical assistance to the sole survivor.",
+      "deep_dive_audio_script": "Tragedy struck Indonesia's armed forces after a military helicopter crashed during operations, resulting in the deaths of six people on board. One individual managed to survive the crash with serious injuries and was rushed to a nearby medical facility for emergency treatment. Military authorities have launched a formal investigation to determine the exact technical or environmental causes behind the fatal aviation accident.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOck5RaktBSjRLaGxkRno3VHFUQi16LUhiSUFzV3JId3BmYkw1X3NyWF9SNC1MNlhRNlBiNzd2V294NXl1aUFRZVQ0MERwTEExTjhzbWU4VDRiQ1FLQllFb25IcU9LNXBYaUY1UXhseTZDeGo2N0FPelZLeklVWGFudnVNblVuX1pJTDVmYXhTV3hPZi1hNm8tSDM4S2NGRHFxUjFFaUVxZGVrQdIBsgFBVV95cUxQdHVRaFAtRHN1SC1OeTZUQzJFT1dBT2phZThyNHpqbTlEREpOcEw2bWxoUFRhZ1EwRUp0ZTFIN0RyVE96MTNucWQzWEVWaktvazVDQWozcGJRanNYc0xsMDUzaHNodWlNU1pnMHR0YzJNYjgxTjlKaDBxTzBTN3FEWXVVS2xQMHNoTVdpRmdJVlFzXzJ4TXRQengxUnlFUkVIcnVTRDFBQXp3cGVxdUlBUnNB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 86,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Israel’s Eisenkot to establish inquiry into October 7 attack failures - Al Jazeera",
+      "newsletter_summary": "Israel's political landscape continues to shift as newly empowered leaders move to establish a state commission of inquiry into the security failures surrounding the October seventh attacks. The inquiry aims to investigate intelligence and operational lapses that preceded the conflict.",
+      "deep_dive_audio_script": "In political developments out of Israel, newly empowered leaders are moving swiftly to establish a formal state commission of inquiry to investigate the deep-seated security and intelligence failures of the October seventh attacks. The cabinet is expected to formally approve the commission, which will examine systemic oversights and operational gaps across military and political echelons. Supporters hope the inquiry will bring accountability and institutional reform.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlRVU1pBYkV2QjVYazVGTVIwVGprSUxYdFlvN2dqNnNEVmpRRkRacUdVRHcyVVFOY214SVdyMVRXNFFHa2kyRVl1X2w2TVFNbGp4c2hNdjUyUVhwbGhJRUNvR3lBdXlOYWpOampXdmJvSktvV1FOYk4yYkJpM19sRjJhQkVmVGxvRlo5U2l2dmFOOG5GdE9sVlhvQURKRXRlcnBMUnk0SllVM1ZTSTQ40gG0AUFVX3lxTE9LOFdaaU5BdGFwZDZyRGVfVXRIWkpNMEZDQ3RNOUd4STZRZTVIQWNjMkNjcFlOQ3Q5TGZjWU5jQnRGUFM1TXNqaENWa3gzX1M5Y1NLZ2pRU2F1TmVLcTZsM1g4YVdZVjB4MzZrT3FMd01fLWdWTHJ4MU1jZFVib29XaXlRMUIxRThiTHNTTU1tejdIY3RnVEJoQnR1Qkl5LVdrZjBBVW1VX2huUmFOQ0k4QkdDVA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 87,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Donald Trump raises voice at Zelenskyy in tense call, tells him to negotiate directly with Putin: Report - The Times of India",
+      "newsletter_summary": "Reports indicate that US President Donald Trump engaged in a tense phone call with Ukrainian President Volodymyr Zelenskyy, pressing him to agree to a peace deal and negotiate directly with Vladimir Putin. The call preceded the upcoming G20 summit where Ukraine's exclusion and regional peace remain major talking points.",
+      "deep_dive_audio_script": "Diplomatic tensions have flared following reports of a heated phone conversation between United States President Donald Trump and Ukrainian leader Volodymyr Zelenskyy. According to leaks, Trump pressed Zelenskyy strongly to pursue direct negotiations with Vladimir Putin and agree to a swift peace framework. The tense exchange underscores widening divides among international partners as the G20 summit approaches and discussions regarding Ukraine's future intensify.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTWhwdUlmQTV0bVlrRGNKVS1iajVFWkJPVVV4VHFvVlRsVUQ2MGdLSTR6b2tqRWRCRjNDZUFIR0VxQWYzNURnVXNKcC1fOFFJaFlCNlBteDVMM2NOSnB5QjU5dXh1NHoyV1dWVVFfYWNOV09tV3dJTk1SeUtnVjJaSHRfZDItN3lXd3dfalI5eUlwRTNoeGJmZzBOVmhCcllURlg0Z3lOc0ozVFZPTVludEd6OHVodlZJWjgwVFJGRzFnUjlOSEcxdmwyNzF3bDYxRWtLazNZaFAxTWdVNFRIWjFCNXluNDQyRklmS19aRE40UzdZNVozenNJX1FrUnBWdlVN?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 88,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "G20 summit: US downplays expectations for Trump-Xi dinner - DW.com",
+      "newsletter_summary": "The United States has downplayed expectations for concrete breakthroughs during the upcoming G20 summit dinner between President Donald Trump and Chinese leader Xi Jinping. Meanwhile, Washington announced plans to extend an existing trade truce with Beijing that was otherwise set to expire in January.",
+      "deep_dive_audio_script": "As world leaders gather for the G20 summit, US officials are actively downplaying expectations for any major breakthroughs during the highly anticipated dinner meeting between President Donald Trump and Chinese President Xi Jinping. Relations remain complex following recent semiconductor fallout involving Nvidia. However, officials noted that Washington and Beijing are prepared to extend their current trade truce past its upcoming January expiration date.",
+      "source_name": "DW.com",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV29ndGRITVgtNU5kR0o5c05lTXdiOFRGdTdzMGZNS1VDVWJlcnNlVldkM0lYVXpNX0M5Z05Tb08waGxLR3FJV3NURVF5eU5vTEloVGVhdUs3b2U0NzMyNkpBWkpub1l3V2ctOW1WY2RMSmw2cFRQVnJhU05LMXBickNLdmp0MnNYWWdGdFVHd1hvLVnSAZMBQVVfeXFMT25UTXptSjJ5dlE4Z0w5OXN5Q0VSRUR2NElPT2tHZnpVUWl5S0VhZVJtZXdRTm5OTW94Y2FDaEdLMXZMLXdPcHJMZ3JYTjhzaWFYZUdJVlpUanNEZGxpZjN3aHViMXFGZ3BHamx3Z3JWYUFFbVhIYUlnRjc1bTNkUXpSSjR2MHVKQk9PblA0bHpLeVdJ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 89,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Iran widens shipping attacks beyond Hormuz to Fujairah anchorage - Investing.com",
+      "newsletter_summary": "Regional maritime security has deteriorated further as Iran reportedly widens its shipping attacks beyond the Strait of Hormuz to the Fujairah anchorage. Several oil tankers have sustained damage from naval mines and explosions, significantly escalating energy shipping concerns across the Gulf.",
+      "deep_dive_audio_script": "Maritime security in the Middle East has suffered a major blow as Iranian-backed operations appear to widen shipping attacks beyond the Strait of Hormuz, reaching as far as the Fujairah anchorage. Reports confirm that multiple oil tankers have been struck by naval mines, resulting in fires and severe disruption to vital energy transport routes. The escalation has sent shockwaves through global energy markets as tensions in the region deepen.",
+      "source_name": "Investing.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQURDZFBaR1VObGlqYmRJOElGZkdUdU1LZ3FhSmE0WXE4VUExdUhrWGJ3c3FwUVFfNzhwVWVQd2VSbWg0cDZuX3gxY3ZDTjNGY3hRUXBEZzN6dTdpQTFiTEotWTBzMzVNRUZpVExVeWdFM1lheFJkcjdVN0ZXb3Q5RUdkY1c2M2M1NlB4MlkxSVpyUmpabU9YX1JjTzh6ZWp4bl9WYTZ0RDE4a21vMGdsZ1B4ZjBWRkZnNmJ6dERQUnA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 90,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’ - Al Jazeera",
+      "newsletter_summary": "Israel's new Foreign Minister Yair Lapid has strongly condemned violent West Bank settlers, labeling them as terrorists and pledging to crack down on extremist activities. Lapid also described the ongoing humanitarian suffering in Gaza as a human tragedy while evaluating future regional prospects.",
+      "deep_dive_audio_script": "In a notable shift in rhetoric, Israel's newly appointed Foreign Minister Yair Lapid has publicly labeled violent West Bank settlers as terrorists and vowed to take strict legal action against extremist groups. Addressing domestic and international concerns, Lapid also described the severe humanitarian conditions in Gaza as a human tragedy, emphasizing that civilian suffering does not enhance national security. His remarks signal a distinct pivot in the incoming government's foreign policy approach.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTExdmZINlNXcE5QUmpfUUFxVU03d1lwamc5ZmFpc1VfNW1VZ1pmNndpOFd3WHhrcU9qampleTBtTWZGN1poX250UkJUZWVXRUEtX3B4SzEtdWJjdzhGVlEyTXMwVEx0YXRZdDJjR1B3Q0cwSUZSMnpNMTJoeEJQUmFuM2poa3hLTkFsT094M0VCcTViMTNhX9IBngFBVV95cUxOTDQ1TkhMc0FJcDJEMTZFRnJfZGlhM2FiYnNKWl8tZVdSdVQ5aGdLRFZuTy1QOFVZRTBpVllraGdHcksta0dwLWYzc1VHeVZ0T2pDbnVQaEh6MTdMZ3JMbTQ3bi1oYnEwcGowLTZORGtQYmp2UzFZRDJXRXVaQ3dnaGtwUTF4UlJ2UktFSllaOGNpWEczaEF2U05uXzFCZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 91,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Netanyahu supporters flood Tel Aviv streets, demand ouster of new Israel government - The Indian Express",
+      "newsletter_summary": "Supporters of Benjamin Netanyahu flooded the streets of Tel Aviv in massive protests demanding the immediate ouster of the newly formed Israeli government. The demonstrations led to significant highway blockades and dozens of arrests as political polarization grips the nation.",
+      "deep_dive_audio_script": "Political turmoil in Israel intensified as thousands of Benjamin Netanyahu supporters flooded the streets of Tel Aviv, staging massive protests to demand the ouster of the newly installed government coalition. Demonstrators blocked major highways for hours, leading to dozens of arrests by security forces. The large-scale rallies underscore deep societal divisions following the recent political transition and the formation of the new administration.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTDloaEVCU3lBd3lKNl9SSHJwV05aalpoSzhTVFhGcWZjNDJTcHQxNzVOeVpkVlBFdC1MamI1MUVCWkROdFhnbFhaYWxVLUVZZVRrTlFMZFA2Z2VyWVlpY2Rtc2NTc21sRkZnZi1ONThpeXVuTEpwOF9vNFhZWUVqdE9LV05uS1VRY1gyaUtfcWtNXzV3YzkwZVdLeFRCWFBTdkt4VTRpWWVObTBjamVmd2UyVC1PMW1KdlM1QmRrY2VXNS1LTFM2cG1GdlRTdVBubkZ1QUtkTnM1UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 92,
+      "slot": "Evening",
+      "category": "World",
+      "headline": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+      "newsletter_summary": "Yemen's Houthi movement has claimed responsibility for a series of drone and missile strikes targeting the Jeddah port and a critical Saudi oil pipeline. Regional defense coalitions successfully intercepted multiple incoming projectiles, but the attacks highlight persistent cross-border security threats.",
+      "deep_dive_audio_script": "Cross-border hostilities in the Middle East persist as Yemen's Houthi movement claims responsibility for a coordinated series of drone and missile strikes targeting vital infrastructure, including the Jeddah port and a major Saudi oil pipeline. Regional defense forces successfully intercepted several incoming aerial threats near the capital and coastal facilities. The repeated strikes continue to test regional air defenses and threaten critical energy supply corridors.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Midday",
-  "new_stories_count": 30
+  "current_slot": "Evening",
+  "new_stories_count": 19
 }
