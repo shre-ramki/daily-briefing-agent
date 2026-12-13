@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-13",
   "date_label": "December 13, 2026",
-  "edition_tagline": "Morning briefing: India-Canada and US trade talks, domestic security updates, and global market trends",
-  "master_briefing_script": "Good morning. Here is your comprehensive briefing for December thirteenth, twenty twenty-six. Prime Minister Narendra Modi and Canadian counterpart Mark Carney have officially announced a landmark India-Canada trade deal, targeting fifty billion dollars in bilateral commerce by twenty thirty. Meanwhile, US President Donald Trump expressed optimism regarding ongoing India-US trade negotiations ahead of their upcoming bilateral meeting in Miami on the sidelines of the G twenty summit. In domestic security, Tamil Nadu Forest Minister confirmed that the escaped Vandalur tiger has been safely recaptured alive after an extensive search operation. In West Bengal, TMC MP Abhishek Banerjee's convoy was targeted with bricks and stones, leading to sharp political clashes as the party blamed the BJP for the life-threatening attack. Along the Pakistan border in Jammu and Kashmir, the BSF successfully foiled a major infiltration attempt in the Samba sector amid intense gunfire and a blast. High in the mountains, rescue operations are actively underway for over eight hundred people and two hundred vehicles stranded on the Srinagar-Leh highway due to heavy snowfall, with Sonamarg recording minus ten point one degrees Celsius. In international labor and tech policy, US Vice President JD Vance issued a stern warning against recruiting cheap foreign labor, coinciding with new US minimum wage regulations for H-one-B visa workers that could impact Indian IT firms. Back in India, authorities have tightened SIM-binding regulations for messaging platforms like WhatsApp, mandating strict linkage for new accounts from January first to curb digital fraud. Finally, in financial markets, analysts and industry bodies suggest that the worst may be over for gold, with projections indicating potential gains of up to twenty percent next year despite heading toward its weakest performance since twenty thirteen.",
+  "edition_tagline": "Morning intelligence briefing covering wildlife updates, diplomatic invites, defense logistics, political controversies, border security, trade policy, foreign leadership shifts, corporate governance, and financial markets.",
+  "master_briefing_script": "Good morning and welcome to your December thirteenth news briefing. Starting with wildlife conservation in India, the escaped tiger from Vandalur zoo has been safely captured alive after a nine-day search operation involving drones and elephants, and it will permanently reside in a rehabilitation centre rather than being exhibited. Moving to international diplomacy, Sri Lankan President Anura Dissanayake has been officially invited as the chief guest for India's Republic Day celebrations in January 2027. In defense matters, the United Kingdom has withdrawn its offer to sell second-hand C-130J transport aircraft to the Indian Air Force after India showed no interest in purchasing used military hardware. In domestic politics, Bihar MLA Anant Singh has claimed that his daughter's Instagram account was hacked after viral posts alleging cheating and a broken marriage surfaced just seventeen days after her wedding. Turning to national security along the border, Border Security Force troops successfully foiled a major infiltration bid in Jammu and Kashmir's Samba sector, detecting a one-hundred-fifty-metre cross-border tunnel following intense gunfire and an explosion. In corporate and economic policy news, US politician JD Vance delivered a sharp warning to top Fortune one hundred CEOs in Florida, urging them to halt heavy H-1B visa hiring practices like IBM and warning against growing economic inequality. In Middle Eastern geopolitics, Israelis held rival mass demonstrations across the country following a dramatic political shift where new government leadership unseated long-serving leader Benjamin Netanyahu. On the global economic front, US President Trump is slated to sign a major trade deal with Vietnam and host Chinese President Xi Jinping for a private dinner at the ongoing G20 summit. In corporate governance developments, Venu Srinivasan has officially exited the board of the Sir Ratan Tata Trust following the expiry of his term. Meanwhile, the Reserve Bank of India has released draft rules for non-banking financial companies requiring prior approval for trustee appointments, directly impacting trust-held structures. Finally, in financial markets, ICICI Direct has released fresh stock picks including Sudarshan Chemical, ITC Hotels, and State Bank of India, projecting potential gains of up to twenty-seven percent.",
   "stories": [
     {
       "id": 1,
@@ -355,8 +355,129 @@
       "source_name": "NDTV Profit",
       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNG0tQllYcDB2RnRBYlRsbW16X05IeG9TWTVIeVg4cXd5eEUxY0piaWRjZkxTWTU4VlpZRnU1VkFvQjhrejlJQi1TSERNR1VVUk5fSHdPeGo1NjVPRXlTRDZNemxNRnc4R1ZQRTZfUjlndzBFTDZBZTJUZWZ4OXN5VWpLTnZualRfOUtRUzVZQnh4N0I2ZDU1ZmxGOGhXOTJPX1FOaUE2aS1LYVVVVmRqRXl0MmV6SG1f0gHAAUFVX3lxTFA5WTc5WkZWRHVaa1lYbjdCNmxmQ190VTVwVzhNQXB2WHJPMHJmRmRsMExjTWlBMEczLVlUNy1sdkZBeGtMclRxWF9ldGo2UkJiOHlCNVVEeGYyNjlnZ3lNbUlqaXZabC1yMkphWlVCeXRFdzMtWU03aUZzS2IyeERrMGhaVG02QzJyT1A2Vk9kMWNadmRjNjZ3OTVKRG94bmtpSC1TekpsTHhyS1RKRnlrVENGTUdGWEdiWUo1WGM2OQ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Escaped tiger in India captured alive after search involving drones and elephants - The Guardian",
+      "newsletter_summary": "The tiger that escaped from Vandalur zoo has been successfully captured alive on the ninth day of an extensive search involving drones and trained elephants. Wildlife authorities confirmed that the animal will not be exhibited in any zoo again and will instead spend the rest of its life in a dedicated rehabilitation centre.",
+      "deep_dive_audio_script": "Wildlife authorities in India have successfully captured an escaped tiger alive following a massive nine-day search operation in Vandalur. The intense hunt deployed modern drones alongside trained elephants to track the big cat through difficult terrain. Officials have confirmed that rather than being returned to regular public exhibition, the recaptured tiger will live out its remaining days in a specialized wildlife rehabilitation centre. The incident has once again sparked vital discussions among conservationists regarding human-wildlife conflict and the underlying environmental pressures driving animals out of their natural habitats.",
+      "source_name": "The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3pLeVRCZ3ByRFo1RHFFR19kWU5QNC1sU0N4X29DMmxqelAtaVhoY1lPOWg5TWtDQ2d5NmFIdnEydjE0WjNQWjJ1YXYzRGRaWTVjNlRfU0VKZmk3cVlIVHFXM0lRVko2aVpWSlVTVVdXX0s3SHYtdEJFY0RVX09jVUpqT0RuSzBZaXpGeEJfMGJvZkU1dmJkT3h1aDhXU3Zub2FFV0RFSTVfcEhkN3NKMG1hcXFRNUJZNnd1d0c3QWlFaUVDZ0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Sri Lankan President Dissanayake to be chief guest at Republic Day 2027 - The Hindu",
+      "newsletter_summary": "Sri Lankan President Anura Dissanayake has accepted India's invitation to serve as the chief guest for the country's seventy-eighth Republic Day celebrations in January 2027. This high-level diplomatic visit underscores strengthening bilateral ties and strategic cooperation between New Delhi and Colombo.",
+      "deep_dive_audio_script": "In major diplomatic news, Sri Lankan President Anura Dissanayake is set to be the esteemed chief guest for India's upcoming seventy-eighth Republic Day celebrations in January twenty-twenty-seven. New Delhi extended the formal invitation to underline the deep historical, cultural, and strategic ties shared between the two neighboring island nations. Analysts note that this high-profile visit will further cement diplomatic cooperation and trade partnerships across the Indian Ocean region. Preparations in the national capital are already underway to welcome President Dissanayake for the grand national parade.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaVpHSm5VaDROdmhaU1FsMDJVUWNMVHU0SUg1YWRzTnNKWF8wZnFwbzFPVmJ6VGpXUmdVQlFBMGZSQ2syN3JBNlVHTW11SmNoX0w0c1pZVmhFcXBMMlpITEpPRl9vd0pldTUyeUo0UTJUUkpzY0pSTVRhSmlha2Iwa1JzZWFRMF9JcXNTSzFiWTIwMC1wejRJMVZFQlVSODZ0UFhvSUhmbE9YTjhIdzBycUMtaVZNZmYxRDlCanN1RHA2Y3YxUURtT0Jn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "UK withdraws offer to sell second-hand C-130Js to IAF after India shows no interest in used aircraft | India News - Hindustan Times",
+      "newsletter_summary": "The United Kingdom has officially withdrawn its proposal to sell second-hand C-130J transport aircraft to the Indian Air Force. The move follows a clear lack of interest from Indian defense authorities in acquiring used military hardware for fleet expansion.",
+      "deep_dive_audio_script": "The United Kingdom has officially pulled back its offer to sell pre-owned C-130J transport aircraft to the Indian Air Force. Defense sources indicate the withdrawal came after Indian military planners demonstrated zero interest in procuring second-hand aviation assets. India has increasingly focused its defense procurement strategy on indigenous manufacturing and brand-new military hardware acquisitions rather than legacy platforms. The decision effectively closes the chapter on what was previously floated as a potential defense surplus transaction between London and New Delhi.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNDlEN3VibFgtM2c3WUJTZEpaTFJMQ2ZBU1FmT0V3RkpBckFoRFdMM0k4MU5CZElZZGZ1MTN2d2dOdlVWVzJPQnExU3JYSGljYkdpNVFteUJKUlpqbHZJLTc4Z2E2WFpWVHl2cTNXbFZXdGRKQnFiZk9NQUw3dGpYS2ZLYmxUaGliSXdBMnhwWFFTa3UzZ3haaFZfS20xeTg4dVQ2dTUwTFN1dE5hcUpfYk14akgtZ0tMQUZsWWJRR1JSdWNNdzZGV01KNUlwaGh5N3VKQzFGaU9QcTdOd0ptVzZqWk1Jd1ZKMGlwUFRrQnBzaExGU1HSAfsBQVVfeXFMTUx2RVktdE5KOTVYRFBjMU9MMkdTWEE1bDRZbTR3LUM4aDBSc3pLSVVjdTZobUJQSXFCZ2VKcFpUbWRzMmYxLVREV0s4QU44R2dGRGs0M1VsZ0NYS2VPN1NGN000QlhtOS01WHRDUFVYN0tmcjZOZ19MWE5wNFZBaUFrTVNxaHhVcmE4Ty1hc3JTYVEzOEtZTmRrVFZuMGZEZ0NfZm1uNXhOeVhtOHJab1M2dnNYcVVJQlNYWUEzc05rZ1lkZGdrVnRBTHFmbnFJQnJFcE9nVTNKdHhkY0dHYWN1Z2YycHNjOGZNMXpnb1ctbUxVOFhfU0VmUVE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Husband cheated: Posts from Anant Singh's daughter's Insta, MLA says account hacked - India Today",
+      "newsletter_summary": "Bihar MLA Anant Singh has stated that his daughter's Instagram account was hacked after viral posts alleging marital cheating appeared online just seventeen days after her wedding. Family representatives have confirmed that legal action will be pursued against the unknown perpetrators.",
+      "deep_dive_audio_script": "Bihar politician Anant Singh has strongly denied viral social media rumors after unauthorized posts alleging marital cheating appeared on his daughter's Instagram profile. The controversial posts surfaced just seventeen days after her high-profile wedding ceremony, creating a massive stir online. The MLA's office quickly clarified that the account was entirely hacked by malicious actors, and local authorities have been notified to take immediate legal action. Family members have urged the public and media outlets to respect their privacy while cyber experts investigate the breach.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNDBvdi1nRWlVODY3azRQV0JQSnBuUVU0REx5dTFjY21pWHcxNUVOdEFlb2RvaEtDYjk1WEc0bUpUV0dxQU83ek5ObXBaNzNrR3ZMZmJ6d0R5VnFPN3VZUWludkdJX1BGWkZldkczdEZES0NKcHdDRkFfWHBhRnh0ZGZRdll1UjFJX1BCTU80THNsRGNGdU1INDg2N0Z3STlidlRHd0pVSEN1aWRhMUNUOW5WSmRhVTFydWdkYU90NmlJckw2SnpzRDZOVGxJbVRPdG11WktUZ0JDTExHUkhmMVJR0gHnAUFVX3lxTE1PZVJ0NzVfamFla01PakhjVUFwYVd4UXpEY2pMaXViMlBzMFRUR2d0ak1XU0VuQkdUdm5KMVJrLWdkYm1ZVFJ0UGFHb2p0VVMwbURuRk9GNkpfdjc4cE1ILTdwSmdCdFVvLXJDWHRjRHd3d0VmVEhvZEtfUkozdWJTN3YyMmhUbjkxT3piLWRHd093NXdvZFVJMUdQY1IyNk1HRG4tUlh6SUxNNWNaOGtVUEE4OXdLd0QxNTFaWmlWRzRmVkljYUdBbkZXXzJCaG5FM3pwQlhBVlE4a0htUVgyaUlqU2phaw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Infiltration Bid Foiled On Pakistan Border In J&K's Samba. Then An Explosion Is Heard - NDTV",
+      "newsletter_summary": "Border Security Force troops successfully foiled an infiltration attempt along the International Border in Jammu and Kashmir's Samba sector. During subsequent search operations, security personnel uncovered a one-hundred-fifty-metre cross-border tunnel following intense gunfire and explosions.",
+      "deep_dive_audio_script": "Security forces in Jammu and Kashmir achieved a major breakthrough after thwarting a heavily armed infiltration attempt along the international border in the Samba sector. Alert Border Security Force personnel engaged unidentified intruders with gunfire, followed by a mysterious explosion near the fence. During expanded search sweeps across the area, troops successfully uncovered a sophisticated one-hundred-fifty-metre cross-border tunnel used by operatives. High alert has been maintained across all frontier outposts as intelligence agencies investigate the infrastructure network.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVjlwa3IzaWZ4SFFPRG1fQkZ4ZW5HZWlybDA0cnh2TmtEOTBEUlZXR0VnZ1BlQVY4cDE5YWhYZG1ZMjI2dzlPcHg0STROUXN5U3prLUZLaGhRSmdEb0ZhQmJFWS1PWW9tZ1FuSjFKUE1uT2Z4U01uMEFjdVQzZEo3VVJyaERydGhoTjBWanNOaWdleGg4bGp1X0VxLTBCcWJwc0E3MkhMUlJUbk9EcWdCV01lSFNGd9IBvgFBVV95cUxPZXpBVFNjVHM5cDI0Uk0xNGRaeDRiYTd0b1FTRUszZWQ0cTYzejJZOTVEM00tNUFJQmR5VGVIVjQybllEUTE5ajNnc2pqakhkbC1kWDN2VnI1NU9sY2xiYTktWXV6QUhoSThkNGVtVXZveHI3c1BnVDluc3AwZkFmR2pJek9SLU4yRElEcnFSZjhoVVZnZ3FHb25yTmhxX180R1J4Tm84VmpuLTBGNGpjYjVnZjI1YzNNTVRJaVdB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "JD Vance to a room full of top CEOs in Florida: Stop H-1B hiring like IBM, congratulates CEO Arvind Krishna and tells, I do not want IBM to be ... - The Times of India",
+      "newsletter_summary": "During a meeting with Fortune one hundred executives in Florida, US politician JD Vance criticized heavy reliance on H-1B visa hiring. He specifically singled out major firms like IBM and warned corporate leaders that growing economic inequality could fuel domestic political unrest.",
+      "deep_dive_audio_script": "Addressing a high-profile gathering of top corporate executives in Florida, US political figure JD Vance issued a blunt warning against heavy reliance on H-1B foreign work visas. He specifically called out major technology firms like IBM while discussing domestic employment practices and wage stagnation. Vance cautioned business leaders that unchecked economic inequality will ultimately trigger severe societal backlash and political instability. The remarks have sparked intense debate across Silicon Valley and corporate boardrooms regarding future workforce strategies.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQQTExaTJDVXI2MUpYeFh4SF9kVmlYd1dMdWZmVkdJdVd6NzI2YlhEUnhEenlxZ0hhYnJEekItUWI5T09GUUpVYnFaaEhGLUJtV0NIeUNXcHJfZXNDbjlZOUZBb1U5RmpEczFPR3BZM2drZXpmQVd0WVMtcmJqNjdfSUhqRkhFZzdLLUFlS3NOMTgtamg1dkhRRW0tVmZSaU5JZmtWVjF0QUFUWC1VZEwzYldBcUd3eGs3b2xTcDRGWkp6NTJTSFRxamR6YmZmbXVoTU1kSXd1TGZPeURqNngwZ0NlUjkwSFMyTDJlVHk5VkNCWl9JUmpmeXFlQ1dLOFFycEFCcG5VOTdFRWNYOEQ1Q2E5cDJ4N1JxTkhYclVYVnZ2cVdOVEc5UGdScHdjSFhweTZYTDh1REI0V2JMak1NLVBLQTl6UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Israelis hold rival rallies for and against Eisenkot’s new government - Al Jazeera",
+      "newsletter_summary": "Thousands of Israelis participated in competing demonstrations across Tel Aviv following a major political shift that unseated long-term leader Benjamin Netanyahu. While supporters celebrated the new administration, right-wing factions blocked major highways and protested the transition.",
+      "deep_dive_audio_script": "Citizens across Israel took to the streets in polarized rival demonstrations following a dramatic political upheaval. The demonstrations erupted after a newly formed coalition government successfully unseated long-standing leader Benjamin Netanyahu, sparking passionate celebrations at Hostages Square. Conversely, right-wing groups organized fierce counter-protests, resulting in blocked highways and dozens of arrests by law enforcement in Tel Aviv. The intense political friction highlights deep divisions within the Israeli public as the new administration attempts to consolidate power.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWVCcTVaVXdyNlhaazYydnh1M1lIZXFINUhROHFOVDRGX3Y1clFScHBwYUdFUW1GVWkydXFDSEd2YkRSVTE2Zy1GYlhwS2tCUXV0dWQzYVdGeFFkVE9JYVFJUHVtOTZOOHhlbHpLZHNlcHoxZGQ3Vi1TUG1TeXJxQWstWUtqbHlKT3JoS1VwbVdrdUZCQjZBb1pwWkRvWWVpX2djWHNCbVdjSXF2VEI00gG0AUFVX3lxTE5VZWZnY1ZFYTBFcXl5cEhGMm9DdUlzNExNNkpWd3c0Z3pFcHc5dEZxT3pwY2ZpVk9xR0FxZ09USTVuRnF3emRGTnBXOVdseVBqVEtrQkNJSS1iamNySndxUUpTWjlXUG5kbTVRMm1TNUtnNUhmNnFGajJhV2x2dEhQS0hmVktUSldVN1F5a0lNazN4bHNsRVRmWU5FeW91dzhYNWZla0dwV1VpWGJrU3o1YU5WMA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump to sign Vietnam trade deal, host Xi for private dinner at G20 summit; India announcement possible - The Times of India",
+      "newsletter_summary": "US President Trump is scheduled to sign a bilateral trade agreement with Vietnam and host Chinese President Xi Jinping for a private dinner during the G20 summit. Diplomatic observers are also anticipating potential policy announcements regarding India during the high-level international gathering.",
+      "deep_dive_audio_script": "International diplomatic circles are closely watching the G20 summit where US President Trump is slated to sign a substantial trade agreement with Vietnam. In addition to commercial pacts, President Trump will host Chinese President Xi Jinping for a private diplomatic dinner amid ongoing technological frictions involving Nvidia and semiconductor supply chains. Foreign policy analysts suggest that special announcements concerning Indo-Pacific partnerships and India may also emerge during the summit proceedings. The high-stakes meetings are expected to shape global trade relations for the coming year.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdVRZUFpVdW1YNWxUSjM0QnhzODhfT2piRUdpMTkwWXJwRE1iRVFZbTRoaVFBd3BscklMMVVhZTNpVnBuMmtyVUNWWEdiaUFMVlBmTUQ2SmpRM2pzQWVsbm9BTGdrQzdiTGw2ZmI5eXZEVUg1ZzN0RjhBeVkzSmkxV3dFTHNtODFNczZZNk9RMFNiMFRPQlZvSkZxSDhpeU1LVEdKa1VXZGlIUHVXdUFzb2lBRjFjdHpzYXdGSDZlX3lJbWRWSkhMcTh1azk4RXl4bWhlSFZ2ZEsxX0dOV0F0X1dqaEpkVHdJTkhZRTZycHAxRFdzLU52SzRhQm1sQVdzLWfSAYcCQVVfeXFMT0phVzFfR0pwWnJWeGdLaG50SXl5LXhzSmR3MTBYb2tyVFBjMEZhZGYyNHVNVVcyaWZEV3FjVWRucWVYWnVRaklBQ1pNOUxfcDg5Wmp0UnF4NFhJWlBJWkV4T0E0OUtMTG9rV3BUUHAzYWtxMER5aU1FX2U0SjAxZTJrVk9yMlhGRnJKVUhEcF9zNzFDX2lQMmdBYlcyS2ZDc1E2STNzOGNHTlpVWHAwcER3ZUNiX1JKdU1BX3kzSE1keTRiM190MTVEQkUwTEgzclVaVU1VY0hzQUIzUDBwRzdCQWNfV0Z1ZVZQclBPZTJtV0RKb3JTZU1UTmJ1WXRHS3otOTZ1cnc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Venu Srinivasan out of Tata Trusts' SRTT; name removed from trustees' list - Fortune India",
+      "newsletter_summary": "TVS Chairman Emeritus Venu Srinivasan has officially exited the Sir Ratan Tata Trust following the natural expiration of his term. His name has been formally removed from the updated roster of trustees amid broader discussions concerning conglomerate governance.",
+      "deep_dive_audio_script": "Corporate governance at Tata Trusts has seen a notable transition with Venu Srinivasan officially stepping down from the Sir Ratan Tata Trust. The departure follows the formal expiry of his tenure as a trustee, prompting updates to the organization's official roster. Srinivasan, who serves as the chairman emeritus of TVS, had been a key figure within philanthropic boards. Market watchers are analyzing the broader implications of these structural shifts for group entities and future leadership paths.",
+      "source_name": "Fortune India",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTklyQWZRSzZDOXVlWmNDU3lHNHVSRkx5dllWbGlRSlRUMElYQmFFQ0VheHY2X2J3MkpXXzQ0SjFSUjNPY0s4SzdubHA2V1VvRGJaQkt1TlV0UXpJTWZ3VER2VjRmX0FobFFIVUhzODBBOTM2RDVSYmNXOXZ4M1BEeUxYNHQxTnVEX0FQdjJmMVdkb2o1OW4yMThXU2loQVJaNHdaZDVlbWdKNlhycVpVTU1PZG9wanJXdzlDUUNB0gHLAUFVX3lxTFBoTHluaWo4S0NFQWZ2dXlnS2pOMWZfajFnSHRVejBramdfUGF0YnF2RlpxMThURi1aSXRIWGptVnBaNXM2TXd6NVBxb21vbkZyNk5sUjY1Rk55ZGFPb3E4UHp1LXU2T1FTMWNWa2U3M0VqNHZhZ082SVM0TVo0YjhxTDNCYWNIclUwV0xTSUllbjNPeVFwUzZ1QlJnM2FRSGplVjJKdjdVb3FjNTJPQklqdzlMWTdtVGJUUF9LSEQzbnFaMWxaeV9Ba3lF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains - Livemint",
+      "newsletter_summary": "Brokerage firm ICICI Direct has released a fresh portfolio of nine recommended stocks, projecting potential returns of up to twenty-seven percent. The selected equities feature prominent names such as Sudarshan Chemical, ITC Hotels, and State Bank of India.",
+      "deep_dive_audio_script": "Turning to the financial markets, brokerage firm ICICI Direct has released an updated list of nine recommended stock picks offering potential gains of up to twenty-seven percent. The curated portfolio highlights several strong corporate names including Sudarshan Chemical, ITC Hotels, and State Bank of India. Analysts note that these selections are positioned to benefit from improving earnings recoveries across key domestic sectors. Investors are advised to evaluate their risk tolerance and horizon before aligning portfolios with these brokerage recommendations.",
+      "source_name": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSFJHRk53N09PSHcwY3pDWkQtZVpZOUpuQ1BjU09jZ1YxelNFUWMzVWdpSFRDWkRjNkZsTG9FenRnTURVOVZLWDc4SlpISGlwRGFER1pQSUtyVy1aR0lDZUU1QkVRWHp3Zm9OT25sMThhMjk2bm93ZTZDckNuajZlMGxwOHRXS0ZWeV9GWFhBb0VDN3YzSXhhNHEyYzJWWGF4ZTVvWkJ0SVE1T2NtQ0xFUk40U3dZekMwZ1FPcjNoNjVFekZUSjhtYzJfdUJ5cnR3UGV3YUdvOUYtbzdwNGJiNnhmTjFCZjYxSWdBNUs4OU1vVHFncW1qYlNUcEZJei1DdEtEUVhueEVZU2w10gGSAkFVX3lxTE1fMlJyV1MzNGY3WUJWSFJTVVlzYnpFUktUT3o4OWRGQkMzM0IzeDdxQU5xM3JheGloS1ZWQlRseWhlRVBfOU91YmNSM1VfV1NpOHp5RHdVNmxDanZ4UmFJcFVoRmtUTHNNTlc4b2F6TV8yajNqdk1LLXVqd3BDYzNSdmFzNU1KV0RySzNyalhnM3d1cVdmejBLZHpRUktOZmZGLTctdGpqSzdYdzZLUENHMzZuQzZ3b0VaZHNGMm03NmxTS0NnUHZXTlo3NEFwRURZZ0RFTndsYmRZWDROcDJKX3A5WGpIWGNwWkk1TTU4bjZrWXBfVHFOSzZOM2pIOElQOVlXSndqU0ZwTHIxc2k1d1E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "RBI's draft NBFC ownership rules: What they mean for investors and trusts - Business Standard",
+      "newsletter_summary": "The Reserve Bank of India has introduced draft guidelines requiring prior regulatory approval for appointing trustees in non-banking financial companies. This tightening of ownership norms places complex trust structures and ongoing corporate disputes under intense regulatory scrutiny.",
+      "deep_dive_audio_script": "The Reserve Bank of India has proposed stringent draft ownership regulations for non-banking financial companies that mandate prior regulatory clearance for trustee appointments. The proposed framework places complex trust-held corporate structures under rigorous scrutiny, carrying significant implications for ongoing governance disputes. Financial experts point out that the rules aim to eliminate regulatory blind spots in shadow banking ownership. Stakeholders across the financial sector are currently reviewing the draft guidelines to assess compliance impacts ahead of final implementation.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEFwVXphZWhNWklzczEzRUoyUjBxdUt4a1F0MDhiZ0dveUFYY0l4SXR4VWF2WUJoR1l6V1MxTHhOaDF3d18tR0c3UXpkZHRuZTN5X3prZlBfZWtyTEhSZXN5Rk5sVTJKU18zMjlhekYyb2NOZU96UDdmQTQ4Y0dNakY0c2Mtb1lKQWxOcjhJRmFVejVYUjFrdDhTbE50cnp2eVIyc2RjQllScXd5X2tfemdNNzVsLUZJYk5RX0NDel9OYXQwWjBQUW8tZEtqR1QzeThuQm1kNNIB3AFBVV95cUxQVi1LRmZIdkNWTG9SNEtzOGtYRjgtcG9EOWRIdENsaFIwbjNJT0R3Q1puTkprRU1BcU11SmlPZ0FWamMtNkJoYm9aTnZueVlwWVpGbm5JUHBESHZsbGFjeWIxLWVXSTlrUUIwV1F0UVRtcDNFVTNpNXZmd1lMTTExYmc3cFBpUmxxM2YyRlY0YU5jZG44VnN2QlQtdHVPbzBCRmVSU2piODVydS1vNE9teFhpOG9CVm9GbHR5WFM1REJtTkVONWl3anlTc3NmV3BlanBKWlQtWHVzMDNk?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 9
+  "new_stories_count": 11
 }
