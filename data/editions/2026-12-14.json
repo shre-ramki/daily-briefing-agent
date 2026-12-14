@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-14",
   "date_label": "December 14, 2026",
-  "edition_tagline": "Global developments from Serbian factory explosions and G20 geopolitical friction to domestic security controversies.",
-  "master_briefing_script": "Good morning, welcome to your news briefing for December fourteenth, twenty twenty-six. We begin in Serbia, where the death toll from a devastating explosives factory blast has climbed to fourteen, with firefighting operations and search efforts still underway. In the Middle East, Israel's newly appointed foreign minister stated that relations with the Palestinians are not a zero-sum game, marking a notable tone shift. Turning to the global stage, leaders are gathering for the G20 summit hosted at Donald Trump's resort in Florida, where discussions are shadowed by lingering trade and regional tensions. Meanwhile, Ukrainian President Volodymyr Zelenskyy has expressed frustration over the absence of a peace deal and his lack of a G20 invite. In corporate and immigration news, U.S. Vice President JD Vance has praised IBM Chief Executive Officer Arvind Krishna's move on H-1B visas, urging other American firms to prioritize domestic hiring. In Asia, a five point eight magnitude earthquake struck Gansu province in northwest China, tragically leaving fourteen people dead and sixty-six injured. In Europe, Italian police deployed water cannons to disperse anti-Meloni protesters during intense clashes in Rome. Back in the United States, an entire police department in Howe, Oklahoma, resigned following heavy public backlash over bodycam footage showing an officer tasing and pepper-spraying a seventy-year-old woman during a traffic stop. Finally, diplomatic backchannels remain active as the Saudi defense minister meets with President Trump to advocate for de-escalation in Iran.",
+  "edition_tagline": "Morning briefing: Trade deals, global summits, rescue operations, and market updates",
+  "master_briefing_script": "Good morning. Here is your morning news briefing for December fourteenth, 2026. US President Donald Trump says the United States is getting very close with India on a major trade deal ahead of the G20 summit, where PM Modi has also met tech titans. In West Bengal, at least forty workers remain trapped following a severe coal mine explosion in the Paschim Bardhaman district, with the Indian Air Force rushing in specialized disaster rescue teams. In international news, a devastating five point eight magnitude earthquake in northwest China's Gansu province has killed at least sixty-one people and destroyed thousands of homes in freezing conditions. Meanwhile, Indian carrier IndiGo cancelled over two hundred and thirty flights and delayed eight hundred and seventy following a massive Microsoft service outage that affected fifty-one thousand passengers. Indian Railways announced the retirement of colonial-era saloon cars, with the railway minister prioritizing non-AC and sleeper facilities for the common public. In Hyderabad, a man was arrested for creating fourteen fake Instagram profiles to harass a woman after she asked him to return nine lakh rupees. World leaders have gathered in Miami for the G20 summit, shadowed by an Iranian drone strike on a Kuwaiti airbase and rising geopolitical tensions. Meta platforms including WhatsApp, Instagram, and Facebook suffered a major global outage affecting thousands of users worldwide. On the markets front, the Sensex opened lower by one hundred and eighty points while crude oil prices stayed below eighty-six dollars, though GIFT Nifty signals a positive start for D-Street. Finally, in the Kalyani family inheritance feud, Rohini Kalyani has stated that Baba controlled family assets and urged arbitration ahead of a Supreme Court hearing.",
   "stories": [
     {
       "id": 1,
@@ -102,8 +102,162 @@
       "source_name": "Dawn",
       "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11ejVhSGRncDdlY1NyMkNrN1NJNHJvMzBFZWpZbnNQUXZnNWxjWjYzLW40dXhVcjluN1E2NVJJZ3lNRjFDM3p4MQ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Getting very close with India: Donald Trump on trade deal - The Hindu",
+      "newsletter_summary": "US President Donald Trump stated that the United States is getting very close to finalizing a trade agreement with India. Prime Minister Narendra Modi is currently on a four-nation tour and has been meeting with major tech leaders ahead of the G20 summit.",
+      "deep_dive_audio_script": "US President Donald Trump has stated that the United States is getting very close to finalizing a major trade agreement with India. This announcement comes as Prime Minister Narendra Modi undertakes a high-profile four-nation tour, which includes meetings with global tech titans like Tim Cook and Sundar Pichai ahead of the G20 summit in Miami. Observers note that India enters the current diplomatic gathering with strong economic momentum, following a comprehensive economic partnership agreement with Canada and prospective major deals with the European Union.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "West Bengal: At least 40 workers trapped after coal mine explosion in Paschim Bardhaman district - BBC",
+      "newsletter_summary": "At least 40 workers were trapped following a coal mine explosion in West Bengal's Paschim Bardhaman district. The Indian Air Force and central disaster response teams have been mobilized to rescue the trapped miners as distraught families protest at the site.",
+      "deep_dive_audio_script": "At least forty workers are reported trapped following a major coal mine explosion in West Bengal's Paschim Bardhaman district. Prime Minister Narendra Modi expressed deep concern over the disaster, prompting the Centre to assure all necessary assistance. The Indian Air Force has airlifted a specialized twenty-four-member rescue team to accelerate operations, while anxious and distraught family members gather at the site demanding swift action and updates from authorities.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFa2R3ekhpVmhwV2pkelFZdWxQeTFGMkliSzJ0bnplMS1IUzBzek9FOG9USkpJM0NaVjgyd0ZjeGF2LWhyMWNKYkFtRGhtT3hZYlZzSEpGWlVzTGs?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week - Al Jazeera",
+      "newsletter_summary": "US President Donald Trump is scheduled to host newly appointed Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago resort in Florida next week. The upcoming meeting follows significant domestic demonstrations in Tel Aviv both for and against the new Israeli government.",
+      "deep_dive_audio_script": "United States President Donald Trump is set to host Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago estate in Florida next week. This diplomatic engagement comes at a critical time for Israel, following thousands of citizens joining rallies in Tel Aviv both supporting and opposing the newly formed government under Eisenkot. The meeting is expected to focus heavily on regional security coordination and bilateral relations.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFlRR0FpejZKNlo3dklZbWFwVno1QS12YkVQS1c5dG1jb3NhY3lwckJvcmh1VWs3b3pzWFZnZWw0M0NyajdncjdGRzVabHhUY0dheHZ5N09QbnFTZE1VdlNIcTUwZzA1MWYydnd3bDYtMU4tQTg4LUdlRHduVFZBRjRIR2R4TVM5bWhvSTZHdTFNeHNuV0t6YXhIZEF1cWx0dG1QSzg0Z1lQRWEzek55U250NFpLb2vSAbwBQVVfeXFMTk1BVjE0YTJ4bl9xc3VxVTdIdnJ0cElOcWRiZDkyUmlhUTFxc0tyWWFoUlpwaFBWLVBxM1A3U3dkWmRRdGZkbUIyUWRDa09wM1Z3bGlmUF8zZXRYVTFFT2todTY1NHRfdmJtTGMyU0gxa1FRZ0JWdEx5bkdoWmFDbk1seUQ1VGlGeWJXRnUxSzFqa011ODViMFgtQ1ZXZFB3MnplSG5oUktjczRTYWszTll6WnFzQnRKcjYwaUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Earthquake in northwest China kills at least 61, damages thousands of houses - Reuters",
+      "newsletter_summary": "A 5.8-magnitude earthquake struck China's Gansu province, killing at least 61 people and damaging thousands of homes. Rescue workers are racing against time to locate survivors trapped under rubble in severe sub-zero temperatures.",
+      "deep_dive_audio_script": "A powerful five point eight magnitude earthquake struck China's northwestern Gansu province, resulting in at least sixty-one deaths and extensive damage to thousands of homes. Rescue crews and firefighters are currently racing against time in sub-zero temperatures to locate and save dozens of individuals still trapped beneath the rubble. Emergency response teams face immense challenges due to the freezing conditions and remote terrain.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage - Reuters",
+      "newsletter_summary": "A major Microsoft service outage forced Indian carrier IndiGo to cancel over 230 flights and delay 870 others, affecting approximately 51,000 passengers. The Aviation Minister confirmed witnessing the disruptions first-hand and noted extensive operational impacts across the aviation network.",
+      "deep_dive_audio_script": "India's largest airline, IndiGo, was forced to cancel over two hundred and thirty flights and delay eight hundred and seventy following a massive global Microsoft service outage. The disruption affected approximately fifty-one thousand passengers across the country. Union Aviation Minister confirmed the scale of the crisis, noting he witnessed the severe disruptions first-hand upon landing late at night, highlighting the growing vulnerability of modern transport infrastructure to software glitches.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Last stop for saloon cars as railways set to retire colonial-era perk - The Times of India",
+      "newsletter_summary": "Indian Railways announced plans to phase out senior officers' colonial-era saloon coaches and replace them with standard inspection trains within a year. Railway Minister Ashwini Vaishnaw emphasized that resources will be reallocated to expand non-AC and sleeper facilities for the common public.",
+      "deep_dive_audio_script": "Indian Railways has officially announced the retirement of senior officers' colonial-era saloon coaches, replacing them with standard inspection trains within the next year. Union Railway Minister Ashwini Vaishnaw stated that trains are primarily for poor and middle-class families, emphasizing that railway facilities will be significantly expanded to provide them relief. The move marks the end of a historic perk, redirecting focus toward improving general passenger coaches and non-AC services.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaUMyclV5MnBRXzlJdGlDUHRvaXR4dXRPVEFtU0RfNlRNOXVwTTdTdmc5OVhCLW0ta3ZKcTc3SmtKNl9BTUNNYlhNdHFiN3VlYXhxSUxRRFJGaWtnLXRleEpzWGVTY1ZyUzRzanZNM3VCdHY1OXBaUG9ITnBHdGJuWkFidUotb2VfMndMb3RPU1ZUbC1xVF9qYUNKOHFFMVFmV29uY2dJS0FUX2JFTkM3THhxNkFzczBUY0hHQXlnY3piY1B1VDlSeG5Ec2p3WE9JaGlF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Man cheated friend, created fake Insta profiles to defame her - The Siasat Daily",
+      "newsletter_summary": "A Hyderabad man was arrested after creating 14 fake Instagram profiles to harass and defame a female acquaintance. The dispute reportedly arose after the woman asked him to return nine lakh rupees tied to a chit fund transaction.",
+      "deep_dive_audio_script": "A Hyderabad man was arrested by local police after allegedly creating fourteen fake Instagram profiles to harass and post obscene content about a female friend. According to police reports, the conflict began when the woman asked the man to return nine lakh rupees connected to a chit fund transaction. Instead of settling the amount, the accused resorted to online harassment, prompting a swift police intervention and his subsequent arrest.",
+      "source_name": "The Siasat Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2ZnMGt4X21mWkh6QU9UTUtESmIyTXRXSndoNUI4eGxTOTNWbkM2WVZpSnlESU9zaUloVEdlcktjMml6ajJpRE5ITmVJdmNpQThJLXZSd2RXS0pZTU1STUppajY2ekszLUxBbWpvQXN0VktwZ2VLVG1jZHFYWEtJa0wwT1VVaHZ4SnlGSk9kTEZCblJHbjFr?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "G20: World leaders double down on diplomacy before summit begins - DW.com",
+      "newsletter_summary": "World leaders have gathered in Miami for the G20 summit, holding preliminary diplomatic talks amid global tensions. The summit is taking place against the backdrop of disputes over international trade tariffs and escalating conflicts in the Middle East.",
+      "deep_dive_audio_script": "World leaders have gathered in Miami, Florida, for the G20 summit, doubling down on high-stakes diplomacy before formal proceedings begin. US President Donald Trump is hosting the summit, which comes amid international friction regarding global tariffs and ongoing conflicts involving Iran. Leaders are navigating a complex agenda featuring economic disputes, security concerns, and sharply differing perspectives on global governance and multilateral cooperation.",
+      "source_name": "DW.com",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNl9YTDhIT3RIYWJfbmdrek5BYjVQbUhoMDJDMEN1REliQ2dTS0dNS1pjVXBsUjZLQURoeWFsOTRuR2ZhZjh1ZEJaWkxWeFBOVGthNlhfckxQaE1yQ09ISDZFRWVrTWhsVXlKbDRMSnBoWW8tT2x5cWV5cDlZNVYwc3pfcnVKNXJyWFdhRURMMllPTVB4OTNkMW1GZWNwWlRW?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iran claims drone attack on Kuwaiti airbase - Al Jazeera",
+      "newsletter_summary": "Iran's Islamic Revolutionary Guard Corps claimed responsibility for a drone strike targeting a US drone communication center at Kuwait's Ali Al-Salem air base. Kuwaiti military forces reported intercepting incoming drone attacks as regional tensions escalate.",
+      "deep_dive_audio_script": "Iran's Islamic Revolutionary Guard Corps has claimed responsibility for a drone strike directed at a US drone communication center located within Kuwait's Ali Al-Salem air base. Kuwaiti military authorities confirmed that their defense systems have been actively intercepting multiple incoming drone attacks. The strike has heightened security concerns across the Gulf region, coinciding with President Donald Trump's hosting of international leaders at the G20 summit.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25BVDNwcUpBQnhIb1dtOVRjMnAwWHdGekpraTl3LWdrd3hVaFRhTGF2ZmxfY2Q1cEpVRnhmdVo5Ym1TdkN3WXhhbkVfX01Kb2kzbDc0XzFjd3FudU9tdHh5SUdNU25WOHFtc1RubmhZRnhsNXpnTm10QjRYWW02YTA1cHJsQUE3VG1vMGRn0gGTAUFVX3lxTE1PT3EzV2cxVl9mYjJLbjhRckJWdmxGVmVabWxGa1NiSnMwZDNWQ19sMGpNclRCWjZWNUNxak9tblhJTVJIX0FEQlZLZUc2RllFVGgxaGlMMEg4aVpfeE1iN1ozUDF5TnpicE1lZHJIVzJhOXN5bkF6ZTM5dmF1QlBMZmlTZEtUVDN4aVJrcHhaY1ZSUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "UK PM plans to take on Putin at G20, Trump hopes for 'respectful' exchange between leaders - The Times of India",
+      "newsletter_summary": "UK Prime Minister plans to confront Russian leadership over the war in Ukraine at the G20 summit. Meanwhile, US President Donald Trump expressed hope for a respectful exchange between participating world leaders.",
+      "deep_dive_audio_script": "British leadership has announced plans to directly challenge Vladimir Putin and call out Russia's actions regarding Ukraine at the upcoming G20 summit. In contrast, US President Donald Trump has expressed hope for a respectful and constructive exchange among all attending leaders. The diplomatic friction highlights deep divisions within the international community regarding accountability for the ongoing conflict in Eastern Europe.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ191bWp2aE1vZUU5T0VRb0t5WllJRlZ3bjdveV93cnRTdzhvZTlSeHUwTk9TWHJPRVI0b0g5NEx5WlF4aUJGeEd5Qkl0NURrT0R4eVZaTWtJS1p6dHhVbnZ5WGpHZmw1c2YwRkhJa2UyQnlfQmZyeTNMaWNkUU15Y2VOSFBKMHJOZW1vV0pnYXZ5VUNXRnJYdHRrUEJUUEVXZlp2cmRBdW9Na3J5ZlcxTkI0TVlkci1yOFZkUVJNdXdGNE1MMERzbXV5dGVhbTZGTUdvLWliWExUN2hKdW1jZUpKc2E0WGg0VjZOQWR4ekFtWFRT?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Meta's WhatsApp, Instagram, Facebook down as users report worldwide outage - Business Standard",
+      "newsletter_summary": "Meta platforms including WhatsApp, Instagram, and Facebook experienced a major global outage impacting thousands of users. Downdetector reported widespread service disruptions across the United States and international markets.",
+      "deep_dive_audio_script": "Millions of users worldwide experienced significant disruptions after Meta platforms, including WhatsApp, Instagram, Facebook, and Threads, suffered a major global outage. Independent tracking services like Downdetector confirmed that thousands of users across the United States and other international regions were unable to access core social media and messaging services. Meta engineering teams worked rapidly to restore full functionality to the affected applications.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWFF2Q1dGb2Y4SkNZRFMxdUFGVUlQcEZFd0JvUXh2OEl0RV8xckFINmlKbHA4c3VIREtpdXdMMmdKY2tPZ3B6LU1ZUzdXa2pRMU9oOGZrYkxoWnhYVXdRMU9kWkpYU2VLNHZGa1BLdU5ubmZCX2VmcUZuek95a2tsTHpFSkxnZ2tQZ3YzMEFWaXhHX3JZeFRtRUE2aHlvZ0JtVFdUemtuMGZsQk43OVRfdDVwRnVTR1gtMlNFWGVpby1TdThtNGZGNE95ZVh5X2dxU3EyWlAydkI4WmQ1M1V3MNIB5gFBVV95cUxPQk1DaGcyWWVXcHpUMzFab000VzdWRU9pRzJoaDluU1lOSFVoVi1qdUQ4UV94RTFCNVZ5M0tYOU05enhGZzJyVzI0czZ0QUxJbjNLTWNMVVRKa3l3NWpGelFXN2NRTlJCSWtOeWJwa3FxSkkzd0luT1hWQWpiUzB4dTB6VDJuZmZ2c1pURTh2UlhqdnpmZ1RZSXU2MnVVcWhQbHpkdjdtYnBEaENKUDljMHNTS1Nza1ZnTjFaVXRKZUw5M2dpM0t6LWhKM3lVVWZpNTJadFRiRWVTTDlINVNqSjVGNVp0Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Stock Market LIVE Updates, Sensex Today: Sensex Drops 180 Points Lower, Oil Stays Below $86 - NDTV",
+      "newsletter_summary": "Indian benchmark indices opened lower, with the Sensex dropping 180 points in early trade. Meanwhile, crude oil prices remained stable below $86 per barrel as investors awaited key inflation data.",
+      "deep_dive_audio_script": "Indian benchmark equity indices opened lower in early trading, with the Sensex slipping about one hundred and eighty points as investors exercised caution ahead of upcoming macroeconomic inflation data. Crude oil prices remained subdued, staying comfortably below eighty-six dollars per barrel. Market analysts note that participants are closely monitoring global cues, currency fluctuations, and ongoing international developments before taking major positions.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNVBjWmE1eWoyWjJybDZDb3RRRDExazFFM2V5eC01bUExMFlSY2pUc2VDLW1wS0hrX1BfY3pQLWpyVUZnMFZ4cU5NZ1RYTnprVjFrYXpVSmczbkVjTEJBTmJWWjIxSU1lTHNvYzZXRnU1Sk83bFlDTVRLdzE5U3ZmVXF0WXNfUFN5eC1MOXd6QXJCdmlsSmFIR25IZHRNRUpkWnZVYXlsS1BfR3hnNE9zYkhWMmhLRW1qRDZYM1dKZXpEUdIBygFBVV95cUxNZlJESk9kdklxR3QteXJRVHpISWNMVkpqb0FXWi1XTllCLVhVTU9yQzlVVnhYS2NFQzJMejN1X3NUT0hSVTl5UWZlMnQzMzg2QVlkaG5nTnB2Z2ZObnJUS09EbFU5YWJHN1B6c0h5V1Q3UTE3Q2d5YkpNZTdSNVBlS28zcFBRZmJINTYzWVNoaW1MQnEzamxjbUVrNzRfZnpOR19FWEpSMjZBbm11Wnh6aWl4eWFITGdOb0Zpa3NlUjVGbUhtV3ZEaGtB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "GIFT Nifty rises, signals positive start for Sensex, Nifty; crude oil near four-month lows, Asian markets... - Moneycontrol.com",
+      "newsletter_summary": "GIFT Nifty futures pointed to a positive opening for domestic equities, supported by crude oil trading near four-month lows. Asian markets also showed positive momentum as investors reacted to favorable global commodity prices.",
+      "deep_dive_audio_script": "GIFT Nifty futures indicated a positive opening for Indian benchmark indices, buoyed by crude oil hovering near four-month lows and supportive trends across broader Asian markets. The drop in energy prices has provided relief to oil-importing economies like India, boosting investor sentiment on Dalal Street. Market participants remain optimistic as incoming macroeconomic indicators point toward resilient domestic growth.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUnMyaDN1SWFNYUsxa1l3OW5OWDBKQ0hnODlSemp6bFZfZnRxcFBKMVJTeEQ3THFweWR3N09CV3VnMDFONXVabktMYTNheHAwTEVpZ1hDNWJ5T3czV2F0ek96dTV5VFVRZS1lRW1QN2h6VTJHRF9yekpYTVo2WlkzenhvT3VFY3ZmcHVYWHoxU2R6VlNJWF9PdWZOaE9kQUZlcm8wenE5WkVHNV83MW5YcWE0Mk5tbGJFU2hFSm5mWFo2WkRULUZUT2p3Y1FtZ3ktSU1mN05aNFprY1VwMTh6YWxveUYzNGJMYk96M1FhbXlZQ1NxcHZWOUdKMVZOS2lKS0HSAYcCQVVfeXFMTUtwZUw3N1pfcmlhcmRINkNPSHhEMWIxM3JpaGdjTjh5NzFBZm1kTXZBd3QzZjdCTXRvS3k4dkM4bmJpMGFKYUQtS0FjamV1NXBud2wyaGREeDI0QXhSM19ZeWZaZDhrZVR1d2tkY0hUdnNtYWpvaWgzWVdITDRaWkJTcV9uTlBnbXRNNFhva1ZIUkxMUzdVbFE3Yi1NUFVRS1NQdTNhdTdLV0ltUVhvaTlNVjQ1TmZ1TEdkYW1sdDVZSFFtX2pDMXZaOHpwdS1USmpNSVhVWW44enJ4VDNUcndTc2Y5a3hFbjltNTdYRjgtbkRtaDhDVlpkQU5kTUswYkNtMkRQQWs?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Kalyani Feud: 'Baba Controlled Family Assets, Will Urge Arbitration', Says Rohini Kalyani Ahead Of SC Hearing - NDTV Profit",
+      "newsletter_summary": "Rohini Kalyani stated that the late Baba Kalyani controlled family assets and announced plans to urge arbitration following the breakdown of mediation in the massive Rs 1 lakh crore inheritance dispute. The Supreme Court previously proposed appointing a sole arbitrator to resolve the high-profile family feud.",
+      "deep_dive_audio_script": "Ahead of a crucial Supreme Court hearing regarding the massive one lakh crore rupee Kalyani family inheritance dispute, Rohini Kalyani has stated that Baba Kalyani maintained control over family assets and confirmed intentions to push for formal arbitration. With court-mandated mediation having failed, the Supreme Court has previously proposed appointing a former Chief Justice of India as sole arbitrator. The outcome of these proceedings will significantly impact prominent industrial entities like Bharat Forge and Kalyani Steels.",
+      "source_name": "NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSGVRaDJObnFBMnRqajBRcm0wbmZRUV96VXhmZmZFQ1FpU3JPYUhmOEt2VUE1TlRCMGFETWZjUVdra2JBb3VSTzQyUHRLeld3Sk10MkNPUy1qeHh6cWtpWWFHWWs2cGZuclI2V2hUUEVGQmVXejFyZkRrcmFINjgxaGZDZUNHN2hZSmhuOGJOb3E0SkI4TEY0SlRiY0hnTXJxSjZ0MGZWYVJZdjVPcGV6cURrc1BWeHhPeGVWZ0txMzJvbExGSmdmUURFM0lMcmRURFNCV1lSLTJIVW9BbWNwaHc4UdIB6wFBVV95cUxOOWtyTW5EOTBlX2IxUFBpaXo3bVFiLTU4VlNaenJTS2Z0bEt1OWhRMWNvSlFyVVdTX3dRLVByaXh5OVJMUk5jVEtVYmE1cF85QkdDMzg0bWlraURueW43NDQzY1BjSEJtdG9WM2RLNl9OT0xYb281eDZnSG40OGRMZ3ZwejJnT2tsd19qa1FNMU9lT2lIc3VCWFlXVW5HU0J6bi1TeTVJb29SQUtMeXpyd0RsMDdUMlRTdXVESlVaMWNkT00xeFd1Mzk4VHpPaEx3dDFhQ0cxdlZmdmxJa1N0V09JSy03NUdsbXkw?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 9
+  "new_stories_count": 14
 }
