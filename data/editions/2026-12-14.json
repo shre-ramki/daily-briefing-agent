@@ -1,0 +1,109 @@
+{
+  "date_iso": "2026-12-14",
+  "date_label": "December 14, 2026",
+  "edition_tagline": "Global developments from Serbian factory explosions and G20 geopolitical friction to domestic security controversies.",
+  "master_briefing_script": "Good morning, welcome to your news briefing for December fourteenth, twenty twenty-six. We begin in Serbia, where the death toll from a devastating explosives factory blast has climbed to fourteen, with firefighting operations and search efforts still underway. In the Middle East, Israel's newly appointed foreign minister stated that relations with the Palestinians are not a zero-sum game, marking a notable tone shift. Turning to the global stage, leaders are gathering for the G20 summit hosted at Donald Trump's resort in Florida, where discussions are shadowed by lingering trade and regional tensions. Meanwhile, Ukrainian President Volodymyr Zelenskyy has expressed frustration over the absence of a peace deal and his lack of a G20 invite. In corporate and immigration news, U.S. Vice President JD Vance has praised IBM Chief Executive Officer Arvind Krishna's move on H-1B visas, urging other American firms to prioritize domestic hiring. In Asia, a five point eight magnitude earthquake struck Gansu province in northwest China, tragically leaving fourteen people dead and sixty-six injured. In Europe, Italian police deployed water cannons to disperse anti-Meloni protesters during intense clashes in Rome. Back in the United States, an entire police department in Howe, Oklahoma, resigned following heavy public backlash over bodycam footage showing an officer tasing and pepper-spraying a seventy-year-old woman during a traffic stop. Finally, diplomatic backchannels remain active as the Saudi defense minister meets with President Trump to advocate for de-escalation in Iran.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Serbia mourns as factory explosions death toll rises to 14 - Al Jazeera",
+      "newsletter_summary": "The death toll from massive explosions at a Serbian explosives factory has risen to fourteen as firefighting and search operations continue. The initial blasts left more than one thousand seven hundred people injured, causing widespread shock and devastation across the local community.",
+      "deep_dive_audio_script": "Good morning listeners. We begin in Serbia today, where rescue workers are continuing their search operations following a catastrophic series of explosions at an explosives facility. The tragedy has now claimed fourteen lives, while injuring more than one thousand seven hundred individuals. Survivors have recounted harrowing experiences of shock and sheer luck in surviving the massive blasts that leveled parts of the industrial plant. Emergency response teams remain deployed at the site as investigations into the cause of the disaster push forward.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkxGdXQzYWRwenF3d3pCNEVESDE3d25ZSFhUczZyOGJtYzlGc0RPWE9VZElFNTR0SDViWDcwaVprNjlGcDNyM0Q4U1U4VVkwbGN1OHlVRGwyV3VaeDgtZ3Z3TlQ0SURDS202WWZhYUtMQ0xaZkpvdm0zeUdibnVGd3BRYl83cVNJdjB4LU95RVIzTlNpaDhYc0ZwVEFMSktTcnfSAacBQVVfeXFMT1lBMXNXWm9wYnZpQThBQWtMZmcwNFo4cGphSUtsTDl0ZDZfTGJUNUVMaW5RaXF4SDEtTEVQUDJxUmlmRUg4blg4ZWNNZWN0VDREMXgwcGJ5OE1XVDYwVlJZWnplZWlwc0VScWtzcExPNkxGQTJudzZBdVBEaDVxNWRkSlBaSzd1T1lEczQ2OHBOT3BVeEtwUExrZzlxT1dfWkp3dUIwZHc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' - Reuters",
+      "newsletter_summary": "Israel's newly appointed foreign minister stated that diplomatic relations with the Palestinians are not a zero-sum game, describing the suffering of Gazans as a human tragedy. The remarks signal a potential shift in tone, though critics and Palestinian factions have expressed skepticism over the true intent.",
+      "deep_dive_audio_script": "Shifting to the Middle East, Israel's new foreign minister has made headlines by declaring that relations with the Palestinians are not a zero-sum game. In initial remarks, the minister acknowledged the severe suffering of Gazans as a human tragedy and promised dramatic changes in diplomatic approaches. However, the comments have drawn mixed reactions internationally. Hamas leadership has dismissed the remarks as an empathetic attempt to whitewash the ongoing Gaza conflict, while observers watch closely to see if policy changes will follow.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "As Trump Hosts G20 At His Resort, Leaders Prepare to 'Nod, Smile And Leave' - NDTV",
+      "newsletter_summary": "World leaders have gathered in Florida for the G20 summit hosted at Donald Trump's private resort. The summit is heavily overshadowed by global friction over sweeping tariffs, regional conflicts, and debates surrounding the optics of mixing presidential duties with private properties.",
+      "deep_dive_audio_script": "On the global diplomatic front, world leaders have arrived in Florida for the G20 summit hosted at Donald Trump's resort. The gathering has drawn intense scrutiny and debate over the optics of utilizing private commercial properties for a major international presidency event. Delegations arrive amid deep-seated tensions regarding global trade tariffs and ongoing conflicts, with diplomats reportedly preparing to navigate the summit carefully against a backdrop of weakened midterm political standing for the host administration.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObDc1ME5Ubmk5eEswQVZFTHFTUzJQU3hBTHpoWloyYlFQNERieDAzNXRrRFdlaThCRTNPQmpadE1nU1hkZmREemJFTklzcTVyNWJ5aDlMUGZ0WHgwTk0zR2FwMWJwUUZYbEtRX19udFkzU19xSHZLMzYyemZPQ3ZtVTRtbDZuLVdhcjVnalpRakdNMXBUTE9EbXVPM1FRenN4YUxoVHY4bzF2YVd0XzlmS3Z4MmNIUXktWFZneDZHb3Q5VFJCcWlBMW94WFhsMUZ4SmdNaUFGU1lUMVFzSXJkR2RaNUw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Trump, Zelenskyy frustrated over lack of peace deal; Ukraine president unhappy over no G20 invite - The Times of India",
+      "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy has voiced deep frustration regarding the lack of a lasting peace deal and his exclusion from the current G20 summit. Zelenskyy recently cautioned global leaders against welcoming Russian leadership back into mainstream international diplomacy.",
+      "deep_dive_audio_script": "Turning to the ongoing conflict in Eastern Europe, tensions remain high as Ukrainian President Volodymyr Zelenskyy expresses frustration over the stalled peace process. Zelenskyy has also voiced clear displeasure regarding his lack of an invitation to the current G20 summit. During recent diplomatic communications, he warned international leaders against any moves to normalize relations or welcome Russian officials back into the global diplomatic fold, even as battlefield clashes and heavy airstrikes continue to batter Ukraine.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc05WRzJ0WXoxOVlJTjkxcEFfQkxvMjl0UFRxNEtBRUR0Xzl0ZVg0djV5aTVZeGNnNjNlQURKZkNTNHJqdUFfWEtBZGN4RW1rX0VadjFQOFlhTlJZamRFNWtVaUZNcHk5em1yZVhYZEU1VzV1Y2xkYWF5d1gwZXlhN1F0dkVrVXlIVlJTdkswbmFUdXd2NmtkT1dXRklzeFpsNFlYT3ZMRzBnTXVGNUxBS0ZlYWlaNWgtN3ZzT0NYZUUwWW1iMnlDNkdiMXVDOHM4eFB3QmVoLUJ2bXRDUndia21JSjQ1MEZjTnlEeVdCbGxnVnllUzZjeGpB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "‘Follow IBM’s lead’: JD Vance praises CEO Arvind Krishna over H-1B visa move, urges US firms to hire Americans - The Indian Express",
+      "newsletter_summary": "U.S. Vice President JD Vance commended IBM Chief Executive Officer Arvind Krishna for shifting away from H-1B hiring practices. Speaking to top corporate executives at a G20-adjacent gathering, Vance strongly urged American firms to prioritize domestic recruitment.",
+      "deep_dive_audio_script": "In economic and corporate news, U.S. Vice President JD Vance has publicly commended IBM Chief Executive Officer Arvind Krishna for his recent approach to H-1B visa recruitment. Addressing a room full of top Fortune one hundred executives in Florida, Vance declared that the era of globalism is over and urged American companies to follow IBM's lead by focusing heavily on hiring domestic talent. The remarks have sparked significant discussions across the technology and corporate sectors regarding future immigration and employment policies.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdDlnN252TDYxa2RSNWFoNnpDakpKUlY2X0RUTUVUbHR2YkczNlF2UTJ3M3ByV1dLSW8wbEpvQjgySTR4ZTF4MTFpdXZtU2ZKc2RxYW54MklKQUhqai1tQjdZcVlrSjZsLWtiTTl5OFl5N3UyekxndnR3WFNOTjZPa3BQVUJENk5GT1pRREpuRktpMFZzVGVaSlUzcTU5ZUJKUF96VFZESko4aXlUNENpT2lKN0N6T0ZYdnNQaDFuTXVQTldMUDNWV3hPVzJWZzNrUGfSAdgBQVVfeXFMTnpEa1dhUENSTjVyaHM1cGl5YkkxNm92blhoMEZYS1NpNVdoc3lOandUNmNmU3FfaXZQZ2VRdWY3TDZzMExXNnZsSnhuZW5PdVZURXhJSzZ1STNNVkRsMkFEZGVRY1ZmbFplQTVvcnlSUUJsMWdzUUIwS2VQQjFwbVgwYm1mUFkxakRhaS1UbDJFeWdBcHZRMDBFR2thSE9FbkFYazZocVg5ZmI4aERHT1dXSWZwY1VTaFlaWVY3YXpBUzlYdm91Q3RFbDVIWHRsaUlXSUhhNFc0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "5.8-Magnitude Earthquake Hits Northwest China, 14 Killed: Report - NDTV",
+      "newsletter_summary": "A strong five point eight magnitude earthquake struck Gansu province in northwest China, resulting in fourteen deaths and sixty-six injuries. State media and seismological agencies report ongoing rescue and relief operations in the affected mountainous region.",
+      "deep_dive_audio_script": "Turning to natural disasters in Asia, a powerful five point eight magnitude earthquake has struck Gansu province in northwest China. According to state media and earthquake networks, the tremor has tragically killed at least fourteen people and left sixty-six others injured. Emergency crews have been rushed to the mountainous region to conduct search and rescue operations amid fears that the casualty count could rise as reports filter in from remote villages.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON0MtcGdhd0hXc29pODJ4STRDTW1LSS1oM21WdFhDQ010aHhuMmxtNnhmcklXV0RLQzJkcnh1cjFaS0kyV3hJSnVVdjJkdTF3VW5rLXBwOU1zU1NxN3hFNE9HeXZ2dEJ0QUVIOF9weTVJNVc4Qzk5LTVVVzNQY3NpaTNYeE9jV3B6V0NtaDZJZmFwWE9ISm1BNXoxMUsteFg0andPUTVn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Italian police fire water cannon as clashes erupt at Rome protest - Al Jazeera",
+      "newsletter_summary": "Italian police deployed water cannons near the Colosseum in Rome to disperse demonstrators during fierce anti-government protests. Protesters clashed with security forces over economic policies and military spending under the banner of domestic wage demands.",
+      "deep_dive_audio_script": "In Europe, civil unrest broke out in Rome as Italian police deployed water cannons to disperse demonstrators near the Colosseum. Protesters took to the streets under anti-government slogans focusing on economic grievances, higher wages, and defense spending. Clashes erupted when groups attempted to breach security perimeters, prompting a heavy police response. Authorities are maintaining high security across the capital as demonstrations continue to unfold.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUkJfeld3Si0weWVHNzM1SHhFRWVZS19HTllZLWlicUNWSHdyOEZwLVVpdktETXJPOGQzZ3lmM0NKV3ZOVjJlSjQ3UFA2Z1FzVENOVHAycUR5clpUZ2xMdFhHZXoyRmgwVnR1VE92dTJCY1NIQzlpQng3SjBESkhudGpmQlhUWExLQkh2ajVjcThmejRGcGpwN2NISTZYQmdvZVF5bVhNLTh5aUHSAbABQVVfeXFMT2YzR3NvVmptd0pQYy10TjMwZ3V3NVowY2tYTVltbVFVQ3BBcHA5SHFlYmpuaXFodUVkaGtJM2dmMnQyM2tUcFVGV3lyZkVfWWVuZHFJNmp0TGtmMmc3RzZrREI1eXV2M1RGUzZnVl90QzlEWWlCU0stNkc4UXdOX3ZaS0o0Fldvd0pUU3VKbjdEYzdGUWJ3Z0RfYU45cVY3YkY2SEpHRldkWlpFeXQwNGQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Entire Oklahoma Police Department Resigns After Video Shows Officer Tasing Elderly Woman - NDTV",
+      "newsletter_summary": "The entire police force in Howe, Oklahoma, has resigned following widespread public outrage over bodycam footage. The video showed an officer pepper-spraying and tasing a seventy-year-old woman during a traffic stop, prompting a formal FBI investigation.",
+      "deep_dive_audio_script": "In the United States, the entire police department of Howe, Oklahoma, has tendered its resignation following intense national backlash. The resignations came to light after bodycam footage emerged showing an officer using a taser and pepper spray on a seventy-year-old woman during a routine traffic stop. The disturbing video sparked massive public outcry and led to a federal investigation by the Federal Bureau of Investigation into civil rights violations.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkVuWFZlRWo5SDFwRUlSbGpXTXh4M0FQdk5NTWk5eUt5emZ2WlIzUEVabWgzWGdOVE03R0hILUl1YVBIQTE4ZmlVVDB6YUxJNFF3NlZCaDdCTXptVVVfZUp4c1ZXMDdrcExudVd5THpKSm5BMWZsWWpoSC1vaUtQYVhuVGZwUFVvOTM0MWdWa3hudTF4d2p3WERLTW5fd3JSNVRuYWV1Z1lYVHVMcVcyM2ZFS2xnbjZwNW1wN0VmVThIQl8xUTVDZNIB0AFBVV95cUxOZDJHTm5WVjlPbEt3TEVIMkRkcDRmMUlERnZleENobGJRbklyc0xLUElnaUhZUUZxZldMMG1YRGtWSkRpYThmRE5OdHpDZTItcEwydWIyWmJ6UHR6S1R2NExwTzVFMTExci1sS0p5dXJxUDYydFkydy16aTBnNWhBU05mZl95YUlzaGZ4STc3RklneDI4dWxwQW12MjFVUHdYbGlwblhpTFBNRkszSV82RU9jeGtGaTh0ZE5jekJZMGNxZ1M0bWJ4cjVka2xMZWFp?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Cartoon: 13 December, 2026 - Dawn",
+      "newsletter_summary": "Editorial cartoon commentary captures ongoing geopolitical friction, coinciding with diplomatic visits involving Saudi defense leadership and U.S. officials regarding regional stability in Iran. Discussions emphasize de-escalation amidst heightened Middle Eastern tensions.",
+      "deep_dive_audio_script": "In regional diplomatic updates, political cartoons and news commentary have highlighted high-level meetings between Saudi defense officials and U.S. leadership on the sidelines of international summits. Discussions heavily center on urging de-escalation in Iran and addressing regional security concerns following recent militant strikes in the Gulf. Analysts note that diplomatic channels remain vital as international leaders attempt to calm ongoing hostilities in the Middle East.",
+      "source_name": "Dawn",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11ejVhSGRncDdlY1NyMkNrN1NJNHJvMzBFZWpZbnNQUXZnNWxjWjYzLW40dXhVcjluN1E2NVJJZ3lNRjFDM3p4MQ?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 9
+}
