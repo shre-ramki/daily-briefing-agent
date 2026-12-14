@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-14",
   "date_label": "December 14, 2026",
-  "edition_tagline": "Morning briefing: Trade deals, global summits, rescue operations, and market updates",
-  "master_briefing_script": "Good morning. Here is your morning news briefing for December fourteenth, 2026. US President Donald Trump says the United States is getting very close with India on a major trade deal ahead of the G20 summit, where PM Modi has also met tech titans. In West Bengal, at least forty workers remain trapped following a severe coal mine explosion in the Paschim Bardhaman district, with the Indian Air Force rushing in specialized disaster rescue teams. In international news, a devastating five point eight magnitude earthquake in northwest China's Gansu province has killed at least sixty-one people and destroyed thousands of homes in freezing conditions. Meanwhile, Indian carrier IndiGo cancelled over two hundred and thirty flights and delayed eight hundred and seventy following a massive Microsoft service outage that affected fifty-one thousand passengers. Indian Railways announced the retirement of colonial-era saloon cars, with the railway minister prioritizing non-AC and sleeper facilities for the common public. In Hyderabad, a man was arrested for creating fourteen fake Instagram profiles to harass a woman after she asked him to return nine lakh rupees. World leaders have gathered in Miami for the G20 summit, shadowed by an Iranian drone strike on a Kuwaiti airbase and rising geopolitical tensions. Meta platforms including WhatsApp, Instagram, and Facebook suffered a major global outage affecting thousands of users worldwide. On the markets front, the Sensex opened lower by one hundred and eighty points while crude oil prices stayed below eighty-six dollars, though GIFT Nifty signals a positive start for D-Street. Finally, in the Kalyani family inheritance feud, Rohini Kalyani has stated that Baba controlled family assets and urged arbitration ahead of a Supreme Court hearing.",
+  "edition_tagline": "Global leaders converge for the Miami G20 summit, retail inflation climbs past RBI comfort levels, and rescue efforts intensify following a coal mine explosion in eastern India.",
+  "master_briefing_script": "Welcome to your midday news briefing for December fourteenth, twenty twenty-six. Prime Minister Narendra Modi's four-nation tour brings him to Miami for the G20 summit, where U.S. President Donald Trump has signaled a nearing trade agreement. Meanwhile, in eastern India, rescue teams are racing to reach fifty miners feared trapped following a coal mine explosion in West Bengal. The G20 Miami summit has kicked off with global leaders addressing major geopolitical and economic tensions, including trade rebalancing and European diplomacy with China. In domestic news, Rajasthan has become the fifth state to adopt a uniform civil code after passing the UCC Bill. In political developments, Union Home Minister Amit Shah launched a sharp broadside against the opposition during his UP poll-prep tour in Agra. Geopolitical friction continues to escalate as Iran claimed a drone attack on a Kuwaiti air base used by U.S. forces, alongside missile attacks and naval mine explosions affecting commercial shipping in the Strait of Hormuz, leaving Indian sailors injured and missing. In Europe, the UK has accused Russia of launching a major cyberattack on its energy sector this summer, while Moscow announced a third holiday truce with Ukraine from December twenty-fourth to twenty-sixth. On the economic front, Indian stock markets ended flat with the Nifty closing at twenty-five thousand nine hundred thirty-one, while November retail inflation rose to six point one seven percent, undershooting forecasts but remaining above RBI tolerance levels. Gold and silver prices held steady as investors awaited key U.S. inflation data. Finally, in inspiring diaspora news, India-born Nithya Raman has been officially sworn in as the Mayor of Los Angeles.\n\nTurning first to international policy, President Trump has stated he may veto the upcoming defense spending bill if it includes restrictions on potential military action against Iran. Trump indicated that the United States could go on the offensive to address ongoing regional conflicts, raising tensions across the Middle East. Moving next to Australia, the nation is marking the anniversary of the tragic Bondi Beach mass shooting with solemn tributes, public gatherings, and renewed calls for community unity and gun safety reforms a full year after the devastating incident. Finally, in the United States, Muslim leaders in Milwaukee are speaking out following a deadly targeted shooting at an Islamic center that left one person dead and another wounded. Local authorities and community spokespersons have emphasized that houses of worship face escalating security threats, prompting urgent discussions around civil rights and protection.",
   "stories": [
     {
       "id": 1,
@@ -256,8 +256,261 @@
       "source_name": "NDTV Profit",
       "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSGVRaDJObnFBMnRqajBRcm0wbmZRUV96VXhmZmZFQ1FpU3JPYUhmOEt2VUE1TlRCMGFETWZjUVdra2JBb3VSTzQyUHRLeld3Sk10MkNPUy1qeHh6cWtpWWFHWWs2cGZuclI2V2hUUEVGQmVXejFyZkRrcmFINjgxaGZDZUNHN2hZSmhuOGJOb3E0SkI4TEY0SlRiY0hnTXJxSjZ0MGZWYVJZdjVPcGV6cURrc1BWeHhPeGVWZ0txMzJvbExGSmdmUURFM0lMcmRURFNCV1lSLTJIVW9BbWNwaHc4UdIB6wFBVV95cUxOOWtyTW5EOTBlX2IxUFBpaXo3bVFiLTU4VlNaenJTS2Z0bEt1OWhRMWNvSlFyVVdTX3dRLVByaXh5OVJMUk5jVEtVYmE1cF85QkdDMzg0bWlraURueW43NDQzY1BjSEJtdG9WM2RLNl9OT0xYb281eDZnSG40OGRMZ3ZwejJnT2tsd19qa1FNMU9lT2lIc3VCWFlXVW5HU0J6bi1TeTVJb29SQUtMeXpyd0RsMDdUMlRTdXVESlVaMWNkT00xeFd1Mzk4VHpPaEx3dDFhQ0cxdlZmdmxJa1N0V09JSy03NUdsbXkw?oc=5",
       "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Modi four-nation tour updates: Trump says U.S., India nearing trade agreement ahead of G20 - The Hindu",
+      "newsletter_summary": "Prime Minister Narendra Modi has arrived in Miami for the G20 summit as part of his four-nation tour. U.S. President Donald Trump stated that the United States and India are nearing a comprehensive bilateral trade agreement ahead of their formal discussions.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi has arrived in Miami for the high-profile G20 summit, marking a major milestone in his current four-nation tour. Ahead of their bilateral meeting, U.S. President Donald Trump publicly stated that the United States and India are nearing a significant trade agreement. While Indian commerce officials note that negotiations are down to the wire, expectations are high for a major economic breakthrough between the two democracies.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUkhFM294aW9KMVk3V1E5VFYwT2JYalYxR2dUeWRzcndpenJUS29HNlBGWmJGdzRveFVBRzFTeW5vem1OdzlsM21xeVpIUDc4TVVSS1RENWk2V0pZNkc3el96RkNqY1hRX3FKQnpFV0MwX1huN3JDaG1NMU15NllxaFd5UXBVRzZyWV9Fa2VGV1ZxY3hUQUoyRkgwRTh0MEVRbER5eXVlLW5lWTVkZXkxVHFtdVRsbkpTSzRkaEFYVEdwMEJXUnZNUC1B?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Rescue teams race to reach 50 miners feared trapped after coal mine explosion in eastern India - Reuters",
+      "newsletter_summary": "Rescue teams in West Bengal are working frantically to reach around fifty miners feared trapped following a severe underground coal mine explosion. Chief Minister Suvendu Adhikari stated that authorities require another ten to fourteen hours to navigate the affected debris.",
+      "deep_dive_audio_script": "Rescue teams are locked in a frantic race against time in eastern India after a devastating coal mine explosion left approximately fifty miners feared trapped underground. Chief Minister Suvendu Adhikari reported that authorities will need another ten to fourteen hours to clear debris and reach the affected zones. Prime Minister Narendra Modi has expressed deep concern, and the central government has assured full logistical support as local police make initial arrests.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZCQWd6TzFrWDUtZlhpbE1ndTFoZkh3VTBwcVJzS0JXMnU4RVJscDJETENiUHN3b0NuT0FpMXV5bFJVaDh3S05FNVp4aHNkZnZqMmh1TkdNdUNFN1k4MndMVUlXWVlkRk9Sd2ZFNmJRXzh4WFhkdnlFank3NnBxa3hseVk3dmYwNnZINXpjZ2hVVE10LTAxREd0TUFFVVlUV3JRY2pTcE0zeElra2JXSHZJY0xjc2RZVEZTRQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda? - Al Jazeera",
+      "newsletter_summary": "World leaders have gathered in south Florida for the G20 summit hosted near Miami. The agenda features heated discussions on global trade imbalances, geopolitical security tensions, and economic cooperation between Western allies and emerging economies.",
+      "deep_dive_audio_script": "Global leaders have converged in south Florida for the much-anticipated G20 summit, hosted near Miami. The high-stakes agenda centers heavily on resolving international economic tensions, trade rebalancing, and global security challenges. Discussions involve major delegations from Western nations and emerging superpowers, with side meetings examining technology trade rules and supply chain resilience.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNck1maGM3dUJuN1hlWTVXQjNIc1Z1cXJpTXFRZEdKcW1EMjA0cFlROE5uM0cxRTk1SjROcmMtR040ZjZ2b0pXT1BGNjZ4TUx6Sld0bjhDZG5DNUFxTXBBQ2p2LWxGbGxHelhISUMxakE3X1k4SnliVDhJYm1vUlU2cG9MNVBGUy1YT1ZUS0NySWI2d2VkS1pxWVg0VzZ0MjQwUnRTV0otMTluZ9IBrwFBVV95cUxPZ0VacGlpeTRUdzRVQ2RiNHN3SHRtS0llNTM5MnNZVEtjTVVxTVA2TXEzeW9ZV0FjQTZhcWxhaWJncXZFS3pPVTNqOEVaWWV4S2FiV01UTk5XY0RralFGdkxYN2dMZWRBV3BQNU41aVp2anFVQVpIRXg0R095NmYtSEpnTFRfSE1LcFFXWTR2dkRHa1dTdHNJMk5BRmV0NW40clpVWkdWQ2NHaTV0d2E4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Israeli cabinet approves state inquiry into October 7 attack failures - Al Jazeera",
+      "newsletter_summary": "Israel's newly formed cabinet has formally approved a state inquiry to investigate the security lapses and intelligence failures surrounding the October 7, 2023 attacks. The move overcomes years of political resistance and will scrutinize actions taken by top officials.",
+      "deep_dive_audio_script": "Israel's newly established cabinet has officially greenlit a comprehensive state inquiry into the intelligence and security failures of the October 7, 2023 attacks. After years of political opposition and refusal under previous iterations of leadership, the official probe will thoroughly examine security lapses and decisions made across military and political hierarchies leading up to the tragedy.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjNyZXRKOGo0ckNzQzhxRUUybkQ4QVNQaWJPTnVzRUFmZjU2Ym5XMnQ5NE11Tk00TFRjU2o0dUZVYzAyLWYzc29Wamx5VU9LdFNYZjVoQ1dJREgzNllSQ21mQnpYRkpkVVlfbDhqVHlUR05QT3Z2ak5Vb2VqT2VpV1J4d2RrLUJlMEdFWkI0enYyY1ZaTlJrQXFtMG9GU2JUQ2NCQjYtS0xDOUdZVzRjedIBtgFBVV95cUxQcE1IZ05OZzNwNEFOWmdjb1JsUXNvcG5BZ3A1ZHpiQVhtNVQ2dlMwWWxSa05lcTNxT2RZYVNtYzFfb1dWN25ZM29CMG9SUVZqaGk0amotaXcyb05CT05uSXExSFZ0NXFaaTFIaWRzVHBDQTgzdnlnWjQ4aGpUQUwxVw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "3 Indian Sailors Injured, 2 Missing In Missile Attack On Ship Off Oman Coast - NDTV",
+      "newsletter_summary": "A merchant vessel near the Oman coast and Strait of Hormuz was struck by a missile attack, leaving three Indian sailors injured and two missing. The Ministry of External Affairs condemned the escalation as rescue operations successfully retrieved nine other crew members.",
+      "deep_dive_audio_script": "A commercial merchant vessel operating off the Oman coast in the Strait of Hormuz has been struck in a missile attack, resulting in three injured Indian sailors and two missing seafarers. The Ministry of External Affairs has strongly condemned the escalation, noting that nine other crew members were safely rescued. Maritime authorities are closely monitoring regional shipping lanes as multiple tankers face increased security threats.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZkJ4azdJRld5WFozYm85OUpjdGFqR1FlZ2JGNVlocEpZS1BuSWhwcjdwR3B2THhBV1BINTlMcWMzQ3BOZHBQeTUzVkQ1YnQ2X3R1QXFQMGpSUUlBQ2VWYkYxSi1WamtYX1dSUVJkVk1NcXJsRjJ6S3MzM0U3YTk5TWVXaXlMckNTd2lCdXBJSDRNU1lGbUNGV2hPMzVQZ1RGdnc3LTN4YlVlalV0TE1raVNJaFJHOHc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Midday",
+      "category": "Books & Music",
+      "headline": "Ramnath Goenka Awards today to honour best of 2025 journalism - The Indian Express",
+      "newsletter_summary": "The prestigious Ramnath Goenka Excellence in Journalism Awards will be presented today to honor top investigative reporting and storytelling from 2025. Winners span major exposés ranging from environmental investigations to local administrative leaks.",
+      "deep_dive_audio_script": "The prestigious Ramnath Goenka Excellence in Journalism Awards ceremony takes place today, celebrating the finest investigative reporting and bold storytelling from twenty twenty-five. Journalists and media houses from across the country are being recognized for deep-dive exposés on critical topics, including environmental probes, administrative accountability, and public health investigations.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHdfeV9KbzhVV1VKX1Q4UXJMVEdVd2ljRk56NmFMSzZTMllucS1LVjJTYTYzZFNnbTMzSTg0cWlWcFdHZEc2QXZCcDRzeTJ4RWlDdEtwVXA1eGVLcnFScC1rYWt2Ti1CN3BicU1zVjFzenI5R0tqcy02d3JyU2ZsYnNqeHg1Q21sY1HSAZABQVVfeXFMT3hqZnptaGd2QXhSR3BSeUhzdmdLOUtzb3lXSEVTWmlWZEowckxRcGlSdlFudlhfUktCTnRXaG9TTjhPNG45ak5WRUU0bzRmZmExSHZLWnJnVC1reVplSjRxUHU1d0dvYy1GclZtc3htVWM2dHpmNURzOEVGUnRCYUtmRXhwc2t3U0FkMExyYUVj?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "India News Updates, 14 December 2026: Rajasthan passes UCC Bill, becomes fifth state to adopt uniform civil code - The Indian Express",
+      "newsletter_summary": "Rajasthan has officially passed the Uniform Civil Code Bill, making it the fifth state in the country to adopt uniform civil legislation. The legislative milestone follows rigorous debates on administrative harmonization and legal standardization.",
+      "deep_dive_audio_script": "Rajasthan has officially enacted the Uniform Civil Code Bill, making it the fifth state across India to adopt a uniform civil code. The legislative milestone was achieved following extensive assembly debates regarding legal standardization and administrative modernization, setting a major precedent for regional governance.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNbFAzcks4bzN3c1ktSlhBSFgyZEZRN28zUWl3SmZhbDR3VkYxRElpVnVNRUtKZnhxVVVuQzNfclpEN0VGRlFMZUhSOWxDMXJZclVQWnduWWNHWFlyNE5TZHpvbnpsVzlxOHNHNnRuV3R2S0dxcUU2WkNmVE5HdGNyRHZRejdzRTlVU3FRN18xRUJvS0NqdVg5NkVUUHFNUWs5OXpoX1dBaTBKdFQ4cGxzVC0tMmJKUWk3aXFZeEtJcGF1VkM3UzMycUMzLXkyUlRUVEMwYkNUcUE5dFA5S0tqSEVWVlZ1YUJBcXpXYk84cnE4SU5nSjcyX0gyekFjWElhY29rRTZrZWxCSHZiamF5bmdOOEhtaUo2cndn0gGiAkFVX3lxTE9hSktTMTQ2QU9GRkZBY3cyRXY4TjdLM0N3SFlwUExzWGllZUwtaklYSXVWNFBzbEQ2MXB5aVpWaERxMEx2RTRjQWduYVBvc2l3MzFFaUU5ZUxkclUzYWp0eUJ1dnoxWmlLVmZYa1JVTmNNNFpNczZLZG03SDBEMFg2V0ljWFpUampGRGgwVnZ3U0lUTXZ3RWRYQi02cl9aRVBKcEZ5OUs5WWtMZXQ1d0x6QjlUd3Ytc2JSZHJrMzJoYWJ5ZEFSWW1Pc1l6THdKRW5CU1BnVFFpbXFHblBlXzFDVldiSGp6a0o1akthM1hQQ3NKU2UxeUkwcDNHXzQyOVlNVEtGd19QcFhmZlN3OU9DZU9YZkVjdGIyRU15Y19jSlVn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Jinnah, 'Kathmulla' Find Mention In Amit Shah's Agra Broadside At Congress - NDTV",
+      "newsletter_summary": "Union Home Minister Amit Shah launched a fierce political attack against the opposition during his election-preparation tour in Agra. He cautioned voters that defeat for the ruling party would lead to the revival of controversial historical figures in Uttar Pradesh.",
+      "deep_dive_audio_script": "Union Home Minister Amit Shah delivered a combative political address in Agra during his ongoing election-preparation tour across Uttar Pradesh. Directing sharp criticism at the opposition Congress party, he warned voters that any political setback in the state could lead to the ideological glorification of figures like Muhammad Ali Jinnah. The speech marks a sharp escalation in regional campaign rhetoric ahead of upcoming polls.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNanpxUFgtRmN3eXRJM3BBZlRQWUJ2SHh5bkE5UTVKUkdJZFdZcEkxUGdsMV9fbFZrcEd5VVlsZG5yMi1qb0FGSFNWTlExaHB2cWh0WFRMZ1BtMHNJQ3NwcmtxeW1nYzNKbnF1VVVfN2dKaXRxTXpzNmdFQ3pfbnJCYXBSWDQyRzFkY3lLZ3dWR1hXME9lems1eHFqaDZqTmkzRmkwcWItV3UySllONkswMXhR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "UK accuses Russia of cyberattack on energy sector this summer - Al Jazeera",
+      "newsletter_summary": "The United Kingdom has formally accused Russia of orchestrating a major cyberattack targeting the British energy sector over the summer. British officials vowed a robust response while emphasizing caution to prevent further escalation.",
+      "deep_dive_audio_script": "The United Kingdom has publicly blamed Russia for orchestrating a sophisticated cyberattack against the British energy sector during the summer months. Senior officials in London stated that Moscow was almost certainly behind the operation, promising a robust national response while carefully avoiding unmanaged geopolitical escalation.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORUpuS1ZGMjhiSTh6aHpwYVpwSXZPRVdLYVJVMnF4OG5NMTJhMGtvN2E2dWd0U0FueWdxbHdFR0lQN0JZUXB2WHdSZUZFVFhkeU12akxDRVdFZVo4c0gyVkx0VFNMX1pVaGppWFdnSXlaal9uRTR3Y01Od2xoWFZsYmJEWG9OckZjd3JpT0ZoTEhNV3gzNFHSAZsBQVVfeXFMUHB6cU1aUFhBUWFkOHhMamh6Uldidkd2U3dkbmFkMmVkejlVMVdEZllkbWVhNXcyeHZIeEx1UFdVWWt0QTdFc290ZzJqa2xDcXU0Qm5pVGpRaUxRbUZIRVladmh5T2dFM0tEdUhNcFlnOFRyVDhlSmhwN2RwZGdqOHd4WDBhUFg3RUg0VXJyNVpQdEE3akpiVi1YZ2s?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Russia Announces Third Holiday Truce With Ukraine From December 24 To 26 - NDTV",
+      "newsletter_summary": "Moscow has announced a temporary holiday ceasefire in Ukraine spanning from December twenty-fourth to twenty-sixth to observe Western Christmas. The move follows ongoing international diplomatic dialogues involving regional leaders.",
+      "deep_dive_audio_script": "Moscow has declared a brief holiday truce in its conflict with Ukraine, scheduled to run from December twenty-fourth through twenty-sixth to mark Western Christmas celebrations. This marks the third temporary ceasefire announced by Russian authorities, coinciding with renewed diplomatic invitations exchanged between international leaders.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1BYRXU1azRNNDFvUGt3RXo4QjZWLVNFbFU2S1NjX1RsZVdsMndwT0ltbzNkOVlKRFM0U3VIWE1JVzJfNXE2OGt1ZFhvTGVXM055WU1yNm1MT2pZelI5OXd5elJxWjF1Y1JiWUVjUkJkTkRiRHhFT1FBa09JZXo3LThUWjhWOVpZRHpnVUx5Rm84bElmTzAybUNQNHlaZ0hwQ1BFRlUwSjlldnp5VFZTSzg0bw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Iran claims a drone attack on a Kuwaiti air base used by the US military - AP News",
+      "newsletter_summary": "Iran's Islamic Revolutionary Guard Corps claimed responsibility for a drone attack targeting a Kuwaiti air base utilized by United States military forces. The strike marks a fresh escalation in regional hostilities across the Gulf.",
+      "deep_dive_audio_script": "Tensions in the Persian Gulf have spiked further as Iran's Islamic Revolutionary Guard Corps claimed responsibility for a drone strike on a Kuwaiti air base utilized by U.S. military personnel. The targeted strike was framed by Tehran as a retaliatory action, prompting immediate threat assessments from coalition forces in the region.",
+      "source_name": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0JvRUVPY0pqMGg3SGpldHFaTTlsdnZ2NnVtUFBVNEF4VXdzdDNxZEx0NmQ1THRWQjBnXy1FOUtnOGl0MVVxd0pBSzUyS1RaUEZEVTBIckZqNUhGdm9SckZoeDdvOTA5NzJ6RmxrYnY1dnRhaDJKNjMyb0dua1JYV0ZsVVVjTXFNbVhjSjZvSWtnVmRUTlZj?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
+      "newsletter_summary": "Indian stock benchmarks ended flat after volatile trading sessions, weighed down by losses in FMCG, IT, and public sector bank stocks. The Nifty finished the session at twenty-five thousand nine hundred thirty-one points.",
+      "deep_dive_audio_script": "Indian equity markets concluded a choppy trading session virtually unchanged as selling pressure in information technology, FMCG, and public sector bank counters neutralized early gains. The benchmark Nifty index ultimately settled at twenty-five thousand nine hundred thirty-one, with investors booking profits and exercising caution ahead of incoming domestic inflation reports.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyV1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts - CNBC",
+      "newsletter_summary": "India's retail inflation rose to six point one seven percent in November, exceeding the Reserve Bank of India's upper tolerance threshold while remaining slightly below market forecasts. Elevated food prices driving a nine percent increase continued to strain household budgets.",
+      "deep_dive_audio_script": "India's annual retail inflation accelerated to six point one seven percent in November, staying firmly above the Reserve Bank of India's upper tolerance red line despite undershooting general market forecasts. Driven primarily by a nine percent surge in food prices, the latest consumer price index figures point to growing pressures on household budgets and domestic consumer demand.",
+      "source_name": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12NXJNVGhNSDNlbFdZVDlxMDhOdzhMWExsdFRZbkFyYnoyVTJpMmN4X005UlFLbzNXMGdkb2E4d0VTOEREOVVMVHdqdDdtbGxkdjNuSUdMYU9WU2RlSVlYVy1Yc2ZRUnZQVWFyVkl5Y2ExajBkSnczMThn0gF_QVVfeXFMTVhXOG04ZHc4SF9rS2VpeGJzdVdMNVpQRkJOOXF1WUJNc3Y1bzBnb2pWSDBtNFNXb2V4VzdFZDlhYVphck9lWWhiTjIwZEptOUYzeFZVYUEzRmpJbE5mazhOUVROVzVmdTNFRnVDZE9mZVBSaWVNbHdjUDQwN2s4Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Gold Rate Today December 14: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
+      "newsletter_summary": "Gold prices held steady across major Indian metropolitan cities as investors awaited critical U.S. inflation data to gauge future Federal Reserve interest rate cuts. Local retail rates for twenty-four karat and twenty-two karat gold remained well-monitored.",
+      "deep_dive_audio_script": "Gold and silver prices held relatively steady across major Indian cities, including Delhi, Mumbai, and Chennai, as domestic investors awaited key U.S. inflation statistics for fresh monetary policy clues. Market participants are closely tracking retail rates across twenty-four karat and twenty-two karat variants while monitoring currency movements against the rupee.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ29XMGNpY3JLQlVjLXdwTUdnRGdwWllIa1JpX245NEhtczNFUkZuQklrLUNEXzRZMHFldDZUd3ptaXpNZXMxTjBMT1oxY2syQi03LVBzZC0ybzVXX2hSRXdHZTJDekViOUJEWGFISHN4VzFrOXdFVV8zYkcyNzc3bXFPc204a0NsSVZ0cjVlaVdKaWZOZDNvWkN3SVRNaVRwQUFwbzhnU05TZWFqT3UxT1JGN1l3SUNwRTlYRkZnOWVGMHAtc2ZnTnBMYWtQVlh5VzhzTy1UTkVlWXcxXy1WdFI2NFJPTEs0aXVDX0plU2tENE9udVktUWNKV0xrV1NIQzBsejRrb016ZkdrMUs2SjBVanRjZ9IBnAJBVV95cUxQeENIOTUycU9Kbi1oOEtudGtKSFJMSGV3b29xY3g4QUR0SVo0dUc1NlZuYkhKZkdTajhzQUlnTFJRUW1HMWFkVlJlNkdWeVdwY1VzQ3lweDdzZXhzemtNcU9PcnI1bTNtcHh4YnZVdWNwVmhpM092SzNsbnVncXJfblBIb0gwZ01MbzJXQ0hfaXZSZk9KX3RVejE1NW5jN3ItSVlPamJmUjAzSFBWVzY0OUJNbzRuMWk3R3MtZS1RWjVrQndER2lpNU5mc1FGM1lleDViaGRvOUdHTElOUGpjNnZxVlR5NTd6WWx6TDI2ZlZGR2NEWUJmU0h3R0NUMlYyMHJjaU55VXJqMV9rUkZYZ1kzSnFjbnZOd3NTNQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Trump gathers world leaders in south Florida for G20 summit - Reuters",
+      "newsletter_summary": "U.S. President Donald Trump has officially convened international leaders in south Florida for the start of the G20 summit. Accommodations and high-level bilateral talks at luxury resort properties have set the tone for contentious economic debates.",
+      "deep_dive_audio_script": "U.S. President Donald Trump has officially welcomed global heads of state to south Florida for the opening sessions of the G20 summit. Discussions at the luxury resort venue have immediately turned toward contentious economic tensions, trade rebalancing proposals, and bilateral meetings involving key European and Asian allies.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Two Indian crew members missing after vessel attacked in Strait of Hormuz | India News - Hindustan Times",
+      "newsletter_summary": "Two Indian seafarers remain missing following a hostile projectile attack on a merchant vessel navigating the Strait of Hormuz. Nine other crew members were successfully evacuated as regional maritime safety concerns escalate.",
+      "deep_dive_audio_script": "Two Indian crew members are confirmed missing following a hostile projectile attack on a commercial merchant ship transiting the critical Strait of Hormuz. While nine other Indian seafarers were safely rescued, the incident has triggered profound concern within New Delhi's foreign ministry regarding the safety of shipping lanes in the Middle East.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkJkU1JMRXRWbHdvRzZGMnJFdFRWdDFxcjFQNWtXa1lyZjJ0NWJzeHUwNVpGZmNad3ZVYUJ6TVYtSzB1NFBVLWxZUG5NcGY1WlF6dEVLYi0xdjU4WXBjY0pJMkt4SlQtQ0trSFZxZjV4Wkw5MEtpUDI3a25leDJjTWtKYW9OSjZyLW9VdFJiVnJpbElva19aemFqSWxBcGoweDZOeFBHZ3dVRHhWUlZ1VVYxUnhwOUJ2dk4yQnJnVEFMeUQ4MEUtVkgyczM0RlNwbEHSAdcBQVVfeXFMTTJRcmpuSkNVUE5HREFqWVU5ZmZtNmNLVlgwcWc3ekVKNWZJNXM5bVFSdkhfM2c3VXJUaEZIZ2h6VGJIaUowVVhKRzlPT3NpYjdIeG1WNFBwdktxZzNlVDBrV0szSWRCMmxhYlNSTEtNUnBSYlFQSlRsVEhXOGtWaWdnWmM5NVZrOXpwU1lQbFE3M2pCZkJ4SGY1ZnR6TGY3MjZsTktLbUx2ZFpzRzgzNVVBUzRWaENXWjdpa3hKU0tfVVJ6MkpnN1dSMG5EUEVMd05JUS02TUU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "G20 showdown? Putin to skip Ukraine mention in speech, UK PM vows to confront Russia - The Times of India",
+      "newsletter_summary": "Geopolitical tensions are set to peak at the G20 summit as Russian leader Vladimir Putin reportedly plans to bypass mentions of Ukraine in his speech. Simultaneously, British Prime Minister Burnham vowed to forcefully confront Moscow over its military actions.",
+      "deep_dive_audio_script": "A high-stakes diplomatic showdown is brewing at the G20 summit in Florida, where Russian leader Vladimir Putin is reportedly planning to omit any mention of Ukraine from his formal address. In direct response, British Prime Minister Burnham has publicly vowed to confront the Russian delegation over ongoing hostilities and cyber aggression, setting the stage for a tense summit floor.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVUNwQmEyUlNEUG1Wbi1Ua1dsLVRITmdhajAwLUo0R09ScjY3ajhrUHBmUndMU0VMMFZRdk8wZ2VrOEpvX2pHOExwS0MtdV9xZ0NFeXNtRzRnbF9rTHI1M2NhYTZLcTFGMF91LWhlOGFGQVRydGVyMDk1VVVUVVp4Z0Zqb1ZUZEV2YW83N0lYeE9oRzVTSWMxTTNIUHdGT0NWOUo5ZV9vYm83QU9aZUFGeTUyX1l6MkFaNk9QMzlFcHdleFk2cGRJTmhueDJPU05fOWFWdGRSUzNEMnlYOW5QLTBGeEQweEEz0gHuAUFVX3lxTE5VcV9lQ3pVMV9OaEkzT3JTQmRRcVhJUVRHUlBEem9OR1dLMHd4MzUxSWt6ZzVVbFpudEtJbU9rOGRNTldqaVp2ZXBuUDlJckJ5LTF5dHA4VXFZOGhBdzVOVlpkNWhieHdwRjc1X1Jpb1BhdThVdldaWDBiYkFMbmx4WlpHU1R3bHVFRmM2RS1KNy13eGt0bnBadzFHRTJ6WUw3VWJZTDg4M0JjX1NicldDUnY4N2twNXpwUTc5VEh1djdYNEJOLUFVTlg5c1lwaDZKRkpRbkVLUFA2MU1xTUt6YnJBelN5SmxiRnRia0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines - NDTV",
+      "newsletter_summary": "Four oil tankers caught fire in the Strait of Hormuz following explosions attributed by Iranian authorities to naval mines. The incidents threaten vital Gulf oil transit routes and have triggered emergency naval responses.",
+      "deep_dive_audio_script": "Four separate oil tankers have caught fire in the vital Strait of Hormuz following explosions that Iranian authorities have attributed to naval mines. The escalating maritime security crisis threatens crucial petroleum transit lanes in the Gulf, prompting immediate emergency responses from regional naval forces and heightened alert levels for commercial shipping fleets.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQjB2UDIxUklGamp3SlVjZHM5WS1CSVMzb001d253UzZma28yc1JYcXNSN2lmWWJDZ2FuOWk4R1VwZjE1clhsQXN1M1VzT1pQVGhfaDhEbDBocHhxNTJ6SFhyTElOVjN2ZDZqMzVPaFRXelRQUWR3MXlfUUpkOGg4bWFMaGE0V1NXaWhzQmpMaVdSTFhZcXpUakNacU5qZXcyS3N3OW9qTnBNRFdw0gG0AUFVX3lxTFAtV3hfb3hWZXlCMVc5dWdRRk5LcjJ3cHlwZDhiR3I0ZHJzYkZNVS1XV0NxUkt5TlozYXMycGtYRHdFX3lsU3FUUXNDTnFCcVczeFRhMl9JQ05hYl9haXRSVndfbHd2eTV1bC1qTkd5emxCckRweXhNNzFzSHRPdTVvdHlGbkdGX1RWRElkaG5aYnZybDllTGZJazRDRnp2X0Y1NExkR0xyNVg1NmNvWnhwQlloRg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "EU's Sefcovic Welcomes China's Acknowledgment Of Its Task To Rebalance Trade - Forex Factory",
+      "newsletter_summary": "European Union trade chief Maros Sefcovic welcomed China's acknowledgment of its obligation to rebalance global trade surpluses. The diplomatic breakthrough occurred during high-level discussions alongside the ongoing G20 summit.",
+      "deep_dive_audio_script": "European Union trade commissioner Maros Sefcovic has publicly welcomed Beijing's acknowledgement of its responsibility to rebalance chronic trade surpluses. The diplomatic breakthrough came during high-level talks held alongside the G20 summit, where European leaders also cautioned China against attempting to bypass trade diversification initiatives.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYUxwSlRTTFRqNTAtdXZzZHlRWWpxd21QYkVuV3hNcjdPVm1SVGJraUdycXg5bTYwUEZMcU9JNlpENkVLLTUxeG9BaHFMZUZncDZoV0Jmbm41eGdoallyM3JiVm1jN19IR2NYQkN1bHhreEN1UWdLNWJmd1VwdkN6c0Vma1lKREF2ZmxnQzZ6b2NMRXpkQnFSQkJsVEJ2Z9IBowFBVV95cUxQR01TNHRxS3ZsaFhjNXRRZzJEVG11djN3bEtVRktnZnVnZmZ3Q1EySUdBU0JGakgyN1dlbWtIdEx3ZUFnMEVUR0pZVU9JTUtPVi1TcTYtaXVXR240dUdVZm04b3gxcFNFY2tmWXRBalNGZnRIcnJLQkpKTU5UWTBzS2tJdXFEQi1QMGI3NHZKQTVtaUl2bnA4ekVaQngySGNGUk44?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "India-born Nithya Raman sworn in as Los Angeles Mayor - The Hindu",
+      "newsletter_summary": "India-born democratic socialist Nithya Raman has been officially sworn in as the Mayor of Los Angeles. During her inaugural address, she reflected on her Indian roots and paid heartfelt tribute to her immigrant parents.",
+      "deep_dive_audio_script": "In inspiring diaspora news, India-born leader Nithya Raman has been officially sworn in as the Mayor of Los Angeles. During her inaugural ceremony, the democratic socialist politician delivered a moving address honoring her Indian roots and paying heartfelt tribute to the sacrifices made by her immigrant parents as she assumes leadership of the major American city.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzdLUlgyT3cwcG9GNjA5Rm11S29aVU9fNzRjZ1hWSk5obm5VTFRaOGd2TnFIeE5PSW9ZdFE5R0JKN25lakRTdnRsRG5iVnJNQWVHbXk2ejFKNDZyR28tdVJ5eUtUS01HaXJlLXFqU19ZYWJFaU50UHlJY2prT1doQ3BnaTBIRXEydjhqNWlBR1VoeWNrQ0p3MnBudXpNdktQeTZLLVhfWUdhYzdjMzlPWDhSdEZhRlpmM3fSAcABQVVfeXFMUFlXTTBTWVZfV2VWU1Q1VWhUTmJmN2VqandzbUJqSnZfYlZHbWh3YTl2c3NwYmVLRGZVOGt1cUUwaGZJVzRRQjhCRXVHWUFud2tFdU5faTVXZ2NFZ0J1REptSnFyYi1OSkgtdWhtMFQ5Q1N4Y1pXVFlkeDVOMW5pcFZlaUE0OE81VGptZUI4NlVObE1TblpNTEtTLWp3SE9GQzIzVy1NOVpOQjRBZzNyVnk3MGg5SUVfMFU4SGhPQjNl?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
+      "newsletter_summary": "President Trump warned that he might veto the upcoming defense spending bill if lawmakers include provisions restricting military action against Iran. Trump suggested the United States could adopt an offensive posture regarding regional threats. The stance highlights growing policy friction between the administration and Congress over foreign interventions.",
+      "deep_dive_audio_script": "President Trump has issued a strong warning that he may veto the defense spending bill if Congress restricts his administration from taking military action in Iran. Speaking on the broader Middle East conflict, Trump suggested that the United States could go on the offensive to deal with ongoing security threats. This veto threat sets up a significant legislative showdown in Washington over war powers and funding restrictions. Lawmakers on both sides of the aisle are now scrambling to evaluate how this standoff could impact national defense appropriations and foreign policy execution in the coming months as tensions continue to simmer across the region.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity - Reuters",
+      "newsletter_summary": "Crowds gathered at Bondi Beach to mark the solemn anniversary of the devastating mass shooting that shook the nation last year. Community members and national leaders participated in quiet tributes and called for greater national unity. The remembrance underscores ongoing efforts to heal from the trauma of the tragedy.",
+      "deep_dive_audio_script": "Communities across Australia paused today to mark the one-year anniversary of the deadly Bondi Beach mass shooting with solemn tributes and emotional vigils. Crowds fell silent to honour the victims of the tragedy, reflecting on a dark day that left deep scars on the national psyche. Leaders from various political and social backgrounds used the remembrance to issue passionate calls for unity, community resilience, and sustained mental health support. The anniversary has also reignited discussions around public safety and social cohesion, ensuring that the memories of those lost are honoured through collective efforts to prevent future violence.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3pGQkxkZVpzUVVhbEkzeUE4Y1poTXNYSFhNWEcyZ0EzVkQtMmI0YWQyN0ZIOUZUank1SXptUmM4Nlc0a2E1YUU1SHBiYXM3UldsRU90M0tOdUs2UmgwM0tEZkdJcnFValpnSm1MTEx3VlRibFVRTlZaTlVMSEVRWDJKOW9paV9YVmVMZ0s3aFFaN3E2b3NTX0ZnekYwdTByd1dtSWRSUnpKcGxMcHltQzhodjBmQkxVa1hINDRzbDVQUnpBcTJJOGN3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’ - Al Jazeera",
+      "newsletter_summary": "Muslim community leaders in Milwaukee addressed the public following a targeted shooting at an Islamic center that killed one person and wounded another. Officials confirmed a nineteen-year-old suspect carried out the attack. Leaders stressed that places of worship face rising threats, urging enhanced security and social tolerance.",
+      "deep_dive_audio_script": "Muslim leaders in Milwaukee have spoken out forcefully after a targeted shooting at an Islamic centre left one person dead and another wounded. Police confirmed that a nineteen-year-old man carried out the attack, sending shockwaves through the local community. During press briefings, religious leaders warned that various faiths are increasingly in danger due to rising hate and intolerance in society. The incident has prompted civil rights organisations to call for increased police protection around mosques and community centres, while urging federal authorities to investigate the underlying radicalisation trends contributing to such targeted violence.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHFmQTZHRzRJZm44dndTbnZvRzFHaFB0R0dKS1NqeDhFWm5HZXJZY3ViTy1KeXVKR3ZNZmJvVkVKM0NYbVBxSW8tdFNMa1gwSnpOWlMza0F4eGEtdF9VU0RTQXphTEVNT1UxaEJqMF9oVzloaWlfQmdlQVFGMGZEa2VCaVFLU2szbHpUQktKa1pVTVJSS25ocE1oMWhOa041NjZxVlYxUi1fWWFDRHVaYXBR0gG3AUFVX3lxTFBTZmg1QjhBY0hqMDJUQklZVDJiWGFmQ1daa1JWanN2OGIyNzVDbVNFcHRyQXNIZ3JVRkswTFJEVUJVdGtiUmo5bGxhZ0hwTkxWckZOSTlLS0xCRkVPX25FZHoyT2oyQW5peTJPYnFadkZ0VXJNcE1fdXY2RUExbFNIM0dlSU4tX3VNYjhTYTNfamtMVjh1dV94RVRJSmY3U2FtSzNMRXZVYVZObTktOTdhLS14b3V6QQ?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 14
+  "current_slot": "Midday",
+  "new_stories_count": 23
 }
