@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 15, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary - The Hindu</span> <span>•</span> <span>India’s latest coal tragedy: Why do its miners keep getting trapped? - Al Jazeera</span> <span>•</span> <span>Relationship With Lalu Yadav On Rocks, Can Congress Go It Alone In Bihar? -NDTV</span> <span>•</span> <span>Vandalur tiger: Do conflict carnivores belong in rescue facilities? - The Hindu</span> <span>•</span> <span>Ketan Agarwal murder: Ujjwal Nikam&#x27;s &#x27;terrorist&#x27; analogy in court for Siya-Chetan - India Today</span> <span>•</span> <span>&#x27;Differ With RSS, BJP Too&#x27;: Archaeologist KK Muhammed To NDTV On Kerala Row - NDTV</span> <span>•</span> <span>Saraswati Group of Colleges condemns remarks by Neeraj Atri, blacklists him from campus - Greater Kashmir</span> <span>•</span> <span>Putin Denies Russia Invaded Ukraine, Calls It &quot;Self-Determination&quot; At G20 Summit - NDTV</span> <span>•</span> <span>Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage - NDTV</span> <span>•</span> <span>Satellite Images Show Houses In Ruins, Massive Damage After Serbia Blast - NDTV</span> <span>•</span> <span>Retail inflation continues rising, hits 25-month high of 6.2% in November 2026 - The Hindu</span> <span>•</span> <span>India’s merchandise trade deficit hits record $49.63 billion in November as oil, gold imports surge - Moneycontrol.com</span> <span>•</span> <span>Watch: PM Modi, Trump and Xi&#x27;s power walk sets stage for G20 Summit - The Times of India</span> <span>•</span> <span>Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters</span> <span>•</span> <span>Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom - South China Morning Post</span> <span>•</span> <span>New Israeli govt signals major policy shift on Palestinians in West Bank - India Today</span> <span>•</span> <span>Trump on Iran: &#x27;They have no oil, they have no money&#x27; - Gulf News</span> <span>•</span> <span>Former Canadian PM Paul Martin, who helped create G20, dies at 88 - The Times of India</span> <span>•</span> <span>India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary - The Hindu</span> <span>•</span> <span>India’s latest coal tragedy: Why do its miners keep getting trapped? - Al Jazeera</span> <span>•</span> <span>Relationship With Lalu Yadav On Rocks, Can Congress Go It Alone In Bihar? -NDTV</span> <span>•</span> <span>Vandalur tiger: Do conflict carnivores belong in rescue facilities? - The Hindu</span> <span>•</span> <span>Ketan Agarwal murder: Ujjwal Nikam&#x27;s &#x27;terrorist&#x27; analogy in court for Siya-Chetan - India Today</span> <span>•</span> <span>&#x27;Differ With RSS, BJP Too&#x27;: Archaeologist KK Muhammed To NDTV On Kerala Row - NDTV</span> <span>•</span> <span>Saraswati Group of Colleges condemns remarks by Neeraj Atri, blacklists him from campus - Greater Kashmir</span> <span>•</span> <span>Putin Denies Russia Invaded Ukraine, Calls It &quot;Self-Determination&quot; At G20 Summit - NDTV</span> <span>•</span> <span>Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage - NDTV</span> <span>•</span> <span>Satellite Images Show Houses In Ruins, Massive Damage After Serbia Blast - NDTV</span> <span>•</span> <span>Retail inflation continues rising, hits 25-month high of 6.2% in November 2026 - The Hindu</span> <span>•</span> <span>India’s merchandise trade deficit hits record $49.63 billion in November as oil, gold imports surge - Moneycontrol.com</span> <span>•</span> <span>Watch: PM Modi, Trump and Xi&#x27;s power walk sets stage for G20 Summit - The Times of India</span> <span>•</span> <span>Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters</span> <span>•</span> <span>Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom - South China Morning Post</span> <span>•</span> <span>New Israeli govt signals major policy shift on Palestinians in West Bank - India Today</span> <span>•</span> <span>Trump on Iran: &#x27;They have no oil, they have no money&#x27; - Gulf News</span> <span>•</span> <span>Former Canadian PM Paul Martin, who helped create G20, dies at 88 - The Times of India</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 15, 2026 · Evening Desk · 18 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-15.html" selected>2026-12-15</option>
+<option value="2026-12-14.html" >2026-12-14</option>
+<option value="2026-12-13.html" >2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Comprehensive evening coverage on international diplomacy, economic pressures, and critical domestic developments</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-15/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good evening. Welcome to your evening news briefing for December fifteenth, twenty twenty-six. We begin with major diplomatic updates from the G20 summit in Florida, where India&#x27;s Commerce Secretary confirmed that a formal India-U.S. trade deal will not be signed during Prime Minister Modi and President Trump&#x27;s meeting. Meanwhile, discussions around trade remain active. Turning to geopolitics, Russian President Vladimir Putin denied that his country invaded Ukraine, categorizing the conflict as self-determination during his remote G20 address. In the Middle East, tensions escalated sharply as Iran claimed five oil tankers were hit by naval mines and caught fire in the Strait of Hormuz, while U.S. officials disputed those claims. On the domestic economic front, India is grappling with mounting pressures as retail inflation climbed to a twenty-five-month high of six point two percent in November twenty twenty-six, driven heavily by rising food costs. Compounding trade challenges, India&#x27;s merchandise trade deficit widened to a record forty-nine point six billion dollars in the same month due to surging oil and gold imports. In industrial safety, rescue operations continue under difficult conditions as fifty-three miners remain trapped following a coal mine incident in West Bengal, renewing intense scrutiny on industry safety standards. Political realignments are also unfolding in Bihar, where the state Congress unit is reviewing its alliance with Lalu Yadav&#x27;s RJD, weighing the viability of going it alone. In judicial news, senior advocate Ujjwal Nikam used a strong terrorist analogy in court during proceedings for the Ketan Agarwal murder case involving accused Siya Goyal and Chetan. Cultural debates sparked further controversy as archaeologist KK Muhammed stated he differs with both the RSS and BJP following protests over his scheduled appearance at the Nalanda Dialogue. Academic circles faced backlash after the Saraswati Group of Colleges in Mohali condemned derogatory remarks made by Neeraj Atri and blacklisted him from campus following student protests. In regional wildlife news, authorities in Tamil Nadu are reevaluating safety and rehabilitation protocols following the recent capture of a runaway conflict tiger near Vandalur. Technology users faced widespread disruptions as Microsoft 365 services suffered a network-level outage just hours after a separate Azure storage failure. In international infrastructure, satellite imagery revealed extensive destruction following a massive explosion at a Serbian explosives factory that killed at least eleven people. Finally, the global community is mourning the passing of former Canadian Prime Minister Paul Martin, widely recognized as a principal architect of the G20, who has died at the age of eighty-eight.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 18 of 18 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Evening" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary - The Hindu</h2>
+              <p>India&#x27;s Commerce Secretary has confirmed that a formal trade pact with the United States will not be signed during the high-profile G20 meeting between Prime Minister Narendra Modi and President Donald Trump. Despite extensive ongoing negotiations at advanced stages, both administrations continue working through specific policy differences before sealing any final agreement.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_1.mp3" data-audio-title="Story #1: India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUd4QTJQd1UtZ1pmS3NpSWY0dDJrVjF2THB1dFlRNTVhU3Z6V2laYVloY28wSHh0ekM1Z3VycmNiUlU0WjdiTE9kMGNkY2I0d3piQU40aDRCLUU3bVVrbVRUQW5mVm5SZUxfU25KTm5JVXFKa29FeVJNRlFrTmQxa1V5WG8ycUlFM1NOS1l3TzhSLTMycmF2LW9XR2JoR2pZQm1HYVlWVGxIRENHZUJGMzY2SmpLTTBRWF9JVHRUMm1oaTNjM29xLWdtdnJrRDNmRGF4cFNiWkRPUm_SAeIBQVVfeXFMTzYwQ0xIMXN1WDVYb2U5blVJUjdpYmVCZlJEUzV1Vm9LZHBuWmI1N0YxM0lDaDltU2VJSFlTR2M0bUJQWVgtVGRxbFJvSUdFc2RfaTJCSGd1ZHF3eDdRWmlGbnhKbkFnaHY5d2hxcW15MElrektJb1dWNUFFRGRwdvZrTlV3RUpyVUY4bVo0REdBYUhDRFVjM3h2ekR4VjBxMHl1TlFxdHY1RDc0UG15U1NpVE9mSnJ4LXpfS3hIeURnOTZDMGE2WGRIbFMwTldpUXIyMmw5aVpHYW9VYkllTlU5UQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>Good evening. Turning to major international diplomacy, India&#x27;s Commerce Secretary has clarified that a comprehensive India-U.S. trade deal will not be officially signed during the ongoing Modi-Trump meeting at the G20 summit. While bilateral talks have reached advanced stages with strong expectations from various trade sectors, officials confirmed that key outstanding details require further harmonization before a formal pact can be inked. Observers note that discussions remain highly active as both nations navigate intricate tariff and market access frameworks. We will continue tracking how these diplomatic engagements evolve over the coming days.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="Hot Topic" data-slot="Evening" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India’s latest coal tragedy: Why do its miners keep getting trapped? - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#2 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>India’s latest coal tragedy: Why do its miners keep getting trapped? - Al Jazeera</h2>
+              <p>Fifty-three miners remain trapped inside a West Bengal coal mine following a dangerous accident involving toxic gases and a blast. Rescue teams are working around the clock under hazardous conditions, drawing renewed national attention to long-standing safety violations and methane risks across India&#x27;s mining sector.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_2.mp3" data-audio-title="Story #2: India’s latest coal tragedy: Why do its miners keep getting trapped? - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZG9zeXNnbnBLZUV4SzRLeWF5TE1uTWlTRUNfRmpiTzJCb1RPRm53eElIUjFEb3VMMjJWQ3VldkNXYThCSWZldGkzUEQ2dzdqLTJpbDk1Q2d0eEx5Vkt2ekxoOWFKUGRzRzd6eUo0NmwxZW5wRVhMSmNrOEQtSTVvczVTb0E3U2cycVN3TFhhaFFiWUxqWHp5ZGZuNWhnZXkxRXdLLTdKY2U2dmfSAbABQVVfeXFMT3pmNUhnVThfOTVIdjRlWDdQLU9Cb3BXLVJPUWdKdndLdmFiREhRV1F5LXBCTERxcVBYVUJpYl_CMEk0S2J2endWYzR2bC15LUlqS2tTOTJWZ1BKSTZRRGpYNktEa242a0pVYzE3aWZVVDFCbUVqUkxJYnpraEdCQ0NFakI5TThkeTAzREtmZkdVc211NWVieElHOUtKZzhheGlkQkRnaHRYUnl5dmVFZmw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Industrial safety is in sharp focus today following a severe accident at a coal mine in West Bengal where fifty-three workers remain trapped underground. Rescue personnel are battling toxic gases and difficult subterranean conditions in an urgent race against time. The incident has reignited intense scrutiny regarding safety protocols and methane management within India&#x27;s coal mining infrastructure, prompting widespread concern from families and labor advocates alike as rescue operations press forward.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="Hot Topic" data-slot="Evening" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Relationship With Lalu Yadav On Rocks, Can Congress Go It Alone In Bihar? -NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#3 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Relationship With Lalu Yadav On Rocks, Can Congress Go It Alone In Bihar? -NDTV</h2>
+              <p>The political alliance between the Congress party and Lalu Yadav&#x27;s RJD in Bihar faces severe strain amid local demands to sever ties. Patna Congress leaders are reviewing the partnership and pushing for an independent political path ahead of upcoming electoral battles in the state.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_3.mp3" data-audio-title="Story #3: Relationship With Lalu Yadav On Rocks, Can Congress Go It Alone In Bihar? -NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOS18tdXJHVXllMGZITU1NdFJ6SUg1ZjkzS3JKdzAtV2IzNVBPRVkyVm5fa19za1ZYV2JCak9PWUVhWVdZeWNhSUs2TjcxNGNWWTVHZXFoZ3BWNUZKMmZHWGdzclBHbUlKM3dOSU9yVjdIbWZfNXJQTk42RWpRZWNsaHMyR2h6YjF5d3E0d3Q0ZEFxTWJRVjZ5MmNIeEkxX0lSbE9kS3M1WU5BOGdoOFZVMUp30gG6AUFVX3lxTE4yZlZud25wajg1eVZKS3AyV01wV1BIQzd1SXhKM2lFSUJCdW9lTE05b19CalVpQUdVZmk0U3lsRFlHTTc4anIxMGY1T1B4U1hkU2NNYlhEN2hlNFREdHFuN0NTMjBEZnpOM1JXZWl1aVI2QXVtTEZvMGxGTGlhUlpndEl1WGRrejJCOGdKT251THBjTEJrcUpla3RCam4xT3lsNmdqMlRBb1czVVhpb21SRTIwWi1Ua2NjQQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>Political realignments in Bihar are gaining momentum as local Congress units actively review their long-standing partnership with Lalu Yadav&#x27;s RJD. Tensions have mounted following internal demands from party members to break away from alliances and contest independently for the next fifteen years. With crucial deadlines approaching for regional parliamentary discussions, state party leaders are carefully weighing their options to determine whether going it alone will strengthen their electoral standing in the region.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="Hot Topic" data-slot="Evening" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Vandalur tiger: Do conflict carnivores belong in rescue facilities? - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#4 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Vandalur tiger: Do conflict carnivores belong in rescue facilities? - The Hindu</h2>
+              <p>Following the successful capture of a runaway tiger that sparked widespread internet attention, wildlife experts are debating the long-term management of conflict carnivores. The recaptured animal is currently in good health under veterinary observation at the Vandalur rescue center.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_4.mp3" data-audio-title="Story #4: Vandalur tiger: Do conflict carnivores belong in rescue facilities? - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxObnN5U1pwMHRPU0JQTDFHV3RZRF90X18yWm1sVjN5eUQzanVYMC0wUWlZaXpQYTNiekdhOFRlcFBtWTF6STRPek82WHNoamtMYWNqTnNwQWFHazNPdV83MUVPNGdwTDd6VDBReVpqZ0gyTGl0ejFGRk84aDZuZmw3VWhxb3A5UVN2VUNJQ3Z3WkNieTBvLVEycV9qd1dXR3R3blFqcDJSUDBzcWVfSWFaX29kUlF6MWxSYU5IQll3NEcweFRqZmgtQ1RYZG9pNVhqY1VyeC1sV2cxZ9IB4AFBVV95cUxQd3ZGTXlIVlVxaDJUcHVDZkMwNGdqTUlsTjZRTFVvSFMtRXFvWFZhUUVkeVFOX3paMUxaLTlnRWwyajRQTmNiaDN5ODdSUGhuZHkxQ0xoLWUxNDU0UUlXR3R5b2gwTHpFX1JSb0FNbU8tMkdrUHc3aTgzUFk3VGU4MnFYeGZnamFkTmZQckdDSjhvTTJzSXdYQXpRQS1xVV9qZ1lLVHJxSVAxejZyTVp2ajd0ZkJySUF4SFdIeXUwSFpCdWtxZXpQWWFWN3BYckpDUGpvalpmTzZqNjhudzU0bA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>In wildlife management news, the successful capture of a runaway tiger in Tamil Nadu has ignited a broader debate regarding whether conflict carnivores should be housed permanently in rescue facilities. The animal, which became an internet sensation during its days on the run, is currently under close veterinary observation at the Vandalur center and reported to be in good health. Wildlife specialists are examining urban encroachment patterns and exploring optimal sanctuary protocols as human-animal friction continues to rise across the country.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="Hot Topic" data-slot="Evening" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Ketan Agarwal murder: Ujjwal Nikam&#x27;s &#x27;terrorist&#x27; analogy in court for Siya-Chetan - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#5 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>Ketan Agarwal murder: Ujjwal Nikam&#x27;s &#x27;terrorist&#x27; analogy in court for Siya-Chetan - India Today</h2>
+              <p>Special public prosecutor Ujjwal Nikam drew a severe terrorist comparison during court hearings in the Ketan Agarwal murder case. Nikam detailed chilling premeditated actions involving accused Siya Goyal and Chetan, citing eyewitness accounts of threats and physical violence.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_5.mp3" data-audio-title="Story #5: Ketan Agarwal murder: Ujjwal Nikam&#x27;s &#x27;terrorist&#x27; analogy in court for Siya-Chetan - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYm1BT0cwejlXOFZQLXBBV0ZIOUlHMHJIVWR6UkNqYkd1RkNFNXEzcnJkSy1xT0dZY1lXaFAtdlp3aWtza3Znc1pjay10cWw2dWRwZU12Unlvd3B1dFZfcGV0aWNYN2RoM3hXRk5yR090TlZ2MXNzWXE0UTZsN3Bzc01Nb2JyMG51YktaWVBadFNTdEV6X0dka2pRM2JhOFllRlZDdlNWRkVxdlBqMFZqTUlrSTQ3bW93dnNPV2s4eUVMOWhlczYwb2lEaUt2ZFZxTzV5M296RW51TWtDRGJMbDdGaWdBYVgyMUp30gHwAUFVX3lxTFBIY2lsMjdkWGloQk5aQ08yVTB3QXpKelI3V1kyVFFsZWwyRnA0dVJ1SEozOFNLUFhuUjZabUl5WklXR1d5Zllfem1Yb3BWSjZ1QVZpTjZDTjZybUk1aXZUMGoza3VBSTZQTk5ZeV9kVjgtYU1uZGQtaVdsSm9JcFY0Qk9vNnlFOWx4a0J3S1F2ZHFGR29XRVp3Y21lZzBmUXdYRi01ZjhVOTI0b3dhU0w1QzNfd0NZb2JHaVhvOTFZQzJDMThZQnZwS2o0Z2Jta2ZvLWIwbmtRRy1VUDNjNzBJLXFuUElzRWZvOERpaWxoeQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>In legal developments, senior public prosecutor Ujjwal Nikam invoked a striking terrorist analogy during court proceedings concerning the murder of Pune realtor Ketan Agarwal. Nikam argued before the bench that even trained terrorists would not plan such a brutal crime, detailing allegations that the accused, Siya Goyal and Chetan, had previously plotted to break the victim&#x27;s limbs. Eyewitness testimonies presented in court further alleged direct physical participation by the accused during the fatal incident, as judicial proceedings continue to unfold.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="Hot Topic" data-slot="Evening" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;Differ With RSS, BJP Too&#x27;: Archaeologist KK Muhammed To NDTV On Kerala Row - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#6 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>&#x27;Differ With RSS, BJP Too&#x27;: Archaeologist KK Muhammed To NDTV On Kerala Row - NDTV</h2>
+              <p>Renowned archaeologist KK Muhammed has publicly stated his ideological independence from both the RSS and BJP following intense local backlash in Kerala. Muhammed recently withdrew from a scheduled appearance at the Nalanda Dialogue after facing protests from student organizations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_6.mp3" data-audio-title="Story #6: &#x27;Differ With RSS, BJP Too&#x27;: Archaeologist KK Muhammed To NDTV On Kerala Row - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWV6dGJsLW1pZ2wtQXVMUHdaM1VwTWRlS3pYbDY3dUlZem84VTFvWmZUaVU5ak00U0wwUG9sdXVvdGFEYWNPNHdkNGVOZGhsbjFYSmFMaW83RDhGeTdEd3BfenR1d0x1MzN0dE4zTm1xUUdBaU90NTlRXzFLcnpJLXlzdUV5SnlBYnRfLUExdlAwQ0s4clFPSjZ5MlZka3NpTGZWMUNKOE14Z3pfTEHSAbYBQVVfeXFMT21MRWx0S0xUZnpCM2QtMDI4RHc4dExiREhITlRhZGNVOG9YQms4QjFUeHZvdjhXTUFjc3FnZzJXNC1PTkRJT3dYN29yY1l3b0R3bFdlUjN4ZEtLWW9sVUp2eE5xWVJvSDdxQ1JPa1pFUDZyem9ScXpkM1JsTFJRNjlkX0ItOUYtaTI1U1ZVckQyR3ZHNnFFZkdGZUd5dDk2azB6UjNCa3dGdUU2aHJrVUlvc3h5WWc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>Prominent archaeologist KK Muhammed has addressed recent controversies in Kerala by emphasizing his independent intellectual stance, stating that he frequently differs with both the RSS and BJP. The remarks followed his decision to withdraw from the Nalanda Dialogue after encountering strong protests from student groups such as the DYFI. Prominent political figures have since condemned the threats against the scholar as anti-democratic, highlighting ongoing debates around academic freedom and public discourse across educational institutions.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="Hot Topic" data-slot="Evening" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Saraswati Group of Colleges condemns remarks by Neeraj Atri, blacklists him from campus - Greater Kashmir" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#7 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Greater Kashmir</div>
+              <h2>Saraswati Group of Colleges condemns remarks by Neeraj Atri, blacklists him from campus - Greater Kashmir</h2>
+              <p>The Saraswati Group of Colleges in Mohali has formally condemned derogatory remarks made by speaker Neeraj Atri targeting religious communities. Following intense student protests and growing concerns over campus safety, institution management has officially blacklisted him from the premises.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_7.mp3" data-audio-title="Story #7: Saraswati Group of Colleges condemns remarks by Neeraj Atri, blacklists him from campus - Greater Kashmir" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkRlSzdjTHJkRzhxSUREU2l2WkVOZ1RhZ2Y4LUVzMmNuRWFGYThSZ0NGWWhOZXJaQkl4N0h3dEloTjNxLTlSOFNKQ1pPSnJXWEZfWENxc3BRam1kdEFOclg1TzJjNURNNDFwMkdqU2tiX3VGWXU5RmRIZnpwMlQwNFdzdXVUR3RkMlBtTmxyZnR2VzBETG5fbldiZmFXczU5LXlTMGZNZUxTbXA1WlhPZGtNZF81eFQ3TmI3QzdIUlJGNlFZVTdXRVFqYjg3OWNK0gHWAUFVX3lxTE9KSGZwVHUtay0zR2M0Tm1ZazREWjJwelh0QmtfaHlsYXNWeUlCRGdtTTJFbWxPcmtfR2Z4RUY4bjNSZXNwSlMzcDBkUEhwaFloZUs4VU1DX182QmFiWDVsdGF1ekJ2VzRMdWhfS3lSdlp4SUkwRjJ5UFdieEZDbTJhTnFDeG83X2ZVUWtFUFFENFhmamZGWWxkVlNuSm80R1VTTVFlWFoxV2s5ZThmWUl2RU1IQ29sMVpZbURIMTVMcm42SUdTV3VVNV95RkF2WjJ0UGRXNXc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>Academic authorities at the Saraswati Group of Colleges in Mohali have taken firm disciplinary action by condemning controversial remarks made by speaker Neeraj Atri. The comments, which targeted religious sentiments, sparked large-scale protests among students and raised severe safety concerns for Kashmiri students enrolled on campus. In response to the unrest, college management issued a formal condemnation and blacklisted the speaker from entering the campus, as various student bodies continue to demand strict accountability.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="Hot Topic" data-slot="Evening" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Putin Denies Russia Invaded Ukraine, Calls It &quot;Self-Determination&quot; At G20 Summit - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#8 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Putin Denies Russia Invaded Ukraine, Calls It &quot;Self-Determination&quot; At G20 Summit - NDTV</h2>
+              <p>Russian President Vladimir Putin used his remote address at the G20 summit to deny that Moscow invaded Ukraine, instead framing the ongoing military conflict as an act of self-determination. The remarks drew sharp rebukes from European leaders participating in the international gathering.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_8.mp3" data-audio-title="Story #8: Putin Denies Russia Invaded Ukraine, Calls It &quot;Self-Determination&quot; At G20 Summit - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0gzbGN0N29DV2JIdFBJRlBxalFsWnBGdl9ESHY5OGdiRHlDMS15YUx5MUQwdTR5Q0ZJN1FwQ3psWWRqOEEya1ZhMklvX2JKNndlSXlyRGxhSVVHQXNCQVlOM1dVcGRnTUJ3RDNneGhEN3BkRXE3Y19PbnJ4Wm9jYVB3bFpXYzVLZlRBZnFLTjNNakEyOUZBOG1HYXpwR3lHVHRJeS15NUdfVjNvd3RRUEh4X05XN3FQS000TDE3ZXVvMW1uMVE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>During a remote address at the G20 summit, Russian President Vladimir Putin rejected the characterization of the ongoing war in Ukraine as an invasion, instead labeling military actions as a matter of self-determination. The comments drew immediate pushback from European leaders in attendance, who directly confronted the Russian delegation over the sustained conflict and mounting casualties. International leaders continue diplomatic efforts to address the crisis even as deep divisions persist among global superpowers.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="Tech &amp; AI" data-slot="Evening" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · Tech &amp; AI</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage - NDTV</h2>
+              <p>Microsoft 365 services experienced significant network disruptions impacting users across West Europe, marking the second major technical failure within twenty-four hours following an earlier Azure storage outage. Engineers identified a network-level issue while working to restore full operational capability.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_9.mp3" data-audio-title="Story #9: Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVZ1aEh3UW1jY0RkNElyTnk0NExXeTd1OWpLQzZIS2lxTXh5bWhuTEdiZ1cwS1VGSEdLcHFrREg1aTdyT2h5ZGY4MTVteUN4VnBCdG10OFNKc3dUUGNUcmd0RUJ0alZxdUlTR2pwdUN5U0poNUpUQUp0V3hLTjM3aEZMbkt6dVMySkFhUnJqV1VBeTA2LU1IN2lDeGQxVU43bmtrRDJfVXhWODYtZ1EzRWY1d1MzRjhDS0tacWxJaw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>In technology news, Microsoft 365 users encountered widespread network disruptions impacting productivity services across West Europe, occurring merely hours after a major Azure storage outage rattled enterprise systems. Technical teams confirmed that a network-level anomaly triggered the second major service degradation within a twenty-four-hour window. Engineers worked rapidly to isolate the fault and restore normal access to cloud documents and collaboration tools, highlighting ongoing infrastructure vulnerabilities in major enterprise tech platforms.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="Hot Topic" data-slot="Evening" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Satellite Images Show Houses In Ruins, Massive Damage After Serbia Blast - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#10 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Satellite Images Show Houses In Ruins, Massive Damage After Serbia Blast - NDTV</h2>
+              <p>Recent satellite imagery has revealed widespread destruction and leveled residential areas following a massive explosion at an explosives factory near Belgrade, Serbia. The catastrophic blast resulted in at least eleven fatalities and injured more than one thousand seven hundred people.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_10.mp3" data-audio-title="Story #10: Satellite Images Show Houses In Ruins, Massive Damage After Serbia Blast - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXI5NHhQeHI3Z0ZnQmVGcklhcHVieGlaWlJ1TGFoNUVKY1ZEcEt6VDREVWtSYk9DeXhscDB1cVNWVlJFZUV6ZFYzNHRCVW56ek1VS254ejc0QlNQSUJ6Qk9PVTQwb1hrVmI2SDh3R0QyZ2lyblJmLXIwZHpfLWRSaUtFYnRQcXhRbFdRSkVrM3dTR2lCVWlwcTRTMW9GYkxoZmFEUk5SQkNXdHNBSnEtaXZR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>Turning to international infrastructure incidents, newly released satellite images reveal the extensive scale of destruction following a catastrophic explosion at a Serbian explosives factory near Belgrade. The massive blast completely leveled surrounding houses and forced emergency evacuations across the area. Official reports confirm that at least eleven individuals lost their lives, while more than one thousand seven hundred people sustained injuries. Investigators continue examining the root causes of the industrial disaster as recovery operations proceed.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Retail inflation continues rising, hits 25-month high of 6.2% in November 2026 - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Retail inflation continues rising, hits 25-month high of 6.2% in November 2026 - The Hindu</h2>
+              <p>India&#x27;s retail inflation accelerated to a twenty-five-month high of six point two percent in November twenty twenty-six, driven primarily by persistent surges in food prices. The persistent upward trajectory continues exerting significant pressure on household budgets and domestic consumer demand.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_11.mp3" data-audio-title="Story #11: Retail inflation continues rising, hits 25-month high of 6.2% in November 2026 - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHZvNUQ3VGZuZ1p0NlU0bkJGWEdQTVRZZlZ6Q1FWcFpoQ2xlb05vZDl5N1BhMzJQOElIcVpwWGlLVno5a3FKSmpIM2xMUWNYTGxZZTZKWlFQNHlZMTROWmFNNV94WURmWnU2M1RVV2ZNOUJUamZMbXVKNFZlSFRzNHczR20wUkZ3ZkJTU1V1Rl9Bbnh3aFNEWmRSVS1qTjFxbTYyaGdR0gGsAUFVX3lxTFBMc0YwT0ZiV2RGdWYtallNVFB4eG5QNVAzV2hIVXlLSUgxNlZNNUVGWC1jTkhleFhzWTczTHRjcUVnX0F0VTh1b19aU2x2UlpNcXdSeDYwWEZLMy1Lbk1mdmZ0VXNKS0hUR29JcHN5UnNsQU1lXzZkXy1kNXBJZjE3enFOc3ZaVE9nZXF0d25oZHpDOTNmYXhreWttLWNqQ1VBNkpTamhaTTZpWmw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>India&#x27;s economic landscape faces mounting headwinds as retail inflation climbed to a twenty-five-month high of six point two percent in November twenty twenty-six. Consumer price index data indicates that surging food prices, which rose roughly nine percent, pushed inflation further above the Reserve Bank of India&#x27;s tolerance threshold. Market analysts note that these persistent price increases are constraining household budgets and impacting consumer spending patterns across domestic markets, heightening focus on upcoming monetary policy adjustments.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India’s merchandise trade deficit hits record $49.63 billion in November as oil, gold imports surge - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>India’s merchandise trade deficit hits record $49.63 billion in November as oil, gold imports surge - Moneycontrol.com</h2>
+              <p>India&#x27;s merchandise trade deficit widened to an all-time high of forty-nine point sixty-three billion dollars in November. The dramatic expansion was fueled by surging imports of crude oil, gold, and metal commodities, overshadowing an eleven percent increase in exports.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_12.mp3" data-audio-title="Story #12: India’s merchandise trade deficit hits record $49.63 billion in November as oil, gold imports surge - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVTFZWnRnUi0yV3N4emxleTlBNXhSUWczZG5sMFhCbkNxZ2FOdkh5S0ZPX0RpQmFWanlSQXlqZ3ptRG5xWGtkbnpDR25nSU1VcS1SRlItZ0hkUkx5SnlkY1E2NDdJZ1RpWWRiQ19hTnliZkRMZkp3aWg2dXRfVnBHaGdCS1FlZFRCQ2hHVXh5VExpaXdfNGE4MUNBVnZuX18zNGM5MzU4NWFXVElxVFVRQnhrUFVIZDdoX1JuczE4Zi00TUloR2YyYTlwcFVxRzZTR2ozU042RkZaZFHSAeABQVVfeXFMUGNseDV3VTBjdkdIMGZ5anZ6UkVGNERaU0dpYWIzbVAy2nDSi1fSlVUTEVXdmlLS0dqTXE0UHdmS3VhVTRZVUtEQVJ1em5kVHFOZVhkTFA5RVI3WTlwVjNGU19Bd3hZc2d6UFBNYVBUUGpISFpxSXU2Nk0yYjdlN1l0a19nakdVQ2RJeUZWaXJXT05yQ2I3TWptaDRYMWhPYUd2VGx6ZnNhQS1DM3FlODVwS2JPWlI0ZkhsMV9MdGZmT1N5aGhBZWNXSXVoV2dDZXlWd2dGMk80OXNTaVhBQTU?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>In foreign trade metrics, India&#x27;s merchandise trade deficit widened to a record forty-nine point sixty-three billion dollars in November twenty twenty-six. Government data reveals that a sharp surge in imports—particularly crude oil, gold, and industrial metals—drove the deficit significantly higher, even as merchandise exports registered an eleven percent growth. Economists point out that external trade pressures are intensifying due to elevated global commodity costs, posing challenges for the country&#x27;s current account balance in the months ahead.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Hot Topic" data-slot="Evening" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Watch: PM Modi, Trump and Xi&#x27;s power walk sets stage for G20 Summit - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#13 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Watch: PM Modi, Trump and Xi&#x27;s power walk sets stage for G20 Summit - The Times of India</h2>
+              <p>A high-profile joint appearance by Prime Minister Narendra Modi, U.S. President Donald Trump, and Chinese President Xi Jinping set a dramatic tone for the opening of the G20 Summit in Florida. The leaders&#x27; coordinated walk captured intense global media attention.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_13.mp3" data-audio-title="Story #13: Watch: PM Modi, Trump and Xi&#x27;s power walk sets stage for G20 Summit - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxNbjlubFc3d19XMnpWWVlEV3psNHFTNk1UaXhQaFVzWnhIN3AxRmFrNmJYYkg0Y3RJNnJWYWtBeGkzaTE4WHpDOFR0RUNHZm9xVWwxYkRpRTlCZk1PUFlRd0dFNDk5RVIydzlKTjBLQ1NFVmxaNnp4ajZFWTNrdVF3Z3FBa3JkZFVDVzVnUEdMcTQyencyUHprdk43eWZFS1R5ZGlBRFdmRHktSUVWVFVBY2Rwck9Qc0ZmUlBLTUxxTkxhRno1S3FLdDlhWnU?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>Visuals from the G20 Summit in Florida captured global attention today as Prime Minister Narendra Modi, U.S. President Donald Trump, and Chinese President Xi Jinping participated in a joint power walk to open the high-stakes diplomatic gathering. The striking moment symbolized the complex geopolitical dynamics shaping international relations at the summit. Analysts are closely watching how bilateral and multilateral engagements between these major world leaders will influence global economic and security policies during the meetings.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="Hot Topic" data-slot="Evening" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#14 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters</h2>
+              <p>Five oil tankers caught fire in the Strait of Hormuz after Iranian authorities reported they struck naval mines, while U.S. officials disputed the claim. All nineteen Indian crew members aboard a Marshall Islands-flagged tanker involved in the incident were reported safe.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_14.mp3" data-audio-title="Story #14: Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>Maritime security in the Middle East faced a severe escalation as Iranian authorities reported that five oil tankers caught fire after striking naval mines in the Strait of Hormuz. United States officials quickly disputed Tehran&#x27;s claim regarding the cause of the explosions. Amid the unfolding maritime emergency, official updates confirmed that all nineteen Indian crew members aboard a targeted Marshall Islands-flagged oil tanker remain safe. Naval patrols and international monitors are maintaining heightened vigilance across the crucial trade corridor.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="Hot Topic" data-slot="Evening" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom - South China Morning Post" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#15 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">South China Morning Post</div>
+              <h2>Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom - South China Morning Post</h2>
+              <p>Chinese President Xi Jinping departed for the G20 summit in Miami, where President Donald Trump announced that Russian President Vladimir Putin will participate remotely via video link. The hybrid format highlights differing travel arrangements among top global leaders.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_15.mp3" data-audio-title="Story #15: Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom - South China Morning Post" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWo5bHdGSkpIbTB2YVNrc1d3aE1FRVQyVTFhQnUtV3VPczdZMUZ0MElDdWZ3clAtWTZIUnpiaVV6WkJVbTJJRjdBME1KYVFJSUJUdjV0MjVqVGJWTHVOVW9xZkhOLV9aRy1KMC1qTGxrdnNoYTczc3ZaRnB3a1dCcGhZeE1WWDMzU0x2SktNYzZpVGR1UU1rMzJ0SGI0YlZ5ODgxNzE0ZEUzTDdFRkHSAa4BQVVfeXFMTXViXzAxbXIzUVhIbGNBOGFsUEM1d2Y2OXNEQ2pHR0FCV0J2VXlzQ2F0V3hzMV9pb2g4Z0dhQ3hRT2VLZEhrUjVrUnVmakc1RFVEUHE4MC1PT08tUlgybmhRazViODV4RGt2YTZZakVrTFFiOHBuR0U1NVN5YjVHUTY1UEYwdFFhRGFoX2pDVUFXNG9xW5rclM2QS1vaHZYTEw4blM3cWRWQm9NY0Vn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>Diplomatic travel schedules for the G20 summit in Miami are bringing unique logistical arrangements to light. Chinese President Xi Jinping departed for the Florida gathering in person, while U.S. President Donald Trump confirmed that Russian President Vladimir Putin will participate remotely via Zoom. The hybrid attendance structure underscores the varied diplomatic postures of major world powers as delegates convene to address pressing international trade and security agendas.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="Hot Topic" data-slot="Evening" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="New Israeli govt signals major policy shift on Palestinians in West Bank - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#16 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>New Israeli govt signals major policy shift on Palestinians in West Bank - India Today</h2>
+              <p>Israel&#x27;s newly formed government led by Gadi Eisenkot has signaled a major policy shift regarding Palestinians in the West Bank. Senior officials have vowed a harsh crackdown on violent extremist settlers, labeling them as terrorists and addressing humanitarian conditions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_16.mp3" data-audio-title="Story #16: New Israeli govt signals major policy shift on Palestinians in West Bank - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlljX3QzQ0FjeWdQS196QlFCM0I3a1pkQnFBbTlzT3l0Nl8wLU42TVJuN0daVThuTlRfN1dsdDI1ZXl1T1BUbkRNSnJycUJDc0s2QS1TSHA1MDluSzhxdWJFdlRBemZYYUs3b3hfaHpiSEI1VE84TjByMk83Ul84NXZ3WFJkeHZuM2tqQVRnZEpIenRDYmZIRmphdXl4R0p2NDM4eVZTWlN0QWvSAbABQVVfeXFMTU4zLUtYRzkwR2h1QVNCaGRWcW1aam85YUVIVDNTYmI0QkpLT2hyX24ycDlQajZYSURKVHFyODlTcWh2S3FaZ2ptUlp2amVmbWNpd043Zm96djJjSUZMWVNndy1rMUhfMkZUYmE1UWxEYWs0MGd3YzFKSXlLQ2F4TFQ0cm93VklhTklISFRWc0hoV1R4XzVqb3U5WHo5UUR6ZUc4M1JqSl9WYUhWRExDWXo?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>Middle East politics are seeing notable shifts as Israel&#x27;s new government, under Gadi Eisenkot, signals a distinct change in policy concerning Palestinians in the West Bank. Senior cabinet ministers publicly denounced violent extremist settlers as criminals and terrorists, vowing a rigorous government crackdown on attacks against Palestinians. The policy pivot has drawn varied reactions across the region as international diplomats evaluate the potential impact on long-term stability and peace initiatives.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="Hot Topic" data-slot="Evening" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump on Iran: &#x27;They have no oil, they have no money&#x27; - Gulf News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#17 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Gulf News</div>
+              <h2>Trump on Iran: &#x27;They have no oil, they have no money&#x27; - Gulf News</h2>
+              <p>U.S. President Donald Trump addressed mounting economic grievances in Iran, asserting that the nation lacks oil and financial resources. The remarks came amid heightened regional tensions, tanker attacks in the Gulf, and discussions regarding possible defense spending bills.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_17.mp3" data-audio-title="Story #17: Trump on Iran: &#x27;They have no oil, they have no money&#x27; - Gulf News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNZmJQZEdIMkZhTEVwc1pxZE9DREJGSVZXeHlnUnFNbEl1NGcwSHFNcFN2aXNBYmQ0VUl5SGRTazhOYUZnaTVZSGw1QU16Q0d1aExxTG9YOHdOQVd2VEhPVk9NUzRTZmQ0TVQ0TkxWckJVdUtwdmV5U1lTWkxmTDRDRG1IS0NMZHlRemZZQVlBemtxT3FhZkRNZtIBqwFBVV95cUxNX2RfOTQ2NjRMaDlpNTViZmY2aG9jN0ZrNjNGMUNPeGZLUk5RX21lc0FoMnY3OXRYcllHMUF5Zm9JRU90dkNld1dNYXhLS1pUMTFwRlRSVl9lVWV4a19TbWxSRGNCa2o5MjFoeGhjM2NsQ2U2bERmaklmZnprWlBVb2RrS3FGaFUzdTU4NjlYWGNQUnR1ZXQ3bFR0Y2FOdHlkLU1oZTNwdjA1ekk?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>U.S. President Donald Trump issued sharp remarks regarding Iran&#x27;s economic standing, declaring that the country faces severe financial constraints and diminished oil leverage as domestic grievances mount. The statements coincide with heightened naval tensions in the Gulf following recent tanker attacks off Oman and drone interceptions by Kuwait. President Trump also indicated potential veto considerations regarding defense spending legislation that might restrict military actions in the region, keeping international observers on high alert.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="Hot Topic" data-slot="Evening" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Former Canadian PM Paul Martin, who helped create G20, dies at 88 - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#18 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Former Canadian PM Paul Martin, who helped create G20, dies at 88 - The Times of India</h2>
+              <p>Former Canadian Prime Minister Paul Martin, widely celebrated as the father of the G20, has passed away at the age of eighty-eight. Current political leaders across Canada and globally have issued tributes honoring his monumental contributions to international financial diplomacy.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-15/story_18.mp3" data-audio-title="Story #18: Former Canadian PM Paul Martin, who helped create G20, dies at 88 - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcG9vdTVvR1dKQkdFZTBJd2c4cTJEYm05aUp3RWN6T0hyYTVXQy0tWGdXM245TWV2b3hkUGljUjNsbk9uaXR2T292czlpMm1oTUhhdUt0T2JOZ0d0dWRUOC1BaWw3TFplOUI3Qkprc3Z6dkNMT0tzb2pCMnBtVjhZNjdQajFIaXhrZVlVSUlHOTVHRVdSQ0pJbTlMZV9ZTEViV2ZqeE9aanB5TEU2ODlJUlJLRUx4OEg5d1hfTnN5R0ROMkRXWXB1TEFuaUkwZUIwSTl3elh6bHVuMnR00gHiAUFVX3lxTFBhUzJhXzF5TUJlQkRJcUJWSkdna19YTnhNTVpPd1dWT1M4ODBVZVdjMHhkcUJ1cUZBVjg1MUZ6aloxcVlpYS1RSEZYZjZrcjZWRkYyVW9iRGNOcGRQM09rXzczUnJfRy1KNzkza21UZk1PZ21MOHZJUE9vczhoVzRiSWRRYnhkTXdsT0ttZTRKRWtFZG9IUFQ5RjVMQ0ZzWXFpZFNQc2tRUGhEQ2dUYWgtV1l2cmdiWGJRT2JwYXB4aHNFNU9IMndjWWotLUlCa3NmN3BsdTJEcU1hVF9hWUU2OVE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>In international memorials, former Canadian Prime Minister Paul Martin, widely remembered as the principal architect and father of the G20, has died at the age of eighty-eight. Current Prime Minister Carney and leaders worldwide released formal statements of condolence, paying tribute to Martin&#x27;s visionary role in establishing international economic cooperation frameworks during financial crises. Parliamentary protocols and national tributes are currently underway in Canada to honor his enduring political legacy.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Evening", "category": "Hot Topic", "headline": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary - The Hindu", "newsletter_summary": "India's Commerce Secretary has confirmed that a formal trade pact with the United States will not be signed during the high-profile G20 meeting between Prime Minister Narendra Modi and President Donald Trump. Despite extensive ongoing negotiations at advanced stages, both administrations continue working through specific policy differences before sealing any final agreement.", "deep_dive_audio_script": "Good evening. Turning to major international diplomacy, India's Commerce Secretary has clarified that a comprehensive India-U.S. trade deal will not be officially signed during the ongoing Modi-Trump meeting at the G20 summit. While bilateral talks have reached advanced stages with strong expectations from various trade sectors, officials confirmed that key outstanding details require further harmonization before a formal pact can be inked. Observers note that discussions remain highly active as both nations navigate intricate tariff and market access frameworks. We will continue tracking how these diplomatic engagements evolve over the coming days.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUd4QTJQd1UtZ1pmS3NpSWY0dDJrVjF2THB1dFlRNTVhU3Z6V2laYVloY28wSHh0ekM1Z3VycmNiUlU0WjdiTE9kMGNkY2I0d3piQU40aDRCLUU3bVVrbVRUQW5mVm5SZUxfU25KTm5JVXFKa29FeVJNRlFrTmQxa1V5WG8ycUlFM1NOS1l3TzhSLTMycmF2LW9XR2JoR2pZQm1HYVlWVGxIRENHZUJGMzY2SmpLTTBRWF9JVHRUMm1oaTNjM29xLWdtdnJrRDNmRGF4cFNiWkRPUm_SAeIBQVVfeXFMTzYwQ0xIMXN1WDVYb2U5blVJUjdpYmVCZlJEUzV1Vm9LZHBuWmI1N0YxM0lDaDltU2VJSFlTR2M0bUJQWVgtVGRxbFJvSUdFc2RfaTJCSGd1ZHF3eDdRWmlGbnhKbkFnaHY5d2hxcW15MElrektJb1dWNUFFRGRwdvZrTlV3RUpyVUY4bVo0REdBYUhDRFVjM3h2ekR4VjBxMHl1TlFxdHY1RDc0UG15U1NpVE9mSnJ4LXpfS3hIeURnOTZDMGE2WGRIbFMwTldpUXIyMmw5aVpHYW9VYkllTlU5UQ?oc=5", "image_url": null}, {"id": 2, "slot": "Evening", "category": "Hot Topic", "headline": "India’s latest coal tragedy: Why do its miners keep getting trapped? - Al Jazeera", "newsletter_summary": "Fifty-three miners remain trapped inside a West Bengal coal mine following a dangerous accident involving toxic gases and a blast. Rescue teams are working around the clock under hazardous conditions, drawing renewed national attention to long-standing safety violations and methane risks across India's mining sector.", "deep_dive_audio_script": "Industrial safety is in sharp focus today following a severe accident at a coal mine in West Bengal where fifty-three workers remain trapped underground. Rescue personnel are battling toxic gases and difficult subterranean conditions in an urgent race against time. The incident has reignited intense scrutiny regarding safety protocols and methane management within India's coal mining infrastructure, prompting widespread concern from families and labor advocates alike as rescue operations press forward.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZG9zeXNnbnBLZUV4SzRLeWF5TE1uTWlTRUNfRmpiTzJCb1RPRm53eElIUjFEb3VMMjJWQ3VldkNXYThCSWZldGkzUEQ2dzdqLTJpbDk1Q2d0eEx5Vkt2ekxoOWFKUGRzRzd6eUo0NmwxZW5wRVhMSmNrOEQtSTVvczVTb0E3U2cycVN3TFhhaFFiWUxqWHp5ZGZuNWhnZXkxRXdLLTdKY2U2dmfSAbABQVVfeXFMT3pmNUhnVThfOTVIdjRlWDdQLU9Cb3BXLVJPUWdKdndLdmFiREhRV1F5LXBCTERxcVBYVUJpYl_CMEk0S2J2endWYzR2bC15LUlqS2tTOTJWZ1BKSTZRRGpYNktEa242a0pVYzE3aWZVVDFCbUVqUkxJYnpraEdCQ0NFakI5TThkeTAzREtmZkdVc211NWVieElHOUtKZzhheGlkQkRnaHRYUnl5dmVFZmw?oc=5", "image_url": null}, {"id": 3, "slot": "Evening", "category": "Hot Topic", "headline": "Relationship With Lalu Yadav On Rocks, Can Congress Go It Alone In Bihar? -NDTV", "newsletter_summary": "The political alliance between the Congress party and Lalu Yadav's RJD in Bihar faces severe strain amid local demands to sever ties. Patna Congress leaders are reviewing the partnership and pushing for an independent political path ahead of upcoming electoral battles in the state.", "deep_dive_audio_script": "Political realignments in Bihar are gaining momentum as local Congress units actively review their long-standing partnership with Lalu Yadav's RJD. Tensions have mounted following internal demands from party members to break away from alliances and contest independently for the next fifteen years. With crucial deadlines approaching for regional parliamentary discussions, state party leaders are carefully weighing their options to determine whether going it alone will strengthen their electoral standing in the region.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS18tdXJHVXllMGZITU1NdFJ6SUg1ZjkzS3JKdzAtV2IzNVBPRVkyVm5fa19za1ZYV2JCak9PWUVhWVdZeWNhSUs2TjcxNGNWWTVHZXFoZ3BWNUZKMmZHWGdzclBHbUlKM3dOSU9yVjdIbWZfNXJQTk42RWpRZWNsaHMyR2h6YjF5d3E0d3Q0ZEFxTWJRVjZ5MmNIeEkxX0lSbE9kS3M1WU5BOGdoOFZVMUp30gG6AUFVX3lxTE4yZlZud25wajg1eVZKS3AyV01wV1BIQzd1SXhKM2lFSUJCdW9lTE05b19CalVpQUdVZmk0U3lsRFlHTTc4anIxMGY1T1B4U1hkU2NNYlhEN2hlNFREdHFuN0NTMjBEZnpOM1JXZWl1aVI2QXVtTEZvMGxGTGlhUlpndEl1WGRrejJCOGdKT251THBjTEJrcUpla3RCam4xT3lsNmdqMlRBb1czVVhpb21SRTIwWi1Ua2NjQQ?oc=5", "image_url": null}, {"id": 4, "slot": "Evening", "category": "Hot Topic", "headline": "Vandalur tiger: Do conflict carnivores belong in rescue facilities? - The Hindu", "newsletter_summary": "Following the successful capture of a runaway tiger that sparked widespread internet attention, wildlife experts are debating the long-term management of conflict carnivores. The recaptured animal is currently in good health under veterinary observation at the Vandalur rescue center.", "deep_dive_audio_script": "In wildlife management news, the successful capture of a runaway tiger in Tamil Nadu has ignited a broader debate regarding whether conflict carnivores should be housed permanently in rescue facilities. The animal, which became an internet sensation during its days on the run, is currently under close veterinary observation at the Vandalur center and reported to be in good health. Wildlife specialists are examining urban encroachment patterns and exploring optimal sanctuary protocols as human-animal friction continues to rise across the country.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObnN5U1pwMHRPU0JQTDFHV3RZRF90X18yWm1sVjN5eUQzanVYMC0wUWlZaXpQYTNiekdhOFRlcFBtWTF6STRPek82WHNoamtMYWNqTnNwQWFHazNPdV83MUVPNGdwTDd6VDBReVpqZ0gyTGl0ejFGRk84aDZuZmw3VWhxb3A5UVN2VUNJQ3Z3WkNieTBvLVEycV9qd1dXR3R3blFqcDJSUDBzcWVfSWFaX29kUlF6MWxSYU5IQll3NEcweFRqZmgtQ1RYZG9pNVhqY1VyeC1sV2cxZ9IB4AFBVV95cUxQd3ZGTXlIVlVxaDJUcHVDZkMwNGdqTUlsTjZRTFVvSFMtRXFvWFZhUUVkeVFOX3paMUxaLTlnRWwyajRQTmNiaDN5ODdSUGhuZHkxQ0xoLWUxNDU0UUlXR3R5b2gwTHpFX1JSb0FNbU8tMkdrUHc3aTgzUFk3VGU4MnFYeGZnamFkTmZQckdDSjhvTTJzSXdYQXpRQS1xVV9qZ1lLVHJxSVAxejZyTVp2ajd0ZkJySUF4SFdIeXUwSFpCdWtxZXpQWWFWN3BYckpDUGpvalpmTzZqNjhudzU0bA?oc=5", "image_url": null}, {"id": 5, "slot": "Evening", "category": "Hot Topic", "headline": "Ketan Agarwal murder: Ujjwal Nikam's 'terrorist' analogy in court for Siya-Chetan - India Today", "newsletter_summary": "Special public prosecutor Ujjwal Nikam drew a severe terrorist comparison during court hearings in the Ketan Agarwal murder case. Nikam detailed chilling premeditated actions involving accused Siya Goyal and Chetan, citing eyewitness accounts of threats and physical violence.", "deep_dive_audio_script": "In legal developments, senior public prosecutor Ujjwal Nikam invoked a striking terrorist analogy during court proceedings concerning the murder of Pune realtor Ketan Agarwal. Nikam argued before the bench that even trained terrorists would not plan such a brutal crime, detailing allegations that the accused, Siya Goyal and Chetan, had previously plotted to break the victim's limbs. Eyewitness testimonies presented in court further alleged direct physical participation by the accused during the fatal incident, as judicial proceedings continue to unfold.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYm1BT0cwejlXOFZQLXBBV0ZIOUlHMHJIVWR6UkNqYkd1RkNFNXEzcnJkSy1xT0dZY1lXaFAtdlp3aWtza3Znc1pjay10cWw2dWRwZU12Unlvd3B1dFZfcGV0aWNYN2RoM3hXRk5yR090TlZ2MXNzWXE0UTZsN3Bzc01Nb2JyMG51YktaWVBadFNTdEV6X0dka2pRM2JhOFllRlZDdlNWRkVxdlBqMFZqTUlrSTQ3bW93dnNPV2s4eUVMOWhlczYwb2lEaUt2ZFZxTzV5M296RW51TWtDRGJMbDdGaWdBYVgyMUp30gHwAUFVX3lxTFBIY2lsMjdkWGloQk5aQ08yVTB3QXpKelI3V1kyVFFsZWwyRnA0dVJ1SEozOFNLUFhuUjZabUl5WklXR1d5Zllfem1Yb3BWSjZ1QVZpTjZDTjZybUk1aXZUMGoza3VBSTZQTk5ZeV9kVjgtYU1uZGQtaVdsSm9JcFY0Qk9vNnlFOWx4a0J3S1F2ZHFGR29XRVp3Y21lZzBmUXdYRi01ZjhVOTI0b3dhU0w1QzNfd0NZb2JHaVhvOTFZQzJDMThZQnZwS2o0Z2Jta2ZvLWIwbmtRRy1VUDNjNzBJLXFuUElzRWZvOERpaWxoeQ?oc=5", "image_url": null}, {"id": 6, "slot": "Evening", "category": "Hot Topic", "headline": "'Differ With RSS, BJP Too': Archaeologist KK Muhammed To NDTV On Kerala Row - NDTV", "newsletter_summary": "Renowned archaeologist KK Muhammed has publicly stated his ideological independence from both the RSS and BJP following intense local backlash in Kerala. Muhammed recently withdrew from a scheduled appearance at the Nalanda Dialogue after facing protests from student organizations.", "deep_dive_audio_script": "Prominent archaeologist KK Muhammed has addressed recent controversies in Kerala by emphasizing his independent intellectual stance, stating that he frequently differs with both the RSS and BJP. The remarks followed his decision to withdraw from the Nalanda Dialogue after encountering strong protests from student groups such as the DYFI. Prominent political figures have since condemned the threats against the scholar as anti-democratic, highlighting ongoing debates around academic freedom and public discourse across educational institutions.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWV6dGJsLW1pZ2wtQXVMUHdaM1VwTWRlS3pYbDY3dUlZem84VTFvWmZUaVU5ak00U0wwUG9sdXVvdGFEYWNPNHdkNGVOZGhsbjFYSmFMaW83RDhGeTdEd3BfenR1d0x1MzN0dE4zTm1xUUdBaU90NTlRXzFLcnpJLXlzdUV5SnlBYnRfLUExdlAwQ0s4clFPSjZ5MlZka3NpTGZWMUNKOE14Z3pfTEHSAbYBQVVfeXFMT21MRWx0S0xUZnpCM2QtMDI4RHc4dExiREhITlRhZGNVOG9YQms4QjFUeHZvdjhXTUFjc3FnZzJXNC1PTkRJT3dYN29yY1l3b0R3bFdlUjN4ZEtLWW9sVUp2eE5xWVJvSDdxQ1JPa1pFUDZyem9ScXpkM1JsTFJRNjlkX0ItOUYtaTI1U1ZVckQyR3ZHNnFFZkdGZUd5dDk2azB6UjNCa3dGdUU2aHJrVUlvc3h5WWc?oc=5", "image_url": null}, {"id": 7, "slot": "Evening", "category": "Hot Topic", "headline": "Saraswati Group of Colleges condemns remarks by Neeraj Atri, blacklists him from campus - Greater Kashmir", "newsletter_summary": "The Saraswati Group of Colleges in Mohali has formally condemned derogatory remarks made by speaker Neeraj Atri targeting religious communities. Following intense student protests and growing concerns over campus safety, institution management has officially blacklisted him from the premises.", "deep_dive_audio_script": "Academic authorities at the Saraswati Group of Colleges in Mohali have taken firm disciplinary action by condemning controversial remarks made by speaker Neeraj Atri. The comments, which targeted religious sentiments, sparked large-scale protests among students and raised severe safety concerns for Kashmiri students enrolled on campus. In response to the unrest, college management issued a formal condemnation and blacklisted the speaker from entering the campus, as various student bodies continue to demand strict accountability.", "source_name": "Greater Kashmir", "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkRlSzdjTHJkRzhxSUREU2l2WkVOZ1RhZ2Y4LUVzMmNuRWFGYThSZ0NGWWhOZXJaQkl4N0h3dEloTjNxLTlSOFNKQ1pPSnJXWEZfWENxc3BRam1kdEFOclg1TzJjNURNNDFwMkdqU2tiX3VGWXU5RmRIZnpwMlQwNFdzdXVUR3RkMlBtTmxyZnR2VzBETG5fbldiZmFXczU5LXlTMGZNZUxTbXA1WlhPZGtNZF81eFQ3TmI3QzdIUlJGNlFZVTdXRVFqYjg3OWNK0gHWAUFVX3lxTE9KSGZwVHUtay0zR2M0Tm1ZazREWjJwelh0QmtfaHlsYXNWeUlCRGdtTTJFbWxPcmtfR2Z4RUY4bjNSZXNwSlMzcDBkUEhwaFloZUs4VU1DX182QmFiWDVsdGF1ekJ2VzRMdWhfS3lSdlp4SUkwRjJ5UFdieEZDbTJhTnFDeG83X2ZVUWtFUFFENFhmamZGWWxkVlNuSm80R1VTTVFlWFoxV2s5ZThmWUl2RU1IQ29sMVpZbURIMTVMcm42SUdTV3VVNV95RkF2WjJ0UGRXNXc?oc=5", "image_url": null}, {"id": 8, "slot": "Evening", "category": "Hot Topic", "headline": "Putin Denies Russia Invaded Ukraine, Calls It \"Self-Determination\" At G20 Summit - NDTV", "newsletter_summary": "Russian President Vladimir Putin used his remote address at the G20 summit to deny that Moscow invaded Ukraine, instead framing the ongoing military conflict as an act of self-determination. The remarks drew sharp rebukes from European leaders participating in the international gathering.", "deep_dive_audio_script": "During a remote address at the G20 summit, Russian President Vladimir Putin rejected the characterization of the ongoing war in Ukraine as an invasion, instead labeling military actions as a matter of self-determination. The comments drew immediate pushback from European leaders in attendance, who directly confronted the Russian delegation over the sustained conflict and mounting casualties. International leaders continue diplomatic efforts to address the crisis even as deep divisions persist among global superpowers.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0gzbGN0N29DV2JIdFBJRlBxalFsWnBGdl9ESHY5OGdiRHlDMS15YUx5MUQwdTR5Q0ZJN1FwQ3psWWRqOEEya1ZhMklvX2JKNndlSXlyRGxhSVVHQXNCQVlOM1dVcGRnTUJ3RDNneGhEN3BkRXE3Y19PbnJ4Wm9jYVB3bFpXYzVLZlRBZnFLTjNNakEyOUZBOG1HYXpwR3lHVHRJeS15NUdfVjNvd3RRUEh4X05XN3FQS000TDE3ZXVvMW1uMVE?oc=5", "image_url": null}, {"id": 9, "slot": "Evening", "category": "Tech & AI", "headline": "Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage - NDTV", "newsletter_summary": "Microsoft 365 services experienced significant network disruptions impacting users across West Europe, marking the second major technical failure within twenty-four hours following an earlier Azure storage outage. Engineers identified a network-level issue while working to restore full operational capability.", "deep_dive_audio_script": "In technology news, Microsoft 365 users encountered widespread network disruptions impacting productivity services across West Europe, occurring merely hours after a major Azure storage outage rattled enterprise systems. Technical teams confirmed that a network-level anomaly triggered the second major service degradation within a twenty-four-hour window. Engineers worked rapidly to isolate the fault and restore normal access to cloud documents and collaboration tools, highlighting ongoing infrastructure vulnerabilities in major enterprise tech platforms.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVZ1aEh3UW1jY0RkNElyTnk0NExXeTd1OWpLQzZIS2lxTXh5bWhuTEdiZ1cwS1VGSEdLcHFrREg1aTdyT2h5ZGY4MTVteUN4VnBCdG10OFNKc3dUUGNUcmd0RUJ0alZxdUlTR2pwdUN5U0poNUpUQUp0V3hLTjM3aEZMbkt6dVMySkFhUnJqV1VBeTA2LU1IN2lDeGQxVU43bmtrRDJfVXhWODYtZ1EzRWY1d1MzRjhDS0tacWxJaw?oc=5", "image_url": null}, {"id": 10, "slot": "Evening", "category": "Hot Topic", "headline": "Satellite Images Show Houses In Ruins, Massive Damage After Serbia Blast - NDTV", "newsletter_summary": "Recent satellite imagery has revealed widespread destruction and leveled residential areas following a massive explosion at an explosives factory near Belgrade, Serbia. The catastrophic blast resulted in at least eleven fatalities and injured more than one thousand seven hundred people.", "deep_dive_audio_script": "Turning to international infrastructure incidents, newly released satellite images reveal the extensive scale of destruction following a catastrophic explosion at a Serbian explosives factory near Belgrade. The massive blast completely leveled surrounding houses and forced emergency evacuations across the area. Official reports confirm that at least eleven individuals lost their lives, while more than one thousand seven hundred people sustained injuries. Investigators continue examining the root causes of the industrial disaster as recovery operations proceed.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXI5NHhQeHI3Z0ZnQmVGcklhcHVieGlaWlJ1TGFoNUVKY1ZEcEt6VDREVWtSYk9DeXhscDB1cVNWVlJFZUV6ZFYzNHRCVW56ek1VS254ejc0QlNQSUJ6Qk9PVTQwb1hrVmI2SDh3R0QyZ2lyblJmLXIwZHpfLWRSaUtFYnRQcXhRbFdRSkVrM3dTR2lCVWlwcTRTMW9GYkxoZmFEUk5SQkNXdHNBSnEtaXZR?oc=5", "image_url": null}, {"id": 11, "slot": "Evening", "category": "Finance & Markets", "headline": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026 - The Hindu", "newsletter_summary": "India's retail inflation accelerated to a twenty-five-month high of six point two percent in November twenty twenty-six, driven primarily by persistent surges in food prices. The persistent upward trajectory continues exerting significant pressure on household budgets and domestic consumer demand.", "deep_dive_audio_script": "India's economic landscape faces mounting headwinds as retail inflation climbed to a twenty-five-month high of six point two percent in November twenty twenty-six. Consumer price index data indicates that surging food prices, which rose roughly nine percent, pushed inflation further above the Reserve Bank of India's tolerance threshold. Market analysts note that these persistent price increases are constraining household budgets and impacting consumer spending patterns across domestic markets, heightening focus on upcoming monetary policy adjustments.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHZvNUQ3VGZuZ1p0NlU0bkJGWEdQTVRZZlZ6Q1FWcFpoQ2xlb05vZDl5N1BhMzJQOElIcVpwWGlLVno5a3FKSmpIM2xMUWNYTGxZZTZKWlFQNHlZMTROWmFNNV94WURmWnU2M1RVV2ZNOUJUamZMbXVKNFZlSFRzNHczR20wUkZ3ZkJTU1V1Rl9Bbnh3aFNEWmRSVS1qTjFxbTYyaGdR0gGsAUFVX3lxTFBMc0YwT0ZiV2RGdWYtallNVFB4eG5QNVAzV2hIVXlLSUgxNlZNNUVGWC1jTkhleFhzWTczTHRjcUVnX0F0VTh1b19aU2x2UlpNcXdSeDYwWEZLMy1Lbk1mdmZ0VXNKS0hUR29JcHN5UnNsQU1lXzZkXy1kNXBJZjE3enFOc3ZaVE9nZXF0d25oZHpDOTNmYXhreWttLWNqQ1VBNkpTamhaTTZpWmw?oc=5", "image_url": null}, {"id": 12, "slot": "Evening", "category": "Finance & Markets", "headline": "India’s merchandise trade deficit hits record $49.63 billion in November as oil, gold imports surge - Moneycontrol.com", "newsletter_summary": "India's merchandise trade deficit widened to an all-time high of forty-nine point sixty-three billion dollars in November. The dramatic expansion was fueled by surging imports of crude oil, gold, and metal commodities, overshadowing an eleven percent increase in exports.", "deep_dive_audio_script": "In foreign trade metrics, India's merchandise trade deficit widened to a record forty-nine point sixty-three billion dollars in November twenty twenty-six. Government data reveals that a sharp surge in imports—particularly crude oil, gold, and industrial metals—drove the deficit significantly higher, even as merchandise exports registered an eleven percent growth. Economists point out that external trade pressures are intensifying due to elevated global commodity costs, posing challenges for the country's current account balance in the months ahead.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVTFZWnRnUi0yV3N4emxleTlBNXhSUWczZG5sMFhCbkNxZ2FOdkh5S0ZPX0RpQmFWanlSQXlqZ3ptRG5xWGtkbnpDR25nSU1VcS1SRlItZ0hkUkx5SnlkY1E2NDdJZ1RpWWRiQ19hTnliZkRMZkp3aWg2dXRfVnBHaGdCS1FlZFRCQ2hHVXh5VExpaXdfNGE4MUNBVnZuX18zNGM5MzU4NWFXVElxVFVRQnhrUFVIZDdoX1JuczE4Zi00TUloR2YyYTlwcFVxRzZTR2ozU042RkZaZFHSAeABQVVfeXFMUGNseDV3VTBjdkdIMGZ5anZ6UkVGNERaU0dpYWIzbVAy2nDSi1fSlVUTEVXdmlLS0dqTXE0UHdmS3VhVTRZVUtEQVJ1em5kVHFOZVhkTFA5RVI3WTlwVjNGU19Bd3hZc2d6UFBNYVBUUGpISFpxSXU2Nk0yYjdlN1l0a19nakdVQ2RJeUZWaXJXT05yQ2I3TWptaDRYMWhPYUd2VGx6ZnNhQS1DM3FlODVwS2JPWlI0ZkhsMV9MdGZmT1N5aGhBZWNXSXVoV2dDZXlWd2dGMk80OXNTaVhBQTU?oc=5", "image_url": null}, {"id": 13, "slot": "Evening", "category": "Hot Topic", "headline": "Watch: PM Modi, Trump and Xi's power walk sets stage for G20 Summit - The Times of India", "newsletter_summary": "A high-profile joint appearance by Prime Minister Narendra Modi, U.S. President Donald Trump, and Chinese President Xi Jinping set a dramatic tone for the opening of the G20 Summit in Florida. The leaders' coordinated walk captured intense global media attention.", "deep_dive_audio_script": "Visuals from the G20 Summit in Florida captured global attention today as Prime Minister Narendra Modi, U.S. President Donald Trump, and Chinese President Xi Jinping participated in a joint power walk to open the high-stakes diplomatic gathering. The striking moment symbolized the complex geopolitical dynamics shaping international relations at the summit. Analysts are closely watching how bilateral and multilateral engagements between these major world leaders will influence global economic and security policies during the meetings.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbjlubFc3d19XMnpWWVlEV3psNHFTNk1UaXhQaFVzWnhIN3AxRmFrNmJYYkg0Y3RJNnJWYWtBeGkzaTE4WHpDOFR0RUNHZm9xVWwxYkRpRTlCZk1PUFlRd0dFNDk5RVIydzlKTjBLQ1NFVmxaNnp4ajZFWTNrdVF3Z3FBa3JkZFVDVzVnUEdMcTQyencyUHprdk43eWZFS1R5ZGlBRFdmRHktSUVWVFVBY2Rwck9Qc0ZmUlBLTUxxTkxhRno1S3FLdDlhWnU?oc=5", "image_url": null}, {"id": 14, "slot": "Evening", "category": "Hot Topic", "headline": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters", "newsletter_summary": "Five oil tankers caught fire in the Strait of Hormuz after Iranian authorities reported they struck naval mines, while U.S. officials disputed the claim. All nineteen Indian crew members aboard a Marshall Islands-flagged tanker involved in the incident were reported safe.", "deep_dive_audio_script": "Maritime security in the Middle East faced a severe escalation as Iranian authorities reported that five oil tankers caught fire after striking naval mines in the Strait of Hormuz. United States officials quickly disputed Tehran's claim regarding the cause of the explosions. Amid the unfolding maritime emergency, official updates confirmed that all nineteen Indian crew members aboard a targeted Marshall Islands-flagged oil tanker remain safe. Naval patrols and international monitors are maintaining heightened vigilance across the crucial trade corridor.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5", "image_url": null}, {"id": 15, "slot": "Evening", "category": "Hot Topic", "headline": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom - South China Morning Post", "newsletter_summary": "Chinese President Xi Jinping departed for the G20 summit in Miami, where President Donald Trump announced that Russian President Vladimir Putin will participate remotely via video link. The hybrid format highlights differing travel arrangements among top global leaders.", "deep_dive_audio_script": "Diplomatic travel schedules for the G20 summit in Miami are bringing unique logistical arrangements to light. Chinese President Xi Jinping departed for the Florida gathering in person, while U.S. President Donald Trump confirmed that Russian President Vladimir Putin will participate remotely via Zoom. The hybrid attendance structure underscores the varied diplomatic postures of major world powers as delegates convene to address pressing international trade and security agendas.", "source_name": "South China Morning Post", "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWo5bHdGSkpIbTB2YVNrc1d3aE1FRVQyVTFhQnUtV3VPczdZMUZ0MElDdWZ3clAtWTZIUnpiaVV6WkJVbTJJRjdBME1KYVFJSUJUdjV0MjVqVGJWTHVOVW9xZkhOLV9aRy1KMC1qTGxrdnNoYTczc3ZaRnB3a1dCcGhZeE1WWDMzU0x2SktNYzZpVGR1UU1rMzJ0SGI0YlZ5ODgxNzE0ZEUzTDdFRkHSAa4BQVVfeXFMTXViXzAxbXIzUVhIbGNBOGFsUEM1d2Y2OXNEQ2pHR0FCV0J2VXlzQ2F0V3hzMV9pb2g4Z0dhQ3hRT2VLZEhrUjVrUnVmakc1RFVEUHE4MC1PT08tUlgybmhRazViODV4RGt2YTZZakVrTFFiOHBuR0U1NVN5YjVHUTY1UEYwdFFhRGFoX2pDVUFXNG9xW5rclM2QS1vaHZYTEw4blM3cWRWQm9NY0Vn?oc=5", "image_url": null}, {"id": 16, "slot": "Evening", "category": "Hot Topic", "headline": "New Israeli govt signals major policy shift on Palestinians in West Bank - India Today", "newsletter_summary": "Israel's newly formed government led by Gadi Eisenkot has signaled a major policy shift regarding Palestinians in the West Bank. Senior officials have vowed a harsh crackdown on violent extremist settlers, labeling them as terrorists and addressing humanitarian conditions.", "deep_dive_audio_script": "Middle East politics are seeing notable shifts as Israel's new government, under Gadi Eisenkot, signals a distinct change in policy concerning Palestinians in the West Bank. Senior cabinet ministers publicly denounced violent extremist settlers as criminals and terrorists, vowing a rigorous government crackdown on attacks against Palestinians. The policy pivot has drawn varied reactions across the region as international diplomats evaluate the potential impact on long-term stability and peace initiatives.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlljX3QzQ0FjeWdQS196QlFCM0I3a1pkQnFBbTlzT3l0Nl8wLU42TVJuN0daVThuTlRfN1dsdDI1ZXl1T1BUbkRNSnJycUJDc0s2QS1TSHA1MDluSzhxdWJFdlRBemZYYUs3b3hfaHpiSEI1VE84TjByMk83Ul84NXZ3WFJkeHZuM2tqQVRnZEpIenRDYmZIRmphdXl4R0p2NDM4eVZTWlN0QWvSAbABQVVfeXFMTU4zLUtYRzkwR2h1QVNCaGRWcW1aam85YUVIVDNTYmI0QkpLT2hyX24ycDlQajZYSURKVHFyODlTcWh2S3FaZ2ptUlp2amVmbWNpd043Zm96djJjSUZMWVNndy1rMUhfMkZUYmE1UWxEYWs0MGd3YzFKSXlLQ2F4TFQ0cm93VklhTklISFRWc0hoV1R4XzVqb3U5WHo5UUR6ZUc4M1JqSl9WYUhWRExDWXo?oc=5", "image_url": null}, {"id": 17, "slot": "Evening", "category": "Hot Topic", "headline": "Trump on Iran: 'They have no oil, they have no money' - Gulf News", "newsletter_summary": "U.S. President Donald Trump addressed mounting economic grievances in Iran, asserting that the nation lacks oil and financial resources. The remarks came amid heightened regional tensions, tanker attacks in the Gulf, and discussions regarding possible defense spending bills.", "deep_dive_audio_script": "U.S. President Donald Trump issued sharp remarks regarding Iran's economic standing, declaring that the country faces severe financial constraints and diminished oil leverage as domestic grievances mount. The statements coincide with heightened naval tensions in the Gulf following recent tanker attacks off Oman and drone interceptions by Kuwait. President Trump also indicated potential veto considerations regarding defense spending legislation that might restrict military actions in the region, keeping international observers on high alert.", "source_name": "Gulf News", "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZmJQZEdIMkZhTEVwc1pxZE9DREJGSVZXeHlnUnFNbEl1NGcwSHFNcFN2aXNBYmQ0VUl5SGRTazhOYUZnaTVZSGw1QU16Q0d1aExxTG9YOHdOQVd2VEhPVk9NUzRTZmQ0TVQ0TkxWckJVdUtwdmV5U1lTWkxmTDRDRG1IS0NMZHlRemZZQVlBemtxT3FhZkRNZtIBqwFBVV95cUxNX2RfOTQ2NjRMaDlpNTViZmY2aG9jN0ZrNjNGMUNPeGZLUk5RX21lc0FoMnY3OXRYcllHMUF5Zm9JRU90dkNld1dNYXhLS1pUMTFwRlRSVl9lVWV4a19TbWxSRGNCa2o5MjFoeGhjM2NsQ2U2bERmaklmZnprWlBVb2RrS3FGaFUzdTU4NjlYWGNQUnR1ZXQ3bFR0Y2FOdHlkLU1oZTNwdjA1ekk?oc=5", "image_url": null}, {"id": 18, "slot": "Evening", "category": "Hot Topic", "headline": "Former Canadian PM Paul Martin, who helped create G20, dies at 88 - The Times of India", "newsletter_summary": "Former Canadian Prime Minister Paul Martin, widely celebrated as the father of the G20, has passed away at the age of eighty-eight. Current political leaders across Canada and globally have issued tributes honoring his monumental contributions to international financial diplomacy.", "deep_dive_audio_script": "In international memorials, former Canadian Prime Minister Paul Martin, widely remembered as the principal architect and father of the G20, has died at the age of eighty-eight. Current Prime Minister Carney and leaders worldwide released formal statements of condolence, paying tribute to Martin's visionary role in establishing international economic cooperation frameworks during financial crises. Parliamentary protocols and national tributes are currently underway in Canada to honor his enduring political legacy.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcG9vdTVvR1dKQkdFZTBJd2c4cTJEYm05aUp3RWN6T0hyYTVXQy0tWGdXM245TWV2b3hkUGljUjNsbk9uaXR2T292czlpMm1oTUhhdUt0T2JOZ0d0dWRUOC1BaWw3TFplOUI3Qkprc3Z6dkNMT0tzb2pCMnBtVjhZNjdQajFIaXhrZVlVSUlHOTVHRVdSQ0pJbTlMZV9ZTEViV2ZqeE9aanB5TEU2ODlJUlJLRUx4OEg5d1hfTnN5R0ROMkRXWXB1TEFuaUkwZUIwSTl3elh6bHVuMnR00gHiAUFVX3lxTFBhUzJhXzF5TUJlQkRJcUJWSkdna19YTnhNTVpPd1dWT1M4ODBVZVdjMHhkcUJ1cUZBVjg1MUZ6aloxcVlpYS1RSEZYZjZrcjZWRkYyVW9iRGNOcGRQM09rXzczUnJfRy1KNzkza21UZk1PZ21MOHZJUE9vczhoVzRiSWRRYnhkTXdsT0ttZTRKRWtFZG9IUFQ5RjVMQ0ZzWXFpZFNQc2tRUGhEQ2dUYWgtV1l2cmdiWGJRT2JwYXB4aHNFNU9IMndjWWotLUlCa3NmN3BsdTJEcU1hVF9hWUU2OVE?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>

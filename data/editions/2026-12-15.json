@@ -1,0 +1,208 @@
+{
+  "date_iso": "2026-12-15",
+  "date_label": "December 15, 2026",
+  "edition_tagline": "Comprehensive evening coverage on international diplomacy, economic pressures, and critical domestic developments",
+  "master_briefing_script": "Good evening. Welcome to your evening news briefing for December fifteenth, twenty twenty-six. We begin with major diplomatic updates from the G20 summit in Florida, where India's Commerce Secretary confirmed that a formal India-U.S. trade deal will not be signed during Prime Minister Modi and President Trump's meeting. Meanwhile, discussions around trade remain active. Turning to geopolitics, Russian President Vladimir Putin denied that his country invaded Ukraine, categorizing the conflict as self-determination during his remote G20 address. In the Middle East, tensions escalated sharply as Iran claimed five oil tankers were hit by naval mines and caught fire in the Strait of Hormuz, while U.S. officials disputed those claims. On the domestic economic front, India is grappling with mounting pressures as retail inflation climbed to a twenty-five-month high of six point two percent in November twenty twenty-six, driven heavily by rising food costs. Compounding trade challenges, India's merchandise trade deficit widened to a record forty-nine point six billion dollars in the same month due to surging oil and gold imports. In industrial safety, rescue operations continue under difficult conditions as fifty-three miners remain trapped following a coal mine incident in West Bengal, renewing intense scrutiny on industry safety standards. Political realignments are also unfolding in Bihar, where the state Congress unit is reviewing its alliance with Lalu Yadav's RJD, weighing the viability of going it alone. In judicial news, senior advocate Ujjwal Nikam used a strong terrorist analogy in court during proceedings for the Ketan Agarwal murder case involving accused Siya Goyal and Chetan. Cultural debates sparked further controversy as archaeologist KK Muhammed stated he differs with both the RSS and BJP following protests over his scheduled appearance at the Nalanda Dialogue. Academic circles faced backlash after the Saraswati Group of Colleges in Mohali condemned derogatory remarks made by Neeraj Atri and blacklisted him from campus following student protests. In regional wildlife news, authorities in Tamil Nadu are reevaluating safety and rehabilitation protocols following the recent capture of a runaway conflict tiger near Vandalur. Technology users faced widespread disruptions as Microsoft 365 services suffered a network-level outage just hours after a separate Azure storage failure. In international infrastructure, satellite imagery revealed extensive destruction following a massive explosion at a Serbian explosives factory that killed at least eleven people. Finally, the global community is mourning the passing of former Canadian Prime Minister Paul Martin, widely recognized as a principal architect of the G20, who has died at the age of eighty-eight.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary - The Hindu",
+      "newsletter_summary": "India's Commerce Secretary has confirmed that a formal trade pact with the United States will not be signed during the high-profile G20 meeting between Prime Minister Narendra Modi and President Donald Trump. Despite extensive ongoing negotiations at advanced stages, both administrations continue working through specific policy differences before sealing any final agreement.",
+      "deep_dive_audio_script": "Good evening. Turning to major international diplomacy, India's Commerce Secretary has clarified that a comprehensive India-U.S. trade deal will not be officially signed during the ongoing Modi-Trump meeting at the G20 summit. While bilateral talks have reached advanced stages with strong expectations from various trade sectors, officials confirmed that key outstanding details require further harmonization before a formal pact can be inked. Observers note that discussions remain highly active as both nations navigate intricate tariff and market access frameworks. We will continue tracking how these diplomatic engagements evolve over the coming days.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUd4QTJQd1UtZ1pmS3NpSWY0dDJrVjF2THB1dFlRNTVhU3Z6V2laYVloY28wSHh0ekM1Z3VycmNiUlU0WjdiTE9kMGNkY2I0d3piQU40aDRCLUU3bVVrbVRUQW5mVm5SZUxfU25KTm5JVXFKa29FeVJNRlFrTmQxa1V5WG8ycUlFM1NOS1l3TzhSLTMycmF2LW9XR2JoR2pZQm1HYVlWVGxIRENHZUJGMzY2SmpLTTBRWF9JVHRUMm1oaTNjM29xLWdtdnJrRDNmRGF4cFNiWkRPUm_SAeIBQVVfeXFMTzYwQ0xIMXN1WDVYb2U5blVJUjdpYmVCZlJEUzV1Vm9LZHBuWmI1N0YxM0lDaDltU2VJSFlTR2M0bUJQWVgtVGRxbFJvSUdFc2RfaTJCSGd1ZHF3eDdRWmlGbnhKbkFnaHY5d2hxcW15MElrektJb1dWNUFFRGRwdvZrTlV3RUpyVUY4bVo0REdBYUhDRFVjM3h2ekR4VjBxMHl1TlFxdHY1RDc0UG15U1NpVE9mSnJ4LXpfS3hIeURnOTZDMGE2WGRIbFMwTldpUXIyMmw5aVpHYW9VYkllTlU5UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "India’s latest coal tragedy: Why do its miners keep getting trapped? - Al Jazeera",
+      "newsletter_summary": "Fifty-three miners remain trapped inside a West Bengal coal mine following a dangerous accident involving toxic gases and a blast. Rescue teams are working around the clock under hazardous conditions, drawing renewed national attention to long-standing safety violations and methane risks across India's mining sector.",
+      "deep_dive_audio_script": "Industrial safety is in sharp focus today following a severe accident at a coal mine in West Bengal where fifty-three workers remain trapped underground. Rescue personnel are battling toxic gases and difficult subterranean conditions in an urgent race against time. The incident has reignited intense scrutiny regarding safety protocols and methane management within India's coal mining infrastructure, prompting widespread concern from families and labor advocates alike as rescue operations press forward.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZG9zeXNnbnBLZUV4SzRLeWF5TE1uTWlTRUNfRmpiTzJCb1RPRm53eElIUjFEb3VMMjJWQ3VldkNXYThCSWZldGkzUEQ2dzdqLTJpbDk1Q2d0eEx5Vkt2ekxoOWFKUGRzRzd6eUo0NmwxZW5wRVhMSmNrOEQtSTVvczVTb0E3U2cycVN3TFhhaFFiWUxqWHp5ZGZuNWhnZXkxRXdLLTdKY2U2dmfSAbABQVVfeXFMT3pmNUhnVThfOTVIdjRlWDdQLU9Cb3BXLVJPUWdKdndLdmFiREhRV1F5LXBCTERxcVBYVUJpYl_CMEk0S2J2endWYzR2bC15LUlqS2tTOTJWZ1BKSTZRRGpYNktEa242a0pVYzE3aWZVVDFCbUVqUkxJYnpraEdCQ0NFakI5TThkeTAzREtmZkdVc211NWVieElHOUtKZzhheGlkQkRnaHRYUnl5dmVFZmw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Relationship With Lalu Yadav On Rocks, Can Congress Go It Alone In Bihar? -NDTV",
+      "newsletter_summary": "The political alliance between the Congress party and Lalu Yadav's RJD in Bihar faces severe strain amid local demands to sever ties. Patna Congress leaders are reviewing the partnership and pushing for an independent political path ahead of upcoming electoral battles in the state.",
+      "deep_dive_audio_script": "Political realignments in Bihar are gaining momentum as local Congress units actively review their long-standing partnership with Lalu Yadav's RJD. Tensions have mounted following internal demands from party members to break away from alliances and contest independently for the next fifteen years. With crucial deadlines approaching for regional parliamentary discussions, state party leaders are carefully weighing their options to determine whether going it alone will strengthen their electoral standing in the region.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS18tdXJHVXllMGZITU1NdFJ6SUg1ZjkzS3JKdzAtV2IzNVBPRVkyVm5fa19za1ZYV2JCak9PWUVhWVdZeWNhSUs2TjcxNGNWWTVHZXFoZ3BWNUZKMmZHWGdzclBHbUlKM3dOSU9yVjdIbWZfNXJQTk42RWpRZWNsaHMyR2h6YjF5d3E0d3Q0ZEFxTWJRVjZ5MmNIeEkxX0lSbE9kS3M1WU5BOGdoOFZVMUp30gG6AUFVX3lxTE4yZlZud25wajg1eVZKS3AyV01wV1BIQzd1SXhKM2lFSUJCdW9lTE05b19CalVpQUdVZmk0U3lsRFlHTTc4anIxMGY1T1B4U1hkU2NNYlhEN2hlNFREdHFuN0NTMjBEZnpOM1JXZWl1aVI2QXVtTEZvMGxGTGlhUlpndEl1WGRrejJCOGdKT251THBjTEJrcUpla3RCam4xT3lsNmdqMlRBb1czVVhpb21SRTIwWi1Ua2NjQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Vandalur tiger: Do conflict carnivores belong in rescue facilities? - The Hindu",
+      "newsletter_summary": "Following the successful capture of a runaway tiger that sparked widespread internet attention, wildlife experts are debating the long-term management of conflict carnivores. The recaptured animal is currently in good health under veterinary observation at the Vandalur rescue center.",
+      "deep_dive_audio_script": "In wildlife management news, the successful capture of a runaway tiger in Tamil Nadu has ignited a broader debate regarding whether conflict carnivores should be housed permanently in rescue facilities. The animal, which became an internet sensation during its days on the run, is currently under close veterinary observation at the Vandalur center and reported to be in good health. Wildlife specialists are examining urban encroachment patterns and exploring optimal sanctuary protocols as human-animal friction continues to rise across the country.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObnN5U1pwMHRPU0JQTDFHV3RZRF90X18yWm1sVjN5eUQzanVYMC0wUWlZaXpQYTNiekdhOFRlcFBtWTF6STRPek82WHNoamtMYWNqTnNwQWFHazNPdV83MUVPNGdwTDd6VDBReVpqZ0gyTGl0ejFGRk84aDZuZmw3VWhxb3A5UVN2VUNJQ3Z3WkNieTBvLVEycV9qd1dXR3R3blFqcDJSUDBzcWVfSWFaX29kUlF6MWxSYU5IQll3NEcweFRqZmgtQ1RYZG9pNVhqY1VyeC1sV2cxZ9IB4AFBVV95cUxQd3ZGTXlIVlVxaDJUcHVDZkMwNGdqTUlsTjZRTFVvSFMtRXFvWFZhUUVkeVFOX3paMUxaLTlnRWwyajRQTmNiaDN5ODdSUGhuZHkxQ0xoLWUxNDU0UUlXR3R5b2gwTHpFX1JSb0FNbU8tMkdrUHc3aTgzUFk3VGU4MnFYeGZnamFkTmZQckdDSjhvTTJzSXdYQXpRQS1xVV9qZ1lLVHJxSVAxejZyTVp2ajd0ZkJySUF4SFdIeXUwSFpCdWtxZXpQWWFWN3BYckpDUGpvalpmTzZqNjhudzU0bA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Ketan Agarwal murder: Ujjwal Nikam's 'terrorist' analogy in court for Siya-Chetan - India Today",
+      "newsletter_summary": "Special public prosecutor Ujjwal Nikam drew a severe terrorist comparison during court hearings in the Ketan Agarwal murder case. Nikam detailed chilling premeditated actions involving accused Siya Goyal and Chetan, citing eyewitness accounts of threats and physical violence.",
+      "deep_dive_audio_script": "In legal developments, senior public prosecutor Ujjwal Nikam invoked a striking terrorist analogy during court proceedings concerning the murder of Pune realtor Ketan Agarwal. Nikam argued before the bench that even trained terrorists would not plan such a brutal crime, detailing allegations that the accused, Siya Goyal and Chetan, had previously plotted to break the victim's limbs. Eyewitness testimonies presented in court further alleged direct physical participation by the accused during the fatal incident, as judicial proceedings continue to unfold.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYm1BT0cwejlXOFZQLXBBV0ZIOUlHMHJIVWR6UkNqYkd1RkNFNXEzcnJkSy1xT0dZY1lXaFAtdlp3aWtza3Znc1pjay10cWw2dWRwZU12Unlvd3B1dFZfcGV0aWNYN2RoM3hXRk5yR090TlZ2MXNzWXE0UTZsN3Bzc01Nb2JyMG51YktaWVBadFNTdEV6X0dka2pRM2JhOFllRlZDdlNWRkVxdlBqMFZqTUlrSTQ3bW93dnNPV2s4eUVMOWhlczYwb2lEaUt2ZFZxTzV5M296RW51TWtDRGJMbDdGaWdBYVgyMUp30gHwAUFVX3lxTFBIY2lsMjdkWGloQk5aQ08yVTB3QXpKelI3V1kyVFFsZWwyRnA0dVJ1SEozOFNLUFhuUjZabUl5WklXR1d5Zllfem1Yb3BWSjZ1QVZpTjZDTjZybUk1aXZUMGoza3VBSTZQTk5ZeV9kVjgtYU1uZGQtaVdsSm9JcFY0Qk9vNnlFOWx4a0J3S1F2ZHFGR29XRVp3Y21lZzBmUXdYRi01ZjhVOTI0b3dhU0w1QzNfd0NZb2JHaVhvOTFZQzJDMThZQnZwS2o0Z2Jta2ZvLWIwbmtRRy1VUDNjNzBJLXFuUElzRWZvOERpaWxoeQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "'Differ With RSS, BJP Too': Archaeologist KK Muhammed To NDTV On Kerala Row - NDTV",
+      "newsletter_summary": "Renowned archaeologist KK Muhammed has publicly stated his ideological independence from both the RSS and BJP following intense local backlash in Kerala. Muhammed recently withdrew from a scheduled appearance at the Nalanda Dialogue after facing protests from student organizations.",
+      "deep_dive_audio_script": "Prominent archaeologist KK Muhammed has addressed recent controversies in Kerala by emphasizing his independent intellectual stance, stating that he frequently differs with both the RSS and BJP. The remarks followed his decision to withdraw from the Nalanda Dialogue after encountering strong protests from student groups such as the DYFI. Prominent political figures have since condemned the threats against the scholar as anti-democratic, highlighting ongoing debates around academic freedom and public discourse across educational institutions.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWV6dGJsLW1pZ2wtQXVMUHdaM1VwTWRlS3pYbDY3dUlZem84VTFvWmZUaVU5ak00U0wwUG9sdXVvdGFEYWNPNHdkNGVOZGhsbjFYSmFMaW83RDhGeTdEd3BfenR1d0x1MzN0dE4zTm1xUUdBaU90NTlRXzFLcnpJLXlzdUV5SnlBYnRfLUExdlAwQ0s4clFPSjZ5MlZka3NpTGZWMUNKOE14Z3pfTEHSAbYBQVVfeXFMT21MRWx0S0xUZnpCM2QtMDI4RHc4dExiREhITlRhZGNVOG9YQms4QjFUeHZvdjhXTUFjc3FnZzJXNC1PTkRJT3dYN29yY1l3b0R3bFdlUjN4ZEtLWW9sVUp2eE5xWVJvSDdxQ1JPa1pFUDZyem9ScXpkM1JsTFJRNjlkX0ItOUYtaTI1U1ZVckQyR3ZHNnFFZkdGZUd5dDk2azB6UjNCa3dGdUU2aHJrVUlvc3h5WWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Saraswati Group of Colleges condemns remarks by Neeraj Atri, blacklists him from campus - Greater Kashmir",
+      "newsletter_summary": "The Saraswati Group of Colleges in Mohali has formally condemned derogatory remarks made by speaker Neeraj Atri targeting religious communities. Following intense student protests and growing concerns over campus safety, institution management has officially blacklisted him from the premises.",
+      "deep_dive_audio_script": "Academic authorities at the Saraswati Group of Colleges in Mohali have taken firm disciplinary action by condemning controversial remarks made by speaker Neeraj Atri. The comments, which targeted religious sentiments, sparked large-scale protests among students and raised severe safety concerns for Kashmiri students enrolled on campus. In response to the unrest, college management issued a formal condemnation and blacklisted the speaker from entering the campus, as various student bodies continue to demand strict accountability.",
+      "source_name": "Greater Kashmir",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkRlSzdjTHJkRzhxSUREU2l2WkVOZ1RhZ2Y4LUVzMmNuRWFGYThSZ0NGWWhOZXJaQkl4N0h3dEloTjNxLTlSOFNKQ1pPSnJXWEZfWENxc3BRam1kdEFOclg1TzJjNURNNDFwMkdqU2tiX3VGWXU5RmRIZnpwMlQwNFdzdXVUR3RkMlBtTmxyZnR2VzBETG5fbldiZmFXczU5LXlTMGZNZUxTbXA1WlhPZGtNZF81eFQ3TmI3QzdIUlJGNlFZVTdXRVFqYjg3OWNK0gHWAUFVX3lxTE9KSGZwVHUtay0zR2M0Tm1ZazREWjJwelh0QmtfaHlsYXNWeUlCRGdtTTJFbWxPcmtfR2Z4RUY4bjNSZXNwSlMzcDBkUEhwaFloZUs4VU1DX182QmFiWDVsdGF1ekJ2VzRMdWhfS3lSdlp4SUkwRjJ5UFdieEZDbTJhTnFDeG83X2ZVUWtFUFFENFhmamZGWWxkVlNuSm80R1VTTVFlWFoxV2s5ZThmWUl2RU1IQ29sMVpZbURIMTVMcm42SUdTV3VVNV95RkF2WjJ0UGRXNXc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Putin Denies Russia Invaded Ukraine, Calls It \"Self-Determination\" At G20 Summit - NDTV",
+      "newsletter_summary": "Russian President Vladimir Putin used his remote address at the G20 summit to deny that Moscow invaded Ukraine, instead framing the ongoing military conflict as an act of self-determination. The remarks drew sharp rebukes from European leaders participating in the international gathering.",
+      "deep_dive_audio_script": "During a remote address at the G20 summit, Russian President Vladimir Putin rejected the characterization of the ongoing war in Ukraine as an invasion, instead labeling military actions as a matter of self-determination. The comments drew immediate pushback from European leaders in attendance, who directly confronted the Russian delegation over the sustained conflict and mounting casualties. International leaders continue diplomatic efforts to address the crisis even as deep divisions persist among global superpowers.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0gzbGN0N29DV2JIdFBJRlBxalFsWnBGdl9ESHY5OGdiRHlDMS15YUx5MUQwdTR5Q0ZJN1FwQ3psWWRqOEEya1ZhMklvX2JKNndlSXlyRGxhSVVHQXNCQVlOM1dVcGRnTUJ3RDNneGhEN3BkRXE3Y19PbnJ4Wm9jYVB3bFpXYzVLZlRBZnFLTjNNakEyOUZBOG1HYXpwR3lHVHRJeS15NUdfVjNvd3RRUEh4X05XN3FQS000TDE3ZXVvMW1uMVE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Evening",
+      "category": "Tech & AI",
+      "headline": "Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage - NDTV",
+      "newsletter_summary": "Microsoft 365 services experienced significant network disruptions impacting users across West Europe, marking the second major technical failure within twenty-four hours following an earlier Azure storage outage. Engineers identified a network-level issue while working to restore full operational capability.",
+      "deep_dive_audio_script": "In technology news, Microsoft 365 users encountered widespread network disruptions impacting productivity services across West Europe, occurring merely hours after a major Azure storage outage rattled enterprise systems. Technical teams confirmed that a network-level anomaly triggered the second major service degradation within a twenty-four-hour window. Engineers worked rapidly to isolate the fault and restore normal access to cloud documents and collaboration tools, highlighting ongoing infrastructure vulnerabilities in major enterprise tech platforms.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVZ1aEh3UW1jY0RkNElyTnk0NExXeTd1OWpLQzZIS2lxTXh5bWhuTEdiZ1cwS1VGSEdLcHFrREg1aTdyT2h5ZGY4MTVteUN4VnBCdG10OFNKc3dUUGNUcmd0RUJ0alZxdUlTR2pwdUN5U0poNUpUQUp0V3hLTjM3aEZMbkt6dVMySkFhUnJqV1VBeTA2LU1IN2lDeGQxVU43bmtrRDJfVXhWODYtZ1EzRWY1d1MzRjhDS0tacWxJaw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Satellite Images Show Houses In Ruins, Massive Damage After Serbia Blast - NDTV",
+      "newsletter_summary": "Recent satellite imagery has revealed widespread destruction and leveled residential areas following a massive explosion at an explosives factory near Belgrade, Serbia. The catastrophic blast resulted in at least eleven fatalities and injured more than one thousand seven hundred people.",
+      "deep_dive_audio_script": "Turning to international infrastructure incidents, newly released satellite images reveal the extensive scale of destruction following a catastrophic explosion at a Serbian explosives factory near Belgrade. The massive blast completely leveled surrounding houses and forced emergency evacuations across the area. Official reports confirm that at least eleven individuals lost their lives, while more than one thousand seven hundred people sustained injuries. Investigators continue examining the root causes of the industrial disaster as recovery operations proceed.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXI5NHhQeHI3Z0ZnQmVGcklhcHVieGlaWlJ1TGFoNUVKY1ZEcEt6VDREVWtSYk9DeXhscDB1cVNWVlJFZUV6ZFYzNHRCVW56ek1VS254ejc0QlNQSUJ6Qk9PVTQwb1hrVmI2SDh3R0QyZ2lyblJmLXIwZHpfLWRSaUtFYnRQcXhRbFdRSkVrM3dTR2lCVWlwcTRTMW9GYkxoZmFEUk5SQkNXdHNBSnEtaXZR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Evening",
+      "category": "Finance & Markets",
+      "headline": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026 - The Hindu",
+      "newsletter_summary": "India's retail inflation accelerated to a twenty-five-month high of six point two percent in November twenty twenty-six, driven primarily by persistent surges in food prices. The persistent upward trajectory continues exerting significant pressure on household budgets and domestic consumer demand.",
+      "deep_dive_audio_script": "India's economic landscape faces mounting headwinds as retail inflation climbed to a twenty-five-month high of six point two percent in November twenty twenty-six. Consumer price index data indicates that surging food prices, which rose roughly nine percent, pushed inflation further above the Reserve Bank of India's tolerance threshold. Market analysts note that these persistent price increases are constraining household budgets and impacting consumer spending patterns across domestic markets, heightening focus on upcoming monetary policy adjustments.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHZvNUQ3VGZuZ1p0NlU0bkJGWEdQTVRZZlZ6Q1FWcFpoQ2xlb05vZDl5N1BhMzJQOElIcVpwWGlLVno5a3FKSmpIM2xMUWNYTGxZZTZKWlFQNHlZMTROWmFNNV94WURmWnU2M1RVV2ZNOUJUamZMbXVKNFZlSFRzNHczR20wUkZ3ZkJTU1V1Rl9Bbnh3aFNEWmRSVS1qTjFxbTYyaGdR0gGsAUFVX3lxTFBMc0YwT0ZiV2RGdWYtallNVFB4eG5QNVAzV2hIVXlLSUgxNlZNNUVGWC1jTkhleFhzWTczTHRjcUVnX0F0VTh1b19aU2x2UlpNcXdSeDYwWEZLMy1Lbk1mdmZ0VXNKS0hUR29JcHN5UnNsQU1lXzZkXy1kNXBJZjE3enFOc3ZaVE9nZXF0d25oZHpDOTNmYXhreWttLWNqQ1VBNkpTamhaTTZpWmw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Evening",
+      "category": "Finance & Markets",
+      "headline": "India’s merchandise trade deficit hits record $49.63 billion in November as oil, gold imports surge - Moneycontrol.com",
+      "newsletter_summary": "India's merchandise trade deficit widened to an all-time high of forty-nine point sixty-three billion dollars in November. The dramatic expansion was fueled by surging imports of crude oil, gold, and metal commodities, overshadowing an eleven percent increase in exports.",
+      "deep_dive_audio_script": "In foreign trade metrics, India's merchandise trade deficit widened to a record forty-nine point sixty-three billion dollars in November twenty twenty-six. Government data reveals that a sharp surge in imports—particularly crude oil, gold, and industrial metals—drove the deficit significantly higher, even as merchandise exports registered an eleven percent growth. Economists point out that external trade pressures are intensifying due to elevated global commodity costs, posing challenges for the country's current account balance in the months ahead.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVTFZWnRnUi0yV3N4emxleTlBNXhSUWczZG5sMFhCbkNxZ2FOdkh5S0ZPX0RpQmFWanlSQXlqZ3ptRG5xWGtkbnpDR25nSU1VcS1SRlItZ0hkUkx5SnlkY1E2NDdJZ1RpWWRiQ19hTnliZkRMZkp3aWg2dXRfVnBHaGdCS1FlZFRCQ2hHVXh5VExpaXdfNGE4MUNBVnZuX18zNGM5MzU4NWFXVElxVFVRQnhrUFVIZDdoX1JuczE4Zi00TUloR2YyYTlwcFVxRzZTR2ozU042RkZaZFHSAeABQVVfeXFMUGNseDV3VTBjdkdIMGZ5anZ6UkVGNERaU0dpYWIzbVAy2nDSi1fSlVUTEVXdmlLS0dqTXE0UHdmS3VhVTRZVUtEQVJ1em5kVHFOZVhkTFA5RVI3WTlwVjNGU19Bd3hZc2d6UFBNYVBUUGpISFpxSXU2Nk0yYjdlN1l0a19nakdVQ2RJeUZWaXJXT05yQ2I3TWptaDRYMWhPYUd2VGx6ZnNhQS1DM3FlODVwS2JPWlI0ZkhsMV9MdGZmT1N5aGhBZWNXSXVoV2dDZXlWd2dGMk80OXNTaVhBQTU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Watch: PM Modi, Trump and Xi's power walk sets stage for G20 Summit - The Times of India",
+      "newsletter_summary": "A high-profile joint appearance by Prime Minister Narendra Modi, U.S. President Donald Trump, and Chinese President Xi Jinping set a dramatic tone for the opening of the G20 Summit in Florida. The leaders' coordinated walk captured intense global media attention.",
+      "deep_dive_audio_script": "Visuals from the G20 Summit in Florida captured global attention today as Prime Minister Narendra Modi, U.S. President Donald Trump, and Chinese President Xi Jinping participated in a joint power walk to open the high-stakes diplomatic gathering. The striking moment symbolized the complex geopolitical dynamics shaping international relations at the summit. Analysts are closely watching how bilateral and multilateral engagements between these major world leaders will influence global economic and security policies during the meetings.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbjlubFc3d19XMnpWWVlEV3psNHFTNk1UaXhQaFVzWnhIN3AxRmFrNmJYYkg0Y3RJNnJWYWtBeGkzaTE4WHpDOFR0RUNHZm9xVWwxYkRpRTlCZk1PUFlRd0dFNDk5RVIydzlKTjBLQ1NFVmxaNnp4ajZFWTNrdVF3Z3FBa3JkZFVDVzVnUEdMcTQyencyUHprdk43eWZFS1R5ZGlBRFdmRHktSUVWVFVBY2Rwck9Qc0ZmUlBLTUxxTkxhRno1S3FLdDlhWnU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters",
+      "newsletter_summary": "Five oil tankers caught fire in the Strait of Hormuz after Iranian authorities reported they struck naval mines, while U.S. officials disputed the claim. All nineteen Indian crew members aboard a Marshall Islands-flagged tanker involved in the incident were reported safe.",
+      "deep_dive_audio_script": "Maritime security in the Middle East faced a severe escalation as Iranian authorities reported that five oil tankers caught fire after striking naval mines in the Strait of Hormuz. United States officials quickly disputed Tehran's claim regarding the cause of the explosions. Amid the unfolding maritime emergency, official updates confirmed that all nineteen Indian crew members aboard a targeted Marshall Islands-flagged oil tanker remain safe. Naval patrols and international monitors are maintaining heightened vigilance across the crucial trade corridor.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom - South China Morning Post",
+      "newsletter_summary": "Chinese President Xi Jinping departed for the G20 summit in Miami, where President Donald Trump announced that Russian President Vladimir Putin will participate remotely via video link. The hybrid format highlights differing travel arrangements among top global leaders.",
+      "deep_dive_audio_script": "Diplomatic travel schedules for the G20 summit in Miami are bringing unique logistical arrangements to light. Chinese President Xi Jinping departed for the Florida gathering in person, while U.S. President Donald Trump confirmed that Russian President Vladimir Putin will participate remotely via Zoom. The hybrid attendance structure underscores the varied diplomatic postures of major world powers as delegates convene to address pressing international trade and security agendas.",
+      "source_name": "South China Morning Post",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWo5bHdGSkpIbTB2YVNrc1d3aE1FRVQyVTFhQnUtV3VPczdZMUZ0MElDdWZ3clAtWTZIUnpiaVV6WkJVbTJJRjdBME1KYVFJSUJUdjV0MjVqVGJWTHVOVW9xZkhOLV9aRy1KMC1qTGxrdnNoYTczc3ZaRnB3a1dCcGhZeE1WWDMzU0x2SktNYzZpVGR1UU1rMzJ0SGI0YlZ5ODgxNzE0ZEUzTDdFRkHSAa4BQVVfeXFMTXViXzAxbXIzUVhIbGNBOGFsUEM1d2Y2OXNEQ2pHR0FCV0J2VXlzQ2F0V3hzMV9pb2g4Z0dhQ3hRT2VLZEhrUjVrUnVmakc1RFVEUHE4MC1PT08tUlgybmhRazViODV4RGt2YTZZakVrTFFiOHBuR0U1NVN5YjVHUTY1UEYwdFFhRGFoX2pDVUFXNG9xW5rclM2QS1vaHZYTEw4blM3cWRWQm9NY0Vn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "New Israeli govt signals major policy shift on Palestinians in West Bank - India Today",
+      "newsletter_summary": "Israel's newly formed government led by Gadi Eisenkot has signaled a major policy shift regarding Palestinians in the West Bank. Senior officials have vowed a harsh crackdown on violent extremist settlers, labeling them as terrorists and addressing humanitarian conditions.",
+      "deep_dive_audio_script": "Middle East politics are seeing notable shifts as Israel's new government, under Gadi Eisenkot, signals a distinct change in policy concerning Palestinians in the West Bank. Senior cabinet ministers publicly denounced violent extremist settlers as criminals and terrorists, vowing a rigorous government crackdown on attacks against Palestinians. The policy pivot has drawn varied reactions across the region as international diplomats evaluate the potential impact on long-term stability and peace initiatives.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlljX3QzQ0FjeWdQS196QlFCM0I3a1pkQnFBbTlzT3l0Nl8wLU42TVJuN0daVThuTlRfN1dsdDI1ZXl1T1BUbkRNSnJycUJDc0s2QS1TSHA1MDluSzhxdWJFdlRBemZYYUs3b3hfaHpiSEI1VE84TjByMk83Ul84NXZ3WFJkeHZuM2tqQVRnZEpIenRDYmZIRmphdXl4R0p2NDM4eVZTWlN0QWvSAbABQVVfeXFMTU4zLUtYRzkwR2h1QVNCaGRWcW1aam85YUVIVDNTYmI0QkpLT2hyX24ycDlQajZYSURKVHFyODlTcWh2S3FaZ2ptUlp2amVmbWNpd043Zm96djJjSUZMWVNndy1rMUhfMkZUYmE1UWxEYWs0MGd3YzFKSXlLQ2F4TFQ0cm93VklhTklISFRWc0hoV1R4XzVqb3U5WHo5UUR6ZUc4M1JqSl9WYUhWRExDWXo?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Trump on Iran: 'They have no oil, they have no money' - Gulf News",
+      "newsletter_summary": "U.S. President Donald Trump addressed mounting economic grievances in Iran, asserting that the nation lacks oil and financial resources. The remarks came amid heightened regional tensions, tanker attacks in the Gulf, and discussions regarding possible defense spending bills.",
+      "deep_dive_audio_script": "U.S. President Donald Trump issued sharp remarks regarding Iran's economic standing, declaring that the country faces severe financial constraints and diminished oil leverage as domestic grievances mount. The statements coincide with heightened naval tensions in the Gulf following recent tanker attacks off Oman and drone interceptions by Kuwait. President Trump also indicated potential veto considerations regarding defense spending legislation that might restrict military actions in the region, keeping international observers on high alert.",
+      "source_name": "Gulf News",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZmJQZEdIMkZhTEVwc1pxZE9DREJGSVZXeHlnUnFNbEl1NGcwSHFNcFN2aXNBYmQ0VUl5SGRTazhOYUZnaTVZSGw1QU16Q0d1aExxTG9YOHdOQVd2VEhPVk9NUzRTZmQ0TVQ0TkxWckJVdUtwdmV5U1lTWkxmTDRDRG1IS0NMZHlRemZZQVlBemtxT3FhZkRNZtIBqwFBVV95cUxNX2RfOTQ2NjRMaDlpNTViZmY2aG9jN0ZrNjNGMUNPeGZLUk5RX21lc0FoMnY3OXRYcllHMUF5Zm9JRU90dkNld1dNYXhLS1pUMTFwRlRSVl9lVWV4a19TbWxSRGNCa2o5MjFoeGhjM2NsQ2U2bERmaklmZnprWlBVb2RrS3FGaFUzdTU4NjlYWGNQUnR1ZXQ3bFR0Y2FOdHlkLU1oZTNwdjA1ekk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Evening",
+      "category": "Hot Topic",
+      "headline": "Former Canadian PM Paul Martin, who helped create G20, dies at 88 - The Times of India",
+      "newsletter_summary": "Former Canadian Prime Minister Paul Martin, widely celebrated as the father of the G20, has passed away at the age of eighty-eight. Current political leaders across Canada and globally have issued tributes honoring his monumental contributions to international financial diplomacy.",
+      "deep_dive_audio_script": "In international memorials, former Canadian Prime Minister Paul Martin, widely remembered as the principal architect and father of the G20, has died at the age of eighty-eight. Current Prime Minister Carney and leaders worldwide released formal statements of condolence, paying tribute to Martin's visionary role in establishing international economic cooperation frameworks during financial crises. Parliamentary protocols and national tributes are currently underway in Canada to honor his enduring political legacy.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcG9vdTVvR1dKQkdFZTBJd2c4cTJEYm05aUp3RWN6T0hyYTVXQy0tWGdXM245TWV2b3hkUGljUjNsbk9uaXR2T292czlpMm1oTUhhdUt0T2JOZ0d0dWRUOC1BaWw3TFplOUI3Qkprc3Z6dkNMT0tzb2pCMnBtVjhZNjdQajFIaXhrZVlVSUlHOTVHRVdSQ0pJbTlMZV9ZTEViV2ZqeE9aanB5TEU2ODlJUlJLRUx4OEg5d1hfTnN5R0ROMkRXWXB1TEFuaUkwZUIwSTl3elh6bHVuMnR00gHiAUFVX3lxTFBhUzJhXzF5TUJlQkRJcUJWSkdna19YTnhNTVpPd1dWT1M4ODBVZVdjMHhkcUJ1cUZBVjg1MUZ6aloxcVlpYS1RSEZYZjZrcjZWRkYyVW9iRGNOcGRQM09rXzczUnJfRy1KNzkza21UZk1PZ21MOHZJUE9vczhoVzRiSWRRYnhkTXdsT0ttZTRKRWtFZG9IUFQ5RjVMQ0ZzWXFpZFNQc2tRUGhEQ2dUYWgtV1l2cmdiWGJRT2JwYXB4aHNFNU9IMndjWWotLUlCa3NmN3BsdTJEcU1hVF9hWUU2OVE?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Evening",
+  "new_stories_count": 18
+}
