@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-15",
   "date_label": "December 15, 2026",
-  "edition_tagline": "Morning edition covering major G20 trade deals, global security updates, tech disruptions, and judicial developments.",
-  "master_briefing_script": "Good morning and welcome to your morning news briefing for Monday, December fifteenth, twenty twenty-six. We begin at the G20 summit in Florida, where India and the United States have issued a joint statement finalizing an interim trade deal featuring a seventeen percent tariff, benefiting thirty billion dollars in exports while shielding farmers. At the same event, US President Donald Trump announced a historic Christmas ceasefire between Russia and Ukraine set for December twenty-fourth and twenty-fifth, alongside a newly signed US-Vietnam trade pact. Meanwhile, India and Canada have officially clinched a comprehensive economic partnership agreement, with Canadian Prime Minister Mark Carney thanking Prime Minister Narendra Modi. In national honors and legal news, winners of the Ramnath Goenka Awards were announced celebrating investigative journalism, while the Supreme Court delivered a sharp rebuke to a trial judge who disposed of an eighty-five page judgment in a single day, joking he should be elevated to clear national arrears. In other political headlines, US President Donald Trump endorsed Prime Minister Modi for a potential fourth term in twenty twenty-nine. On the corporate and tech front, IndiGo canceled over two hundred and sixty flights following a massive Microsoft Azure cloud outage that triggered last-minute domestic airfare spikes reaching ninety thousand rupees. Nvidia has announced a twenty-four million dollar investment in the AI infrastructure unit of India's Larsen and Toubro. In a major tax setback, Volkswagen lost its Indian court challenge in the Bombay High Court, upholding a staggering one point two to one point four billion dollar tax demand. Internationally, satellite images revealed massive destruction following a deadly munitions factory blast in Serbia that killed fourteen people. Finally, Israel's newly formed government has launched an official inquiry into the security lapses surrounding the October seventh attacks.",
+  "edition_tagline": "India-US and India-Canada trade pacts, G20 proposals, rescue operations in Bengal, and global market updates shape today's headlines.",
+  "master_briefing_script": "Welcome to your morning briefing for December fifteenth, twenty twenty-six. We begin with major trade developments, as India and the United States sign a new interim trade deal at the G20 summit, though fine details and tariffs remain under wraps. Meanwhile, India and Canada are pivoting from diplomatic bickering to security cooperation with a finalized CEPA pact. In West Bengal, rescue teams are battling toxic methane gas and debris to reach fifty workers trapped inside a collapsed coal mine. At the G20, Prime Minister Narendra Modi introduced three key proposals for the Global South alongside a fresh definition for GDP. In aviation news, an emergency landing took place in Kolhapur carrying Union Minister Murlidhar Mohol following a technical glitch. In legal updates, a Delhi court questioned police over failing to file an FIR against Sonia Gandhi regarding pre-citizenship electoral roll entries, while also discharging Karti Chidambaram in an ED Chinese visa money laundering case. The Supreme Court is reviewing the Tamil Nadu Thiruparankundram contempt case and has scheduled a hearing on the delimitation law for January sixth. Internationally, a powerful earthquake in China's Gansu region has claimed at least sixty-two lives, while New York subway passengers formed a human shield to protect a thirteen-year-old girl from harassment. Warren Buffett's will has revealed major provisions leaving millions to family and longtime headquarters employees. Finally, global markets saw the Indian rupee hit a two-week high, while Meta platforms experienced a brief worldwide outage affecting WhatsApp, Facebook, and Instagram.",
   "stories": [
     {
       "id": 1,
@@ -399,8 +399,184 @@
       "source_name": "The Hindu",
       "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMnpUNDdzVTRtZ2NEWnpWdXRJY2hZdjRoV2J5X3d1MFdZRXpXS1BWemZkLVFSZ0ZPVkdGZFdST3NtcjJnTnNEY0hldXBxeUl6RWdvM0xOcXNpdlhDMzF2Rk9hWFl1TndrcVh5VDMyX2FWaXVDLUF1NUQ5OUpGcUp4WTJoLW1rYU9qTTBHVVVDUmd1TVM1R2M4YURWeG5hN2JKMXgxdEhjdVlyc29BNFdMM2ZXY3M4Y05td21tNlVrcVhsOFF2M2ROR3c5Zkw1Yk9sVVhV?oc=5",
       "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "US, India Sign Trade Deal But Offer Scant Details on Terms - Bloomberg",
+      "newsletter_summary": "The United States and India have signed an interim trade deal during the G20 summit, covering sectors from jewellery to automobiles. However, officials have offered scant details on exact tariff structures, leaving markets awaiting finer specifics regarding the agreement's long-term sectoral impact.",
+      "deep_dive_audio_script": "India and the United States have officially signed a brand new interim trade deal on the sidelines of the G20 summit. The pact touches multiple vital sectors including jewelry and automobiles, sparking optimism across domestic markets. However, critics and analysts note that officials have offered surprisingly scant details on the precise terms and tariff structures. Financial experts across Mumbai and New York are closely watching for finer disclosures to understand the true sector-wise impact. As discussions continue, stakeholders remain hopeful that this framework will eventually reduce trade barriers between the two nations.",
+      "source_name": "Bloomberg",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUpOTFF1dERXMjBKTDdwcXN6YjBPa2oxWVpkNEdhczJJRlNkX2puZmlza2xNQW9WZzQ2MEY0U0s5ek5DZ3I0Y3NCNXR6cXJxbjBZR0tQTzBCbDZJY3lYSk1pbXIyWmFaWXB0aUoxb1VMZExNTlFfQUFEWF9wTzVHcGFHLWVOVnZBZFNIMmM0Y3BfR0dRTFhfb2NvWG1Yd3NBQ2o3cTdEUnV3UUxqbEFQT0xB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine - Reuters",
+      "newsletter_summary": "Rescue teams are struggling to reach approximately fifty workers trapped inside a collapsed coal mine in West Bengal following an explosion. Operations have been severely hampered by collapsed ventilation shafts, toxic methane gas, and debris, leaving survivors unaccounted for.",
+      "deep_dive_audio_script": "Emergency rescue operations are currently facing severe challenges as teams struggle to reach around fifty workers trapped inside a coal mine in West Bengal. A reported mine explosion triggered a collapse, and subsequent efforts have been heavily stalled by compromised ventilation systems and dangerous pockets of toxic methane gas. Five rescue personnel have already sustained injuries while pushing through treacherous debris. Authorities and families anxiously await updates as teams work around the clock to locate survivors in what has turned into a critical disaster response.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "PM Modi's 3 Proposals At G20 Summit, And New GDP Definition - NDTV",
+      "newsletter_summary": "Prime Minister Narendra Modi introduced three key proposals at the G20 summit aimed at propelling the development of the Global South. He also proposed a reimagined definition of GDP, describing it as growth that delivers tangibly for people.",
+      "deep_dive_audio_script": "At the ongoing G20 summit, Prime Minister Narendra Modi put forward three major initiatives specifically designed to propel the development and empowerment of the Global South. Alongside these diplomatic proposals, he introduced a fresh perspective on economic metrics by redefining GDP as growth that directly delivers for the people in this new cycle. The summit also featured notable diplomatic moments, including a widely shared selfie between Prime Minister Modi and Italian Prime Minister Giorgia Meloni. These moves underscore India's assertive push to shape international economic and development agendas.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0Qyd1JQejlabDZ1VnBpYmdqMFhKYmJGWDhyNGpwUEFlaUhxVVJueUgzV2FPSWdVcXpSdU03V1VDR3dBVHd5M0pNazk5dkt4RHFjQWZtMmVhU25EME5rUkx0YlpxTHBURzBZN3dkSXFmaDd6c1FOekNmZUhScGFQcGtlMkdWUnhvdkpfN1BCLVVkb3ZpeTh3QWEyXzRZQXMxX1ZGX2Y4c2hvYnpyS3dWcm55WnlDQ2xqaE5NOHpiSVlwUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "India and Canada move from bickering to cooperation on security issues - The Hindu",
+      "newsletter_summary": "India and Canada have formally shifted from diplomatic friction toward strategic cooperation on security and trade. The conclusion of CEPA negotiations is expected to open new avenues in nuclear energy and critical technology, boosting bilateral ties.",
+      "deep_dive_audio_script": "Bilateral relations between India and Canada have taken a decidedly positive turn, moving away from past bickering toward robust cooperation on security and economic issues. The successful conclusion of the Comprehensive Economic Partnership Agreement negotiations is set to open lucrative avenues in nuclear energy and critical technologies. Industry bodies like the Confederation of Indian Industry note that this strategic reset will significantly boost energy security and economic resilience for both nations amid shifting global trade dynamics.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclJMNTJGbG1kTXpHWnZ0cmVwdHVQWXIySWExTFpBeXRaeFNEOGpmbldJQUFDSDQzQy1MeHN4cHk0cVBKWDgzSnZYSUdkcS1GRkJWTjBPdmlIc0VqSGdvLWxmMTlLd1lQU1pKekVSVWpIRXh1OHdfcVowQkx1azQ2SjcxUmpMWUhqYnBPVjhldGVuRENobUJQaExmdGhBYkFEeFRJZUtLQy1hdlI1a0ZZenhkU3lWcmQ2LWV6ZldmU3lscjczWkdpStIBzwFBVV95cUxNZEpMSHBIQjZzTE9DZ3g2MDJ1ZmE2N3hyMm9EVVFNTmpRUjRIQnJGLVJHdE1vTHpvZmE3RVpsaWJPNFJWbFFlYWU2MnlHb0tPSDNzbmIzdjJyRGxQM1Fid2dlVnp2b1Yxek11Q1hKYW9ZbV9qeml0NDRHRFFON0tnRzJyLXlweDNyMDVtUmZOMDhoQjBzOUNVdFpFSVZaMlo2RWJWVW9nbExvd1ZuLWtrQTB0US14OTUwYndOYTlfckVDQUxtc0YzUUNDN0F0WFE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Nobody can play PM Modi in a movie, he has to play the role, says Donald Trump - The Hindu",
+      "newsletter_summary": "Former US President Donald Trump praised Prime Minister Narendra Modi, remarking that no actor could portray him in a movie and that Modi would have to play the role himself. Trump also expressed strong admiration for India's leadership and recent trade milestones.",
+      "deep_dive_audio_script": "In a lighthearted yet notable remark, Donald Trump stated that nobody else could possibly play Prime Minister Narendra Modi in a biographical film, insisting that Modi himself would have to take on the role. Trump praised India's leader as central casting material while discussing broader geopolitical ties and the recently signed five hundred billion dollar trade framework. These comments highlight the warm personal rapport and growing diplomatic alignment between the two prominent leaders on the global stage.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR2FaUzlaRVJCaXVDQmRyenY3TzNhTV9PdW1fNEozOXhKMF9FdkFCWWpTYnpxWDJFb2NHTVNuN2VhdlJTSzVSRWZBWjdCTTdld1pscFV3TFZlWkloWTBqM1dYSlM2X0ZQMkdXWmtndEtSTkNXeldiWEJQem9iRXozcTZQdGotTkhHaUxGMXo5OHBMdGFfOTgxN2d0bjJmSWlnUUEwaThYZ2QyZFlxUEo3b1FiUWY0UVNxSHlrRkdNb2VLVlFoSHFWV3o2N3NoOGR20gHXAUFVX3lxTFBVTjU1cWFzQ1RCOXAycHo2Vzg3Vm5ReHI2ZDFyaDZBdDFSNDVoSnBkeGdwR3FENTNBYU5XVWo1cFh2RDBnNnhySmxQT3dwRUhKSHNod2xZMTVsSWJ0c0xySUsyRGFzRUo3dTVZOUtZR2RqTXVVSVhIZEFXY1pvVGE3OU9tbERKQTkzFkJBakQzOWMtb3VOWUJlVWljbEdocTQ0QjVyRmZPR1FGV2p6WEl6Z1JaS2JDWkFNTE9nZ1F3VGhmRnN3TjhreEZza291ZVV3Vll5UFZ3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Why are you not lodging FIR despite claiming offence made out against Sonia Gandhi in voter list case? Delhi court to Police - Bar and Bench",
+      "newsletter_summary": "A Delhi court has questioned the local police over their failure to register an FIR against Sonia Gandhi regarding her pre-citizenship electoral rolls entry. The police previously stated a cognisable offence was made out, prompting the court to demand an explanation for the delay.",
+      "deep_dive_audio_script": "A Delhi court has sharply questioned local police authorities regarding their failure to register a formal first information report against senior Congress leader Sonia Gandhi. The case revolves around historical pre-citizenship electoral roll entries. Although police previously submitted that a cognisable offence was made out based on the complaints, no FIR has been filed yet. The court has demanded clear answers on why investigative action has stalled, keeping this high-profile legal matter in the spotlight.",
+      "source_name": "Bar and Bench",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWmR1M3VXcmpGQlI5LVJmMS1RVFB0UndYMlNIYllKc0xPSk5NeVVIamVPaVp0aGtrT0dSbnppYkNQWEx6ZDh3TWNOOVVGTFAwLXpjQVhFcUJpU09oVmJISmtYMlNoaXJTaUo4cFJIVTVIY3RwZmFGUXI2WkFDU0VTLXVLM2F3SmMtalRXbGJ1ZlR3NDU5WThfdDZaT25LSkN3aThqX0trRHdRcVFrSmpaUFlwV0FvLUxFS0VnbXJPUVpJOTJuLVp6clM1c2ZhQWdMdWdoNFRHVHFCYnE2UnFtODd0VTcwQUlYMUU1QWxnbHBkdkt5cnRWdDJ2a9IBiAJBVV95cUxQcEROVmxHLWtsVGlfdjBHUUtUMHh4TGs3dmdjMlYyeXE0V2ZmUnNYRXhSWk45bEtZRlF2ZU1IQXRYekpyaTctY1E1aW1kXzZNTmRWc3RxUlNmNU44a0tEZ3RuQ0ZHQXhRdUdjSmhJWGxlc3VPbmRjaDlCRzZEUWw1TjU4QWw2RkVVTS1mVkd4SWdfOTVXb2o3MzNoaF9tSW9YaWJBN2FIN0hkVFhIMVVSbUxfTzZGZHlTRVlaeUk4RWprVmxiX2kzWHpnQUVzNTFaaVZjdzE0X3FVdFZQT1ZoYnFXOWxicnNPQ3dlQ1l1REFzbmJwS1kwUDdSa2JNREtIU1pyMmpIdlY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Thiruparankundram Contempt Case : Live Updates From Supreme Court Hearing - Live Law",
+      "newsletter_summary": "The Supreme Court is hearing the Thiruparankundram contempt case concerning the Deepathoon matter in Tamil Nadu. Court-appointed receivers informed the bench that the traditional deepam was successfully lit without obstructing worshippers at the local dargah.",
+      "deep_dive_audio_script": "The Supreme Court has been conducting crucial hearings on the Thiruparankundram contempt case involving the Deepathoon matter in Tamil Nadu. During the proceedings, court-appointed receivers assured the bench that the traditional deepam was lit smoothly without causing any obstruction to worshippers at the nearby dargah. The bench, led by Justice Aravind Kumar, continues to monitor compliance closely to ensure communal harmony and adherence to judicial directives in the region.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1hQQnZCMnRFTTJwRDZsakhNR2hZODA5NTkyUkFGLThLQ1JGVG9LMG4yd2FBekxEOTBlNGt6LWdIX3h6aks1OFVyOE9naTJJTWkwUGNGV01KVmF2QjBHanM0X0hlTXJnNV8wb2h0YkxNaGQwOF94akJoX0pUNDR4VHR5THRFcjVjOFB4NzJkbWtMd0tRZnRjNFk1enV3Nm11UVNuNUU4MDJyMU9OZE9VZEgzMA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Supreme Court To Hear Plea Challenging Delimitation Law On Jan 6, Says 'Judicial Review Over Constitution ... - Live Law",
+      "newsletter_summary": "The Supreme Court has scheduled a hearing for January sixth on a petition challenging the constitutional amendment and new delimitation law. The bench emphasized the boundaries of judicial review, noting the court is not a third chamber of Parliament.",
+      "deep_dive_audio_script": "The Supreme Court has officially scheduled January sixth to hear a comprehensive plea challenging the constitutional amendments behind the new delimitation law. While setting the date, the bench firmly emphasized the scope of judicial review over constitutional matters, remarking that the judiciary is not the third chamber of Parliament. Petitioners are questioning the political implications and constitutional validity of the legislation, setting the stage for a major legal showdown in the new year.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORUtWZmRsTjJ3SDV3aVNSMmFDV2lMMm1KNkJ5aVgybS1GMlc3aXRDMkZKN0hJaWp3RjNScXpiaXlyaDdyODNFTUxpWXhkNmpaZXczQmxWNXQ5NlhDX3Y4QXczekw3aDFYUWdTa3BlMmROaFhLUEFUZ3RUdGc3OE1Ld2JJc09JYlRQYmFqTnRLN0twZWw0QklsN0dMYXhRY2R1MjkzNVhlZkRoSGlZZUxGajU2aURKOVlHVTRRRWtmNVZabVkyeUlvSlFrei1mSm84TFhVdFQyRFFGbWc4M2xJZ2cydTFySUVNVElYa1lhMk1FOEhOMjFRTWdn0gH_AUFVX3lxTE01RF9nV01HZ3g2bFRlalVZWjM5enRPZXB6VHZPaFRwTzBhYU5lV3MyX3ZzVXVBNlRvQldBQzhuS2haNmpIVWFIMTJhSURwT2NOZHVzU3MwZ2w4UEtFMWlGYS00ZWY5MEFXLUlBM0dPb2sxaVlRZE9VSHRiamU3WmhfX204R09HZGhjN05ZMVdmU3pLY1dxRHR6cWRETnR4QUszeXlSczZWOEZrV0hub3ZYcnBkV0xWV1lodHNKWTg0dHJDQ1FYdGExLVhhNXp4N2JUQ292dm94SFBsX1ZjN3BxbUFHYmxYR0RKU0J1dDFBbFVOWXFQTUdDdVppRGJINA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "MoS civil aviation Murlidhar Mohol's Pune-Bengaluru plane makes emergency landing in Kolhapur after syste - The Times of India",
+      "newsletter_summary": "A flight traveling from Pune to Bengaluru carrying Union Minister of State for Civil Aviation Murlidhar Mohol made an emergency landing in Kolhapur. The unscheduled landing was triggered by a mid-air technical snag in the aircraft's systems.",
+      "deep_dive_audio_script": "A commercial flight operating from Pune to Bengaluru, carrying Union Minister of State for Civil Aviation Murlidhar Mohol, was forced to make an emergency landing in Kolhapur. The pilot initiated the unscheduled landing following a sudden technical snag detected in the aircraft's systems mid-air. Officials confirmed that all passengers and crew members landed safely without injury, and technical teams are currently inspecting the aircraft to determine the exact cause of the glitch.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPM0c2TkxJZ3JjZjdqLWc0MEhnTFJMTERJVlphb3NFYVY2N1BnOUNUWXlmS3M3OC14Wm9PMEVLeWJRTGZwUlp4dVZJUWhOemVWdHVaRnppNHJ5VVBNNUZpU3RYX19LaWNlb0tnZUFqdGFKOVlYNFFaYTc1WGp4cnhvMUdZWGhrRWpyMTdRSzhXUWFmSkFKTHB1ZVhQLUtRNUtiYm9iT1VBTTFISVg3dmZGODRFSElOR2tQRm95LXNyME5FWC1IMXowX24tS1hoanc5RlF4QmtIbHZVdkVKZjM0d01BcjRqYTdCVGpVRHNVZWZnd2dmb2l2Q2ZScFFvOTk3M21VMDZDRXM2R1g1cWFnRk1ieFcxV1o2dmFv0gGgAkFVX3lxTE8tVGN1MHpNN1VqNWVoQ2pNUTRKMEtRTHpWMTlRWGpraFI5dlJyT1VKR003QTVFcS01ejhhVEo2dmxNOE9fWVRkVmlGTXBkV3VpTC1CY0NJZVFHQU5TTHRzNVZ3c2tub21yT0YtTzZmT3puVXo1dWY0N2t1ZU9BWWRQcTRnVWJ3RktHa25qak1VSm9FNzdrY25XTTNadHRIaXpOaFI1MHpodktEUnZ2dThVb3JJS1NDR2RzQVNNYllZRlRpY01OLUU0dDBTRWZ2Ukd0aFhTRTBaYlJadHpUVFpPSGZzbGVNOHFzNnBQLWtfbXRBdU5vOS1UaXRXdWxTU0d0d3hNUGp0Q0E5aTdIZWo4V0VQdU5fNE9wZW1ob1gzNQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Delhi court closes ED case against Congress MP Karti Chidambaram in Chinese visa scam - Bar and Bench",
+      "newsletter_summary": "A Delhi court has discharged Congress Member of Parliament Karti Chidambaram in the Enforcement Directorate's money laundering case related to the alleged Chinese visa scam. The court ordered the closure of the case after reviewing arguments from both sides.",
+      "deep_dive_audio_script": "In major legal relief for Congress Member of Parliament Karti Chidambaram, a Delhi court has officially discharged him in the Enforcement Directorate's money laundering case concerning the alleged Chinese visa scam. The court ordered the complete closure of the ED case after reviewing submissions and legal arguments presented during the hearings. Chidambaram had consistently maintained his innocence throughout the proceedings, and this ruling effectively clears him of charges in this specific matter.",
+      "source_name": "Bar and Bench",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdkd2YmlZcHdPRUUtUkRPYW16VHg3X204SGhlRGllNVd0VkpKbnlDZm02M1B0MXE0X1hzWHRBc2xBQkdJNjNmYVR4cWw5X1c3MUVCXzVEejFfaHhwWXhqZWpZVFJSdHpHci12d0VWQlUzUU84ejRub3pDdjh4M1ktUW9UVGxQcllxb0VTdGdFMS1LQjFMelgzdFp1V2ozUE83TUh1VHpSNzhDNXYyWFY5OUotYlR2ZjVJa0FlMTAyWE1PVlgzMnltWdIB1gFBVV95cUxQZVR2Y29rNjNIdXRGeXFVSWtTYm1xVEFLay02ajY0aXlBaHNrUVhZLXBQRnp5djU2QWh1RmlleWEtTHpnZnY2OVFWalExUXlfdGVUcWl0SHUySDZiNEFSNEpxYmc0emo4eU9hTUNRbWUwS3pIMDFKbVhBZENyTHJJb2FmRXVFdnAxODRKQl85bG1DM0h6MjlrZUZwWGotR1JsakhrTjBPenJ6U3RJUnhxay1QYlpaalU1djRXZHRhb0FQZ2k4bEV2UlBKc0FFWllVazNLcU1R?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "China earthquake kills at least 62: Why Gansu region is so vulnerable - Al Jazeera",
+      "newsletter_summary": "A powerful earthquake in China's Gansu region has killed at least sixty-two people and left thousands of relief items dispatched to affected areas. The region's geological makeup and fragile housing make it exceptionally vulnerable to seismic tremors.",
+      "deep_dive_audio_script": "A deadly earthquake striking northwestern China's Gansu region has claimed at least sixty-two lives and triggered massive rescue operations. Emergency convoys have rushed thousands of relief items and tents through snowy mountain roads to support displaced residents. Seismologists and experts have highlighted why the Gansu region remains extremely vulnerable to earthquakes, citing complex fault lines and traditional mud-brick housing structures that collapse easily under moderate tremors.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkdwLVh1RVhkREZuS01EWEFMM3dfT01XUUxCWTFVVmhucG1ETnNVcVB1S3JBU1dlQTJ3NkpDb0tKc09UYTZTa0o1V1ZCSk82MTF0SUF2Y1R3MXYxM3lnVnZnTnlQUUg1S0daa0JUNV9vb012NWo3cXVSX3FQb1N4eVBnVzF2WHc5MU13MkdXT051T0JrZHhBNk5qOGVySEtFLUg5d3VvNHk1UEMtWUM40gG0AUFVX3lxTFBKUnZFeGJHb2xfWk9JaDY0WVl2VFhITTg2UTVNWTRWTGgyZ29lekZGam5UYVY3SnpBeTMycHRYaEUtWnpUcm5CTnRoWUw4SmhSUGhfRlU1blJzTHV0OExseXJ3dDU1bVZoQUF1MUx4aWZ1d3hiMVVKREJybUV3d3BDbnpNZC1mQkxnTDZudGUwX1UzWXVWZ2tQUy1ySjVVUEF1NGIzTWF2Zm8wdlJ0bjUxWGdYaw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Passengers Form Human Shield Around 13-Year-Old Girl After New York Subway Harassment - NDTV",
+      "newsletter_summary": "Fellow passengers on a New York subway train formed a protective human shield around a thirteen-year-old girl following an incident of harassment. The swift collective intervention ensured her safety until transit authorities intervened.",
+      "deep_dive_audio_script": "Commuters on a New York City subway train stepped in heroically to protect a thirteen-year-old girl after she faced aggressive harassment during her commute. Bystanders quickly formed a protective human shield around the young passenger, insulating her from the threat and offering comfort until authorities could step in. The heartwarming display of collective community courage has drawn widespread praise across international media platforms.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ3hBREpWbGhyVDdaRVR1V2JicldJT0xiMXp3TV9RV2pNRXRPcVk1V0pzNXg5RERzLU9Zb0F2dUFwZF9BMkdQellFUmhVM3NDeU56RFZEckxsdmFPSE1ubmF3d2syY0hibWFNUkZsQWQ4NU9yTDNON2FRbWh1eEMyQS00UjBEWjlqbHdOOWl6cURmSHNVTlNSN1A1eVc4dEtwallUQVlHZW9xQkRwekZSRFJYRGdjWWoyTUk1Z0cwbG9wQ2E10gHMAUFVX3lxTE1DcG4tell1cmxWSDdXaEZhWjROTHFrWVlkWjRNVXZpbmdHRXdzanU1SzRudTlSVmtjYXpFVmZuRC1PSndFOUNwWXgtTHlwYWt0bG5MQW9Jd1dzNW1rbk82TUdqeVpRMGNJTURuWlU3T3FRYXhwYWJjU05idXFMRjBuQkp2UjVHMVNJWEV0aDVfc3hRQjhtVGQ4TUJYZnBOT0hDTnNyUUxrNUx4T0ZJdzRjQTdLLUVQTG1ZRmoxVlFlRS1sUEJoSU5OcFlXQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "US signs trade deals with Vietnam and India at G20 - BBC",
+      "newsletter_summary": "The United States signed comprehensive trade agreements with both Vietnam and India during the G20 summit. The pact with Vietnam includes major commitments for Boeing aircraft and the elimination of nearly all tariffs on American goods.",
+      "deep_dive_audio_script": "Active trade diplomacy at the G20 summit saw the United States successfully ink major bilateral agreements with both India and Vietnam. The agreement with Vietnam stands out for including substantial commercial commitments for Boeing aircraft alongside the elimination of nearly all tariffs on incoming American goods. These simultaneous pacts highlight Washington's broader strategic push to recalibrate trade relationships and supply chains across the Indo-Pacific region.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNUEdXaTJ4bWxuVlBFckVzanFucEgxdlRuQTZSMmhWUVg4RTF5QWFvQ1VKNGNnM09GcTBITlBodkpFSHh3ZDFTazhkdG8yVy1NRVRfVlExdXdiODQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Warren Buffett's Will Revealed: Millions To Family, Big Surprise For Staffers Too - NDTV",
+      "newsletter_summary": "Legendary investor Warren Buffett's will has been made public, revealing multi-million dollar distributions to his family. In a touching tribute, the billionaire investor also left substantial financial provisions for all longtime employees at his headquarters.",
+      "deep_dive_audio_script": "The final will of legendary investor Warren Buffett has been officially revealed, detailing significant financial distributions to his family members. In a heartwarming surprise that reflects his corporate ethos, Buffett also ensured that millions were left as provisions for all longtime staffers at his headquarters. Known for his philanthropic principles and loyalty to his workforce, this final gesture has garnered immense admiration from financial communities and employees alike.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcGtmM2xsaE0yZTNDWmlWbE1jc2duNXhrZlNjbTdSeHdnUDFhV18wUFdYMk1FM3l4TmNkelZaREpjTmZNMGZ4ampBLXdBbGNuZGJ4dG5FUU4tZmg4VmM4Wlp4Uktqa3V1bWE3bFVTaGszbGo5XzRGVUhhWU5XbnF5ODcxR0ktVGI4STNGeFc2ejlPUnRvYnJIeFJkeVpncUZ3NXQ3Z1l3dWxFSzE5emFBVFk3VFMyUi1kdmlnSDVwWFFzRVB3WVJGdnJMRdIB0wFBVV95cUxPNmZ4QnJ5aUFzOUxTZDhveXJkMVNfbFpXRi1mYlRocFlOVDFIclNyM1hvM25ZUXpTV1NHRUczZGozQ01qMjlGUTg2UVViMTBueTg1eHpWczZVVHB5ckJnYWVMRkptMEZTZjQtVWhNRXNiUTN3SHFyT1pFMnVJdGdqT1lNbEhXSm1Ld3dCazdhQ25DNWhmLUl0eENORk9yazhRejB0TEFMal9EZGxReVB1cEI0a1BhZnYtZTU5NTdzQ2dERENaR3VlZTVBS1VfV0VsS3BN?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Global Meta Outage Disrupts WhatsApp, Facebook and Instagram - LinkedIn",
+      "newsletter_summary": "A major global technology outage disrupted services across Meta's primary platforms, including WhatsApp, Facebook, and Instagram for thousands of users. Meta later confirmed that the technical issues were successfully resolved and services restored.",
+      "deep_dive_audio_script": "Millions of users worldwide faced sudden digital disruptions following a major global technical outage across Meta's core platforms, including WhatsApp, Facebook, and Instagram. The unexpected downtime left thousands unable to send messages or access social feeds for over two hours. Meta's communications team later issued a strong clarification and confirmed that engineering teams successfully resolved the underlying server issues, bringing all applications back to full operational capacity.",
+      "source_name": "LinkedIn",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pOdzJpTjdlQy1GbTlrTVEtN2xOMGVxWko1b3pLUVROZzd0cGpnYWdhbnJwY0RfejlCZHFyYmRWLUVMcTdrMXdOZ05QMzVTTmxIQ0pvbmVfaXB6Mk1WMDJrWHcySzlBQ0wtMGlYNVNfSGdYSHRfTEJNUWdXMWJhNHluZkNhRWhmRGg2U2Nrc04wc2ZWNEJZ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "India rupee hits two-week high as inflows blunt upbeat dollar - Reuters",
+      "newsletter_summary": "The Indian rupee strengthened to a two-week high against the US dollar, supported by robust capital inflows. The currency gains were further bolstered by positive market sentiment surrounding the newly announced US-India trade deal.",
+      "deep_dive_audio_script": "The Indian rupee has climbed to a robust two-week high against the US dollar as strong capital inflows successfully blunt an otherwise upbeat greenback. Currency traders noted that the positive momentum was further accelerated by market optimism surrounding the newly signed India-US interim trade deal. Bond yields softened slightly as foreign institutional inflows picked up pace, providing a welcome boost to domestic financial markets at the start of the week.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMlItUXRxRURFNngxRXI5M203a25SYzUxMUJ1a2FYLUNianZBVy1QZzktczltRTdfZWlVM1VPS09QX3prMmtWbzE5Y2NkY2txVU9GRGVXakh4cTdDVXcwUG9XaE5DUjVYdFBHdGljbWJzd2ZsNi1UdmpsQ3hrM1FPVEhsTGVGcjJ1Z1lpbmdnNEZ1eDVpYVdDclYya1Z0aVJFSmI2Mk9sQldIZG9v?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 18
+  "new_stories_count": 16
 }
