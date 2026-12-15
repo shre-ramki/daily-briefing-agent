@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-15",
   "date_label": "December 15, 2026",
-  "edition_tagline": "India-US and India-Canada trade pacts, G20 proposals, rescue operations in Bengal, and global market updates shape today's headlines.",
-  "master_briefing_script": "Welcome to your morning briefing for December fifteenth, twenty twenty-six. We begin with major trade developments, as India and the United States sign a new interim trade deal at the G20 summit, though fine details and tariffs remain under wraps. Meanwhile, India and Canada are pivoting from diplomatic bickering to security cooperation with a finalized CEPA pact. In West Bengal, rescue teams are battling toxic methane gas and debris to reach fifty workers trapped inside a collapsed coal mine. At the G20, Prime Minister Narendra Modi introduced three key proposals for the Global South alongside a fresh definition for GDP. In aviation news, an emergency landing took place in Kolhapur carrying Union Minister Murlidhar Mohol following a technical glitch. In legal updates, a Delhi court questioned police over failing to file an FIR against Sonia Gandhi regarding pre-citizenship electoral roll entries, while also discharging Karti Chidambaram in an ED Chinese visa money laundering case. The Supreme Court is reviewing the Tamil Nadu Thiruparankundram contempt case and has scheduled a hearing on the delimitation law for January sixth. Internationally, a powerful earthquake in China's Gansu region has claimed at least sixty-two lives, while New York subway passengers formed a human shield to protect a thirteen-year-old girl from harassment. Warren Buffett's will has revealed major provisions leaving millions to family and longtime headquarters employees. Finally, global markets saw the Indian rupee hit a two-week high, while Meta platforms experienced a brief worldwide outage affecting WhatsApp, Facebook, and Instagram.",
+  "edition_tagline": "G20 trade deals, political unrest in Chhattisgarh, and major global diplomatic shifts headline today's midday update.",
+  "master_briefing_script": "Good afternoon, this is your midday news briefing for December 15, 2026. We begin with the G20 summit where the United States and India have announced a landmark trade deal, aiming for five hundred billion dollars in trade by 2030. Meanwhile, tensions are high in Chhattisgarh as tribal protesters stormed the state assembly, causing significant damage and forcing an evacuation of officials. In international waters, India and the European Union have signed a new naval agreement, though an investment pact remains elusive. At the same summit, Russia’s Vladimir Putin faces mounting pressure from Western leaders over the ongoing war in Ukraine. In legal news, the Supreme Court has ordered the Centre to submit a probe report regarding the Air India crash in a sealed cover. In Uttar Pradesh, the government has officially launched the CM Kamal Yojana, with registration for the cash scheme opening today. Political sparring continues in Punjab, where Rahul Gandhi has launched a sharp personal attack on Chief Minister Bhagwant Mann. Aviation news reports a ground collision between two planes at New York’s JFK airport, with three people injured. Global power dynamics remain in focus as Donald Trump and Xi Jinping prepare for their fourth meeting this year. In South Asia, the Bangladesh Army chief has departed for a twelve-day trip to Singapore, sparking speculation about the potential return of Sheikh Hasina. Finally, Russia and Ukraine are set to conduct their largest-ever prisoner swap over the next two days, involving over three thousand four hundred individuals. Stay tuned for more updates as these stories develop.\n\nIn Los Angeles, Nithya Raman has been officially sworn in as the city's forty-fourth mayor, marking a historic milestone for Indian-Americans in United States politics. Raman has already signaled a focus on urban infrastructure, specifically prioritizing the city's tree canopy. She has promised residents tangible results as she begins her term, aiming to address long-standing municipal challenges with a fresh administrative approach. Meanwhile, in the United Kingdom, a police officer has been dismissed from service following a controversial incident where they told foreign nationals that they were guests in the country and should behave themselves. The firing has ignited a significant political debate regarding professional conduct and the treatment of immigrants within the British police force. Moving to international diplomacy, the G-twenty summit is underway at Donald Trump's Mar-a-lago resort. While world leaders have gathered in person, Russian President Vladimir Putin is participating virtually, a move the Kremlin has described as a positive step. The summit is expected to focus on trade deals and ongoing tensions in Ukraine. In the Middle East, a loud boom was reported in Riyadh after the Saudi-led coalition successfully intercepted a ballistic missile launched by Houthi rebels. This incident highlights the persistent security threats in the region, as authorities continue to monitor airspace and bolster defensive measures against such aerial attacks. Finally, in the United Arab Emirates, the Dubai Crown Prince has shared a preview of the city's upcoming air taxi service. A recent test flight successfully covered thirty-two kilometers in just ten minutes. Officials suggest that once fully operational, these aerial rides could eventually be priced competitively with standard ride-sharing services like Uber, revolutionizing urban transit.",
   "stories": [
     {
       "id": 1,
@@ -575,8 +575,294 @@
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMlItUXRxRURFNngxRXI5M203a25SYzUxMUJ1a2FYLUNianZBVy1QZzktczltRTdfZWlVM1VPS09QX3prMmtWbzE5Y2NkY2txVU9GRGVXakh4cTdDVXcwUG9XaE5DUjVYdFBHdGljbWJzd2ZsNi1UdmpsQ3hrM1FPVEhsTGVGcjJ1Z1lpbmdnNEZ1eDVpYVdDclYya1Z0aVJFSmI2Mk9sQldIZG9v?oc=5",
       "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "US and India announce trade deal at G20 summit - Al Jazeera",
+      "newsletter_summary": "The United States and India have finalized a major trade agreement during the G20 summit. The deal sets an ambitious target of 500 billion dollars in bilateral trade by 2030, marking a significant milestone in economic relations between the two nations.",
+      "deep_dive_audio_script": "The G20 summit has delivered a major economic breakthrough with the United States and India announcing a comprehensive trade deal. This agreement is being touted as one of the largest in recent history, with both nations setting a target of five hundred billion dollars in trade by the year 2030. While the Indian government is calling this an historic interim step, analysts are closely watching how this will impact domestic tariffs and long-term trade balances. Commerce officials have emphasized that India maintains a strong comparative advantage, which should remain stable even if the United States adjusts its base tariff structures. This deal is expected to deepen the strategic partnership between Washington and New Delhi, providing a framework for increased cooperation in technology and manufacturing sectors. As the summit continues, the focus will shift to how quickly these trade commitments can be translated into tangible economic growth for both countries.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa0gwRmVRSDRPcTVUYlpPYlhMMnp2cWFfTEdxWXJrVm13bzlCNjR5VUJWTXNKSnZtdGYwVTF6XzlCOEtHZVJkWGhvRVR5T0ZJSTNhT3lQRzRHVUlvb200U1NBNURwaTczOVNDd2l3N1ZSVEtOeklFNGxObXg2c1dvSll4dVM5V0ZnQl9QTXk1QWFFVkR2VXfSAZsBQVVfeXFMTUFSZmRVSmRTMml3aHhsSl9hbV95bHdMdmhDbUh0SGJ3OTdlYUJCZmtUdGdTVWlkRTV5VHEtWUV6bnRhN1dVeGZOZV9tc1FMa3FVTjZ6TXBKMVpUbmdYQUk0aUlPRVpZU3ZqSFdENnd2Wmw2M25feFFZT1V5YVBBMGxOZzJnTzM1SmVzYTlETmZpLWN5bXN4VUp5M0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Protesters from tribal group storm Chhattisgarh Assembly premises, vandalise building - The Hindu",
+      "newsletter_summary": "Tribal protesters breached the Chhattisgarh Assembly premises today, leading to vandalism and the evacuation of the Chief Minister and Speaker. The demonstration was centered on long-standing grievances regarding forest rights, land ownership, and the PESA Act.",
+      "deep_dive_audio_script": "A major security breach has occurred in Chhattisgarh, where protesters from a tribal group stormed the state assembly premises earlier today. The situation escalated quickly as the demonstrators vandalized the building, forcing an emergency evacuation of the Chief Minister and the Assembly Speaker. The protest is rooted in deep-seated concerns regarding the implementation of the Panchayat Extension to Scheduled Areas, or PESA Act, as well as ongoing disputes over forest and land rights. Local authorities are currently assessing the extent of the damage to the legislative complex. This incident highlights the growing frustration among tribal communities regarding their legal protections and land access. Security has been significantly tightened around the assembly area as the government attempts to restore order and address the protesters' demands. The event has triggered a political firestorm, with opposition parties questioning the state's security protocols and the handling of tribal grievances.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUFPZVR3bkdSb2l5TjJkR1lUMzIzWm15Y2FOUkZCcDhtUGFNVUtLNkJSUVlQblp6MDZHdHhJcDhpNTVXUm9yUDROZ3VzczJsbWFWM1NUVFI4dGJCZjZubmZmTVctckRhb3hzQU5NY3BKaEI4c3hnS0d3S1JuSkxXbDRaRGFZUVYzYXQyN2djSzZEdGk5eTNGdXZGbUlzM1JqX1ZmWE1VcjlzZFpfX1N4MEVobnZnWF9GOHRaMzZIS2J5bk9oSnNKNHlpR2N1VnfSAdYBQVVfeXFMTVR1SEU0U1FiMzJaM0pscTRSZEEzRjR1M3NTcVpqd2djUGdHSDZIbVd2NjBreFdOSExETkVMNlZMRU1iWlB6QVVkU3VRVGlBWDB3SEthanA4OE9ocGJ2QVJwaC1qSFhyRjJRclRwOHNGa2ZEanRhdWh6M1JwRmZCbXpYMDlMck5JRmNMdjRvXzB4aGNxTnZCUGYxSXV6RzZpNElMX3JBRm8zOS16TmRpd0paZTA0Ty0xYWFUc2U5amlPdnJBbGhWRXdKbkxRaW1kOGE1QlpjZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Defence Pact With No Obligation: Inside Landmark India-EU Naval Agreement - NDTV",
+      "newsletter_summary": "India and the European Union have entered into a landmark naval agreement aimed at enhancing maritime cooperation. While the pact focuses on security, it includes no formal obligations, and negotiations for a broader investment agreement are still ongoing.",
+      "deep_dive_audio_script": "India and the European Union have taken a significant step in their strategic partnership by signing a landmark naval agreement. This pact is designed to bolster maritime security and cooperation across the Indian Ocean region. However, officials have clarified that the agreement comes with no formal obligations, allowing both sides to maintain flexibility in their defense policies. While this naval cooperation is a major achievement, the two sides have yet to finalize a broader investment pact, which remains a sticking point in ongoing trade negotiations. Prime Minister Modi’s visit to Brussels has been instrumental in pushing these discussions forward. The agreement is seen as a move to align India and Europe more closely on regional security issues, though both parties are proceeding with caution. As the geopolitical landscape shifts, this naval partnership provides a foundation for future collaboration without binding either side to specific military commitments.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTNodGlGOXBCcUpITWVxaUNoX0ZqWG1abjdKdkFZMUpyMXdSXzhzQkRMVEVJWTF2bE5mNjlHTEJueXdJb3A5UHUwc29xQjdYeVAwV0F4cnVoeFBpZ19ORTFHSkN1VzBSN1VQM0M1T1psbXg0RUR3cHhJcXdZbjc1d0lRTVo2ckFqU3l3aHdwV0hpc2J3cFFxVWE1bEJkbGRnTV9RRkczRE12MElC?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "G20 Summit Puts Russia's Putin On Defensive Over Ukraine War - NDTV",
+      "newsletter_summary": "Russian President Vladimir Putin is facing intense scrutiny from Western leaders at the G20 summit regarding the war in Ukraine. The Kremlin has responded by criticizing the European stance, claiming it reflects a refusal to narrow positions on the conflict.",
+      "deep_dive_audio_script": "The G20 summit has become a tense arena for international diplomacy, with Russian President Vladimir Putin finding himself on the defensive. Western leaders have used the platform to directly confront the Russian leader over the ongoing war in Ukraine. The atmosphere at the summit has been marked by sharp exchanges, as European and American representatives push for a resolution to the conflict. In response, the Kremlin has dismissed the criticism, stating that the European position reflects a stubborn refusal to engage in meaningful dialogue or narrow the gap between the two sides. This diplomatic standoff has overshadowed other agenda items at the summit, highlighting the deep divisions that persist on the global stage. As the meetings continue, the pressure on Russia to reconsider its military stance remains a central theme, with world leaders closely monitoring any potential shifts in the Kremlin's rhetoric or policy regarding the war.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY25SOGdrcmV2UlJPVldSSWQwRUZBNzlKUXFlaHBXX2FTQi03TGk2ZUF3TlphQVNNaHdtYm1RSUFyR0RPMjVTTWw2Rll0M3BEY2ttNDNweXVFTXJjYmJqUUkwT2EtR0VfcmJkN2JBQU5TS25mQmlRSHBsT3RwTjdzeGtYS01XemI2aDJoMldhRmQwWWNxUU9tamFQc3ZncFNFblHSAaoBQVVfeXFMT1lpUzc2V0FBNHNQWVdOQWhtdVVSZ1Nqc1NfUTYyZGRGY2tHQU9GSnI3NnVVbTJUNk84bjU1SmtqVk5pdVhUR3NGQ3oydHM3aW05dGc4UWpwY1pZelMySXduSUFIUlpVbXVqWndCSTNvb3ZsVXowdjdUSjJnWFFxRjdJUGlFaEZEbmNRcjFfRnpNVlE3TWc2alJkNUtZb2p6MWM5VkxvMDhyYXc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Air India crash: Supreme Court directs Centre to submit probe report in sealed cover - Bar and Bench",
+      "newsletter_summary": "The Supreme Court has ordered the Central government to submit the investigation report regarding the Air India crash in a sealed cover. The court's directive aims to ensure confidentiality while the probe into the incident continues.",
+      "deep_dive_audio_script": "In a significant legal development, the Supreme Court has intervened in the investigation of the Air India crash. The top court has directed the Centre to submit the official probe report in a sealed cover. This move is intended to protect the integrity of the investigation and ensure that sensitive information remains confidential while the judicial process unfolds. The crash, which has been a subject of intense public and legal scrutiny, requires a thorough and transparent review, and the court's decision reflects the gravity of the situation. By requesting the report in a sealed format, the Supreme Court is taking a cautious approach to handling the findings of the Aircraft Accident Investigation Bureau. This development is expected to have implications for how future aviation accidents are reported and reviewed by the judiciary. Families of the victims and the public are waiting for clarity on the causes of the tragic incident.",
+      "source_name": "Bar and Bench",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM1oyNml4SFl0MUtmc2RkTU51ckRHV2dvQk9PMU5NMVpxNFZ2MDlHekU4d3o3c0VTbGVHcXIzb0NubGZZWm9EQjRhelZsRTBJTUVacHk1bVkxN09iRUVYUEIyNmlBQ2lIX1dSWlJFS0FoN1hKbi1TUzFqQ2oyOVUwSTN4c2RPOEt5WnNIcW4xUlY5YXV2V3FvbmlTckE2MWFxbFJPWmZWNFJLQTVIOXVvbnhBZUYzVk3SAcQBQVVfeXFMTUpDdVhDUFFUZi1qclpkdDVqc1lFai1pSHRTY1NfX1Q3cFk2RjZLNGpPMkNEMl9GNmQ5ZDN3LVBLX3o1RTh0RVhDVlpEZzlXRjRONXllNVZFekNmakF3bTQxTlFmZ1F4cTFJZWUzbFFjLW00UDZUbndkMW9ZemdUZl9wQ0pTbmlLS09RWm5mcXdSZ0NQY1VHVXVyR1VRXzJZdjMwa010UlpSVUJUeHMzOG1NMV80Q290N19yanliaHgyOEhFSA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "CM Kamal Yojana Registration 2026 Live: Direct Link to Apply Online, Eligibility, and Latest Updates - Jagran Josh",
+      "newsletter_summary": "Online registration for the Uttar Pradesh government's CM Kamal Yojana has officially commenced today. The scheme provides financial assistance to eligible women, and applicants can access the portal via the official government website.",
+      "deep_dive_audio_script": "The Uttar Pradesh government has officially launched the registration process for the much-anticipated CM Kamal Yojana. Starting today, eligible women can apply for the scheme through the official portal at cmkamal.up.gov.in. This initiative is part of the state's broader effort to provide direct financial support to women, with reports suggesting significant cash benefits for beneficiaries. The launch has generated considerable interest, with local officials and gram-level officers assisting residents in the application process. The scheme is being closely watched as a key policy move by the Yogi Adityanath administration. Applicants are encouraged to check their eligibility criteria and ensure they have the necessary documentation ready before applying. As the portal goes live, the government is focusing on ensuring a smooth registration experience for thousands of women across the state. This program is expected to be a major talking point in the upcoming political discourse regarding welfare and social support schemes.",
+      "source_name": "Jagran Josh",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN0V5SUduTjNuNHhLeDBybXljX3FTRHVJampxQ0Y3Q0VhX0NhRzFDcGZJcWNSZS1qYTNSRXgwQTV6M0FBM0ZBU3FDOHlDb1FFclhNaWZLa2hmSTF2MHRyQ2MxZ3d6WUhnSTFLY1dYWU9xb3hxQ1l0Z183NmhKRFBGSHRxWFpkcHlLVHcxMVFna3pQb1Q3ek1CRkNkd3p2Y2dfNVowOC1Mb2k1bEowck1BS3Bnb2FDUTFVM2txWUFtSHN5SGxiYWFNU2g0NHlta3p3NFdyd3dYTXZnQVpIbzRWVjd2YXJaa0N0RnZZ0gHyAUFVX3lxTFByaVVpZ2lyRFo1aERUdUJlbXRyZ2ZMZzdiWWtjenAxeHJwM3FGa29xaWl4UTlOVER4VXJNRjN4WGpyYm9lTXM5OFducTJnVktaSWU0NjE1SnJ4Q2JpcXRHVmdJd2QySEdXMTRNcEpIRkk1dnVkWmtIMDRrTGpfQ0xnQ1BDX2Npa08yUUNRRDh0d05oZ0hHRTNKT19OMGtSRWhGdTJuSVN0U1lTOFJhSVY2OUVzQkhNakp0Sy01aF80Qy0xbVhleDMwT3hCM0Q3eHpTVUh5bFNZVExiV2RPa3RQY3dmc28weUJDTmFqSFhtZXF3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "'He would reek of alcohol': Rahul Gandhi cites personal experience to attack Bhagwant Mann in Punjab - to - The Times of India",
+      "newsletter_summary": "Rahul Gandhi has launched a sharp personal attack against Punjab Chief Minister Bhagwant Mann, alleging intoxication. The comments were made during Gandhi's visit to Amritsar, where he also faced protests from local groups.",
+      "deep_dive_audio_script": "Political tensions in Punjab have intensified following a scathing attack by Rahul Gandhi on Chief Minister Bhagwant Mann. During a recent visit to Amritsar, Gandhi made personal allegations regarding the Chief Minister's conduct, claiming he would often reek of alcohol. These remarks have drawn sharp criticism from the Aam Aadmi Party, which has accused Gandhi of stooping to low-level personal politics. The visit was further complicated by protests, with demonstrators waving black flags near the Golden Temple. Gandhi used the platform to criticize the state government, alleging that the Punjab administration is being remotely controlled from Delhi. This confrontation highlights the deepening political divide in the state as parties gear up for future electoral battles. The rhetoric has become increasingly aggressive, with both sides trading accusations of incompetence and corruption, leaving voters to navigate a highly polarized political environment in the lead-up to the next assembly polls.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPOEpNX2t3S09WaHZxSWVfUlFSRkRQcjR3S1hGcjM5elB5dzA4enlaLTU1ZUcxZFl6d2RBaDhtS1kxZjQ1dWYtcDFybWhNZC10Nm9MeERPMzlJU0tsbVAzQTFRVmwxMVhLLWlwdUZfbGphZTBHd21tRmtoRk5Oa1IyNFhSWkdSSTNNUC1PMTFWQ2NvRDVWbDBPNEZjU2tqYjFFQzd2Y2xWWFEwdUVrTUxmR0ppVU1nNnU2R1ZhV3RIZHVCUWI5MFhVbEVGcV9iRFhJQnd5Sjk3bFE3Vm5xMnVYbFBYYW1PX3diUWczekpqdGFVTy1GN1JYc2ZmUE9lNi1zYTU2bW9IWQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "UP CM Kamal Yojana online registration start date and time: Important update - When, where to apply on cmkamal.up.gov.in - Livemint",
+      "newsletter_summary": "The Uttar Pradesh government has launched the CM Kamal Yojana, with registration portals opening today. The scheme is a key focus for the state government as it seeks to provide direct financial support to women across the region.",
+      "deep_dive_audio_script": "The Uttar Pradesh government has officially opened the registration portal for the CM Kamal Yojana today. This initiative, launched by Chief Minister Yogi Adityanath, is designed to provide financial aid to women in the state. The government is promoting the scheme as a major welfare effort, though it has faced some criticism from opposition parties who label it a PR move to counter alternative political narratives. The application process is now live on the official website, cmkamal.up.gov.in, where residents can register and check their eligibility. The launch comes at a time when political parties are increasingly competing to offer cash-based welfare schemes to attract voters. As the registration process begins, the administration is working to ensure that the portal remains accessible and that the distribution of benefits is transparent. This scheme is expected to be a significant factor in the state's upcoming social and political landscape.",
+      "source_name": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbEc1ZmxPZG9SZjFIX0RSS0lHZzQ0ZHFIUHJhVHFjYjZJRFk3ZWxJQXF2c2xoRWM0MWVvYURLWENWNjZxbHR3R08wSzVwYV9TcjFaV19SUDZhamhRUy1BR1YybVh1MlBLb19ndnVCRG5ObWg2N1p1aEY4TkVWSHF5X0FRbzNhNVRuZHZyQUpWUWRxWGF3OWZ2aXFjRHNtdWRWWUtQR0x6RGNNU2xxVVB6V1htWUF1cGVYZlE3WkZsTmlXdnBjWUF3VjJ4YzdEeEdMdGVTbHRlOGRSU0RVdHBRV0tMZDlBcm5kXzVvYmxVRTE0LXJfR3VZ0gH8AUFVX3lxTE81QVh3bmFnSThwR25CRUtCaGszbkNDWmZUZmprSkVfRDc5WDVqM2pYRjJ3d01yVXh6WVNDN1ZwSUFvSDN5a3A1dEY0bURsZDRoQjNxeHAwZXBhNXJKZ3ZTSi1OSWIyRVNQWWRHaFoxNm5tcEtTd0tZSmZiQ0pxNWN1Tm93anpDVm1xLVRhTFFyUTlTYW5CYzR2bmdHeDJuSEJYUkc1T2JyTFR3b0I1b0t0bEMzc1lKZmhYVWV4bTFXTDVmcjFUQVd3U1RrbXlnM1FRdkljWkJBY0tTWDkyT1lIbE5BRHV6cUxvekJ6bWowRVpkdzdudi1NUFlNYw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "2 planes collide at New York's JFK airport, incident captured on ATC audio - India Today",
+      "newsletter_summary": "Two aircraft collided on the ground at New York's John F. Kennedy International Airport, resulting in at least three injuries. The incident was captured on air traffic control audio, and authorities have launched an investigation into the cause.",
+      "deep_dive_audio_script": "A concerning ground collision occurred at New York's John F. Kennedy International Airport, involving two aircraft. The incident, which was captured on air traffic control audio, resulted in at least three people sustaining injuries. Emergency crews were immediately dispatched to the scene to assist passengers and crew members. The collision involved an El Al flight and a Delta Connection aircraft, leading to the cancellation of the Israel-bound flight. Aviation authorities have initiated a formal investigation to determine how the two planes clipped tails while taxiing on the tarmac. This event has raised questions about ground safety protocols at one of the world's busiest airports. As the investigation proceeds, officials will be analyzing the communication between the pilots and the control tower to identify any lapses in procedure. For now, the focus remains on the recovery of those injured and ensuring that such a safety failure does not happen again.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM0hHOGl1RU9fZTJSZUc0WFh6eHpWbDBVd3E1LW0zVTVMbnQtcmZFaVZteC1wTWRrMDJiWU1RMzdKQkRxWnFpNV9Gck1DLVNvM0Ftc1I1bUEzSzJjRUhQNmZHdXRGZjZPa1JYck5pTHc4VElSbzBROUUzTkdhbU1KZ0R4Qi11OFBDV21ia052aVBXYVVKdTlDS2t0X1ZsNF9YTjNDNWFKc190RmtSaHdlanFwQWkyeTAtNk1aRUYwVkJZZVNwc2FXb1IzbFkxLUUyTWfSAdcBQVVfeXFMT2JiUDRzOGxvOVJNUG5KbExBWG00X3dmbllqR2dHYklxMUpiVGF5R01aeVlLSTJmU0JuMmduZjdaVi1RZjVhYTJHRUtydmN0aGZGLWFaTlJpMWZOQzRxX1g4WTBGY3NCVmVFTGRKR1J5X3NiWkwxaS1RYmlSaEZub0ZYTzBZQ3Fqendlbi1lVEhEa0JiekNMa0F5cGZqZzhzTm9BYzBIV0FnMTVwM0tKRzBxcXdyTlVjN3NtbzAxRDV4WXlzV0lORUVBc0p3UnJkaFBoOGRYUjg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026 - Al Jazeera",
+      "newsletter_summary": "Donald Trump and Xi Jinping are preparing for their fourth meeting of 2026 at the G20 summit. The discussions are expected to focus on trade and geopolitical tensions, with critics describing the engagement as containment disguised as diplomacy.",
+      "deep_dive_audio_script": "Global attention is fixed on the G20 summit as Donald Trump and Xi Jinping prepare for their fourth meeting of the year. The relationship between the two leaders has been a defining feature of 2026, characterized by a mix of trade friction and strategic competition. Critics have described the current diplomatic efforts as containment dressed up as deal-making, suggesting that the underlying tensions remain unresolved. The meeting comes as a trade truce nears its expiry, putting pressure on both sides to find a sustainable path forward. While China is expected to act as a team player at the summit, the reality of the US-China rivalry continues to shape the global agenda. As the leaders take center stage, the world is watching to see if they can reach any concrete agreements that might stabilize the volatile economic and political relationship between the two superpowers.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWi1jTHVybHVyazdPa25zYUV4TXFud1FveVlzTjM0ZFl5SVVJcUdsdUthYzBkdlJHVko2dFlHTzlCSlBpeDB3WHI5THZpMm91NGxNYlBDWXN0SmVLU0JMczV5RFVXcTNmeU1aN0RNRTlLNlFTNEZqeW5CX21Wd0xreGRjYTF3RHI2aXhzZHpteHU3M1Vka1dTeHA4UGRPVTVtNjZpYmxhdDRCaG56bU9KVU1oVdIBuAFBVV95cUxOdWpmS1UyZUwxOUxSWHhsSnlXYWJuUjRocHJZTWFKeVFWWlVXU3NfdkJ2dEVUN0N6UGxEbUg3WTBTME1JRzVHWWFRNVE3RUdOZzJYemxmb2hBdGFBRWwydEcyNWhyYWJOSGxoeTdBT3llSE5PbVhLSnBTRzRUTk5jSVZOZW9YWlhVcXd0T1hCQU1NVEhLSTBXb01Qc3BRSEM5bGZvNURKdVhqWmg3UkwxZXFNRl8tdS1B?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Army chief Waker-Uz-Zaman leaves Bangladesh for 12 days amid Sheikh Hasina return buzz - India Today",
+      "newsletter_summary": "Bangladesh Army Chief General Waker-Uz-Zaman has embarked on a 12-day visit to Singapore. The timing of the trip has fueled speculation regarding the potential return of former Prime Minister Sheikh Hasina.",
+      "deep_dive_audio_script": "The departure of Bangladesh Army Chief General Waker-Uz-Zaman for a twelve-day visit to Singapore has triggered widespread speculation in the region. The timing of this unusually long trip has coincided with rumors regarding the potential return of former Prime Minister Sheikh Hasina. Political observers are questioning whether the Army Chief's absence is related to these developments or if it is a routine diplomatic engagement. The situation in Bangladesh remains fluid, and any movement within the military leadership is being closely scrutinized. As the country navigates a period of political uncertainty, the Army's role and the movements of its top officials are seen as indicators of the broader stability of the nation. The government has not provided extensive details on the purpose of the visit, which has only added to the public curiosity. For now, all eyes are on how the political landscape evolves during the General's time abroad.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGIwYjE1dTROVVFFZXVSRWhmTHFJY0RyZkJtcmJPMVlXR3VjYUR5T0djYktMblA0NUc3VmtRb2NqcmMyM2RwS24xcHd0VC15R1JaSFBhYjF5dXFuWHUxRE1DTjBoMkxqRzMyZEdLZmtLMFRSQkxvbnVRM0Zza2NRclJQbWtadFdWUGFtWnMxLXY2UTVRQ0Zfc2ROYUp3ZFI3Q3pKbDlTaU9UUkhpVElQTmRXN0dBV292QnZIOHNjM3h1aHZjbWRxRW1TanNiM095UFdhb3ZGcXhKbjUxa3RJ0gHkAUFVX3lxTFBpQmw1a0F6QldKYmZoMGlvVUdCV3NCWi02VnZWMTR5ek9Gc3lxR2xHX0hfY2hPaDIxRk15Vkd3bUZKNjlMT2JmRkhLZGxtbDl0V0J1bHJELXM4SGdFTGF2Zk5odzhCSUNzYk5UakNGRllOVHVCLXdKZFEtaVg0a0F4ZEw1clJHdHhaWW9FVWhuc3ZRWWk3bzNOUkVxNW1MUmY4YkE1YmlNTmEtVEJhdUY1ajlJZVNTdDdtNGRsWmZYTXpTV1lZb2dKQkdranEyUFJCZmk2UTZjQUlOTlNKTFhiMjZfUg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Ukraine, Russia to hold largest-ever prisoner swap over next two days - Reuters",
+      "newsletter_summary": "Russia and Ukraine have agreed to conduct their largest prisoner-of-war exchange since the conflict began. The swap is scheduled to take place over the next two days and will involve more than 3,400 individuals.",
+      "deep_dive_audio_script": "In a rare moment of cooperation, Russia and Ukraine have announced plans for their largest prisoner-of-war exchange since the start of the conflict. The swap, which is scheduled to take place over the next two days, will involve more than three thousand four hundred individuals. This massive exchange is being viewed as a significant humanitarian development, though it does not signal an end to the broader hostilities. The logistics of such a large-scale operation are complex, and both sides have been working through intermediaries to ensure the process goes smoothly. The exchange is expected to bring relief to thousands of families who have been waiting for the return of their loved ones. As the swap proceeds, international observers will be watching to see if this could lead to further diplomatic breakthroughs or if it remains an isolated event in the ongoing war. The scale of this operation underscores the human cost of the conflict.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Gold Rate Today December 15: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
+      "newsletter_summary": "Gold and silver prices are showing signs of recovery today following a recent sharp decline. Investors are keeping a close watch on US inflation data as they monitor retail rates across major Indian cities.",
+      "deep_dive_audio_script": "Gold and silver prices are seeing a recovery today after experiencing a sharp fall in the previous sessions. As of December 15, investors and consumers are tracking the latest retail rates for twenty-four karat and twenty-two karat gold across major cities like Mumbai, Delhi, and Chennai. The market is currently reacting to global cues, with a particular focus on upcoming US inflation data, which is expected to influence precious metal prices significantly. While the recent volatility has caused some concern among retail buyers, the current rebound suggests a stabilization in market sentiment. For those looking to invest, it is important to monitor local city rates, as they can vary based on local taxes and demand. As the day progresses, market analysts will be watching for any further shifts in the global economic outlook that could impact the price of gold and silver in the Indian market.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOGFIdEJGMDYwdElRWmxTWk1DMi1CdzZ2eEptaEx3dmcwRFZHUHhfZUp1ODNfTFpnRUM2UUk3Smp1bjdBTGgtYk53Qkp5R00tT1RlSU01a052cFhSeHlTckQ3Q2NTdlk3bnM3T1lUWTVoZHVwSG5LaG5QckNoSHBPXzJMcHNYWW5nUTk1T0VQWUZpeFlTeDUtbFVGYXUxdzVvZWxqcjlfRUR0RlQ5a05WeUtfaHFMVGpXbDhjZGVQLV9CbVp0cTRuMUFIOS1NTEpvemJZLWFzSTdtSDU0RnYwdEhmeDhPT0NvRXhXdzBQOC1HUUpVWl9FTlRiV3BTZVdHVEtwVW03Q01KVWlNV29IUER3SnZnUW1tOVcwYkxOQzdDVTjSAaoCQVVfeXFMUEdPNmxVTGVPT3VHU2F4RXRSVGs4MVM5MC1ISnVsTWdWU29TdFpfT1FNLXdQOFlkdWlKd3R6SzlVTWNFMXR0U3NRVHNuSEdNMXJZTHYtLUlWRjBveUg0eHRULUxpcFlzSVN3OTBWODhhT0RpZHZCYXZLRzBVNlZ0YkUyVW1ET0t3dkxwSTZlWTIwcW14OEtoTDVBUGxGN09TMTliUV9uVDhQVU4wTTB6QkRCZXJXUlZLbkFCaW9VS1ZSYTF6TDhCbkJyb0hTS3RDV0JHNGhvVW9mQzdmNS1vTE1qdThkU0dIbTA5Ym13VjRBRHoxSVVJQ3VIY1dUVW9Wc200c2NLVmNPcm1NLW5jMW5BaGIxZjRMck1CZGEyZlYta3R5Slh3ZXJ0Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "Fitness & Health",
+      "headline": "Made in India, built to beat superbugs: New antibiotic Zaynich launched countrywide - India Today",
+      "newsletter_summary": "Wockhardt has launched its new antibiotic, Zaynich, across India to combat complicated urinary tract infections. The drug, which is USFDA-approved, is being offered at a significant discount compared to its US market price.",
+      "deep_dive_audio_script": "A major breakthrough in the fight against superbugs has arrived with the countrywide launch of the new antibiotic, Zaynich. Developed by Wockhardt, this drug is specifically designed to treat complicated urinary tract infections. The antibiotic has already received approval from the United States Food and Drug Administration, and its introduction in India is being hailed as a significant step forward for domestic pharmaceutical innovation. Notably, the company is offering the drug at an eighty percent discount compared to its price in the United States, making it more accessible to Indian patients. The launch has already had a positive impact on the company's stock, which saw a nearly three percent jump following the announcement. This new treatment option provides a much-needed tool for clinicians dealing with antibiotic-resistant bacteria. As the drug becomes available across the country, it is expected to play a crucial role in improving patient outcomes for complex infections.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmdGTmVSaDFCaEFoSklBdDN6UXRJc1FsN0V1Ynh4SkhqWjBYdTNkOUFibjFhNFR0ekxQU2k2V0x5ekY2SGRhTEVDa3lyRUhYdFBkcmQ2dmtFUThDXzVwdHZocGFrMXNTUVN2cFdjV2JkcU1WTlhyUXgyS3RXcUVfVmhGU29EWVVIRnRJNlZrNUJpT3gzTFRFcV9kRjh5VmxObFpCaEVDUE1sb0N3c3MxZWREaGkwMDdX?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "SpiceJet extends cancellation of scheduled flights till December 31 amid financial crisis: Report - The Times of India",
+      "newsletter_summary": "SpiceJet has extended the cancellation of its scheduled flights until December 31 due to an ongoing financial crisis. The airline is facing significant operational challenges, and regulators are currently investigating the resignation of its auditor.",
+      "deep_dive_audio_script": "SpiceJet's operational woes continue as the airline has extended the cancellation of its scheduled flights until December 31. The company is currently grappling with a severe financial crisis that has forced it to ground a significant portion of its fleet. This latest extension comes as the airline faces increased scrutiny from regulators, including the Securities and Exchange Board of India, which is investigating the recent resignation of the airline's auditor. While the government has expressed a desire to see the airline revive and has suggested it will offer support, the situation remains precarious. The Indian aviation sector is in need of more capacity, and the loss of SpiceJet's services is being felt across the industry. As the year draws to a close, the focus for the airline will be on stabilizing its finances and addressing the concerns raised by regulators and stakeholders alike.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSmREbzNxa3NmLUxBSGNBSmZlYjc5SDlhS1htNmZTbU9lY3dOallEX3dDRUExdFpNWkRzYUlRdWVURmdNZTBZSjRCWUtkUllFV0dIX2V4VlZJemxyb0VaZXVNVzVEZDFaZEJMblk0S2tkU0Z4aEY1SUxiZUt2a1BQYXJYeWRZUnQwVUk5Y2VVVngwMUpiLUxOUzBEeE5sS0FyVTAwMmJZWnhMN3JwYUlEbjFsTVJ4RF9WOWJ5eFNqSmlYd2p6cVFqc01LYVN5Wm8zS1JURkRwcFpvM0d5UnVtQTBkdWRsV3FldGtFNDZTV3NwMS1yQS1tZ2NOazZSVWJLVXJzS1l4bk80c3MyQ1Bj?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 68,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
+      "newsletter_summary": "The Indian stock market ended a volatile session with the Sensex down 143 points and the Nifty closing at 25,901. While the pharma sector saw gains, overall sentiment was dampened by domestic inflation concerns and weak global trends.",
+      "deep_dive_audio_script": "The Indian stock market experienced a volatile trading session today, with the Sensex closing one hundred and forty-three points lower. The Nifty index also struggled to maintain momentum, ending the day at twenty-five thousand nine hundred and one. The market sentiment was largely influenced by elevated domestic inflation readings and weak global trends, which kept investors cautious. Despite the overall decline, the Nifty Pharma sector managed to buck the trend, posting a gain of one point two percent. The much-anticipated US-India interim trade deal failed to provide the expected boost, as investors remained focused on broader economic indicators. Other sectors, such as oil and gas, faced significant pressure, dragging the indices down further. As the market closes, analysts are looking ahead to see how these factors will play out in the coming days, with many expecting continued volatility as the market digests the latest economic data.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "'Trump water' for Rs 270, salad Rs 740: No free lunches for journalists at G20 - India Today",
+      "newsletter_summary": "Journalists covering the G20 summit are facing high prices for basic refreshments, with water bottles costing 270 rupees and salads priced at 740 rupees. The pricing has drawn attention and criticism during the high-profile event.",
+      "deep_dive_audio_script": "The G20 summit has become a talking point for more than just diplomacy, as journalists covering the event are reporting steep prices for basic refreshments. Reports indicate that water bottles are being sold for two hundred and seventy rupees, while salads are priced at seven hundred and forty rupees. This lack of complimentary food and drink for the press corps has sparked a wave of criticism and social media commentary. The summit, hosted by Donald Trump at his golf course, has been the subject of various jokes and critiques from late-night hosts and political commentators. The high costs have led to questions about the hospitality provided to the media, with some calling it a reflection of the event's overall tone. As the summit continues, these small details are adding to the narrative surrounding the event, highlighting the contrast between the high-level discussions and the daily experience of those reporting on them.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2tXbDVHY3l5d0xwOUUzZjh5dFpVcnEzeDNzdU90N3E0YnNPeDJKYTdJaFJJSjc5MFdsTDd6S2pvSzNtQW5TcGJfb2xlaGpsVGNaeXJTbDhUZ1FTMXNvT1BuUjIzOThzbUNvOTJFVll3Y3BrR0xZQzZZbTdOS3J6bnVpWmVWMlY1WGJlYkJxMFJwYXVaTGd3OElUY0FUX0JMaEIwQlZTMVdqM2xSeWt2b29OTGFQaGdXOGJXLXR1eDZLX1pp?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 70,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Don't respect even in the slightest: Trump's dig at 'a few' G20 leaders - India Today",
+      "newsletter_summary": "Donald Trump has publicly criticized a few G20 leaders, stating he does not respect them even in the slightest. The comments have added to the tense atmosphere at the summit, where leaders have been increasingly blunt in their interactions.",
+      "deep_dive_audio_script": "The G20 summit has seen a series of blunt exchanges, with Donald Trump taking a direct dig at some of the world leaders in attendance. Trump publicly stated that he does not respect a few of the G20 leaders even in the slightest, a comment that has added to the already tense atmosphere at the event. This comes as leaders have been increasingly direct and confrontational in their interactions with the US President. The summit has been marked by a series of high-stakes meetings, including the much-anticipated talks between Trump and Xi Jinping. As the event progresses, the lack of diplomatic niceties is becoming more apparent, with world leaders showing little hesitation in expressing their disagreements. These developments are being closely watched by international observers, who are concerned about the impact of such rhetoric on global cooperation and the effectiveness of the G20 as a forum for international dialogue.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWHdEejRtZEliNUhzTm9QU2FFRHhXU3lqQWJXU3BQOS12UVhiMi1JT21fNjFzUmZwWEQtMzNpT0FHUG5zUUItOTNMdk1kNEpjWkNpdVpma3FySXhUUFhiczNjNXVZZ0QyTmpSbHRTbjhfLW5udk5PaDY4VkdPSDgwZkVrMm5uTjliSUhyRDE4RzhIbmJEckZpS2NsSlJ4bmtpaHBmdlhKYlFvTTJqMXc0S2d0YklfaFB4RllzUS1PdEZuNWVuUnc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 71,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Woman, 91, Evicted From Home Sold To Israeli Man. She Lived There For 48 Years - NDTV",
+      "newsletter_summary": "A 91-year-old woman has been evicted from her home of 48 years after the property was sold to an Israeli man. The case has drawn significant attention and highlights the ongoing housing and property disputes in the region.",
+      "deep_dive_audio_script": "A heartbreaking case of eviction has emerged, involving a ninety-one-year-old woman who was forced out of her home of forty-eight years. The property was recently sold to an Israeli man, leading to the legal eviction of the elderly resident. This incident has drawn significant attention and has become a focal point for discussions regarding property rights and the ongoing housing disputes in the region. The woman, who had lived in the home for nearly half a century, is now facing an uncertain future. The case highlights the complex and often painful realities of property ownership and displacement in the area. Advocates for the woman are calling for a review of the eviction process, arguing that the social and human impact of such actions must be considered. The story has resonated deeply with many, serving as a stark reminder of the personal toll that property sales and legal battles can take on vulnerable individuals.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZTU2VWs4NWFnS0x6eFBZTDctcEx1eHF5SlNWMVZvTnQxTVRrVUszTHdkWnNSTU1ZMGc0eHJIQ1g1dW9kRWJFTGg4QkFPVmFOZXZESUx0M0FPUkpaTGVZV3FUWVZMc1B0Y25QUnh4NlFiekdGdHZvejZFRUItVU85aGlKX3lqbTB5dDZGUVk1aG81Ti1jZ2JRVnVBOXloMVFsOFU1LVI1ZzJMQlZRTWZhdXpsVThHVk3SAb8BQVVfeXFMTWhJVmhmNU5HR0ZxSC1CaloxNWZuVUxSRTZ4SEZmQnFiNnpONHl5MUJET2ZDLUE3emEyMDlUZG5CdnMyQk5PMmZ0V21KbHRiSlhaaC1neTljcW5EN2JlVkFtZW9Sb1c0VXhOQjg1RnRXV0M3R1d4SVpDdGFXYXlaeW5VdjNWZTVUTllGdk5aVzVCbzRtOUo5QU9KajJjZUJCZmNyaWMwSXVrOFZiUTFuQTZjTW84V0JEbHJHd3BLOHc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 72,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Bye bye Bibi? It is still premature to celebrate Benjamin Netanyahu’s departure - The Indian Express",
+      "newsletter_summary": "While there is talk of Benjamin Netanyahu's departure from power, analysts suggest it is premature to celebrate. The political landscape in Israel remains complex, with the new Eisenkot government facing significant challenges and opposition.",
+      "deep_dive_audio_script": "The political future of Benjamin Netanyahu continues to be a subject of intense debate, with many questioning whether his time as a major political force is truly coming to an end. However, analysts warn that it is premature to celebrate his departure, as the political landscape in Israel remains highly volatile. The new Eisenkot government is already facing significant opposition, with Netanyahu actively mobilizing his supporters to challenge the new administration. The transition of power has been marked by uncertainty, and the long-term stability of the current government is far from guaranteed. The situation is being closely watched by international leaders, including Donald Trump, who is set to host the new Israeli Prime Minister in Florida next week. As the political drama unfolds, the focus remains on whether the new government can address the deep-seated issues facing the country or if Netanyahu will find a way to make a political comeback in the near future.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUExCM21aUE5keWFtdmhqRi1PV1NiazEtZzlQYWVyTTNVTXc4S2wyM1ZXRG1MZlMxVk9HMnNtNVc1eGhvanhxU2lRb0dkd3lNaGYyM1I4VnVGUWJsZldxaHJxTEdmU0Y0ZzZaMjNkYWJFbGNnUWdUOWdmbm5vWC1hc0VpTFE1YjF3YUxUbzFQajM5Q3h1TFFBaUszWVByOUtPN1YtcUJhZkRickt3aEZzNVRwMkZvd3BWWE9qNFJXRjFqd1Q5eTYtWktBd2ZtbGdHNzUw0gHaAUFVX3lxTE1QS0tuejhSUmp0QWdnTkNkMEYwSEQzeDZqMUU0MlVVVHg5YzJIaFVqd1FFUVJTRXBNQk5sZjROc2E0UXBaa2N2eWc4WE0tRm1Va3psanFWa3VpYzhFRjJmRTlQRzEtQWZ6eHBGNEJXeTMyM0JCWjJ2UlZFd0xRenpYX05yd2JIb09PRkRGdXRlMWdpOExYVEloX0ZCREhXZFRpWlJzbkh5eVBacjhUR0x5VDFLVW1qekFna1gxZ095TnZobXI3aF9JSUwtcWZYU1ExQ08wMnMwQUtR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 73,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Nithya Raman sworn in as Los Angeles mayor, marks milestone for Indian-Americans | World News - Hindustan Times",
+      "newsletter_summary": "Nithya Raman has been sworn in as the 44th mayor of Los Angeles, becoming a prominent figure for Indian-Americans in US politics. She has immediately outlined her administrative priorities, with a specific focus on expanding the city's tree canopy and delivering measurable results for local residents.",
+      "deep_dive_audio_script": "History has been made in California as Nithya Raman takes the oath of office to become the forty-fourth mayor of Los Angeles. This inauguration is a significant milestone for the Indian-American community, representing a major step forward in representation within American municipal government. On her very first day, Mayor Raman did not waste any time, immediately outlining her top priorities for the city. One of her primary goals is a focused initiative to improve the city's tree canopy, which is seen as a key part of her urban development strategy. She has been very clear with the people of Los Angeles, telling them to expect real, tangible results as she settles into the role. Her administration is now tasked with balancing the high expectations of her supporters with the complex logistical challenges of managing one of the largest cities in the United States. It is a new chapter for Los Angeles, and all eyes are on her next moves.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcXh2R1FXdTBLZTJrcTkzRWJIend0blFXOUVpUGNyUTlsemxXOVhsVUI5OGljRjYzSFpHWFg5SVdkUDVWRWkwcTh3bmYtUHV6Y2UzcWk0ak9DYzRrM3ROczh1SGZGdjFTMVo0ZTFkdHJLTVFYMEYxWFh2NEJua3k0eGtZWFVoYnoyTFY2TGhpWUJlOHNzSnVJZk9wSXc2UkltWTMxcC0zSW9nZDNsZFdudGlBZE5aTFFmeGlSSHZrZnlPWGhHVHU3LTJYMnFnQlhXSFo3NDktc2PSAd4BQVVfeXFMTXJ6bWxaa0VYQ2ZLRjZBTmdnUGFLRWw2aXBYXzdrRHNlTEpKTFBKRUFrcGZ1R2MzMWhHSVI3cmhuY2ZqWXY0TkhITGdoMnBYV2JLQks2NWxaMDhfaXBoS0JzcFVqTXFyMlF2QkR5aURHRElDR1Jqd1FWekQ3ZlFlSkZqY3NUSWFLbEFkM0VoVGhyWWdJWEtHY1l3Q1FaQzNsUEhPYTNEY2g2YkxpRm5BdE1kaGhQazktSVYzdHZfSHBRUmdYOEN6VHFnNEdaTU9RVnJsWFhIbzlRUkZpUGp3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 74,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "UK police officer sacked for telling foreigners ‘you’re guests in this country’, sparking a political row - The Times of India",
+      "newsletter_summary": "A UK police officer has been dismissed for telling foreign nationals they were guests in the country and should behave themselves. The incident has triggered a significant political row regarding professional standards and the treatment of immigrants within the British police force.",
+      "deep_dive_audio_script": "A major controversy has erupted in the United Kingdom after a police officer was officially sacked for their conduct during a public interaction. The officer was dismissed after being recorded telling individuals they believed to be foreigners that they were guests in the country and needed to behave themselves. This incident has sparked a heated political row across the nation, with many questioning the professional standards expected of law enforcement officers. Critics argue that such language is discriminatory and undermines public trust in the police, particularly among immigrant communities. The dismissal has forced a wider conversation about the culture within the force and how officers are trained to interact with a diverse public. As the fallout continues, political leaders are under pressure to address these concerns and ensure that such behavior is not tolerated in the future. It remains a sensitive issue that highlights the ongoing tensions regarding identity and policing in Britain.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVVhEXzZWRGN2OGp4NXNxT2x2SXVaNFJIRDQwaDFwUmxfLWtTdi1KN1NvTDY2dEJ2SHFtUkdfeWdfMk4wTEdBZDdxeEcxWFU4N2lUT1ZfcWcyVW0xN2JPMGxXZVJMc1poQ0JKcElHbVB5V01pZWE0WXBJQmJJUU1LOU1PTW9NUXJyX28tUlA1MVhESll1cjB3ZlRjMDhUTnpwcHhnYkw3TjVsYkxjSUFFckstQlZiTEV4UnExMndqTWRpN2J3VklHMHJLSFhSZl9GSDFiMV9zUGttSldMb3dQWENzNEQzd2pzLXltNkNTLURBSXpHbFpEck1CVkY0NjI2UzRqWUY3SUxkLTA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 75,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Trump hosts G20, Kremlin says Putin's virtual attendance 'positive' - Forex Factory",
+      "newsletter_summary": "The G20 summit is currently being hosted by Donald Trump at his Mar-a-lago resort. While world leaders are attending in person, Russian President Vladimir Putin is joining virtually, a development the Kremlin has described as positive amidst ongoing tensions regarding Ukraine.",
+      "deep_dive_audio_script": "The global stage is set at the Mar-a-lago resort as Donald Trump hosts the latest G-twenty summit. This gathering of world leaders is being closely watched, especially given the current geopolitical climate. One of the most notable aspects of this summit is the participation of Russian President Vladimir Putin, who is attending virtually rather than in person. The Kremlin has officially described this virtual presence as a positive step, despite the heavy shadow of ongoing tensions in Ukraine looming over the proceedings. The agenda is packed with critical discussions, ranging from international trade deals to security concerns that affect the entire global economy. As leaders gather for dinners and high-level meetings, the focus remains on whether these diplomatic efforts can lead to concrete agreements. The absence of certain key figures and the reliance on digital attendance reflect the complex and often strained nature of current international relations on the world stage.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcnBPbTZmUjJjV3JJb2hkS0RZNmpBV0NDX1d5X2k4eGZIdGJYT0JoWkpObTJETlhfZ3dQVGNFLVhBS0JmRzFwajliaG9VSURyUUNVamJJbTJDQjFFN0gzU2oxU3VHSFBYNEI3QXVmZzdiQTlaZ0FWdWpILV9Wangzck9fdU9FMG02SEVtU0JYbnZNdnJkY0hyZzNjVDjSAaIBQVVfeXFMTUEydlM0bWo5RmNVbXhScTdZRTN5VmJqNGUtem9tajhxSFh1VWs5VHRxVTZOZ2ZndlI1TzRfMjJmWnhxRzNUWjZpdGd4THZ3MVBWbHFxdS1rel9Fam9DeVZsQlJrdWtYM2dGQkV4RndSQTBRa1lRRzBtTnBvaW1PMzQ3VllWcXFEc01aZC1vZ2V4cDJPOUxRWC1FRDVxVC0yVEF3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 76,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile - Reuters",
+      "newsletter_summary": "A loud boom was reported in Riyadh following the interception of a ballistic missile by the Saudi-led coalition. The missile was reportedly launched by Houthi rebels, marking another security incident in the region that continues to threaten stability and local infrastructure.",
+      "deep_dive_audio_script": "Residents in Riyadh were startled by a loud boom earlier today, which has since been confirmed as the sound of a ballistic missile interception. The Saudi-led coalition announced that they successfully neutralized the threat, which was launched by Houthi rebels. This incident serves as a stark reminder of the persistent security challenges facing the region. The interception prevented what could have been a devastating strike, but it has once again raised concerns about the frequency of such attacks and the ability of regional forces to maintain defensive readiness. Authorities are continuing to monitor the situation closely, as the threat of aerial incursions remains a constant concern for those living in the capital. The coalition has vowed to continue its efforts to protect the kingdom from these hostile actions. It is a tense situation that underscores the ongoing conflict and the fragile nature of security in the Middle East today.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 77,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "UPSC CURRENT AFFAIRS – 15 DECEMBER 2026 - INSIGHTS IAS",
+      "newsletter_summary": "The latest UPSC current affairs update for December 15, 2026, highlights critical discussions on climate equity and adaptation finance. Experts are emphasizing the need for India to target climate adaptation funds toward the most vulnerable populations while addressing the politics of who pays for global climate displacement.",
+      "deep_dive_audio_script": "For those tracking the latest developments for the UPSC exams, the current affairs briefing for December fifteenth, twenty-twenty-six, brings several pressing issues to the forefront. A major theme today is climate equity, specifically looking at the divide between international climate priorities and the reality of displacement at home. Experts are pointing out that while global summits discuss who should pay for climate action, there is a critical need for India to ensure that its own climate adaptation finance is directly targeting the most vulnerable communities. The discussion also touches on the ticking doomsday clock, urging a more proactive approach to environmental policy. From the politics of international funding in places like Addis Ababa to the practical needs of local adaptation, the narrative is shifting toward accountability. It is essential for aspirants to understand these nuances, as they reflect the complex intersection of global environmental policy and domestic social welfare requirements.",
+      "source_name": "INSIGHTS IAS",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDhFdlhuUkgzTWlNc2pKaFg1RlJLWnVtQnl1b3FGaFNyMi1xc2llYzNCTDhOR2N0a2ZtTlVKNnVCUF94U0xVQWhfWG5EUkZ3b0NNOVI4S2ZCblE3c3dROHhxR1ZRLUZNMV9KQ21ZSDIxc1YzanBZelFqRFNvdS1FSzB0amNla2R1?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 78,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "Dubai Crown Prince shares a bird's-eye glimpse of upcoming air taxi service - India Today",
+      "newsletter_summary": "The Dubai Crown Prince has showcased a successful test flight of the city's upcoming air taxi service, which covered 32 kilometers in 10 minutes. Officials indicate that these flights could eventually be priced similarly to Uber, marking a significant step toward the future of urban air mobility.",
+      "deep_dive_audio_script": "The future of urban transportation is looking a lot more like science fiction in Dubai. The Crown Prince recently shared a bird's-eye view of a successful test flight for the city's upcoming air taxi service. The vehicle managed to cover thirty-two kilometers in just ten minutes, which is a massive improvement over traditional ground travel in heavy traffic. This is a significant milestone for the project, as it moves from concept to reality. What is perhaps most interesting is the pricing strategy; officials from the Roads and Transport Authority have suggested that once the service is fully operational, the cost of an air taxi ride could eventually be comparable to an Uber trip. This would make the technology accessible to a much broader segment of the population. As Dubai continues to push the boundaries of innovation, this air taxi network could redefine how people commute across the city in the coming years.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd0dsekhBR3QzY1pvc29mSzh5MlhRUDYtWXBZVjVFMlNiUjlOSEUwRHg3bnZTSUZEMUttU3Z0SmJBbF9FX2dLMFdpb0YzY2FZUnMzblYxazNZRE52N1MyVF85T0p5N0xrdHlNQ3BEU2FhZ19kMDhoMDduVi11c1Noa2NOdUpkUVJuLWxMakZGT2R2QUR3T0JBelIxZE05dS1WX01oeUtsUDhaMGd5OWdHVldZSklYbFN4ZHJST290S01QLW0wbnJNSjZGQWk5eE5rSXNJTldR0gHbAUFVX3lxTE5jT0ItYnVLQUZsZEJHSFBURDlKYVVIXzYtakpaVHUtVmtVVWdaaFBYemlYRWFOSGRRYjExRFh1VGVGTV9RMUJ0UGFFTXJ0NklZZ185YUNWM3hXYmRlaUpyZnZoNXRSYXRIQXl1eHhqZVJiYnB6N1BOS21lYWN2Q2FnSWloN3JybnBYbDRKWG4zLWQ3V0ZOajJNTGtoUXU0eDRVbnBpLXFGWlc2ekJxT0FjeGNnbWd2OXNPZGJzOUk4ZWwzdkxvZTdubGRHeTNMZjhnT1dWTlptaVFmdw?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 16
+  "current_slot": "Midday",
+  "new_stories_count": 26
 }
