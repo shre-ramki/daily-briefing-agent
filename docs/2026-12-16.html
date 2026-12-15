@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 16, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>Modi is going to destroy India’s farmers with U.S. deal: Rahul Gandhi at Punjab rally - The Hindu</span> <span>•</span> <span>Energy Security, Fossil Fuels, AI: What PM Modi Said At G20 Summit In Miami - NDTV</span> <span>•</span> <span>India, EU fail to agree on investment protection pact ahead of trade deal signing: Report - The Times of India</span> <span>•</span> <span>&#x27;A concrete action plan&#x27;: PM Modi, Albanese and Carney agree to deepen AI and semiconductor ties at Miami - The Times of India</span> <span>•</span> <span>Thiruparankundram deepam row: Supreme Court flags silence by TN; directs analysis of WhatsApp, call records of officials - Bar and Bench</span> <span>•</span> <span>Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years - The Times of India</span> <span>•</span> <span>New video shows moments before Chinese chef Jacky Liang was fatally beaten on NYC subway - The Times of India</span> <span>•</span> <span>Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure</span> <span>•</span> <span>SBI 777-day FD: How much can ₹5 lakh, ₹10 lakh and ₹20 lakh grow under State Bank of India’s Sapta Nidhi? - CNBC TV18</span> <span>•</span> <span>Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine</span> <span>•</span> <span>Trump&#x27;s Grand G20 Dinner: What PM Modi, Musk And World Leaders Are Being Served - NDTV</span> <span>•</span> <span>Who is Gadi Eisenkot? Israeli army chief who lost his son in Gaza takes over as Israel’s new PM - Moneycontrol.com</span> <span>•</span> <span>Nithya Raman Takes Charge In Los Angeles - Rediff.com</span> <span>•</span> <span>Russian foreign minister arrives in Florida for G20 summit - Al Arabiya English</span> <span>•</span> <span>Loud blasts in Riyadh as Saudi Arabia warns of potential danger - The Siasat Daily</span> <span>•</span> <span>Carney Says Trump Shares His View That A &#x27;Landing Zone&#x27; On Trade Is Possible - Forex Factory</span> <span>•</span> <span>Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20? - Al Jazeera</span> <span>•</span> <span>Trump Says He &#x27;Does Not Respect&#x27; Some G20 Leaders At Mar-A-Lago Dinner - NDTV</span> <span>•</span> <span>US proposes doubling premium processing time for EB-1 green card petitions; Indian professionals may face - The Times of India</span> <span>•</span> <span>Modi is going to destroy India’s farmers with U.S. deal: Rahul Gandhi at Punjab rally - The Hindu</span> <span>•</span> <span>Energy Security, Fossil Fuels, AI: What PM Modi Said At G20 Summit In Miami - NDTV</span> <span>•</span> <span>India, EU fail to agree on investment protection pact ahead of trade deal signing: Report - The Times of India</span> <span>•</span> <span>&#x27;A concrete action plan&#x27;: PM Modi, Albanese and Carney agree to deepen AI and semiconductor ties at Miami - The Times of India</span> <span>•</span> <span>Thiruparankundram deepam row: Supreme Court flags silence by TN; directs analysis of WhatsApp, call records of officials - Bar and Bench</span> <span>•</span> <span>Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years - The Times of India</span> <span>•</span> <span>New video shows moments before Chinese chef Jacky Liang was fatally beaten on NYC subway - The Times of India</span> <span>•</span> <span>Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure</span> <span>•</span> <span>SBI 777-day FD: How much can ₹5 lakh, ₹10 lakh and ₹20 lakh grow under State Bank of India’s Sapta Nidhi? - CNBC TV18</span> <span>•</span> <span>Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine</span> <span>•</span> <span>Trump&#x27;s Grand G20 Dinner: What PM Modi, Musk And World Leaders Are Being Served - NDTV</span> <span>•</span> <span>Who is Gadi Eisenkot? Israeli army chief who lost his son in Gaza takes over as Israel’s new PM - Moneycontrol.com</span> <span>•</span> <span>Nithya Raman Takes Charge In Los Angeles - Rediff.com</span> <span>•</span> <span>Russian foreign minister arrives in Florida for G20 summit - Al Arabiya English</span> <span>•</span> <span>Loud blasts in Riyadh as Saudi Arabia warns of potential danger - The Siasat Daily</span> <span>•</span> <span>Carney Says Trump Shares His View That A &#x27;Landing Zone&#x27; On Trade Is Possible - Forex Factory</span> <span>•</span> <span>Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20? - Al Jazeera</span> <span>•</span> <span>Trump Says He &#x27;Does Not Respect&#x27; Some G20 Leaders At Mar-A-Lago Dinner - NDTV</span> <span>•</span> <span>US proposes doubling premium processing time for EB-1 green card petitions; Indian professionals may face - The Times of India</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 16, 2026 · Evening Desk · 19 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-16.html" selected>2026-12-16</option>
+<option value="2026-12-15.html" >2026-12-15</option>
+<option value="2026-12-14.html" >2026-12-14</option>
+<option value="2026-12-13.html" >2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Comprehensive updates on G20 diplomacy, global trade pacts, Supreme Court developments, and markets for the evening edition.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-16/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good evening, and welcome to your evening news briefing for December sixteenth, twenty twenty-six. We begin with domestic politics, where opposition leader Rahul Gandhi launched a sharp critique at a Punjab rally, accusing Prime Minister Narendra Modi of risking Indian farmers&#x27; livelihoods through a newly negotiated United States trade deal. Meanwhile, at the G20 Summit in Miami, Prime Minister Modi outlined India&#x27;s vision for energy security, fossil fuels, and artificial intelligence, inviting international partners into the country&#x27;s nuclear sector with a target of one hundred gigawatts by twenty forty-seven. In international trade developments, reports indicate that India and the European Union fell short of agreeing on an investment protection pact ahead of their scheduled free trade agreement signing. Concurrently, a trilateral meeting in Miami involving Prime Minister Modi, Australian leader Albanese, and Canadian representative Carney established a concrete action plan to deepen cooperation in artificial intelligence and semiconductor chip design. Turning to judicial matters, the Supreme Court expressed strong disapproval of the Tamil Nadu government&#x27;s silence in the Thiruparankundram deepam dispute, ordering a detailed analysis of WhatsApp and call records of local officials. In Bangladesh, safety concerns mounted after three Russian workers died at a nuclear power facility within a ten-day span, bringing total fatalities to fifty-one over nine years. In New York, fresh video footage emerged detailing the moments before Chinese chef Jacky Liang was fatally beaten on the city subway. In financial markets, Wall Street firms lowered their targets for Nvidia as the stock hit new lows, erasing major gains from previous cycles. State Bank of India introduced updated returns for its Sapta Nidhi seven hundred seventy-seven day fixed deposit scheme, while domestic stock indices closed lower as FMCG, IT, and banking sectors dragged the Sensex down by one hundred forty points to twenty-five thousand nine hundred. On the geopolitical front, Israeli military figure Gadi Eisenkot assumed office as the new prime minister, and Nithya Raman officially took charge as the mayor of Los Angeles. Finally, Saudi Arabia intercepted multiple drones near Riyadh amid heightened regional alert levels.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 19 of 19 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Evening" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Modi is going to destroy India’s farmers with U.S. deal: Rahul Gandhi at Punjab rally - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Modi is going to destroy India’s farmers with U.S. deal: Rahul Gandhi at Punjab rally - The Hindu</h2>
+              <p>Opposition leader Rahul Gandhi criticized Prime Minister Narendra Modi during a rally in Punjab, claiming that an impending trade agreement with the United States threatens Indian farmers. The remarks arrive as political opposition mounts over transparency and specific agricultural provisions within the bilateral framework.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_1.mp3" data-audio-title="Story #1: Modi is going to destroy India’s farmers with U.S. deal: Rahul Gandhi at Punjab rally - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNT09iS1lTNTdCT0JTVXYyLWlyeVpFSU1Xb2pkVUgydlRzcVh1cjg4dXJIUEQtaVljekZ3UTNISGFEZ09mT01DdWlQa0tMN3lmakp4VjNoZGp2b0R5Sy1CWjFNMXhSZTgzdmFkVGNjUk13bXhrb0FtZ0VUQlY3OHlTdDR4N0JzdWlidkU4SmgzcUlKQTdVMGpHSXd3?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>Good evening listeners. Political friction has intensified over India&#x27;s latest diplomatic engagements, with opposition leader Rahul Gandhi launching a scathing attack at a massive rally in Punjab. Gandhi alleged that Prime Minister Narendra Modi is moving to undermine the foundations of Indian agriculture through a sweeping trade arrangement with the United States. Critics and opposition voices are actively demanding greater transparency from the administration, voicing fears over how import terms might impact domestic crop prices and grower livelihoods. As political discourse heats up, agricultural unions and lawmakers are closely scrutinizing the details emerging from recent ministerial briefings abroad. We will continue tracking how the administration addresses these farmer welfare concerns as the legislative session progresses.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="Hot Topic" data-slot="Evening" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Energy Security, Fossil Fuels, AI: What PM Modi Said At G20 Summit In Miami - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#2 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Energy Security, Fossil Fuels, AI: What PM Modi Said At G20 Summit In Miami - NDTV</h2>
+              <p>Prime Minister Narendra Modi addressed the G20 Summit in Miami, detailing strategies on energy security, fossil fuels, and artificial intelligence. He also invited global partners to invest in India&#x27;s nuclear sector, setting an ambitious target of one hundred gigawatts by twenty forty-seven.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_2.mp3" data-audio-title="Story #2: Energy Security, Fossil Fuels, AI: What PM Modi Said At G20 Summit In Miami - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0llZ0lnMm5EVXJ1Z1NUZzFTU2hKdVFjbXp3dTQ5SG1tdEhId1BoTktyY19Zc3pxNW9hcVFseEpjemRfRWdpcnJPc0g4QW40NDlXbHYtQzYtVTQwODh4NGZDMDdoV1FPRWQ5Sjdsb2owd2U4TnpqZ0htVVNXdFROTWxVRWNSLXVpSk5tT3JBQ3JRS21MTmJYZFkwVkthQUNoWUt6c3ln?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Moving to the international stage, Prime Minister Narendra Modi delivered a comprehensive address at the G20 Summit in Miami, Florida. The prime minister focused heavily on global energy security, outlining a balanced approach toward fossil fuels and emerging technologies like artificial intelligence. Notably, Modi extended an official invitation to international nations to participate in India&#x27;s expanding nuclear sector, establishing a concrete goal of reaching one hundred gigawatts of nuclear capacity by the year twenty forty-seven. Observers noted that these proposals are designed to position India as a central hub for clean energy transition and high-tech cooperation among Global South economies.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India, EU fail to agree on investment protection pact ahead of trade deal signing: Report - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>India, EU fail to agree on investment protection pact ahead of trade deal signing: Report - The Times of India</h2>
+              <p>India and the European Union have reportedly failed to finalize an investment protection pact ahead of their scheduled free trade agreement signing. Despite ongoing high-level diplomatic visits, key disagreements regarding investor-state dispute mechanisms remain unresolved.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_3.mp3" data-audio-title="Story #3: India, EU fail to agree on investment protection pact ahead of trade deal signing: Report - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMigwJBVV95cUxQRF9WV3lNUnZlbjV4eHpwclM0TzZ1aWtDRDh2LS1JMUxuUVBUeFBHbElYa3MxSmh5ZTjneENzUjRhNnk3WXRZT0ZGVWwwZWQ2Z2V5Zjl0Y29PRGNEMEw5YlhNR1d0dVpUemNlSkxZN2I5eUdvWGNWNUFmVm51ZE5oUU1raHlzYmxGbUhya09INXpPU0dMX0xVR3FmbEFXY0FaNWpScl9XZHRtWjJHb3VJcU9jR3dpdUpfcEVUYVRWRnBHNkVsQ0tRbHRhajJQdHF3YjlCbmtVdWJWTXRiLWtmQ3hBMGNBVFJUV1RnTGEtaU93c1VFQjh1VFF4UWdhNVFoZXlr?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>In trade diplomacy news, reports indicate that India and the European Union have hit a roadblock regarding an investment protection pact, just ahead of a planned landmark free trade agreement signing. While high-level discussions continue in Brussels, negotiators were unable to bridge vital gaps concerning dispute settlement frameworks and investor safeguards. Economists note that while broad commercial corridors remain on track, the absence of a comprehensive investment protection treaty could temper immediate capital inflows from European enterprises. Both sides are expected to keep channels open as talks enter their final phase.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="Tech &amp; AI" data-slot="Evening" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;A concrete action plan&#x27;: PM Modi, Albanese and Carney agree to deepen AI and semiconductor ties at Miami - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#4 · Tech &amp; AI</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>&#x27;A concrete action plan&#x27;: PM Modi, Albanese and Carney agree to deepen AI and semiconductor ties at Miami - The Times of India</h2>
+              <p>Prime Minister Narendra Modi, Australian leader Anthony Albanese, and Canadian representative Mark Carney agreed on a concrete action plan at the Miami summit. The trilateral initiative focuses on expanding collaboration in artificial intelligence and semiconductor chip design.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_4.mp3" data-audio-title="Story #4: &#x27;A concrete action plan&#x27;: PM Modi, Albanese and Carney agree to deepen AI and semiconductor ties at Miami - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMihwJBVV95cUxQSlo2UU00dlh5cGxYamI5ZWtHMWJNVTlJRWpOVmJIRlBIY0V3QmNmdURXWnR5ZS1ldDU0dUViZnc5ZVZUZUVIU3g2NFlXejF1Z3ZkVHQ0Q1AwV2VFYlFoU3NXVUtRYW5KUk5qRTgzUHpYM1FwQVdZZW1DU2N3UEJ1NDZRQ25qQVlNY2d3WkRXR190ZnN1N0o4QTdFdFJqOEVXekxTdXVrbjBvem12U0pKdEJWQVB1R0NKenFOS2k0Zm5obmdydFdSdHFtb2dtY3VKMHEwbEJjM2lrWTFvSEJOR1FNbjBJeXNmeGhVS2c4ODkwSHhpV0lKOHNhajg1Tk55a2xYdHZ1Yw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>Technology cooperation took center stage in Miami as Prime Minister Narendra Modi held a trilateral meeting with Australia&#x27;s Anthony Albanese and Canada&#x27;s Mark Carney. The leaders formulated a concrete action plan aimed at harnessing their respective innovation ecosystems to advance artificial intelligence research and semiconductor chip design. Officials emphasized that pooling resources will secure supply chains and foster joint research initiatives in critical emerging technologies. This strategic alignment underscores how middle powers are proactively building technology partnerships outside traditional bilateral structures.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="India" data-slot="Evening" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Thiruparankundram deepam row: Supreme Court flags silence by TN; directs analysis of WhatsApp, call records of officials - Bar and Bench" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · India</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Bar and Bench</div>
+              <h2>Thiruparankundram deepam row: Supreme Court flags silence by TN; directs analysis of WhatsApp, call records of officials - Bar and Bench</h2>
+              <p>The Supreme Court expressed severe displeasure over the Tamil Nadu government&#x27;s silence regarding the Thiruparankundram temple lamp-lighting controversy. The bench directed authorities to analyze WhatsApp messages and call records of relevant officials as part of ongoing contempt proceedings.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_5.mp3" data-audio-title="Story #5: Thiruparankundram deepam row: Supreme Court flags silence by TN; directs analysis of WhatsApp, call records of officials - Bar and Bench" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVWRPbnhaSjlYS2hZZzlsS2dWNVZrSzNHX2IyYlFuRzdNdVVsUUJ5NnNoa2xRMUFIV0VCS2hBMjlpcmF2OU14Z3BuLWFUUFhqMTh4dmMtM2hUNnR5dXlCeUF0dDRqYndhRFVYS1BnelY0a2lRX1hUTV82aWVwZ1RqXzdYaDMzNG5QQVE1N1FtVUJ4VjJkTkdPSzNCNXJGTXh5TGI1MGVpMUpibFZxdkJ5RjltR2YtTnB5aEpfTlB4Z251Wkd4bVdRUTZBZVF1VGRqaVZVNmhESUhQellKWUxoaHRQbTNKRXo0d1VlRTJLRTgyWGPSAYACQVVfeXFMT1ltWDh4RGZlSk0xdTJuUmtJak8wYXluOVhOVmN3TDB3OHNDU1R4WTNaRXJxWjd0U2syazBhS1h5elBfQW9NRWl0YURGQjIxR05meXEyTUs2UGFnb2tQSkZWY3o2b1U0SEtlcVZiaVlKSktJdkhsWTlUdFlYZVdQUFgxWURobmtFX1R1S0VjRmYzWFNDQnhZNDV2N2VLUWZNbFpDd2hnZmRZUEpGQVViTllKYlJoaklkV2hPVGtmbUpURHdIZXp5U2NsanZSajh3LW1xOVZZTjZTakdNd3ZtT3ROeEU0NmN5dEhqa0RpT19zNk1fRXFoV0VmNHB2VU9lZA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>Turning to legal developments, the Supreme Court has taken a stern stance on the Thiruparankundram temple lamp lighting controversy in Tamil Nadu. Expressing deep frustration over what it termed stone silence from state authorities, the apex court bench directed a thorough forensic analysis of WhatsApp chats and phone call records belonging to key local officials. Justices remarked that willful disobedience of court directives regarding the Karthigai Deepam observance cannot be tolerated under any circumstances. The matter highlights ongoing tensions between administrative compliance and religious observances in the state.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="World" data-slot="Evening" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years - The Times of India</h2>
+              <p>Authorities in Bangladesh reported the deaths of three Russian nationals working at the Rosatom-led nuclear power plant project within a ten-day period. This latest cluster brings total recorded fatalities at the project site to fifty-one over the past nine years.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_6.mp3" data-audio-title="Story #6: Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMigwJBVV95cUxNajJDbllqLTFzbDZUNEFOS2xrU09HZTNBMUwwb1dYVjI2TlVMR1NKeHBVSXl3bEQwMXk0ZTZzYW95eTkzMi14bGJ5ZzVHSmphUG5jZkRFNlJ0dmVjNXFmWkxMamJ3RHVrWUswUEg1V3ZsSC1JdFFQb0YzNjM5X0FiSkhlWHlhc3ZNNV9xVUtGeWMyR2dSeTFDaGxOYV9TVlhuTkZsdHVRX3dFNU83cEpibzJVMnFWT056T1VQR1JOZXhuZURtX0FxV1lodVgwV3VIMzM5UkFWSkxMa2dUa2FBYzlEekh3bW1aT05DbGNfem0tcU9LTF83YWxSeGZRWEdGYXkw0gGIAkFVX3lxTE5EMlA2ZUd0OHlVWkhVMUJpVHF0LUhLMnJ1M24zcWZ0VHJzcU9qby1CNHBwVU9vWVVrV2c3blF2OVY0Umj5TEdGcjFBc0tIaVJ3LTlCTHhRdGsycWMybjMtNDdHWk0wb3VCZFlvYWoxdEtyQzd4bVpUTUNjbDNrYnktZS1GTUNtcUZxOW56Q21XMTU2WUVUOG5ZbHZHRHZCa1g3bGlPWFdDazBOU1cwa3ZpWWRneDBub1gzYnJaSFFSMVVtVk1GZVg0bjNzTlVFMlZKV1liZDZLVTRvaGo2WnVLOEt1b1h1c2FJMXpoR3JvQnpPd3d0THRJTE1rYTVqeHdOSFIzZkVfWg?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>International safety concerns are growing around a major nuclear infrastructure project in South Asia. Police in Bangladesh confirmed that three Russian workers stationed at the Rosatom nuclear power plant site have died within a span of just ten days. This recent cluster of fatalities elevates the total death toll among Russian personnel to fifty-one over a nine-year period. Independent investigative reports have previously highlighted recurring issues involving workplace stress, medical emergencies, and safety protocols at the facility, prompting calls for transparent international oversight.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="Hot Topic" data-slot="Evening" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="New video shows moments before Chinese chef Jacky Liang was fatally beaten on NYC subway - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#7 · Hot Topic</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>New video shows moments before Chinese chef Jacky Liang was fatally beaten on NYC subway - The Times of India</h2>
+              <p>Newly released surveillance video captures the moments leading up to the fatal beating of Chinese chef Jacky Liang on a New York City subway. While the suspect has pleaded not guilty to murder charges, city officials maintain there is no evidence indicating a hate crime.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_7.mp3" data-audio-title="Story #7: New video shows moments before Chinese chef Jacky Liang was fatally beaten on NYC subway - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRkg5NmpiQVNvSG1aVGg4U0Z6dnVOY2kybGh1QVV3RVVsUXZnVVJKTlFTOTA3ZUpCQmtMT0hqWllfdGsxMHhpZkc4dVRXdzljOUx3ZXYtaGx5OW1RekMwLUdHNG5TdTVreWlsMm5MUHBuRDVKWnFOTEQ0ZkNjQW5uTmZqak4wMHBDbk9oNlpTTktEaXFzYmU3SmlQSXp3cVVQTGNHb0JnZ1hJM2xqbm1xOVRHc0VBNUtOdWlLSEJsdEZXRnFkTmo4MlJkWWVwR1hQM3lGN3R3SklBelY3OTJJS0JKWEFuYy1XX0toc0dPSnPSAfYBQVVfeXFMUDk2X3dDMHdScTVEN1lwVVhGNEpNLXFvZHg4S3IxWWpfWkNCOUhvT0RIUDRUYlBZZmR2Wk02S0dHNGRzSWFKMFpCdjNTQm1NR2V1TFZETEE3YTFodkdNUGJkcHpxNGdmTnRqVkdqMHpNbnE2M0hnMmg5OVlGanBSR1l3ajdRNnVfRll3YWd0cVFQaGVKZS1BSE9XRUFmay1xQk9EbTh6WGwzalN5TERRZlprZkpIX2UwSmxER29aQ3FlTHppTkR4eUJLZHN6Rlk4bEtaNEgzYXl3U3FmNUR2ZGU2bU96c2JUNHcxMHJUNEJ5Y1phTEx3?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>In criminal justice updates from the United States, newly obtained video footage has shed light on the tragic killing of Chinese chef Jacky Liang inside a New York City subway station. The footage records the tense moments preceding the brutal assault that ultimately claimed his life. Legal proceedings are moving forward with the accused teenager pleading not guilty to murder charges in court. While community organizations have expressed deep concern over public safety and transit security, municipal authorities have stated that current findings show no conclusive evidence pointing to a hate crime motive.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Beinsure</div>
+              <h2>Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure</h2>
+              <p>Wall Street analysts have downgraded their stock forecasts for Nvidia as shares touched new lows amid broader market corrections. The downturn has erased significant valuation peaks achieved during previous artificial intelligence hardware booms.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_8.mp3" data-audio-title="Story #8: Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWVhRlJ6VDMxbC1rbkZjYktpQzhlTURKUzRKV1VaYmFWUHJlRkJjTDdrek80UGEwanlfdWM0UVh1OXN0bWhCMThiNHYzVmpoWHR4cVV6dmNSRTdSQmZTTHhJd2dlQV93S2pYTVZaMzZTeXkydGctMWdGcHMxMUlMMmpfbi05cVlSbUNMMUdsVWE1MFlzSHlOanQ2TXc5Vml6Z1E?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>Turning to global equity markets, Wall Street financial institutions have revised their price targets downward for semiconductor giant Nvidia following a sharp slide in share prices. Analysts point to shifting institutional sentiment and valuation adjustments across the technology sector as key drivers behind the recent sell-off. Market participants note that the stock&#x27;s correction has significantly trimmed peaks established during the height of the recent artificial intelligence hardware surge. Investors are now reassessing growth projections for chipmakers as macroeconomic pressures influence tech sector allocations heading into the new year.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="SBI 777-day FD: How much can ₹5 lakh, ₹10 lakh and ₹20 lakh grow under State Bank of India’s Sapta Nidhi? - CNBC TV18" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">CNBC TV18</div>
+              <h2>SBI 777-day FD: How much can ₹5 lakh, ₹10 lakh and ₹20 lakh grow under State Bank of India’s Sapta Nidhi? - CNBC TV18</h2>
+              <p>State Bank of India detailed maturity yields for its Sapta Nidhi seven hundred seventy-seven day fixed deposit scheme across various investment brackets. The revised deposit rates reflect broader efforts by major commercial lenders to attract term deposits amidst tightening liquidity.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_9.mp3" data-audio-title="Story #9: SBI 777-day FD: How much can ₹5 lakh, ₹10 lakh and ₹20 lakh grow under State Bank of India’s Sapta Nidhi? - CNBC TV18" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFZjMG41UDVncjdrdTB6WTU0cV8xQUFrNzVvQi0zbUhjYUR5ZjdWelluR1hOVlgwR0hocG40SjBtSHhISlB0VTZpZmF0Y3lDNHV5bm5CQmVlTC1RWGpLa0tLdVR3SDRVMTNVa1BhQXUtN01LaXphb3RqaVhILWUySzczdnpxY0JUbVRWQXFMVnVOdHh6Y0p2NFRIVzZMSmFoWXBhZXZVbnlfZUtnZm9kcTJFVlp5TEttQUZjZ2hURUdpaWlmcWJ4YkZHeHcyV0RzZU54Tm1DaWllM1FVLU9fZHZ2ZVVTcmRndS1Ra1hWOG82ZkxXZUhTc19ZR3NvZ9IBgwJBVV95cUxPOWJybnlPblpvd28tcmcxUWNyc1FOY252SkZOV204MlM1S2dZaUJCa0o3cklhWkl4TDduamRwRS1WcjJqSHJTU1ZyLVFHZEhvaFhrUzAxcU1sLVQ2M2wybm9WMkRoRFdoQVlPYTdmeG0yZm9PMVdhbU0weWtZRlEwY3FGdVhaRGRpekxvSDFSeUtpOWE2MWF4bjdaRTRYQjd0N0ZyVS14cjV1dGZlbVd5UHV0dGxwM09QNmVZNmJFUENyRUtvaTVnSFZMUWx4bHRFWVFob01taHp5S0dnT3Y0REZGbWRyTHZWRUNRY0NJU2VFNGFxMnFJZmxkQ2diMWpPbEFn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>In personal finance updates, the State Bank of India has outlined projected maturity returns for its specialized Sapta Nidhi seven hundred seventy-seven day fixed deposit product. Savers investing principal amounts of five lakh, ten lakh, and twenty lakh rupees can evaluate enhanced compounding yields under the revised interest structure. Financial experts note that public and private lenders are actively adjusting term deposit rates upward to secure stable funding bases in anticipation of tighter domestic liquidity conditions. These deposit vehicles offer retail investors reliable returns amid fluctuating equity market environments.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="Finance &amp; Markets" data-slot="Evening" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · Finance &amp; Markets</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">BusinessLine</div>
+              <h2>Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine</h2>
+              <p>Indian benchmark indices closed lower for the second consecutive session, with the Sensex shedding one hundred forty points and the Nifty settling near twenty-five thousand nine hundred. Selling pressure in FMCG, information technology, and banking stocks outweighed gains in pharmaceutical counters.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_10.mp3" data-audio-title="Story #10: Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>Checking domestic markets, Indian benchmark indices faced downward pressure for the second straight session as weekly expiry volatility impacted trading sentiment. The BSE Sensex settled one hundred forty points lower, while the Nifty fifty index hovered near the twenty-five thousand nine hundred mark. Broad-based selling across Fast Moving Consumer Goods, information technology, and banking heavyweights dragged indices down, despite robust buying support seen in pharmaceutical firms like Sun Pharma and SBI Life. Analysts attribute the cautious stance to elevated domestic inflation figures and subdued global cues affecting investor appetite.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="World" data-slot="Evening" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump&#x27;s Grand G20 Dinner: What PM Modi, Musk And World Leaders Are Being Served - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Trump&#x27;s Grand G20 Dinner: What PM Modi, Musk And World Leaders Are Being Served - NDTV</h2>
+              <p>High-profile attendees, including Prime Minister Narendra Modi and technology executive Elon Musk, gathered for a grand G20 dinner hosted in Florida. The event brought together world leaders and industry titans amidst intense diplomatic discussions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_11.mp3" data-audio-title="Story #11: Trump&#x27;s Grand G20 Dinner: What PM Modi, Musk And World Leaders Are Being Served - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0J5d3NHQVN4aHBDeFpGUlBZanMwc0wwRVlodHFHTl9OQVdheWRtbzlVYjlFcWpnWnFBVms3d0RKQ1UtZlhoVURYVVluSVFqRjBsREpjNWJMNzNNSHFKbkdibVVDcWFsRGltN0l0bEs5Rm5QQTlhTDhnbmFMVS1LUVhiV1BpSjRXeWxZSkRqTjlCZWJhSzc5cUhxU0tXSWwwZzdIeTV3TnVhS0t30gG0AUFVX3lxTE51eDlSWVB1Zmkxc3dINE1BT0EwV2U4Umx5VURldzlYbDY1bjl3OW9wUlNJVDMtdmxEaGVtTmpvTUtWbzdlNHRGZVJIZXZNTVp2Y0h3c19RTDllbjU4T2tTNFVINjVDOVVST3VmbHBNbXp4NTU5SjcyVzVDWVEtWU1XWU5kR3R1T0tLYk1YV2Jma19DYURqYXV2QmdmUXJmLVNELWxUN3d1OXFCeU5WRUNVTEFKSw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>Turning to high-level social diplomacy at the G20 summit, world leaders and prominent technology executives gathered in Florida for a grand dinner hosted by the United States administration. Attendees included Prime Minister Narendra Modi and industry leader Elon Musk, mingling alongside international delegates. While the menu drew considerable media interest, the gathering served primarily as an informal backdrop for leaders to discuss global economic strategies, artificial intelligence governance, and cross-border trade cooperation away from formal negotiating tables.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="World" data-slot="Evening" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Who is Gadi Eisenkot? Israeli army chief who lost his son in Gaza takes over as Israel’s new PM - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>Who is Gadi Eisenkot? Israeli army chief who lost his son in Gaza takes over as Israel’s new PM - Moneycontrol.com</h2>
+              <p>Former Israeli military chief Gadi Eisenkot has assumed office as Israel&#x27;s new prime minister following recent political shifts. Eisenkot, who previously lost his son in the Gaza conflict, steps into the role amid domestic mobilization and complex regional challenges.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_12.mp3" data-audio-title="Story #12: Who is Gadi Eisenkot? Israeli army chief who lost his son in Gaza takes over as Israel’s new PM - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOc3hYQUdvTVloX0hpbGJ6Rkw1M3Y2NVJMZ2F3a01mWUMzSFhOb0dNVFRhNUJ4elAwOHF3bVBaWUUxT3hwT1Fub3lhTHZkTXc4TTdkalZkNzBCX0xxMFdFYU1mNGlKdml5WU1qRDcxNDlmaHNxMVktSnB0cFdUUVQ2N3hZQVROTjAzUjNlN2dVYVhXUHluN1FiVVFTT05FVUdxVzRuQWVYQzduZ2RWRUFDaXZGalV1cm93QURIUDVNOFozUGdJYWwyNFlR0gHPAUFVX3lxTE1wcHpSVDVpZS1FY05zblprWHdGVDkzZ3k1U1JDZXBjNWFraWMyVFE3VzJiLW9XN2NKM0h4ckJYYkM3VXhvTk9lUGZHLTh5bHdCY1RVUEdNRXFfSVl2aDlBRUdYRDd5LWtpWDNUVE9TYUxDMndsZE4yWkhFaUdyaF9nVXdadTNheHNIbHhrTG5LSlprZFB4V3hqMWdYbzlMdzllR2hQR1NaNUlqa21pNm1CWU5QeVRkRzVnRFZUTzN5RHd5RWRtd09LM2lKZDd0Yw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>In Middle Eastern political developments, former Israeli military chief Gadi Eisenkot has taken over as the country&#x27;s new prime minister. Eisenkot, a seasoned commander who tragically lost his son during military operations in Gaza, assumes leadership at a critical juncture for domestic politics and foreign relations. Political analysts are closely watching how his administration will navigate ongoing regional conflicts, coalition pressures, and internal opposition from supporters of former leaders. His military background is expected to heavily influence his administration&#x27;s national security posture.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="World" data-slot="Evening" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Nithya Raman Takes Charge In Los Angeles - Rediff.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Rediff.com</div>
+              <h2>Nithya Raman Takes Charge In Los Angeles - Rediff.com</h2>
+              <p>India-born Nithya Raman was officially sworn in as the mayor of Los Angeles. Taking charge at age forty-five, her initial mayoral agenda prioritizes urban forestry initiatives and municipal disaster preparedness.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_13.mp3" data-audio-title="Story #13: Nithya Raman Takes Charge In Los Angeles - Rediff.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNTzRaRS14NWgwYlYxQ0h0NWhMOVZ6Tl9STmpvQzYxTWRPZ3dmR0hLNWhNM3ZWYTNFd0pLZ1JFUDVtaVpPcTBYMnluMGRzV24tMVdmWXJWRmJ6eVVibTUxbWRjc0sycVlNMHhSdFl1N2k5OENoNWVaZlZ0M2pPM0dVaDk1ZTRWZHRWLTZpWk51Y9IBlAFBVV95cUxQVEZUNlZsM0N4RTdrZnF1VklfNXRTS0FBbHZEajZHQ0RqU1ZfOEVHY0ZFY2VGNHF3cUtBd0VyZ3FhQzRWZGdEUzhpWTBRQzR0ck8yWUhPNk1GTWpTQ2lUcDRsWW1vZmpvYkR6M05ncGVLY1JBVkdDenBWOUFVLUprNEpmNVpOc0ItaXNOeUtxX0wwbW92?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>In municipal leadership news from the United States, Kerala-born Nithya Raman has officially taken charge as the mayor of Los Angeles. Sworn in at age forty-five, Mayor Raman outlined her immediate administrative priorities during her first day in office, focusing heavily on expanding urban tree cover and preparing local infrastructure for weather anomalies like El Niño. Her journey from community advocacy in India to leading one of America&#x27;s largest metropolitan areas has drawn widespread attention from diaspora communities worldwide.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="World" data-slot="Evening" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Russian foreign minister arrives in Florida for G20 summit - Al Arabiya English" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Arabiya English</div>
+              <h2>Russian foreign minister arrives in Florida for G20 summit - Al Arabiya English</h2>
+              <p>Russia&#x27;s foreign minister arrived in Florida to participate in high-level diplomatic sessions at the G20 summit. The meetings involve extensive multilateral discussions amidst shifting geopolitical alignments between major global powers.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_14.mp3" data-audio-title="Story #14: Russian foreign minister arrives in Florida for G20 summit - Al Arabiya English" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPc19MQmk0aF9UMUFTVjNvN1kyMFBxdzIzUFk5dlRXOTJvaU1ITHlrT3I5a0FXd0dGYjZWX1dMSDlpbFh2dzA4elBJRkJnY19DSUpVeGdjaDFUUWJWeWkzb3V2dnl0UjRNLXhzVDc5YmRVUHJDM2NZbTVkM1d6MlBHdGhuQWpQLVFacFlUMlMxX25hckgyYVFtUC03T0c5R2EtcWlPMlZnZWtrUVdPQ1ZR0gG0AUFVX3lxTE5lUTJMM2hXQkhNdUx2dTBMblNyWjd6M3BDTFl6Tno1cGwxdlljWnZUMlU5R3VLVTJlSEJ6RE9OQ2JSMzVZS0h1OEZoU1lKUDNOR3hCdVcyV21YeXZTZWFmbk1BVjBNbTNmOGFqYUg0TXNKaGxKQlUzNGxLZ1Y0a0Rtb0xYdHhNc3puUENOeWswb1JfNHNkYUNQTnQ5RDBHc01kUEFLck9kSXhvN25QRXJ2WG9NRA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>In diplomatic arrivals surrounding the G20 summit, Russia&#x27;s foreign minister touched down in Florida to take part in ministerial sessions and multilateral talks. The presence of senior Russian officials alongside Western counterparts has added a complex diplomatic dimension to the summit agenda, with discussions touching on regional security, energy markets, and international economic cooperation. Observers are monitoring these interactions closely as global powers negotiate stances on ongoing international conflicts.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="World" data-slot="Evening" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Loud blasts in Riyadh as Saudi Arabia warns of potential danger - The Siasat Daily" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Siasat Daily</div>
+              <h2>Loud blasts in Riyadh as Saudi Arabia warns of potential danger - The Siasat Daily</h2>
+              <p>Residents reported loud explosions over Riyadh as Saudi authorities issued warnings regarding potential airborne threats. A Saudi-led coalition forces successfully intercepted multiple drones and incoming projectiles launched toward the capital.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_15.mp3" data-audio-title="Story #15: Loud blasts in Riyadh as Saudi Arabia warns of potential danger - The Siasat Daily" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmk3M2FXVFM4S1Y5enB6VW16UTZDZjNxNmFQMnFDRFJjTGwzVWg3b28zbVJwSXlVZ2VRYmh2M3kzdjIxYjJIUTVhWWdtWV85WXZ5NXZnWElNbE9jZDJIeXZSbS16ekV4TmF2VF8wVnpJT2ZIS2RJTzlDRmo4RzBxYm9fdnY1MHhsVVA1ZW1KOWk1SHBwSWdEVk9iTdIBoAFBVV95cUxONUdscmFtNHVKaXdSSmpyUXBrZkFoTlFoZWY2bERlQy1ITzVJbEpaQ0t0TC10Znk4cWlyWFNxcE1ZVDJjelh6RTVERW9VX0R6ZmNycXBwVXdZWldsVGtjWWNtX1Z3UFZvSGZKNzZQWF80TDdxdVNYdEgxYXhYSXRnQjI0c0dvMmFxZUduRDZJOWJTeG5rNDgzQ1BHRHJCWHNs?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>Security in the Middle East remains on high alert following reports of loud explosions heard across the Saudi capital of Riyadh. Saudi authorities issued urgent safety warnings as a Saudi-led coalition successfully intercepted and neutralized incoming drones and projectiles targeted at the city. Regional security analysts note that these persistent aerial threats continue to challenge stability efforts and infrastructure security across the Arabian Peninsula, keeping defense readiness at maximum levels.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="World" data-slot="Evening" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Carney Says Trump Shares His View That A &#x27;Landing Zone&#x27; On Trade Is Possible - Forex Factory" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#16 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Forex Factory</div>
+              <h2>Carney Says Trump Shares His View That A &#x27;Landing Zone&#x27; On Trade Is Possible - Forex Factory</h2>
+              <p>Canadian representative Mark Carney stated that U.S. leadership shares his perspective regarding the feasibility of finding a negotiating landing zone on trade. The remarks come as North American trade discussions continue amidst differing automotive sector priorities.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_16.mp3" data-audio-title="Story #16: Carney Says Trump Shares His View That A &#x27;Landing Zone&#x27; On Trade Is Possible - Forex Factory" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmdVOTBLLVBCM0FEMmg4WnN0MzRXenRfNVZLZnc3bzdPaU83eEtZSHpvWU96Nm11aVY1VVQ4MDl1M1FXd2RacllwXzdCZU5WZlA4MDZxaF8xSWJaWVdjcWVGaDhkNGZXM2tTYWZxdDJIVWUtZHUyR2NqV2Z0djdpUkVWVTlXWldQQVHSAY8BQVVfeXFMT2xfcFdWUzdQSVpfVlY2bE53dDBLa09CMG9Nck0wdnd1dW13al9iY2Q3UzFTcjQ0Mmd1T01xSXZTVkhJQjNzYUhGZVI2cGZDeG5qWUdmb1lYamNOckhDLW9DaWhtc3R5ZV9JUkZRUTc5UVplTzFQME9UTlY4Sm42RDJQLXpXbGpJZy1nb2NCZVk?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>In North American economic diplomacy, Canadian official Mark Carney remarked that United States leadership shares his optimism regarding a potential negotiating landing zone for ongoing trade talks. While bilateral discussions between Ottawa and Washington have faced periodic friction over automotive industry protections and tariff exemptions, both sides continue exploring compromise pathways. Carney stressed that Canada remains committed to protecting its core economic interests while seeking constructive outcomes with its southern neighbor.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="World" data-slot="Evening" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20? - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#17 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20? - Al Jazeera</h2>
+              <p>Brazilian President Lula da Silva held strategic consultations with leaders including Xi Jinping, Mark Carney, and Claudia Sheinbaum during the G20 summit. The talks underscore efforts by emerging middle powers to establish cooperative frameworks and coordinate policy positions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_17.mp3" data-audio-title="Story #17: Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20? - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2VpeHRFcWp0VFFTZ19vZnNkRnRTWktLWWY5VEkxbTNDLUZtbHJsYmlocWVIRzJaaUJOd0xtc2RnSjZrd3AyV19RRkhXWUY1T0lHOFdycVlGZC1GcmhMc2tmTGFXdWFGRjhDdlZIZHhraVg0Y1JaZUNCOWFRVlJnVGkzY2NiQjItSFpVc3lxWTFXZ2l2OEFnTF95b29UWkZK0gGmAUFVX3lxTE9RZDVrVklNbTZ5SzBnTmNrXzJsNUJjcTZWenZtS3dvemNWbUZhZ1I1Z3RGcnFRWEc5ZlVyQkxwLS1fWm5Hc0oyT0d3bm9aU25YNm9lRWI3SEI4RGdMb1J6OXVjLXZMQWFlVncySl9FNGlmSGVaSUNZa0NfTDZMTlVXaGVoaEU1dDNxMEJsbFNlaUt5MjZ6R0dmenNwalRJTmhqbHJKWUE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>Diplomatic alignments at the G20 summit took an intriguing turn as Brazilian President Lula da Silva convened separate high-level meetings with Chinese leader Xi Jinping, Canada&#x27;s Mark Carney, and Mexican President Claudia Sheinbaum. Analysts view these coordinated discussions among major emerging economies and middle powers as a strategic effort to strengthen multilateral cooperation and navigate shifting global trade dynamics. While participants emphasized that the partnership is focused on mutual economic benefit rather than opposing any single nation, the talks signal a growing desire for independent diplomatic leverage.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="World" data-slot="Evening" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump Says He &#x27;Does Not Respect&#x27; Some G20 Leaders At Mar-A-Lago Dinner - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#18 · World</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Trump Says He &#x27;Does Not Respect&#x27; Some G20 Leaders At Mar-A-Lago Dinner - NDTV</h2>
+              <p>During a speech at a Mar-a-Lago G20 dinner, U.S. leadership made blunt remarks expressing a lack of respect for certain attending world leaders. The candid comments drew immediate international attention and highlighted existing rifts among summit participants.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_18.mp3" data-audio-title="Story #18: Trump Says He &#x27;Does Not Respect&#x27; Some G20 Leaders At Mar-A-Lago Dinner - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPdndqMlRfMm9ZSmpjMlp5ZmF0RkVkWXA4OTNYOHlFaUJrWDFvbXIyVk4zUjNnNjdELW5UWDhVNEh1ZXhjck1uUTlYdDJMa3AySG52S05JMHpWVjh4NkFwVWJZd2ZDTl8tLTJnR3RyVHNoZkFOREJoek9QUklGa1hwUjhodWd2LXdteU5LVv9qeW5fYlRJaFd5Y2VSbXRnU0JRWlVFUmZiNlROamhCNzRGTk93REFWeWPSAb8BQVVfeXFMUGFXdXdzenhsWFUtNmswQ2VDRTN6N3pLMEpTZTZMSHRCcTJ0UDhybU1LR1pwVG54T1JMTVF3bWw3VzZ6YTFacVBLeXBnelpFclljWnAybVhVcUs1VEVYYkRJUG1VWkw1MGFrb2JNVkJKLXdZTEEyVmI2Y05VVHJzTU9DVUp5ZFdjOVhWbDN2TmZrSDJhendiRkVUc1czamMxSzFyNF9FMXhNVl82QWZxYW9iOFYyRVFzWTNEOVRBZjQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>In sharp political rhetoric from the G20 summit, remarks delivered during a high-profile dinner event at Mar-a-Lago drew widespread international reaction. U.S. leadership spoke candidly, stating a lack of respect for certain attending world leaders while offering contrasting praise for other delegations. The unfiltered comments underscored underlying tensions and divergent policy philosophies among major nations, adding an unpredictable element to multilateral diplomatic proceedings.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="India" data-slot="Evening" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US proposes doubling premium processing time for EB-1 green card petitions; Indian professionals may face - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#19 · India</span>
+              <span class="slot-badge">Evening</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>US proposes doubling premium processing time for EB-1 green card petitions; Indian professionals may face - The Times of India</h2>
+              <p>United States immigration authorities have proposed doubling premium processing times for EB-1 employment-based green card petitions. The potential regulatory change could significantly impact skilled Indian professionals seeking expedited permanent residency processing.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-16/story_19.mp3" data-audio-title="Story #19: US proposes doubling premium processing time for EB-1 green card petitions; Indian professionals may face - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-19')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMipAJBVV95cUxNcnhsWnI0dmV6Y3NmV2RUWnEtVXAxdmVhcnpzVTlXVnVaOElLNldwaG9pTDFHaEdDQ0ptMHBrSUxLM25KRGpIdkNGNWtWYm5zaFRaSVY5djFiaU5FWVBjNTAyYk5xbkxZUFU0RjQyYnlkNUs1Uzc4dl94ZC1wWVQxSTgwMmRudmNyUFpOTmRFUGNQUDIzY1Y1T0w3b2F1bmtFd1ZyMEJqNUFNc2tqbjI5aWZYOEZlbTZmMjFnWTFoMEtfanVGVVljYThFLWRxbV9kYlFJWmpMRnRzaEN5Rl9uWjlmcVQ4YWZ1akhVU1RfaFNLZXhCa3dyTGlONmtXU21iSWhfV25Jc09JcW5nX082WEZlRk1oSWd1clZ3bWk2VURKNkdl?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden>Concluding with immigration updates for professionals abroad, United States Citizenship and Immigration Services has proposed a regulatory change that would double premium processing timeframes for EB-1 employment-based green card petitions. If enacted, the adjustment will extend adjudication periods for highly skilled workers, a demographic that includes a large number of Indian engineers, scientists, and researchers. Legal experts advise applicants to review pending petitions closely as federal agencies invite public commentary on the proposed adjustments before final implementation.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Evening", "category": "Hot Topic", "headline": "Modi is going to destroy India’s farmers with U.S. deal: Rahul Gandhi at Punjab rally - The Hindu", "newsletter_summary": "Opposition leader Rahul Gandhi criticized Prime Minister Narendra Modi during a rally in Punjab, claiming that an impending trade agreement with the United States threatens Indian farmers. The remarks arrive as political opposition mounts over transparency and specific agricultural provisions within the bilateral framework.", "deep_dive_audio_script": "Good evening listeners. Political friction has intensified over India's latest diplomatic engagements, with opposition leader Rahul Gandhi launching a scathing attack at a massive rally in Punjab. Gandhi alleged that Prime Minister Narendra Modi is moving to undermine the foundations of Indian agriculture through a sweeping trade arrangement with the United States. Critics and opposition voices are actively demanding greater transparency from the administration, voicing fears over how import terms might impact domestic crop prices and grower livelihoods. As political discourse heats up, agricultural unions and lawmakers are closely scrutinizing the details emerging from recent ministerial briefings abroad. We will continue tracking how the administration addresses these farmer welfare concerns as the legislative session progresses.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT09iS1lTNTdCT0JTVXYyLWlyeVpFSU1Xb2pkVUgydlRzcVh1cjg4dXJIUEQtaVljekZ3UTNISGFEZ09mT01DdWlQa0tMN3lmakp4VjNoZGp2b0R5Sy1CWjFNMXhSZTgzdmFkVGNjUk13bXhrb0FtZ0VUQlY3OHlTdDR4N0JzdWlidkU4SmgzcUlKQTdVMGpHSXd3?oc=5", "image_url": null}, {"id": 2, "slot": "Evening", "category": "Hot Topic", "headline": "Energy Security, Fossil Fuels, AI: What PM Modi Said At G20 Summit In Miami - NDTV", "newsletter_summary": "Prime Minister Narendra Modi addressed the G20 Summit in Miami, detailing strategies on energy security, fossil fuels, and artificial intelligence. He also invited global partners to invest in India's nuclear sector, setting an ambitious target of one hundred gigawatts by twenty forty-seven.", "deep_dive_audio_script": "Moving to the international stage, Prime Minister Narendra Modi delivered a comprehensive address at the G20 Summit in Miami, Florida. The prime minister focused heavily on global energy security, outlining a balanced approach toward fossil fuels and emerging technologies like artificial intelligence. Notably, Modi extended an official invitation to international nations to participate in India's expanding nuclear sector, establishing a concrete goal of reaching one hundred gigawatts of nuclear capacity by the year twenty forty-seven. Observers noted that these proposals are designed to position India as a central hub for clean energy transition and high-tech cooperation among Global South economies.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0llZ0lnMm5EVXJ1Z1NUZzFTU2hKdVFjbXp3dTQ5SG1tdEhId1BoTktyY19Zc3pxNW9hcVFseEpjemRfRWdpcnJPc0g4QW40NDlXbHYtQzYtVTQwODh4NGZDMDdoV1FPRWQ5Sjdsb2owd2U4TnpqZ0htVVNXdFROTWxVRWNSLXVpSk5tT3JBQ3JRS21MTmJYZFkwVkthQUNoWUt6c3ln?oc=5", "image_url": null}, {"id": 3, "slot": "Evening", "category": "Finance & Markets", "headline": "India, EU fail to agree on investment protection pact ahead of trade deal signing: Report - The Times of India", "newsletter_summary": "India and the European Union have reportedly failed to finalize an investment protection pact ahead of their scheduled free trade agreement signing. Despite ongoing high-level diplomatic visits, key disagreements regarding investor-state dispute mechanisms remain unresolved.", "deep_dive_audio_script": "In trade diplomacy news, reports indicate that India and the European Union have hit a roadblock regarding an investment protection pact, just ahead of a planned landmark free trade agreement signing. While high-level discussions continue in Brussels, negotiators were unable to bridge vital gaps concerning dispute settlement frameworks and investor safeguards. Economists note that while broad commercial corridors remain on track, the absence of a comprehensive investment protection treaty could temper immediate capital inflows from European enterprises. Both sides are expected to keep channels open as talks enter their final phase.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRF9WV3lNUnZlbjV4eHpwclM0TzZ1aWtDRDh2LS1JMUxuUVBUeFBHbElYa3MxSmh5ZTjneENzUjRhNnk3WXRZT0ZGVWwwZWQ2Z2V5Zjl0Y29PRGNEMEw5YlhNR1d0dVpUemNlSkxZN2I5eUdvWGNWNUFmVm51ZE5oUU1raHlzYmxGbUhya09INXpPU0dMX0xVR3FmbEFXY0FaNWpScl9XZHRtWjJHb3VJcU9jR3dpdUpfcEVUYVRWRnBHNkVsQ0tRbHRhajJQdHF3YjlCbmtVdWJWTXRiLWtmQ3hBMGNBVFJUV1RnTGEtaU93c1VFQjh1VFF4UWdhNVFoZXlr?oc=5", "image_url": null}, {"id": 4, "slot": "Evening", "category": "Tech & AI", "headline": "'A concrete action plan': PM Modi, Albanese and Carney agree to deepen AI and semiconductor ties at Miami - The Times of India", "newsletter_summary": "Prime Minister Narendra Modi, Australian leader Anthony Albanese, and Canadian representative Mark Carney agreed on a concrete action plan at the Miami summit. The trilateral initiative focuses on expanding collaboration in artificial intelligence and semiconductor chip design.", "deep_dive_audio_script": "Technology cooperation took center stage in Miami as Prime Minister Narendra Modi held a trilateral meeting with Australia's Anthony Albanese and Canada's Mark Carney. The leaders formulated a concrete action plan aimed at harnessing their respective innovation ecosystems to advance artificial intelligence research and semiconductor chip design. Officials emphasized that pooling resources will secure supply chains and foster joint research initiatives in critical emerging technologies. This strategic alignment underscores how middle powers are proactively building technology partnerships outside traditional bilateral structures.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSlo2UU00dlh5cGxYamI5ZWtHMWJNVTlJRWpOVmJIRlBIY0V3QmNmdURXWnR5ZS1ldDU0dUViZnc5ZVZUZUVIU3g2NFlXejF1Z3ZkVHQ0Q1AwV2VFYlFoU3NXVUtRYW5KUk5qRTgzUHpYM1FwQVdZZW1DU2N3UEJ1NDZRQ25qQVlNY2d3WkRXR190ZnN1N0o4QTdFdFJqOEVXekxTdXVrbjBvem12U0pKdEJWQVB1R0NKenFOS2k0Zm5obmdydFdSdHFtb2dtY3VKMHEwbEJjM2lrWTFvSEJOR1FNbjBJeXNmeGhVS2c4ODkwSHhpV0lKOHNhajg1Tk55a2xYdHZ1Yw?oc=5", "image_url": null}, {"id": 5, "slot": "Evening", "category": "India", "headline": "Thiruparankundram deepam row: Supreme Court flags silence by TN; directs analysis of WhatsApp, call records of officials - Bar and Bench", "newsletter_summary": "The Supreme Court expressed severe displeasure over the Tamil Nadu government's silence regarding the Thiruparankundram temple lamp-lighting controversy. The bench directed authorities to analyze WhatsApp messages and call records of relevant officials as part of ongoing contempt proceedings.", "deep_dive_audio_script": "Turning to legal developments, the Supreme Court has taken a stern stance on the Thiruparankundram temple lamp lighting controversy in Tamil Nadu. Expressing deep frustration over what it termed stone silence from state authorities, the apex court bench directed a thorough forensic analysis of WhatsApp chats and phone call records belonging to key local officials. Justices remarked that willful disobedience of court directives regarding the Karthigai Deepam observance cannot be tolerated under any circumstances. The matter highlights ongoing tensions between administrative compliance and religious observances in the state.", "source_name": "Bar and Bench", "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVWRPbnhaSjlYS2hZZzlsS2dWNVZrSzNHX2IyYlFuRzdNdVVsUUJ5NnNoa2xRMUFIV0VCS2hBMjlpcmF2OU14Z3BuLWFUUFhqMTh4dmMtM2hUNnR5dXlCeUF0dDRqYndhRFVYS1BnelY0a2lRX1hUTV82aWVwZ1RqXzdYaDMzNG5QQVE1N1FtVUJ4VjJkTkdPSzNCNXJGTXh5TGI1MGVpMUpibFZxdkJ5RjltR2YtTnB5aEpfTlB4Z251Wkd4bVdRUTZBZVF1VGRqaVZVNmhESUhQellKWUxoaHRQbTNKRXo0d1VlRTJLRTgyWGPSAYACQVVfeXFMT1ltWDh4RGZlSk0xdTJuUmtJak8wYXluOVhOVmN3TDB3OHNDU1R4WTNaRXJxWjd0U2syazBhS1h5elBfQW9NRWl0YURGQjIxR05meXEyTUs2UGFnb2tQSkZWY3o2b1U0SEtlcVZiaVlKSktJdkhsWTlUdFlYZVdQUFgxWURobmtFX1R1S0VjRmYzWFNDQnhZNDV2N2VLUWZNbFpDd2hnZmRZUEpGQVViTllKYlJoaklkV2hPVGtmbUpURHdIZXp5U2NsanZSajh3LW1xOVZZTjZTakdNd3ZtT3ROeEU0NmN5dEhqa0RpT19zNk1fRXFoV0VmNHB2VU9lZA?oc=5", "image_url": null}, {"id": 6, "slot": "Evening", "category": "World", "headline": "Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years - The Times of India", "newsletter_summary": "Authorities in Bangladesh reported the deaths of three Russian nationals working at the Rosatom-led nuclear power plant project within a ten-day period. This latest cluster brings total recorded fatalities at the project site to fifty-one over the past nine years.", "deep_dive_audio_script": "International safety concerns are growing around a major nuclear infrastructure project in South Asia. Police in Bangladesh confirmed that three Russian workers stationed at the Rosatom nuclear power plant site have died within a span of just ten days. This recent cluster of fatalities elevates the total death toll among Russian personnel to fifty-one over a nine-year period. Independent investigative reports have previously highlighted recurring issues involving workplace stress, medical emergencies, and safety protocols at the facility, prompting calls for transparent international oversight.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNajJDbllqLTFzbDZUNEFOS2xrU09HZTNBMUwwb1dYVjI2TlVMR1NKeHBVSXl3bEQwMXk0ZTZzYW95eTkzMi14bGJ5ZzVHSmphUG5jZkRFNlJ0dmVjNXFmWkxMamJ3RHVrWUswUEg1V3ZsSC1JdFFQb0YzNjM5X0FiSkhlWHlhc3ZNNV9xVUtGeWMyR2dSeTFDaGxOYV9TVlhuTkZsdHVRX3dFNU83cEpibzJVMnFWT056T1VQR1JOZXhuZURtX0FxV1lodVgwV3VIMzM5UkFWSkxMa2dUa2FBYzlEekh3bW1aT05DbGNfem0tcU9LTF83YWxSeGZRWEdGYXkw0gGIAkFVX3lxTE5EMlA2ZUd0OHlVWkhVMUJpVHF0LUhLMnJ1M24zcWZ0VHJzcU9qby1CNHBwVU9vWVVrV2c3blF2OVY0Umj5TEdGcjFBc0tIaVJ3LTlCTHhRdGsycWMybjMtNDdHWk0wb3VCZFlvYWoxdEtyQzd4bVpUTUNjbDNrYnktZS1GTUNtcUZxOW56Q21XMTU2WUVUOG5ZbHZHRHZCa1g3bGlPWFdDazBOU1cwa3ZpWWRneDBub1gzYnJaSFFSMVVtVk1GZVg0bjNzTlVFMlZKV1liZDZLVTRvaGo2WnVLOEt1b1h1c2FJMXpoR3JvQnpPd3d0THRJTE1rYTVqeHdOSFIzZkVfWg?oc=5", "image_url": null}, {"id": 7, "slot": "Evening", "category": "Hot Topic", "headline": "New video shows moments before Chinese chef Jacky Liang was fatally beaten on NYC subway - The Times of India", "newsletter_summary": "Newly released surveillance video captures the moments leading up to the fatal beating of Chinese chef Jacky Liang on a New York City subway. While the suspect has pleaded not guilty to murder charges, city officials maintain there is no evidence indicating a hate crime.", "deep_dive_audio_script": "In criminal justice updates from the United States, newly obtained video footage has shed light on the tragic killing of Chinese chef Jacky Liang inside a New York City subway station. The footage records the tense moments preceding the brutal assault that ultimately claimed his life. Legal proceedings are moving forward with the accused teenager pleading not guilty to murder charges in court. While community organizations have expressed deep concern over public safety and transit security, municipal authorities have stated that current findings show no conclusive evidence pointing to a hate crime motive.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRkg5NmpiQVNvSG1aVGg4U0Z6dnVOY2kybGh1QVV3RVVsUXZnVVJKTlFTOTA3ZUpCQmtMT0hqWllfdGsxMHhpZkc4dVRXdzljOUx3ZXYtaGx5OW1RekMwLUdHNG5TdTVreWlsMm5MUHBuRDVKWnFOTEQ0ZkNjQW5uTmZqak4wMHBDbk9oNlpTTktEaXFzYmU3SmlQSXp3cVVQTGNHb0JnZ1hJM2xqbm1xOVRHc0VBNUtOdWlLSEJsdEZXRnFkTmo4MlJkWWVwR1hQM3lGN3R3SklBelY3OTJJS0JKWEFuYy1XX0toc0dPSnPSAfYBQVVfeXFMUDk2X3dDMHdScTVEN1lwVVhGNEpNLXFvZHg4S3IxWWpfWkNCOUhvT0RIUDRUYlBZZmR2Wk02S0dHNGRzSWFKMFpCdjNTQm1NR2V1TFZETEE3YTFodkdNUGJkcHpxNGdmTnRqVkdqMHpNbnE2M0hnMmg5OVlGanBSR1l3ajdRNnVfRll3YWd0cVFQaGVKZS1BSE9XRUFmay1xQk9EbTh6WGwzalN5TERRZlprZkpIX2UwSmxER29aQ3FlTHppTkR4eUJLZHN6Rlk4bEtaNEgzYXl3U3FmNUR2ZGU2bU96c2JUNHcxMHJUNEJ5Y1phTEx3?oc=5", "image_url": null}, {"id": 8, "slot": "Evening", "category": "Finance & Markets", "headline": "Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure", "newsletter_summary": "Wall Street analysts have downgraded their stock forecasts for Nvidia as shares touched new lows amid broader market corrections. The downturn has erased significant valuation peaks achieved during previous artificial intelligence hardware booms.", "deep_dive_audio_script": "Turning to global equity markets, Wall Street financial institutions have revised their price targets downward for semiconductor giant Nvidia following a sharp slide in share prices. Analysts point to shifting institutional sentiment and valuation adjustments across the technology sector as key drivers behind the recent sell-off. Market participants note that the stock's correction has significantly trimmed peaks established during the height of the recent artificial intelligence hardware surge. Investors are now reassessing growth projections for chipmakers as macroeconomic pressures influence tech sector allocations heading into the new year.", "source_name": "Beinsure", "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWVhRlJ6VDMxbC1rbkZjYktpQzhlTURKUzRKV1VaYmFWUHJlRkJjTDdrek80UGEwanlfdWM0UVh1OXN0bWhCMThiNHYzVmpoWHR4cVV6dmNSRTdSQmZTTHhJd2dlQV93S2pYTVZaMzZTeXkydGctMWdGcHMxMUlMMmpfbi05cVlSbUNMMUdsVWE1MFlzSHlOanQ2TXc5Vml6Z1E?oc=5", "image_url": null}, {"id": 9, "slot": "Evening", "category": "Finance & Markets", "headline": "SBI 777-day FD: How much can ₹5 lakh, ₹10 lakh and ₹20 lakh grow under State Bank of India’s Sapta Nidhi? - CNBC TV18", "newsletter_summary": "State Bank of India detailed maturity yields for its Sapta Nidhi seven hundred seventy-seven day fixed deposit scheme across various investment brackets. The revised deposit rates reflect broader efforts by major commercial lenders to attract term deposits amidst tightening liquidity.", "deep_dive_audio_script": "In personal finance updates, the State Bank of India has outlined projected maturity returns for its specialized Sapta Nidhi seven hundred seventy-seven day fixed deposit product. Savers investing principal amounts of five lakh, ten lakh, and twenty lakh rupees can evaluate enhanced compounding yields under the revised interest structure. Financial experts note that public and private lenders are actively adjusting term deposit rates upward to secure stable funding bases in anticipation of tighter domestic liquidity conditions. These deposit vehicles offer retail investors reliable returns amid fluctuating equity market environments.", "source_name": "CNBC TV18", "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFZjMG41UDVncjdrdTB6WTU0cV8xQUFrNzVvQi0zbUhjYUR5ZjdWelluR1hOVlgwR0hocG40SjBtSHhISlB0VTZpZmF0Y3lDNHV5bm5CQmVlTC1RWGpLa0tLdVR3SDRVMTNVa1BhQXUtN01LaXphb3RqaVhILWUySzczdnpxY0JUbVRWQXFMVnVOdHh6Y0p2NFRIVzZMSmFoWXBhZXZVbnlfZUtnZm9kcTJFVlp5TEttQUZjZ2hURUdpaWlmcWJ4YkZHeHcyV0RzZU54Tm1DaWllM1FVLU9fZHZ2ZVVTcmRndS1Ra1hWOG82ZkxXZUhTc19ZR3NvZ9IBgwJBVV95cUxPOWJybnlPblpvd28tcmcxUWNyc1FOY252SkZOV204MlM1S2dZaUJCa0o3cklhWkl4TDduamRwRS1WcjJqSHJTU1ZyLVFHZEhvaFhrUzAxcU1sLVQ2M2wybm9WMkRoRFdoQVlPYTdmeG0yZm9PMVdhbU0weWtZRlEwY3FGdVhaRGRpekxvSDFSeUtpOWE2MWF4bjdaRTRYQjd0N0ZyVS14cjV1dGZlbVd5UHV0dGxwM09QNmVZNmJFUENyRUtvaTVnSFZMUWx4bHRFWVFob01taHp5S0dnT3Y0REZGbWRyTHZWRUNRY0NJU2VFNGFxMnFJZmxkQ2diMWpPbEFn?oc=5", "image_url": null}, {"id": 10, "slot": "Evening", "category": "Finance & Markets", "headline": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine", "newsletter_summary": "Indian benchmark indices closed lower for the second consecutive session, with the Sensex shedding one hundred forty points and the Nifty settling near twenty-five thousand nine hundred. Selling pressure in FMCG, information technology, and banking stocks outweighed gains in pharmaceutical counters.", "deep_dive_audio_script": "Checking domestic markets, Indian benchmark indices faced downward pressure for the second straight session as weekly expiry volatility impacted trading sentiment. The BSE Sensex settled one hundred forty points lower, while the Nifty fifty index hovered near the twenty-five thousand nine hundred mark. Broad-based selling across Fast Moving Consumer Goods, information technology, and banking heavyweights dragged indices down, despite robust buying support seen in pharmaceutical firms like Sun Pharma and SBI Life. Analysts attribute the cautious stance to elevated domestic inflation figures and subdued global cues affecting investor appetite.", "source_name": "BusinessLine", "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5", "image_url": null}, {"id": 11, "slot": "Evening", "category": "World", "headline": "Trump's Grand G20 Dinner: What PM Modi, Musk And World Leaders Are Being Served - NDTV", "newsletter_summary": "High-profile attendees, including Prime Minister Narendra Modi and technology executive Elon Musk, gathered for a grand G20 dinner hosted in Florida. The event brought together world leaders and industry titans amidst intense diplomatic discussions.", "deep_dive_audio_script": "Turning to high-level social diplomacy at the G20 summit, world leaders and prominent technology executives gathered in Florida for a grand dinner hosted by the United States administration. Attendees included Prime Minister Narendra Modi and industry leader Elon Musk, mingling alongside international delegates. While the menu drew considerable media interest, the gathering served primarily as an informal backdrop for leaders to discuss global economic strategies, artificial intelligence governance, and cross-border trade cooperation away from formal negotiating tables.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0J5d3NHQVN4aHBDeFpGUlBZanMwc0wwRVlodHFHTl9OQVdheWRtbzlVYjlFcWpnWnFBVms3d0RKQ1UtZlhoVURYVVluSVFqRjBsREpjNWJMNzNNSHFKbkdibVVDcWFsRGltN0l0bEs5Rm5QQTlhTDhnbmFMVS1LUVhiV1BpSjRXeWxZSkRqTjlCZWJhSzc5cUhxU0tXSWwwZzdIeTV3TnVhS0t30gG0AUFVX3lxTE51eDlSWVB1Zmkxc3dINE1BT0EwV2U4Umx5VURldzlYbDY1bjl3OW9wUlNJVDMtdmxEaGVtTmpvTUtWbzdlNHRGZVJIZXZNTVp2Y0h3c19RTDllbjU4T2tTNFVINjVDOVVST3VmbHBNbXp4NTU5SjcyVzVDWVEtWU1XWU5kR3R1T0tLYk1YV2Jma19DYURqYXV2QmdmUXJmLVNELWxUN3d1OXFCeU5WRUNVTEFKSw?oc=5", "image_url": null}, {"id": 12, "slot": "Evening", "category": "World", "headline": "Who is Gadi Eisenkot? Israeli army chief who lost his son in Gaza takes over as Israel’s new PM - Moneycontrol.com", "newsletter_summary": "Former Israeli military chief Gadi Eisenkot has assumed office as Israel's new prime minister following recent political shifts. Eisenkot, who previously lost his son in the Gaza conflict, steps into the role amid domestic mobilization and complex regional challenges.", "deep_dive_audio_script": "In Middle Eastern political developments, former Israeli military chief Gadi Eisenkot has taken over as the country's new prime minister. Eisenkot, a seasoned commander who tragically lost his son during military operations in Gaza, assumes leadership at a critical juncture for domestic politics and foreign relations. Political analysts are closely watching how his administration will navigate ongoing regional conflicts, coalition pressures, and internal opposition from supporters of former leaders. His military background is expected to heavily influence his administration's national security posture.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc3hYQUdvTVloX0hpbGJ6Rkw1M3Y2NVJMZ2F3a01mWUMzSFhOb0dNVFRhNUJ4elAwOHF3bVBaWUUxT3hwT1Fub3lhTHZkTXc4TTdkalZkNzBCX0xxMFdFYU1mNGlKdml5WU1qRDcxNDlmaHNxMVktSnB0cFdUUVQ2N3hZQVROTjAzUjNlN2dVYVhXUHluN1FiVVFTT05FVUdxVzRuQWVYQzduZ2RWRUFDaXZGalV1cm93QURIUDVNOFozUGdJYWwyNFlR0gHPAUFVX3lxTE1wcHpSVDVpZS1FY05zblprWHdGVDkzZ3k1U1JDZXBjNWFraWMyVFE3VzJiLW9XN2NKM0h4ckJYYkM3VXhvTk9lUGZHLTh5bHdCY1RVUEdNRXFfSVl2aDlBRUdYRDd5LWtpWDNUVE9TYUxDMndsZE4yWkhFaUdyaF9nVXdadTNheHNIbHhrTG5LSlprZFB4V3hqMWdYbzlMdzllR2hQR1NaNUlqa21pNm1CWU5QeVRkRzVnRFZUTzN5RHd5RWRtd09LM2lKZDd0Yw?oc=5", "image_url": null}, {"id": 13, "slot": "Evening", "category": "World", "headline": "Nithya Raman Takes Charge In Los Angeles - Rediff.com", "newsletter_summary": "India-born Nithya Raman was officially sworn in as the mayor of Los Angeles. Taking charge at age forty-five, her initial mayoral agenda prioritizes urban forestry initiatives and municipal disaster preparedness.", "deep_dive_audio_script": "In municipal leadership news from the United States, Kerala-born Nithya Raman has officially taken charge as the mayor of Los Angeles. Sworn in at age forty-five, Mayor Raman outlined her immediate administrative priorities during her first day in office, focusing heavily on expanding urban tree cover and preparing local infrastructure for weather anomalies like El Niño. Her journey from community advocacy in India to leading one of America's largest metropolitan areas has drawn widespread attention from diaspora communities worldwide.", "source_name": "Rediff.com", "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTzRaRS14NWgwYlYxQ0h0NWhMOVZ6Tl9STmpvQzYxTWRPZ3dmR0hLNWhNM3ZWYTNFd0pLZ1JFUDVtaVpPcTBYMnluMGRzV24tMVdmWXJWRmJ6eVVibTUxbWRjc0sycVlNMHhSdFl1N2k5OENoNWVaZlZ0M2pPM0dVaDk1ZTRWZHRWLTZpWk51Y9IBlAFBVV95cUxQVEZUNlZsM0N4RTdrZnF1VklfNXRTS0FBbHZEajZHQ0RqU1ZfOEVHY0ZFY2VGNHF3cUtBd0VyZ3FhQzRWZGdEUzhpWTBRQzR0ck8yWUhPNk1GTWpTQ2lUcDRsWW1vZmpvYkR6M05ncGVLY1JBVkdDenBWOUFVLUprNEpmNVpOc0ItaXNOeUtxX0wwbW92?oc=5", "image_url": null}, {"id": 14, "slot": "Evening", "category": "World", "headline": "Russian foreign minister arrives in Florida for G20 summit - Al Arabiya English", "newsletter_summary": "Russia's foreign minister arrived in Florida to participate in high-level diplomatic sessions at the G20 summit. The meetings involve extensive multilateral discussions amidst shifting geopolitical alignments between major global powers.", "deep_dive_audio_script": "In diplomatic arrivals surrounding the G20 summit, Russia's foreign minister touched down in Florida to take part in ministerial sessions and multilateral talks. The presence of senior Russian officials alongside Western counterparts has added a complex diplomatic dimension to the summit agenda, with discussions touching on regional security, energy markets, and international economic cooperation. Observers are monitoring these interactions closely as global powers negotiate stances on ongoing international conflicts.", "source_name": "Al Arabiya English", "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc19MQmk0aF9UMUFTVjNvN1kyMFBxdzIzUFk5dlRXOTJvaU1ITHlrT3I5a0FXd0dGYjZWX1dMSDlpbFh2dzA4elBJRkJnY19DSUpVeGdjaDFUUWJWeWkzb3V2dnl0UjRNLXhzVDc5YmRVUHJDM2NZbTVkM1d6MlBHdGhuQWpQLVFacFlUMlMxX25hckgyYVFtUC03T0c5R2EtcWlPMlZnZWtrUVdPQ1ZR0gG0AUFVX3lxTE5lUTJMM2hXQkhNdUx2dTBMblNyWjd6M3BDTFl6Tno1cGwxdlljWnZUMlU5R3VLVTJlSEJ6RE9OQ2JSMzVZS0h1OEZoU1lKUDNOR3hCdVcyV21YeXZTZWFmbk1BVjBNbTNmOGFqYUg0TXNKaGxKQlUzNGxLZ1Y0a0Rtb0xYdHhNc3puUENOeWswb1JfNHNkYUNQTnQ5RDBHc01kUEFLck9kSXhvN25QRXJ2WG9NRA?oc=5", "image_url": null}, {"id": 15, "slot": "Evening", "category": "World", "headline": "Loud blasts in Riyadh as Saudi Arabia warns of potential danger - The Siasat Daily", "newsletter_summary": "Residents reported loud explosions over Riyadh as Saudi authorities issued warnings regarding potential airborne threats. A Saudi-led coalition forces successfully intercepted multiple drones and incoming projectiles launched toward the capital.", "deep_dive_audio_script": "Security in the Middle East remains on high alert following reports of loud explosions heard across the Saudi capital of Riyadh. Saudi authorities issued urgent safety warnings as a Saudi-led coalition successfully intercepted and neutralized incoming drones and projectiles targeted at the city. Regional security analysts note that these persistent aerial threats continue to challenge stability efforts and infrastructure security across the Arabian Peninsula, keeping defense readiness at maximum levels.", "source_name": "The Siasat Daily", "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmk3M2FXVFM4S1Y5enB6VW16UTZDZjNxNmFQMnFDRFJjTGwzVWg3b28zbVJwSXlVZ2VRYmh2M3kzdjIxYjJIUTVhWWdtWV85WXZ5NXZnWElNbE9jZDJIeXZSbS16ekV4TmF2VF8wVnpJT2ZIS2RJTzlDRmo4RzBxYm9fdnY1MHhsVVA1ZW1KOWk1SHBwSWdEVk9iTdIBoAFBVV95cUxONUdscmFtNHVKaXdSSmpyUXBrZkFoTlFoZWY2bERlQy1ITzVJbEpaQ0t0TC10Znk4cWlyWFNxcE1ZVDJjelh6RTVERW9VX0R6ZmNycXBwVXdZWldsVGtjWWNtX1Z3UFZvSGZKNzZQWF80TDdxdVNYdEgxYXhYSXRnQjI0c0dvMmFxZUduRDZJOWJTeG5rNDgzQ1BHRHJCWHNs?oc=5", "image_url": null}, {"id": 16, "slot": "Evening", "category": "World", "headline": "Carney Says Trump Shares His View That A 'Landing Zone' On Trade Is Possible - Forex Factory", "newsletter_summary": "Canadian representative Mark Carney stated that U.S. leadership shares his perspective regarding the feasibility of finding a negotiating landing zone on trade. The remarks come as North American trade discussions continue amidst differing automotive sector priorities.", "deep_dive_audio_script": "In North American economic diplomacy, Canadian official Mark Carney remarked that United States leadership shares his optimism regarding a potential negotiating landing zone for ongoing trade talks. While bilateral discussions between Ottawa and Washington have faced periodic friction over automotive industry protections and tariff exemptions, both sides continue exploring compromise pathways. Carney stressed that Canada remains committed to protecting its core economic interests while seeking constructive outcomes with its southern neighbor.", "source_name": "Forex Factory", "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmdVOTBLLVBCM0FEMmg4WnN0MzRXenRfNVZLZnc3bzdPaU83eEtZSHpvWU96Nm11aVY1VVQ4MDl1M1FXd2RacllwXzdCZU5WZlA4MDZxaF8xSWJaWVdjcWVGaDhkNGZXM2tTYWZxdDJIVWUtZHUyR2NqV2Z0djdpUkVWVTlXWldQQVHSAY8BQVVfeXFMT2xfcFdWUzdQSVpfVlY2bE53dDBLa09CMG9Nck0wdnd1dW13al9iY2Q3UzFTcjQ0Mmd1T01xSXZTVkhJQjNzYUhGZVI2cGZDeG5qWUdmb1lYamNOckhDLW9DaWhtc3R5ZV9JUkZRUTc5UVplTzFQME9UTlY4Sm42RDJQLXpXbGpJZy1nb2NCZVk?oc=5", "image_url": null}, {"id": 17, "slot": "Evening", "category": "World", "headline": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20? - Al Jazeera", "newsletter_summary": "Brazilian President Lula da Silva held strategic consultations with leaders including Xi Jinping, Mark Carney, and Claudia Sheinbaum during the G20 summit. The talks underscore efforts by emerging middle powers to establish cooperative frameworks and coordinate policy positions.", "deep_dive_audio_script": "Diplomatic alignments at the G20 summit took an intriguing turn as Brazilian President Lula da Silva convened separate high-level meetings with Chinese leader Xi Jinping, Canada's Mark Carney, and Mexican President Claudia Sheinbaum. Analysts view these coordinated discussions among major emerging economies and middle powers as a strategic effort to strengthen multilateral cooperation and navigate shifting global trade dynamics. While participants emphasized that the partnership is focused on mutual economic benefit rather than opposing any single nation, the talks signal a growing desire for independent diplomatic leverage.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2VpeHRFcWp0VFFTZ19vZnNkRnRTWktLWWY5VEkxbTNDLUZtbHJsYmlocWVIRzJaaUJOd0xtc2RnSjZrd3AyV19RRkhXWUY1T0lHOFdycVlGZC1GcmhMc2tmTGFXdWFGRjhDdlZIZHhraVg0Y1JaZUNCOWFRVlJnVGkzY2NiQjItSFpVc3lxWTFXZ2l2OEFnTF95b29UWkZK0gGmAUFVX3lxTE9RZDVrVklNbTZ5SzBnTmNrXzJsNUJjcTZWenZtS3dvemNWbUZhZ1I1Z3RGcnFRWEc5ZlVyQkxwLS1fWm5Hc0oyT0d3bm9aU25YNm9lRWI3SEI4RGdMb1J6OXVjLXZMQWFlVncySl9FNGlmSGVaSUNZa0NfTDZMTlVXaGVoaEU1dDNxMEJsbFNlaUt5MjZ6R0dmenNwalRJTmhqbHJKWUE?oc=5", "image_url": null}, {"id": 18, "slot": "Evening", "category": "World", "headline": "Trump Says He 'Does Not Respect' Some G20 Leaders At Mar-A-Lago Dinner - NDTV", "newsletter_summary": "During a speech at a Mar-a-Lago G20 dinner, U.S. leadership made blunt remarks expressing a lack of respect for certain attending world leaders. The candid comments drew immediate international attention and highlighted existing rifts among summit participants.", "deep_dive_audio_script": "In sharp political rhetoric from the G20 summit, remarks delivered during a high-profile dinner event at Mar-a-Lago drew widespread international reaction. U.S. leadership spoke candidly, stating a lack of respect for certain attending world leaders while offering contrasting praise for other delegations. The unfiltered comments underscored underlying tensions and divergent policy philosophies among major nations, adding an unpredictable element to multilateral diplomatic proceedings.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdndqMlRfMm9ZSmpjMlp5ZmF0RkVkWXA4OTNYOHlFaUJrWDFvbXIyVk4zUjNnNjdELW5UWDhVNEh1ZXhjck1uUTlYdDJMa3AySG52S05JMHpWVjh4NkFwVWJZd2ZDTl8tLTJnR3RyVHNoZkFOREJoek9QUklGa1hwUjhodWd2LXdteU5LVv9qeW5fYlRJaFd5Y2VSbXRnU0JRWlVFUmZiNlROamhCNzRGTk93REFWeWPSAb8BQVVfeXFMUGFXdXdzenhsWFUtNmswQ2VDRTN6N3pLMEpTZTZMSHRCcTJ0UDhybU1LR1pwVG54T1JMTVF3bWw3VzZ6YTFacVBLeXBnelpFclljWnAybVhVcUs1VEVYYkRJUG1VWkw1MGFrb2JNVkJKLXdZTEEyVmI2Y05VVHJzTU9DVUp5ZFdjOVhWbDN2TmZrSDJhendiRkVUc1czamMxSzFyNF9FMXhNVl82QWZxYW9iOFYyRVFzWTNEOVRBZjQ?oc=5", "image_url": null}, {"id": 19, "slot": "Evening", "category": "India", "headline": "US proposes doubling premium processing time for EB-1 green card petitions; Indian professionals may face - The Times of India", "newsletter_summary": "United States immigration authorities have proposed doubling premium processing times for EB-1 employment-based green card petitions. The potential regulatory change could significantly impact skilled Indian professionals seeking expedited permanent residency processing.", "deep_dive_audio_script": "Concluding with immigration updates for professionals abroad, United States Citizenship and Immigration Services has proposed a regulatory change that would double premium processing timeframes for EB-1 employment-based green card petitions. If enacted, the adjustment will extend adjudication periods for highly skilled workers, a demographic that includes a large number of Indian engineers, scientists, and researchers. Legal experts advise applicants to review pending petitions closely as federal agencies invite public commentary on the proposed adjustments before final implementation.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNcnhsWnI0dmV6Y3NmV2RUWnEtVXAxdmVhcnpzVTlXVnVaOElLNldwaG9pTDFHaEdDQ0ptMHBrSUxLM25KRGpIdkNGNWtWYm5zaFRaSVY5djFiaU5FWVBjNTAyYk5xbkxZUFU0RjQyYnlkNUs1Uzc4dl94ZC1wWVQxSTgwMmRudmNyUFpOTmRFUGNQUDIzY1Y1T0w3b2F1bmtFd1ZyMEJqNUFNc2tqbjI5aWZYOEZlbTZmMjFnWTFoMEtfanVGVVljYThFLWRxbV9kYlFJWmpMRnRzaEN5Rl9uWjlmcVQ4YWZ1akhVU1RfaFNLZXhCa3dyTGlONmtXU21iSWhfV25Jc09JcW5nX082WEZlRk1oSWd1clZ3bWk2VURKNkdl?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
