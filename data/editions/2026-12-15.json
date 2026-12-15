@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-15",
   "date_label": "December 15, 2026",
-  "edition_tagline": "Comprehensive evening coverage on international diplomacy, economic pressures, and critical domestic developments",
-  "master_briefing_script": "Good evening. Welcome to your evening news briefing for December fifteenth, twenty twenty-six. We begin with major diplomatic updates from the G20 summit in Florida, where India's Commerce Secretary confirmed that a formal India-U.S. trade deal will not be signed during Prime Minister Modi and President Trump's meeting. Meanwhile, discussions around trade remain active. Turning to geopolitics, Russian President Vladimir Putin denied that his country invaded Ukraine, categorizing the conflict as self-determination during his remote G20 address. In the Middle East, tensions escalated sharply as Iran claimed five oil tankers were hit by naval mines and caught fire in the Strait of Hormuz, while U.S. officials disputed those claims. On the domestic economic front, India is grappling with mounting pressures as retail inflation climbed to a twenty-five-month high of six point two percent in November twenty twenty-six, driven heavily by rising food costs. Compounding trade challenges, India's merchandise trade deficit widened to a record forty-nine point six billion dollars in the same month due to surging oil and gold imports. In industrial safety, rescue operations continue under difficult conditions as fifty-three miners remain trapped following a coal mine incident in West Bengal, renewing intense scrutiny on industry safety standards. Political realignments are also unfolding in Bihar, where the state Congress unit is reviewing its alliance with Lalu Yadav's RJD, weighing the viability of going it alone. In judicial news, senior advocate Ujjwal Nikam used a strong terrorist analogy in court during proceedings for the Ketan Agarwal murder case involving accused Siya Goyal and Chetan. Cultural debates sparked further controversy as archaeologist KK Muhammed stated he differs with both the RSS and BJP following protests over his scheduled appearance at the Nalanda Dialogue. Academic circles faced backlash after the Saraswati Group of Colleges in Mohali condemned derogatory remarks made by Neeraj Atri and blacklisted him from campus following student protests. In regional wildlife news, authorities in Tamil Nadu are reevaluating safety and rehabilitation protocols following the recent capture of a runaway conflict tiger near Vandalur. Technology users faced widespread disruptions as Microsoft 365 services suffered a network-level outage just hours after a separate Azure storage failure. In international infrastructure, satellite imagery revealed extensive destruction following a massive explosion at a Serbian explosives factory that killed at least eleven people. Finally, the global community is mourning the passing of former Canadian Prime Minister Paul Martin, widely recognized as a principal architect of the G20, who has died at the age of eighty-eight.",
+  "edition_tagline": "Morning edition covering major G20 trade deals, global security updates, tech disruptions, and judicial developments.",
+  "master_briefing_script": "Good morning and welcome to your morning news briefing for Monday, December fifteenth, twenty twenty-six. We begin at the G20 summit in Florida, where India and the United States have issued a joint statement finalizing an interim trade deal featuring a seventeen percent tariff, benefiting thirty billion dollars in exports while shielding farmers. At the same event, US President Donald Trump announced a historic Christmas ceasefire between Russia and Ukraine set for December twenty-fourth and twenty-fifth, alongside a newly signed US-Vietnam trade pact. Meanwhile, India and Canada have officially clinched a comprehensive economic partnership agreement, with Canadian Prime Minister Mark Carney thanking Prime Minister Narendra Modi. In national honors and legal news, winners of the Ramnath Goenka Awards were announced celebrating investigative journalism, while the Supreme Court delivered a sharp rebuke to a trial judge who disposed of an eighty-five page judgment in a single day, joking he should be elevated to clear national arrears. In other political headlines, US President Donald Trump endorsed Prime Minister Modi for a potential fourth term in twenty twenty-nine. On the corporate and tech front, IndiGo canceled over two hundred and sixty flights following a massive Microsoft Azure cloud outage that triggered last-minute domestic airfare spikes reaching ninety thousand rupees. Nvidia has announced a twenty-four million dollar investment in the AI infrastructure unit of India's Larsen and Toubro. In a major tax setback, Volkswagen lost its Indian court challenge in the Bombay High Court, upholding a staggering one point two to one point four billion dollar tax demand. Internationally, satellite images revealed massive destruction following a deadly munitions factory blast in Serbia that killed fourteen people. Finally, Israel's newly formed government has launched an official inquiry into the security lapses surrounding the October seventh attacks.",
   "stories": [
     {
       "id": 1,
@@ -201,8 +201,206 @@
       "source_name": "The Times of India",
       "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcG9vdTVvR1dKQkdFZTBJd2c4cTJEYm05aUp3RWN6T0hyYTVXQy0tWGdXM245TWV2b3hkUGljUjNsbk9uaXR2T292czlpMm1oTUhhdUt0T2JOZ0d0dWRUOC1BaWw3TFplOUI3Qkprc3Z6dkNMT0tzb2pCMnBtVjhZNjdQajFIaXhrZVlVSUlHOTVHRVdSQ0pJbTlMZV9ZTEViV2ZqeE9aanB5TEU2ODlJUlJLRUx4OEg5d1hfTnN5R0ROMkRXWXB1TEFuaUkwZUIwSTl3elh6bHVuMnR00gHiAUFVX3lxTFBhUzJhXzF5TUJlQkRJcUJWSkdna19YTnhNTVpPd1dWT1M4ODBVZVdjMHhkcUJ1cUZBVjg1MUZ6aloxcVlpYS1RSEZYZjZrcjZWRkYyVW9iRGNOcGRQM09rXzczUnJfRy1KNzkza21UZk1PZ21MOHZJUE9vczhoVzRiSWRRYnhkTXdsT0ttZTRKRWtFZG9IUFQ5RjVMQ0ZzWXFpZFNQc2tRUGhEQ2dUYWgtV1l2cmdiWGJRT2JwYXB4aHNFNU9IMndjWWotLUlCa3NmN3BsdTJEcU1hVF9hWUU2OVE?oc=5",
       "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "G20 summit LIVE: India and U.S. issue joint statement on trade deal - The Hindu",
+      "newsletter_summary": "India and the United States have officially issued a joint statement finalizing an interim trade deal at the Florida G20 summit. The agreement secures crucial tariff gains on thirty billion dollars of Indian exports while keeping domestic agricultural staples shielded.",
+      "deep_dive_audio_script": "Welcome to your top story from the G20 summit in Florida, where India and the United States have officially issued a joint statement on a landmark interim trade deal. Under this new agreement, India has secured tariff gains covering thirty billion dollars in exports, while successfully negotiating a seventeen percent tariff cap. Crucially, policymakers have structured the pact to protect local farmers by keeping grains and dairy off the negotiating table while letting tea and coffee in. Prime Minister Modi and United States leadership hailed the breakthrough as a major milestone for bilateral commerce. Market analysts note this pact sets a robust economic tone for the rest of the decade, deepening supply chain integration between the two democracies.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeDdGR3NuTGpXTWhSU01qTjVTV1VEVThkY2hNQXJGWXhVbnpfTkVHQ0V6OGJFUU1GdXoyeTZlWkRzdGhYQTVaamlzV0tHOWJOUDYzMy1lOEMtNUtfNzFxVTViN3QtSWpna19ZcFpLVXhTQmRJWnJaOWM3bzlfemZzdE11Sk1tTk44dkRIVHUwQzlYMVVqdnU5UXVIRVN2bmoyNEx0WTdQbm5kdC0tZ1JxQV9GWFnSAbsBQVVfeXFMT1BURW9WY2kwSHJVNFdXSWpLdEctMmFYUVVZS0VqOHNrU1RPZnpyRFBUY2JMU3JSRjlKb3FfZlo2YUlueDY2MmZxRlYwS0piT25CcDFIUXFfMUlINHlBWHlwTTBZTFJfWVgxTkJUSWRYSWZpNU9WU2JjbURCQkE4UmVIZWZHLVhURHVacmZCeWRVYmw2MFkySHVfRE9fZm1VcDd4UG9IQ2JKSlQtLWI4VzlULU9Qenl1SzlqOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders - The New Indian Express",
+      "newsletter_summary": "The G20 summit hosted by President Donald Trump in Florida features high-level diplomatic discussions alongside a gala dinner at Mar-a-Lago. Global divisions over artificial intelligence and ongoing international conflicts continue to dominate the official agenda.",
+      "deep_dive_audio_script": "The G20 summit in Florida is drawing immense global attention as leaders gather for high-stakes diplomacy hosted by United States President Donald Trump. The schedule features a high-profile dinner party at Mar-a-Lago, though notable world leaders are absent from the proceedings. Behind the gala dinner, discussions have focused heavily on persistent global divisions over artificial intelligence regulations and ongoing wars. Journalists and international delegates operating from the media center in Miami report that managing fractured multilateral relations remains the biggest challenge for attendees this week.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTDJnNjVVNHNxSGhpQk0xdnhJeEpBMGF6TmUwMFVBbHAtUmFWWTB5WlprV1E0b2x5VEFPSDZxdTJyZUdHX0pyeHBKSG93Y1ZISVlzLV8zc2U3N1pKMXhndDhFcERlMTZOY21BMU00ZFNpTGJnX2U5MllLRDV2SkhSalVaaFRzRDFITXp0U3pvdDBpU09uUlJLNFYyYjRtNEhpN0NWR3JzX2d0bmhpdV9iQkV2b2FzTllUaDI4ODQ1X20zdWEwbU96RlFFam96UFFmeEpr0gHgAUFVX3lxTE1TdkhqeGVSQjF3QTVDWE1ibXV5WkEwenF5TktCdmxaQWNrTm56bU5IdlFVNVlVT2RNNjJTOFRpWk15d0xKQjRTU2tfTmFRS29oRVFWTktTc0FXM3lUNTFjOEFPLWMzN1l6S3BfbmdTendJVEUwNWkxYjU0MmlNV21QS3pDQy0wOEE5eU1WdE4yREZ4T1JPUXRoY2N2bjVTT09BSncxRlQyZVpRSWhhUmdFZ05uZk9CTFp2XzhvMlRGQnhJY0JiSUZzM281QlhtSENWOVNTZEc3REZ4Tl94S2VX?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Explainer: India, Canada clinch trade deal after years of talks: What's in it for both sides? - Reuters",
+      "newsletter_summary": "India and Canada have formally concluded negotiations on a comprehensive economic partnership agreement after years of diplomatic talks. The landmark pact is expected to open new avenues in nuclear energy, critical technology, and bilateral trade security.",
+      "deep_dive_audio_script": "Following years of protracted negotiations, India and Canada have officially clinched a comprehensive trade agreement. The pact marks a major diplomatic reset, celebrated by Canadian Prime Minister Mark Carney as a gateway providing free trade access to three point five billion consumers. Industry bodies like the Confederation of Indian Industry note that the deal will unlock immense avenues in nuclear energy, critical technology, and bilateral energy security. Both governments believe the agreement will deepen strategic ties across commerce, security, and cultural exchange.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTgtamw1OEpOUUY1OFNGLVlqUS1UcVRfMWx4YkpwRm1TVDRmcGEzUWw4cU5zcHFCNDJqcTFNd1ppeFhnLU8yTHRicVJZYkx1di1DVFppNUR0dy1NUVRqZEQ3dlJvSFdnWlp0UlgwNmQzMzZMbTJjYXBmM2dPeE9IS1htWGU5RXo2Tmktbk9JbkdCakwzc3IzY1BJSW9YX3lFa3BwZGJ1TU5ldGhaalZJSnhlY1pWdVk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Ramnath Goenka Awards: From Aravalli exposé to organ trade, here are the winners - The Indian Express",
+      "newsletter_summary": "The prestigious Ramnath Goenka Excellence in Journalism Awards honored outstanding investigative reporting across India, ranging from environmental exposés to illegal organ trade investigations. Chief Justice Surya Kant emphasized that true journalism is measured by whether it changes lives.",
+      "deep_dive_audio_script": "The prestigious Ramnath Goenka Excellence in Journalism Awards ceremony celebrated courageous reporting across multiple beats, honoring investigations from environmental exposés on the Aravalli hills to illegal organ trade rings. Chief Justice Surya Kant graced the event, reminding attendees that while courts protect press freedom, journalists must give it substantive meaning through impact. Reporters and media organizations from across the country were recognized for holding power to account and exposing critical institutional failures.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkpkeGRuRXR5UTJLR2pkUDZqNUlCVmZ1Q0VfRWVzOFducWxNLVFKTXR6b19LVEpqVWlNQm5fcTBzMWo3MTlpSXZCVFl6dzV1cVpqelAxMUI1YThGaHdhMFkyY0hLY2lHOVI2dE5YNGVCTnozRWVxWlkweWc5WHZrbUlmeUJ5MXp6VzNsbGxkWlhIdGh2MEFYTmhNLVpqcXNLM3RDWTR0bXBxR28xZFg0Y0puUkFjTi1TV0o2WGc4NWJBQXk3aVdvS1c5MjJ1UFXSAdYBQVVfeXFMTm9INTV1ZHpyRDBKTWR0Ri1sUE1FMmVhTWVpeGxQUFZvVDN0ZXQ5TU5VNlYxTWRmdm9NMVE2LWJ4bmhnbzRLNVIycVNVY21UNld1MzVLQ1JTMGF6ZlUyOUFFQl9GNGUydlV1N1haZHNFWk5QQ2lrM2ZRLWotajB4WjBwRzBucVdhQVQ2NHJXalJoUTExT1ZBd2NqOGhVTlBzVGwtX2l1NlhWcjhiM1lLTDdHMTREOUo2ajZwOXdOMVVSM3RMT0ZZR1JXVFh0T0N3SVRNQ0U4UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'If He Can Write 85 Page Judgment In A Day, He Should Be Elevated To Clear Arrears': Supreme Court Rebukes Judge For Hasty Sentencing - Live Law",
+      "newsletter_summary": "The Supreme Court delivered a sharp critique against a trial judge who disposed of a complex case and authored an eighty-five page judgment within twenty-four hours. Justices joked that such extraordinary drafting speed warrants elevation to the apex court to help clear pending judicial backlogs.",
+      "deep_dive_audio_script": "In an unusual and pointed exchange, the Supreme Court of India delivered a sharp verbal rebuke to a trial court judge over hasty sentencing and rapid judgment writing. The bench noted with astonishment that the judge managed to author an eighty-five page verdict in less than twenty-four hours. Sardonically remarking on the judicial backlog plaguing the country, the justices joked that if the judge can write extensive orders that quickly, he should be immediately elevated to higher courts to clear mounting arrears.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSkdyeXNVU3h6ZXp0UldMY19YUkFQcUtqMDdmX09aWHkzblVNalBOVTY5bGl2cURNWUJtYWtzbGNwcFZaRGxER1ZYcUhMTWRvWkpUcm9HMk5yR3pGamdxeFp2RWU4a0FSVkNadi1ib193ZzZZbVVWRkU1VWNycG5OMTFpdFd4alh0eEtGdi1QX3BOd2pfTnBOekNrblpWbVljMm1vanhVNzVCZ0dMZHg4cUd6UDhzZHJ6allBMjNESUl1Z3NPaWtjR1ZiTktMN0VaU2ZJMEtWUFJPbDJzcmZkNHNKVkFhaDE1dllmNHlYTVpESHh5bk04dEhoVkVOOW82?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "\"If He Runs Again, I Endorse Him\": Trump Backs A 4th Term For PM Modi - NDTV",
+      "newsletter_summary": "United States President Donald Trump publicly backed Indian Prime Minister Narendra Modi for a potential fourth term during their G20 interactions. Trump joked about the political longevity of his Indian counterpart while attending diplomatic events in Florida.",
+      "deep_dive_audio_script": "United States President Donald Trump made headlines at the G20 summit by offering a strong political endorsement for Prime Minister Narendra Modi. Speaking on the sidelines of the summit, Trump stated that if Modi decides to run again in future elections, he would fully endorse a fourth term for the Indian leader. The lighthearted and warm remarks underscored the personal rapport between the two leaders, drawing amusement and widespread media coverage across international channels.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2l3Z09uM05sekZScUtjdWhKalRkd19wbGFCRDlpSXVlSkRiWEVWWVVabDFLbDM5WVpyX2NEeExUamZydVdFazRlcDFOSm0weFBUcDNSVHFQUmt4Y1NOcTRzc2VKaW9uLWt0S1hWWWZWOVNhcDB3alVOVElhcUtnMkViZUJKcDJKQlVITWVZU2tXellmbGViZFBNVWZJQTh3Y3pGakRpM3l0Z9IBsgFBVV95cUxPNVkwVUFsVU1wM1N3OHdTQmlfVkFfM0ZUTVNXb0cwRGM3VWVwNlJ1dnZUMmR1Wk41SHA0TGRudFJUaWRTWnEyZExONk4wWGlNd2lDS3hfUXlDYm1RUnFKalhUNk5aRU4yemV4WEl1eVFKZm9iQVQ3cGFJTGNfNUt5U1B6Y25HX1kxMENheGszZ19kdWw4b0tPVVRnaEEtaTVub1FlRGNfWGF1dVJHc2tvU0x3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "IndiGo cancels over 260 flights across India after Microsoft Azure outage disrupts operations - The New Indian Express",
+      "newsletter_summary": "A major Microsoft Azure cloud outage severely disrupted aviation operations across India, forcing budget carrier IndiGo to cancel over two hundred and sixty flights. The sudden technical failure overwhelmed booking systems and caused last-minute domestic airfares to surge up to ninety thousand rupees.",
+      "deep_dive_audio_script": "A massive technical disruption hit Indian aviation after a widespread Microsoft Azure cloud outage crippled the New Skies reservation system used by IndiGo and several global airlines. Budget carrier IndiGo was forced to cancel over two hundred and sixty domestic and international flights, leaving thousands of passengers stranded at airports nationwide. The sudden infrastructure failure triggered panic booking, driving last-minute domestic airfares up to a staggering ninety thousand rupees on key routes before technical teams managed to restore core server functionality.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRmdWTjdXTWxFYlBHRUxkeTdxbW9nQUc3UWg3NHVTTk9ualFia0tmQ19GdzlBakk4RzVVUlZKSVNkWlJvMGVlcnZSZFktNW1oNzA3a0N4OFgyUDhzLVo2dmpJVVVPVU1UOGRnWVlZaHRpOWZfZGRBY0tlQnpJY2ZzX2RvWG53MkwtSkFaZzdJelE5N0xibkluVWZNSmRkMDBtdVFSUTVITDRzZTVOZERPWWYyRXZkVDdDYUtiNnlrcDh2QjFNME9aanlmclJvbFRkbVVuZnJNNUR2X2Nl0gHqAUFVX3lxTFBBa1FhdDczNnJ4aGxfV2piclNkM29TeFo1NzYycmRMZVZxdnVaZk9qTlNzUzVVNEIxb0YwdHhKU1N0VWg0ZHpNbU5GendyZUNZY3lDQkFjT3Vmb1diWk1RSXhXX0docy1TWGItV05mN2JaT0kxOXA2b3QzQjNEYmRHNUhjSlhPS2J1VWdvRUM1cHc2bVRpeVh0MDNwanNQLVZ5UG1RUExGQzRWUzd6RXdyRU05SUVwZ2JmR1BxbkIyNEhQdzhkb0pueU9Bc1VURnE2T2xXdGJEQURwNVFqUGM2blpKTHJWenh0Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Historic hat-trick: India's 3 mega trade deals with the West in 5 days - India Today",
+      "newsletter_summary": "Prime Minister Narendra Modi concluded a high-stakes four-nation foreign tour marked by the historic signing of three major trade deals with Western economies in just five days. The diplomatic offensive signals a decisive Western pivot in India's long-term economic and commercial strategy.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi has pulled off a historic diplomatic hat-trick by securing three mega trade agreements with Western economic powers within a tight span of five days. Following intense negotiations across his ongoing four-nation tour, India finalized critical economic pacts with the United States, Canada, and allied partners. Analysts view this rapid succession of treaties as a decisive strategic pivot toward Western commerce, cementing India's position as a central pillar in global supply chains and economic diplomacy.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMy1Pc2ZNdl9lZV9EbnVDVkR1UEg4YXEzWXJSaGZ4MVNCbGs5MXAzMm5TUi1veTdNdkYzX1ctQ0NvZkcxWUZoQ2N0SEVjWWtkbWN5QUE0enBKWGlwSTJZRFQ4RXA5S3kwQ2diU2x0LURUS1UxUlhYM2Y4ak9qTDBGVVFiX1B3c0hOQzhsRTVKR3EtVWtsMl9FUGtYUkVjS051cEdB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Before and after: Satellite images show craters, rubble, flattened homes after Serbia factory blast - The Times of India",
+      "newsletter_summary": "High-resolution satellite images reveal widespread destruction, craters, and flattened residential buildings following a catastrophic munitions factory explosion in Serbia. The devastating industrial accident has left fourteen people dead and triggered urgent European safety investigations.",
+      "deep_dive_audio_script": "Before-and-after satellite images have revealed the staggering scale of destruction caused by a massive munitions factory explosion in Serbia. The blast left deep craters, piles of rubble, and completely flattened nearby homes, highlighting the terrifying force of the accident. With the death toll reaching fourteen people, local authorities have launched comprehensive recovery operations and safety probes. The incident has intensified European regulatory scrutiny over aging arms manufacturing facilities and operational safety protocols across the continent.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMll4QnJQQlY3UW94TFo0cERFSk9hY0s0QWtkeHZvRFNhaWlHYkdTZjdTY0JKdnh6WEJVY0RFYXBkWDZCWl9TRXZMWnhiakoyUnlYYlNHWUhmLVREa2tqcjZNamNDSTNPVm0xZk0xU2xuNmVMZDB0dXpWMzM1ZVB5Z0pUZndHTFhwTnM1cGQ1dXE0dm1iYlVWcmZ6WEZRUjdrdWJpbXRTSnpmUUFIQTl3RzV5OGtMajZRcXczNDZXSlh4UWRWdUQ3T3VTMFhtTkNLb2hFUzkwamtKNG1MakdTLWlLOVVneFBRRnp1ODRlbGdIZi1sUEJTYjJ1ZXl1NkhM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Four Key Talking Points for Trump and Xi at the G20 - Forex Factory",
+      "newsletter_summary": "World leaders gathered at the G20 summit are closely watching bilateral engagements between US President Donald Trump and Chinese President Xi Jinping. Four major economic and strategic talking points dominate their closed-door discussions in Florida.",
+      "deep_dive_audio_script": "Bilateral talks between United States President Donald Trump and Chinese President Xi Jinping have emerged as a central focal point at the Florida G20 summit. Analysts have narrowed down four core talking points guiding their discussions, including trade tariffs, technology restrictions, regional security, and supply chain stability. As global financial markets monitor the outcomes closely, the meeting is expected to set the tone for economic relations between the two superpowers heading into the new year.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYk9yNS1zdnMweUJRcDloSDZoa1ZLcUJHclAtU2VDUlcwR0VPX2RoY2Z2V25kcENqZGZJWFFxd2tMMjFXdEJkQjN1dnVCOE1LbWEwOHNOWXVpV2NYcEFIMXhzMFJWdDlhNmVuNlNqSDJvZlphYkZYVmdRZENoM1dlWkdtU2hnVU1mcUHSAY8BQVVfeXFMUFUwdXZael9IdXBrNEhsWERuZVFFQnpCMTFaYUg3SnZQbGFnaDhObG9CTURqTzNweGNjWXZXZzVtcFNqbk9uRHZrVEFmU2E3dExBZFVkUjdLTlAxQktXWVZGa09yNzZvQWNVS1RDMzVjbTg0SXczb3BrWTRmNGltbi1OUnRuUWtBakFmYXJ0eVE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Nvidia invests $24 million in AI infrastructure unit of India's L&T - Reuters",
+      "newsletter_summary": "Chipmaking giant Nvidia has announced a twenty-four million dollar strategic investment in the artificial intelligence infrastructure division of Indian conglomerate Larsen and Toubro. The capital injection will accelerate high-performance computing capabilities and data center expansion across India.",
+      "deep_dive_audio_script": "Global semiconductor giant Nvidia has deepened its footprint in the Indian technology ecosystem by investing twenty-four million dollars into the artificial intelligence infrastructure unit of Larsen and Toubro. This strategic funding will bolster high-performance computing clusters, accelerate enterprise AI adoption, and expand data center capacity across the country. Industry experts note that the partnership will position L and T as a major player in developing robust domestic AI infrastructure to cater to growing enterprise demands.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFlta2JKSm1wRDFGOU8yTE9SMTZpVE5EZzI4Q0FjSjNiWTBiTzJ2MUt0X3hLajRMd1Vua1JScG56M1Nxc0xvQlUwNFk4YWoxVkxBM0NDbG5ZdWRncFZFbGljNUpxQkdTTjjjR2RjMXNINjF4alJ0NWp0UHVFbW5GS3BIOVBCaGw2UWQ3aXdWcEU3Vmw5clVhcE9TZ3RTQXMxVWlkWXBwYw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Volkswagen Loses $1.2-Billion Tax Bill Challenge in India - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "In a major corporate setback, the Bombay High Court has rejected Skoda Auto Volkswagen's legal challenge and upheld an enormous tax demand ranging between one point two and one point four billion dollars. The ruling concerns long-standing disputes over automobile import tax classifications in India.",
+      "deep_dive_audio_script": "Automotive giant Skoda Auto Volkswagen has suffered a major legal setback in India after the Bombay High Court dismissed its petition against a massive tax demand. The court upheld an outstanding tax liability estimated between one point two and one point four billion dollars, relating to vehicle import classifications and duty calculations. Legal representatives for the automaker stated they are reviewing the order closely, while revenue authorities hailed the decision as a significant victory for tax enforcement on multinational corporations operating in India.",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYk1GOWlIa0Z2MHRaaVpiSEdZemtrOGlJZ3Vua1JaZGJXUUhCd1FPLWdhd2JXanhVd3RSTGhyTlFGVlYzSFFBdFFkOHUyeTdZZUxsajhRRFJ5OVk2dzhGV2dncUcwekozR1J1dWxEaENZeHMyWGpSTGVPZUVlT1RIOFpRNzVCSjNGNG5mZUpyZ29yeVNLaHBDcGczNFl6S0tsTUJ4OEFmUV9ZTzNoOVN5NtIBtgFBVV95cUxNYmprMWR5SlpGMzRHZ2JxV3pnazZMd3NjLW9oaklfZnJrbVpyNGp4UGpzV19zNTctOW5OcWlTYWI2NV91M2RzS19NUmFQM2lBejktOER1RjNfRi1lOWRqUlNYUDFJMHFHa0psekZ3REZkZV9aWWdwV2Q0N1V1akU2TDJXOVhVanVRZVhScHB6eTduUEJfQ0hQSVFvSkJtalpJZ3l5WWc4ZXVmSU01ZUlJLUYwR2xlZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Thank you, PM Modi': Canada's Carney highlights India trade pact at G20 Summit - The Times of India",
+      "newsletter_summary": "Canadian Prime Minister Mark Carney publicly thanked Indian Prime Minister Narendra Modi during the G20 summit for successfully finalizing their landmark bilateral trade pact. Carney highlighted that the agreement grants Canadian businesses direct access to a massive consumer market.",
+      "deep_dive_audio_script": "At the G20 summit in Florida, Canadian Prime Minister Mark Carney took center stage to publicly thank Indian Prime Minister Narendra Modi for concluding their historic trade agreement. Addressing global delegates, Carney emphasized that the newly minted CEPA pact grants free trade access to three point five billion consumers, opening unprecedented economic avenues for both nations. The public display of appreciation marks a complete diplomatic turnaround, signaling robust future cooperation in trade, energy, and technology.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbnFVcWF6NFp3WTRuSllKd3FENE16NFR6cDF3akc0M2V4Y2tmQkdIUkZKTWE4bnVxcVhGOU1kZ25kcVNmOTNrUE5pU2lYWUlfYVJLNXhyUWpKbnZ4ZDJlbFNzeHN3QTJvQzBHZU9ZWG9pUHNJdFI2X0FZam1HRmE5bTVYUWw3aWZmUWRqNjVET2QweFR5WVVKNUdxSndfblhZOFplODBSSVUwNkttalE0TDhTa1VOSW1OTldFVGI0SEN2UzZuN0ZncDR2Mi1ELVViRVY2TjdiN0pkOG1UZTMxMktqRlRIaXBsbUpfNXlVRV9IUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Miami Formula: G20 > UN + G3? - The Times of India",
+      "newsletter_summary": "Political analysts are debating whether the high-level diplomatic framework emerging from the Miami G20 summit is overshadowing traditional multilateral institutions like the United Nations. The discussions point to shifting power dynamics in global governance.",
+      "deep_dive_audio_script": "Political analysts and diplomats gathered around the Miami G20 summit are intensely debating the effectiveness of current global governance models, coining discussions around the emerging Miami Formula. Experts are questioning whether agile G20 frameworks are proving more effective at delivering concrete economic and security results than traditional multilateral bodies like the United Nations. As geopolitical realignments accelerate, the summit is prompting serious institutional soul-searching among international leaders.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT3RYcE9FT2xiWjNyaEc3Vjlmamt1VXVaLTNUSWNLQWp1RmFpRkV6bllrZ3FJY0N2Rjhnb3BlZk5yb21NN1hQLXBvUHhqSXpOOERHMF9fZ3BJVldQYUN6SU8wV2liMGhBSTU3UmU0YlNUVXVLcHdNT1gxTVUyaU5MTzM4bmx4aWZ1T21pNnh5aTdqTkhxemQwS2YyNXlGZzhsckIxYmc2OExjWnhQTmE2VA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters",
+      "newsletter_summary": "United States President Donald Trump announced at the G20 summit that Russia has agreed to observe a temporary military ceasefire with Ukraine for Western Christmas. The holiday truce is scheduled to run across December twenty-fourth and twenty-fifth.",
+      "deep_dive_audio_script": "In a major diplomatic breakthrough announced at the G20 summit, United States President Donald Trump revealed that Russian leadership has agreed to a holiday ceasefire with Ukraine. Moscow confirmed it will observe a temporary pause in hostilities spanning December twenty-fourth and twenty-fifth for Western Christmas. Alongside the holiday truce, discussions at the summit also touched upon prisoner exchanges and potential pathways toward long-term peace negotiations, offering a glimmer of hope to war-weary populations.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Donald Trump signs trade agreement with Vietnam at G20 Summit - Moneycontrol.com",
+      "newsletter_summary": "United States President Donald Trump signed a comprehensive bilateral trade agreement with Vietnam during ongoing proceedings at the G20 summit. The signing ceremony follows recent regulatory approvals for major American aviation and real estate investments in Hanoi.",
+      "deep_dive_audio_script": "United States President Donald Trump added another diplomatic win to his agenda by signing a formal trade agreement with Vietnam on the sidelines of the G20 summit. The bilateral pact follows recent announcements involving major commercial deals with Boeing and regulatory clearance for a nine hundred and twenty million dollar Trump Tower project in Hanoi. While critics have raised questions regarding potential conflicts of interest, administration officials maintain that the trade pact will significantly boost economic ties across Southeast Asia.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS2pFOElGd282YUJROGpfbm9HajZiRDhpR2FGbmFwUFZTeThTZlR6QkoyOFdpZDlqbzdfVHQxSUc4eUNUOHkydzZ3SFJqV1Y3MVV1cnBZak5vLWJTZEJySWNHN3VhN0VyUWxSOTlMaUtYX1Y2QlJBelMzZ0l6STRTMVM1YWp5MDV0Y3pETEdjX0pyZ2EtZ1Jyc2hiUC1reXZGWEhUVm1UV3dpREhFQk5INFptS1FLaHkyVVHSAb8BQVVfeXFMTjdYejVISUVHcXo5RGVQUldJd01lbzRjY0FBY3JvZnhnTV9tTnhGemwzdDI1ajhlU0d2LXc2YS0wUjEwaHhza0hpaWNZYVpsM0xqWWFFa19nMEZnRTFUOEJlUzBUR3RVWWF4eVptbXhNNEQxbEFhcmdEcFRXaU5sY2tLWjZiNXRid2VjYkNrN0k3VXRnNHVOcDkzc0llYVREYzlkLXlUR1ZWMkJUendXUFEySE1DSk5FWl9kRERjbW8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Australia remembers Bondi Beach mass shooting a year after tragedy - Al Jazeera",
+      "newsletter_summary": "Communities across Australia gathered in solemn remembrance to mark the one-year anniversary of the devastating Bondi Beach mass shooting. The national memorial service honored victims and reflected on national unity and public safety reforms.",
+      "deep_dive_audio_script": "Communities across Australia paused today for a solemn national day of remembrance, marking exactly one year since the tragic Bondi Beach mass shooting. Memorial services and quiet tributes were held to honor the victims and support surviving families and heroic first responders. The anniversary has prompted deep national reflection on gun safety laws, mental health support, and social cohesion as the country strives to heal from the profound national trauma.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS181WXBncS1MZHBpOFV6aVJKMUlnaGFHMzFabmNKN1ZwMXpHTUVqOXJJRTFrRnhQWG5Nc1B1LTUxZXNUV3d2QS03MTVQenByT3BkNmxpNVQ0bTduWk9vcjhYRDhVc3MyWlFya2R1bUJqMEtYLWptWTVmRUhpbkk5R2poUXh4Y2NEa0ZEVGNKVG9VZXFpdHB4MGRPSExYX0dCR1I4N3c1ZWVfZ0Fp0gGyAUFVX3lxTFBTaUFmZVNJbkl4cVVsQ1dPeWRCTS1tNXR2Mk1oWWtHeHpTbEQyNXI1cXg1LXdnSlB2TlY5N2w2bzFFdWM3OXZidDBtMGM2ZnBEQ2RfcnJxWm1uV3doS1NpZFlSNldsZVU1MzB1MWwyc1d5ZUlOYjZDTmxmWVdwRDl5eGxSNGVGY0xHVjl4Ym1ZeEc0TmZxaW9ieERqRlJQd0c0NzVndVU0ajNNcjhfMzc0R0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Israel’s new government launches inquiry into October 7 security lapses - The Hindu",
+      "newsletter_summary": "Israel's newly formed cabinet has officially approved and launched a high-level government inquiry into the military and intelligence security lapses surrounding the October seventh attacks. The commission holds sweeping investigative powers to examine state preparedness.",
+      "deep_dive_audio_script": "Israel's newly established government has taken a decisive step by officially launching a formal state inquiry into the security and intelligence lapses surrounding the October seventh attacks. The newly approved commission has been granted broad investigative powers to examine military readiness, government decision-making, and intelligence failures leading up to the tragedy. Political leaders across the spectrum emphasized that uncovering institutional accountability is an essential step for national healing and long-term security reform.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMnpUNDdzVTRtZ2NEWnpWdXRJY2hZdjRoV2J5X3d1MFdZRXpXS1BWemZkLVFSZ0ZPVkdGZFdST3NtcjJnTnNEY0hldXBxeUl6RWdvM0xOcXNpdlhDMzF2Rk9hWFl1TndrcVh5VDMyX2FWaXVDLUF1NUQ5OUpGcUp4WTJoLW1rYU9qTTBHVVVDUmd1TVM1R2M4YURWeG5hN2JKMXgxdEhjdVlyc29BNFdMM2ZXY3M4Y05td21tNlVrcVhsOFF2M2ROR3c5Zkw1Yk9sVVhV?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Evening",
+  "current_slot": "Morning",
   "new_stories_count": 18
 }
