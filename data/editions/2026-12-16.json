@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-16",
   "date_label": "December 16, 2026",
-  "edition_tagline": "Morning briefing covering global summits, market plunges, and major rescue operations",
-  "master_briefing_script": "Good morning. Here is your briefing for December 16, 2026. Beginning with local developments, the Army has joined rescue operations at the Asansol coal mine accident site in West Bengal, where the death toll has sadly risen to seven following an explosion. Moving to international trade and diplomacy, India and the European Union have failed to conclude their investment pact to coincide with their broader trade deal during Prime Minister Narendra Modi is visit to Brussels. Meanwhile, a diplomatic storm has erupted over a leaked UK ambassador memo describing Donald Trump as more of an angry bird than a lame duck. In lighter G20 moments, Italian Prime Minister Giorgia Meloni shared a viral selfie with Prime Minister Modi, reigniting online chatter. In domestic politics, thousands of tribal protesters stormed the Chhattisgarh Assembly demanding a 32 percent quota and forest rights, forcing the winter session to adjourn sine die. In corporate news, an ex-JPMorgan banker facing sexual abuse claims has been found to have made similar allegations previously at Morgan Stanley. Turning to the war in Europe, Russia and Ukraine have agreed to their biggest prisoner swap of the conflict in Belarus, involving five hundred soldiers each, even as Vladimir Putin defended the conflict at the G20 summit and Volodymyr Zelenskyy stated he is willing to step down if it ends the war. On the markets front, Nvidia shares have plunged fifty percent from their peak, dragging down technology stocks and erasing forty five lakh ninety nine thousand five hundred crore rupees from US stocks in just thirty minutes during the Miami G20 summit. In other corporate and legal news, Skoda Volkswagen lost its court challenge in an eleven thousand five hundred twenty six crore rupee customs case as the Bombay High Court refused to quash the multi-billion dollar notice. Finally, President Trump signed a major trade agreement with Vietnam following earlier trade deals at the summit.",
+  "edition_tagline": "Morning briefing on the IPL auction records, Bengal mine rescue efforts, India-US trade pacts, and global G20 developments.",
+  "master_briefing_script": "Good morning and welcome to your daily briefing for December sixteenth, twenty twenty six. We begin with major sports headlines from the Indian Premier League auction, where Matheesha Pathirana became the most expensive buy in history at twenty eight crore rupees by Mumbai Indians. In national news, the death toll in the tragic Bengal coal mine explosion has risen to eighteen, with families protesting a lack of communication while tunnel expert Arnold Dix joins rescue operations. Turning to international economics, world leaders at the G20 summit in Miami discussed the five hundred billion dollar India-US trade pact, energy security, and AI guardrails. Meanwhile, domestic markets opened sharply lower, with the Sensex dropping over six hundred points, heavily weighed down by a significant fall in Bank of Maharashtra shares following a massive farm relief package. In corporate updates, Infosys has tightened its hybrid work policy, mandating six hours of daily office attendance starting January first. Finally, global geopolitics saw high drama as President Trump made bold declarations regarding Greenland and discussed strategic corridors alongside Russian and European delegates.\n\nMoving to our top story, US lawmakers have strongly criticized their colleagues over Islamophobic remarks following a deadly shooting at a Milwaukee mosque. A nineteen-year-old gunman killed one volunteer guard and wounded another in what police confirmed was a targeted attack. Thousands have gathered for the victim's funeral as federal officials face intense scrutiny over stoking anti-Muslim rhetoric.",
   "stories": [
     {
       "id": 1,
@@ -366,8 +366,239 @@
       "source_name": "NDTV",
       "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXJKR3N3UGk0MVZaSlA0TnBOM0ZqNklrSTRBVnZ3TVpLZTdraE1wMTc0Nk9PNnoyVjRaY0s2YU9oRG02dUVwX1N2NmdrajVWVExVVW9WM0ZoaGxlUlpFNnRTSTI1S1lMRERqU1I3NEozb3prVzdQM29PSlFzNFVWejVkUDgzdzFWZDRJN2ZmdVMxTFpLMm5kU0NxQ09RRlV2ZFI3OW9IWldMb29nVWZz0gG3AUFVX3lxTFBaUXdvdXJDRzRnX2wtTDdvS3Y1eDdXODk3akh1NU1SSkI0bXI2R3ktbnVpN25QN2RmZEgyeDdlSUlITkRQSldGU3ZxVkd4dkk3NlFfNDlXbllfcnR1ek5qUnFUVTBOYTlOMHhhUzgtSk5LbTN3eFRzSjQ5X3RXYWN1VTFWSHFjd0VhbXBMbGdERVJOeU16VHFiS0RWSzNIQmI1VWZoQzZiYXBMYUlTblJUMzhvSlhtQQ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "MI make Pathirana most expensive IPL buy at INR 28 Crore - Cricbuzz",
+      "newsletter_summary": "At the IPL mini-auction, Matheesha Pathirana shattered records to become the most expensive buy in league history, fetching twenty eight crore rupees from Mumbai Indians. Other major acquisitions included Ben Stokes and Shai Hope joining Kolkata Knight Riders, while franchises aggressively finalized their squads for the upcoming season.",
+      "deep_dive_audio_script": "Welcome to our top sports story of the morning. The Indian Premier League mini auction has witnessed unprecedented bidding wars, culminating in Matheesha Pathirana securing a historic twenty eight crore rupees contract with Mumbai Indians. This massive valuation makes the young pacer the most expensive buy in IPL history. Franchise strategists engaged in fierce bidding before Mumbai sealed the deal, signaling a massive shift in team investments for upcoming seasons. Meanwhile, other marquee players like Ben Stokes also secured lucrative deals with Kolkata Knight Riders. Analysts point out that franchises are heavily prioritizing proven wicket-takers and multi-format international stars, driving up valuations across the board as teams finalize their final squad compositions.",
+      "source_name": "Cricbuzz",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDBDQTVnRlJpWEQ2SUx0VXN1NllpVXh0Y2VKRHdlR2dDaDFxOGpVVEtBd2pYMzZFV0h3S2YzNjVBRC1XS3kycHAyN0JkMmVsdHBnRDNab1FncEhrbUlwdEpBOVhnS0k5MGYwWGFEeV9TTXY3dXpmWmZYZUQxemhyemthbUxjcWkwZVBWYmlSYUs2T1N5OC13WEhGWXRlU0lqbjh3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "IPL 2027 Auction: Live updates, player & squad lists - Cricinfo",
+      "newsletter_summary": "The IPL 2027 mini-auction witnessed fierce bidding battles with multiple players securing major contracts. Franchises actively filled their remaining slots as live squad lists updated throughout the day. Key international stars and uncapped Indian talents both experienced substantial windfalls.",
+      "deep_dive_audio_script": "The Indian Premier League player auction continues to generate massive excitement as franchises aggressively shape their squads. Live tracking shows intense competition for both capped international stars and promising uncapped Indian talents. Teams are meticulously utilizing their remaining purses to plug squad gaps, leading to several surprise high-value bids. Analysts note that depth in bowling departments and versatile all-rounders remain the highest priority for team management this season. As the auction progresses towards its final slots, fans and experts alike are closely monitoring how these high-stakes acquisitions will translate on the field when the tournament kicks off.",
+      "source_name": "Cricinfo",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hYlhJR1h1YXJFV0piTjRJSy1DeXdYU0xOLV9Bc0tJTkZaWUtoVmc5QXBVZE0zT1ZCVlNoVEs1b1QxbHFaU0tLWWpiVTdnSzd3QnpWODNoMWQwb0VwTERDbUxCZkJSbDI2Z1l4WmdSZ2RHYlV1dm5FLUpn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Bengal mine explosion LIVE updates: Death toll rises to 18; families allege lack of clarity on rescue operations - The Hindu",
+      "newsletter_summary": "The death toll in the Bengal coal mine blast climbed to eighteen after more than sixty hours of rescue operations. Distressed families have voiced severe concerns over a lack of clear communication, prompting renowned Australian tunnel expert Arnold Dix to join ongoing rescue efforts.",
+      "deep_dive_audio_script": "Rescue operations at the blast-hit coal mine in Bengal have reached a critical juncture as the death toll tragically rises to eighteen. Family members of trapped miners staged protests, expressing deep frustration over the lack of clear communication from authorities regarding rescue timelines. In a bid to accelerate operations, renowned Australian tunnel rescue expert Arnold Dix has been roped in to assist teams on the ground. Highly decomposed bodies are posing significant identification challenges, and emergency responders are working around the clock under immense pressure. State officials have promised transparent updates and extended support to the affected families as complex excavation work continues inside the hazardous underground shafts.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVmxUckZ6WU0yRUQzc2ZzUjQwWjRCS3V5V0ZfVTBtVkRrZGhReHhfUjFEb1VkQVV0cm5FM3UyR2JUejRiNTBBNy15SS1ybUMtTE5kaHF1VkpaSXhxWDV4Ty00ZjBJQkR4dkxzRGxDd25ubkRFTGtNMDRkREdmbEZvNjhsU055OEk2U0xxMFZCZHFzY1JQS04yX2RaazV3eUwzQlBKalpIbDdBVXdDYXpkeHJBV1RQN0lWeHFLYnN4U2RKel80OERnVmwycVhWQ25DWFBJQmJOSm40MEh2eFlJdGNoRkY3TGQ4cWhXMk1jQjNrSld2ckFWNl9OQUM2c3BqVmQzMXJR0gGMAkFVX3lxTE5GcFkzUWlpWGhfSl9ReGtlWUpHaDNvcWVJT19BV1ZXRjRpRHlnM3o5am1WS0ZLZFN2LVJFbi1pY3lSdFpyYjJCVWZFYUN6RVpKTVRtMVNCMXQzaE8ycTF4SmVKT2Q2MTBKa3lYUmk3Vy1BLW40ODBtTFNEdF81VEV4Zy1PX0FVR2Jmcjk3a0JXZU15NjdJbm1yNWo5M1pxYXBmdWQ4cUdHcU5lbUxYeUdxVkI3MTMydUhQTXFXVDMxZS1TWGlHNUw3Y0xsdlNjUk9zVFZSVGpTQ3BsR1NXeXJBWGZDaVRDdUNJeUdHUldFeFU2YUp0ck1CM1BJUVNKakQxRjJfYlZKTllfYmQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "India-US trade deal: What do both sides gain from the $500bn pact? - BBC",
+      "newsletter_summary": "The landmark five hundred billion dollar India-US interim trade agreement has drawn significant international attention and domestic political debate. Industry leaders argue the pact will catalyze crucial investments and technology partnerships, despite opposition criticism regarding transparency.",
+      "deep_dive_audio_script": "The recently discussed five hundred billion dollar India-US trade agreement continues to be a major talking point among economists and policymakers. Supporters emphasize that the interim pact will serve as a massive catalyst for cross-border investments and advanced technology partnerships. Industry titans have welcomed the framework, noting it strengthens supply chain resilience between the two democracies. However, the agreement has also sparked domestic political sparring, with opposition leaders questioning the terms while government defenders highlight strategic economic gains. As details are finalized, businesses are positioning themselves to leverage new export opportunities and bilateral cooperation initiatives.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzLXJjS0ZpTjZRaGUwcmNBMG9XQzFsOTFWaUwxTkx2Mm5uRlZjRkRSUk9iQWhQUTVHVUtxblJEQnhyNHJJOFljVjlHN2tVV0lIYkEwOWYwN29kWUk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Ukraine, AI, energy security dominate final day of G20 discussions - Al Jazeera",
+      "newsletter_summary": "The final day of the G20 summit at Trump National Doral in Miami was dominated by discussions on Ukraine, global energy security, and artificial intelligence guardrails. World leaders navigated sharp geopolitical divisions while addressing emerging economic and technological challenges.",
+      "deep_dive_audio_script": "The G20 summit concluded in Miami with intense negotiations focusing on global security, artificial intelligence, and energy corridors. Leaders addressed complex geopolitical friction points, including differing stances on the ongoing conflict in Ukraine and international AI governance frameworks. While the US and partner nations debated regulatory guardrails, emerging economies pushed for broader energy security assurances and cooperative infrastructure investments. The summit highlighted shifting diplomatic alignments as major world powers sought consensus on critical future challenges, setting the tone for international relations in the coming year.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUF6bnhKLUVrb0RPR1FTamxjdTQzYlBrOEk5NWQ0T1EteExHTS04SmJZMWZ0X3NHQnhyVXRhUjVqc2EwNl9XUjR4OGpXcXNNRjFsb3Z5YVRNTmtxV2Z3NmliWTh4NG1CbXdYcmsyZFJUMl84cVNBVjZmekRmMDQ2UHNjcnZGenlWYVVaenc1dTMzRkVDdUc1NEt4YmFzaGlubTlWWkhMZ1JHZ9IBrwFBVV95cUxQc3ZsX3puOUlvbWVadGo1RWsxbUxPMW1sVmxNaGgxRmk5Mmk2eHhKam1qY0F3aXlYc3lHaUgtUnFNT05jbXFoazhNUjVaaC01S1lrX2RlQXBRY1psdVdrS2ZkODRRdVNWTnNjQ3ZWWlVXaV9oalM4NU0tN1IyU0dpQXdNR01GVENaUmlpbnl0X2h4Z0Y5bS1QLThWblhraWhuLVZ4NnJHTF9kTnlObjd3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Seafears safety, nuclear power & more: PM Modi’s big push for global cooperation at G20 Summit - The Times of India",
+      "newsletter_summary": "Prime Minister Narendra Modi positioned India as a strong voice for the Global South during the G20 summit, putting forward ten key initiatives. His proposals emphasized seafaring safety, environmental protection, and inviting international collaboration in India's expanding nuclear power sector.",
+      "deep_dive_audio_script": "At the G20 summit, Prime Minister Narendra Modi emerged as a leading voice for the Global South, putting forward a comprehensive ten-point initiative for international cooperation. His address highlighted the twin goals of ensuring robust energy security while maintaining strict environmental protection standards. Notably, India invited G20 nations to actively participate in expanding its domestic nuclear power sector. Discussions also focused heavily on enhancing seafaring safety and maritime security across key global trade routes. Officials noted that these proposals successfully reflected core Indian strategic priorities in the final multilateral declarations.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeThjTC05X0o0b1VkRnRGc2VTSjJfbmFnRzlTYmdYUlZtTkNyUmZzNVgtS05DUzNFbkxsQUludlpGNjhVZHRGTTZZUllEbzlrTEgzVFNHekpxQUk4UHZiSlJHZmM3YU1yZlNUY25XMy1GMUR6QTVFdFJ4V0VQNFI1N3pZRmNWWjUwdjZfOXNQT2gyQUtzU1oxZEZVZ0JnaXJTcjdJYkFlS01qem1wV0NiZjFLWGp1My1fMWF3TU4xYkd6THV2YTFHZlVMZF9iUWNLVDMtanBSSmV5NWZzUW50TGthSVBqWDBKT1hTUW5B?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Two Hyderabad friends went to war in 1971, only one came home - The Siasat Daily",
+      "newsletter_summary": "As the nation observed Vijay Diwas to commemorate the historic 1971 war victory, poignant stories of sacrifice emerged across India. Leaders led tributes to armed forces while remembering the personal human toll borne by families following the thirteen-day conflict.",
+      "deep_dive_audio_script": "As India marked Vijay Diwas commemorating the historic victory in the nineteen seventy-one war, the nation paid solemn tribute to the unmatched valour of its armed forces. President and Prime Minister Modi led nationwide tributes, while Defence Minister Rajnath Singh laid a wreath at the National War Memorial. Amidst official ceremonies, moving personal accounts surfaced, such as the poignant story of two close friends from Hyderabad who went to war together, but only one returned. These stories serve as a powerful reminder of the immense human sacrifice behind the thirteen-day campaign that reshaped the subcontinent's geopolitical map.",
+      "source_name": "The Siasat Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHg1eTZrZTNnQzhSbmZLWk1DV0F3aVZwYzBJSG9OeFZhMWF1RG9MeTIyUVJzZkxvaG9lS2ZMX1VaR1F0RVVfU2w2YWU1TG9GZURodi1GVWxpMk1Fb0lZYjByLXRua01mY0g4dW42N2VwMnctYlNTaUFUa214Q2Q2VlUzYkRHRGZaU20xMlM2cHQwaklXU1o00gGcAUFVX3lxTFBuNTBIUkpJR3JHVHQxU3BQYUFPMDRoUUp4NlpFWVNYa0ZrMTdnUGtKX1FCbm1jWFA1bjNXdzhaeTd3T1pLenRmNml3UFhFVGRhSEVoSGZsdUtjWElyUnZmVXRnQ3M0bUlLLXhQYzN3SnZwbF9pNGd0UWoxZXN6LXJXQnp3YTh4b2ZjUXdrVF9xdnR2LXRDXy14T2hZbQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Video: Bengaluru TCS techie assaulted with stone, iron rod after asking auto driver to make way - The Times of India",
+      "newsletter_summary": "A TCS techie in Bengaluru was brutally assaulted with stones and an iron rod following a road rage incident after he asked an auto-driver to clear the road. Police have swiftly arrested three individuals in connection with the violent altercation caught on video.",
+      "deep_dive_audio_script": "A shocking road rage incident in Bengaluru has gone viral, resulting in the brutal assault of a TCS software engineer. The victim had simply requested an auto-rickshaw driver to make way on a crowded street, which escalated into a violent confrontation involving stones and iron rods. Local police acted promptly after the video circulated widely on social media, arresting three suspects involved in the attack. The incident has reignited intense public discussions regarding road safety, commuter patience, and law enforcement measures against aggressive behavior on metropolitan streets.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMTBYYXQ1VVpVQmFsck1ZdXJCUTQ4a2h6S1Vxa2loNUVqRlotdDk0QWNWUWVuRmxzcjN1ZXl2SG0zUl9DS0pOTHF4ZmZXWElqZm9NRVNZcnZaUF9yRDFGSzUtZ3JMenZJb25rT1huVTFodkVKVFF1NXBjZHVtaVdsZ0FHcnhWbGlmZVpXaUlWLS1yUGwxb0FvQ21fQ2gwaFBLVE9QUS1FdFdqT1BLb3VSMXM2UDlOQjVwd21TM24well3VnVFVzhUR05wb1BmQmVmTzJhWlJvZHJiQWZFYzVEVWs2QVNTZDRBVW5UQktvY9IB9AFBVV95cUxOREMwTE9kRWdLZHVQNzRxa2FqVjFjbDdsVGxiWm9heGxhSWF6c2JpR25kSUZzbWozbHVudTRRTHVadUlBVWd0N0hOVXVxS1ZrWVdYb19MeXBZblpOSnpGX1FtSGRHX1FjdUxiaDN4ZWtPTHhhcEZYaE9JMHlMeWx0aWZ4VHNVZTNRaDhFRmZmWEVua2NxdWFqZWlvRWszclYxZ2JHQV9sRFBEaC1kQ01LME9YSzdlV1pqd3l6VUhwRUJXYmVISFl3bEk4ZDNqejJkNXlmdkE0NHQxekt3YmZNNVc3aDlZbVhrU1Q2a3FsOGV1Z2lD?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report - The Hindu",
+      "newsletter_summary": "Nvidia CEO Jensen Huang has faced fresh scrutiny following reports and congressional appearances where he acknowledged personal relationships. The disclosures have prompted widespread media coverage and discussions regarding executive conduct among major tech leaders.",
+      "deep_dive_audio_script": "Nvidia Chief Executive Jensen Huang is facing heightened public and regulatory scrutiny following recent media reports regarding his personal life. During legislative appearances, questions regarding executive conduct and personal disclosures have added complexity to the tech leader's public profile. While Nvidia continues to dominate the global artificial intelligence chip market, these developments have drawn intense media focus from financial analysts and lawmakers alike. Corporate governance experts are closely monitoring how tech conglomerates manage leadership transparency amid mounting public attention.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWJPeFBsR3JZZFpHaG4wNGZGMURKODVGcXdhQ3gxbTl0eTJPblJpV294MGYwZkFFSzVmOVF1UUFTSGt2cldkS0Q4NDlMSWo5b3dHRldlbHZTUGFqZDg2emdMelJWc3R5VnBOdVdIeXJnT29CMmtIUEVvNEJxTjFVenZlRHd1ZTZLWHpHUWNIZzJvR0JQeDdWSTB0ajBNUXNMVFBMWnlLRy1JMngtd0VpTGE1dDkySzZuZUVCSXB4OVNKUVZSQk4xSE55WUdfNm9hTHfSAdgBQVVfeXFMTi1SMG9hUktnM3hxN2R6M0NOclpyMHB6VkkzVWVQcnZabWkxVlpFQXJnRmthbmNGNGpPaVhfRmJPNy1mWDN3UC1lMlVLRmlJeXJ0Mm1lMXR4dWtna3FVVDRGMkcyTk4wWHRoejRxTklfOHhkMUgwVEpvWHBLOFI1YVlfWXRqU0VLT1V2dFN3Uy03WnRaRXpPN0gyZUZQS2wxMTdGVTIzVGZvcjdBZkZ6QklGUnhrUThjajJSMlNodnB4cWpReWlIQVVrQ3VVdnZwMDVqeTk5bzVa?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20 - The Guardian",
+      "newsletter_summary": "US President Donald Trump stated that American policies on artificial intelligence guardrails will depend heavily on actions taken by China. The remarks were delivered during high-level discussions with President Xi Jinping at the conclusion of the G20 summit.",
+      "deep_dive_audio_script": "Artificial intelligence regulation took center stage during bilateral talks at the G20 summit as US President Donald Trump met with Chinese President Xi Jinping. Trump indicated that future American attitudes toward strict AI guardrails and global safety standards will directly depend on Beijing's policies. While European leaders and tech experts have warned of potential risks requiring immediate international frameworks, the US approach remains tied to competitive dynamics with China. Industry stakeholders note this geopolitical linkage could significantly shape how cross-border artificial intelligence development and safety protocols evolve over the coming years.",
+      "source_name": "The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2ZqcGhsVUF2UEF0aGIyX3FNSlhmZFg3ODVwOEo2ekJrWFN6ZVZYNEc4ZzZsU0ttdmtRbU13eVNEN3hab1Zud2NmQUlqMTc0V1ZFUFNhMEhvaGxOSnZXNHlPb1ZEWDhkTDF3Unh3ZTVYQU1KLVhtTDjjMTRFTHFOVEVBQjEtRjBaeWZOczd4ZWVUaWhiU2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "G-20 Doral Declaration reflects Indian positions: Foreign Secretary - The Hindu",
+      "newsletter_summary": "India's Foreign Secretary stated that the newly released G-20 Doral Declaration successfully aligns with key Indian policy positions. The final document addressed critical global themes, including debt sustainability and counter-terrorism measures.",
+      "deep_dive_audio_script": "India's diplomatic delegation has expressed strong satisfaction with the outcomes of the G20 summit, noting that the Doral Declaration accurately reflects core Indian positions. Foreign Ministry officials highlighted that the final consensus document effectively addresses critical international challenges such as sovereign debt distress and global counter-terrorism cooperation. Despite initial diplomatic friction and debates surrounding regional conflicts, the final text managed to build a hard consensus among participating nations. Observers view this outcome as a diplomatic success for India in multilateral forums.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbkhsd1BuR253UVBzNDFrNWNERTlyZ1owR0t0MW9IUm04U3JLdHpGc3U0cjluYmtPSXlzMkRPVEMxb2Z1Y2NjenVtaktoT3dTUmMwVUtESG9BeEVZaDJnel9JZUFRdFpjblB2NC1jZ1RQNy1kS3dodHBfV1ZjSWtjenFDeDN1dnRkcmJJVmhYZHZpbUVaT1l4ZUpCRHB1ekFocFB1R0RuZ3dYbEFFNk5KNEE2NzVHZTJUeEEzUtIBwwFBVV95cUxORkI0RWJlYlBvVzdCdG91Q3cwLUdkdU8wVUpLQkgxNFh2SzRXNGNROHRFc3Juc21selhuQWxNRE0yNXZucllVeFd1UFEyVkI3V01WdkxGeVZWMXFlYm1tSlBobmZQUGFWM3lVV0VnQmRRREJVMnp1QktsenByN1VNZ0lnUlJvTWcwa01ocHhBRWFtbUFKNlBxVlM5U2l4R01JSjRZZFIzOVJOb0xEU0gyMlcwM3dsbnRJQXQ3b29rMzRvWTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "The annual G20 Summit is taking place at US President Donald Trump's South Florida golf resort, Trump National Doral Miami. Throughout the golf resort, Trump's name and image are on full display, such as the grand ballroom and the gold statue that welcom - Instagram",
+      "newsletter_summary": "The G20 Summit is being hosted at US President Donald Trump's Trump National Doral Miami resort in South Florida. The venue features prominent branding, including gold statues and grand ballrooms bearing the president's name.",
+      "deep_dive_audio_script": "The venue choice for the annual G20 summit has drawn substantial international commentary, as world leaders gather at US President Donald Trump's South Florida property, Trump National Doral Miami. Throughout the expansive golf resort, presidential branding is prominently displayed, from the grand ballrooms to prominent gold statues greeting arriving delegations. While international diplomats focus on high-stakes economic and security negotiations, the unique backdrop of a private presidential resort hosting a global multilateral summit has remained a major topic of discussion among attending journalists and commentators.",
+      "source_name": "Instagram",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11VVowZVpyWjJ1cHcxTDZWT2N3WXQ2bVdEUHV4RldPWEQzNG8ySTRrc20zX1VTQXctYWZDTG1WT00tUFBEdDI1SUVnY1dzZExCVHg1b3l3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Stock Market Crash LIVE: Sensex drops 600 pts, Nifty near 25,700; PSU banks weigh - Business Standard",
+      "newsletter_summary": "Indian equity markets opened significantly lower, with the benchmark Sensex plunging over six hundred points and the Nifty hovering near twenty five thousand seven hundred. Public sector undertaking banks and financial stocks led the downward pressure in early trading.",
+      "deep_dive_audio_script": "Indian stock markets experienced a sharp downturn in early trading sessions, with the benchmark Sensex shedding over six hundred points and the Nifty slipping near the twenty five thousand seven hundred mark. Financial institutions and public sector banks faced heavy selling pressure, dragging broader market sentiment lower. Analysts attribute the correction to weak global cues, sector-specific regulatory concerns, and localized profit booking. Investors are closely monitoring support levels as market volatility persists through the morning session.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdTV4bElPZVFzYUhSYmRwcWN2MmhrUkFnRVNRZVRNZm04QTdualZCSWNzNl9qTjcyWGdDU0JlY0VfU1BpMGNaMWR3Mmljc1N5T3ZqN1Q5b2U4ODh6aE9lZVo1V3gwMGMzT1I1aloxQ1EweUZGVWN2U0g4b3lvaDFWSS1MYkxnTzY5dW1zVnJEVzRpSmczWDBMeERjWkJJbV9RWWF1b25haDN5Ynp6emJuSWVCdnNtVVJzNnRtUnhQYW9URmlTTzFESTQ5U3lxQWdKdWVhNUdZNHdHc2wya0NVbmxLVnBLUlkxU1VIRnJRWWNuOHpPdnfSAfsBQVVfeXFMTkt6OW8wUmM0VjYxRkY1eHRVOXN5WEtVMThOajJFb2FCWi16dzJRTkFaYWJXX1lrR0xxZWx0Tmt0UlRObkNhMVlreVVzNkRtSXZNMkJ2YTl0ZWlsY0VZV2F4TkYxQU9XejFYbFZjS2I4Qjk5ODlPcFBJMzFiOHRfWWdMT3N0SFhfUnJUTUhxMzRhbjVGSkhFc2sybFpuVTFYWFQ4bTdFSDFQUDZ3bUxvc1lUTGp0VDgxLVA4Mm50Z01MR3ZJTkl1Y212VW5RcEZMM2VJb3V3RzRNRHBvUGlKVmtBanQzQWkwZUc5Vms4WkJOazNSb3h1d2FGYkE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Explained - Why Bank of Maharashtra shares are down 11% on Wednesday - CNBC TV18",
+      "newsletter_summary": "Bank of Maharashtra shares tumbled eleven percent following the Maharashtra state government's announcement of a comprehensive farmer relief package. Investors expressed fiscal concerns over the banking sector's exposure to agricultural debt relief measures.",
+      "deep_dive_audio_script": "Shares of Bank of Maharashtra witnessed a sharp eleven percent decline following the state government's announcement of a substantial drought and farmer relief package. Financial analysts point out that investors are growing cautious over potential asset quality pressures and financial exposure stemming from large-scale state agricultural debt waivers. While the relief package aims to support distressed farming communities, banking stocks have reacted negatively due to immediate fiscal implications. Market experts are analyzing how this policy announcement will impact similar regional lenders in the upcoming quarters.",
+      "source_name": "CNBC TV18",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSEJFTE9EUEk0WENzb2d4TFhGYTBUVENwNG4waGdFY3h5dVg0N2x1ekJ5anBrWHJOVlRMbk43U0U2Z3VMX01aRHdqaWE2YVE5TGRYTkZ6eERjd0U1YURBQVlnSGtoN2QxQjItemFaQlBPMzRvUklfdFBxS0w4LWMwSFM3cUthSU9hM3hqWC1zLTJmS2lyRl9fQmZ0TmJTLVZzSDlOSGxuYkVXOUVtRG4wODBVcjRQZ0M4T2NKb1dNYkZlMVlzRnNhcndNZkpqQlplUVlrSmhVbGVDcjhURDhSSXN6QTBWNFhia3fSAe8BQVVfeXFMTmNfT3k4MXpXajV0R1RfVXR0b0Y3RF9lbjQwWWhVYURHMXNPVUVLcWkwWk0zZy1Qck45VlFPZzRLcm9iTG5KX2IzZDJ6SmhycG8wZ3hFbWk4M01CR3E4X1ZCNDZsbGF6TVNPbjl4N3MzVlpjTGpQMjZQbm13S2Z3LWRvcXdaMzRWHpiQ1o1a1U3d2M4ZDBPbmdtekJmeHRrcDI5bGdXSmpjWFhQaUhrRXgxOE55T0VuRXV3eTROeTlLNDY4ZHRaekMzSGg5WXFibUNJXzNZMlpUZHdiR0h1T0lYVlpXUjRNcHU0OUNvdXc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "Corporate Style",
+      "headline": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows - Reuters",
+      "newsletter_summary": "IT major Infosys has revised its hybrid work policy, eliminating the previous three-and-a-half-hour rule and mandating a minimum of six daily office hours starting January first. Employees will face stricter attendance monitoring under the updated corporate guidelines.",
+      "deep_dive_audio_script": "Indian IT giant Infosys has issued a revised internal memo announcing a tightening of its return-to-office mandate starting January first. Under the updated hybrid work policy, the previous three-and-a-half-hour daily threshold has been replaced with a mandatory minimum of six hours in the office. Employees will be subject to stricter attendance tracking as corporate leadership pushes for greater in-person collaboration. Industry observers note that major technology firms are increasingly rolling back flexible remote work policies implemented during previous years, favoring structured physical workspaces.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "'Greenland is ours, forever': Trump makes stunning claim, thanks Denmark & Nato - The Times of India",
+      "newsletter_summary": "US President Donald Trump made a striking assertion during G20 closing remarks, declaring that Greenland belongs to the United States forever while thanking Denmark and NATO. The statement immediately drew international headlines and diplomatic reactions.",
+      "deep_dive_audio_script": "In a striking statement during the closing remarks of the G20 summit, US President Donald Trump asserted that Greenland belongs to the United States permanently. Trump publicly thanked Denmark and NATO during the announcement, which quickly drew sharp global attention and diplomatic reactions. European officials and international observers have expressed surprise over the claim, noting its potential implications for Arctic sovereignty and transatlantic relations. The declaration adds to a series of bold geopolitical pronouncements made by the US administration during the Miami summit.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTFlFeWRHVFZmU29PT1ZuZ2NHWkgtVS1hMzlmNkdsc0NEY3IwSVZWeDV3OXhmWHZIMzNBMmZzMFB1LThZZHJTZlA2RmVwTU9VMGdNYldUb29adXg5aFdVWUozTEQ5dkdlZ2pEUm9DanREdGVIVkVSN2N5NDg1RHpwNGhxbjFCLVVKdjc0VXdmSkFhQjdiTklLaGNqa2EyWVZkVkZmRnhkZy04ZWhJdlQyUTNIMXoyRDBNYVIzVU5GM2xXMTJsaDI3eG9BaHVfaV9QR2NDWE9WS2p5ZXc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Lavrov says Russia found common ground with US, but European views uncertain - Reuters",
+      "newsletter_summary": "Russian Foreign Minister Sergei Lavrov stated that Moscow found significant common ground with the United States at the G20, though European perspectives remain uncertain. The remarks followed high-profile social engagements between US officials and Russian delegates.",
+      "deep_dive_audio_script": "Russian Foreign Minister Sergei Lavrov stated that Moscow successfully identified common ground in discussions with US officials during the G20 summit, though he noted that European diplomatic views remain uncertain. The remarks followed widely circulated photographs and reports of casual social interactions between US administration officials and Russian delegates at summit events. While Washington defends its engagement strategy, European allies have expressed caution regarding direct diplomatic alignment with Moscow on regional security issues, highlighting ongoing divisions within the Western alliance.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0pTc2JiLXpwN3VJakMwOUEtN2ZRR0VPUEZGN2VmUnA0aFhZLVJ5NmtQRnlsU3FuUnlCU3gwaUdvWEpFdWlfSzgxWWJUbFFYVU9ZVU9kdnltY1p0MUdTRUNENHVMSnIzdTRnc3NNUlZWSnhtUF9tSU1MdWk0ZUx6cmlYZEpKVUpFZkhocW1HeTJUdkFfcUl3RGU2VFRZZTF6Qlg1NXlIbDlzTW1aNVJ2Q0lkOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20? - Al Jazeera",
+      "newsletter_summary": "US President Donald Trump expanded the strategic Asia-Europe trade corridor initiative during the G20 summit. Regional leaders signed supporting declarations to boost Eurasian investments and infrastructure connectivity.",
+      "deep_dive_audio_script": "Global trade corridors took center stage at the G20 summit as US President Donald Trump moved to expand key connectivity initiatives linking Asia and Europe. Regional leaders, including Turkish and Central Asian officials, signed declarations backing vital transport routes designed to enhance Eurasian investment and supply chain security. Analysts emphasize that these trade corridors aim to diversify global shipping lanes and reduce reliance on traditional maritime chokepoints. As international funding flows into these logistics networks, participating nations anticipate a major boost in regional commerce and industrial growth.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOXUzWmM0WmlTV1RoLTd0d2RLV0RMUVQxWUJMYndnUlBzYVNhZzNLWGRyUWM0MkN1ZEl4alBwT28xRm1mSlVvMXdjU25pRUJXSGNVU0FvdElfREthLVNTdDNRaEJDQm14WExUTTNJWGRXZTM3Z0ZOMnpWcmoydFJ1Z095QkxxOHlUTzBCVkRPTlQtUVA5VHJkTTJ6NmpacWdfZjlSQ2xRMGFPekhSWGpPdkJ30gG3AUFVX3lxTE1jNlhHUE9lS19vVmtCamluNnhyRkg4ZnRPNkR2WmdPQ01FekNKLXZQZEloOXlLd0FNNndjZlZpWmV5T3doeGJFT1BZN2ZpUnBSVVpRdWVGODI2NFd1W1NaVk9aUk5VM0JmY2N1NkFvdmhkQmFNSHVrcnJjZFhFemxXcmhWRTVRNDIzLUd2SHVfS1hNZHZDNzZvYlVQU1BoNVdoRllnb3V3TklNbS13cW5scVdNMXZ5Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says - Reuters",
+      "newsletter_summary": "Separatist militants in Pakistan launched coordinated attacks resulting in the deaths of ten civilians and one soldier. The violent incidents occurred just days after a major security assault on the Barrick gold and copper mine.",
+      "deep_dive_audio_script": "Security forces in Pakistan are responding to a wave of militant violence after separatist fighters killed ten civilians and one soldier in coordinated attacks. The bloodshed comes just days after a high-security assault targeted the prominent Barrick mining project, highlighting escalating security threats in the region. Pakistan's military has launched extensive counter-operations to track down the insurgents responsible for the violence. Regional analysts warn that rising militant activity poses significant risks to foreign investments and local stability in key resource-rich provinces.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "Commercial oil tankers have resumed operations through vital Strait of Hormuz transfer hubs despite ongoing geopolitical risks and recent maritime incidents. Energy markets continue to monitor regional security closely as vessels navigate the high-tension waterway.",
+      "deep_dive_audio_script": "Commercial oil tankers have begun returning to key transfer hubs along the Strait of Hormuz despite mounting security risks and recent maritime attacks in the region. Energy shipping companies are balancing severe geopolitical tensions against the critical need to maintain global petroleum supply chains. Recent incidents involving naval mines and targeted vessel strikes had temporarily paralyzed traffic, but operators are cautiously resuming voyages under heightened security protocols. Global oil markets remain exceptionally sensitive to any disruptions in this vital maritime chokepoint as traders assess regional stability.",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDlKTFM4N2lCS2c5TDFjclJyRGFUMUpDc1VXc1hqdFE3Z2MxS2FqenJORFJfa1duRHQ5cncwM2hUMmlZUmJ0NHRQaDI2VHRSVVBIcWhuYi1xQjBDc3BBM2dPamtOb01xRVRUd0h4cFU3NkpXdlF6S0VkR3ljelV0YWxSSWZLcFJYa3VsaXVBWTgzNUhVZE9qcGpRei13U0gyeTRSeUlYMzdaallBdURkOThEQVlqVDc5dFpHbkJB0gHDAUFVX3lxTE1mWElFVWxIT3FNeERXWkhXUy1JOUJpRHFJVFFHQnRnZVVzd0V0ejNJMjA1LTNVbTV6MmJKVU14Z1V1QU9QU0g3OGJRQTMxeHgtcGMwZ2RfdEUxMk1FNXoxTjZuc25tTVppdE1MTFhGYUxKYUVmaDRhZDBSQ0pUcEVwX014ek16bGktUTJ1RUd0OUZnSDJQeGc2amhUM2hKcVkwMG02Z0VoOTdJdW5wSUFXQ0dWeGVib3FUQ21ZUTlsU0x6dw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks - Al Jazeera",
+      "newsletter_summary": "Following a deadly targeted shooting at a Milwaukee mosque where a nineteen-year-old gunman killed one volunteer guard and wounded another, US lawmakers have sharply condemned their colleagues for Islamophobic rhetoric. Thousands recently gathered for the victim's funeral as political leaders face mounting pressure regarding anti-Muslim hate speech.",
+      "deep_dive_audio_script": "In the wake of a devastating tragedy in Milwaukee, United States lawmakers are openly condemning their peers for fueling Islamophobic rhetoric. A nineteen-year-old gunman recently carried out a targeted attack at a local mosque, leaving one volunteer guard dead and another individual wounded. Thousands of mourners have since gathered to attend the emotional funeral of the slain guard. Public figures and commentators are facing severe scrutiny over how political discourse contributes to such violence, prompting urgent calls for accountability and reform across the nation.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMXdRVGU2Ync5QjF5U0xoTW1mbXJQNVRLWWxPaWR0MHNBLUhCeTR6SjJWUUFhMVh1VHg5WG1PQzNyQllTWHFvZnFoNzZqUlFKX2h4MGRPZ1VGRXVDSnF2N1hucFhHNU5HdmIzekNOMFp1b0Y0WUlCcUIyRW5oOGJlX0tFVk1EWU1MVEtmUEhTX1cxUl9EMGIxUFlPdHg3YnpQOEVXM3Z5cHZvR0Jlc1BiZ1lB0gG3AUFVX3lxTFBpeFlFZFFOcHpqUS0xemF5ZmJnZ281NnVNSl85ZFBTQkVhMHlXQjZMak9YZXJqYWducDBYTWhES2JTNGdTWGl5SGgzOWo3X3hTWVhJTGhGa3R1ZWpnSmxUQnJnVXJ6RDhrcm1rMUJJVTVIVXlJY3pxYmZjV1BFemRtWFNac2ZucG9jRjZfZWxiTjNheXhVQTlkSTd6a0JRS1ZqVnRaWDhCUHUyNTVRVE1iVUxfV3ZQSQ?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 14
+  "new_stories_count": 21
 }
