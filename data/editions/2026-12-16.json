@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-16",
   "date_label": "December 16, 2026",
-  "edition_tagline": "Comprehensive updates on G20 diplomacy, global trade pacts, Supreme Court developments, and markets for the evening edition.",
-  "master_briefing_script": "Good evening, and welcome to your evening news briefing for December sixteenth, twenty twenty-six. We begin with domestic politics, where opposition leader Rahul Gandhi launched a sharp critique at a Punjab rally, accusing Prime Minister Narendra Modi of risking Indian farmers' livelihoods through a newly negotiated United States trade deal. Meanwhile, at the G20 Summit in Miami, Prime Minister Modi outlined India's vision for energy security, fossil fuels, and artificial intelligence, inviting international partners into the country's nuclear sector with a target of one hundred gigawatts by twenty forty-seven. In international trade developments, reports indicate that India and the European Union fell short of agreeing on an investment protection pact ahead of their scheduled free trade agreement signing. Concurrently, a trilateral meeting in Miami involving Prime Minister Modi, Australian leader Albanese, and Canadian representative Carney established a concrete action plan to deepen cooperation in artificial intelligence and semiconductor chip design. Turning to judicial matters, the Supreme Court expressed strong disapproval of the Tamil Nadu government's silence in the Thiruparankundram deepam dispute, ordering a detailed analysis of WhatsApp and call records of local officials. In Bangladesh, safety concerns mounted after three Russian workers died at a nuclear power facility within a ten-day span, bringing total fatalities to fifty-one over nine years. In New York, fresh video footage emerged detailing the moments before Chinese chef Jacky Liang was fatally beaten on the city subway. In financial markets, Wall Street firms lowered their targets for Nvidia as the stock hit new lows, erasing major gains from previous cycles. State Bank of India introduced updated returns for its Sapta Nidhi seven hundred seventy-seven day fixed deposit scheme, while domestic stock indices closed lower as FMCG, IT, and banking sectors dragged the Sensex down by one hundred forty points to twenty-five thousand nine hundred. On the geopolitical front, Israeli military figure Gadi Eisenkot assumed office as the new prime minister, and Nithya Raman officially took charge as the mayor of Los Angeles. Finally, Saudi Arabia intercepted multiple drones near Riyadh amid heightened regional alert levels.",
+  "edition_tagline": "Morning briefing covering global summits, market plunges, and major rescue operations",
+  "master_briefing_script": "Good morning. Here is your briefing for December 16, 2026. Beginning with local developments, the Army has joined rescue operations at the Asansol coal mine accident site in West Bengal, where the death toll has sadly risen to seven following an explosion. Moving to international trade and diplomacy, India and the European Union have failed to conclude their investment pact to coincide with their broader trade deal during Prime Minister Narendra Modi is visit to Brussels. Meanwhile, a diplomatic storm has erupted over a leaked UK ambassador memo describing Donald Trump as more of an angry bird than a lame duck. In lighter G20 moments, Italian Prime Minister Giorgia Meloni shared a viral selfie with Prime Minister Modi, reigniting online chatter. In domestic politics, thousands of tribal protesters stormed the Chhattisgarh Assembly demanding a 32 percent quota and forest rights, forcing the winter session to adjourn sine die. In corporate news, an ex-JPMorgan banker facing sexual abuse claims has been found to have made similar allegations previously at Morgan Stanley. Turning to the war in Europe, Russia and Ukraine have agreed to their biggest prisoner swap of the conflict in Belarus, involving five hundred soldiers each, even as Vladimir Putin defended the conflict at the G20 summit and Volodymyr Zelenskyy stated he is willing to step down if it ends the war. On the markets front, Nvidia shares have plunged fifty percent from their peak, dragging down technology stocks and erasing forty five lakh ninety nine thousand five hundred crore rupees from US stocks in just thirty minutes during the Miami G20 summit. In other corporate and legal news, Skoda Volkswagen lost its court challenge in an eleven thousand five hundred twenty six crore rupee customs case as the Bombay High Court refused to quash the multi-billion dollar notice. Finally, President Trump signed a major trade agreement with Vietnam following earlier trade deals at the summit.",
   "stories": [
     {
       "id": 1,
@@ -212,8 +212,162 @@
       "source_name": "The Times of India",
       "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNcnhsWnI0dmV6Y3NmV2RUWnEtVXAxdmVhcnpzVTlXVnVaOElLNldwaG9pTDFHaEdDQ0ptMHBrSUxLM25KRGpIdkNGNWtWYm5zaFRaSVY5djFiaU5FWVBjNTAyYk5xbkxZUFU0RjQyYnlkNUs1Uzc4dl94ZC1wWVQxSTgwMmRudmNyUFpOTmRFUGNQUDIzY1Y1T0w3b2F1bmtFd1ZyMEJqNUFNc2tqbjI5aWZYOEZlbTZmMjFnWTFoMEtfanVGVVljYThFLWRxbV9kYlFJWmpMRnRzaEN5Rl9uWjlmcVQ4YWZ1akhVU1RfaFNLZXhCa3dyTGlONmtXU21iSWhfV25Jc09JcW5nX082WEZlRk1oSWd1clZ3bWk2VURKNkdl?oc=5",
       "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five - The Hindu",
+      "newsletter_summary": "The Indian Army has joined rescue operations at the Asansol coal mine accident site in West Bengal following a fatal explosion. Officials confirm that the death toll has risen to seven as rescue teams search for dozens of miners still trapped underground. Operations have entered their fourth day.",
+      "deep_dive_audio_script": "Rescue operations at the Asansol coal mine accident site in West Bengal have intensified significantly with the intervention of the Indian Army. Following a severe explosion deep underground, authorities have confirmed that the death toll has climbed to seven, with scores of miners still trapped inside. Emergency personnel are working around the clock in extremely hazardous conditions to clear debris and locate survivors. Families and officials are closely monitoring the situation as the rescue effort enters its crucial fourth day.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSlFqdVVOMDRQaDFCZ3UxdzJmaE12VnZUTkloZTVZcmZLNllFcC00aFlxaGZLdmM5UE9PLWF4T0x2MGxpT093blUxRngzQ3YzV2NRR0xvYlpiNnF3enJSTTYycUpGZWNFQ3hpX2VpTmplNVJGOVlIVnJiUEh6MVVLZW1kOEcxeFRwRVZvWUI3dm9UVmczWjltdi1SeG94RV9MTGlDSlk3ekdxZFJPajgta3Q3SUh4QkNYRk5XcEw0UGphNmNySGFzd2FrempqZHVPZHlDdzBaclM1N1h0bUR6U050Ykc0UHMzY2tRaDNFeFNIeVlxRXNaVkxPbWRxNUVJNkdETA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "India and EU fail to conclude investment pact to coincide with trade deal - Reuters",
+      "newsletter_summary": "India and the European Union were unable to finalize an accompanying investment pact to coincide with their broader free trade agreement. Prime Minister Narendra Modi is visiting Brussels following a US trip. The overarching trade deal aims to slash tariffs on a vast majority of Indian exports.",
+      "deep_dive_audio_script": "India and the European Union have fallen short of concluding a crucial bilateral investment pact that was intended to run parallel to their landmark trade deal. Prime Minister Narendra Modi arrived in Brussels following his high-profile United States tour to advance strategic ties. While negotiations on the broader free trade agreement continue to target significant tariff reductions on Indian exports and open up a massive consumer market, negotiators were unable to bridge final gaps on the investment treaty.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjFlNzhUOXRQSDk0d3RWU3hITXduQ1F3d2ljOFREc1owRjVwN0pGNkNnb3ZXa3UxbWcyelBzSVhpdnlJalJ3SDBTR2Q1Xy1keE1jdGhXVXZrNUhYaE9UQXhIeEhlOWxWWTNHaW1nT1M3MTFGRDE2eHVHWjNqOTZ1ZjQwMFd0clNWbGlLRnAtNVliSEh0eVdhbnBfc19PTzh4cmlLUWtRaGh5aXBkWEswNA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'More angry bird than lame duck': UK ambassador's memo on Trump sparks diplomatic storm; US prez reacts - The Times of India",
+      "newsletter_summary": "A leaked diplomatic memo written by a UK ambassador describing Donald Trump as an angry bird has sparked a major transatlantic row. Prime Minister Keir Starmer's office has launched an official inquiry into the leak. Trump has publicly responded to the remarks regarding his geopolitical stances.",
+      "deep_dive_audio_script": "A major diplomatic storm has broken out following the leak of a confidential UK ambassadorial memo that characterized US President Donald Trump as more of an angry bird than a lame duck. The memo also touched upon Trump is relationship with Vladimir Putin and its impact on peace efforts in Ukraine. Downing Street has swiftly launched a formal inquiry into how the sensitive document became public, while Trump himself has reacted to the contents during global engagements.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX2ZtM01aLWVBTzRJWktQMmdsNlE5Q2REcXdzTS0tcXlzVmlBSml2X2t1ZzZtd1RlbXpMYXA3RlFUMld3S0lMRFBwcUpBeVNIbV9MS3I4YjBwaHZ6QkNRUWJ3SXRzMmVXWVg4X2UwTVJSbzFMejNIM0ktZkw5emtVWGpSNURyZ0tMb0ZkQm5QX19JWjRiakM2ZjN1Q3pvUUxSSjFaRlc1YzlWWmpEZkRPbV9aVkpfMDZvdk9vZ0tURVp3R2ZIdjZiTkFJcG1qeG8xMXJMTm9xeWwtWGthZU1sbFRUeFUxRFBaem9ZZDU5MTNfRGJMdDBKd3pjYnpEdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Strong bond of friendship': Meloni shares selfie with PM Modi from G20 - Moneycontrol.com",
+      "newsletter_summary": "Italian Prime Minister Giorgia Meloni shared a selfie with Indian Prime Minister Narendra Modi during the G20 summit. The photograph has quickly gone viral on social media, reviving online conversations about their diplomatic friendship. The lighthearted moment caught widespread public attention.",
+      "deep_dive_audio_script": "The G20 summit has delivered another viral internet moment as Italian Prime Minister Giorgia Meloni posted a warm selfie alongside Indian Prime Minister Narendra Modi. Captioning the image with references to a strong bond of friendship, the post immediately ignited social media platforms worldwide. Observers and digital commentators have embraced the return of the popular online pairing, highlighting how personal rapport between world leaders continues to capture public imagination during major international summits.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbkdjSTVhdmdZRnZhTFI4cDZiU3ZoV3Z4dWdaWmJlVFR2cFoxV0hfV1puZG1OS2pYX0ZtUTl1NzdVcEtYUDF6RGpTYnFJMHliOFUwcUhhaDBZZVhDT1NJeVBqSHd0ZFFQVmpWSDV5YmVXbFdBVWk1X21yMHFPT2xBTEhWN1JkMUtMUGk1LU1XMUxkX3lGdEhKdkNxLVRRcDVOb2hsQlMyZFFVdDY4ZGhoVGFjS0lsV05yaXUzUUtTQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Tribal protesters storm Chhattisgarh Assembly over 32% quota, forest rights; winter session adjourned sine die - The New Indian Express",
+      "newsletter_summary": "Tribal protesters broke into the Chhattisgarh Assembly to demand a 32 percent job quota and greater forest rights. The demonstration resulted in damaged furniture and microphones, prompting security forces to whisk lawmakers away. The assembly is winter session was subsequently adjourned sine die.",
+      "deep_dive_audio_script": "Chaos erupted at the Chhattisgarh Assembly as thousands of tribal protesters breached security and stormed the premises. Demonstrators were demanding the implementation of a thirty two percent reservation quota along with enhanced protections for local forest rights. The protest turned volatile, resulting in damaged furniture and disrupted proceedings before security personnel safely evacuated lawmakers. In the wake of the security breach, legislative authorities announced that the ongoing winter session has been adjourned sine die.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORWlWNGVuSkJyVXZCVWhGeTNrSHU3cEc0cWtKNGhhS3NFdEVqZ0R1dmZPdF9jV1lxbEFKaUhuS19kY0JmRGpRQmFOM1A4UFV5djBMYzNkWEhRVUc4X3ZRQlJZdW5aZUhGUEZ6UzJEWVBrdWI3QUJKSzNjNjBmVXR0TzZxdUkyT3oyOUhOMHhtVzJWTE5heHNNenlWYXMtUzZ0bXBKT1FPZjY4X0hhSU90MHIzUG5tLVdCbGE5Ty1PQW9iZE5NeExjUjFwaEdxT0pLY2M5TkxB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Ex-JPMorgan Banker Had Made Similar Sexual Abuse Claims At Morgan Stanley - NDTV",
+      "newsletter_summary": "Legal scrutiny has intensified around a high-profile harassment lawsuit involving a former JPMorgan executive. Reports reveal that the accuser had previously made nearly identical sexual abuse claims while at Morgan Stanley. Defense lawyers are presenting these prior allegations to challenge the credibility of the current case.",
+      "deep_dive_audio_script": "A high-profile sexual harassment lawsuit involving a former JPMorgan executive has taken a dramatic turn. New legal disclosures reveal that the accuser had previously lodged remarkably similar sexual abuse claims during a prior stint at Morgan Stanley. Defense attorneys are now leveraging this pattern of allegations to question the credibility of the current legal action, drawing intense scrutiny from financial industry observers and legal experts alike as the case moves through court channels.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVEZUXzFCUlB2SzhQcm5FREl4ZXdGQmVMX3ZLNm16cEN3NGlyWkFqSVZqeHJGMEhjTW44SE9yVmFXOUw2bXlvNG02SVZHam5SNHdReUJQX01mOXBXQmdLQld0YUg2cjhUWDNISms2Tzc0YjJSSm5zNVF3bnc4Z3FQd2doVkQydmpmd2JvY3NEWUdSSzFTcm9nc0dlYXcyRFR3TVFRa0lvY29IeUpfdkJ4VEpzM28?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Russia, Ukraine Agree On Biggest Prisoner Swap In Belarus Amid Ceasefire - NDTV",
+      "newsletter_summary": "Russia and Ukraine have agreed to conduct their largest prisoner exchange of the war so far. Five hundred soldiers from each side are being returned home in a coordinated operation hosted in Belarus. US presidential envoys are slated to travel to the region to observe the ongoing exchanges.",
+      "deep_dive_audio_script": "Moscow and Kyiv have initiated their largest prisoner exchange since the conflict began, facilitating a swap of five hundred soldiers from each side on Belarusian soil. The coordinated release represents a significant humanitarian milestone amidst ongoing diplomatic efforts and ceasefire discussions. International observers note that US envoys are scheduled to visit Belarus to monitor the exchanges, signaling renewed diplomatic engagement as both nations navigate complex negotiations to find a path toward lasting peace.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTkJoMXhIME9yd3JJbTgtVzFUV253X2wxS2ZFWHIxN0pKUHZZYnBQUEpZVGZFLTlSdEtjaGRXdnd6YzZXa0JiSFgtc3Z0N09rUnlhOG4zbjZWbUlEYlpZRVl2eTNSdUpqem9hdnhFWkZNeUkxbmdndjhXWk1IVzVDM0Z2WmU2REtVTGZWcUhaN3ZNdnhwWmhyQzBLSExMd0dJV1BUUlUxRWdiRUJPNmR5cld30gG6AUFVX3lxTE9Hdmc2VjdfQlZ5b1RhaW1FN1R3X0hERS1tVl9uUFNId1dqal8zVnFUcTFvTEhNUEQ5Q0RBNmM4bFpDdGtNZ3lIRHZGTmZEZXN2VFlMNjVzQ0hkeTZrQmkycjdBb3M5c3MwRHlnWlVXcWZ4X2kwUExHLXlJREtOeEV3Z0pvUDZjdFNCWHJOYS1VVTV2MWkzSy1iZ0wyUUpBdk5NNmk5Mm9oZXpmUTZOWTIwemZQM2NYRXBOQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions at G20 summit - The Times of India",
+      "newsletter_summary": "Russian President Vladimir Putin defended his country is military actions in Ukraine during a G20 summit address. He rejected the characterization of the conflict as an invasion while harshly criticizing Western economic sanctions. Global leaders confronted the Russian delegation over the ongoing hostilities.",
+      "deep_dive_audio_script": "Speaking at the G20 summit, Russian President Vladimir Putin strongly defended Moscow is military campaign in Ukraine, explicitly rejecting the label of an invasion. During his address, Putin launched a fierce critique of Western economic sanctions, arguing they fail to destabilize the Russian economy. Western leaders directly confronted the Russian delegation over the prolonged war, creating a tense atmosphere as global economic powers gathered to discuss international security and trade stability.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ1RVelI4SGdtamRIZXJCdnBOeThycTF2RkZtUlAxQlcyQUhxMXRIVUhKbmpnRzRkNG5URkFxRldFWDBJOF84aXdnTFgyX0RoMng5Q0N3X29HVi1KYkUwUDFqUTc3N0tfYkk5UjdTWEFLOUhka1BESDdTRWhnM2JqUUh6UUJILVMtM3RkVk5FZWF4MFlISC12NTlXWTZMLXVqR1NkWWNCRkhtdm9zTzV2dFdRZjgxM3dGYlBWb0ZnWXc2M0ZWSDFFVktTRXUwR0IyOTgzQk9jU2lVWEdRU09ZSFNZTjltdzVZMVVEdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Nvidia plunges 50% from high as Jensen Huang scrutiny lingers over firm - Moneycontrol.com",
+      "newsletter_summary": "Nvidia shares have dropped fifty percent from their all-time peak, wiping out nearly 2.9 trillion dollars in market value. The steep decline reflects persistent regulatory and executive scrutiny surrounding CEO Jensen Huang. Analysts point to valuation concerns and debt fears as cracks emerge in the artificial intelligence infrastructure boom.",
+      "deep_dive_audio_script": "Semiconductor giant Nvidia has experienced a dramatic market correction, plunging fifty percent from its record peak and erasing nearly two point nine trillion dollars in valuation. The sharp downturn comes amid persistent regulatory scrutiny facing Chief Executive Jensen Huang and broader market anxiety regarding debt financing within the artificial intelligence infrastructure boom. With shares closing at their lowest levels in months, investors are reassessing valuations across the technology sector as growth expectations face fresh headwinds.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc2phWHh5OXBhTHVOazM5cVlEYlNpX1hieGtqUnFDM0dRRklrdjNRbWJ2bUhTZlBUakJIazRhV1pnNDJoMXNsMVBHVWpqVFFQWWlLOEhrak5fczhEY3VWZlM5ejRrQkg0UmFsSTRuZDhQOFMyM3JFb2gxS0tCZk80R2FqX2w3cWdDcmhGalp1bS1vZE8yNTU2d3dGaVg5cTJzcTl1UTdJelNQUVFSbTRibWlqMTNqUlJLRDBiMVdCQnpNMW1zd192Nk5tekRuSkFpM3F30gHYAUFVX3lxTE1qakFPckdlNlg4RnZXT3pWRWtFa09yOHE3Z0xrMHp4dVEyRUxzUmZReDc3c1N3bFdWUFBwV0FKVWUxRzU2VXZZZENHVE5ITzFIeHBpVEtqQkdsM05pSnZKNlk5R2hLN3NtYjdNdURreGdrWUZUXzhVZkJ6Zk9JV1hLQl85TWFIWnFfWkh5cjIzN21lLUYyNlo2bzNMZmw3cktERFVFc1pmVlZYNVhscVYzQ1FQNk9McVJQTWNJLVVCX0dYN0R1SDhnOUp1Z2o2M1E1bGV5YUFsSA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "₹45,99,500 crore wiped out from US stocks in 30 minutes | Fall came amid G20 Leaders' Summit in Miami | Inshorts - Inshorts",
+      "newsletter_summary": "Wall Street suffered a severe sell-off, wiping out forty-five lakh ninety-nine thousand five hundred crore rupees from US equities within just thirty minutes of trading. The sudden market crash coincided with the G20 Leaders Summit in Miami. Major indexes like the Dow Jones plummeted nearly eight hundred points.",
+      "deep_dive_audio_script": "American financial markets suffered a historic flash sell-off as an astonishing forty five lakh ninety nine thousand five hundred crore rupees in value was wiped out from US stocks within a thirty-minute window. The steep market downturn coincided with the high-level G20 Leaders Summit taking place in Miami. Major equity gauges, including the Dow Jones Industrial Average, plunged nearly eight hundred points, completely erasing gains for the year two thousand twenty-six as widespread selling hit technology and energy shares.",
+      "source_name": "Inshorts",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVZ1NVphbmVuSUJ1ZzBIdG1xc016R0JONWtSTm5lNE1uQkJhTHZOT19MbWF0ZTVYazloLUliQkY1LWREdFRZSER6MlJ4c2laemFGTDg3amFfd3FGRy1yWS1EM2FYaDFRRm82UldYaVVLbHFYZnBYLVA2cGRfdW5vV3ZacHlZRjgzYjRxcXE1dk9NZjB2UHZ1Tkh2aUc3WjDSAaQBQVVfeXFMUFFsMXhyMGJLaldObTF4SXJOS205dWtxSzNpR0hwQVhYQy03UVJoRzAyUjZpdHZrOUY1bzFPMFQ0U1U5ZzNlVTlLdWItMmFIcnR3cE13NDVvbGxNeS04U0h0NUtEdnMxcVowWEo1ZEhBMFdVdjJWazdqTk1za2Vma0xCMHl6cEZvT1NrN3ZXVEtNWUUzNHZXdFFLVjc5X2hpRXB3NXE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Skoda Volkswagen Loses Court Challenge In Rs. 11,526 Crore Customs Case - Gaadiwaadi.com",
+      "newsletter_summary": "The Bombay High Court has refused to quash an eleven thousand five hundred twenty-six crore rupee customs notice issued against Skoda Volkswagen. The court rejected the automaker's challenge regarding the massive tax dispute. Legal experts have urged international importers to carefully review their classification practices.",
+      "deep_dive_audio_script": "Automobile giant Skoda Volkswagen has suffered a major legal setback in India as the Bombay High Court refused to quash an eleven thousand five hundred twenty-six crore rupee customs notice. The court rejected the company's challenge against the massive tax liability stemming from past vehicle import classifications. Legal professionals and tax experts are now advising international corporations operating in India to rigorously review their compliance procedures and import documentation to mitigate similar regulatory exposures.",
+      "source_name": "Gaadiwaadi.com",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkJLdEctQWp5TDhwR21CT3ZBSjB1S25xQW1OVlhDZURoTGR1MXFIUkg2U0VGQVFJVmlSbGE0Vl9mdE5VelFycU42MHlIOHNCbVZZMVFieWo4dWNBbVdCSVlmMXpTWUFZb1RyZkozMUtOcVYtaUx1ZE4ycEJKR3BYVWZPNllpRXlGVHQ0OHpISEZTUDNlU3NrcdIBmAFBVV95cUxQdkJLdEctQWp5TDhwR21CT3ZBSjB1S25xQW1OVlhDZURoTGR1MXFIUkg2U0VGQVFJVmlSbGE0Vl9mdE5VelFycU42MHlIOHNCbVZZMVFieWo4dWNBbVdCSVlmMXpTWUFZb1RyZkozMUtOcVYtaUx1ZE4ycEJKR3BYVWZPNllpRXlGVHQ0OHpISEZTUDNlU3NrcQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump Says He Wants A Deal To End The Ukraine War, Stressing That Negotiations Require Both Sides. - Forex Factory",
+      "newsletter_summary": "US President Donald Trump stated his desire to broker a peace deal to end the war in Ukraine. He emphasized that successful negotiations require concessions and engagement from both warring nations. Trump also commented on energy cost hikes during ongoing international discussions.",
+      "deep_dive_audio_script": "During G20 discussions, US President Donald Trump reiterated his strong intention to facilitate a peace settlement to end the ongoing war in Ukraine. Trump stressed that reaching a viable diplomatic resolution requires earnest participation and compromise from both sides of the conflict. While addressing broader economic concerns and energy cost increases stemming from regional instabilities, Trump maintained that proactive diplomacy remains essential to halting hostilities in Eastern Europe.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV18zcVUtSElvRjI5NHdyc25mNi10U1ZFSG5oRGREd3E1WjFNN0NDblh2MXBfc2NQSXVOd1JyYWxxbTZIWUtoZ25TdVNhSE9uOEtDTTBKUFJWaTNQSzMweVlHeTV0UUs2MG90NkNwUGJnd05Kd3RNemVyYWk2Y3NjY9IBhgFBVV95cUxObXQ4ejRxaEZDY1pndHlhSzFpVjNnTUdzRWxQbm5Kc2VEWnFRZ3JmanlCdGtZRVhEbmNxbW1KVHFyOHhLMExlNlUxVGtZbTlqTERIU3FELVY2VnVpd3o5N1ZYR3NXc1UxOVdKZHozMHBHZEFQMktyMnNURlJiekFMNm1TbVFVUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Trump Signs Trade Agreement With Vietnam - NDTV",
+      "newsletter_summary": "United States President Donald Trump has officially signed a new trade agreement with Vietnam. The bilateral pact involves significant tariff reductions on American goods entering the Southeast Asian market. The signing follows major commercial deals announced by Vietnam ahead of the agreement.",
+      "deep_dive_audio_script": "United States President Donald Trump has finalized a comprehensive bilateral trade agreement with Vietnam on the sidelines of international meetings. The newly signed pact secures substantial tariff reductions for American merchandise entering the rapidly growing Vietnamese market. This agreement follows earlier commercial announcements by Hanoi, including major Boeing procurement deals and approvals for real estate developments, further cementing economic ties between Washington and Southeast Asia.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUGNwSldEM05SNjY0aXQ5UnlldjVsRHJqNGw0ZWhleE1pcXNjSk0wQUlEQW4talRieDlTb3FHYm9LVnjjZXExOWp0ZTNBNERwN1dsUE1NZXFZMkkxaXFZR1pfb3F1NVYyOTYwQXJYRXA5QWJZM0VBZEx3bV9ndE1aUFBQczZoVExSM1ZraE9jd1BjUdIBmgFBVV95cUxOZFdZUGpZYW5OMG9EOU51LUhXeFNQQTEwQ3JwSEpQVXF0aVk5eXNQb0xteHBzWXZ6Y0RGSTV2VTFhV1d5OVZqa0dmZ2daNGc3a3NleE94LUdVXzNqZnVWcDlxSVIwWmNYOXRLZ05xdWdXZTBpXzExellJbjloejI2MDdIbTliN3NrdWt6cGVSMmxyTWZGWlN3N0dB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Zelensky Says He Is Willing To Step Down If Russia Ends War - NDTV",
+      "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy has declared his willingness to step down from office if it brings an end to the war with Russia. The statement comes as international leaders intensify diplomatic pressure to resolve the conflict. Trump previously urged Ukrainian leadership to consider elections or leadership changes.",
+      "deep_dive_audio_script": "In a notable diplomatic development, Ukrainian President Volodymyr Zelenskyy announced that he is fully prepared to step down from his post if his departure ensures an immediate end to the war with Russia. Speaking to international media, Zelenskyy emphasized that national survival and peace outweigh personal political tenure. The declaration follows repeated calls from Western leaders and figures like Donald Trump urging Kyiv to evaluate political transitions or fresh elections to facilitate breakthrough peace negotiations.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXJKR3N3UGk0MVZaSlA0TnBOM0ZqNklrSTRBVnZ3TVpLZTdraE1wMTc0Nk9PNnoyVjRaY0s2YU9oRG02dUVwX1N2NmdrajVWVExVVW9WM0ZoaGxlUlpFNnRTSTI1S1lMRERqU1I3NEozb3prVzdQM29PSlFzNFVWejVkUDgzdzFWZDRJN2ZmdVMxTFpLMm5kU0NxQ09RRlV2ZFI3OW9IWldMb29nVWZz0gG3AUFVX3lxTFBaUXdvdXJDRzRnX2wtTDdvS3Y1eDdXODk3akh1NU1SSkI0bXI2R3ktbnVpN25QN2RmZEgyeDdlSUlITkRQSldGU3ZxVkd4dkk3NlFfNDlXbllfcnR1ek5qUnFUVTBOYTlOMHhhUzgtSk5LbTN3eFRzSjQ5X3RXYWN1VTFWSHFjd0VhbXBMbGdERVJOeU16VHFiS0RWSzNIQmI1VWZoQzZiYXBMYUlTblJUMzhvSlhtQQ?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Evening",
-  "new_stories_count": 19
+  "current_slot": "Morning",
+  "new_stories_count": 14
 }
