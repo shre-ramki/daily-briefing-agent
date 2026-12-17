@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-17",
   "date_label": "December 17, 2026",
-  "edition_tagline": "India-EU free trade agreement signed, major market sell-off hits Indian equities, and high-stakes global summits unfold.",
-  "master_briefing_script": "Welcome to the morning edition news briefing for December 17, 2026. Prime Minister Narendra Modi has hailed a historic turning point in India-Europe Union relations as a landmark free trade agreement is signed, with the EU committing five hundred million euros to curb emissions. In domestic news, the tragic killing of a Punjab Congress leader in Chandigarh has sparked state-wide protests and raised serious law and order concerns. Meanwhile, a major plea in the Supreme Court challenges the Constitution one hundred and seventh Amendment and Delimitation Acts. In corporate developments, Larsen and Toubro Chairman Emeritus A M Naik has passed away at age eighty-four, leaving behind a legendary industrial legacy. SpiceJet is also facing a potential lifeline as the U.S.-based Cow Group prepares a formal takeover bid worth thirty thousand one hundred forty-three crore rupees. Indian share markets suffered a severe blow, with the Sensex plunging nine hundred twenty-three points and the Nifty falling below twenty-five thousand seven hundred amid IT and banking sector pressures. Internationally, U.S. President Donald Trump and Chinese President Xi Jinping dominated the G20 summit, while Saudi Arabia successfully intercepted a cruise missile launched by Yemen's Houthis towards Riyadh. Finally, two Indian nationals were arrested in California after U.S. police recovered stolen Nvidia chips valued at over two hundred million dollars.",
+  "edition_tagline": "Morning intelligence briefing covering major global developments, market shifts, and key regional updates.",
+  "master_briefing_script": "Good morning and welcome to your daily news briefing for December seventeenth, twenty twenty-six. We begin with a tragic update from India, where the death toll in a major coal mine blast has risen to thirty-three, with dozens still trapped underground as rescue operations continue. On the international trade front, the European Union has sealed a landmark free trade deal with India, providing preferential access for ninety-nine point five percent of Indian exports. Meanwhile, US President Donald Trump announced that India has agreed to spend five hundred billion dollars to purchase American products. In the Middle East, geopolitical tensions have intensified as an oil tanker sank off Djibouti following a projectile attack, leaving four crew members missing, including two Indian seafarers. Simultaneously, the Strait of Hormuz remains a flashpoint following a series of vessel attacks. In domestic political news, Tamil Nadu Chief Minister Vijay distributed one hundred and twenty-three Mahindra Scorpio SUVs to state legislators, though opposition parties like the DMK and AIADMK declined the vehicles over debt concerns. Across North India, a severe cold wave and dense fog have gripped Delhi-NCR, dropping visibility to six hundred metres. In legal developments, the Supreme Court declined urgent listing for a plea seeking to stall the release of a Netflix documentary on Sukesh Chandrashekhar, while President Trump vetoed the Epstein files bill just minutes before the midnight deadline. In the US, a debt-ridden Indian-origin man killed his wife and daughter before shooting himself in California. In another US-related report, an Indian-origin individual accused of fraud allegedly used Treasury Department links to join Iran peace talks. In international diplomacy, Nepal has called for a thorough investigation into a deadly Israeli strike in Syria that killed UN peacekeepers, while European Council President Antonio Costa stated that India can play a crucial role in pushing Russia to end the Ukraine conflict, even as President Volodymyr Zelenskyy offered to step down if it would end the war. In global leadership updates, the UN Security Council failed once again to break the deadlock over the next secretary-general. In global diplomacy, Israel's new government is seeking to reset its international image following the Netanyahu era, and President Trump noted that Taiwan was only minimally discussed during his recent dinner meeting with Chinese President Xi Jinping. In financial markets, Indian indices staged a strong recovery as the Sensex climbed five hundred points from its intraday low and the Nifty reclaimed the twenty-five thousand six hundred mark. In corporate news, Samvardhana Motherson announced twin overseas acquisitions worth up to five hundred and twenty-nine million dollars, targeting Philippine-based IMI and Japan's Akebono to boost revenue by ten percent. Finally, Reliance Industries has joined Repsol and ONGC Videsh in a major heavy oil project in Venezuela, aiming for a thirty-fold production increase.\n\nMoving on to our top story, the United States Department of Labour has introduced a new declaration requirement regarding foreign degrees, following its recent decision to raise minimum salary requirements for H-1B visa employees. Major technology firms including Amazon, Google, and Infosys are closely monitoring these regulatory shifts. Meanwhile, industry analysts suggest that proposed fee restructuring could potentially impact thousands of visa applications annually, altering hiring dynamics for international professionals across corporate sectors.",
   "stories": [
     {
       "id": 1,
@@ -212,8 +212,239 @@
       "source_name": "NDTV",
       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSS1BdjBEV256LU1wUUF4bmdVWE81UEZDNlk0QTBCbS1WSEd5S1FLc1lKWjdCYy1kZUtYdFgtWG5QTXI1LTFJNTF5cWw3Z0Nydkw2bGJCcGdlZTdVRlQ4d0NuMTF0Q2FnSmw0ZXBYNTNvbjdsZ2U1NUZORE0tbkxpelRpQlp5aER6NmUzdEpZZW45TXM1VzAtNHJrMTlndm5kTDBtZnJuVUVWTGhlNXVCYVhOcHI0cmFmNXQyV2FaRW7SAcgBQVVfeXFMTzVVcjlTZ2tlU09jRTEzQnNRTWxuZkQyYmZOdjF2TUlQUXZYU0NlcVZhUTlzZ0VIRnFxWjI0c0xDSGtCeDRGMVF5NGZ0Z2lQNmhSNkExMUlfenlFOE5hUzhRU2Ytb1pPNUoyNEVzbHdhMURPRjh2eF9WQTA5bFJhN08wWXhQNjRTSWhqbnkyVUxZOS16YTlsdldUa3k2FkVRVFR1RkpKVnA3U0dNRUJyXzd5bHdRQXpJUUFLb3VlVVp3ZXA0MXRrTVE?oc=5",
       "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "India coal mine blast toll rises to 33, dozens trapped - Reuters",
+      "newsletter_summary": "The death toll following a devastating explosion at an Indian coal mine has climbed to thirty-three. Rescue teams are working frantically at the site, where dozens of workers remain trapped underground as authorities coordinate emergency response efforts.",
+      "deep_dive_audio_script": "The tragedy in the Indian coal mining sector has deepened, with authorities confirming that the death toll has risen to thirty-three people following a severe underground blast. Rescue and relief operations are currently underway around the clock, though dozens of miners are still feared trapped inside the facility. Emergency response teams face immense challenges due to structural damage and hazardous air conditions underground. Federal and state agencies have mobilized additional resources to assist local authorities in the rescue efforts, while inquiries into the exact cause of the blast have already been initiated by safety regulators. The incident has once again brought workplace safety standards in the heavy industrial and mining sectors under sharp national scrutiny.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Europe Tonight: EU seals landmark India trade deal as Zelenskyy offers to step down - Euronews.com",
+      "newsletter_summary": "The European Union has officially finalized a landmark free trade agreement with India, granting preferential access to ninety-nine point five percent of Indian exports. Trade experts note that while the pact opens massive commercial doors, domestic exporters will need to navigate complex compliance costs.",
+      "deep_dive_audio_script": "The European Union and India have finalized a landmark free trade agreement that marks a significant milestone in bilateral economic relations. Under the terms of the new pact, ninety-nine point five percent of Indian exports will gain preferential market access across European member states. While government officials have lauded the agreement as a historic win for domestic manufacturing and trade expansion, industry experts and opposition leaders have pointed out potential implementation challenges. Specifically, businesses will need to carefully evaluate compliance costs and regulatory standards to fully leverage the new tariff structures. This trade milestone caps off a major year for Indian diplomacy and international commercial partnerships.",
+      "source_name": "Euronews.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGM0VjlPYlg1MHNNSnhQcFIwTVJTekVDakJIcVRBZVNlMk1OSnJZSkVjcXVwam0yM2lnTEtCdkM5X2Q3ZDNkcTZ3STFRQUxfZDdSS0h3bkpVN21tbHFqRzNjZ2xhZU5yX3drMEdZb0FDUWtNWXZwMFJPRWVBWEdsNDNQUmlzeVNMNXZjcEE3cEJsTF9mU0pwNUJQb0lmRHc2ck1DMVJTQ050Nks2bW5SRXZDRjV5MTRuSXc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Oil tanker sunk, four crew missing after attack off Djibouti - Al Jazeera",
+      "newsletter_summary": "An oil tanker has sunk off the coast of Djibouti following a projectile strike, leaving four crew members missing. Among the missing personnel are two Indian seafarers, prompting diplomatic engagement to coordinate search and rescue missions in the region.",
+      "deep_dive_audio_script": "Maritime security in the Red Sea and Gulf of Aden corridor has deteriorated further following a destructive attack off the coast of Djibouti. An oil tanker was struck by a projectile, leading to a catastrophic sinking and leaving four crew members unaccounted for. Official reports confirm that two of the missing individuals are Indian seafarers serving aboard the vessel. Regional coast guard units and international naval coalitions have launched concerted search and rescue operations to locate the missing sailors amidst heightened security concerns across major global shipping lanes.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHBvMC1LWGRPeHY5UmdQODlRSzRjc0lOU1pjVVpqMzlLOEJYOEkyOU4yb3YyNEQ5WDJzSFprSy1NN3NWSk9adXl6alM2ZGFFM0hFTmxvbTdRZ3NrQmtSR1YtVWlxOHhZTzVOd2tjN2NMLXZSZjh5VGVyTzVaRlR6SHc4OUhLNF9MZEFlRWFaekNHLU1pVm1IXzVGSG5HQ3hmSTJN0gGoAUFVX3lxTE8wYmIyYW1JNnJZbUdwaWF1ckxIbXE4cm43RC1PaTZkMTZVcUR2Wk9Va3E2bWxsRUtiZ2JMTE1JUzJZdkxYOWRKWlZOWTRSOVc3WXFEaVdsbFdiV0FMOUdwMThnRkdHSVFFM3dNdl9BNEdqNUNKSXpYU1JuM2lTc056RHc4N2kxdjRqN25zZXdKTHlzOE5kcV9OYVVLZ1pYQUpuTVVRcDFPRQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "India agrees to spend $500 billion to buy American products: Trump - The Hindu",
+      "newsletter_summary": "US President Donald Trump announced that India has committed to spending five hundred billion dollars on American products as part of broader bilateral economic arrangements. The announcement highlights ongoing trade discussions and tariff rebalancing between Washington and New Delhi.",
+      "deep_dive_audio_script": "United States President Donald Trump has stated that India has agreed to spend five hundred billion dollars on American products under an expanded bilateral trade understanding. Speaking on recent economic negotiations, President Trump highlighted that New Delhi has adjusted various tariff policies as part of an interim trade framework. The massive procurement commitment covers diverse sectors, including energy supplies such as coal, as well as manufactured goods. Government bureaucrats and trade representatives from both nations have worked behind the scenes to finalize the terms of this sweeping economic partnership, which aims to balance trade flows and enhance strategic industrial cooperation.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFZpQ0hxZFVqclBOalNsX3BKMWxGWWdkRlZ4cGNWSmFwemdSb1JTZ2ZaMWVsMDVZOXpOYlMybWRlN2NtVDYyblktUUZPMWIyZWJwNjN2RzhFMEp1Y0N4R3BsRlo5ai1LdTdlbUhFR3pUcWRrRDZuYkc5XzZfZlhHd0V5c3JLRVhLV0dleHh6Mk1WNXNDNTRFZ0JJWUxNMUhuUllscEF6WVB2OFFpV09ueFhUcEhoR0tGUi1sVzJUUUpxbk95NE14WXdmSFJFUdIB1AFBVV95cUxNU2NoeVFRSW9Yc2NkRUtOVlhoaHRfN1FQRHk1b2l5d0w2ZV8weHo4Mk5HbllueHZFVjgxVVJFb3BBbTdqWDdIeFdsRzlDcmZFRGY0SGpqcG9TVGtpTFZHeEJRbXkta0RpY1hPLWp5aGFPck5XQ19BTnlna2luNlUyN0dDLXFRYVNoY2VQYUMtY29lTFVqX0czUzRwakhLOV9VSGRfeV8wX0pQbzFqMkJUZkVreERxTmd3QnFPck15SE9pMUVVLTBzUEdYaEdfVjJzckZ0Zg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Vijay Gives 123 Mahindra Scorpios To Tamil Nadu MLAs, DMK, AIADMK Say No - NDTV",
+      "newsletter_summary": "Tamil Nadu Chief Minister Vijay distributed one hundred and twenty-three Mahindra Scorpio SUVs for use by state legislators. However, major opposition parties including the DMK and AIADMK declined the vehicles, citing fiscal discipline and state debt concerns.",
+      "deep_dive_audio_script": "In Tamil Nadu political developments, Chief Minister Vijay has distributed one hundred and twenty-three Mahindra Scorpio sport utility vehicles to state MLAs to facilitate official legislative travel. While over seventy lawmakers accepted the transport facility, major opposition parties including the DMK, AIADMK, and Left parties formally declined the vehicles. Opposition leaders argued that accepting luxury state-funded vehicles during a period of fiscal strain and rising state debt was inappropriate. The initiative has sparked widespread political debate across the state regarding public expenditure and priorities.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONmpMRWpIMmcza3Z5SjdTS056dlhkU3Z1RmxuZWpPUkQ5QmJtTlktN0VBMEpLamlIWmhkWTZvRnFOQ0JYUER0S0tOLVdYZl9qOTRXczU3NUlpV3l2bHpoVzBPaDhMX1prZXUyS3RaTlVoZk5yVWJGMlZQLU5EczZsbEJ4ZE9XTkgtWUhlYjY3YXhFc1Q1N3VTMjJhYm1RM1MtM1FKWWF4S01Hejd0Q0JGN3M0RFNwWXNWWF9yWmxEZWI?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Delhi-NCR wakes up to dense fog, biting cold as winter tightens grip across North India - The Times of India",
+      "newsletter_summary": "A dense blanket of fog and a sharp cold wave descended upon Delhi-NCR, pushing minimum temperatures down to six degrees Celsius and reducing visibility to six hundred metres. Air quality across the national capital region remained severely constrained.",
+      "deep_dive_audio_script": "Winter has tightened its grip across North India, with Delhi-NCR waking up to biting cold and a thick layer of dense fog. Visibility levels across major transit corridors dropped to six hundred metres, causing minor disruptions to early morning commuting. Minimum temperatures hovered around six degrees Celsius as chilly northwesterly winds swept across the plains. Meanwhile, the overall Air Quality Index remained firmly in the very poor category, prompting health advisories for vulnerable residents across the national capital region.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRktReEMxSEZXWkQzbjlvSzJmSlp5RVZOQXFwaXA2Q2VPNWdQcEhjTmhWb2Y0LUl5eXBXZXBWakdCZDFXbURaczI3R3J0X2RzYW9ZMDhRRmo4eXNQTUFCZ1BFTm9mWmF4ZFN0OEJIQnI3akhJaXgxbmdJa053a19GUkxXTEExNjQyMWdIQnMxS0twRThzWlVubUNIR01oNVIzOVR2clk0VUdxNktqcVphRVFRNjFqYWsxcWtvZEhTNUJWVGRDNFJRRG9Ub0RqRjltRXVkS09EZGx6ZHBhbU9na2xOX3B4SVNsb1VZSDVxOTk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Supreme Court Declines Urgent Listing Of Sukesh Chandrashekhar's Plea To Stall Release Of Netflix... - Live Law",
+      "newsletter_summary": "The Supreme Court has declined an urgent hearing for a petition filed by Sukesh Chandrashekhar seeking to halt the release of a Netflix documentary. Both the Supreme Court and the Delhi High Court previously refused pre-emptive injunctions against the streaming project.",
+      "deep_dive_audio_script": "The Supreme Court of India has declined an urgent listing for a plea filed by high-profile inmate Sukesh Chandrashekhar, who was attempting to secure a legal stay against the release of an upcoming Netflix documentary series. Legal representatives for Chandrashekhar sought an immediate injunction, but the bench opted against out-of-turn intervention. This follows a similar decision by the Delhi High Court, which also refused to stay the streaming release. Consequently, the documentary is cleared to premiere as scheduled, bypassing the pre-emptive legal hurdles attempted by the petitioner.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY3RqbGVzc1J3NlgwZFVNNERuSFJOWFdPRU9RYWxVZmZ2c1ZhajQ2QlJYSzVOME4zd29ObTdHQUZsYWl4SHVLUFJjdFZyRVJRXzJnUUpteEh2aGZ1T2dMN0JmVnNpZnFKWm1jQ2h4T1pNcW1JZWFvQ0hEUGYtakNtR1hUel9EVGNuTkp4cmxybmdDaTVKX2JPclRCUzc0WkxrdjVFdkNxZlAzNWNON245cEJRbUltUklpV2NkZm53eFNJYzlKdk1YZFVlOFI1azZGWjVuWkRmN2pfTGFCbFFjdkVlUmrSAeoBQVVfeXFMT2hLTV9iOFJ6dXpRaDlCaDRIRXNNMGhiNS1MYktHUndmQ2lNNmd0MEpkYkhCVXNiQWxfTFZYWDkzTzZRcG1KX2Jqd1owMWczOXprYkltSl8wM2g2bmFDbnkwazZaN3FELW9kUjkwdEdxXzBIeGFJaUtieG11czFwcVdyelUtT3BsRTJJNHB5SDdwczNveDZxakFGN3NKV01qeTJaTUFPbndNR2NXZlp4Y25OMHN4NFNmTjVfRWN0emlrdzc3QnVDZ015OUZHaktaR0NGX2JOYW5YbUFNUW5ObDlueHRlZDczQjVB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Debt-Ridden Indian-Origin Man Kills Wife, Daughter, Then Shoots Self In US -NDTV",
+      "newsletter_summary": "An Indian-origin family was found dead in California in an apparent murder-suicide triggered by severe financial distress and looming foreclosure. Local law enforcement officials are continuing their investigation into the tragic incident in Los Altos.",
+      "deep_dive_audio_script": "Local law enforcement authorities in California are investigating a tragic murder-suicide in Los Altos involving an Indian-origin family. Investigators believe that a debt-ridden man facing severe financial pressure and home foreclosure shot his wife and teenage daughter before taking his own life. The distressing incident has left surviving family members and the local community in deep shock. Police reports indicate that financial distress played a central role in the family tragedy, prompting wider conversations around mental health support and financial counseling resources for expatriate communities.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSElNamRwTHM0Y2xqdUFmYUNlbFFBR1RVdEdwUmFJNDJ0TWRVRWZMM0NxOF9wVjE4Z0tvNGM3eTk0U0prRmFfS0oxNFdOUkNNb2JuTE9OMjhnRTZNY01jSEtCMEtQNk1QVXFQRTV1dXdQU3J2M283TmVMeXhUeEs5S2RPMmUzZnJMcFFPM0xjUEIybXMtZHY4NXJhLUNEOWU0Um15M1luaW1TczJ2eG1qaVhQOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Indian-origin 'conman' Gaurav Srivastava used US treasury department links to join Iran peace talks: Repo - The Times of India",
+      "newsletter_summary": "An Indian-origin man accused of multi-million-dollar fraud allegedly leveraged US Treasury Department connections to insert himself into diplomatic peace talks regarding Iran. Investigative reports reveal he interacted with high-level American officials during the negotiations.",
+      "deep_dive_audio_script": "A startling investigative report has revealed that an Indian-origin individual facing major fraud allegations managed to use high-level US Treasury Department contacts to participate indirectly in sensitive peace talks involving Iran. According to findings published by media outlets, the accused person leveraged forged or exaggerated government links to act as a conduit, even meeting with senior political figures. The breach in vetting protocols has sparked intense scrutiny within Washington circles regarding security clearances and the reliability of unofficial intermediaries operating in high-stakes international diplomacy.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc1RMOWh0dDFLUktzcXJMQjFLcjlKblFuNnNtbjFlS2VxYkNvd09kN0JTc0c4bTRWZEFDY3JRUVVtd2tJMzl0QXpPRzFQN3BrTG02TkNhOFhXclVRaFlVSlRRV1kySWdkTkJrYzg3cTl6dXlIYVFTSmkyQlU3ZTlMeF9UNjhCUmxPTWt5SmUtUXdTcks3eXBLWmFldUhaS1dzaE9ZYUZBRDFRQ1poNE9ocTZSanJoM0U2SGtNdy10aGctYjBxdDNDbi1DMFhXUVdHdldSSU1FU0I1TDFzem9vbHNKNmRPMXZsdWJBaDA1OWRiR2g5MGNzdHlpdU1YMWU1YmxLcFhR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria - Reuters",
+      "newsletter_summary": "The government of Nepal has demanded a comprehensive international investigation following an Israeli military strike in Syria that resulted in the deaths of UN peacekeepers, including Nepalese personnel. India and other regional nations have strongly condemned the attack.",
+      "deep_dive_audio_script": "The government of Nepal has formally called for an independent investigation into a deadly Israeli military strike that targeted a United Nations peacekeeping post in Syria. The strike resulted in casualties among UN personnel, including Nepalese citizens serving in the peacekeeping mission. Nations across the international community, including India, have issued strong condemnations of the attack on protected UN installations. Calls are mounting for accountability and enhanced safety measures for multinational peacekeeping forces operating in active conflict zones across the Middle East.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZYZm5FOVlCNkxCMnMxcnZfWHF3bEpJTnYtWm0tbkN3bFRyUkUtTXZIb0pnRFdEM2pzbklsRlNaYWFkZUl6b243MnpGTmlzeV9QODhuVENLTm5KdWcydHhRZkhIMUlYZFZsVHA5eWJtX1I2VUdVa3hwbWJHOHpSMndQa0dUTllXOFIwQ1dkU193Qk03bUlkZzQ3c0NGQWdjbEQwVWpFemgxYl90U1VCUnpEeUR6WW9hcWpLYjZ6d2Zydw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Sensex rises 500 pts from day's low, Nifty reclaims 25,600: Key reasons behind sharp market reversal - Moneycontrol.com",
+      "newsletter_summary": "Indian benchmark indices staged a remarkable intraday recovery, with the Sensex surging five hundred points from its lowest level and the Nifty successfully reclaiming the twenty-five thousand six hundred threshold. Bargain hunting in key midcap and largecap stocks fueled the rebound.",
+      "deep_dive_audio_script": "Indian equity markets staged a sharp and decisive intraday reversal, recovering sharply from early morning selling pressure. The benchmark BSE Sensex climbed over five hundred points from its lowest point of the session, while the broader NSE Nifty successfully reclaimed the psychological twenty-five thousand six hundred mark. Market analysts attribute the afternoon recovery to aggressive bargain hunting in key banking, auto, and technology heavyweights, alongside supportive global cues. Small and midcap indices also participated in the broad-based recovery, restoring investor confidence after a volatile start to the trading week.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTGx2OWlMeGJDNjFBbVdIbEtRaHUtamdIQU03b3NMazV2NHFBLXE4cTJINjRMMDQxWGxjSnhYNF82N2ROZ0dtN094Nm1oaVpOTG1zc19pVEVkUmlfTGZxbzRwR0xOQ3NuVEpMTWpjZ1g5NzgwUmlPTXpEQVYweGprSnlUVWo1alFVemZLOHZkbWpnd0huTXplVDZVdnpqYzItVjJ3VzAyVEtEaF9iVEQwaElvMVV3dlhPbnl3bHljQ0Rfd2U1eG5JclMyUVBDV0lFOW1KdkJONnItTjFFWW0zNTVjV1dYdkc5ck8zUjZ5VzVubXN0M0NfVUp3d3RjTWhkOVV4QTVJelc2a1Z5bF91RmdySlc1cVpLdkJ3WWVzcjNzcjV6a1lPdkd0RzB6V0dYSkNBSzBDc0lfdDVUUVB0MWhkLWVzT3R2dm00dTR4aTRuQVhQWHI3bkJ0WHF2UmlfRVR1bk9xNVpMTEs0Vll1QXRrS0N1TkN2bTNSd3NhTGtPekp4cEZ4cW1VTE9XSkNCSWZzTXdFMW1vWTVUaVpLNjgzVlE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Samvardhana Motherson stock outlook: Twin overseas acquisitions may boost revenue by 10%, expand growth avenues - Moneycontrol.com",
+      "newsletter_summary": "Samvardhana Motherson has announced two major overseas acquisitions in the Philippines and Japan valued at up to five hundred and twenty-nine million dollars. Market experts project that the strategic buyout of IMI and Akebono could expand annual revenues by ten percent.",
+      "deep_dive_audio_script": "Auto component major Samvardhana Motherson is making waves in international markets after announcing twin overseas acquisitions valued at up to five hundred and twenty-nine million dollars. The company is acquiring Philippines-based Integrated Micro-Electronics and Japan's braking specialist Akebono. Equity research firms indicate that these strategic cross-border deals will significantly strengthen the firm's electronic and braking portfolios, potentially boosting overall corporate revenues by ten percent. Investors have responded positively to the expansion strategy, viewing it as a major catalyst for long-term global growth.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUmdqdTZCMnlqRjFLN3JjaFRXR19Ra052WWRDcU5nZHNMdUY0bXl6TXV2ZHNTVThiZFBteUpxc3g4MEgzNXV4akFOWDBEOXI4Y0FnRHVxVkN2S0E3VzBLVk4yMHItMjZ5SXVSZ1VEaWRwOWJFdGs0UDhBUTRlYmYyWkpCWGNLeVBrQXBiUDNzMmVTYl9zSkZwM0E5TERINHVxMmFLbUxzNVZpVVRwcTFVSFlQTVo1SGFVYVV2NkhoV2RzNG9oVUh3QVRsZVpVT1pqR2E5cWhXWVJjVTVpWEZwMlV2Um1qWWY1NmpqRWRXRm9yYzBWbjI2SmR5RjluSDFDUVh3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "India's Reliance joins Repsol, ONGC in heavy oil project in Venezuela - Reuters",
+      "newsletter_summary": "Reliance Industries has joined forces with ONGC Videsh and Spain's Repsol in a venture to develop and market heavy oil in Venezuela. The consortium partners are targeting a thirty-fold increase in oil production from the designated asset block.",
+      "deep_dive_audio_script": "India's Reliance Industries has officially partnered with ONGC Videsh and Spanish energy firm Repsol to enter a major heavy oil project in Venezuela alongside state-run PDVSA. The international consortium has laid out ambitious plans to scale up production and marketing operations from the designated oil block by up to thirty times. This strategic move secures long-term energy supplies for Indian refiners while positioning private and public sector Indian energy firms deeper within South American oilfields amidst evolving global sanctions and supply dynamics.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEF0Y3JJVzI4S1pKRm0yVlRqbXdEZzZjeEdQMmpZd2dMUWtYeEFpckN2d2l1NE5xODJSSVZLY0lzaFlsU2lRT3BlRm9GbExmY2xIWVVtbGxmcjhnckYta3djUU9rc2dfQ2FSZHFBZkhPVlhJQ09kS01ORjlIM3lhNDJ1UEtvOFJQUHg5cmNOcVRFbVFFTzUzdENZM2w5WU1sUVVJNlZNdVJTZkFfaHRlTVNfYXg4NXJHRUNDZFJVak00dw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Security Council fails to break deadlock over next UN secretary-general - Al Jazeera",
+      "newsletter_summary": "The United Nations Security Council has once again failed to reach consensus on a successor to Secretary-General Antonio Guterres. Diplomatic observers suggest the prolonged stalemate could lead to the appointment of a caretaker secretary-general.",
+      "deep_dive_audio_script": "Diplomatic efforts at the United Nations have hit a severe roadblock as the Security Council failed for the eleventh time to break the deadlock over the selection of the next secretary-general. With incumbent Antonio Guterres's term drawing to a close, deep divisions among permanent members have prevented any consensus candidate from emerging. International relations experts note that the ongoing stalemate makes it increasingly likely that the UN will appoint its first caretaker secretary-general in over six decades to maintain administrative continuity while consultations continue.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWHdXZ1Z1d3F4eV9HbGVjS2RaQVRQSVhjU2JHcEh3X05LMlFoVmduSUVHSTlQODY5ckp4UWQ5QXJrbXpVLU5HemQ0Mm1yNlpRWEVLZDQ4SVJPQ0pZYXh4WUxYdUFyTXpuNUJaRUNGMUlvMzAyRGRWTnJFM3E3WTdta0phbEVqTFkyOGdKek5EbnN5RFRwbjVUaXU0cjIwcUdSR0xCekM0WFZRa1BIcE5rZ1JKVdIBuAFBVV95cUxOV24zZlF5a3k1bzV3eTZLMHBBejFnRjZxZW5OdlBWSXVlbEptMlVkR2VoWUhBVE9xUFlFNk1fWmVxb3Y1eXRTdHhQRGZQbWYta0NMX3BYRFFZX09JbTBZMkpZeDJrVV9GeURUMlBzbFo1YlgxYVE1RWJhdGVLZlZiQ01oTE5jVkE1VkhpVDVpQk54M2RBc1hQN1VrQm5FQlV5YXRMZVd6cnpqcFVucGQ4aTRFazB2T2Q1?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz -WSJ",
+      "newsletter_summary": "Commercial shipping through the Strait of Hormuz faced intense disruptions after a tanker was attacked and left burning. The incident marks an escalation in regional maritime threats, pushing global crude oil prices upward.",
+      "deep_dive_audio_script": "Commercial shipping through the critical Strait of Hormuz experienced twelve hours of terror following a projectile attack on an oil tanker that left vessels burning and triggered emergency protocols. The incident represents a dangerous expansion of regional hostilities, with vessels carrying various commodities facing elevated security threats. International maritime agencies and naval patrols have issued urgent warnings to commercial fleets operating in the Gulf. The ongoing instability has injected fresh volatility into global energy markets, causing crude oil futures to extend recent gains.",
+      "source_name": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXFNUDkxdVM2MkdKVDRpR3JWSlVfWlVneXRWUHhoTm96NldBM0NKbVlYb3lDS28yb3hlcDd0YmRsaHNvU19EQXhkelNLdkNwZnhodWFQekdmYW9YRFBnVnlhVVQ2VDhwdnVUNEFVTFlPRk5Kai1RN0FMX05RTDFtNVRVYUJpczB5UE5VZ0t5RFlsMDkyRjNUNVJXT3AwVFctNU9UOGd3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump vetoes Epstein Bill minutes before midnight deadline - Al Jazeera",
+      "newsletter_summary": "US President Donald Trump vetoed a congressional bill requiring the public release of additional Epstein files just minutes before the midnight deadline. The veto sets up an immediate legislative showdown as the House prepares to challenge the decision.",
+      "deep_dive_audio_script": "United States President Donald Trump issued a formal veto against the bipartisan Epstein files transparency bill just minutes before the midnight constitutional deadline. The legislation, which commanded strong support across congressional chambers, mandated the declassification and public release of extensive investigative files. The veto has triggered immediate political fallout, with lawmakers from both parties condemning the timing and vowing to push for a congressional override vote. Political analysts expect a high-stakes legislative showdown in Washington as the House prepares to challenge the presidential veto.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04VjEtXzRySHJhbjNSbVlnVGxOVHhPamkyOVVxNVdjcVY2UXBHUm5RV1E4ZmpTVUd3QkZUWkhCZjd2QnpibEdwWjIzTC00MWgxWGdHS29YbmE0RlFzSi1OU1dNS2pUZXNuZTMycjBkMl9RazZE0gF6QVVfeXFMUHVxejY0Vl9hWVh4Yk1pUV83anZLeUlUQVFDOFBDV3oyRWhQS3ZDZkx1Si1PQWhveTRNdzhTeU80NzhvZjhYSnVhN3ZvRXZ1NU9ELWZYRVR3MlVadVJxSGxFYVBNeFFIQmZQeU1WODB4T1RndkxYdVExd2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "European Council Chief Says India Can Help Push Russia To End Ukraine War - NDTV",
+      "newsletter_summary": "European Council President Antonio Costa emphasized that India holds a crucial diplomatic role in encouraging Russia to negotiate an end to the Ukraine war. Meanwhile, Ukrainian President Volodymyr Zelenskyy stated that peace overtures should not be dismissed.",
+      "deep_dive_audio_script": "European Council President Antonio Costa has highlighted India's diplomatic weight, stating that New Delhi is well-positioned to encourage Moscow to find a peaceful resolution to the ongoing war in Ukraine. Speaking on European-Indian strategic ties, Costa praised India's constructive diplomatic stance and its efforts to safeguard vital Black Sea shipping lanes. In parallel comments addressing international peace negotiations, Ukrainian President Volodymyr Zelenskyy dismissed claims that Kyiv rejects peace talks as nonsense, reiterating his country's willingness to engage constructively while emphasizing the need for sovereign security guarantees.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSG5vV1oxTWhhM1FGTE9MTV84VDNuS05MY1ZGLTBkUVhONDBLRmtaMG9hMkEwNDN0WW5EMHlYUXQwNzFuaXNzSDNfS0FaTUQtLXFmRDBodzhpOFVCZkJtbzhFZDlnYW53NlpKc055c1NlSWpmN292Sk5sUUZQOUJMbGNoc2NWY3RzUGJvLTkyVFR6WWk2Qi1taGoxbnhqaFV3THBmS3pFZzZ5V3MzRzhOaXRTSWtmUdIBvgFBVV95cUxNYW8xa01zVkc1eHBWTktaWkhZNVNnV1UtbkN1RkRiMGpyX2xIQXRFdnFrNmR6ekFEYkd5aHdUb2xDOHhMNXdMUkE4NmEwOXNkMkZtdWE1VFFSaVZhSTJNV2c3MkFMM0RHSncyWUZBLW9yN0puQW5YNHlNZ3ZydzMzMk0wVWM3aTBHenBwQzk2UUxMQUhLdl9mVjhYV0k2TjEzLUJjU0xZMzFFRTBsS0tqcExLazhONHZXM1QyNktB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work? - CNN",
+      "newsletter_summary": "Israel’s newly formed government under Prime Minister Eisenkot is attempting to pivot away from former policies and mend fractured international relationships. Foreign policy experts remain divided on whether diplomatic outreach will succeed.",
+      "deep_dive_audio_script": "Following the conclusion of the long political era under Benjamin Netanyahu, Israel's new government led by Prime Minister Eisenkot has embarked on a deliberate diplomatic campaign to reset the nation's global image. The administration has initiated policy rollbacks and sought to engage constructively with international partners to heal regional and domestic divisions. However, foreign policy analysts and regional stakeholders remain skeptical about whether these policy shifts will suffice to alter entrenched international perceptions or resolve underlying geopolitical disputes in the Middle East.",
+      "source_name": "CNN",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWURMNnJPUGY5aW1COUtpb1BfQmtYalp6WFNXb0hKbTRybW1pdTRrdWNzOWFnUG9SMUhLb3U0X0JUakZFM01VNHI5UDBrMDdUV2I0QkZReGJweFE2ZUYxb1BNNF8wTEJnLVdMOTBqVUpEUHUySGc2dXphVHJaSnMzbnNRNzdJdW9wWk9aQjdna3hRWHFXRzVnSjZoMzNxOVByN3c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi - Reuters",
+      "newsletter_summary": "US President Donald Trump stated that the sensitive issue of Taiwan was only briefly touched upon during his recent dinner meeting with Chinese President Xi Jinping. Taipei officials have expressed caution regarding potential shifts in US policy.",
+      "deep_dive_audio_script": "United States President Donald Trump has clarified that the status of Taiwan was only minimally discussed during his high-profile dinner meeting with Chinese President Xi Jinping. The remarks came amidst international speculation over how the two superpowers addressed territorial and trade tensions. While White House officials denied any sweeping changes to longstanding US policy regarding Taiwan and advanced semiconductor supply chains, authorities in Taipei stated they are closely monitoring diplomatic messaging to ensure regional stability is maintained.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2k0bElBaG1qdURKcmI1MTBLTUVTSjRJNWo5RE9kVWlwWGlsLUhkYno4WmF4T1lJb0dZaHZicFQyckRnOXlBVElHSUhvZm5tQWRXOUJQUFNXcUxLM3ZHenNOQ0dIeTA3a3A3bm9Hc1VrYktfYTlrbzhUeVppVUFtamRCV1d4LWRiVlR5ZWMtbjJXRFRYTzR6Y0NpbzNuR1ppcHVVbGtwYWVaZnhpNldxX1owSQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says - BBC",
+      "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy strongly rejected comments from US President Donald Trump suggesting that Kyiv is unwilling to pursue a peace settlement. Zelenskyy reiterated Ukraine's openness to genuine diplomatic pathways to end the war.",
+      "deep_dive_audio_script": "Ukrainian President Volodymyr Zelenskyy has hit back at recent remarks by US President Donald Trump, labeling suggestions that Ukraine is opposed to a peace settlement as absolute nonsense. In a series of statements addressing international diplomatic efforts, Zelenskyy reaffirmed that Kyiv remains fully committed to finding a just and lasting end to the conflict, provided that Ukraine's territorial integrity and sovereignty are strictly safeguarded. The exchange underscores ongoing friction between Washington and Kyiv over the preferred strategy for initiating meaningful peace negotiations with Moscow.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnM2VMUDBGQUFDQVQxZ3ZrRWJBTmYySzNMN2JzRVJLclQxLU1IamR3R0k3WFV1eG50VGpRQ1NWbnJMV1doNVdnMXMtZWhqcFJFY09yb0UxTXNLUGM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "After raising minimum salary for H-1B visa employees; Department of Labour moves 'foreign degree' declara - The Times of India",
+      "newsletter_summary": "The US Department of Labour is advancing new declaration requirements concerning foreign degrees following an increase in minimum salary mandates for H-1B visa holders. Major technology companies like Amazon, Google, and Infosys continue to lead in visa approvals while navigating these shifting federal employment policies.",
+      "deep_dive_audio_script": "The United States Department of Labour is implementing stricter oversight for skilled international workers by moving forward with a foreign degree declaration requirement. This regulatory update comes right on the heels of the government raising minimum salary thresholds for H-1B visa employees, affecting major global technology corporations such as Amazon, Google, and Infosys. Industry experts note that potential fee hikes and stringent criteria could leave tens of thousands of visa allocations unused each year, prompting companies to re-evaluate their talent acquisition and global mobility strategies. We will continue tracking how these policy shifts impact foreign professionals and corporate compliance moving forward.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNaEJSbE5POC1TM3BpRmJRZkg2YkxkRzgzV1BXUldPMjZjRU5NTm1neUhsdGVuOE5PckJZa3ZDRHRWNnlFZ1pMVEdZU0gybDUwYzRCeFZyRUlENkNUX29NSTFBQmhTSFVDRU1vdE9TRktIT1BFR0l5ZEZ4YlVSVkJrcVUzc1NTRmJQN0d5cGZ3VG5tRWZhSmhQZ2psMTBKWURpUl9nbWM3M0t5RHB0QzlKUHh3d1l1em11ZXlJSUNqcVQ3SzZ6LS1hTy14MG05dFpzUllOVVVhTDNvdFk3VGg4WU55aGtfZ1haRlBJMGQtMG1kSkpnbjNGcmdOcVd1Q0RSWkVkQ0Fyd0wzN0pQeElTNENSZXMwYXQzUlowVEk1YWMtQUotb3V2MUlFN0hDdHd0NzVCMFYzQW1fUzdlOFdSeGwxcDlDWGVsQktsY3NzZ9IB1AJBVV95cUxNelQyZU1MRTUzandkMTUwVU1WNUhBUXR5amNpNWRESjF3OWZRQjNadmVoZjdSc3lkTW9uXzhma1hEenRlY2NSNjRJWk1YOXBwUldDUTc0d0d5ZjNsSGdTRm1RMG9Ca1NGTXBYRjl4ajFnZXVZRlhQT3l2T2hqRWFOYXJLdWpseHRLWVBobFlnR0VnejFJbnZsdHhKZUxtSXViZEkxN2ZXZlo1Ql9LUGtHRDZMZWNqZjlwdkFCZmtlVFNNWEc1dmN3WVJwMFd3Mk05Q2lNbW83RUJOSnNCbHRNcGExLTZYTFF3V2p3b0xJalE0ODFFZENZRVJ3SEpqdEhIeTlLQTg0R3AyY011VXhHazZxR1NRS3luUWl0bzdHZExQM0hKb1lrR1lMT0U0aWR1M1haczBYSFhPc0JQWWFjcWxMVXpnVDNFYVVIbEZzZG0xQ3pr?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 19
+  "new_stories_count": 21
 }
