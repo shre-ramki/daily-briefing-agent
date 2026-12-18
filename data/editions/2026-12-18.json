@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-18",
   "date_label": "December 18, 2026",
-  "edition_tagline": "Morning briefing covering global policy shifts, major markets, geopolitical tensions, and domestic developments.",
-  "master_briefing_script": "Good morning and welcome to your December 18 news briefing. Starting with US politics, President Trump faces a crucial deadline on Epstein legislation following a historic congressional veto override. In Jammu and Kashmir, deep political friction has erupted after New Delhi appointed five unelected members to the regional assembly. Meanwhile, Rahul Gandhi has launched a sharp attack alleging the India-US trade deal was signed under immense American pressure. In technology and regulation, Commerce Secretary Howard Lutnick faced intense Senate questioning over Nvidia chip controls, while tech stocks drove a massive market rally as the Nasdaq jumped four percent. In Indian politics, TMC MP Kirti Azad unleashed a fierce verbal tirade against Mahua Moitra, and former Bihar Chief Minister Lalu Yadav is reportedly slated for a high-security VVIP zone bungalow in Patna. In educational infrastructure, data reveals that over 800 schools in Meghalaya remain without power despite a ninety-four percent literacy rate. In international diplomacy and conflict, the UK is moving to abolish the unelected House of Lords, while in sports, Australia and New Zealand are locked in a gripping Test match in Adelaide. Corporate expansions see Mukesh Ambani's Reliance partnering to develop Venezuelan oilfields, and the Adani Group is reportedly in talks with IndiGo co-founder Rakesh Gangwal for a new airline venture. In international flashpoints, Alice Huang faces imminent indictment over the Nvidia chip scandal, Iran reported tanker explosions near Hormuz, and Ukrainian President Zelenskyy dismissed Trump's claims regarding peace negotiations as sheer nonsense. Finally, two Indian seafarers are missing following a projectile attack off Djibouti, Vladimir Putin defended the Ukraine war at the G20, and the European Union slammed TikTok with a record two billion dollar fine for addictive design.",
+  "edition_tagline": "A comprehensive briefing covering major national tragedies, geopolitical talks, judicial updates, market debuts, and international security developments.",
+  "master_briefing_script": "Good morning, and welcome to your daily news briefing for December 18, 2026. We begin with a grim mining tragedy in India, where a coal mine blast has killed forty two workers, with rescue operations hampered by toxic gases and fresh explosion risks. In bilateral diplomacy, Dhaka and Delhi are in active talks regarding a potential India visit by Bangladesh Prime Minister Tarique Rahman, even as pressure builds over a fresh Ganga water pact. The Supreme Court has dismissed a review petition filed by convict Ramesh Chandana against the twenty twenty-two order upholding convictions in the Bilkis Bano case, and recommended Additional Solicitor General K M Nataraj for appointment as an apex court judge. In the Sambhal mosque dispute, the Supreme Court has asked the trial court to hear objections to the commissioner's survey while allowing proceedings to continue. Meanwhile, tribal protests have left the Chhattisgarh assembly premises heavily damaged, sparking sharp political debate. Internationally, Pakistan media mogul Salman Iqbal faces a severe sexual assault lawsuit in Las Vegas, while Donald Trump has voiced strong support for a Vance-Rubio ticket in the twenty twenty-eight US presidential race. On the markets front, Sensex and Nifty ended flat after early volatility, the Bank of Japan raised interest rates by twenty five basis points to one point five percent, and Atomberg Technologies made a stellar market debut with a thirty one percent jump. SEBI has issued a strict clampdown preventing intermediaries from publishing grey market premium figures ahead of IPOs. In regulatory and corporate news, US commerce officials indicate an impending indictment for Alice Huang amid ongoing Nvidia chip controversies, Cuba is ramping up defenses as US military pressure intensifies, and an Indian-origin family suffered a tragic murder-suicide in California. Finally, Canada has joined over twenty nations in advising citizens to stockpile essentials for seventy-two hours against potential AI cyber threats, and the European Union has targeted seven hundred thirty-five shadow fleet vessels in its latest Russia sanctions package.",
   "stories": [
     {
       "id": 1,
@@ -223,8 +223,206 @@
       "source_name": "Al Jazeera",
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDhrb0xEcFByLURmU2h3VjNYYXN4MTVRdjNOaU9vR0U2LTN3Z01ONFBFS0Y3Z1k5WURMZXRqak5Lc2tqdDhzdW5LWk1YVlVWSGpaRnRiWVpPMHliLVhaUm00a0RlS01aSHNaV2R6dTFvZG5HRUhYVkZvWjVjU2hIRDZzeFRjWU5abm5hZHRYTldkWUt6b2pjWXB5WFpJODJDTVBZa1VsYU5TQdIBrwFBVV95cUxQa2lHQXF1eHhoVDhWa1pueVZvaWNCOW1rZFoyNk1Xcnh0M1Z1RnZxYWpnYW9lTW9UamJHRHNpZTNaSWVhS1hSRWIyT0lxRUVSZk1YZlMtUWhoTWRnbGlMVzRtbUs0ZW84WnFGWmRQYW92SFBrZkxLZWNiaWktUGljQ18zRGJGRUh0VlJRVUI0YmVjaVNGZDlWSk9JTFh1U2djaEhsS01sNWxhNHBzOXVv?oc=5",
       "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "India coal mine blast kills 42, few hopes left for trapped workers - Reuters",
+      "newsletter_summary": "A devastating coal mine blast in India has claimed forty-two lives, with survival hopes rapidly fading for remaining trapped workers. Toxic gases and the threat of fresh explosions are severely hampering ongoing rescue operations at the site. Prime Minister Narendra Modi held a high-level security meeting at the airport immediately upon returning from a four-nation tour.",
+      "deep_dive_audio_script": "A devastating coal mine blast in India has claimed forty-two lives, with survival hopes rapidly fading for remaining trapped workers. Toxic gases and the threat of fresh explosions are severely hampering ongoing rescue operations at the site. Prime Minister Narendra Modi held a high-level security meeting at the airport immediately upon returning from a four-nation tour.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir - The Hindu",
+      "newsletter_summary": "Dhaka and New Delhi are currently in discussions regarding a prospective visit to India by Bangladesh Prime Minister Tarique Rahman. Bangladesh officials have emphasized that India cannot avoid signing a new Ganges water-sharing treaty, aiming to resolve long-standing bilateral water distribution concerns through renewed diplomatic engagement.",
+      "deep_dive_audio_script": "Dhaka and New Delhi are currently in discussions regarding a prospective visit to India by Bangladesh Prime Minister Tarique Rahman. Bangladesh officials have emphasized that India cannot avoid signing a new Ganges water-sharing treaty, aiming to resolve long-standing bilateral water distribution concerns through renewed diplomatic engagement.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVHRFMF9VMUw4a1V6T0VHOFI5UWVadU9OamszUDRzazRXS0dYZWZRQkM1YXdnLXpHVkNhV2dZQVFKSmlPTWhmT0M1UUI2MXlfTm9obzV5NWtKd2xjWlFrWXBFdEQ3d0pmNm9DdWtNNUhCbnNYX0w5R2ltdzhWUmc1blU2NWdPRjFwVXhZZTJhQVd4QlUzQ3F0QWdmZ3FMd0ljbmtVNkwxMGVmMjh5YzRtM1BMOUhCZUIySGlvMVZoQ2lCdHFmUzVjQ1lxdDZINlpLSktCUTVZRF9mdENCTlN1cXFZUEkxQdIB7AFBVV95cUxOSktfWjJuX19zQ0xOTUxfOEk5VDlRRHdlcmJLbGRxRU00Rmt2RXlTUG53RWtsejRLa2lPZkVIR1FfckZEMkZ4LWc0SU9oNFZxOFJRRzJxcGVEWVpKaVlVSS04eER2N0tmcVViNWU0N2tDaXkwU2prSEoxeDZZM2dwM3RlQ04wNmpoVkJBTVp0V0o5bHB3THc1cHI3YUcyNkZ1X3c5Rk95RmYtMWpDT2tLbl9nbWtzTV8zclFkbGhCQnJOZEpsMl9aMTcxMldBc3JVczdyMjd4Qy1EY05IVEkwaDlCWC0yVnl6TTBubw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Bilkis Bano Case: Supreme Court Dismisses Convict's Review Petition Against 2022 Order Upholding... - Live Law",
+      "newsletter_summary": "The Supreme Court of India has officially dismissed a review petition filed by convict Ramesh Chandana against the twenty twenty-two judicial order. The order had previously upheld the conviction of individuals involved in the horrific Bilkis Bano case during the two thousand and two Gujarat riots.",
+      "deep_dive_audio_script": "The Supreme Court of India has officially dismissed a review petition filed by convict Ramesh Chandana against the twenty twenty-two judicial order. The order had previously upheld the conviction of individuals involved in the horrific Bilkis Bano case during the two thousand and two Gujarat riots.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUHh5Q0IwS3lfalRRZlJITnVYMnNUcDdQa0hIRnI2R3JqVnV0U0F0UUFoNy1sV0gxYWFTdUhwYWRmd0xhb3VTZU10TGx5TjBOaGdHX2VaQTRtUHAwa095aXByRTRlRDdYQmFtN09xSXM3d0hFTGRLeU1USWNCZElONW1pMzdySFM1b3Q0Sl9FWTNMczJNbkQ3RVEtY2FMYjBmaXl5UlR4V1lwaEE1Z2E0YzY4SVJrSnRKZF9vNkxBU3pKbVh3b3ZaMWJNR1lVcGU1aF91ZjVKc0dvZlZVQmVBQdIB5gFBVV95cUxPVFpWSUFtaVpVYm1lUUp2ZHpsZVE3ZGw2aFFIcXRZaXF0ZzBSZEJjc3pBSnlrdWFoSXpESllXLURaTjdtYTh4b2dFRHB5Nmk3dE9LaHZPY3NTVUotb3htYTFyNEd0ZjAxeUkzM2F3LThybGFjdnhuR0xhUERSQl9rbWh3NmtVQmJaZzl5NEw1Z3VLUUlUMktTbC1xN2c5OHlua2p2NHpRUEkxN015ZXlWM0wzY0JjOVNFTzJDTnp2Z1hFWDU4UWJ1dG1La0VqeDdPNEpzSG14emRGdHFmZC05SkdtM3pidw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Collegium recommends appointment of ASG KM Nataraj as Supreme Court judge - Bar and Bench",
+      "newsletter_summary": "The Supreme Court Collegium has officially recommended Additional Solicitor General K M Nataraj for appointment as an apex court judge. The recommendation aims to strengthen judicial capacity at the highest level of India's judiciary, clearing another prominent legal figure for elevation.",
+      "deep_dive_audio_script": "The Supreme Court Collegium has officially recommended Additional Solicitor General K M Nataraj for appointment as an apex court judge. The recommendation aims to strengthen judicial capacity at the highest level of India's judiciary, clearing another prominent legal figure for elevation.",
+      "source_name": "Bar and Bench",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWN1eDZrQ2ZhdC03RmtKVUlvMmZhRTdhSzhXX3NQUmQ2Vkl3RThjTW1sa1NtRGZ5NXpsWDc4SnRMZE1sNmZWcmpYazl2MFh1WUhHWUVKOGgxWHluMUx5eVhUSEJtR3h6aUNNc3haU0RpemhpVUotSjBWdzVjZGFUMGh0NWc2N3UwUVk1N2pFN0drTTRIN2p0LURLQWdoR0c3VUtzZDV6NGwzdG1EVUNXVW1EbGx2OExy0gHGAUFVX3lxTE1kVkJ1V2QxRjRVNnBvTUEyNGIyVHZvU214enNKU2ZIcms4cFBxczBsb3Q3NHFJc1I2WkxwRW0wM2dzU1F0Y01HRld4enREYVU3TWUtZkJkYS1ibW9mWEF1UGZJRWhPSml0S0VpclM2ck41UHY1WWs3QVA2amliN3ZKNmp3U3FuREtBRkxNbnF0V193Z3ZFVDZrbE9IWm5IZkJnZnc2Rk4tcThsOTBncUM2X28wNWdKR0sydHZzeUNydnVfQTNzZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "BREAKING| Sambhal Mosque Dispute : Supreme Court Asks Trial Court To Hear Objections To Commissioner's... - Live Law",
+      "newsletter_summary": "The Supreme Court has refused to interfere with a civil court order regarding the Sambhal mosque-temple dispute survey. Instead, the bench instructed the trial court to actively hear objections concerning the court commissioner's report while allowing judicial proceedings to proceed.",
+      "deep_dive_audio_script": "The Supreme Court has refused to interfere with a civil court order regarding the Sambhal mosque-temple dispute survey. Instead, the bench instructed the trial court to actively hear objections concerning the court commissioner's report while allowing judicial proceedings to proceed.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYWgtejVYUGRHbVZEOUlWQU1ZNXBKZjBjUEFBcmdEcEJrQlFzZkNZY1JVWmp6UlA5RUlpVDFZdFhDNjh5UV9vaTlWVmVxMk9ISWxvTXpJcE53VlRBYlZ6dmxqNGp1OUpVdWdkcWwzUlRDcU5tMnVpWnMtblBieEdSOVlVZjJ5ZnJ6YlN4QWo2czJvMlNHSFY5SnBEUXljNzZ0UXFGZzljRDRpbnJTc2ZMN2dSeThtLTFtc01qaHpMaFlIZHhfeVZQcGQ3MjRWTGhVRFV0VFAtT1JNUWZwczZwWVlFRW5Lel9JNVh1MkxHclJmWHRCUjRHbTdfRdIBgAJBVV95cUxOY2pZS0NmUWFwY29LSWE4TW9mdVR3UFB3aGZFVm5pMjFqVkRYaWEzeVVMNU1GUXdPclBnS0VyWndmS1V3bWRXYV80eEYtT0dqWGJ1b19ndlhzQzdyM05QU1YtREhDbVk2bGRNLVJqVFpIZUd4REh5U2tnMVZGRktjNnNvUzFMLTdrZWVQVTl0aGY4ZWc0cUE4MEN5OEJOMHpLM0hiUmtPdlVyd3I3NWppQXpqTHJVWkhvUlgwcnhuNm5MSTJIUU9wUXpGUjhwOHpTcE9sTnB3T1RiYlN4T0J3Vm5JRzI2cDlwVFZrQzVWZFYyUmpKRFluY1RWNjVaUGZi?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Shattered windows, torn sofas, broken ACs: Tribal protest leaves Chhattisgarh assembly premises heavily damaged - The Times of India",
+      "newsletter_summary": "A massive tribal protest outside and inside the Chhattisgarh assembly premises resulted in extensive property damage, including shattered windows and torn sofas. Protesters raised traditional 'Jal, Jangal, Zameen' slogans, triggering an intense political clash with Chief Minister remarks regarding unrest fault lines.",
+      "deep_dive_audio_script": "A massive tribal protest outside and inside the Chhattisgarh assembly premises resulted in extensive property damage, including shattered windows and torn sofas. Protesters raised traditional 'Jal, Jangal, Zameen' slogans, triggering an intense political clash with Chief Minister remarks regarding unrest fault lines.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWHNDdVdoS3lKMTBXVDdZenpST09YVThKQjRMc0lYT3d3S3c3bU9EN2N3M3JfV0xSLTFzSWktQ1c4TTRhOXoweDVvTEkzX3doRFY2NndIM0JpWG5oazNiaEQtaW02MUNWV3NJcWdoOXdBWlIwZVVhZGNiLWJPb0lqS1U3bzlUWGIyZV8tRmVSMm1Ta0xoYUVoWFhmaXA2LVhNOF9mN1l4Ri1tdmZrRGwtdlZ5WUpYYUoza2VvN2tJZ3ZLb1UyazlkMWh1TnRHSFNpOXA5WXRTdi0xVXd5cWxKOVlFUXkxMmJMQ3RUMmN2OGhxOV93SlRPUWFpY0RGUnFYY3pTd3ZEaw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'He Cried, Then Choked Her': Pakistani Media Mogul Accused Of Raping Woman In US - NDTV",
+      "newsletter_summary": "Karachi Kings franchise owner and Pakistani media executive Salman Iqbal has been named in a severe sexual assault lawsuit filed in Las Vegas. The plaintiff has detailed harrowing allegations of violent abuse at a Strip hotel and is seeking a full jury trial.",
+      "deep_dive_audio_script": "Karachi Kings franchise owner and Pakistani media executive Salman Iqbal has been named in a severe sexual assault lawsuit filed in Las Vegas. The plaintiff has detailed harrowing allegations of violent abuse at a Strip hotel and is seeking a full jury trial.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFVucVVmU2pkS2RSdmlQVXM3UzNmV1Rzc0tNTlpIT0JZT3U0R2xtcnJudjY5M1FaZUZGd3ZsbjVUekp5enVPMDN3dDZ3X3ZXRzZzY2lieDltT3c4LW1SaUk0cVNmMW5LWDRVcnVqRDd0WmR4Q3J0SEkwemJOSHFLcHNRclVUTVdncnd2LU9GQzE4ZmtDSFAyQXp6SC0tdFRRa3FBQXlpaW1mb1JaVUpHY055dXJZWnBwcUMxVmNhYzFvQXFURlBsWHdiZWs2M1hLUnViMFVwNDgyUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Who could beat that?' Trump backs Vance-Rubio ticket for 2028 US presidential race - The Times of India",
+      "newsletter_summary": "US President-elect Donald Trump has publicly endorsed the prospect of JD Vance and Marco Rubio running together on a joint ticket for the twenty twenty-eight presidential election. Trump remarked that such a combination would be formidable and virtually unbeatable in the upcoming race.",
+      "deep_dive_audio_script": "US President-elect Donald Trump has publicly endorsed the prospect of JD Vance and Marco Rubio running together on a joint ticket for the twenty twenty-eight presidential election. Trump remarked that such a combination would be formidable and virtually unbeatable in the upcoming race.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVFBkejNGU0VhWXJDTW9WSEVJUHlTSlNtNi0ybUdUVUhIM0YteF9CVWZkanFldkpFT1FxUXpudmZnMVZKMExyUmJfLWpScFIxWEhaOWUyMmozeUJrbC16NWZvMlhLVnJORE4tVXV0Rk5IaDVmWDk4SEJrWGQ0VzhTeFBWSkxLWExoaW9FWnFrNXlPU05CZTdjN2tQdU90eGVVX3VDYWxQeS1JTi1CdVBLM3hjWFpYY0tmQUhrb3E1NGJ5YVprRFNyYnV2M1ZXUHhPVVNRSVdGSnZwNFFiR0huaWx5bTYtQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
+      "newsletter_summary": "Indian benchmark indices Sensex and Nifty finished flat after recovering from early sharp intraday losses driven by buying interest in banking stocks. Defensive sectors like FMCG and Pharma managed to close in positive territory, helping cushion broader market sentiment.",
+      "deep_dive_audio_script": "Indian benchmark indices Sensex and Nifty finished flat after recovering from early sharp intraday losses driven by buying interest in banking stocks. Defensive sectors like FMCG and Pharma managed to close in positive territory, helping cushion broader market sentiment.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz0gHOAUFVX3lxTE5sWEtsLXVsYTI4c2l1dE1STkJRQ0NvMzdLTXFrY3JHWXhlTUxrTzJRSVoxSEg2U2FEVUphVjNzVWZjeHl4S0lUTThKYWJpTkk1MXV5azNIUk5icUU2Z3hQcndFNGxJNVhISUhVa1hObXJuNFg3cGJuRk04NzNNT3g1Y3BnRzdxZ2RCMU93aDNFVWxZb1k0LU9zREowY3FuZkE0ZTE2Y3FuWVhPM2FRU1hBd09Pd1VCWFJycjZ3TUc4TUxPTUlVUzFFVEZsU1Z3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Bank of Japan raises rate by 25 bps to 1.50%, as expected - FXStreet",
+      "newsletter_summary": "The Bank of Japan has raised its benchmark interest rate by twenty-five basis points to one point five percent, reaching a thirty-one-year high. The move was widely anticipated by global financial markets as the central bank continues its measured exit from ultra-loose monetary policy.",
+      "deep_dive_audio_script": "The Bank of Japan has raised its benchmark interest rate by twenty-five basis points to one point five percent, reaching a thirty-one-year high. The move was widely anticipated by global financial markets as the central bank continues its measured exit from ultra-loose monetary policy.",
+      "source_name": "FXStreet",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQazBWVWxXOUFMRVpmbE1aT1ZSbUhEaWZJNVc1ekY1bE5ZRGhneWNhWmtscVhIMjZIM201NXpiSUJUcjctaU15NlFoclNpZ0NlcHU4QzYyRHFERk1nVFZhM01CaUotcWRQdXMxN3JxN0wwR1pHeXA3VzJrZmRTRzFWQk1aOGFzTjVTbVlhMm1ZSFhmd1FTMDhJUkN6c1U1dUJ5N1RQTUk0SXhtTGVwNlVlR2V4YVNpbVoyNm5GWFIzMlVNNUtO?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "SEBI's GMP clampdown: Will retail IPO participation take raise a hit? - Business Standard",
+      "newsletter_summary": "The Securities and Exchange Board of India has issued a strict advisory instructing regulated entities and intermediaries not to publish or promote grey market premium figures for upcoming IPOs. The regulatory clampdown aims to curb speculative retail participation influenced by unverified unofficial market pricing.",
+      "deep_dive_audio_script": "The Securities and Exchange Board of India has issued a strict advisory instructing regulated entities and intermediaries not to publish or promote grey market premium figures for upcoming IPOs. The regulatory clampdown aims to curb speculative retail participation influenced by unverified unofficial market pricing.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc2gtQTJiZ1JTUWZYRnZyMXVuRF9hT3F1dUhfdjg0OV9MZ3hkcjRnVGdqRnVveG1PTjBQOGtkdWYtUHYwV1NUekJVMUlPTTRoby1aZFdBOW5RVExzZHF0LUhIUXBha0xHckU0VXplU1I4b3VWOXJxRl9jb0R5RnJHRmc1RlZLRGs5NTdBWGJ6MXBXRmxBbEk2RXFNbk5vZThPaFRESkNNSkdfS1FFQ0t2cC0wSnhhVFRBQXdYRWdIbHNxUWpUV0sw0gHMAUFVX3lxTFA1dmJyeVVRV0l0cnA1VnBvcGY2OHRlZFZZaFV0YW9FWUJPTmhqY0FwMXA1VzlxaE1yV3FnSnhFQk9Sa2pKNzBnUXRRekowSllhT2stNlhJVVc3ZklYcnVHTWtnS3VqcFhRMFpMc2V3VnIxT1d3WjlTeXZZUmhTT0ZaSnJjcjBHRk9UWWxHbEkwZ2UyMDdkdzUyeUl1TFJSSDI2NHJKQ0NJVVpWLXpFQmswVmtrUll5cmpaUjJFX19jSFMxeFdfN05oanBTRw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Atomberg shares jump 31% in market debut; should you buy, sell or hold? - Moneycontrol.com",
+      "newsletter_summary": "Atomberg Technologies made a stellar stock market debut, with shares surging thirty-one percent over the issue price. The company initial public offering had previously drawn massive investor interest, garnering nearly one lakh crore rupees in total demand.",
+      "deep_dive_audio_script": "Atomberg Technologies made a stellar stock market debut, with shares surging thirty-one percent over the issue price. The company initial public offering had previously drawn massive investor interest, garnering nearly one lakh crore rupees in total demand.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOd1AzVDVIN2ZsMmhPWTV4S01VRXNoMWRWeC1sRHBMajdPVFgySEpNaUNQSVR0TTJzdERKTUNfWHBsQ3lpZTZ6SFZVaDlISllUSWs3SnkwN0xpcnlmN0wxelBsaER2X3RVMzNDODJVRjZqeTZnaGkxaVFpdnVvRlVXZGh3Q1hoYS1rMVVoZGZuaURwcG05M0Q4QWxmVW9YV055QmdHY2pkb2JjME52aXpvOWpmeHJfQWZuVjJtSWlwUzhkSnBDclBVOTdrbXA2TWRHUzlBc3NHaDF0blRBMEtmUktYRWc4ODZHVWlkWVVKRHBvQzUxTlJkUGlnQ2x1MEZsVkHSAYcCQVVfeXFMTlltcWN4Qkw1NElrNEVkWkJKZDBWWGV1SkV5b1NHMUtacVczNE5vWmExWDE1S0JpTmRNc2NUb0tyajdiOXgwRkFmS215ZldlTHRrSE50dHktRU1DMVRZT2V5dG16REJiSVF1VnJvQnJnTHdYVEgyTmYzeDRydDI3ZmkyT0lHWVNDOEllZkNHLVdrS1Q3UTFWOGZ1Um11NEJJNjNrMDRfWkVqMWV3QWt4U0thRkJnc0lXa1J4MTByTmF1WW9uZlExVnNRWDlUWEhzb0xaZWZlZWFKS1RUWUtScFZucUJoczdSc2lObHRwWlQxZFF4NzlsNldwTVBSYkNjT2Ftb0ZRSDg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Expect Alice Huang to be indicted ‘very soon’: US commerce chief amid Nvidia scandal | Hindustan Times - Hindustan Times",
+      "newsletter_summary": "US Commerce Secretary Howard Lutnick stated during a Senate hearing that an indictment for Alice Huang can be expected very soon amid an ongoing chip-smuggling scandal involving Nvidia hardware. Lutnick faced tough questioning from lawmakers regarding export controls and enforcement oversight.",
+      "deep_dive_audio_script": "US Commerce Secretary Howard Lutnick stated during a Senate hearing that an indictment for Alice Huang can be expected very soon amid an ongoing chip-smuggling scandal involving Nvidia hardware. Lutnick faced tough questioning from lawmakers regarding export controls and enforcement oversight.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaFJHN2toWV8wOEZEUVkycDlQU2ZhQnppaFU1eUFWZ21tUmdOX0RoeTdnNVd0ZXVfMmpFNGRFSGp0RkhQTHk2SG1BeHVQdFN4SmExREVDMlBDLTBJQWdwcjd3ZmpxVHdnUFB1UjYwemFwM3VpbHpERzFkdmRoVDlsYnFJZFlONmNRR21sRnpDMG5wV3pUM2pvQmZTZjVtd1FjVzcwcWM1bThJcUZ1ZjMyUEpuR2hna3BHdVB0a3pSMDBjekVXOW5aM3BzQ2xjWVl6Wm9xVlVIUDV3aTBaYS1semdxUEluTmfSAewBQVVfeXFMUG1KQkxlNjFucm1Pcjg2Y3l3OHdPem5id2phYUZtakFHS1RvcUhSQmY4aU5uTmYycEpoWUUxRzBkaHdBX1NqLTVFWC00all3NmtNX3BtVUZMSXMwdzVpTDlEQVd6ZmtMTzlCc0pQb3NpaXV2WTBTODJGRThSRHpGdXZEUTc5VjgtbEtuN1Q4M1RlUElmUEVlaTdza0JiV0RYRGxGaThQU19PY2Y5RlpRdkVVUG5zSG5ZeDZ2Zl9FV1RKWXViWWthVjVuMk5nWV9HSnlxeWZpcHcwR2x1TEVydEgzT0NRSnpqYmMtUTM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Cuba strengthens defences as US military pressure mounts - Al Jazeera",
+      "newsletter_summary": "The Cuban government is actively bolstering its military defenses in response to intensified surveillance flights and mounting pressure from the United States administration. Washington has escalated diplomatic and security warnings, demanding policy concessions while Havana rejects external ultimatums.",
+      "deep_dive_audio_script": "The Cuban government is actively bolstering its military defenses in response to intensified surveillance flights and mounting pressure from the United States administration. Washington has escalated diplomatic and security warnings, demanding policy concessions while Havana rejects external ultimatums.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUc2OF9pT29KTVkybi1zYkVrRGRvcVV1YXN5TW1GZ3lmbDdwbnBwUXpOOFNwZmhWdk1vZ1E5ZFZ5WFpoVnE2SXhLaS1JQzlvYzBuSWN1N1JhQWJMSWh2cVBpd3dxVGlxOWJ0UFhfZEdFYmE2Rmg3Tk1MVTdCLUR2Rk14SF9Wd2VmM0J4dElTaWdXYy1ueUZnZWhzWW5tenfSAaQBQVVfeXFMTnpvOXV3TkdsU3J4OHY1M3BweVpWSkNJZmZHR3ZSekNMSnZxancxdDkySl8yUWRuLTduTUN4R09YX1NXNEZCSEZZbUg0RDJsUkVPOTFka1lXd1F6WnViS0lhb1V6QTJsS19rTTI5RE8tbmxhOGtDX1NvYlhnS1RfOGF0TEZ4d25vNW14d2ctdkUtNGxtdEhiSEtzRzdJRVI3M043MHU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Indian-origin man kills wife, daughter before shooting self in US - The Indian Express",
+      "newsletter_summary": "In a tragic murder-suicide in California, an Indian-origin crypto investor shot and killed his wife and twenty-six-year-old daughter before turning the gun on himself. Local reports indicated the family had been under financial distress, with their multi-million-dollar home facing foreclosure.",
+      "deep_dive_audio_script": "In a tragic murder-suicide in California, an Indian-origin crypto investor shot and killed his wife and twenty-six-year-old daughter before turning the gun on himself. Local reports indicated the family had been under financial distress, with their multi-million-dollar home facing foreclosure.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTVh5STNwLS0zVFo2ZDRsWE55UGYyU0tXcF9vRjljSmxlcFd4WUdoaFQ3WVktLXNnT2plckxhNkd6dnFVSVdqMmdpTXhhTzdLaVpKaVVOVXdHNVhjMlM4cTNnYzc5UDNjRXRUQ0ZJZDBsMnAwSWlHc2t4ZE1QVW9pNGNRY0tMbWFZSHhTTmlTcjZDNlpvdUhXZDgtNl9taUwzbF9KOFZEZHZTSTBjS043YjRWQUPSAbsBQVVfeXFMTWdDYVdzbjgyam9sS1E4YXFJNjkyUXhOeWQ0Qm44UVNoV2JoRENQTDFlZFVNN05URmlENlJFWlVEZmY3R2FrOTAyRDN4TVlQZDJJY1pKNThTalI5czJrSUtxUWRTUEd0bmVTb09hUnZGUEJNQW1wQ2ZKLXNIMEhZR1oxUzhSbHowRDRoc0J6TVlucTlPal9QcHgyU2ZXQVBNUlFoelN2TEtVUzN6cUdaRDYzVThiVUJBM05IRQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "What is Doral Declaration announced at G-20 Miami summit? | Explained - The Hindu",
+      "newsletter_summary": "The recent G-20 Miami summit concluded with the announcement of the Doral Declaration, which has sparked intense debate among member nations. Brazil notably rejected portions of the declaration over climate policy omissions and protectionist trade measures.",
+      "deep_dive_audio_script": "The recent G-20 Miami summit concluded with the announcement of the Doral Declaration, which has sparked intense debate among member nations. Brazil notably rejected portions of the declaration over climate policy omissions and protectionist trade measures.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYUtTMnJpeU1GQTlqVXNBMVRvMXFudlp3ZFpGNWxITFI4cVdxVjZ6bG85SGpJQzNGeXg2R0NpSnFmdGFfSUo5Y3pUQ2owSkZJVEQtWGo5YUpXVWVIcWQ0aVNJMzkwN210SFdPcXR1YVg0dTRKQlZmZWx1RnNEc2Jyb28tMnVsNWZ3NWlxbjgzVTdUNlZVRjRWSGZxWDdWSWpkbHZyZnhLRWIzcURrMUE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "‘Stock up essentials for 72 hours’: Canada joins countries asking citizens to prepare for AI doomsday - Firstpost",
+      "newsletter_summary": "Canada has joined over twenty nations in advising citizens to stockpile essentials for seventy-two hours in preparation for severe emergencies and AI-enabled cyberattacks. Prime Minister Mark Carney and federal agencies released comprehensive checklists to enhance national resilience against critical infrastructure disruptions.",
+      "deep_dive_audio_script": "Canada has joined over twenty nations in advising citizens to stockpile essentials for seventy-two hours in preparation for severe emergencies and AI-enabled cyberattacks. Prime Minister Mark Carney and federal agencies released comprehensive checklists to enhance national resilience against critical infrastructure disruptions.",
+      "source_name": "Firstpost",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajQ0UWhiQzYyaS13MkZEdDZSYXd3LWJPa2lObU13QkJES1J5N0lLMERWai1DYWJuN1VnOWRLdndZREY1NkhwaG1ZbHZuWVE1cHBuMjNHWHNhSkhoMXRuRzBPYlBGOXFfcVFtQW44OFQ3Mkc4azZUcHl6RFNkaHZXcE1MaS1ycjhqeXNJUVhOS21kQ2NFNDZpUkYzV3otMURfQXV5cDlVVWdjcWRNelY2RXROY1hKcWFmR1Utd19xOV9tVWQxS21vZEZuOHVlTXFnMVFwdE1IdFA1NzDSAeABQVVfeXFMTmh4RlRYV2JDM2ZPYnc4YVdYdm5ZWkFNWG1TY1U0OVdiWG1aRFpGUVFBRGF1cGFHUHVzTWJxbVJGRUhicDZsYkdnbzhYMXJid2poOFpoWDU1aGJWOEFraVJCY0lPaHZPN25Xd2dvZkZfc1hOdjl6OFZiVC1TUEtUVUktRnFWbEVha0VpS3MzRzVndUN2U2E4cWpSUmVlZGdDbjdTVm10eHhQUzFwR0ZFb0dxV3ZnbWtBUU5LOFVuSmRsblhZVUNOOWg1elZUX2RTWW10Z21ZdEw4bUZiMjZqVFM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "The European Union has adopted its twenty-second sanctions package against Russia, targeting seven hundred thirty-five vessels in the Moscow shadow fleet. The latest measures also impose fresh restrictions on athletes and cryptocurrency channels to tighten enforcement of existing trade bans.",
+      "deep_dive_audio_script": "The European Union has adopted its twenty-second sanctions package against Russia, targeting seven hundred thirty-five vessels in the Moscow shadow fleet. The latest measures also impose fresh restrictions on athletes and cryptocurrency channels to tighten enforcement of existing trade bans.",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWljUVh2aW8xaFBHTV83dG1HSWtkT2tUZkI3c0NhSXFRZmp2dEExdVBKN1FHbmVyMFc0OE9HblpPX0ZfV1h0cFR2ZVRmUzk2ZXdrSWphbF9SQmd6d2otOUxnTFpuYmNkeUF4clN0WEE5cXVLWmczRkhqMlAxMGZDYUVPbTVERF80OXJubzl1bGdha2xsbjc4a3JjT19fOHhPQUM2bFBHbzZwNHFzT1NwcWF2ZnVuZlFOZDU5YWRMd0_SAcYBQVVfeXFMTmZZai0xODYtcElKdWFfb1ZkeGhTY01zRHpHXy1jZnRzNEE0eVhGSm44WDhLel9LeUU3UHVXOXNQQkNxNGt1eHVKQnJrdVdfVzJocHhRMkIwVVQtXzB5S2YzaWwtRkhQVExUUEpnVTN1Q1BVa21UZnV1NkkzWWlNaE5nYnRMS0hGYkE2OFRjOG90dVBvOEVjTGNIdnktVU9RVkt5aVNFTVkxWlN2ZGZib01KVVpqczhXSUtFXzhxSUJReGxXQ2VR?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 20
+  "new_stories_count": 18
 }
