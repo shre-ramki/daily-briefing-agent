@@ -1,0 +1,230 @@
+{
+  "date_iso": "2026-12-18",
+  "date_label": "December 18, 2026",
+  "edition_tagline": "Morning briefing covering global policy shifts, major markets, geopolitical tensions, and domestic developments.",
+  "master_briefing_script": "Good morning and welcome to your December 18 news briefing. Starting with US politics, President Trump faces a crucial deadline on Epstein legislation following a historic congressional veto override. In Jammu and Kashmir, deep political friction has erupted after New Delhi appointed five unelected members to the regional assembly. Meanwhile, Rahul Gandhi has launched a sharp attack alleging the India-US trade deal was signed under immense American pressure. In technology and regulation, Commerce Secretary Howard Lutnick faced intense Senate questioning over Nvidia chip controls, while tech stocks drove a massive market rally as the Nasdaq jumped four percent. In Indian politics, TMC MP Kirti Azad unleashed a fierce verbal tirade against Mahua Moitra, and former Bihar Chief Minister Lalu Yadav is reportedly slated for a high-security VVIP zone bungalow in Patna. In educational infrastructure, data reveals that over 800 schools in Meghalaya remain without power despite a ninety-four percent literacy rate. In international diplomacy and conflict, the UK is moving to abolish the unelected House of Lords, while in sports, Australia and New Zealand are locked in a gripping Test match in Adelaide. Corporate expansions see Mukesh Ambani's Reliance partnering to develop Venezuelan oilfields, and the Adani Group is reportedly in talks with IndiGo co-founder Rakesh Gangwal for a new airline venture. In international flashpoints, Alice Huang faces imminent indictment over the Nvidia chip scandal, Iran reported tanker explosions near Hormuz, and Ukrainian President Zelenskyy dismissed Trump's claims regarding peace negotiations as sheer nonsense. Finally, two Indian seafarers are missing following a projectile attack off Djibouti, Vladimir Putin defended the Ukraine war at the G20, and the European Union slammed TikTok with a record two billion dollar fine for addictive design.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation - Al Jazeera",
+      "newsletter_summary": "US President Trump faces a critical deadline regarding new Epstein legislation after the Senate overwhelmingly voted to override his earlier veto. The rare congressional defiance highlights mounting tensions and exposes the legislative limits of executive power in Washington.",
+      "deep_dive_audio_script": "President Donald Trump faces a high-stakes legislative deadline as the US Senate votes overwhelmingly to override his veto on new Epstein legislation. This rare display of Republican defiance highlights the stark limits of executive power in Washington. Lawmakers across party lines moved swiftly to enact the transparency measures, setting off intense debate over what records might finally be made public. As the administration weighs its next legal and political steps, analysts note this showdown could permanently alter executive-legislative dynamics for the remainder of the presidential term.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnRJdkRsc2RMZFo2ZWxTRFQzV2ZZNk5NRjVGVlVGUV9SVzhDdXVfalgtekZ0dklBb3pKNGFybjExQi1ENk5BYUxYMGxZYmpZclpZcE1QWS02Yk80U3dOeTNRUzI2TFNHOTkzMGxuZFV0eDBTYWdXREFEN2FlbVkwaFo4dnoyRF9uSmxzX2FWa2hTNERzVVVsYVZIbENJdnFIZDRWTm9YMGtFUUdxSmJIMG1ZVzfSAboBQVVfeXFMUG94UEJfQklYcFhfUkhPQjZIWkpIckZmQmxFX1A0RkpfYnU4bDF2ZGc3UTVndVkySk9SdFEyM2sxR3MwZVNqbVlwTXRKVmd4dURrcENVNU10ZkQ1R3ZPZVZkLXJpdm5HNU01UXA2bzRWQV9YWlg3MXF5dll0V0NaVGs4NGs1dmlOM2hvWmMyYzR1dWVTMWxWbVdQVDlTemIxZXBNc1h6ZmllbVFjcVN5V2llMy1HT3RwM2xB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera",
+      "newsletter_summary": "The Indian government's appointment of five unelected members to the Jammu and Kashmir regional assembly has triggered intense local anger and a constitutional face-off. Chief Minister Omar Abdullah strongly condemned the move, accusing the ruling BJP of attempting to destabilise his elected government.",
+      "deep_dive_audio_script": "Political turmoil has gripped Jammu and Kashmir following the appointment of five unelected members to the regional assembly by central authorities. Chief Minister Omar Abdullah slammed the move, warning that the ruling party is attempting to destabilize his administration through backdoor nominations. The decision has sparked a fierce constitutional face-off, with local law ministers and regional opposition leaders uniting against the lieutenant governor office's picks. Critics argue the appointments undermine the mandate of voters in the newly formed legislative assembly.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "'Trump has Modi's horoscope': Rahul Gandhi alleges trade deal signed under US pressure - The New Indian Express",
+      "newsletter_summary": "Senior opposition leader Rahul Gandhi has claimed that the newly signed India-US interim trade agreement was concluded under heavy American pressure. Addressing a public rally, Gandhi warned that the trade pact would severely hurt domestic farmers, small traders, and youth.",
+      "deep_dive_audio_script": "Senior Congress leader Rahul Gandhi launched a scathing attack on the central government during a public rally, alleging that the India-US interim trade agreement was signed under severe American pressure. Using sharp rhetoric, Gandhi claimed that Washington holds intense leverage over New Delhi's economic policy. He warned that the newly minted trade pact would heavily penalize Indian farmers, small-scale traders, and the youth by opening up sensitive domestic markets without adequate safeguards for local industries.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT3VjV2xsd1ROTGYyT0dYM3BCRlF2X05HOUxiNFk0SzE4RFlHZHAtWF9qakZCVmxwOV9tSkVUZ3RjZTd1TkJHZlZXRnhNX2NIcVFwc3dmWXRvQ3hJd0g0QTVybm96NjFFNWc0bW1HeWl1ZTZrUjJjODcycjNDNEdFNDlnMXlTVVVsVEt5WGV2TVhmWDBBQTJOVTJMNGVEX0F0bC1UNjZES1lKZkpsTjJMdkw1aGdvR0VoczQyb2hfenRFRnh4ek9iWmQ5ekZ1bzZQUjN1OEIxc0wtbllDZ1JLbklB0gHvAUFVX3lxTFBVMlgwZkV4Nm9FZ0FwN3Fja0JzN0JtR1F3ZUtVZVZBaDBtamdxSS1pZDFDNk1ZQzZwZG0xaDg1Z28wN01TR0FyTHNZUmlSSXcyTEk0QnNUOThIdTNJbExCc3A1aGhVeHJwdk9wOVVnNjY0ZHh0b082ZVh1dkExb0ZCY1Q3X1YzQTh5ZVRnSk9VU3A1WW03R0hRX3VaemVrbjZWUjJmV1lpYlhRVklSZC10dUU1NElnTHZBdjhBLWY1dmxXZV92amxfLVZEYU9LZUlUTm1MZTE1UGJrUDF1WjI0SEhad1VkNDdpN1hDblFj?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "What to Know as Howard Lutnick Testifies About Nvidia and Chip Controls - Gizmodo",
+      "newsletter_summary": "US Commerce Secretary Howard Lutnick faced rigorous questioning during a Senate hearing regarding Nvidia AI chips and export controls. Lutnick forcefully denied accusations that the administration has been soft on national security amidst an expanding technology oversight scandal.",
+      "deep_dive_audio_script": "US Commerce Secretary Howard Lutnick testified before the Senate in a high-stakes hearing focused on advanced Nvidia AI chips and strict export controls. Lutnick strongly defended his department's oversight policies, denying accusations from lawmakers that the administration has been soft on national security. The hearing provided critical takeaways regarding how Washington plans to police high-tech semiconductor exports to foreign markets while balancing commercial pressures from domestic tech giants.",
+      "source_name": "Gizmodo",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1FWa3QyY21nMk1UR2lLbW16dGZ4aDktTVZ2UnRzaXhhWnVoNlFNbzlZWFQ4UVI3bkdzQTlmZThUZ3ZQRjFyNGZtbXpqTTNSdExMY1JWTkxCN3FhaUxoN1VTQUM0VGpTU0JXN3RaX1hZZHZDek1uRzlQMUhDcXR4VnhaRmJiNl9wVHV1T2JqSTUtTGx5RWFSZHNQazl3LWFv?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "'HC Is Broadly Correct, But It's Better We Also Say Something': Supreme Court On Plea Against... - Live Law",
+      "newsletter_summary": "The Supreme Court has issued notice on a legal plea examining whether lawmaker resignations can serve as an escape route from anti-defection laws. The bench observed that while high courts are broadly correct, it is necessary for the apex court to settle the constitutional question definitively.",
+      "deep_dive_audio_script": "The Supreme Court of India is examining whether legislative resignations can be utilized as a legal escape route to bypass strict anti-defection laws. During proceedings involving AIADMK politicians joining the TVK, the bench noted that while high courts have been broadly correct in their initial assessments, the apex court must step in to settle the constitutional grey area definitively. Notices were issued to relevant legislative speakers as the court deepens its review of defection loopholes.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSFZPdFpsWTVqTjJHU2hVRkF0RnZlYldUakZ4aVR3VzdMbzRNNzktaHZ5WTRWbEVYeFNGSmNFODJqbGRCdTVnMTFIeFJtTUtTNFBfVDU2R3RPamRpOV91LXVuY0V5LTRIaW9wRS1WT3pLbllVZFJYWmROa0hpelh2eFFHdDc5MzBpeWsxUktYTWFyZk1YMk5EWTNQOFFIMHNCQjlkWDhWbk41WkdWQ0JGMUFhWGJfZG5NZVJEMjZpWkpNSVRySXpEMjYwM19fN3dQelU4Nmd6aFZXbXFxbW92djBsVnRLcTNQTi04ZzhFa1pGTi1ZeUhfTU1JcnFEdG8yakxQaNIBigJBVV95cUxPemFnTktxV1NRTzhXWTB6cEpBOUwzNWxvMXZQOWFXR0NHTDEzZWEzcDE0ak9sQXJodEl6REVGUEpmLVoxVmFkZXRFbWc0NlVCdGJJQU9MN2xUSnVxdGNraXFFbDhwZHFqZ3NzWUZVNjkzX1pzTTVmbGRfMGU2Tl9rbnhqd09JMGIyM1ZOS1RNN252TUFGSFhtS0lPUzFXUnJiVjhmNTNyeld0MU1yT1Y3T0l6b0YzanphNGZJNGhtcEFRZTFMN1VlTzhMX19WOV9XV2JkSlBTdk1JT2gwMnpMcTlPRzU0Y2I5MHZVZG1GMjRndFVBMmJlcFZfWmg4Sk13LUdRSl9NRUpYZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "‘Traded national security for lipstick’: TMC MP Kirti Azad attacks Mahua Moitra - The Indian Express",
+      "newsletter_summary": "Trinamool Congress MP Kirti Azad launched a blistering verbal attack against party colleague Mahua Moitra, accusing her of trading national security for trivial matters. The remarks highlight deepening internal fractures within the party over key legislative votes and parliamentary conduct.",
+      "deep_dive_audio_script": "Deep internal fractures have surfaced within the Trinamool Congress as MP Kirti Azad launched a fiery verbal attack against Mahua Moitra. Azad accused Moitra of trading national security for superficial matters while defending his controversial vote on delimitation-linked legislation. The public spat has escalated internal party feuds, prompting formal disqualification pleas and intense media exchanges over parliamentary conduct and loyalty among opposition lawmakers.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQzZlTEFhUmxwX09admxnTFRjeTdlVU9GUU9QdnhKWjNFMmtYSkEybHluVlBOZnhtVVd3NS1IODV4cUhIZVQ3bkR1Mk5rMzhvM2Z0OVM1eWVFZWpZaHo3dEk1TGpCX1JESkoyWlByZkg3SXJwSjlZcTRrSlVJb1J2NDAzd2o1OTdxVFA3bEVmYmp2c1ZFQllYWDc1aU9lUHczRUhmTlk0V2lNdE15WXFlS0IwVmhyUnppSlZpSjdsMS1qRVlxSnp3UHZmS2UtZ2o0VXhFa1J6dUFvOER4YWs5U2JCdWhYajJCeFlpWGNR0gH0AUFVX3lxTFBiSmZSc1FUM2VWUHpibWMyS3hxak16c2lYajZmb3AzT1paeDZycHZiblRHZDFwd3lPeXNxWnA2V29DSl9KLUJ0TklmaGxaUlBFcS1HY1hWUTItQzA4UjQ4MnVoeU1KaUlvZG9LMnBTSGZIdmtzbUhlUWMza1p5dHdHNElhZm1XakFUdk1WQ2FFLWlZNzMyWWp0SUJXa1BpeVJGQ3BDemlrYkpjTEJ3eEV4OG04RU51WnpqSEZ5X3JxREdYbkNzb05aT2JQU0FMM1kya3lYYWhmRUJjY29lcXNFVk5oMHNPM1Qxb2tjTjRWWldBdTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "After Z-Plus Cover, Lalu Yadav May Get VVIP Zone Bungalow In Patna: Sources - NDTV",
+      "newsletter_summary": "Rashtriya Janata Dal chief Lalu Prasad Yadav is reportedly in line to receive a high-security VVIP zone bungalow in Patna. This follows the recent upgrade of his security detail to Z-plus cover by central security agencies.",
+      "deep_dive_audio_script": "Veteran politician and Rashtriya Janata Dal chief Lalu Prasad Yadav is reportedly set to be allotted a high-security VVIP zone bungalow in Patna. According to sources, the move comes closely on the heels of central security agencies upgrading his official security detail to comprehensive Z-plus cover. State authorities are reviewing suitable government properties to accommodate the prominent leader amid heightened security assessments in Bihar.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNi1acVVfNUVCV3Z0bG1nenoydl95WHFpa3BfUHJOTktEdjZydGRVVmROT0VscXJ5aG1icVhYSmJJOUN5X0FNa3huUW00X0huMHNxM0ZLaEhmY1VnOTNONkNJS0hzdlp2bVpnby00Y09tZlpXTVZtd0E3blMzQ0U5dFFNdEh1WGpISTdlOEptS2sxN0JnbmhHRjhZWG1WdklKQldYWm1qbVVCdjFEYWEyMUo4ZmnSAbwBQVVfeXFMT1NqZWw3SEdLVld6QjZWQ0k0RXh6SGNqeFFCZXozVU1lR1RXbWRuc0dCbDFNeE5oRXhxeEgtMWtiRlVVMHdVeDZSUUFkcjBkaUxvNWFFZVdaUmtRdUF1S1kxX2RQYkthVUN5YktPcTJEMUhWLWxVTmtjQWdZQUFmWURZTktJS0hab2o4MDZuQjVPTV9rRTRucWF3V2hDOUVGbVp5blhyOFZrYWJQMUJ1cHNXOHNLTTNnZlNvZlA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "94% literacy, but 800 schools in Meghalaya still without power for digital classes - Highland Post",
+      "newsletter_summary": "A parliamentary panel report has revealed that over 800 schools in Meghalaya lack electricity, despite the state boasting a 94 percent literacy rate. The National Commission for Scheduled Tribes flagged this severe infrastructure deficit, which hinders ongoing digital education initiatives.",
+      "deep_dive_audio_script": "A troubling infrastructure gap has been highlighted in Meghalaya, where over eight hundred schools remain completely without electricity despite the state boasting a ninety-four percent literacy rate. The National Commission for Scheduled Tribes flagged the slow progress of educational facilities and the glaring lack of power, which severely impedes rollout plans for digital classrooms. Tribal welfare panels have urged immediate state intervention to bridge the power deficit in remote learning centers.",
+      "source_name": "Highland Post",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmdENzUwUlZiNGdXSm1KVGpyWFpScVBCTTY2bkZhSWhZXzFxS1k0LW9rRjllV29OTURYMGNoNTd2Ry1MdGctek9TMU5maTdsLUEzakpfSkJ4cldnend0cUdrYUJicjF2dlU3OXZuVDh6LWZCc1V4MG9uWlBFeTFTRFNFU090VjNLUDZCbmlfWWQ3a3JidkhhYUR0UTlYaEYwR2F3WUJhQTYtdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "Sports",
+      "headline": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
+      "newsletter_summary": "Australia and New Zealand are locked in a compelling battle on day two of the second men's Test match in Adelaide. New Zealand mounted a resilient opening stand, testing disciplined Australian bowling attack under overcast conditions.",
+      "deep_dive_audio_script": "Action is heating up in Adelaide on day two of the second men's Test match between Australia and New Zealand. New Zealand put up a resilient opening partnership that severely tested the disciplined Australian bowling attack, showcasing classic Test match cricket. Commentators and analysts are praising the technical grit shown by both batting sides as bowlers extract steady movement off the pitch in pursuit of crucial World Test Championship points.",
+      "source_name": "Cricbuzz",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQenJGN1l4Uk5yUnRuc1FkVy1xUGNha05fUmRmUDdPVGhJRUtYaGlyMk1pRXNfVWVTbE9wZnYwQ1NNMFY3WktmYXo3ZzNwd3dSU2hNVVlYUVlldS04NEt6ZHllcExFOTBRQ3RxTWc0bzc1U0hPNUc1T1dWQXRfTEN3Z200MnlmODQ0bmZzSXowYmVmWVQ4S2hxS1pQYw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords - The Hindu",
+      "newsletter_summary": "British political figures have proposed sweeping reforms to abolish the UK Parliament's medieval House of Lords and replace it with an elected senate. The plan has sparked intense national debate among constitutional experts and royal observers regarding parliamentary modernization.",
+      "deep_dive_audio_script": "British politics is bracing for a massive constitutional overhaul as senior leaders propose abolishing Parliament's medieval House of Lords. The sweeping ten-year plan aims to replace the unelected chamber with a modern, democratically elected senate, though the proposal has already drawn keen oversight regarding royal assent and institutional traditions. Supporters argue the reform will eliminate outdated peerage privileges, while critics debate the legislative feasibility of restructuring Westminster's bicameral system.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSXhBQ0ZoNGlTM0w5c2xmWTJ3V0JoeElMLWF4Q0RKdFN2dWRUWXRBSWdGSEF2ZHpVMnZrTlZLM0h0NGx2VlAxRXpIbG95V1hycG1DbGplenpIbzNTWWgzVlMxcU54d0dyYjZJWkplb3lLdEFWQXgzY01vdy1tMlVlaTgwdVJtODYwbWZMVnNCRVF2dzVpWGtRM3owRXVBWmc3NDVLQXhZTk5HVnNnT2d5S283WlVqak01UEpOenlFMnp6V1JybHFXREFBZ080Yk3SAdYBQVVfeXFMTVFrMjZWNndkTmVhc3lzeG1nQURJZm1SSUIzWXVTdWg5OU01Y2FDb3BKTE5Rc2RuMUFyUXc5dndwX0RkNDlac1paYzZmeHRhdzE1dWQ3aVlzak5oOGhIdThscDFybXNjUkJiS2NZRXMtd09oY1FxMlpYUjkzMnR0V3hxSFNtMnBOTTBSc0pnaUdhYUMxcV9PUkIxOG9qYTJIckN4Z3lTLVFpQlYyQ3JicmY5bFMtc1VqRkxZNjdCRTRSNE1fWVg1RndRNktCak5zbXh2M3pJUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Venezuela - Forbes",
+      "newsletter_summary": "Indian billionaire Mukesh Ambani's Reliance Industries, alongside partners OVL and Repsol, has finalized plans to develop an oilfield in Venezuela. The consortium aims to drastically scale up production operations in collaboration with state-owned PDVSA.",
+      "deep_dive_audio_script": "Billionaire Mukesh Ambani's Reliance Industries, alongside partners ONGC Videsh and Spanish energy firm Repsol, has entered into major agreements to develop a prominent oilfield in Venezuela. Working alongside state-run PDVSA, the international energy consortium aims to achieve a massive thirtyfold increase in local crude production. This strategic move marks a significant return of Indian corporate energy investments to South American oil reserves amid shifting global sanction landscapes.",
+      "source_name": "Forbes",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbVBQb0ZtWkpVdzRNNWFsT2p3RHlJeWYxUU0yeXZyZ040YV9IaEtfR09JVUxTblo1ZElvYUM3eG8zSHVJQUo4Q0M3eUhLTUtlQUpEWHJUOWY3TWFkSXRoZk9nWk9OWFlZYURZbGJfS0xna0xJNGNDU3gycjJfSmp6bG5PZi1tbDUxMkNjOF9Xc092RE1acGNYVjBCaWFtQ0hYWVkxRE9PWm9vUjQzb2FFeTd0M19iYndNRlV1TTl2NUItWnZPcDF1OTdiWG9JZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters",
+      "newsletter_summary": "The Adani Group is reportedly in early-stage talks with former IndiGo promoter Rakesh Gangwal regarding a potential entry into India's aviation sector. The proposed airline venture signals major strategic positioning amid turbulent market conditions for domestic carriers.",
+      "deep_dive_audio_script": "The Adani Group is reportedly exploring a major entry into India's commercial aviation sector through discussions with former IndiGo promoter Rakesh Gangwal. Industry sources indicate that the conglomerate is surveying potential flight paths and operational structures for a new airline venture. This strategic move could shake up the domestic aviation market, coming at a time when established budget carriers face intense cost pressures and shifting competitive dynamics heading into 2027.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXIxYnpIcHhZd2tIR0tOdzhtNzBod3NQa0ZfSFM1eDNmcWozUDVRbTVOQWY1RGFhbmNzMUFZWW9OTUZmajNvek1KN2pKRW51TXNRVDVCUlgxNUY0U0k1Qi1KNTluZTBYVzlOaHF4eDRURmtSbjFQVmNUSXNYUEFIMGd5QmdKYTl1Tk1QV05teFFNQkFHd2xWb3YyaFo1cnNnZVVhbEkwbFptOExyck1JMmJTYlFPRkVIOGw1MDJfZUJJNmZ6?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia",
+      "newsletter_summary": "Global stock markets experienced a powerful surge as the Nasdaq leaped four percent and the Dow Jones climbed over one thousand points. Investor optimism returned strongly, with heavyweight technology stocks and artificial intelligence leader Nvidia pacing the broad market rebound.",
+      "deep_dive_audio_script": "Global financial markets rallied sharply as investor optimism returned to Wall Street, pushing the Nasdaq up by four percent and the S&P 500 higher by three percent. The Dow Jones Industrial Average climbed more than one thousand points in a single session, fueled by a massive surge in artificial intelligence stocks. Technology heavyweight Nvidia paced the broader market recovery, easing earlier investor anxieties surrounding semiconductor regulatory headwinds and macroeconomic interest rate paths.",
+      "source_name": "Investopedia",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official - NDTV",
+      "newsletter_summary": "US officials have announced that Alice Huang, who is at the center of the ongoing Nvidia chip oversight scandal, will face formal indictment soon. The upcoming legal action is expected to shed more light on unauthorized semiconductor transfers and compliance breaches.",
+      "deep_dive_audio_script": "Federal officials in the United States have confirmed that Alice Huang, the central figure in the escalating Nvidia chip scandal, is expected to be indicted shortly. The upcoming criminal charges stem from investigations into unauthorized technology transfers and compliance violations involving restricted artificial intelligence hardware. Government investigators have intensified scrutiny on corporate intermediaries, promising further disclosures as legal proceedings against key individuals move forward in federal court.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUi1KWnJBaFJnN0tNS3l0ZGdvSG82TnZxRlVCNWE3OUt5ckVMQXpFcEhRaTRhclNrQmIxOF9YRzVzaXRxY1g2QnVLTzJDT3JBbXFadnN0aG1kSkhhQ3pQWUNIMjBKSjltSkRybmQ5MzAxN0luN3RIUUVVNG80ZFl5anEzbnNpVEYwWFcyVDNtV200Nno5MWpGRmNtaW5xeUo5LVdwSG1CMEV4ZHctTlVwUVJiT0FvSTZSY0E5VmEzTjEzY0tGNnF3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters",
+      "newsletter_summary": "Iranian authorities reported that two oil tankers struck marine mines during ship-to-ship transfers in the Persian Gulf. The incident occurred as part of what Tehran describes as a new phase of security management in the strategic Strait of Hormuz.",
+      "deep_dive_audio_script": "Tensions in the Persian Gulf escalated after Iranian authorities reported that two commercial oil tankers struck marine mines during fuel transfer operations. Tehran stated that the explosions occurred as part of a newly implemented regional maritime management phase governing the Strait of Hormuz. International shipping monitors and naval analysts are closely tracking the situation to assess security risks to global crude oil transit routes passing through the vital waterway.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn't - The Times of India",
+      "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy strongly dismissed US President Trump's assertion that Russian President Putin wants peace while Ukraine opposes it as sheer nonsense. Zelenskyy accused foreign critics of taking Moscow's side as diplomatic friction mounts over conflict resolution terms.",
+      "deep_dive_audio_script": "Ukrainian President Volodymyr Zelenskyy has fiercely pushed back against recent remarks by US President Trump, labeling claims that Russia wants peace while Ukraine rejects it as absolute nonsense. Zelenskyy accused international actors of effectively taking Moscow's side and misunderstanding the ground realities of Russian military aggression. In separate statements, Kyiv leadership reiterated its defensive posture while expressing deep frustration over foreign pressure regarding potential territorial concessions and ceasefire frameworks.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWVgwMW4yYU9SbEVUUHlwZ2cwc2ExWl9sSEIwNHVneHE1Z3NmQTdmS2ltcEcxNzBlZlhLVlhKblozbEZTV0p6UUFBdVJBcERiNWdhNnJ5RkFqdXFHMGZsWXFhNjBRX1pDc1BOT2hOWWZxb3g4bzUwZ1kwRlNTS1RuVnlVeGcxLXBtUTdBd28zY0lfN0ZqRXExeUZST2toaUlXM0tPY3pXbktBUkdLRjAyWWNPVTlzMFJwMl9tdFdNUzVTZkpqT3BvUmt0UHFQdmx1UG5xSEcwdVZ5bzYyeE40THVCb3VBbE9iV0duMQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies - The Times of India",
+      "newsletter_summary": "The US government has introduced stringent new H-1B minimum salary requirements designed to curb foreign hiring. The policy change significantly steepens the career path for Indian tech professionals aspiring to secure employment in American firms.",
+      "deep_dive_audio_script": "Indian technology professionals face an increasingly steep road to securing employment in the United States following the implementation of strict new H-1B wage rules. The US government has raised minimum salary thresholds across visa categories, explicitly aiming to curb foreign hiring and prioritize domestic labor markets. While major tech employers navigate the updated PERM filing rules and wage tiers, immigration lawyers warn that junior engineers and prospective applicants will face heightened financial barriers.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWE50TnVLb3VxSzBURDNkdWtfTl90SlVIUTNLT0dfdHVES0IxdFB0aTluWm5leGVTemN6TDJBb29BZkdqU190Vmh2cWpDcDh2M2g1UXNBNVdhVTJvRTFzaXhNeWNyQWota2xjS1F3NDd1V2JjZWc5aWNqbzM4Z21DZkN5MWlRdHBidjN5YmtVR1MyaDRDMThueFlXc1U2aXZzY2ZqUnZNd1hMcU5lWllyaG1vTFVqS2ppb0VmZ1ZfdzBZbXlnNTR3MGFuQVpaQ2N6RFdfbUlLUXYzU21MU2NfWFFFSU9iUVhlcmFtT2dyOVhzYloyWi0yMzE4bFlBMFE2QXc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Two Indian seafarers missing after Chinese-flagged bulk carrier sinks in projectile attack off Djibouti - The New Indian Express",
+      "newsletter_summary": "Two Indian seafarers are among four missing crew members after a Chinese-flagged bulk carrier sank following a projectile attack off the coast of Djibouti. The Ministry of External Affairs and international naval forces have launched coordinated search and rescue operations.",
+      "deep_dive_audio_script": "Search and rescue operations are underway off the coast of Djibouti after a Chinese-flagged bulk carrier was struck by a projectile and sank in the Gulf of Aden. Authorities confirmed that two Indian seafarers are among four crew members reported missing following the violent maritime incident. India's Ministry of External Affairs is in close contact with regional diplomatic missions and naval patrols to coordinate search efforts and ensure the safety of affected maritime personnel.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX3k0SWp2ZmdPT2ZPbkhkcHgzMllJTU5wejRCQTZNeVlzU0oyc29WU1FuNUdlWW9feUgzYlRNa0tEcEZEeVZ4cTBSbTJoaGFmMW9XVWRJUEpYTjhYRlZmVUF2N1BwejZ6U0VLZE45QVZhcC1hT19TWDUxWXhQd09pbDRlYm44Ull3WXFpRFE3RnB1cGNYNjdQZDFVdFJkaFZyUmc1RWQ1RDdOV0F1WG5pWmVIdjZlUGstRWZkRTRMcW5CZHpuOE12S24xS1k2TjAyWlIwNUt4d2VsQmV6UERON3pTeXN3RTU5UXfSAfcBQVVfeXFMUEZveG9HRmZ0bEtoUzlaLXgtZHhOWVd4eDlQSGNXRGp5RVhoZVBsSHlObWJheEZvZXg1MmV4enlTOFptSV9tc0doZEJlVjFraHFyMS1qZmVFUURaTC1nY3pZVk82Y0l3am14ZTYtZHFYQ0wwUjJackI0QmJDVElrRXdfaUtwSlJKQ0psM3NuZGo3TzBrTml6ZWlHYlpCVkJLTFdfaUVrakVRUzJ1cEozRktXSDRXbk95aGZueVF3M0FIUXlsTWJrU3AxY1dHQVJseHczc1FQOGdVQXUwV1MwTVQ2RHVyR1RER1ltTXdMclpCREt0OHNERQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ - Al Jazeera",
+      "newsletter_summary": "In a virtual address to the G20 summit, Russian President Vladimir Putin claimed that the conflict in Ukraine does not constitute an invasion. The remarks drew sharp rebukes from European leaders who used the global platform to send a direct message to Western allies.",
+      "deep_dive_audio_script": "Russian President Vladimir Putin addressed the G20 summit via video link, asserting in a controversial speech that Moscow's military campaign in Ukraine should not be classified as an invasion. European delegates at the summit delivered swift diplomatic rebukes, utilizing the multilateral forum to signal unified opposition to Russian justifications and reaffirm support for Kyiv. Observers noted that the summit exposed deep policy divisions among global powers regarding how to address ongoing geopolitical conflicts.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "EU announces record $2bn fine against TikTok for ‘addictive design’ - Al Jazeera",
+      "newsletter_summary": "The European Union has imposed a record two billion dollar fine on social media platform TikTok over harmful and addictive app design features. Regulators ordered the company to eliminate specific interface elements, though TikTok has vowed to appeal the penalty.",
+      "deep_dive_audio_script": "The European Union has cracked down on social media regulation by imposing a record two billion dollar fine against TikTok over harmful and addictive application design. European regulators ruled that the platform's interface features disproportionately exploit user engagement loops, ordering the company to dismantle specific addictive mechanics. TikTok firmly rejected the penalty, announcing plans to appeal what it called an excessive regulatory overreach in international courts.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDhrb0xEcFByLURmU2h3VjNYYXN4MTVRdjNOaU9vR0U2LTN3Z01ONFBFS0Y3Z1k5WURMZXRqak5Lc2tqdDhzdW5LWk1YVlVWSGpaRnRiWVpPMHliLVhaUm00a0RlS01aSHNaV2R6dTFvZG5HRUhYVkZvWjVjU2hIRDZzeFRjWU5abm5hZHRYTldkWUt6b2pjWXB5WFpJODJDTVBZa1VsYU5TQdIBrwFBVV95cUxQa2lHQXF1eHhoVDhWa1pueVZvaWNCOW1rZFoyNk1Xcnh0M1Z1RnZxYWpnYW9lTW9UamJHRHNpZTNaSWVhS1hSRWIyT0lxRUVSZk1YZlMtUWhoTWRnbGlMVzRtbUs0ZW84WnFGWmRQYW92SFBrZkxLZWNiaWktUGljQ18zRGJGRUh0VlJRVUI0YmVjaVNGZDlWSk9JTFh1U2djaEhsS01sNWxhNHBzOXVv?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 20
+}

@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 18, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>Veto, sign or stay silent? Trump faces deadline on new Epstein legislation - Al Jazeera</span> <span>•</span> <span>Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera</span> <span>•</span> <span>&#x27;Trump has Modi&#x27;s horoscope&#x27;: Rahul Gandhi alleges trade deal signed under US pressure - The New Indian Express</span> <span>•</span> <span>What to Know as Howard Lutnick Testifies About Nvidia and Chip Controls - Gizmodo</span> <span>•</span> <span>&#x27;HC Is Broadly Correct, But It&#x27;s Better We Also Say Something&#x27;: Supreme Court On Plea Against... - Live Law</span> <span>•</span> <span>‘Traded national security for lipstick’: TMC MP Kirti Azad attacks Mahua Moitra - The Indian Express</span> <span>•</span> <span>After Z-Plus Cover, Lalu Yadav May Get VVIP Zone Bungalow In Patna: Sources - NDTV</span> <span>•</span> <span>94% literacy, but 800 schools in Meghalaya still without power for digital classes - Highland Post</span> <span>•</span> <span>Live Cricket Score, Schedule, Latest News, Stats &amp; Videos - Cricbuzz</span> <span>•</span> <span>Andy Burnham says U.K. will abolish Parliament&#x27;s unelected House of Lords - The Hindu</span> <span>•</span> <span>Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Venezuela - Forbes</span> <span>•</span> <span>EXCLUSIVE: India&#x27;s Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters</span> <span>•</span> <span>Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&amp;P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia</span> <span>•</span> <span>Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official - NDTV</span> <span>•</span> <span>Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters</span> <span>•</span> <span>‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn&#x27;t - The Times of India</span> <span>•</span> <span>Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies - The Times of India</span> <span>•</span> <span>Two Indian seafarers missing after Chinese-flagged bulk carrier sinks in projectile attack off Djibouti - The New Indian Express</span> <span>•</span> <span>Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ - Al Jazeera</span> <span>•</span> <span>EU announces record $2bn fine against TikTok for ‘addictive design’ - Al Jazeera</span> <span>•</span> <span>Veto, sign or stay silent? Trump faces deadline on new Epstein legislation - Al Jazeera</span> <span>•</span> <span>Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera</span> <span>•</span> <span>&#x27;Trump has Modi&#x27;s horoscope&#x27;: Rahul Gandhi alleges trade deal signed under US pressure - The New Indian Express</span> <span>•</span> <span>What to Know as Howard Lutnick Testifies About Nvidia and Chip Controls - Gizmodo</span> <span>•</span> <span>&#x27;HC Is Broadly Correct, But It&#x27;s Better We Also Say Something&#x27;: Supreme Court On Plea Against... - Live Law</span> <span>•</span> <span>‘Traded national security for lipstick’: TMC MP Kirti Azad attacks Mahua Moitra - The Indian Express</span> <span>•</span> <span>After Z-Plus Cover, Lalu Yadav May Get VVIP Zone Bungalow In Patna: Sources - NDTV</span> <span>•</span> <span>94% literacy, but 800 schools in Meghalaya still without power for digital classes - Highland Post</span> <span>•</span> <span>Live Cricket Score, Schedule, Latest News, Stats &amp; Videos - Cricbuzz</span> <span>•</span> <span>Andy Burnham says U.K. will abolish Parliament&#x27;s unelected House of Lords - The Hindu</span> <span>•</span> <span>Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Venezuela - Forbes</span> <span>•</span> <span>EXCLUSIVE: India&#x27;s Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters</span> <span>•</span> <span>Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&amp;P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia</span> <span>•</span> <span>Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official - NDTV</span> <span>•</span> <span>Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters</span> <span>•</span> <span>‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn&#x27;t - The Times of India</span> <span>•</span> <span>Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies - The Times of India</span> <span>•</span> <span>Two Indian seafarers missing after Chinese-flagged bulk carrier sinks in projectile attack off Djibouti - The New Indian Express</span> <span>•</span> <span>Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ - Al Jazeera</span> <span>•</span> <span>EU announces record $2bn fine against TikTok for ‘addictive design’ - Al Jazeera</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 18, 2026 · Morning Desk · 20 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-18.html" selected>2026-12-18</option>
+<option value="2026-12-17.html" >2026-12-17</option>
+<option value="2026-12-16.html" >2026-12-16</option>
+<option value="2026-12-15.html" >2026-12-15</option>
+<option value="2026-12-14.html" >2026-12-14</option>
+<option value="2026-12-13.html" >2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Morning briefing covering global policy shifts, major markets, geopolitical tensions, and domestic developments.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-18/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good morning and welcome to your December 18 news briefing. Starting with US politics, President Trump faces a crucial deadline on Epstein legislation following a historic congressional veto override. In Jammu and Kashmir, deep political friction has erupted after New Delhi appointed five unelected members to the regional assembly. Meanwhile, Rahul Gandhi has launched a sharp attack alleging the India-US trade deal was signed under immense American pressure. In technology and regulation, Commerce Secretary Howard Lutnick faced intense Senate questioning over Nvidia chip controls, while tech stocks drove a massive market rally as the Nasdaq jumped four percent. In Indian politics, TMC MP Kirti Azad unleashed a fierce verbal tirade against Mahua Moitra, and former Bihar Chief Minister Lalu Yadav is reportedly slated for a high-security VVIP zone bungalow in Patna. In educational infrastructure, data reveals that over 800 schools in Meghalaya remain without power despite a ninety-four percent literacy rate. In international diplomacy and conflict, the UK is moving to abolish the unelected House of Lords, while in sports, Australia and New Zealand are locked in a gripping Test match in Adelaide. Corporate expansions see Mukesh Ambani&#x27;s Reliance partnering to develop Venezuelan oilfields, and the Adani Group is reportedly in talks with IndiGo co-founder Rakesh Gangwal for a new airline venture. In international flashpoints, Alice Huang faces imminent indictment over the Nvidia chip scandal, Iran reported tanker explosions near Hormuz, and Ukrainian President Zelenskyy dismissed Trump&#x27;s claims regarding peace negotiations as sheer nonsense. Finally, two Indian seafarers are missing following a projectile attack off Djibouti, Vladimir Putin defended the Ukraine war at the G20, and the European Union slammed TikTok with a record two billion dollar fine for addictive design.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 20 of 20 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Morning" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Veto, sign or stay silent? Trump faces deadline on new Epstein legislation - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Veto, sign or stay silent? Trump faces deadline on new Epstein legislation - Al Jazeera</h2>
+              <p>US President Trump faces a critical deadline regarding new Epstein legislation after the Senate overwhelmingly voted to override his earlier veto. The rare congressional defiance highlights mounting tensions and exposes the legislative limits of executive power in Washington.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_1.mp3" data-audio-title="Story #1: Veto, sign or stay silent? Trump faces deadline on new Epstein legislation - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnRJdkRsc2RMZFo2ZWxTRFQzV2ZZNk5NRjVGVlVGUV9SVzhDdXVfalgtekZ0dklBb3pKNGFybjExQi1ENk5BYUxYMGxZYmpZclpZcE1QWS02Yk80U3dOeTNRUzI2TFNHOTkzMGxuZFV0eDBTYWdXREFEN2FlbVkwaFo4dnoyRF9uSmxzX2FWa2hTNERzVVVsYVZIbENJdnFIZDRWTm9YMGtFUUdxSmJIMG1ZVzfSAboBQVVfeXFMUG94UEJfQklYcFhfUkhPQjZIWkpIckZmQmxFX1A0RkpfYnU4bDF2ZGc3UTVndVkySk9SdFEyM2sxR3MwZVNqbVlwTXRKVmd4dURrcENVNU10ZkQ1R3ZPZVZkLXJpdm5HNU01UXA2bzRWQV9YWlg3MXF5dll0V0NaVGs4NGs1dmlOM2hvWmMyYzR1dWVTMWxWbVdQVDlTemIxZXBNc1h6ZmllbVFjcVN5V2llMy1HT3RwM2xB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>President Donald Trump faces a high-stakes legislative deadline as the US Senate votes overwhelmingly to override his veto on new Epstein legislation. This rare display of Republican defiance highlights the stark limits of executive power in Washington. Lawmakers across party lines moved swiftly to enact the transparency measures, setting off intense debate over what records might finally be made public. As the administration weighs its next legal and political steps, analysts note this showdown could permanently alter executive-legislative dynamics for the remainder of the presidential term.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="India" data-slot="Morning" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#2 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera</h2>
+              <p>The Indian government&#x27;s appointment of five unelected members to the Jammu and Kashmir regional assembly has triggered intense local anger and a constitutional face-off. Chief Minister Omar Abdullah strongly condemned the move, accusing the ruling BJP of attempting to destabilise his elected government.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_2.mp3" data-audio-title="Story #2: Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Political turmoil has gripped Jammu and Kashmir following the appointment of five unelected members to the regional assembly by central authorities. Chief Minister Omar Abdullah slammed the move, warning that the ruling party is attempting to destabilize his administration through backdoor nominations. The decision has sparked a fierce constitutional face-off, with local law ministers and regional opposition leaders uniting against the lieutenant governor office&#x27;s picks. Critics argue the appointments undermine the mandate of voters in the newly formed legislative assembly.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="India" data-slot="Morning" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;Trump has Modi&#x27;s horoscope&#x27;: Rahul Gandhi alleges trade deal signed under US pressure - The New Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The New Indian Express</div>
+              <h2>&#x27;Trump has Modi&#x27;s horoscope&#x27;: Rahul Gandhi alleges trade deal signed under US pressure - The New Indian Express</h2>
+              <p>Senior opposition leader Rahul Gandhi has claimed that the newly signed India-US interim trade agreement was concluded under heavy American pressure. Addressing a public rally, Gandhi warned that the trade pact would severely hurt domestic farmers, small traders, and youth.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_3.mp3" data-audio-title="Story #3: &#x27;Trump has Modi&#x27;s horoscope&#x27;: Rahul Gandhi alleges trade deal signed under US pressure - The New Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT3VjV2xsd1ROTGYyT0dYM3BCRlF2X05HOUxiNFk0SzE4RFlHZHAtWF9qakZCVmxwOV9tSkVUZ3RjZTd1TkJHZlZXRnhNX2NIcVFwc3dmWXRvQ3hJd0g0QTVybm96NjFFNWc0bW1HeWl1ZTZrUjJjODcycjNDNEdFNDlnMXlTVVVsVEt5WGV2TVhmWDBBQTJOVTJMNGVEX0F0bC1UNjZES1lKZkpsTjJMdkw1aGdvR0VoczQyb2hfenRFRnh4ek9iWmQ5ekZ1bzZQUjN1OEIxc0wtbllDZ1JLbklB0gHvAUFVX3lxTFBVMlgwZkV4Nm9FZ0FwN3Fja0JzN0JtR1F3ZUtVZVZBaDBtamdxSS1pZDFDNk1ZQzZwZG0xaDg1Z28wN01TR0FyTHNZUmlSSXcyTEk0QnNUOThIdTNJbExCc3A1aGhVeHJwdk9wOVVnNjY0ZHh0b082ZVh1dkExb0ZCY1Q3X1YzQTh5ZVRnSk9VU3A1WW03R0hRX3VaemVrbjZWUjJmV1lpYlhRVklSZC10dUU1NElnTHZBdjhBLWY1dmxXZV92amxfLVZEYU9LZUlUTm1MZTE1UGJrUDF1WjI0SEhad1VkNDdpN1hDblFj?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>Senior Congress leader Rahul Gandhi launched a scathing attack on the central government during a public rally, alleging that the India-US interim trade agreement was signed under severe American pressure. Using sharp rhetoric, Gandhi claimed that Washington holds intense leverage over New Delhi&#x27;s economic policy. He warned that the newly minted trade pact would heavily penalize Indian farmers, small-scale traders, and the youth by opening up sensitive domestic markets without adequate safeguards for local industries.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="What to Know as Howard Lutnick Testifies About Nvidia and Chip Controls - Gizmodo" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#4 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Gizmodo</div>
+              <h2>What to Know as Howard Lutnick Testifies About Nvidia and Chip Controls - Gizmodo</h2>
+              <p>US Commerce Secretary Howard Lutnick faced rigorous questioning during a Senate hearing regarding Nvidia AI chips and export controls. Lutnick forcefully denied accusations that the administration has been soft on national security amidst an expanding technology oversight scandal.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_4.mp3" data-audio-title="Story #4: What to Know as Howard Lutnick Testifies About Nvidia and Chip Controls - Gizmodo" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1FWa3QyY21nMk1UR2lLbW16dGZ4aDktTVZ2UnRzaXhhWnVoNlFNbzlZWFQ4UVI3bkdzQTlmZThUZ3ZQRjFyNGZtbXpqTTNSdExMY1JWTkxCN3FhaUxoN1VTQUM0VGpTU0JXN3RaX1hZZHZDek1uRzlQMUhDcXR4VnhaRmJiNl9wVHV1T2JqSTUtTGx5RWFSZHNQazl3LWFv?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>US Commerce Secretary Howard Lutnick testified before the Senate in a high-stakes hearing focused on advanced Nvidia AI chips and strict export controls. Lutnick strongly defended his department&#x27;s oversight policies, denying accusations from lawmakers that the administration has been soft on national security. The hearing provided critical takeaways regarding how Washington plans to police high-tech semiconductor exports to foreign markets while balancing commercial pressures from domestic tech giants.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="India" data-slot="Morning" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;HC Is Broadly Correct, But It&#x27;s Better We Also Say Something&#x27;: Supreme Court On Plea Against... - Live Law" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Live Law</div>
+              <h2>&#x27;HC Is Broadly Correct, But It&#x27;s Better We Also Say Something&#x27;: Supreme Court On Plea Against... - Live Law</h2>
+              <p>The Supreme Court has issued notice on a legal plea examining whether lawmaker resignations can serve as an escape route from anti-defection laws. The bench observed that while high courts are broadly correct, it is necessary for the apex court to settle the constitutional question definitively.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_5.mp3" data-audio-title="Story #5: &#x27;HC Is Broadly Correct, But It&#x27;s Better We Also Say Something&#x27;: Supreme Court On Plea Against... - Live Law" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMihAJBVV95cUxPSFZPdFpsWTVqTjJHU2hVRkF0RnZlYldUakZ4aVR3VzdMbzRNNzktaHZ5WTRWbEVYeFNGSmNFODJqbGRCdTVnMTFIeFJtTUtTNFBfVDU2R3RPamRpOV91LXVuY0V5LTRIaW9wRS1WT3pLbllVZFJYWmROa0hpelh2eFFHdDc5MzBpeWsxUktYTWFyZk1YMk5EWTNQOFFIMHNCQjlkWDhWbk41WkdWQ0JGMUFhWGJfZG5NZVJEMjZpWkpNSVRySXpEMjYwM19fN3dQelU4Nmd6aFZXbXFxbW92djBsVnRLcTNQTi04ZzhFa1pGTi1ZeUhfTU1JcnFEdG8yakxQaNIBigJBVV95cUxPemFnTktxV1NRTzhXWTB6cEpBOUwzNWxvMXZQOWFXR0NHTDEzZWEzcDE0ak9sQXJodEl6REVGUEpmLVoxVmFkZXRFbWc0NlVCdGJJQU9MN2xUSnVxdGNraXFFbDhwZHFqZ3NzWUZVNjkzX1pzTTVmbGRfMGU2Tl9rbnhqd09JMGIyM1ZOS1RNN252TUFGSFhtS0lPUzFXUnJiVjhmNTNyeld0MU1yT1Y3T0l6b0YzanphNGZJNGhtcEFRZTFMN1VlTzhMX19WOV9XV2JkSlBTdk1JT2gwMnpMcTlPRzU0Y2I5MHZVZG1GMjRndFVBMmJlcFZfWmg4Sk13LUdRSl9NRUpYZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>The Supreme Court of India is examining whether legislative resignations can be utilized as a legal escape route to bypass strict anti-defection laws. During proceedings involving AIADMK politicians joining the TVK, the bench noted that while high courts have been broadly correct in their initial assessments, the apex court must step in to settle the constitutional grey area definitively. Notices were issued to relevant legislative speakers as the court deepens its review of defection loopholes.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="India" data-slot="Morning" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘Traded national security for lipstick’: TMC MP Kirti Azad attacks Mahua Moitra - The Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Indian Express</div>
+              <h2>‘Traded national security for lipstick’: TMC MP Kirti Azad attacks Mahua Moitra - The Indian Express</h2>
+              <p>Trinamool Congress MP Kirti Azad launched a blistering verbal attack against party colleague Mahua Moitra, accusing her of trading national security for trivial matters. The remarks highlight deepening internal fractures within the party over key legislative votes and parliamentary conduct.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_6.mp3" data-audio-title="Story #6: ‘Traded national security for lipstick’: TMC MP Kirti Azad attacks Mahua Moitra - The Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQzZlTEFhUmxwX09admxnTFRjeTdlVU9GUU9QdnhKWjNFMmtYSkEybHluVlBOZnhtVVd3NS1IODV4cUhIZVQ3bkR1Mk5rMzhvM2Z0OVM1eWVFZWpZaHo3dEk1TGpCX1JESkoyWlByZkg3SXJwSjlZcTRrSlVJb1J2NDAzd2o1OTdxVFA3bEVmYmp2c1ZFQllYWDc1aU9lUHczRUhmTlk0V2lNdE15WXFlS0IwVmhyUnppSlZpSjdsMS1qRVlxSnp3UHZmS2UtZ2o0VXhFa1J6dUFvOER4YWs5U2JCdWhYajJCeFlpWGNR0gH0AUFVX3lxTFBiSmZSc1FUM2VWUHpibWMyS3hxak16c2lYajZmb3AzT1paeDZycHZiblRHZDFwd3lPeXNxWnA2V29DSl9KLUJ0TklmaGxaUlBFcS1HY1hWUTItQzA4UjQ4MnVoeU1KaUlvZG9LMnBTSGZIdmtzbUhlUWMza1p5dHdHNElhZm1XakFUdk1WQ2FFLWlZNzMyWWp0SUJXa1BpeVJGQ3BDemlrYkpjTEJ3eEV4OG04RU51WnpqSEZ5X3JxREdYbkNzb05aT2JQU0FMM1kya3lYYWhmRUJjY29lcXNFVk5oMHNPM1Qxb2tjTjRWWldBdTQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>Deep internal fractures have surfaced within the Trinamool Congress as MP Kirti Azad launched a fiery verbal attack against Mahua Moitra. Azad accused Moitra of trading national security for superficial matters while defending his controversial vote on delimitation-linked legislation. The public spat has escalated internal party feuds, prompting formal disqualification pleas and intense media exchanges over parliamentary conduct and loyalty among opposition lawmakers.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="India" data-slot="Morning" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="After Z-Plus Cover, Lalu Yadav May Get VVIP Zone Bungalow In Patna: Sources - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>After Z-Plus Cover, Lalu Yadav May Get VVIP Zone Bungalow In Patna: Sources - NDTV</h2>
+              <p>Rashtriya Janata Dal chief Lalu Prasad Yadav is reportedly in line to receive a high-security VVIP zone bungalow in Patna. This follows the recent upgrade of his security detail to Z-plus cover by central security agencies.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_7.mp3" data-audio-title="Story #7: After Z-Plus Cover, Lalu Yadav May Get VVIP Zone Bungalow In Patna: Sources - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQNi1acVVfNUVCV3Z0bG1nenoydl95WHFpa3BfUHJOTktEdjZydGRVVmROT0VscXJ5aG1icVhYSmJJOUN5X0FNa3huUW00X0huMHNxM0ZLaEhmY1VnOTNONkNJS0hzdlp2bVpnby00Y09tZlpXTVZtd0E3blMzQ0U5dFFNdEh1WGpISTdlOEptS2sxN0JnbmhHRjhZWG1WdklKQldYWm1qbVVCdjFEYWEyMUo4ZmnSAbwBQVVfeXFMT1NqZWw3SEdLVld6QjZWQ0k0RXh6SGNqeFFCZXozVU1lR1RXbWRuc0dCbDFNeE5oRXhxeEgtMWtiRlVVMHdVeDZSUUFkcjBkaUxvNWFFZVdaUmtRdUF1S1kxX2RQYkthVUN5YktPcTJEMUhWLWxVTmtjQWdZQUFmWURZTktJS0hab2o4MDZuQjVPTV9rRTRucWF3V2hDOUVGbVp5blhyOFZrYWJQMUJ1cHNXOHNLTTNnZlNvZlA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>Veteran politician and Rashtriya Janata Dal chief Lalu Prasad Yadav is reportedly set to be allotted a high-security VVIP zone bungalow in Patna. According to sources, the move comes closely on the heels of central security agencies upgrading his official security detail to comprehensive Z-plus cover. State authorities are reviewing suitable government properties to accommodate the prominent leader amid heightened security assessments in Bihar.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="India" data-slot="Morning" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="94% literacy, but 800 schools in Meghalaya still without power for digital classes - Highland Post" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Highland Post</div>
+              <h2>94% literacy, but 800 schools in Meghalaya still without power for digital classes - Highland Post</h2>
+              <p>A parliamentary panel report has revealed that over 800 schools in Meghalaya lack electricity, despite the state boasting a 94 percent literacy rate. The National Commission for Scheduled Tribes flagged this severe infrastructure deficit, which hinders ongoing digital education initiatives.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_8.mp3" data-audio-title="Story #8: 94% literacy, but 800 schools in Meghalaya still without power for digital classes - Highland Post" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmdENzUwUlZiNGdXSm1KVGpyWFpScVBCTTY2bkZhSWhZXzFxS1k0LW9rRjllV29OTURYMGNoNTd2Ry1MdGctek9TMU5maTdsLUEzakpfSkJ4cldnend0cUdrYUJicjF2dlU3OXZuVDh6LWZCc1V4MG9uWlBFeTFTRFNFU090VjNLUDZCbmlfWWQ3a3JidkhhYUR0UTlYaEYwR2F3WUJhQTYtdw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>A troubling infrastructure gap has been highlighted in Meghalaya, where over eight hundred schools remain completely without electricity despite the state boasting a ninety-four percent literacy rate. The National Commission for Scheduled Tribes flagged the slow progress of educational facilities and the glaring lack of power, which severely impedes rollout plans for digital classrooms. Tribal welfare panels have urged immediate state intervention to bridge the power deficit in remote learning centers.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="Sports" data-slot="Morning" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Live Cricket Score, Schedule, Latest News, Stats &amp; Videos - Cricbuzz" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · Sports</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Cricbuzz</div>
+              <h2>Live Cricket Score, Schedule, Latest News, Stats &amp; Videos - Cricbuzz</h2>
+              <p>Australia and New Zealand are locked in a compelling battle on day two of the second men&#x27;s Test match in Adelaide. New Zealand mounted a resilient opening stand, testing disciplined Australian bowling attack under overcast conditions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_9.mp3" data-audio-title="Story #9: Live Cricket Score, Schedule, Latest News, Stats &amp; Videos - Cricbuzz" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQenJGN1l4Uk5yUnRuc1FkVy1xUGNha05fUmRmUDdPVGhJRUtYaGlyMk1pRXNfVWVTbE9wZnYwQ1NNMFY3WktmYXo3ZzNwd3dSU2hNVVlYUVlldS04NEt6ZHllcExFOTBRQ3RxTWc0bzc1U0hPNUc1T1dWQXRfTEN3Z200MnlmODQ0bmZzSXowYmVmWVQ4S2hxS1pQYw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>Action is heating up in Adelaide on day two of the second men&#x27;s Test match between Australia and New Zealand. New Zealand put up a resilient opening partnership that severely tested the disciplined Australian bowling attack, showcasing classic Test match cricket. Commentators and analysts are praising the technical grit shown by both batting sides as bowlers extract steady movement off the pitch in pursuit of crucial World Test Championship points.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="World" data-slot="Morning" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Andy Burnham says U.K. will abolish Parliament&#x27;s unelected House of Lords - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Andy Burnham says U.K. will abolish Parliament&#x27;s unelected House of Lords - The Hindu</h2>
+              <p>British political figures have proposed sweeping reforms to abolish the UK Parliament&#x27;s medieval House of Lords and replace it with an elected senate. The plan has sparked intense national debate among constitutional experts and royal observers regarding parliamentary modernization.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_10.mp3" data-audio-title="Story #10: Andy Burnham says U.K. will abolish Parliament&#x27;s unelected House of Lords - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizwFBVV95cUxQSXhBQ0ZoNGlTM0w5c2xmWTJ3V0JoeElMLWF4Q0RKdFN2dWRUWXRBSWdGSEF2ZHpVMnZrTlZLM0h0NGx2VlAxRXpIbG95V1hycG1DbGplenpIbzNTWWgzVlMxcU54d0dyYjZJWkplb3lLdEFWQXgzY01vdy1tMlVlaTgwdVJtODYwbWZMVnNCRVF2dzVpWGtRM3owRXVBWmc3NDVLQXhZTk5HVnNnT2d5S283WlVqak01UEpOenlFMnp6V1JybHFXREFBZ080Yk3SAdYBQVVfeXFMTVFrMjZWNndkTmVhc3lzeG1nQURJZm1SSUIzWXVTdWg5OU01Y2FDb3BKTE5Rc2RuMUFyUXc5dndwX0RkNDlac1paYzZmeHRhdzE1dWQ3aVlzak5oOGhIdThscDFybXNjUkJiS2NZRXMtd09oY1FxMlpYUjkzMnR0V3hxSFNtMnBOTTBSc0pnaUdhYUMxcV9PUkIxOG9qYTJIckN4Z3lTLVFpQlYyQ3JicmY5bFMtc1VqRkxZNjdCRTRSNE1fWVg1RndRNktCak5zbXh2M3pJUQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>British politics is bracing for a massive constitutional overhaul as senior leaders propose abolishing Parliament&#x27;s medieval House of Lords. The sweeping ten-year plan aims to replace the unelected chamber with a modern, democratically elected senate, though the proposal has already drawn keen oversight regarding royal assent and institutional traditions. Supporters argue the reform will eliminate outdated peerage privileges, while critics debate the legislative feasibility of restructuring Westminster&#x27;s bicameral system.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Venezuela - Forbes" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Forbes</div>
+              <h2>Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Venezuela - Forbes</h2>
+              <p>Indian billionaire Mukesh Ambani&#x27;s Reliance Industries, alongside partners OVL and Repsol, has finalized plans to develop an oilfield in Venezuela. The consortium aims to drastically scale up production operations in collaboration with state-owned PDVSA.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_11.mp3" data-audio-title="Story #11: Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Venezuela - Forbes" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQbVBQb0ZtWkpVdzRNNWFsT2p3RHlJeWYxUU0yeXZyZ040YV9IaEtfR09JVUxTblo1ZElvYUM3eG8zSHVJQUo4Q0M3eUhLTUtlQUpEWHJUOWY3TWFkSXRoZk9nWk9OWFlZYURZbGJfS0xna0xJNGNDU3gycjJfSmp6bG5PZi1tbDUxMkNjOF9Xc092RE1acGNYVjBCaWFtQ0hYWVkxRE9PWm9vUjQzb2FFeTd0M19iYndNRlV1TTl2NUItWnZPcDF1OTdiWG9JZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>Billionaire Mukesh Ambani&#x27;s Reliance Industries, alongside partners ONGC Videsh and Spanish energy firm Repsol, has entered into major agreements to develop a prominent oilfield in Venezuela. Working alongside state-run PDVSA, the international energy consortium aims to achieve a massive thirtyfold increase in local crude production. This strategic move marks a significant return of Indian corporate energy investments to South American oil reserves amid shifting global sanction landscapes.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="Business &amp; Trends" data-slot="Morning" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="EXCLUSIVE: India&#x27;s Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · Business &amp; Trends</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>EXCLUSIVE: India&#x27;s Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters</h2>
+              <p>The Adani Group is reportedly in early-stage talks with former IndiGo promoter Rakesh Gangwal regarding a potential entry into India&#x27;s aviation sector. The proposed airline venture signals major strategic positioning amid turbulent market conditions for domestic carriers.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_12.mp3" data-audio-title="Story #12: EXCLUSIVE: India&#x27;s Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXIxYnpIcHhZd2tIR0tOdzhtNzBod3NQa0ZfSFM1eDNmcWozUDVRbTVOQWY1RGFhbmNzMUFZWW9OTUZmajNvek1KN2pKRW51TXNRVDVCUlgxNUY0U0k1Qi1KNTluZTBYVzlOaHF4eDRURmtSbjFQVmNUSXNYUEFIMGd5QmdKYTl1Tk1QV05teFFNQkFHd2xWb3YyaFo1cnNnZVVhbEkwbFptOExyck1JMmJTYlFPRkVIOGw1MDJfZUJJNmZ6?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>The Adani Group is reportedly exploring a major entry into India&#x27;s commercial aviation sector through discussions with former IndiGo promoter Rakesh Gangwal. Industry sources indicate that the conglomerate is surveying potential flight paths and operational structures for a new airline venture. This strategic move could shake up the domestic aviation market, coming at a time when established budget carriers face intense cost pressures and shifting competitive dynamics heading into 2027.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&amp;P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Investopedia</div>
+              <h2>Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&amp;P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia</h2>
+              <p>Global stock markets experienced a powerful surge as the Nasdaq leaped four percent and the Dow Jones climbed over one thousand points. Investor optimism returned strongly, with heavyweight technology stocks and artificial intelligence leader Nvidia pacing the broad market rebound.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_13.mp3" data-audio-title="Story #13: Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&amp;P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>Global financial markets rallied sharply as investor optimism returned to Wall Street, pushing the Nasdaq up by four percent and the S&amp;P 500 higher by three percent. The Dow Jones Industrial Average climbed more than one thousand points in a single session, fueled by a massive surge in artificial intelligence stocks. Technology heavyweight Nvidia paced the broader market recovery, easing earlier investor anxieties surrounding semiconductor regulatory headwinds and macroeconomic interest rate paths.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official - NDTV</h2>
+              <p>US officials have announced that Alice Huang, who is at the center of the ongoing Nvidia chip oversight scandal, will face formal indictment soon. The upcoming legal action is expected to shed more light on unauthorized semiconductor transfers and compliance breaches.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_14.mp3" data-audio-title="Story #14: Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPUi1KWnJBaFJnN0tNS3l0ZGdvSG82TnZxRlVCNWE3OUt5ckVMQXpFcEhRaTRhclNrQmIxOF9YRzVzaXRxY1g2QnVLTzJDT3JBbXFadnN0aG1kSkhhQ3pQWUNIMjBKSjltSkRybmQ5MzAxN0luN3RIUUVVNG80ZFl5anEzbnNpVEYwWFcyVDNtV200Nno5MWpGRmNtaW5xeUo5LVdwSG1CMEV4ZHctTlVwUVJiT0FvSTZSY0E5VmEzTjEzY0tGNnF3?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>Federal officials in the United States have confirmed that Alice Huang, the central figure in the escalating Nvidia chip scandal, is expected to be indicted shortly. The upcoming criminal charges stem from investigations into unauthorized technology transfers and compliance violations involving restricted artificial intelligence hardware. Government investigators have intensified scrutiny on corporate intermediaries, promising further disclosures as legal proceedings against key individuals move forward in federal court.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="World" data-slot="Morning" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters</h2>
+              <p>Iranian authorities reported that two oil tankers struck marine mines during ship-to-ship transfers in the Persian Gulf. The incident occurred as part of what Tehran describes as a new phase of security management in the strategic Strait of Hormuz.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_15.mp3" data-audio-title="Story #15: Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>Tensions in the Persian Gulf escalated after Iranian authorities reported that two commercial oil tankers struck marine mines during fuel transfer operations. Tehran stated that the explosions occurred as part of a newly implemented regional maritime management phase governing the Strait of Hormuz. International shipping monitors and naval analysts are closely tracking the situation to assess security risks to global crude oil transit routes passing through the vital waterway.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="World" data-slot="Morning" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn&#x27;t - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#16 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn&#x27;t - The Times of India</h2>
+              <p>Ukrainian President Volodymyr Zelenskyy strongly dismissed US President Trump&#x27;s assertion that Russian President Putin wants peace while Ukraine opposes it as sheer nonsense. Zelenskyy accused foreign critics of taking Moscow&#x27;s side as diplomatic friction mounts over conflict resolution terms.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_16.mp3" data-audio-title="Story #16: ‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn&#x27;t - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWVgwMW4yYU9SbEVUUHlwZ2cwc2ExWl9sSEIwNHVneHE1Z3NmQTdmS2ltcEcxNzBlZlhLVlhKblozbEZTV0p6UUFBdVJBcERiNWdhNnJ5RkFqdXFHMGZsWXFhNjBRX1pDc1BOT2hOWWZxb3g4bzUwZ1kwRlNTS1RuVnlVeGcxLXBtUTdBd28zY0lfN0ZqRXExeUZST2toaUlXM0tPY3pXbktBUkdLRjAyWWNPVTlzMFJwMl9tdFdNUzVTZkpqT3BvUmt0UHFQdmx1UG5xSEcwdVZ5bzYyeE40THVCb3VBbE9iV0duMQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>Ukrainian President Volodymyr Zelenskyy has fiercely pushed back against recent remarks by US President Trump, labeling claims that Russia wants peace while Ukraine rejects it as absolute nonsense. Zelenskyy accused international actors of effectively taking Moscow&#x27;s side and misunderstanding the ground realities of Russian military aggression. In separate statements, Kyiv leadership reiterated its defensive posture while expressing deep frustration over foreign pressure regarding potential territorial concessions and ceasefire frameworks.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#17 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies - The Times of India</h2>
+              <p>The US government has introduced stringent new H-1B minimum salary requirements designed to curb foreign hiring. The policy change significantly steepens the career path for Indian tech professionals aspiring to secure employment in American firms.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_17.mp3" data-audio-title="Story #17: Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiggJBVV95cUxPWE50TnVLb3VxSzBURDNkdWtfTl90SlVIUTNLT0dfdHVES0IxdFB0aTluWm5leGVTemN6TDJBb29BZkdqU190Vmh2cWpDcDh2M2g1UXNBNVdhVTJvRTFzaXhNeWNyQWota2xjS1F3NDd1V2JjZWc5aWNqbzM4Z21DZkN5MWlRdHBidjN5YmtVR1MyaDRDMThueFlXc1U2aXZzY2ZqUnZNd1hMcU5lWllyaG1vTFVqS2ppb0VmZ1ZfdzBZbXlnNTR3MGFuQVpaQ2N6RFdfbUlLUXYzU21MU2NfWFFFSU9iUVhlcmFtT2dyOVhzYloyWi0yMzE4bFlBMFE2QXc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>Indian technology professionals face an increasingly steep road to securing employment in the United States following the implementation of strict new H-1B wage rules. The US government has raised minimum salary thresholds across visa categories, explicitly aiming to curb foreign hiring and prioritize domestic labor markets. While major tech employers navigate the updated PERM filing rules and wage tiers, immigration lawyers warn that junior engineers and prospective applicants will face heightened financial barriers.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="World" data-slot="Morning" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Two Indian seafarers missing after Chinese-flagged bulk carrier sinks in projectile attack off Djibouti - The New Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#18 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The New Indian Express</div>
+              <h2>Two Indian seafarers missing after Chinese-flagged bulk carrier sinks in projectile attack off Djibouti - The New Indian Express</h2>
+              <p>Two Indian seafarers are among four missing crew members after a Chinese-flagged bulk carrier sank following a projectile attack off the coast of Djibouti. The Ministry of External Affairs and international naval forces have launched coordinated search and rescue operations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_18.mp3" data-audio-title="Story #18: Two Indian seafarers missing after Chinese-flagged bulk carrier sinks in projectile attack off Djibouti - The New Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX3k0SWp2ZmdPT2ZPbkhkcHgzMllJTU5wejRCQTZNeVlzU0oyc29WU1FuNUdlWW9feUgzYlRNa0tEcEZEeVZ4cTBSbTJoaGFmMW9XVWRJUEpYTjhYRlZmVUF2N1BwejZ6U0VLZE45QVZhcC1hT19TWDUxWXhQd09pbDRlYm44Ull3WXFpRFE3RnB1cGNYNjdQZDFVdFJkaFZyUmc1RWQ1RDdOV0F1WG5pWmVIdjZlUGstRWZkRTRMcW5CZHpuOE12S24xS1k2TjAyWlIwNUt4d2VsQmV6UERON3pTeXN3RTU5UXfSAfcBQVVfeXFMUEZveG9HRmZ0bEtoUzlaLXgtZHhOWVd4eDlQSGNXRGp5RVhoZVBsSHlObWJheEZvZXg1MmV4enlTOFptSV9tc0doZEJlVjFraHFyMS1qZmVFUURaTC1nY3pZVk82Y0l3am14ZTYtZHFYQ0wwUjJackI0QmJDVElrRXdfaUtwSlJKQ0psM3NuZGo3TzBrTml6ZWlHYlpCVkJLTFdfaUVrakVRUzJ1cEozRktXSDRXbk95aGZueVF3M0FIUXlsTWJrU3AxY1dHQVJseHczc1FQOGdVQXUwV1MwTVQ2RHVyR1RER1ltTXdMclpCREt0OHNERQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>Search and rescue operations are underway off the coast of Djibouti after a Chinese-flagged bulk carrier was struck by a projectile and sank in the Gulf of Aden. Authorities confirmed that two Indian seafarers are among four crew members reported missing following the violent maritime incident. India&#x27;s Ministry of External Affairs is in close contact with regional diplomatic missions and naval patrols to coordinate search efforts and ensure the safety of affected maritime personnel.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="World" data-slot="Morning" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#19 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ - Al Jazeera</h2>
+              <p>In a virtual address to the G20 summit, Russian President Vladimir Putin claimed that the conflict in Ukraine does not constitute an invasion. The remarks drew sharp rebukes from European leaders who used the global platform to send a direct message to Western allies.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_19.mp3" data-audio-title="Story #19: Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-19')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden>Russian President Vladimir Putin addressed the G20 summit via video link, asserting in a controversial speech that Moscow&#x27;s military campaign in Ukraine should not be classified as an invasion. European delegates at the summit delivered swift diplomatic rebukes, utilizing the multilateral forum to signal unified opposition to Russian justifications and reaffirm support for Kyiv. Observers noted that the summit exposed deep policy divisions among global powers regarding how to address ongoing geopolitical conflicts.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-20" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="20">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="EU announces record $2bn fine against TikTok for ‘addictive design’ - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#20 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>EU announces record $2bn fine against TikTok for ‘addictive design’ - Al Jazeera</h2>
+              <p>The European Union has imposed a record two billion dollar fine on social media platform TikTok over harmful and addictive app design features. Regulators ordered the company to eliminate specific interface elements, though TikTok has vowed to appeal the penalty.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-18/story_20.mp3" data-audio-title="Story #20: EU announces record $2bn fine against TikTok for ‘addictive design’ - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-20')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDhrb0xEcFByLURmU2h3VjNYYXN4MTVRdjNOaU9vR0U2LTN3Z01ONFBFS0Y3Z1k5WURMZXRqak5Lc2tqdDhzdW5LWk1YVlVWSGpaRnRiWVpPMHliLVhaUm00a0RlS01aSHNaV2R6dTFvZG5HRUhYVkZvWjVjU2hIRDZzeFRjWU5abm5hZHRYTldkWUt6b2pjWXB5WFpJODJDTVBZa1VsYU5TQdIBrwFBVV95cUxQa2lHQXF1eHhoVDhWa1pueVZvaWNCOW1rZFoyNk1Xcnh0M1Z1RnZxYWpnYW9lTW9UamJHRHNpZTNaSWVhS1hSRWIyT0lxRUVSZk1YZlMtUWhoTWRnbGlMVzRtbUs0ZW84WnFGWmRQYW92SFBrZkxLZWNiaWktUGljQ18zRGJGRUh0VlJRVUI0YmVjaVNGZDlWSk9JTFh1U2djaEhsS01sNWxhNHBzOXVv?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-20" hidden>The European Union has cracked down on social media regulation by imposing a record two billion dollar fine against TikTok over harmful and addictive application design. European regulators ruled that the platform&#x27;s interface features disproportionately exploit user engagement loops, ordering the company to dismantle specific addictive mechanics. TikTok firmly rejected the penalty, announcing plans to appeal what it called an excessive regulatory overreach in international courts.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Morning", "category": "Hot Topic", "headline": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation - Al Jazeera", "newsletter_summary": "US President Trump faces a critical deadline regarding new Epstein legislation after the Senate overwhelmingly voted to override his earlier veto. The rare congressional defiance highlights mounting tensions and exposes the legislative limits of executive power in Washington.", "deep_dive_audio_script": "President Donald Trump faces a high-stakes legislative deadline as the US Senate votes overwhelmingly to override his veto on new Epstein legislation. This rare display of Republican defiance highlights the stark limits of executive power in Washington. Lawmakers across party lines moved swiftly to enact the transparency measures, setting off intense debate over what records might finally be made public. As the administration weighs its next legal and political steps, analysts note this showdown could permanently alter executive-legislative dynamics for the remainder of the presidential term.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnRJdkRsc2RMZFo2ZWxTRFQzV2ZZNk5NRjVGVlVGUV9SVzhDdXVfalgtekZ0dklBb3pKNGFybjExQi1ENk5BYUxYMGxZYmpZclpZcE1QWS02Yk80U3dOeTNRUzI2TFNHOTkzMGxuZFV0eDBTYWdXREFEN2FlbVkwaFo4dnoyRF9uSmxzX2FWa2hTNERzVVVsYVZIbENJdnFIZDRWTm9YMGtFUUdxSmJIMG1ZVzfSAboBQVVfeXFMUG94UEJfQklYcFhfUkhPQjZIWkpIckZmQmxFX1A0RkpfYnU4bDF2ZGc3UTVndVkySk9SdFEyM2sxR3MwZVNqbVlwTXRKVmd4dURrcENVNU10ZkQ1R3ZPZVZkLXJpdm5HNU01UXA2bzRWQV9YWlg3MXF5dll0V0NaVGs4NGs1dmlOM2hvWmMyYzR1dWVTMWxWbVdQVDlTemIxZXBNc1h6ZmllbVFjcVN5V2llMy1HT3RwM2xB?oc=5", "image_url": null}, {"id": 2, "slot": "Morning", "category": "India", "headline": "Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera", "newsletter_summary": "The Indian government's appointment of five unelected members to the Jammu and Kashmir regional assembly has triggered intense local anger and a constitutional face-off. Chief Minister Omar Abdullah strongly condemned the move, accusing the ruling BJP of attempting to destabilise his elected government.", "deep_dive_audio_script": "Political turmoil has gripped Jammu and Kashmir following the appointment of five unelected members to the regional assembly by central authorities. Chief Minister Omar Abdullah slammed the move, warning that the ruling party is attempting to destabilize his administration through backdoor nominations. The decision has sparked a fierce constitutional face-off, with local law ministers and regional opposition leaders uniting against the lieutenant governor office's picks. Critics argue the appointments undermine the mandate of voters in the newly formed legislative assembly.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5", "image_url": null}, {"id": 3, "slot": "Morning", "category": "India", "headline": "'Trump has Modi's horoscope': Rahul Gandhi alleges trade deal signed under US pressure - The New Indian Express", "newsletter_summary": "Senior opposition leader Rahul Gandhi has claimed that the newly signed India-US interim trade agreement was concluded under heavy American pressure. Addressing a public rally, Gandhi warned that the trade pact would severely hurt domestic farmers, small traders, and youth.", "deep_dive_audio_script": "Senior Congress leader Rahul Gandhi launched a scathing attack on the central government during a public rally, alleging that the India-US interim trade agreement was signed under severe American pressure. Using sharp rhetoric, Gandhi claimed that Washington holds intense leverage over New Delhi's economic policy. He warned that the newly minted trade pact would heavily penalize Indian farmers, small-scale traders, and the youth by opening up sensitive domestic markets without adequate safeguards for local industries.", "source_name": "The New Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT3VjV2xsd1ROTGYyT0dYM3BCRlF2X05HOUxiNFk0SzE4RFlHZHAtWF9qakZCVmxwOV9tSkVUZ3RjZTd1TkJHZlZXRnhNX2NIcVFwc3dmWXRvQ3hJd0g0QTVybm96NjFFNWc0bW1HeWl1ZTZrUjJjODcycjNDNEdFNDlnMXlTVVVsVEt5WGV2TVhmWDBBQTJOVTJMNGVEX0F0bC1UNjZES1lKZkpsTjJMdkw1aGdvR0VoczQyb2hfenRFRnh4ek9iWmQ5ekZ1bzZQUjN1OEIxc0wtbllDZ1JLbklB0gHvAUFVX3lxTFBVMlgwZkV4Nm9FZ0FwN3Fja0JzN0JtR1F3ZUtVZVZBaDBtamdxSS1pZDFDNk1ZQzZwZG0xaDg1Z28wN01TR0FyTHNZUmlSSXcyTEk0QnNUOThIdTNJbExCc3A1aGhVeHJwdk9wOVVnNjY0ZHh0b082ZVh1dkExb0ZCY1Q3X1YzQTh5ZVRnSk9VU3A1WW03R0hRX3VaemVrbjZWUjJmV1lpYlhRVklSZC10dUU1NElnTHZBdjhBLWY1dmxXZV92amxfLVZEYU9LZUlUTm1MZTE1UGJrUDF1WjI0SEhad1VkNDdpN1hDblFj?oc=5", "image_url": null}, {"id": 4, "slot": "Morning", "category": "Tech & AI", "headline": "What to Know as Howard Lutnick Testifies About Nvidia and Chip Controls - Gizmodo", "newsletter_summary": "US Commerce Secretary Howard Lutnick faced rigorous questioning during a Senate hearing regarding Nvidia AI chips and export controls. Lutnick forcefully denied accusations that the administration has been soft on national security amidst an expanding technology oversight scandal.", "deep_dive_audio_script": "US Commerce Secretary Howard Lutnick testified before the Senate in a high-stakes hearing focused on advanced Nvidia AI chips and strict export controls. Lutnick strongly defended his department's oversight policies, denying accusations from lawmakers that the administration has been soft on national security. The hearing provided critical takeaways regarding how Washington plans to police high-tech semiconductor exports to foreign markets while balancing commercial pressures from domestic tech giants.", "source_name": "Gizmodo", "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1FWa3QyY21nMk1UR2lLbW16dGZ4aDktTVZ2UnRzaXhhWnVoNlFNbzlZWFQ4UVI3bkdzQTlmZThUZ3ZQRjFyNGZtbXpqTTNSdExMY1JWTkxCN3FhaUxoN1VTQUM0VGpTU0JXN3RaX1hZZHZDek1uRzlQMUhDcXR4VnhaRmJiNl9wVHV1T2JqSTUtTGx5RWFSZHNQazl3LWFv?oc=5", "image_url": null}, {"id": 5, "slot": "Morning", "category": "India", "headline": "'HC Is Broadly Correct, But It's Better We Also Say Something': Supreme Court On Plea Against... - Live Law", "newsletter_summary": "The Supreme Court has issued notice on a legal plea examining whether lawmaker resignations can serve as an escape route from anti-defection laws. The bench observed that while high courts are broadly correct, it is necessary for the apex court to settle the constitutional question definitively.", "deep_dive_audio_script": "The Supreme Court of India is examining whether legislative resignations can be utilized as a legal escape route to bypass strict anti-defection laws. During proceedings involving AIADMK politicians joining the TVK, the bench noted that while high courts have been broadly correct in their initial assessments, the apex court must step in to settle the constitutional grey area definitively. Notices were issued to relevant legislative speakers as the court deepens its review of defection loopholes.", "source_name": "Live Law", "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSFZPdFpsWTVqTjJHU2hVRkF0RnZlYldUakZ4aVR3VzdMbzRNNzktaHZ5WTRWbEVYeFNGSmNFODJqbGRCdTVnMTFIeFJtTUtTNFBfVDU2R3RPamRpOV91LXVuY0V5LTRIaW9wRS1WT3pLbllVZFJYWmROa0hpelh2eFFHdDc5MzBpeWsxUktYTWFyZk1YMk5EWTNQOFFIMHNCQjlkWDhWbk41WkdWQ0JGMUFhWGJfZG5NZVJEMjZpWkpNSVRySXpEMjYwM19fN3dQelU4Nmd6aFZXbXFxbW92djBsVnRLcTNQTi04ZzhFa1pGTi1ZeUhfTU1JcnFEdG8yakxQaNIBigJBVV95cUxPemFnTktxV1NRTzhXWTB6cEpBOUwzNWxvMXZQOWFXR0NHTDEzZWEzcDE0ak9sQXJodEl6REVGUEpmLVoxVmFkZXRFbWc0NlVCdGJJQU9MN2xUSnVxdGNraXFFbDhwZHFqZ3NzWUZVNjkzX1pzTTVmbGRfMGU2Tl9rbnhqd09JMGIyM1ZOS1RNN252TUFGSFhtS0lPUzFXUnJiVjhmNTNyeld0MU1yT1Y3T0l6b0YzanphNGZJNGhtcEFRZTFMN1VlTzhMX19WOV9XV2JkSlBTdk1JT2gwMnpMcTlPRzU0Y2I5MHZVZG1GMjRndFVBMmJlcFZfWmg4Sk13LUdRSl9NRUpYZw?oc=5", "image_url": null}, {"id": 6, "slot": "Morning", "category": "India", "headline": "‘Traded national security for lipstick’: TMC MP Kirti Azad attacks Mahua Moitra - The Indian Express", "newsletter_summary": "Trinamool Congress MP Kirti Azad launched a blistering verbal attack against party colleague Mahua Moitra, accusing her of trading national security for trivial matters. The remarks highlight deepening internal fractures within the party over key legislative votes and parliamentary conduct.", "deep_dive_audio_script": "Deep internal fractures have surfaced within the Trinamool Congress as MP Kirti Azad launched a fiery verbal attack against Mahua Moitra. Azad accused Moitra of trading national security for superficial matters while defending his controversial vote on delimitation-linked legislation. The public spat has escalated internal party feuds, prompting formal disqualification pleas and intense media exchanges over parliamentary conduct and loyalty among opposition lawmakers.", "source_name": "The Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQzZlTEFhUmxwX09admxnTFRjeTdlVU9GUU9QdnhKWjNFMmtYSkEybHluVlBOZnhtVVd3NS1IODV4cUhIZVQ3bkR1Mk5rMzhvM2Z0OVM1eWVFZWpZaHo3dEk1TGpCX1JESkoyWlByZkg3SXJwSjlZcTRrSlVJb1J2NDAzd2o1OTdxVFA3bEVmYmp2c1ZFQllYWDc1aU9lUHczRUhmTlk0V2lNdE15WXFlS0IwVmhyUnppSlZpSjdsMS1qRVlxSnp3UHZmS2UtZ2o0VXhFa1J6dUFvOER4YWs5U2JCdWhYajJCeFlpWGNR0gH0AUFVX3lxTFBiSmZSc1FUM2VWUHpibWMyS3hxak16c2lYajZmb3AzT1paeDZycHZiblRHZDFwd3lPeXNxWnA2V29DSl9KLUJ0TklmaGxaUlBFcS1HY1hWUTItQzA4UjQ4MnVoeU1KaUlvZG9LMnBTSGZIdmtzbUhlUWMza1p5dHdHNElhZm1XakFUdk1WQ2FFLWlZNzMyWWp0SUJXa1BpeVJGQ3BDemlrYkpjTEJ3eEV4OG04RU51WnpqSEZ5X3JxREdYbkNzb05aT2JQU0FMM1kya3lYYWhmRUJjY29lcXNFVk5oMHNPM1Qxb2tjTjRWWldBdTQ?oc=5", "image_url": null}, {"id": 7, "slot": "Morning", "category": "India", "headline": "After Z-Plus Cover, Lalu Yadav May Get VVIP Zone Bungalow In Patna: Sources - NDTV", "newsletter_summary": "Rashtriya Janata Dal chief Lalu Prasad Yadav is reportedly in line to receive a high-security VVIP zone bungalow in Patna. This follows the recent upgrade of his security detail to Z-plus cover by central security agencies.", "deep_dive_audio_script": "Veteran politician and Rashtriya Janata Dal chief Lalu Prasad Yadav is reportedly set to be allotted a high-security VVIP zone bungalow in Patna. According to sources, the move comes closely on the heels of central security agencies upgrading his official security detail to comprehensive Z-plus cover. State authorities are reviewing suitable government properties to accommodate the prominent leader amid heightened security assessments in Bihar.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNi1acVVfNUVCV3Z0bG1nenoydl95WHFpa3BfUHJOTktEdjZydGRVVmROT0VscXJ5aG1icVhYSmJJOUN5X0FNa3huUW00X0huMHNxM0ZLaEhmY1VnOTNONkNJS0hzdlp2bVpnby00Y09tZlpXTVZtd0E3blMzQ0U5dFFNdEh1WGpISTdlOEptS2sxN0JnbmhHRjhZWG1WdklKQldYWm1qbVVCdjFEYWEyMUo4ZmnSAbwBQVVfeXFMT1NqZWw3SEdLVld6QjZWQ0k0RXh6SGNqeFFCZXozVU1lR1RXbWRuc0dCbDFNeE5oRXhxeEgtMWtiRlVVMHdVeDZSUUFkcjBkaUxvNWFFZVdaUmtRdUF1S1kxX2RQYkthVUN5YktPcTJEMUhWLWxVTmtjQWdZQUFmWURZTktJS0hab2o4MDZuQjVPTV9rRTRucWF3V2hDOUVGbVp5blhyOFZrYWJQMUJ1cHNXOHNLTTNnZlNvZlA?oc=5", "image_url": null}, {"id": 8, "slot": "Morning", "category": "India", "headline": "94% literacy, but 800 schools in Meghalaya still without power for digital classes - Highland Post", "newsletter_summary": "A parliamentary panel report has revealed that over 800 schools in Meghalaya lack electricity, despite the state boasting a 94 percent literacy rate. The National Commission for Scheduled Tribes flagged this severe infrastructure deficit, which hinders ongoing digital education initiatives.", "deep_dive_audio_script": "A troubling infrastructure gap has been highlighted in Meghalaya, where over eight hundred schools remain completely without electricity despite the state boasting a ninety-four percent literacy rate. The National Commission for Scheduled Tribes flagged the slow progress of educational facilities and the glaring lack of power, which severely impedes rollout plans for digital classrooms. Tribal welfare panels have urged immediate state intervention to bridge the power deficit in remote learning centers.", "source_name": "Highland Post", "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmdENzUwUlZiNGdXSm1KVGpyWFpScVBCTTY2bkZhSWhZXzFxS1k0LW9rRjllV29OTURYMGNoNTd2Ry1MdGctek9TMU5maTdsLUEzakpfSkJ4cldnend0cUdrYUJicjF2dlU3OXZuVDh6LWZCc1V4MG9uWlBFeTFTRFNFU090VjNLUDZCbmlfWWQ3a3JidkhhYUR0UTlYaEYwR2F3WUJhQTYtdw?oc=5", "image_url": null}, {"id": 9, "slot": "Morning", "category": "Sports", "headline": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz", "newsletter_summary": "Australia and New Zealand are locked in a compelling battle on day two of the second men's Test match in Adelaide. New Zealand mounted a resilient opening stand, testing disciplined Australian bowling attack under overcast conditions.", "deep_dive_audio_script": "Action is heating up in Adelaide on day two of the second men's Test match between Australia and New Zealand. New Zealand put up a resilient opening partnership that severely tested the disciplined Australian bowling attack, showcasing classic Test match cricket. Commentators and analysts are praising the technical grit shown by both batting sides as bowlers extract steady movement off the pitch in pursuit of crucial World Test Championship points.", "source_name": "Cricbuzz", "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQenJGN1l4Uk5yUnRuc1FkVy1xUGNha05fUmRmUDdPVGhJRUtYaGlyMk1pRXNfVWVTbE9wZnYwQ1NNMFY3WktmYXo3ZzNwd3dSU2hNVVlYUVlldS04NEt6ZHllcExFOTBRQ3RxTWc0bzc1U0hPNUc1T1dWQXRfTEN3Z200MnlmODQ0bmZzSXowYmVmWVQ4S2hxS1pQYw?oc=5", "image_url": null}, {"id": 10, "slot": "Morning", "category": "World", "headline": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords - The Hindu", "newsletter_summary": "British political figures have proposed sweeping reforms to abolish the UK Parliament's medieval House of Lords and replace it with an elected senate. The plan has sparked intense national debate among constitutional experts and royal observers regarding parliamentary modernization.", "deep_dive_audio_script": "British politics is bracing for a massive constitutional overhaul as senior leaders propose abolishing Parliament's medieval House of Lords. The sweeping ten-year plan aims to replace the unelected chamber with a modern, democratically elected senate, though the proposal has already drawn keen oversight regarding royal assent and institutional traditions. Supporters argue the reform will eliminate outdated peerage privileges, while critics debate the legislative feasibility of restructuring Westminster's bicameral system.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSXhBQ0ZoNGlTM0w5c2xmWTJ3V0JoeElMLWF4Q0RKdFN2dWRUWXRBSWdGSEF2ZHpVMnZrTlZLM0h0NGx2VlAxRXpIbG95V1hycG1DbGplenpIbzNTWWgzVlMxcU54d0dyYjZJWkplb3lLdEFWQXgzY01vdy1tMlVlaTgwdVJtODYwbWZMVnNCRVF2dzVpWGtRM3owRXVBWmc3NDVLQXhZTk5HVnNnT2d5S283WlVqak01UEpOenlFMnp6V1JybHFXREFBZ080Yk3SAdYBQVVfeXFMTVFrMjZWNndkTmVhc3lzeG1nQURJZm1SSUIzWXVTdWg5OU01Y2FDb3BKTE5Rc2RuMUFyUXc5dndwX0RkNDlac1paYzZmeHRhdzE1dWQ3aVlzak5oOGhIdThscDFybXNjUkJiS2NZRXMtd09oY1FxMlpYUjkzMnR0V3hxSFNtMnBOTTBSc0pnaUdhYUMxcV9PUkIxOG9qYTJIckN4Z3lTLVFpQlYyQ3JicmY5bFMtc1VqRkxZNjdCRTRSNE1fWVg1RndRNktCak5zbXh2M3pJUQ?oc=5", "image_url": null}, {"id": 11, "slot": "Morning", "category": "Finance & Markets", "headline": "Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Venezuela - Forbes", "newsletter_summary": "Indian billionaire Mukesh Ambani's Reliance Industries, alongside partners OVL and Repsol, has finalized plans to develop an oilfield in Venezuela. The consortium aims to drastically scale up production operations in collaboration with state-owned PDVSA.", "deep_dive_audio_script": "Billionaire Mukesh Ambani's Reliance Industries, alongside partners ONGC Videsh and Spanish energy firm Repsol, has entered into major agreements to develop a prominent oilfield in Venezuela. Working alongside state-run PDVSA, the international energy consortium aims to achieve a massive thirtyfold increase in local crude production. This strategic move marks a significant return of Indian corporate energy investments to South American oil reserves amid shifting global sanction landscapes.", "source_name": "Forbes", "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbVBQb0ZtWkpVdzRNNWFsT2p3RHlJeWYxUU0yeXZyZ040YV9IaEtfR09JVUxTblo1ZElvYUM3eG8zSHVJQUo4Q0M3eUhLTUtlQUpEWHJUOWY3TWFkSXRoZk9nWk9OWFlZYURZbGJfS0xna0xJNGNDU3gycjJfSmp6bG5PZi1tbDUxMkNjOF9Xc092RE1acGNYVjBCaWFtQ0hYWVkxRE9PWm9vUjQzb2FFeTd0M19iYndNRlV1TTl2NUItWnZPcDF1OTdiWG9JZw?oc=5", "image_url": null}, {"id": 12, "slot": "Morning", "category": "Business & Trends", "headline": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters", "newsletter_summary": "The Adani Group is reportedly in early-stage talks with former IndiGo promoter Rakesh Gangwal regarding a potential entry into India's aviation sector. The proposed airline venture signals major strategic positioning amid turbulent market conditions for domestic carriers.", "deep_dive_audio_script": "The Adani Group is reportedly exploring a major entry into India's commercial aviation sector through discussions with former IndiGo promoter Rakesh Gangwal. Industry sources indicate that the conglomerate is surveying potential flight paths and operational structures for a new airline venture. This strategic move could shake up the domestic aviation market, coming at a time when established budget carriers face intense cost pressures and shifting competitive dynamics heading into 2027.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXIxYnpIcHhZd2tIR0tOdzhtNzBod3NQa0ZfSFM1eDNmcWozUDVRbTVOQWY1RGFhbmNzMUFZWW9OTUZmajNvek1KN2pKRW51TXNRVDVCUlgxNUY0U0k1Qi1KNTluZTBYVzlOaHF4eDRURmtSbjFQVmNUSXNYUEFIMGd5QmdKYTl1Tk1QV05teFFNQkFHd2xWb3YyaFo1cnNnZVVhbEkwbFptOExyck1JMmJTYlFPRkVIOGw1MDJfZUJJNmZ6?oc=5", "image_url": null}, {"id": 13, "slot": "Morning", "category": "Finance & Markets", "headline": "Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia", "newsletter_summary": "Global stock markets experienced a powerful surge as the Nasdaq leaped four percent and the Dow Jones climbed over one thousand points. Investor optimism returned strongly, with heavyweight technology stocks and artificial intelligence leader Nvidia pacing the broad market rebound.", "deep_dive_audio_script": "Global financial markets rallied sharply as investor optimism returned to Wall Street, pushing the Nasdaq up by four percent and the S&P 500 higher by three percent. The Dow Jones Industrial Average climbed more than one thousand points in a single session, fueled by a massive surge in artificial intelligence stocks. Technology heavyweight Nvidia paced the broader market recovery, easing earlier investor anxieties surrounding semiconductor regulatory headwinds and macroeconomic interest rate paths.", "source_name": "Investopedia", "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5", "image_url": null}, {"id": 14, "slot": "Morning", "category": "Tech & AI", "headline": "Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official - NDTV", "newsletter_summary": "US officials have announced that Alice Huang, who is at the center of the ongoing Nvidia chip oversight scandal, will face formal indictment soon. The upcoming legal action is expected to shed more light on unauthorized semiconductor transfers and compliance breaches.", "deep_dive_audio_script": "Federal officials in the United States have confirmed that Alice Huang, the central figure in the escalating Nvidia chip scandal, is expected to be indicted shortly. The upcoming criminal charges stem from investigations into unauthorized technology transfers and compliance violations involving restricted artificial intelligence hardware. Government investigators have intensified scrutiny on corporate intermediaries, promising further disclosures as legal proceedings against key individuals move forward in federal court.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUi1KWnJBaFJnN0tNS3l0ZGdvSG82TnZxRlVCNWE3OUt5ckVMQXpFcEhRaTRhclNrQmIxOF9YRzVzaXRxY1g2QnVLTzJDT3JBbXFadnN0aG1kSkhhQ3pQWUNIMjBKSjltSkRybmQ5MzAxN0luN3RIUUVVNG80ZFl5anEzbnNpVEYwWFcyVDNtV200Nno5MWpGRmNtaW5xeUo5LVdwSG1CMEV4ZHctTlVwUVJiT0FvSTZSY0E5VmEzTjEzY0tGNnF3?oc=5", "image_url": null}, {"id": 15, "slot": "Morning", "category": "World", "headline": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters", "newsletter_summary": "Iranian authorities reported that two oil tankers struck marine mines during ship-to-ship transfers in the Persian Gulf. The incident occurred as part of what Tehran describes as a new phase of security management in the strategic Strait of Hormuz.", "deep_dive_audio_script": "Tensions in the Persian Gulf escalated after Iranian authorities reported that two commercial oil tankers struck marine mines during fuel transfer operations. Tehran stated that the explosions occurred as part of a newly implemented regional maritime management phase governing the Strait of Hormuz. International shipping monitors and naval analysts are closely tracking the situation to assess security risks to global crude oil transit routes passing through the vital waterway.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn?oc=5", "image_url": null}, {"id": 16, "slot": "Morning", "category": "World", "headline": "‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn't - The Times of India", "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy strongly dismissed US President Trump's assertion that Russian President Putin wants peace while Ukraine opposes it as sheer nonsense. Zelenskyy accused foreign critics of taking Moscow's side as diplomatic friction mounts over conflict resolution terms.", "deep_dive_audio_script": "Ukrainian President Volodymyr Zelenskyy has fiercely pushed back against recent remarks by US President Trump, labeling claims that Russia wants peace while Ukraine rejects it as absolute nonsense. Zelenskyy accused international actors of effectively taking Moscow's side and misunderstanding the ground realities of Russian military aggression. In separate statements, Kyiv leadership reiterated its defensive posture while expressing deep frustration over foreign pressure regarding potential territorial concessions and ceasefire frameworks.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWVgwMW4yYU9SbEVUUHlwZ2cwc2ExWl9sSEIwNHVneHE1Z3NmQTdmS2ltcEcxNzBlZlhLVlhKblozbEZTV0p6UUFBdVJBcERiNWdhNnJ5RkFqdXFHMGZsWXFhNjBRX1pDc1BOT2hOWWZxb3g4bzUwZ1kwRlNTS1RuVnlVeGcxLXBtUTdBd28zY0lfN0ZqRXExeUZST2toaUlXM0tPY3pXbktBUkdLRjAyWWNPVTlzMFJwMl9tdFdNUzVTZkpqT3BvUmt0UHFQdmx1UG5xSEcwdVZ5bzYyeE40THVCb3VBbE9iV0duMQ?oc=5", "image_url": null}, {"id": 17, "slot": "Morning", "category": "Tech & AI", "headline": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies - The Times of India", "newsletter_summary": "The US government has introduced stringent new H-1B minimum salary requirements designed to curb foreign hiring. The policy change significantly steepens the career path for Indian tech professionals aspiring to secure employment in American firms.", "deep_dive_audio_script": "Indian technology professionals face an increasingly steep road to securing employment in the United States following the implementation of strict new H-1B wage rules. The US government has raised minimum salary thresholds across visa categories, explicitly aiming to curb foreign hiring and prioritize domestic labor markets. While major tech employers navigate the updated PERM filing rules and wage tiers, immigration lawyers warn that junior engineers and prospective applicants will face heightened financial barriers.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWE50TnVLb3VxSzBURDNkdWtfTl90SlVIUTNLT0dfdHVES0IxdFB0aTluWm5leGVTemN6TDJBb29BZkdqU190Vmh2cWpDcDh2M2g1UXNBNVdhVTJvRTFzaXhNeWNyQWota2xjS1F3NDd1V2JjZWc5aWNqbzM4Z21DZkN5MWlRdHBidjN5YmtVR1MyaDRDMThueFlXc1U2aXZzY2ZqUnZNd1hMcU5lWllyaG1vTFVqS2ppb0VmZ1ZfdzBZbXlnNTR3MGFuQVpaQ2N6RFdfbUlLUXYzU21MU2NfWFFFSU9iUVhlcmFtT2dyOVhzYloyWi0yMzE4bFlBMFE2QXc?oc=5", "image_url": null}, {"id": 18, "slot": "Morning", "category": "World", "headline": "Two Indian seafarers missing after Chinese-flagged bulk carrier sinks in projectile attack off Djibouti - The New Indian Express", "newsletter_summary": "Two Indian seafarers are among four missing crew members after a Chinese-flagged bulk carrier sank following a projectile attack off the coast of Djibouti. The Ministry of External Affairs and international naval forces have launched coordinated search and rescue operations.", "deep_dive_audio_script": "Search and rescue operations are underway off the coast of Djibouti after a Chinese-flagged bulk carrier was struck by a projectile and sank in the Gulf of Aden. Authorities confirmed that two Indian seafarers are among four crew members reported missing following the violent maritime incident. India's Ministry of External Affairs is in close contact with regional diplomatic missions and naval patrols to coordinate search efforts and ensure the safety of affected maritime personnel.", "source_name": "The New Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX3k0SWp2ZmdPT2ZPbkhkcHgzMllJTU5wejRCQTZNeVlzU0oyc29WU1FuNUdlWW9feUgzYlRNa0tEcEZEeVZ4cTBSbTJoaGFmMW9XVWRJUEpYTjhYRlZmVUF2N1BwejZ6U0VLZE45QVZhcC1hT19TWDUxWXhQd09pbDRlYm44Ull3WXFpRFE3RnB1cGNYNjdQZDFVdFJkaFZyUmc1RWQ1RDdOV0F1WG5pWmVIdjZlUGstRWZkRTRMcW5CZHpuOE12S24xS1k2TjAyWlIwNUt4d2VsQmV6UERON3pTeXN3RTU5UXfSAfcBQVVfeXFMUEZveG9HRmZ0bEtoUzlaLXgtZHhOWVd4eDlQSGNXRGp5RVhoZVBsSHlObWJheEZvZXg1MmV4enlTOFptSV9tc0doZEJlVjFraHFyMS1qZmVFUURaTC1nY3pZVk82Y0l3am14ZTYtZHFYQ0wwUjJackI0QmJDVElrRXdfaUtwSlJKQ0psM3NuZGo3TzBrTml6ZWlHYlpCVkJLTFdfaUVrakVRUzJ1cEozRktXSDRXbk95aGZueVF3M0FIUXlsTWJrU3AxY1dHQVJseHczc1FQOGdVQXUwV1MwTVQ2RHVyR1RER1ltTXdMclpCREt0OHNERQ?oc=5", "image_url": null}, {"id": 19, "slot": "Morning", "category": "World", "headline": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ - Al Jazeera", "newsletter_summary": "In a virtual address to the G20 summit, Russian President Vladimir Putin claimed that the conflict in Ukraine does not constitute an invasion. The remarks drew sharp rebukes from European leaders who used the global platform to send a direct message to Western allies.", "deep_dive_audio_script": "Russian President Vladimir Putin addressed the G20 summit via video link, asserting in a controversial speech that Moscow's military campaign in Ukraine should not be classified as an invasion. European delegates at the summit delivered swift diplomatic rebukes, utilizing the multilateral forum to signal unified opposition to Russian justifications and reaffirm support for Kyiv. Observers noted that the summit exposed deep policy divisions among global powers regarding how to address ongoing geopolitical conflicts.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5", "image_url": null}, {"id": 20, "slot": "Morning", "category": "Tech & AI", "headline": "EU announces record $2bn fine against TikTok for ‘addictive design’ - Al Jazeera", "newsletter_summary": "The European Union has imposed a record two billion dollar fine on social media platform TikTok over harmful and addictive app design features. Regulators ordered the company to eliminate specific interface elements, though TikTok has vowed to appeal the penalty.", "deep_dive_audio_script": "The European Union has cracked down on social media regulation by imposing a record two billion dollar fine against TikTok over harmful and addictive application design. European regulators ruled that the platform's interface features disproportionately exploit user engagement loops, ordering the company to dismantle specific addictive mechanics. TikTok firmly rejected the penalty, announcing plans to appeal what it called an excessive regulatory overreach in international courts.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDhrb0xEcFByLURmU2h3VjNYYXN4MTVRdjNOaU9vR0U2LTN3Z01ONFBFS0Y3Z1k5WURMZXRqak5Lc2tqdDhzdW5LWk1YVlVWSGpaRnRiWVpPMHliLVhaUm00a0RlS01aSHNaV2R6dTFvZG5HRUhYVkZvWjVjU2hIRDZzeFRjWU5abm5hZHRYTldkWUt6b2pjWXB5WFpJODJDTVBZa1VsYU5TQdIBrwFBVV95cUxQa2lHQXF1eHhoVDhWa1pueVZvaWNCOW1rZFoyNk1Xcnh0M1Z1RnZxYWpnYW9lTW9UamJHRHNpZTNaSWVhS1hSRWIyT0lxRUVSZk1YZlMtUWhoTWRnbGlMVzRtbUs0ZW84WnFGWmRQYW92SFBrZkxLZWNiaWktUGljQ18zRGJGRUh0VlJRVUI0YmVjaVNGZDlWSk9JTFh1U2djaEhsS01sNWxhNHBzOXVv?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
