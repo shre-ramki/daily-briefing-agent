@@ -1,0 +1,252 @@
+{
+  "date_iso": "2026-12-19",
+  "date_label": "December 19, 2026",
+  "edition_tagline": "Morning briefing covering critical national developments, international tensions, economic agreements, and security updates.",
+  "master_briefing_script": "Good morning and welcome to your daily news briefing for December nineteenth, twenty twenty-six. We begin in eastern India, where the tragic death toll at the explosion-hit coal mine has risen to forty-two, with rescue operations continuing under heavy strain. Meanwhile, high-level tensions are making global headlines as the Pentagon reportedly holds secret meetings regarding potential military planning for a U.S. operation in Cuba, and the U.S. deploys Marines to Guantánamo. In major economic news, Canada has committed two hundred and fifty billion dollars in investments to India under a newly announced comprehensive economic partnership agreement, which Prime Minister Narendra Modi says will propel the economy to new heights. On the domestic political front, Home Minister Amit Shah firmly defended his policy to detect, delete, and deport infiltrators regardless of opposition pushback. In security and maritime updates, the Indian Navy played a central role in a massive one thousand and fifty crore rupees drug seizure involving four Pakistani nationals at sea, while the Indian Air Force cleared the Tejas Mark One-A fighter jets for induction with the first five aircraft expected by year-end. In Bihar, a shocking triple murder in Vaishali involving an uncle and nephew has been linked to a suspected gang rivalry. Political alliances are also taking shape in Uttar Pradesh, where Samajwadi Party leader Akhilesh Yadav shared updates on seat-sharing negotiations with the Congress. Internationally, Luigi Mangione has been sentenced to over thirty-five years in prison for the murder of UnitedHealthcare CEO Brian Thompson. Turkey's defense minister stated that Ankara wants to offload its Russian S-four-hundred missile systems to resolve the ongoing F-thirty-five dispute with the United States. In Serbia, a devastating factory explosion has claimed eleven lives and injured over sixteen hundred people, sparking international concern. In the corporate and aviation sector, the Adani Group is reportedly in talks with IndiGo co-founder Rakesh Gangwal to explore an ambitious airline partnership. The Indian government is also planning to raise the foreign direct investment cap in public sector banks like SBI to forty-nine percent under upcoming banking reforms. Financial markets are seeing gold and silver rebound efforts fade as persistent Federal Reserve rate hike bets weigh heavily on bullion. In energy news, the Ministry of New and Renewable Energy has temporarily paused fresh applications for the PM Surya Ghar Muft Bijli Yojana after hitting its ambitious one-crore target for rooftop solar installations. In U.S. legal developments, Epstein survivors have filed a massive lawsuit against the Department of Justice and Todd Blanche after Congress successfully overrode a presidential veto on the Epstein files bill. Off the coast of Djibouti, seven crew members are missing following a fierce fire on a Saudi-linked oil tanker. The United States Treasury has launched a sweeping Iran-related sanctions campaign targeting petroleum and petrochemical networks across seven countries, including entities based in India. Finally, following a tragic strike on a UN site in Syria that killed four Nepalese peacekeepers, military authorities have restricted artillery shelling to confirmed enemy targets.\n\nStarting off with immigration updates, United States Citizenship and Immigration Services has added a new citizenship form for Green Card applicants. The updated process collects extensive additional information, including five years of social media details, phone records, and relatives information, signaling tighter regulatory vetting. Moving to international politics, the United Kingdom is facing a monumental shift as plans emerge to abolish the seven hundred year old House of Lords. Prime Minister Burnham is seeking consensus on a new Senate following a rare intervention by the King.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Death toll at explosion-hit coal mine in eastern India rises to 42 - AP News",
+      "newsletter_summary": "The tragic death toll at the explosion-hit coal mine in eastern India has climbed to 42 workers. Rescue operations are ongoing after facing a 12-hour halt due to ventilation fan glitches, with safety protocols and equipment availability coming under sharp scrutiny.",
+      "deep_dive_audio_script": "Turning to a developing tragedy in eastern India, the death toll at the explosion-hit coal mine has now risen to forty-two workers. Rescue operations have faced immense hurdles, including a twelve-hour halt caused by a critical ventilation fan glitch. State officials and rescue teams are currently conducting surface surveys and planning to drill boreholes to pinpoint the exact underground blast site. Meanwhile, workers and union representatives have voiced serious concerns, alleging that basic safety gear was hard to find at the facility before the disaster occurred. Authorities are under intense pressure to ensure accountability as families await news of their missing loved ones.",
+      "source_name": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US Planning Military Operation In Cuba, Pentagon Held Secret Meetings: Report - NDTV",
+      "newsletter_summary": "High-level military planning is reportedly underway in the United States for a potential operation involving Cuba, with the Pentagon holding secret meetings. Simultaneously, the U.S. is deploying additional Marines to Guantánamo Bay as geopolitical tensions in the region escalate sharply.",
+      "deep_dive_audio_script": "International relations are facing fresh turbulence following reports that the United States is planning a potential military operation regarding Cuba. Sources indicate that the Pentagon has held high-level secret meetings to discuss tactical options. In tandem with these developments, the U.S. military is deploying additional Marines to Guantánamo Bay, compounding diplomatic friction. Cuban representatives have strongly denounced what they describe as a mounting blockade and aggressive military surveillance, prompting Havana to actively bolster its defense posture in response to the growing external threats.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObkNaYU11XzZMR2tNcF9BbVlyTFFHMEtnX0JKOEl5b0NMRW1vZUhPU081QjFtZERGREkwM2ZlNWk3VmVoRXBLTGI3Z3ZLTkZhcml3SVptTEhSOVJxekx5bDhnMHVUR054ZXRyNWd6clpVMGpDNUFYVjlWd0M4LU0yZndhZlJIbF8xUlllbVJFNHJfSHJFNU5vZFJGU3NZeEx3bXFhMnJiQXIwR015X2RRZXZrYWlSNG8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Canada to commit $250 billion in India investments under trade deal, minister says - Reuters",
+      "newsletter_summary": "Canada has committed $250 billion in foreign direct investments to India under a major bilateral trade agreement. Commerce Minister Piyush Goyal hailed the pact as part of a hat-trick of trade deals designed to boost manufacturing, agriculture, and job creation.",
+      "deep_dive_audio_script": "On the economic front, bilateral trade ties received a massive boost as Canada committed two hundred and fifty billion dollars in investments to India under a comprehensive trade deal. Union Minister Piyush Goyal described the agreement as part of a winning hat-trick of trade pacts designed to accelerate economic growth. The historic Foreign Direct Investment commitment is expected to significantly benefit Indian farms, factories, and urban job markets, directly contributing toward the broader national vision of Viksit Bharat.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG9SX1lYVE56T0lFU3U2VWRUSWJfLUVsVXBGUThCTTNLVGtuS294S0FQQU4yNEZ0clhFVkZxRXdqbkVKdEVYckI4U3FzSGpicms5WnlJbW9xM1k1bTgwRll0Qi1NWlpXM0t3a29HWUxYUGVzMVg3cl9MSjBJeUk3aHhHNnZ2bnpHaHBFV3l6SHJORVVYUjhFalYtRGF1MEpaT3E5MFZQSGdCVFlqZUE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "'Detect, delete and deport': Shah says policy will be pursued irrespective of opposition - The New Indian Express",
+      "newsletter_summary": "Union Home Minister Amit Shah reiterated the central government's firm stance on illegal immigration, vowing to detect, delete, and deport every infiltrator. He emphasized that national security and sovereignty remain paramount despite political pushback from opposition parties.",
+      "deep_dive_audio_script": "In domestic politics, Union Home Minister Amit Shah has delivered a hardline message regarding national security, stating that the policy to detect, delete, and deport infiltrators will be pursued aggressively irrespective of opposition criticism. Speaking on internal security, Shah emphasized that safeguarding the nation's borders and maintaining demographic integrity are essential for India's long-term progress. He also drew parallels with global military doctrines, warning external adversaries against testing India's resolve.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMUpXWXJ0WmQ2Unh1T3FrUTJsbUk0R2pqSjBKM2xEbDE5US1qTTJzamllaTd1dUVGcnVFZVZzWHQ5NFE2RzJCRlNYWUpuWmdOS2RoUzFrVE43eXdvakVEU0UtX1E3dEdIOWtTVkhoV2R2VGNDdlJVYlRfd3VOYTA3eDdyQ1BDN3BmMFc3cTVPSGhzZ3AxSjN5MHJ0U19hXzhoTF84TDhEZmhuX2xMbzNHdEJiNFllRm5kV2xIX05uVmJIWXl2SzZjOEl5ZDBlWFlz0gHeAUFVX3lxTE5DWkJjNnIxSHAzODdOVk43ZFBRRVhFVWZEc3pyY3BFZEtFZVBBdDJEY2ZXOWl0VG9EbXY5c3JxRW4wQ0N4OEpGUnFpcm44ODBpbk0tamRvcFdlc0lOanhUTGJES0VUV09WM29vT08tTWI0YUdTM09ydE8yd2Z0bFVwc2V2TTZvYTdHSlNoYnBjWEN2elhtZ01tcklGXy1aN3M4YkE2MjVZV0otdmZrRlNpSzY2eC1wY2wybHMwZF8tcVB1ZzBtR21aUW0zMkZZb18wbFBneWF6a0JET0M0dw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Three trade deals will propel economy to new heights, says PM Modi - The Hindu",
+      "newsletter_summary": "Prime Minister Narendra Modi stated that India's recent trade agreements with the US, EU, and Canada will propel the national economy to new heights. The strategic pacts are anticipated to strengthen global supply chains and expand international business collaboration.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi has highlighted the transformative potential of India's recent international agreements, stating that the three major trade pacts with the United States, the European Union, and Canada will propel the national economy to unprecedented heights. Economic analysts note these agreements are designed to cement India's position in global supply chains and attract substantial foreign capital. Meanwhile, international partners have responded positively, with chambers of commerce welcoming the enhanced opportunities for cross-border business collaboration.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR01QeUNDZ2g0T3l1b19UZTZKQXMwY1JfWTFKXzBLOU56elIyallyVmpKVEYwdWlnX09jT3A4RGJ5YTZoMm9Lb3pJWm5BTGxaZnRKVC1qX1hvSktxVjZycVR3b0NwdWtGYi1YUEZqdUhTY21CN21HTkFpeEtRSzZNOVB5aUROZkhhNndiQTJxVGRlUjVSVWhiTHRReEhjT1I1amR0b0lkRXdKYmd5Q05JeXgtN3l0UzFsLUJ6MFFMb2Ryd9IByAFBVV95cUxQck5sZkVYZVJkZ2dpQTUtTnZYZDFFRmZGeEhod0VRLXdvWm1xWnZNUTdBOVc1UWx5OU9FWDNWY0pGVWJZQmZkUWVoXzhkWjA5U2RyNXNlX0cyLWdSeHB6ekRoMzJxdlVSeTN0NXc2ZnhQSXNXZTE5R1dsam9QSWFnVnVjcm8tYm1ldU45WkZvUk44TDRtblhEeE5oZmZSTDY5MWpoTUZzaFhpTkV5a0Jrcld0VE1ydUZ6Vnl1VDVnT241eUFBVjZ4LQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "India's Big Role In Rs 1,050-Crore Drug Seizure. 4 Pakistanis Were On Boat - NDTV",
+      "newsletter_summary": "In a joint international maritime operation, Indian and Mauritius authorities seized narcotics worth over one thousand crore rupees. Four Pakistani nationals and several Iranian suspects were apprehended during the high seas interdiction.",
+      "deep_dive_audio_script": "In a major maritime security success, the Indian Navy and the Mauritius Coast Guard executed a joint operation that resulted in the seizure of drugs worth over one thousand and fifty crore rupees. The high-seas interdiction led to the apprehension of four Pakistani nationals alongside several Iranian suspects aboard a intercepted vessel. Regional leaders have hailed the operation as a historic haul that underscores India's growing capability and commitment to securing regional maritime trade routes from transnational drug trafficking cartels.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzlYbHVFcGdZTkVkZE91a0xPV2JvNUVOWlJQUUY0MHJpQ0NUWVRzXy1kSXF4UHlhWEZJYUd5SVpXMmxPd1AyZk5lZmNUdFpmbzZrTkNkU2pGVGNaSUw1NWxON19mMV9NS3pMdnotQ3BzSExDa3ZqMVlmdEYtdXNpV3pENjkzZldXMm91d2owM1llVmNPcENnNkN0d0VmRjRJVDlGaTJBWnB3VGVnV3h3cUxlaVU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Exclusive | IAF clears Tejas Mk1A for induction, first five jets likely by December-end - Firstpost",
+      "newsletter_summary": "The Indian Air Force has officially cleared the indigenous Tejas Mark One-A fighter jets for induction into service. Hindustan Aeronautics Limited has 25 airframes ready, with the first batch of five aircraft anticipated to join the fleet by the end of December.",
+      "deep_dive_audio_script": "Turning to indigenous defense manufacturing, the Indian Air Force has officially cleared the Tejas Mark One-A fighter jets for operational induction. Hindustan Aeronautics Limited currently has twenty-five airframes ready, and the first batch of five aircraft is expected to join the active fleet by the end of December. While the initial induction will incorporate certain mutually agreed concessions, defense experts view this milestone as a crucial step forward for India's self-reliance in cutting-edge military aviation.",
+      "source_name": "Firstpost",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZERzRmQxUGtiSDdmNWxxV2tlRlNXcjgtRS0zSG5wdU9hNVIwWVlaZVhzQlc2bVNhWTE5d2R5ZDhvRDNIQTdVcTVKLTlxanUxSG9FWEpaWFA4T3NseFBHbDY2cTQwSkdXZFpab3J2ZVhnRG10SkF5VkpsR0s3dG13UU5LOEJyYTQ5RENPSjB6cUtHdlQyMUlKNTVhSTEzY1RrMmN3WDZqNlN4RHFSN2RvbWRYSC1UVnBCSFhndGhYONIBxAFBVV95cUxObmdqLTN1VDRHSUFYUGRDYWZFaVVuX004YjZsU2VnUFpQVExqX3Rwa0ZVQkFNTXJibVJBNVNObzFZUl9XZFpDOUYxLVp4UE1SVG9Kdm8zdTRYYlp4dDd5Sy14bmpkS0p6a1hUcVllNXF2LXVuSXpHT2JfQ3hTZTQyVEhLbUtxd1NsRHFrZENvTm13SnFULTlJQWZiaHZTeVJkakNJZ2YtNUF5NXc2NHRUTVc4VmdiNVdMWDBXOHNQd3hDd2cz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Uncle, Nephew Among Three Shot Dead In Bihar, Gang Rivalry Suspected - NDTV",
+      "newsletter_summary": "Three people, including an uncle and nephew, were shot dead by armed assailants in Bihar's Vaishali district. Local police suspect the killings stemmed from an ongoing gang rivalry for criminal dominance, with over forty cartridges recovered from the crime scene.",
+      "deep_dive_audio_script": "In crime news from Bihar, three people including an uncle and a nephew were shot dead in a violent attack in Vaishali district. Police investigations suggest the brutal killings were the result of a gang rivalry for regional dominance, as five assailants on motorcycles stormed a contractor's residence. Forensic teams recovered over forty empty cartridges from the crime scene, and law enforcement agencies have launched a massive manhunt to apprehend the perpetrators and restore order in the area.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaG1SQk8yVy1FM2V2aHE2TWdHbVRYUkpjMW4wZV9xajh4M1pUVlBiTjR3V0dDenNuRV9QSkVfU21YTjlPMzE1VDlYS1ZoeTN0VFVtYm1PN2tCQ0k2djNHMnltY3FXS1duM2FURnBVUl9DeEhfRHp1eHViR0tkZ3hjUnhTbGdYelg5TVZSZ0E4V1BTcHVIQlhJNm9CbXZ4U2hGY0FrV2diejNGbDDSAbMBQVVfeXFMTkdqSjVxOUR1dklPWDcyVWpOdko2SWZ5clRCUldwTUNmUEZiai14Z3lNdzkxNUZPUnlHV3NqM0ZFbGxmTUdzUG1VUTU2aUpSS1ZHQVU1ZF9qN05VSXpIMXgyTm1fdkQzTGlJOTRJOWxkQlV6MElxZ1o0cGdYVkVQSFhFUkFLMExDQ2tPUlVJaUZtTHpyN21xcmQ1NWF5Q1hZYXBlUEFVb0h5c1JpUThYUWs2Nkk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "‘403 theirs, 403 ours’: Akhilesh Yadav shares update on Samajwadi Party-Congress seat-sharing in UP elections | India News - Hindustan Times",
+      "newsletter_summary": "Samajwadi Party chief Akhilesh Yadav provided an update on seat-sharing talks with Congress for the upcoming Uttar Pradesh elections, stating that their candidates will jointly represent the alliance across all 403 constituencies. The party is simultaneously expanding its caste outreach through new candidate lists.",
+      "deep_dive_audio_script": "Shifting to electoral politics, Samajwadi Party chief Akhilesh Yadav has provided fresh updates regarding seat-sharing negotiations with the Congress party for the upcoming Uttar Pradesh assembly elections. Using the phrase four hundred and three theirs and four hundred and three ours, Yadav emphasized unity, declaring that alliance candidates will jointly contest all constituencies across the state. The Samajwadi Party is also focusing heavily on broadening its caste coalition through newly released candidate lists as campaigning intensifies.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTjMyalE1UFlCemVJdHRVTF9YS2JwWmVLZ0EtOG1DSFJvb1djdy1Dc3FEWlhRQ1RRM2FMTDRRZ0FfVGZPX0pWWTJDMUt2RjRILWdjbUNUb0ZaeXQ4ZWRjUmxNY1VDUE85MzRKdGNMVkZYTnVwOFI0MXlwMzFlRDJTbjNCdnozWGJpZ3p4V0lpQXE2UGVEWHdYWXpVdnI0cDhPdk5GX2RSNjdpVXdGNDlqYlhBS29OUUFEU1RLeDBnbHJ4ZlJ0TUU1MS16eDJ4ejljWXBpZ3ZRclRhOGZPUnV5V2xMMnVKbkM2Z2xMMmR4eFVoemhDTXQwVms1aw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Luigi Mangione gets over 35 years in prison for killing UnitedHealthcare CEO Brian Thompson - The Times of India",
+      "newsletter_summary": "Luigi Mangione has been sentenced to more than 35 years in prison following his conviction for the high-profile murder of UnitedHealthcare CEO Brian Thompson. The sentencing brings a major legal conclusion to a case that stunned the American corporate and healthcare sectors.",
+      "deep_dive_audio_script": "In international legal news, Luigi Mangione has been sentenced to more than thirty-five years in prison for the high-profile murder of UnitedHealthcare CEO Brian Thompson. The sentencing concludes a heavily monitored trial that sent shockwaves through corporate America and the healthcare insurance industry. Prosecutors and defense counsel presented intense arguments during the proceedings, ultimately leading to the lengthy prison term handed down by the court.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRFhmY3lWbUs1Q1NmSEpZV3NZdTIxR2F6U3lMajRORGhMbWdISEtJOExDVjdfWHFPLU8xRnhKVUdhRVdlbzIxOW9QX3YwelBDc1oyamtrTmZobEtHeTRlMVNiblBzZC0zQTd1MHZpVklJUmdiSTJEbUlFVkFCQXNDR1BaRFhYMkdDUmU1bjF4TlNqdmxpSERZRWhFcjAyZ0FEUEJVRGVqUU40c29oc2xJUGFheUNDbGZOSUZ5ZVFYQUttSGxvbU1yVDh4RURhZk9EaWtDeHJNYlNxSEJ2UTI2RTlma0JGR0kwQ2ZzTw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Turkey wants to offload Russian S-400 systems to resolve US F-35 dispute, says defence minister - Moneycontrol.com",
+      "newsletter_summary": "Turkey's defense minister announced that Ankara is seeking to offload its Russian S-400 missile defense systems in order to resolve the long-standing F-35 fighter jet dispute with the United States. Discussions regarding potential transfers and compliance measures are currently underway.",
+      "deep_dive_audio_script": "In geopolitical defense developments, Turkey's defense minister has announced that Ankara is actively looking to offload its Russian-made S-four-hundred missile defense systems. The strategic move is aimed at resolving the protracted dispute with the United States over Turkey's removal from the F-thirty-five stealth fighter program. Turkish officials are reportedly in discussions with various international parties regarding the transfer, hoping to mend defense ties with Washington and restore supply chain access.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOU3MyNGhhUHBwdlJ3YjF3c2xZNS1JdVE4Y3dXV1ZTbC1GQjBCOUFMMmF3aGdnSHZ0eUJNTVB0eGJ4UjJVLU1sbmgzMjlnWEJOYmtBTWY0WVc5aURSRVBVUmdZMVFHcHc2RWNQYldlSmhSUGZqTm1lMkFJRjNyTUM1bWNiVnMtVVlHam04cGF4WENXOEZna2szX29ERXUyOUIxLXQ3em5qMDZmVzQ3WEIyS2xGeXU5ZkJydEtCQVNmUS1MNFota0ZIZ29pbEpxY0VWRld4enNrcTdJTDhGQzVJekpOTXhyd9IB6wFBVV95cUxPVkRJbnVUelprcmplc1pqR2NOaTVBR0pQZS1CM3k3YXhQQ3JkNWNuZEVxZFVPYXFQU3dGSlZqeHVqb3dzbVpxNWFWQmh3cXNHR2w3VV9zekl2ei1Dc2ZvNjVWc3JHNmRXRDZvRFd5NlZUWW5DOUp2V3pZcWVEanRqSV82VWVqUEZvSU5VUmprSks2c2pXUnQ4TXMtS21ib05xRW5taFRVSE1RSGFoWGh5MUFSRDJYM3VBbFFSaWE0NnRZSU9LT1RwTmtFOHVuWkxKS1g5TFVnNVVDVFBDOVVPNXRXMUpUVmZzSDQ4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "On Camera, Massive Blasts Rock Serbian Factory, 11 Killed, Over 1,600 Injured - NDTV",
+      "newsletter_summary": "A series of massive explosions rocked a Serbian munitions factory, resulting in 11 deaths and injuring over 1,600 people. Authorities and international monitors are investigating the disaster, which has caused widespread structural damage in the area.",
+      "deep_dive_audio_script": "A catastrophic industrial accident has hit Serbia, where massive explosions tore through an explosives manufacturing facility, leaving eleven people dead and over sixteen hundred injured. Security camera footage captured the immense force of the blasts, which shattered windows and caused widespread destruction across the surrounding area. Emergency response teams rushed to the site to contain secondary fires and evacuate injured workers, while investigators work to determine whether safety failures or other factors caused the disaster.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNzM3MjhjbTFfZllIOC1XTHpoY04zZ0pwaUFkNExhUndYSGxtN1VFQ09HbmdweGI4ZFV1c3JWaXl3TGhiaVlhWVFGQVdYRWhnM3N6TXZNTDlna3dfUkVkSVZQXzZZYWZCb1pWeFFlRGRCNzRIRk40ZTBCU1EtTEpWUXjJclhwOV9HYmRaMGZyOE1VQ1NYM0w0bUdKNjdyYVhqcW9BckhPcjB0YUM0cjQ3X3lIVmhKX0lQdllaRnEtR2ZlbzNwZGtWcVFHM1k5V0cyNjBN?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Adani Group in talks with IndiGo co-founder for airline venture - Team-BHP",
+      "newsletter_summary": "The Adani Group is reportedly in early discussions with IndiGo co-founder Rakesh Gangwal to establish a new airline venture. The potential partnership marks Adani's latest move to expand its footprint in the aviation and transport sector.",
+      "deep_dive_audio_script": "In corporate aviation news, the Adani Group is reportedly in talks with IndiGo co-founder Rakesh Gangwal to explore a potential airline and cargo venture. Market observers note that this strategic move could introduce aggressive new competition into India's commercial aviation sector, which is currently dominated by major incumbents. Following the reports, shares of existing carriers experienced minor fluctuations as investors evaluated the potential long-term impact of Adani's deeper push into aviation infrastructure.",
+      "source_name": "Team-BHP",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGJ0QWd6S0p3RE5DQkFGNnFHUjFsS2Y2al9qQnJ3NTJ4bUpkTnVFWDVXQWdkcS1wWnlIUnRCZkdlTE0xNXlZZUJGQUczMThIdF9nSExlSHBXaTdrTmVpYmgwUzAxU2QtU1VEQWZScWhQeWswMkVZazdQUjhPaUZSX0hjdU5HQ2l10gGOAUFVX3lxTE9yQnNBOFo1ZW1aZno1cC1Fd2RKNjdIcGxuTkkwUV9YaGNoZ2R6YnBKVDJCUlhvMUVMWnV5ZFNzVkJCTEN3cjZXdVMwcU40T2ZybW5aR3h6OEZRUmRudHlOeFlGV0IzM0s1RVlyNjcxT1dlWW9hQlBhajRfSHVvV1NuMHE4R2FBQ3pxUlhmS1E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Govt plans to raise foreign investment cap in SBI, 11 PSBs to 49%; mandate woman directors - BusinessLine",
+      "newsletter_summary": "The Indian government plans to introduce legislation raising the foreign investment cap in public sector banks, including SBI, to 49%. The proposed Banking Reforms Bill will also mandate the inclusion of woman directors on bank boards.",
+      "deep_dive_audio_script": "The central government is preparing to table the Banking Reforms Bill, which includes plans to raise the foreign investment limit in public sector banks, including the State Bank of India and eleven other lenders, up to forty-nine percent. Financial analysts expect the move to attract higher foreign portfolio inflows into the public banking sector. Additionally, the proposed legislation will introduce a mandatory requirement for public sector banks to appoint at least one woman director to their governing boards, enhancing corporate governance standards.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbnZtZVlvY0VabkRaYUo1Q0tZb0hZd3poVmwwMTNOdXByTjdfSi1oLTQ3UE91UkNnd0J1X291ajdEYXNPQ3lmdTBROFVaaTBrY0NYOXk1cFlCOFN0dmZjZHo5elYtVHlEMUxOVExrNGdFVW1mTDNXN0tUeVZGSXQwNGp3SmgweGtBeHVtSzdfMWpEQTE4R1ZHNGozRWFfZ3hVcThyS0hNWi0tV1R5MGZ5YXo0bmJxWGgyVHh4S0dtc1F1OEJSb1AzZXBCbEpEY2d1c1cwN2VzX1p5OS01b2k3OUtLNE1VeEU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Gold and Silver Price Forecast: Rebound Fades as Fed Hike Bets Persist - FXEmpire",
+      "newsletter_summary": "Gold and silver prices faced renewed downward pressure as recent recovery attempts faded amid persistent Federal Reserve interest rate hike expectations. Bullion is currently on track for its second consecutive weekly decline.",
+      "deep_dive_audio_script": "Precious metals are experiencing a difficult week in global financial markets, as gold and silver rebound attempts fade under the weight of persistent Federal Reserve rate hike bets. With the United States dollar touching multi-month highs, bullion has faced sustained selling pressure and is currently headed toward its second successive weekly loss. Commodity strategists note that investor sentiment remains cautious as markets continually reassess future monetary policy trajectories and inflation data out of Washington.",
+      "source_name": "FXEmpire",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOWFldzBmMnRlZ2lRVVp4WkJ4cmhqWWRCXzZ1SzAwZlpqNU1DNUlHclNrcGpKbTVrSTVwVTY3NFRSZWV2dERDcG51WXMxSGNMS0RiUER1WGQtUW90Mk9tSElqY19vTUtFcGRIOWF4MXR2UTNMQUFGUWJUMlZWVWYyTmpCWHQ4NU1VV2pvVHpvUjZmaC1USnFPTTR5VWt2aXBJcjF6ZWdTUE5hY2VWZndfMmkzQlU2NTAtSXFaMg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "PM Surya Ghar Muft Bijli Yojana: New applications applications paused, MNRE taking steps to remove stagnant applications to provide space for applicants - Press Information Bureau",
+      "newsletter_summary": "The Ministry of New and Renewable Energy has temporarily paused fresh applications for the PM Surya Ghar Muft Bijli Yojana after successfully reaching its one-crore target. Authorities are clearing stagnant submissions to streamline processing for new households.",
+      "deep_dive_audio_script": "In renewable energy updates, the Ministry of New and Renewable Energy has temporarily paused fresh applications for the popular PM Surya Ghar Muft Bijli Yojana. The pause comes after the subsidy scheme successfully reached its landmark target of one crore rooftop solar installations. Ministry officials are currently purging stagnant and inactive applications from the digital portal to clear space and ensure efficient processing for upcoming applicants, causing temporary volatility in solar panel manufacturing stocks.",
+      "source_name": "Press Information Bureau",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRExLQmxubW9kelZvb2kyVUMzcFNTNHdmNm1reFJyeGpUMW9pUVFBQnlFYmQxaXFJTHd3UXFDREo3N1RaRDlWQWJuM0o1FnhCa0szc1o4ZkNkaGZOTC1id2dXSXVrMHJ2RDcybFBNNDZrcUM5M1RTWDJudWlLMXpnRQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened - The Guardian",
+      "newsletter_summary": "Epstein survivors have filed a lawsuit against the Department of Justice and Todd Blanche following the enactment of the Epstein files bill. The legislation became law after Congress successfully overrode a presidential veto in a rare bipartisan rebuke.",
+      "deep_dive_audio_script": "Turning to political and legal developments in Washington, Epstein survivors have launched a major lawsuit against the Department of Justice and senior official Todd Blanche. The legal action coincides with the official enactment of the Epstein files bill, which became law after Congress successfully overrode a presidential veto. The legislative override highlights a rare moment of bipartisan defiance on Capitol Hill, challenging executive authority and prompting intense scrutiny of federal transparency practices.",
+      "source_name": "The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZTI5cWVQaURYMXQzNnpIQzE2WjBXRzFySHBNRTV5eTV2RjQ3UE8xOWMzam5tMzdlakRRTzg3TUVYNWNCM3BOQ0pzRDhnN0RmOGczUnAydHQxQ1RCdGo1blVPSnQxcWJpaWt3RnNXYVNiRzN3UEZ5X0RGbi04UjhLR1FTSUVzT2hkMVQ0R01kSXk2Q0ZDRjNrYW11bUx0TEppaWtlWkkwdDZkYnZ0TUF3akM1QTVLSXBpZTZ3c3Mwdi1IRDIwM1dsMUo3QVB2M2dxUVZBa0hmelpQcEdpTC1ucmg3d0wzVWJoYklDZkllM2hXRFJuTk52SEpkQzVmbFNxYTBka1VtRlR0azZQb21GeA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Seven missing after fire breaks out on tanker off Djibouti's coast - BBC",
+      "newsletter_summary": "Seven crew members are reported missing after a fierce fire broke out aboard a Saudi-linked oil tanker off the coast of Djibouti. Regional maritime monitors and naval forces are conducting search and rescue operations amid suspected regional attacks.",
+      "deep_dive_audio_script": "In international maritime news, a total of seven crew members are missing after a severe fire broke out aboard a commercial oil tanker off the coast of Djibouti. Maritime monitoring agencies confirmed that the Saudi-linked vessel remains afloat but continues to burn following a suspected regional attack. Rescue vessels and international naval patrols have rushed to the area to search for survivors, while external affairs ministries monitor the safety of Indian and other foreign nationals working in regional shipping lanes.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFd1dVZ1B2SWRoekhHVXFSd1JGRzZxUWlJSDBYQ19tMzVKZlA1ZEp5UGtzME1NQVFEckJ5SVRBTVFOeDN2QXJ2YlRseVpGUVJCOU00d2UxZHU4UXc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US targets India-based firms in major Iran oil sanctions sweep across seven countries - The Times of India",
+      "newsletter_summary": "The United States Treasury Department has imposed sweeping sanctions on petroleum and petrochemical networks across seven countries, specifically targeting India-based firms and executives for illicit trade linked to Iranian oil.",
+      "deep_dive_audio_script": "The United States Treasury has launched a major sanctions sweep targeting petroleum and petrochemical trading networks across seven countries, with specific enforcement actions directed against India-based firms and corporate officials. The measures accuse the targeted entities of facilitating illicit trade connected to Iranian oil products in violation of American secondary sanctions. Indian authorities are currently reviewing the development, which involves multiple companies and executives across several international jurisdictions.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSmtJSWJRUmVXU2Q3TERKSThaS0o1UTBXZnZvTEFRSS1DUVQ1a1ZqYW85U3pKSjRCaEY3UzF4SzVCblBfU0NTSWt6TTI1SzVudFdoT0VTLWlObENYRmFqUmlhbTFMWTB6TkVZUTVYVWYyMUpiOGN1UGtndXM2Tm8wUlFSTktoWkRTeHphdEt5Q1J5TjFuOUpwTUNUUS1kRDkwWE9WcmdXNWRmVEc4X2NfbEkzSS15LVdhX010UHF6c1B6RmRySVh1aWdWbmVLUGUyTDFDMXNVd1cyQ0RvUUZPRGY1T1l0bHpQN0hGQ09ERW1aM0V5aDdOaHJSQ1dnemRV?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "After UN site strike in Syria, Zamir restricts artillery shelling to ‘confirmed enemy’ targets on all fronts - The Times of Israel",
+      "newsletter_summary": "Following a deadly artillery strike on a UN site in Syria that killed four Nepalese peacekeepers, military authorities have restricted shelling strictly to confirmed enemy targets. The incident sparked international condemnation and protests outside diplomatic missions.",
+      "deep_dive_audio_script": "Concluding our morning briefing with developments in the Middle East, military authorities have instituted strict new operational limits following a deadly artillery strike on a United Nations site in Syria. The strike resulted in the deaths of four Nepalese peacekeepers, drawing intense global condemnation and protests outside diplomatic missions. In response to the tragedy, commanders have ordered that artillery shelling be restricted exclusively to confirmed enemy targets across all active operational fronts.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUmstdFhaMl92VFVfNXN2eENLN0Y1Nlh2TkF5TGJVQ3NZQjRvb1c0WEVJaXl2YUY3X25wbW1OU0JjeTB2Mndoc09OelVNcDNGdG9MREctdld3Yml1a05kQ296U3FSX2xScWNYcTRiZllOcEhkRmhfeDNIelplMTdmd3QzNHYxUjcxLUpGcW9hWUFCX0djWkp5dHU2czZwd0NXYTVNQzZvZlF4azZ5T0dEd0pLZ1Z3dEUxLWUxNkpaVDZEeVV5ZEVlamgwa1HSAdIBQVVfeXFMUEs2c1ZrX2xEclBxX1d6d2h6UFYwZHpKZW9nb1lNUjhCdnp6c0NtcTIyWl93VHpkVlNSRE9hZU5fSm5oX1ktQXlvUEtaVWdvRElySGY3STk5OWJnblVGRG84VWl3akNTT1lxbEhUdkVxY0YxM3NDUlpvdl9XQWNVdGNlWk5TZlQzUWRQLUtPckktQjN5Nk40Q3E4dmdwbTFaOUNYRDkzSTNMYzNLbFM2X3JveTBuRjNlWTdTOXJIcGRWQ0hYd3hKMzJmVmJNX284WndR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "USCIS adds new citizenship form for Green Card applicants; will collect additional information, including - The Times of India",
+      "newsletter_summary": "United States Citizenship and Immigration Services has introduced a new citizenship form for Green Card applicants. The updated application process requires individuals to submit five years of social media details, phone records, and comprehensive relatives information. These tighter verification measures reflect enhanced vetting protocols for foreign nationals seeking naturalization.",
+      "deep_dive_audio_script": "United States Citizenship and Immigration Services has introduced a brand new citizenship form for Green Card applicants, bringing significant changes to the naturalization process. Under the updated guidelines, applicants must now submit five years of social media history, detailed phone records, and comprehensive information about their relatives. Immigration experts note that these stringent verification measures are designed to strengthen national security and background screening protocols. Applicants preparing for citizenship filings in twenty twenty seven will need to compile extensive digital footprints and personal records to comply with these rigorous new mandates.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPS2pPWk5NdjdPWnYyeGYzdVVEWW4tV0RSbHVzbUpybzVxTUtOV0VXMkcxZ3FNR08wSGVWUm5uTHp4RDlfWXJ2YlJVZzlYSzF3ZVRTZ3lUcndVOXJHSXFQeWRmUC1pSGNOM0E3c2FfQV9uaTBHTVotSW9IMDIyUC16ZHNmNEtRU1ZScEVfZWNZOFEyWGlMVHFJVmVjeVdwaU95bE94dUFrYlZSb1E0MjBJOHdOU0FBU21kcWZndC1BWDI3N0oySEpia1dWUExDVzliRXpySUlnRXZ1OFRjRkFXZmNwWGp3UzBCYUQ0eklXWV9fS0FIY0ttUWxld2NEY1M2WF9PcFlEc1VqR2lNNjNTc2E2MEh3S0lnUnF1Sk1lbHBwRUY5NUN1MlhNU0VaX1gzZmRHM0FHS3gyU2NfdHlhT19HaVJ3MWZoalRYMTZSUVh2T1dOY2FMOUVOc2F2cHpkOENORUZxbFdCUmxXNHhQWi1DMlAzemlWS0dKSUd6cG5JUUF5MFF0SzNGRndnUm5LeGJ1ZDlsQmwtNWtKMmxZREZ0ZEhnQWE4blpfdG5NazdZMWhNNW5jVUVWRlIwYlhxVGxMREVOUTRXVkgwYWJQcDNCX2Z6VWx30gHeA0FVX3lxTFBjc0lHX1l3LXBMNTVQVjl4bHVQS1dCdlRXZzZ1Nk1BRDMycWdldmpreU1WLWs5UDZGUnZtVktFZkgwcUJ6QTJxams1My1Bcm1tSmZzMUdOeHVXaHBIcVlXdENTYmdLLXBmMlMtXzMxbzVXVnNaT000RFJwSmZEYmVHQjU3ekxtQzg3ejFLSDhwa3FVdmc1X0hvMEVxOW1XR0paRnZGeE9SMEdFUFhjdXppb2R4M05HNnY0X1VYcHpFXzgybHlVaUxkQ25Rcm1MS3ExNFhaTlV2Y1BXSVhORGo1UlcxdFJHUHphOUdZNkhyUmM1aF9uaWJ4TkRYak1OMmNVaDNiLUJzY2l1QkQ3aGRJd3FuMjI2Y2VJYjVjRkVWVi1kTEE4bDhpMkRtWHRpbmptVTVtWW1SaXRqZ1BCZ0l5dGlrZzBfcHRWZUowbEJCaVZ5MGZkZTJYc29FX2VXVk9wLUpKeE1nanduQUVXTHIzeVdRZ0ZRRi1IQ2tBY2VvblFHVmxDX05UU29BbmRyeVgwY3lGMW5jd2d4Yb9xWDNuempKbHU1WGMybzJFTlo5MXJLRkJIXzZKVHFYc1drNldKNGZ4eWdjc0NZTDFMTFdGODBXQl9nbkJXMXVZbHc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "UK's House Of Lords, A 700-Year History And What Its Removal Means - NDTV",
+      "newsletter_summary": "The United Kingdom is moving forward with plans to abolish the seven hundred year old House of Lords. Prime Minister Burnham is seeking broad political consensus to establish a new Senate. This dramatic legislative overhaul follows a rare intervention by the royal palace.",
+      "deep_dive_audio_script": "The United Kingdom is facing a profound political transformation as plans advance to dismantle the seven hundred year old House of Lords. Prime Minister Burnham is actively seeking national consensus to replace the historic legislative body with an elected Senate. This major reform initiative follows an extraordinarily rare intervention by the King, prompting intense debate across British media and political circles. Constitutional experts are closely watching how parliament handles this monumental restructuring, which would permanently alter the bicameral structure of British governance.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUEhUbksydWFiYnYtaXZ3N3FVR3BXdjJ3Uk9VS0R6NDc3VXlJMHFZTmtVaGJZaGhURTZYb0dMUVNDMkdiQzlZbThpOFNzVi1xeHU0NlFDVUVYRzc1elBKMHNiS3NSZ1pYS3h1X2J6QVVGU292WmtoTk9OdWh3dDRwb2ZqbG83TnpPRWJfdlJfS2tVWVhHaWktbnlLcGpJT1ZzSlBkRDNIQ3lvclQ0U2tjNzYyb280VHBSOHNrZTFwbjB2RXlGaWk40gHPAUFVX3lxTE43c3RhTEZESmt4S2c5cFBpX19sdHlXV0JxRlF1dS1EUjN5QVktblJ4cWhnVnYyT0dzWGs4UHFLbmdJS2lRV2UyM2NJaFM1akxMellaWWRMTVlwd25MWEFRYmxXQUNsVjhkRWRfdlREYlN1YzFJVTREVC04em9lNXF4bTR0VUtyUWhZLTd5V041YkFTVWc1YUlOcG5MbUVLUzJIaW9YV0gwR3dPdjZ1WU1wTm5qbzZYVmptV0NPUzJDR1JuZ0J3dTVaTW1mTzhPYw?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 22
+}
