@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-19",
   "date_label": "December 19, 2026",
-  "edition_tagline": "From global trade shifts and security crackdowns to high-profile legal verdicts, here is your morning news update.",
-  "master_briefing_script": "Good morning. In our top story, a chilling case from Bihar reveals a woman allegedly plotted her husband's murder with her minor lover just ten days after their wedding. Moving to trade, Donald Trump is facing scrutiny over inflated claims regarding a six hundred billion dollar India trade deal. In Hyderabad, an assistant commissioner of police has been arrested following the suicide of a woman constable who alleged harassment. Meanwhile, Congress leaders Rahul Gandhi and Mallikarjun Kharge have written to Prime Minister Modi demanding a parliamentary debate on tribal unrest and the S-I-R. In a major maritime operation, the Indian Navy and Mauritius Coast Guard have seized three hundred sixty kilograms of drugs worth five hundred crore rupees, arresting nine Pakistani and Iranian nationals. In the banking sector, the Reserve Bank of India has approved Kotak Mahindra Bank's proposal to acquire up to a nine point nine nine percent stake in IndusInd Bank. On the global front, the Trump empire faces mounting pressure as legal scrutiny intensifies. The United States has also imposed sanctions on India-based firms linked to Iranian oil trade. Japan is moving forward with significant defense spending plans amid rising regional tensions. In the United States, Luigi Mangione has been sentenced to thirty-five years in prison for the murder of the UnitedHealthcare C-E-O. Finally, Yemen's Houthis claim to have targeted Saudi energy facilities, while at the G-twenty summit, Donald Trump claimed Vladimir Putin is open to a deal, a statement rejected by President Zelensky.",
+  "edition_tagline": "Midday briefing covering global security developments, political arrests, and international conflicts",
+  "master_briefing_script": "Welcome to your midday news briefing for December nineteenth, twenty twenty-six. We begin in Paris, where shops are being boarded up as France deploys seventy thousand police officers ahead of major cost-of-living protests and fears of looting. In the Middle East, families are mourning four Nepali soldiers killed by an Israeli strike in Syria, while the United Nations pushes for accountability. Turning to South Asia, Bangladesh has detained four men over foreign intelligence links, including one tied to former prime minister Sheikh Hasina. In cricket, Travis Head scored a brilliant one hundred fifty-one to keep Australia in the contest against New Zealand at Adelaide Oval. Meanwhile, the UN Security Council is moving to appoint a caretaker chief after failing to agree on a new secretary-general. In maritime news, Iran is targeting ship-to-ship transfers in the Strait of Hormuz, raising tensions for global oil flows. US president-elect Donald Trump has threatened to pull American troops from South Korea unless the bilateral trade deficit is reduced. In defense developments, the US administration has approved six billion dollars in arms sales to Israel. In entertainment, China has cancelled advance screenings of Dune Part Three following controversial remarks by its costume designer about the Dalai Lama. Finally, Luigi Mangione has been sentenced to more than thirty-five years in prison for the murder of UnitedHealthcare chief executive officer Brian Thompson.",
   "stories": [
     {
       "id": 1,
@@ -619,8 +619,118 @@
       "source_name": "BBC",
       "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTC1PU25yN0xMUXF3cHR5eUFfbEhxQ1lVdHo5REtZdkFqdTN6dkRQTkpNZEJUS1JuSHJOcmhMM3p3eDFvT09nUFpPNzV6aGZSWmJ6WEZDN3l3bTg?oc=5",
       "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d - The Times of India",
+      "newsletter_summary": "Retailers across Paris are boarding up storefronts as France braces for intense pre-Christmas cost-of-living protests. Authorities have deployed seventy thousand police officers nationwide to prevent potential rioting and looting. The demonstrations threaten holiday shopping disruptions across major French cities.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTjJSNWtwX2duOHlnSnJ4LVZ5VlljRWE2MFhHNTdUWDhlOXhxdlUzekNtbW5kVzZQSjhZc2ViY21SYU9KNzJDNzQyc2VReURTUjlwTHJKTFJiTjVpQVdib1JBQUF1dFVRM0lkQkVZeHktM2NGbUJUNXIyS0dNeUV5UXRkOEZyUkFQSU5GY3ZGNTlpbUl4ZWZDeDJVM3NOTWZzM0hWYVhxbUlCWW5STHMtMWlDbGtOYV9EdmdCUGZvYlBENVotbVNnRlRGV3cwT3FZdFlvN19JR2J0cGp1dDRqLXlIUkh5RnRIa0N3RXBrdDV3bUZVU0FKaDEtdHRIRTU1eUVGZEdiWlcxbTE2Z2hjMA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria - Al Jazeera",
+      "newsletter_summary": "Families in Nepal are demanding accountability following an artillery strike on Mount Hermon in Syria that killed four Nepalese United Nations peacekeepers. The incident has drawn international condemnation, with protests held outside the Israeli embassy in Kathmandu demanding formal investigations and justice.",
+      "deep_dive_audio_script": "",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUR2S08wOFp2SjF1WllUdTlqbHdsMU9zYndyYlR5SEFreXlTZUZydU1GNXhRQXNzclhGZDRPSHdna0l4TUpuUFk1TW1GdnVXUHhVeTBBbktZLVo3SDUzaUNfYjF6RktnbnQxQjNrY0otZG12T3dGN2QyeURvQlhCTGxUNXhFczVyZDJiT2hNbmQ2VU5zeXlwdlpXZTk3NGhXSFFIVEwtTGpnV3dJeXktYWJlXzVGd2vSAbwBQVVfeXFMTlRoQ3NoTXNQYnBLaGFsYThEelYwUmJsZDl1c1J4elZPdHlnRUhFM3RsVHdXdTllTTg3RnNkZ2NlUWdGOUZqLVMyMXkyY2xlUkxxYjB0c3NWdWt6aWVueXc1c3ZERFVKRWNab1NGY3p4YVVTOEozQnRDSmJsTnUzS3ZHMm9yWnhQUUtDdGhHNmJqSV9kSkhhbDZxaURfX3JqUXJrd1Z3WE5CMEhIaU1jSzR4YnhRMTVGcm4yNlo?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Four Bangladeshi Men Arrested Over 'Spying' For Foreign Agencies, One Linked To Hasina's Awami League - News18",
+      "newsletter_summary": "Bangladeshi authorities have detained four men on suspicion of engaging in anti-state activities and spying for foreign intelligence agencies. One of the suspects has direct ties to ousted former prime minister Sheikh Hasina's Awami League party. A local court has placed three of the accused on a seven-day remand.",
+      "deep_dive_audio_script": "",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVGxqb09jbWUxcDBRaFV2OTJmVFNxbER2ZldHU2xxZ1ZiVy1zVEJEb3FjMVVfOXcxZllvQ1ZFaHhPRXNVcGtrYjctVzFDRVBDQmRFUHlUa0xNWV9aNGt0eWFLM1ljTDhPRU83dXVGR244UHdZVkVsbkowZzdYWFMyY3p2eDN3QUdVcjR3TUVfQm5oaXhBdmNrWG1QS19CS1I3V1V3d0tyNmM0VlA1NkFWVmJITUhycW1lMVRIcVo1QnpuendXN05hdkVBUEoxcm9DUnpCbEhsaW15Tk5mRlVZ0gHkAUFVX3lxTFBoNzdTVC11SzZfVVptZHByZUs1UlBTNTE4TVYxeDFWVnF3dmR1YVIwOWRlQW1NVFluWmNIeFJMdnA2a19malhFUzQ4c2FFSnpnTndoVC05b21XbjRwSWw0M1RJREJzS0ZZVmdhRXpEUWxCdUFHcjlOSTcxYVFuc3o2WWpEOHdLVlFXUWFYWkZmSkpSal95UzQ1c05lUkxaaGVTSjI2TUJXOEFuT1hnblBFZXJ5OXY0dVNua3Z4RThQeUNQOGk0RlBRQmhDTk1NVzY1bDJoMVVJaW9PSVNYd1dZQnZVdQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Midday",
+      "category": "Sports",
+      "headline": "Travis Head adds fresh chapter to his love story with Adelaide Oval - Cricinfo",
+      "newsletter_summary": "Australian batsman Travis Head scored a magnificent one hundred fifty-one during the second Test against New Zealand at Adelaide Oval. His stellar century helped Australia keep New Zealand's lead in check on day three of the match. Josh Inglis also contributed ninety-nine runs to the total.",
+      "deep_dive_audio_script": "",
+      "source_name": "Cricinfo",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQemRRVzZhbE5FbW81QndkMjRUb2NEOGpnTWFIRDkwZzdmZW1qU0stdHhWNktQTWFIOWpFYi01S1dYZXRtbGpQN3JrcGxGc1NtRXF2eUEtamgzaFd6R29tRWFENXRYdG8tQWs0enNJQndpOUZwYzJEWVZWM2ZlcTNTd3gwcmJXVVhiMUpKWUhBcEVycnEzWXpXUVRxWFU0cjNrSmYyUTBLb0NSU3piWm5lQVFVdmJxbmRZWXJYOTZR0gHPAUFVX3lxTFBZWFNoODE0dHpCX21tb3dxczRmTjRwMkpFd3NBSl9FNE1sc3FTQ01yY1plN2pNeGQ3dEF0bV9GaVNDWW42aDYwZklMNlRHS2NpZ3R5RG40bnNVYUFnUU91ajlKNXAtU25iZ2t0M0Z0YkFPTjBtcFhNTkItMklYTzZzaENORFhzNzlYaHlwM2lvZFNNYzhYRDdwSTZfWXp1c3hxbGhJX1loN3l3LU9BdFdLWnpUX2dFZXdjcU5lNHhENTJObUtmcW9sdkM1dm5HMA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "UN to pick caretaker chief after no deal on secretary-general, diplomat says - Reuters",
+      "newsletter_summary": "The United Nations Security Council has failed to reach a consensus on appointing a new secretary-general before the upcoming deadline. Diplomats indicate the organization will now select a senior official to serve as an interim caretaker chief. The leadership deadlock has sparked global concerns over administrative continuity.",
+      "deep_dive_audio_script": "",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping? - Al Jazeera",
+      "newsletter_summary": "Iran has begun targeting ship-to-ship crude oil and natural gas transfers as part of a new maritime strategy in the Strait of Hormuz. Several commercial tankers have been struck by drones and missiles, causing disruptions to regional energy flows. Experts warn the escalation could heavily impact international Brent crude pricing.",
+      "deep_dive_audio_script": "",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFNWQ21ETWNJeG55MmdvS3hiaVhfdjZ4Tm1hc3NVTEF5eTJMU1piZl9RSUlhMkx2cVZnRWZwVlFSX1FlcUczMThWNGFvc0VLTHdkamdDUzBpeWw4dW83Xy12RmVQd1Z5RjZfeTJnMllyc3N0Y3RFQ3pjOVZPdDBJdEpVblFSQnVoQllEdTZNamF2dkpJQ2FyNXlhWWdieVRTYVRXdHJQNjA4VGZRdG53N9IBtgFBVV95cUxNT1ZWZlItVUVfNzBDU0tIZFI0Z3lzZFZQbTVnNUF3Ql9BZ3EybU5oRWNjc2xLZnFNcW1jaWhRcFdFWkxKTThDM1BJZUg3d1VzVTJKZUwxSkN0WU5XMzZiUUIzZzlpWVFvNHF0bWMtZjNRd3VlcUM1d0VmeWt2N3pYaXV2cHN0WEl5TGVmOHpERFRvcWkwWnhtUWtlZTZoUk5kTjVVa0dpZmhsaXh0dlNSNS1EWThFUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Trump threatens to pull US troops from South Korea over trade deficit - Al Jazeera",
+      "newsletter_summary": "US president-elect Donald Trump has warned that American troops could be withdrawn from South Korea unless the bilateral trade deficit is reduced. Speaking at a high-level summit, Trump also indicated potential meetings with North Korea's Kim Jong Un next year. The remarks have raised security concerns across the Korean peninsula.",
+      "deep_dive_audio_script": "",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "U.S. approves $6 billion in arms sales to Israel - The Hindu",
+      "newsletter_summary": "The United States administration has bypassed Congress to advance a massive six billion dollar weapons package for Israel. The proposed military hardware sales have drawn sharp objections from Democratic lawmakers amid ongoing Middle East conflicts. The State Department maintains that the military assistance is vital for regional defense.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTlpocFhuNHE5SkYyMzlLdk5VeDBxVVhUTVpZcy1PLVFyNEE5eDdyeU9XdUtwMUtaOENuUjlsaThObGxLTU5nTDhwdXV1Tjd4QUh5dGw1SGtrOTc0NWlpRF9aVy1reEFDNGRQRGNhMWRqVllzZWUxRWJJMnpTTlF0ajZZc0RXRmpWR3ZsOHdNVVRPR3hPY3BLV1U0MzZOVU5TaVo2TjdBSWtVMHpSTDdPVVBYdFlPMk11VUNNdFE1TWIyS3V0MHJFYUhGa0JLQdIB1AFBVV95cUxQX0prTTFGX2k4QmxuZU5QNEJjT0RaTDZVVzV6OVlhbmlZN3NwbGVkUjE2VUNuRUM3SUpZdDhaX04xU3E4RDFqa28yZTVLNVp1YUlCMmpCRk5rWWpLQmNjbGZuR1h1SWM1Z255MjNsRHlBeDFJczJpVVJjcXpSYXJhLUlYc2t1UW82YVRKX2pMcjRNV2ZjRjlRVGxUWEhhR3JlaFpqNkpaM1ZNeGIxR0tKZm5YZEtFY0JPNWVmY2JpMzZwSHhGVv91cWhoZFdkUlpJVXhhcQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "Books & Music",
+      "headline": "China Cancels Dune 3 Advance Screenings After Costume Designer's Dalai Lama Remark Sparks Controversy - NDTV",
+      "newsletter_summary": "Chinese distributors have cancelled advanced screenings and premiere events for Dune Part Three following online backlash. The controversy erupted after the film's costume designer made public remarks referencing the Dalai Lama. Studio representatives have issued formal apologies as censors review the production.",
+      "deep_dive_audio_script": "",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTFNDQ21KVGxBYUkzcktnTlprTGJsVU8wcTFLQ3ZKUG0xd05LRzk0ZDJFTTIxeGZ5Y1hxUWNvLUtMb0JSS3J1Mzl5eXZjd0VwdFhWSWFVR3VlX3pwQUpyRXpueUFMemNFdUZSdGo2MTFpRWZNR3EyS056WFBKYkFuc0dyWGhHQjN0cExjYmtBLTNGNHluTFBlSkUtUUpoSXNDSWZjeGRfNlQ3UEE4RjFXOHd3VWlIR0ZQbm1VNnVRaHZ2WGdzaFV5Q3MzaWZSZTh4SmJoMTlQbVhIX3lY0gHkAUFVX3lxTFBYMUFULUxVeGFEd0ZEU3h4NFRsWmFJU3d4REg5TndWMzRNdHBPVjVqdi1kaVhrNGtaVEc0N1Y2TzAyb0pXRHZ3bm1HZzRsaDMyNkowQ0JNYXJIaUFwMkI3YUJSMFRmZVNPY09fSlJLeU5YOXlBNzl4bFdaSXJRcXFldVdYZUowMWpVbEJDV0JpRDdvOHRYcGZ0SWtpZjQ1N1lzU1ZOcU9xT3Z6VVM2aHpkd3FLNEFrTnVzZTk1X2lZS2RKYnptdXg4cGJUWmxWc2xtOGlaeXBiMEhyQVBHOHhqZmVXRg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing UnitedHealthcare's CEO - The New Indian Express",
+      "newsletter_summary": "Luigi Mangione has been sentenced to more than thirty-five years in federal prison for the high-profile assassination of UnitedHealthcare chief executive officer Brian Thompson. During the sentencing hearing, grieving family members described the profound emotional toll inflicted by the targeted killing. The case drew intense national scrutiny regarding corporate security and healthcare leadership.",
+      "deep_dive_audio_script": "",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbG1YWnI3YnAyX0dIU2wzNXFfUnktd2VOSEs0dFZVYkplNXdCdFRzaXo5VVd0clNoaHdKR1BveU9LNnNKUGhDMURUVWQzSnA0QVFoMDZTeDJOam1PN0luWEJ0LUotV0RSdm1lMERWQ1dvdTk0aWlJeGZabHdMc0lUTHpFOHFqTnBPM2V6akFPckt5S1Q3VzlPcXRqaWx5Z3pXTGV6bU1XdTdnc1RUUjl4QkZ2Um05X0ZrLWJEby1UcXcwY05VbGlyekZZTVFlQWtQUVN0bmV4c3jSAeYBQVVfeXFMT1NLUTNnbm9YbzhMR1V3YUZQV1REVkd3SFllV0dpeEYyZkFSRnoxRnpwZ01HWm1qUVhsZXBySlNfSFU5TUYxb3UzWUpoYVAyQjdvaWNOVlBsTzhIMm5DdFJKaXA5Wm1vUWx3N3RBN1BHWVN4SUVKemwzUDJhSm5Hd1BleDI3b3dKRDNpa3FWWE9WVG4yMHVYb3ZKVmxLZC1abUkzZlZMMHllUWJWZzNQbEhyTERoS21IYkJidlBtQjcxWUJGQm52QXNOdW9SdGtiMzNUYVFvWWZZWmJHUHgtWEFGZGtBQUE?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 12
+  "current_slot": "Midday",
+  "new_stories_count": 10
 }
