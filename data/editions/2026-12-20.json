@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-20",
   "date_label": "December 20, 2026",
-  "edition_tagline": "A comprehensive look at political tensions, global security, and corporate developments this morning.",
-  "master_briefing_script": "Good morning. We begin with the political landscape as the Opposition pushes for debates on tribal rights, inflation, and the Special Investigation Report ahead of the Winter Session. Meanwhile, Congress leader Kapil Sibal has criticized the government following an FIR against Sonia Gandhi, calling for a dedicated ministry to target the Opposition. In party news, Prime Minister Modi is set to address the concluding session of the BJP National Executive meeting in New Delhi today, focusing on socio-economic resolutions. In a tragic crime report from near Mumbai, a man has been arrested for killing his eighteen-year-old son with a gas cylinder following an argument over mobile phone usage. In Madhya Pradesh, a viral video shows a gangster in police custody dining with fourteen other criminals at a Bhopal hotel, with officers reportedly joining the feast. Turning to global news, twenty-nine police officers were injured in violent protests against the new Israeli government in Tel Aviv. In the Middle East, Houthi drone strikes have targeted a gas company in Jeddah, prompting concerns over regional stability. Iran has officially banned the game Grand Theft Auto Six, citing concerns over violence and explicit content. In the corporate sector, MSEDCL is planning a ten thousand crore rupee IPO by the end of March to reduce debt. Additionally, the IRDAI is expected to initiate further consultations on insurance distribution norms. For gamers, we have the latest hints for Quordle game number seventeen ninety-one. Finally, shipowners are increasingly looking to Indian ports for safety as regional maritime tensions escalate, while in China, Alice Huang has become a minor celebrity following reports of her alleged involvement with Nvidia CEO Jensen Huang. In France, hundreds have been arrested amid widespread anti-government protests, and US intelligence has reportedly linked a Russian spy agency to a deadly factory blast in Serbia that claimed sixteen lives. We close with a viral moment from Brazil, where a reporter had her phone snatched by a biker during a live television broadcast in Rio.",
+  "edition_tagline": "Midday briefing covering major diplomatic tensions, cyber breaches, and policy updates across India and the globe.",
+  "master_briefing_script": "Welcome to the Midday news briefing for December twentieth, twenty twenty-six. We begin with diplomatic frictions as India and Pakistan summon each other's diplomats following an infiltration incident in the Punjab sector. In domestic politics, the Congress party has condemned an FIR against Sonia Gandhi while unveiling five major poll guarantees for Punjab, including four hundred units of free power. Meanwhile, a massive cyber fraud has targeted the Bank of Maharashtra, siphoning ninety-two point five crore rupees across over a thousand transactions. Internationally, Jordan has executed nine terror convicts, Saudi forces intercepted a Houthi drone targeting Jeddah, and Microsoft accelerated its post-quantum encryption overhaul following urgent national security warnings.",
   "stories": [
     {
       "id": 1,
@@ -575,8 +575,206 @@
       "source_name": "NDTV",
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWxsTHdWOGRMWVVJVEZ5Tnk1RHFvZnoxc09qSjY4TktucEZkc214NGFZQnE3ZmZSQW9RSHp4aGF5RVc1T3BEcUY0bTFKTlFMOFhDQXlXOGtsaEoxNk9tVER0YjRZSmt4Vl9teGxoTVVtdjBIdkdzaTE0aE54WDNtallXZlNGbjlTT1k0TGVZX3V1ZE5uU25MSHBwazhINWM2TXFqekdmc2ZnSlA5Z21lR05kM0h5VUHSAb8BQVVfeXFMTmd1aHBFOFprQU5KR0lER0txb2c1c210YlBkV1Q2ck82Wk1weExDRV9DTDhsWjE3VHdwM19xMEU0aDV6UlpNMmZhRFpNQzV3ZGVHekMtdThuLTVwRlhoajFOeFpmODFKZkZyQXZEWHhXWXZXYmJhSUx5MWlIZW5TY3ZfRUU0OEZlNW9TOHkwSVc3b2IwdGFMQWJFRWJoOWJORjV6Uzd5bFo1YWNMQ3MyVGNMbW1Yd1VXazA5cVJwZkk?oc=5",
       "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Pakistan and India summon diplomats over border incident - Al Jazeera",
+      "newsletter_summary": "The Ministries of External Affairs in both India and Pakistan summoned respective diplomats following a tense infiltration attempt along the international frontier in the Punjab sector. The Border Security Force firmly rejected Pakistani allegations regarding civilian casualties, insisting the action targeted an armed intruder who refused to surrender.",
+      "deep_dive_audio_script": "India and Pakistan have traded sharp diplomatic protests after a tense security incident along the frontier in the Punjab sector. The Ministry of External Affairs summoned a Pakistani diplomat over a reported infiltration attempt. Meanwhile, Pakistani authorities protested what they termed a civilian casualty during the exchange. The Border Security Force strongly rejected Islamabad claims, maintaining that security personnel neutralized an armed intruder who refused to cooperate. Both nations have ramped up diplomatic messaging as border security protocols remain on high alert.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Made to dig own graves at gun-point: Horrifying details in UK grooming gang probe - India Today",
+      "newsletter_summary": "A high-profile inquiry into grooming gangs in the United Kingdom has unveiled harrowing testimony from survivors subjected to extreme violence. Witnesses told the panel that victims were coerced into digging their own graves at gunpoint and faced systemic failures within protective services.",
+      "deep_dive_audio_script": "Horrifying testimonies continue to emerge from the United Kingdom inquiry into historical grooming gangs. Survivors have recounted severe psychological and physical abuse, with whistleblowers testifying that victims were forced to dig their own graves at gunpoint and suffered coerced terminations. The inquiry has heavily scrutinized law enforcement and social agencies, with survivors stating they were frequently prosecuted rather than protected by the authorities tasked with safeguarding children.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTGhwRjQ2VS1SdUNZdXZWN1JsMlZ0MlJ6YnZqamVkdFFyNGpIRGZWRElxOE1ad3plcElIdGc1bjJXTjJ5VGZVNzBVa3hRNWYweFIwVWFlZm44eE0wQlRhRW5RM1ZkcUZ4YjFORWJWSWpwTnR0UWdYcmJ4b2VlZkNLdGJjVWdyRDBpOGxKZThxclpPQnE4cjJtZWxncm83SnF1Unk3SnQyZktkbUF4cmhXd0x3NWgyWl9MRmw2MnZZTlR0TUlJcjdJa1dTbVBRNmEzWjNySUVqWWROSUFQM1U0U2R3QVFqaUtSV3RZTW1vVEliUS1xNEY5SVFJLVRtZmZXMG1RVGxZenlmZmZKand2R0tQSWlCUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "FIR against Sonia Gandhi: Petty politics aimed at diverting people’s attention, says Congress - The Hindu",
+      "newsletter_summary": "The Congress party has strongly defended senior leader Sonia Gandhi following the filing of a police FIR regarding a voter roll entry dispute. Senior leaders labeled the legal action as petty diversionary politics orchestrated out of fear of upcoming electoral defeats.",
+      "deep_dive_audio_script": "Political friction has intensified following the registration of a police first information report against senior Congress leader Sonia Gandhi concerning a voter roll entry. The Congress party fiercely denounced the move, calling it petty politics designed to divert public attention from pressing governance issues. While Delhi Police officials seek legal advice and have yet to issue a formal notice, opposition leaders argue that the ruling dispensation is weaponizing state machinery ahead of state polls.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdm5vZGFrLURURFlWWEprQURDV2JqZUVTMlNxNkl5U3NXNzExQXBHeXBEZXozQjFYZGVhZFRlQ2xZSnhWNnlNSzI1SkpoZUgwc1hHVUR0UnBMbnVfMGZTOWdJNF9rMFhzX2pVT2Ewa3otbUFiY3pNM2xsTU1LZTVZQWlia1JjWE5SM2d5M1FsWGtjMm11VU5DUndzR21HMEFLMVhXSGQ2ZmxuQkZwNHB6Z0d2bEY4RG1pUkRNazRWOFhNUE9qbkdLM0pnNVAtV3VBbkhkOGZ0Wm5JcHpj0gHjAUFVX3lxTE05WWVyTjZtZkVud3VoMVBuTE9UbWdjdWlDLU5Qak9KVzNNNXFVZFBsc0pwb3pMcm1ldk5kM2xkTGh1UGtEUThnVDVOM2JqUkNjVmI4LWEzS0Fnakxrc1BYelBzcHpZTFVxb1FoSi12eW15WDVaOTNqdGNkRmxmN3dWamx1cXhGcnVkakFqSGZjSlA1ZXBKNzc0eVU3W0F9bml0aGFyYXVrYVZVVTF4aG9YUHlTeVJ4OEs5VkdNT0hTVDlZNVkyUmFwbmtHLThEaWktS2haYlh4c0RQS0RMd1VtTVRLTEtB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "'It was horrible, should never have happened’: Priyanka Gandhi on 1984 anti-Sikh riots - Deccan Herald",
+      "newsletter_summary": "Congress MP Priyanka Gandhi publicly addressed the 1984 anti-Sikh riots, describing the massacre as horrible and stating that the violence should never have happened. Her remarks came during a public interaction where she emphasized that the killing of innocents has no justification.",
+      "deep_dive_audio_script": "Congress leader Priyanka Gandhi has addressed the tragic 1984 anti-Sikh riots during a public appearance, describing the violence as horrible and asserting that such bloodshed should never have occurred. Speaking candidly about historical events, she emphasized that the massacre of innocent lives can never be justified under any circumstances. Her remarks drew significant attention across political circles as parties navigate historical accountability during active campaign seasons.",
+      "source_name": "Deccan Herald",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd01qU1VjbXcwbUN1US1PNmZJSlctLWFOYUdQZ3ZKUmNzVEk0SFNlbTVwUnNEQnphd3RKdEtVR3MyTUlKdFJWb3ZkbnVSYjlNMTNlblNDSGJGRzNfd2lMZ2lRaVR3Z1RaRHNpMUg5QTNLdDcxM0VxTzBHb2dVMXY5eDlzeWktc0s5Z01Fal9sQ2p0c3gxeDJNTlRYYmt5TDNzN3BmaVZxTExVeVNEWWVRc0hkbno5eXRGZ052VWlLNUdvTmwwbkp5dk9QeVA1Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Punjab polls: Congress unveils 5 guarantees; promises 400 units free power, 125 days of guaranteed work - The Times of India",
+      "newsletter_summary": "The Congress party announced five major electoral guarantees for the upcoming Punjab assembly elections, including four hundred units of free electricity per month. Additional pledges feature financial assistance for women and one hundred twenty-five days of guaranteed employment under state welfare schemes.",
+      "deep_dive_audio_script": "The Congress party has launched its campaign pitch for the Punjab assembly elections by unveiling five key welfare guarantees. The headline promises include four hundred units of free electricity for households, cash stipends for women ranging up to thirty-one hundred rupees, and one hundred twenty-five days of guaranteed annual work. Senior leaders detailed the roadmap aimed at boosting rural employment and easing cost-of-living pressures for working-class families across the state.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc3N6TUlOeVY3TkVkM0tDXy0yX01aUzQxNHlCNlhjY1NwRF93RGRfei11UXMyclllbzBIelpMaDEyS09tNFc0cWMtbTRlSE9yaW90eU5USEtFSmZWY0hlNk9lbVMzWXl5ZVdlSzlveHFCaVA5c2hPSlNvdlRrNGRLbGpLckVVUG84c19wZGpMUGdGb1RVbnFBeENhQVRoWUN5aWRWTEVpV3B6UTJxNUNCWXdaTGZ4ck5zTEg2TFZOVE5ib1J6NFVTeWhjV01fWWpfeldIR1VIbjJSVEZ6S0pLb29SeUNreWpNSms5YU1heUNRSFdGc25wN20teHQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "'Aadhaar does not establish authority to occupy land': Calcutta HC on eviction of 500 families - The Times of India",
+      "newsletter_summary": "The Calcutta High Court ruled that possessing an Aadhaar card does not confer legal ownership or authority to occupy public land. The court upheld the eviction of five hundred families from Howrah railway property, noting that the right to shelter does not permit unauthorized encroachment.",
+      "deep_dive_audio_script": "The Calcutta High Court has delivered a firm ruling on public land encroachment, stating that holding an Aadhaar card does not establish legal authority or ownership to occupy government property. The bench upheld the scheduled eviction of approximately five hundred families residing on Howrah railway land, emphasizing that fundamental rights to shelter do not grant citizens the entitlement to seize public infrastructure without authorization. The court did, however, grant a one-week stay to allow residents time to arrange alternative lodging.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa0ZJR3BsdFMyTjFXTHg1d0syeE5oTWZIWUlxa3VzOXRJb3hzWGhuRmRRdDZLU090Qi1WUjVqbl9zSFJob29SS3lOeEtUZUJpSThOWmJRU2w1ajVPM1dsS0R2aWhJcnFZaDBvRElvbXFfSGgtNWdFbVEtRTNhV1oySXNwM2EzM0RYM1Y1dmlQUHBPWHBHTmM4RG96UXJtQVdmWUlaTzhBc0duVjNxbEZQSk9mSDd2X1BpalpCVi04RFVQbVhBQ1Y4Y2NTVHd0aWh5VDFTRGVRaXN4bGFwbnF1X3ZfeEhzMlhDSUJqM3kxRWY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Punjab Assembly Polls 2027 | Akali-BJP Clash Likely Over Kotkapura Seat, May Revive 2015 Sacrilege Issue - NDTV",
+      "newsletter_summary": "Seat-sharing negotiations between the Shiromani Akali Dal and the BJP for the upcoming Punjab assembly elections have hit potential roadblocks over the Kotkapura constituency. Electoral analysts suggest that contesting claims over the seat could revive sensitive political debates surrounding the 2015 sacrilege incidents.",
+      "deep_dive_audio_script": "As seat-sharing talks between the Shiromani Akali Dal and the Bharatiya Janata Party near completion ahead of the Punjab assembly polls, potential friction has emerged over the Kotkapura assembly seat. Leaders from both camps are ironing out final allocations, but overlapping claims in Kotkapura risk reviving contentious public debates regarding the 2015 religious sacrilege incidents, which remain a sensitive flashpoint in regional state politics.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObnFIeTlyM29oNXRGUkhPV3B0c0JUSXYyRDFIb3pqeDhmNkMtWVJDdGlIcGRkdThMZ0ZYbE0wSGsxbVpZT3F5b1d0THV3UWRXaURrelI1N2ljTTJ5TThqdWNvMTBIdDZ5dEdWZkgxWEFBOWg5VHZXcGw4ZXBtNEJhR1Z3OW4tb21uV285STFFcjdMbXJ3MHZhWmlpaS1mRW9MZHhnbmctX2h1Z0pkMXo1SkxXczBWU01MenhLSWFpZERGbE1VM2xuSEhGMGlEU2hOSVpRRktYQlR3QQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies - Al Jazeera",
+      "newsletter_summary": "Thousands of Hezbollah supporters staged large anti-government rallies near state headquarters in Beirut amid an escalating political power struggle. Demonstrators firmly rejected government demands to disarm, signaling deep resistance against upcoming state security directives.",
+      "deep_dive_audio_script": "Tens of thousands of Hezbollah supporters converged near government headquarters in central Beirut, staging one of the largest anti-government demonstrations in recent months. The mass rally comes as Lebanon experiences an intense power struggle over demands from state authorities to disarm militant factions. Protesters chanted defiant slogans asserting they would never surrender their weapons, underscoring severe domestic polarization as international mediators push for state security consolidation.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Jordan mass execution: Nine terror convicts hanged, including church attack accused - The Times of India",
+      "newsletter_summary": "Jordanian authorities carried out a mass execution by hanging nine individuals convicted of severe terrorism offenses. Among those executed were primary conspirators linked to a deadly historical church attack that shocked the nation.",
+      "deep_dive_audio_script": "Judicial authorities in Jordan have carried out a mass execution, hanging nine individuals convicted on terrorism charges. Officials confirmed that the executed prisoners included key perpetrators involved in a high-profile, deadly attack on a church. The state prosecutor noted that the rulings followed exhaustive judicial reviews and exhausted appeals, underscoring Amman's strict legal stance against violent extremist acts.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQblduT2g4eHpJc3ZnSmVKaGVLanF6OWtRbDYwd1lySVN6RmgtNFpIaGFzVEZNSHZjZlBZSDVvZENkVjBpVFoxVWdHbWJ1amgxZzNvMGhESmMzc2FMVjRHQndOZ1l1LVY2UzF6X3N2V2thZzJ4b3hjR1lpSzR0anNIWVp4Mk5CTU5xV0l6UlQyVmNRaVpKdkdTX2JRRkc2S0VPN0lvck9RTThJMEJuM1BZNHZCeUpfWTNOSHBQeU11T0pOeUhQOWlPN2s3cTUwX2hnYS1iQlFQMWJjY2c1dURyeVgyS3BPbUt1QjlFNV9qdnozTDlRLThTWnY3ZDR2QnU1VDdCUVpZdkRrbE9YelHSAZMCQVVfeXFMTmtTV1c3MnRrNjlKT2wzREFza0RsSXlJdUd5cnY2UmJIMlM1QTVSU3dyOVFUbWJZeXAtaXhMcHF5azNaUlI0SGZ1c0gzSmZMZmJsQVVZUFFuekZldU0yaERNTWdNd29RYlQ2WDJzV0pJdi1HZUEzb0wtTXEybkJOZWMzcnFrN0NlTDBibW5rT25SLTdWZ21Rd3pMVEoyeUg0OHlTdE5EZWdGNXNneVhiSGpfRU4yVEVQamN0NU9FUVk3X1U4VG5yVnF3aGNaS3RTUy1BOW1yNVloaWpPY0VVaXN0ZHJ3cG1CSEhjY3d1cnp0aUdMaGJDR2NWcDZNTDgtdVdTbGwyOVhZdlpyTVFYVW1aTUk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
+      "newsletter_summary": "A Houthi explosive drone strike targeted a liquefied petroleum gas company facility in the Saudi port city of Jeddah. The Saudi-led military coalition confirmed the attack, which triggered localized fires but resulted in no immediate reports of casualties.",
+      "deep_dive_audio_script": "The Saudi-led military coalition reported that an explosive-laden drone launched by Houthi forces struck a gas facility in the Red Sea port city of Jeddah. The aerial impact caused a fire at the petroleum plant, though emergency response teams contained the blaze quickly. Officials confirmed there were no immediate casualties, while regional air defense networks remained on high alert following repeated cross-border drone strikes.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Bank of Maharashtra cyber fraud: BCCI, govt accounts targeted; Rs 92.5 crore routed through 1,113 transactions - The New Indian Express",
+      "newsletter_summary": "Cybercriminals siphoned ninety-two point five crore rupees from the Bank of Maharashtra by breaching OTP and maker-checker authorization systems. The unauthorized transfers targeted high-value accounts, including those belonging to the BCCI and state government entities, through over one thousand fraudulent transactions.",
+      "deep_dive_audio_script": "Investigators are probing a major cyber fraud at the Bank of Maharashtra where hackers siphoned off ninety-two point five crore rupees across eleven hundred and thirteen unauthorized transactions. The breach compromised critical security infrastructure, including the one-time-password and maker-checker verification mechanisms. High-profile accounts, including those linked to the Board of Control for Cricket in India and state government departments, were targeted, though officials later confirmed that swift intervention mitigated ultimate financial losses.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNTIzUzlhRVUxX1JuTjhSNkp3Ti1OeTFYTHlKbnBLaVBCb3JkMWFueFlUOWVFMlJ1eVpsSUUzNDhwaml5TzQ4bHNqZV9WeG9CN0J4M2ZQaFkxdFBZSkJCRW8yTmYwd3dQUUYxREh2ZUtNZHlXMENKblhCUEZRVmsxOXJzQXZtcFdRVnJ0M19NNE01SkN6bnV6ZVBYajNyOTBLVW1YcTRtVzdwRmd4aUVQQ2VaYmx0UF9STV8zS25kdEpHd3pVSnpNSHFUTmk0SmdSRmV1M0twZHNqOGx1NU1EMkZqSUJNaGpwYmdheVotaTVfWTJUVWJNYmJxQVVrQdIBiwJBVV95cUxPd3lQVExoMVlPQk1sdmlHcFkydFM1R1UzczdPZlB6LUZsWjdPazRidTB4ek90Yk9pNEUyejJJYm93QjRzV2pCem9lbklWNHFwQ3E1bW9CZWQ2UVUxeGxDREFPdGtLejdrX1A5NUVRTEV3QWlxVm1RVTFhdTBVRmxYVGt3VjZqOFoxRWJ1MW5TWVp1QUViZzV4T1UtSWl2aG0zNkVLOS1RR1BUVHA2cXNJY3pfLWItai1jQ3hGWEFUZHBfU3RfOHVCeHBkdnFzME1CMFVWZlBWNTcwd2xzdlVlQXdzaU9IQWktVzNTR2hGT0xleUJMRER4WWdjWllYaGdLejFxVXFNVVliMzQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "IPO Buzz: 6 public issues worth over Rs 4,000 crore, 11 market debuts lined up for holiday-shortened week - Moneycontrol.com",
+      "newsletter_summary": "The primary capital market is bracing for an active, holiday-shortened week featuring six public offerings valued at over four thousand crore rupees. Investors will also witness eleven separate stock market debuts across major bourses.",
+      "deep_dive_audio_script": "India's primary capital market is gearing up for a bustling week despite holiday-shortened trading schedules. Investment bankers have lined up six public equity issues aiming to raise upwards of four thousand crore rupees, alongside eleven scheduled market debuts. Key offerings from defense engineering and chemical firms are expected to drive robust retail and institutional subscription activity across stock exchanges.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPa2tIXzVVOG5YbS1ORHF1OTl3RW5hSGt0b2dfcF85aHBibFpiTGJiM3ZDdVVCZEh1RXVaU0t5WVhzSHBZRDk5ZGhnQVJWTkt4OTdqdDJPbU9hNTBwWi16cVBQMDBMVDRkb084bTNjSjBqQTdXTG82MW1jbFlsM1ZBa09fUXlaQVhDSWFEbG5GRVpKaFIyR0xNbjlIR0VYSFBNSi1uQzVyUDRnMDhmb3dfOVNaQ3gxbk4yV2RNQmswby1QQWJPMDZDbjBYX1pGTmFHMjNkLTAxNFczVVpCSGpGb1B0c0NkekN3U0Nub1ZhdUdNSEp4eFUyTkF30gH_AUFVX3lxTFBFV0N2cFoyWE0zenhOTW12a3lSOGhPakxRTDZ0SUhBN1E0RjZNMi1EbDRucDRyVWQ2RUFPb2hBVDcyVVFuRldsbXI5SHp1bTNjcmFqY2h4UXFJS0Y0WjlwSjBfa1Npb196YUJnU3lMbTkydUVRXzB3N2VYeHB3YVRnRTNvQXQ0eUtmTFJxdXRRUjFja2lUbkczc0xoVTIxcnpVR1ZITTNxSmw5Q3YyS2YzaG9tTFR5ZXVGN2d2dk1FWDl1bUpuRklwc2pRMmwzbWRQZTdNalNnT2lHX3p6WnhBclJ6MFVTQVNQNmhJeTkxNnU0TF83R0cwU2tQWU5naw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "PSU disinvestment hits 8-year high at Rs 60,262 crore; IDBI Bank sale emerges marquee deal - The Economic Times",
+      "newsletter_summary": "Government revenue from public sector undertaking disinvestments reached an eight-year high of sixty thousand two hundred sixty-two crore rupees. The landmark strategic sale of IDBI Bank emerged as the marquee transaction driving the fiscal year's divestment milestone.",
+      "deep_dive_audio_script": "India's public sector disinvestment receipts touched an eight-year high, totaling sixty thousand two hundred sixty-two crore rupees for the fiscal period. Department of Investment and Public Asset Management officials highlighted the marquee privatization deal of IDBI Bank as the primary anchor transaction propelling government monetization goals. Despite shifting geopolitical and macroeconomic headwinds, financial planners remain focused on meeting broader state revenue targets.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPS0JKaWZiUHNtZEhFeWl6WmZZdU41NlRqekFSTmhPS1dXbmNxZHJfakZkQk5Gc1pBWktCVmRwa0dfRFFBZXBkekhsOFM1elhQYVhpN0ZMMFBLZlNKM0xuSlp0T05QdjB4bE5IODE2MlhXUVVhb1dVX2ZVYmJCdlFvTXJ3anpBOER3WU15VWtfd0pKOS13eVJzaHFjMUM1ZU12RzQ4M0FjVjdxMlZkMVNJNG5EUE1Tb2J1aW9NUngzUGEwU05xeC10c0plRnNIVmtORk9FTEt5RVhmNkVndkFHUldmVHMtNDI4NXYxQ0hDMXltcDdxbjhSTmNsTDdsM1ljMjlTOW1R0gGLAkFVX3lxTFBOa2pOQzB1cjdNY2hHTDd3Z0NzenZaZnZuZHRVV3A1M1cyME1jRHJaZHJuZldpeV9Kc1puaVlieVl3NmY5WWV3c2xoamVod1FrYTNLLXFkQ0hYb1dCdFRUWDVlcVpNdzBmX1BheDRRekFOQTViRGgwbElUcnRmY3pwNU5TblFiYkRKZUNPdUZJY2MtWDRMY1Fhc0ZIYjE4d1V0MkpYdmJ1U3dwT2JHYThSYlJOV2QyeTVia1RuVk53WEh2eGlfMUVTeFBzeWJ1R0RaMG1kcGxXRDVGTlhPeTBBUnl6RlZxUDNJVlYzenpwQ0F3akUzeHFuenJ6YjJhczR5LUJBSHJPTjlxUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats - Reuters",
+      "newsletter_summary": "Microsoft has accelerated its enterprise post-quantum cryptographic overhaul following urgent warnings from the National Security Agency regarding artificial intelligence-driven cyber vulnerabilities. The tech giant advanced its security transition deadline to twenty twenty-seven.",
+      "deep_dive_audio_script": "Technology giant Microsoft is aggressively accelerating its enterprise post-quantum encryption overhaul. The timeline was moved forward following urgent advisories from the National Security Agency warning that advanced artificial intelligence tools could soon crack legacy cryptographic standards. Industry engineers are now racing to deploy quantum-resistant algorithms across cloud infrastructure to protect sensitive government and corporate data from future computational attacks.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Trump advances $7 billion Israel arms sale ahead of meeting with new PM Gadi Eisenkot despite Democrat objections | World News - Hindustan Times",
+      "newsletter_summary": "The Trump administration moved forward with a major seven billion dollar arms package for Israel ahead of bilateral meetings with newly appointed Prime Minister Gadi Eisenkot. The proposed military sale has drawn sharp opposition from congressional Democrats.",
+      "deep_dive_audio_script": "The Trump administration has formally advanced a seven billion dollar weapons sale to Israel, coinciding with scheduled diplomatic talks with newly appointed Israeli Prime Minister Gadi Eisenkot. The substantial military package includes advanced offensive hardware, prompting immediate pushback and strong objections from congressional Democrats who raised concerns over regional stability and humanitarian oversight.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNT3Fqa1dhOTVoZDJudHp2M0E4aUFoYjNxMU9FbEhkNHVaZmhRXy1pdTJGUHdtZHgtRmpyNy1lazdfMWpGUElLeVVVMVVUZUV3cHdFbFNQTFVGaXpOeHQtdXNoNmhyY3NCd1pRNmNXNjVmZG9tNzJlNUhjUEdsLUtkaUJONjN1eTFkNzdmNV9qU3pwOE5NZUxFQ1BNNlM2TVI1aTMwRXctTEtaQW5mXzRlOXhGdFVaMEV3aGw1dUdqZDgzaTNXVXdnd2dlTEhQVEU2a09IT3dOSDd4WE1wd2ZRd3BMWnU3dll2dU5mV1otT0Y1OWlEeXcwQmN6cldicGJISC0zQWpaTXBXVVXSAZACQVVfeXFMTkhBbVp3WmlzckpESVdCLTI4aVE0UUpzTWp6OHVUT3FWNjZvWTdKUC1qX2hUdGJ5SFNrdEpMMVBLemZWVmVLcVktSy0yNnBic1hsdWNsWXlaUENIT3ZTUWRmVVBuSFhUdFJzbDVaSm80ZmFXNG8xaDNpdjhqUnVCV2swOUZmeVlrUzhWaExKMThQdXFHZEtWa2t2UFBMMS1oQ292YjhWN3Z3OEF3bGFQMHhldGpyYTFKQjFyd3hKT2NPZ3VpbnlHWWQzaU9iRHRwa180QWthM0doWTRobFltQXRNU3pTVHRMd054cnFmMHd0R1cwbklVWFRpLXphUjdqRjlRX3VGMGR2dnhzSzlHemk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 68,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "Iran Bans GTA 6 Over 'Violence, Nudity' Content - NDTV",
+      "newsletter_summary": "Iranian regulatory authorities have officially banned the upcoming video game Grand Theft Auto VI across the country. Officials cited excessive violence, drug use, sexual content, and unconventional relationships as reasons for prohibiting the commercial release.",
+      "deep_dive_audio_script": "Cultural authorities in Iran have enacted an official countrywide ban on the highly anticipated video game Grand Theft Auto VI. State regulators cited explicit depictions of violence, drug usage, nudity, and unconventional social relationships as violations of domestic broadcasting and entertainment laws. The prohibition prevents official retail distribution, though international gaming titles frequently navigate parallel digital channels.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYXlCSkRmekpoZVNTVGRQWjhjU0FtQ2NnU3o5WjdoR2dTSVVVdmNlSW9ZUU9wamRUTFZTb2pHdm93QlRZVDBSd2VaSnJPR1hrU2pSUkNtQXFWdHZGUTNsQVBWdjc2WFpoWi1tVWc2a1BrcndDaUoxOW11YjFENU9JLXp3NC14dV9neWJ3QzNR0gGWAUFVX3lxTFBxTzJIQlRtMVRST3BBTm55RUVoNTFxcWMtMzJMUUplQ3V6NkwxbVpsNHFWMjVlWWF4RTVaLW5hZFJlRVc2N0RtNnNSY3NjTWtvNWFLV2dGQ3RPQ2d4M01Uc1Jya1VfT1JRdU5paHdtTWJwME9yLWJGVFpfQ0h3QlN3LUJnYWloRzNlSkNjcFFwYXNpUkhCUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
+      "newsletter_summary": "The United States Treasury Department announced the removal of economic sanctions previously imposed on six international shipping companies and nine petroleum tankers. The decision reflects ongoing compliance reviews within global maritime trade enforcement.",
+      "deep_dive_audio_script": "In a notable shift in economic enforcement, the United States Treasury Department has lifted sanctions previously levied against six international shipping entities and nine petroleum tankers. The adjustment follows compliance verification reviews related to global maritime transport. While certain shipping networks gained relief, U.S. regulatory agencies continue separate enforcement sweeps targeting international entities linked to illicit oil trade across multiple jurisdictions.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 70,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe - The New York Times",
+      "newsletter_summary": "An analytical investigation into Nepal's recent flood catastrophe highlights how institutional pride and political gridlock severely hindered disaster preparedness. Experts noted that delayed rescue equipment deployment exacerbated loss of life during monsoon overflows.",
+      "deep_dive_audio_script": "A deep-dive investigation into Nepal's recent flood disaster reveals how a dangerous mixture of political infighting and institutional pride exacerbated the human catastrophe. Environmental analysts and policy experts found that bureaucratic delays, uncoordinated disaster response frameworks, and neglected machinery management severely hampered rescue operations during peak monsoon overflow, prompting urgent calls for systemic policy reforms.",
+      "source_name": "The New York Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWU2YnY4UVV3YXluemZWMWtNbWREQWlRREZoYm9uR1R0ZkNJMlhZWUdMeXIxX1lnZFA1YmJYRlZPTkFGQldIX0NnajRZc2xQWFllRmU4cDA0Znk0VXFQY3BKa1lFbWZBQzNvTEludTg4WUhhb2VfWWFWREllcWpnSnNR?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 16
+  "current_slot": "Midday",
+  "new_stories_count": 18
 }
