@@ -1,0 +1,241 @@
+{
+  "date_iso": "2026-12-20",
+  "date_label": "December 20, 2026",
+  "edition_tagline": "Morning edition: Political legal battles, global trade updates, banking cyber incidents, and sports triumphs shaping today's headlines.",
+  "master_briefing_script": "Good morning, and welcome to your Morning news briefing for December 20, 2026. We begin with major political developments in New Delhi, where senior Congress leader Sonia Gandhi has been formally booked following a court order over the alleged fraudulent inclusion of her name in a 1980 voter list. Moving to international trade, analysts are decoding India's global import and export ledger for 2026 as negotiations around free trade agreements progress. In sports, Indian cricket fans are celebrating as Shubman Gill and Virat Kohli smashed records in Ahmedabad with an unbroken partnership, securing a brilliant series win. Meanwhile, the banking sector has been rattled as both the Bank of Maharashtra and Bank of India reported serious cyber incidents within hours of each other, prompting urgent regulatory reviews. At the borders, the Border Security Force has strongly dismissed Pakistan's claims regarding a civilian casualty, stating the deceased was an armed intruder carrying weapons and drugs. Economic fugitive Mehul Choksi has been officially designated as a Fugitive Economic Offender by a Mumbai court amidst mounting pressure regarding the multi-crore PNB loan fraud case. In West Bengal, a political firestorm erupted over a coal mine contract awarded to a firm formed just fifty three days prior. Prime Minister Narendra Modi invoked pop culture by referencing Avengers: Doomsday to highlight eleven major governance challenges tackled by his administration. In geopolitics, thousands protested against Gadi Eisenkot's government in Israel, while the United States announced plans to deport thousands of Somali refugees. Essar Ports clinched a massive eight thousand crore rupee contract to develop India's largest multi-modal logistics hub in Greater Noida, promising significant economic growth. Tech giant Meta is facing fresh scrutiny in India as WhatsApp rolls out strict new SIM binding requirements. In aviation, the US-based Cow Group submitted a formal acquisition bid to the government and DGCA to rescue troubled carrier SpiceJet. OYO founder Ritesh Agarwal announced a unique stadium-style shareholder meet for four lakh investors following their recent market debut. In global security news, the US Republican Congress successfully overrode presidential vetoes on Epstein-related transparency bills, and Houthi forces claimed strikes on Saudi energy infrastructure. Finally, Luigi Mangione has been sentenced to over thirty-five years in prison for the high-profile killing of UnitedHealthcare's CEO Brian Thompson.\n\nGood morning. Moving to international security developments, Romania has officially accused Russia of carrying out drone attacks targeting three merchant ships within its Black Sea waters. This escalation inside a NATO country's territorial waters has sparked grave concerns, resulting in the evacuation of two Indian seafarers to Romania. Authorities are actively searching for a missing captain from one of the affected cargo ships as diplomatic tensions continue to rise sharply across the region.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered - The Hindu",
+      "newsletter_summary": "A Delhi court has ordered an FIR against senior Congress leader Sonia Gandhi over allegations concerning the fraudulent inclusion of her name in a 1980 voter list. The case involves forgery charges centered around serial number 388 on the historical roll, sparking sharp reactions from opposition leaders.",
+      "deep_dive_audio_script": "A Delhi court has ordered a formal first information report against senior Congress leader Sonia Gandhi over allegations regarding the fraudulent inclusion of her name in a historical 1980 voter list. The case involves serious forgery charges centered around serial number 388 on that voter roll, sparking intense political friction and sharp rebukes from opposition allies who accuse the ruling establishment of targeting political rivals. Legal proceedings are expected to advance as investigators examine the archival documentation and original administrative records from decades past.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVXFWajhxQXBuZFkxVzB3eTIwMXZONTdyNURuSVJXQ0F5b1g2aDVleERTWlo1eENnajlaSjFXTGZCcWdrT2lhVlhWM25zYVlwRTdVV0h1Y25GUUhuOVlCTDJHUXRZRUQtMHpqbFJiNF9aY2plUFNOSXJYcldXT1Z2UUgwWmIzSFJnTlE4aWRuMTctUmZYaGhRNmFZT2FmS3lBU0IwbEVGWHZ2bUN4QnJQZ1ktMHN6NVBNNTRfZEhQTDY2SFBCZS1YMzJpWE9XanQ1cmprOG5IYlloN3V6WFM2NkVKMnVyQXdXY2fSAfABQVVfeXFMUGZxMmVmYTl3T0MyT2x5X2lTRGJqZk1BcTNfOWlDR19jYU5QVzlkYWgzOGpQSEQ0S2kzMXdYWXMteGxEdzd3aVhvY3laUkF5ZEltQm8zZnVNY19URG9ydjlZenhBZ1g2MzFVR2xIbk52cmNWblRCb25nSTVKTEc1ODdGQ3k2MEg3NUN3WXZ2RERRQUc4M2lCY1ducEtqNFFaLU1iVHMzb0tmeDFJVzZsQm85YkgyeHB0dmNkLUp0UXVQNmxPVnBHYk9wQmpEeDFSOHBmMzJqZjRaMlZjdUZTT3o1bFFxT2xudW5lanlfUGl2?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "What India sold, what India bought: Decoding the country's global trade in 2026 - The Times of India",
+      "newsletter_summary": "Economists and trade analysts are evaluating India's global import and export performance for 2026. The comprehensive trade review highlights shifting manufacturing dynamics, commodity exchanges, and the ongoing implementation of major bilateral free trade agreements with international partners.",
+      "deep_dive_audio_script": "Economists and trade analysts are closely evaluating India's global import and export performance for the year 2026. The comprehensive trade review highlights shifting manufacturing dynamics, commodity exchanges, and the strategic implications of major bilateral free trade agreements currently being negotiated or implemented. Experts note that India's expanding trade footprint is testing its domestic industrial capacity to compete globally, especially as European and Asian markets adjust their supply chain sourcing strategies.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUWFwQ0ZKX0Z1WnpqVkVlc2ozcEgtS2JEQ3dtaFBlRWNaUkp5UC1vM2t1ZkVJeGJGVGJxOS15bVBxMWdTVHJnak9hUjAyTnV1QkJJQjE5ZjlvcUpwZEJzcV9veHNMQ0U1SkdJZjEtUFIyY0xtbVU2N2NlUlFia1lUMDU1eTR0WktxS0JUa2o0VkE0TzZ4bmxnMmwwUjZuNEVwcXRKaG5mRGVwVkM2MUppbU9FenlYRENYVW5aaXFVS0JQMWRpUUJ5WDhFRHJUV05fMThtUW5ieG9LYzVPYThRVVFfdUZTY09uNDJPUTBJd3RqSnJq?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "Sports",
+      "headline": "Stats - Shubman Gill racks up runs and records in Ahmedabad - Cricinfo",
+      "newsletter_summary": "Shubman Gill and Virat Kohli delivered a commanding batting display in Ahmedabad, orchestrating an unbroken two hundred seventy-three-run stand. Their historic partnership comfortably chased down a target of three hundred twelve, sealing a resounding series victory for India.",
+      "deep_dive_audio_script": "Shubman Gill and Virat Kohli delivered a commanding batting masterclass in Ahmedabad, orchestrating an unbroken two hundred seventy-three-run partnership. Their historic stand comfortably chased down a challenging target of three hundred twelve runs, sealing a resounding series victory for India with plenty of overs to spare. Cricket statisticians noted multiple records broken during the knock, highlighting Gill's aggressive strokeplay complementing Kohli's clinical experience in high-pressure run chases.",
+      "source_name": "Cricinfo",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1Y3bVZWMzBZWE53ZjAtZmlmaU5Dd3JfRFQzRm9qNmY5Q0J3blRTMXFpRmpxY1ZDZDRoSE5ENktIdkRHaDhxazFwVHRtYmpxbkdaS1dVRzlyMWVHazU5dmhBSHpoUXVQV1phOEFWRlhrU0VoczhjVnlmRG0yYWltS25mMWxldlJ3RjFTdHBjaHhPd3MxelF4OFVON2lzbGptbjZZM0ViNjI2QdIBuwFBVV95cUxQdnR6YmxFWlVSZk9kM3ZKbExPZnVyaG81bktUTE5iZklZS0FVS2ljSlNWcTRIU0RZZmtpNnVSbUpuTV9qNlVLLWhVUzRxaUZUcVRUNGNzWmUzalhtQk1oYnkweWV3aGVrb0hVWG1aNUFvYUpoSEJvOXZBNzhnY2xBM2taTldCd3NGbUNSMmVXdldUcUNSN2hIOTdYNlNYdm9sd18zUV9HWXJLQWhiRHNERnFpUFNpUTFoVnVN?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Two PSU Banks, One Day: Bank Of India Reports Cyber Incident Hours After Bank Of Maharashtra - NDTV Profit",
+      "newsletter_summary": "India's public sector banking system faced severe scrutiny after the Bank of Maharashtra and Bank of India reported major cybersecurity breaches within hours of each other. The incidents, which included a ninety-two crore rupee fraud affecting corporate and government accounts, have triggered immediate emergency assessments.",
+      "deep_dive_audio_script": "India's public sector banking system faced severe scrutiny after both the Bank of Maharashtra and the Bank of India reported major cybersecurity breaches within hours of each other. The incidents included a massive ninety-two crore rupee fraud that compromised corporate and government accounts, while Bank of India temporarily suspended its Kenya mobile app following unauthorized access attempts. Cybersecurity teams and regulatory authorities have launched immediate forensic investigations to trace the stolen funds and fortify digital infrastructure across state lenders.",
+      "source_name": "NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUlENlN1QXkxRUxGZlBEVlVzM2JXTjJ4TmNyN0lpcEZ3WC1qS3RsMElGUGFJRjBfTWpmTzJJNVNsRllvODRTZDdQeWVGeGRvb2FmNElLY2xEbF9ONTFxSUFGejB4c20zVnF2aXowQ3k3V3NzUU1kYWJQQ2ZhcWdXWGRsZVNzSHVzQUxmYXFVN0M2NUNMSUZhbFNhSklCZlFNQ29XaWdpd0VIbUhBdV9NRVFoM01ubW9VNXFFWWQzSzJBNGRjOW9qaXo3eTZIVU1U0gHYAUFVX3lxTE9oUjdZRWdUbXBEY192cWllWkt1OG93NFdZT2lPazhXdjZ0X0dZNVdsYk91Y2hlN2lQYmpYR2d3SmdVRVlWM0dXN19fTDlyQnBmUmxHcGFMeVR3MlBfWURzdW9xT0JvQUYxZzhfQ1I3R2t1YVlPcFgwTUg2QXRvWVVDX2swOUxLZnNNSHlhWnZKVk5TQkN5ZTJSODJDdUdENjBldGc0TTY2ZEdFZjZYalFuZEVGNFNRcWhWak9meWl2eXlPMXNmYTNwYkR3TjRXUE1ycmDzb2VjTw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim - NDTV",
+      "newsletter_summary": "The Border Security Force strongly rejected Pakistan's allegations that Indian forces unprovokedly killed a civilian across the international border. Indian officials clarified that the deceased was actually an armed intruder carrying weapons and narcotics who was neutralized during infiltration attempts.",
+      "deep_dive_audio_script": "The Border Security Force has strongly rejected Pakistan's allegations that Indian troops unprovokedly killed a civilian across the international border. Indian military authorities clarified that the deceased was not an innocent civilian, but rather an armed intruder carrying active weaponry and illegal narcotics who was neutralized during a thwarted infiltration attempt. Border security forces remain on high alert along the western frontier as diplomatic and military channels exchange formal notes regarding the engagement.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlBMakoybEZuQ3lSV05kNExDbVRQMTVMeDJRR211eGVPcXpBcGVRWVM2Mk11N2FMUE9fbkxPeFdtd0RVc1JIdU9sVzJrUXpaeEJjazBGVExtdF9pVkxKamprZDJHcVhaRGhhR0ZKcXR1V000Ukx0bEVlREZybFkyeGJvS1JlZ1JtUHFnWTFON0ttYnNsalZzamx6Q1AyTnBJTWJlTmNsWTJ2dWpBOVkxaFdQUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Mehul Choksi declared FEO: Court flags refusal to return despite air ambulance offer - The Times of India",
+      "newsletter_summary": "A Mumbai court has officially declared fugitive diamond merchant Mehul Choksi a Fugitive Economic Offender in connection with the thirteen thousand crore rupee PNB loan fraud case. The court strongly criticized his deliberate refusal to return to India despite offers of an air ambulance.",
+      "deep_dive_audio_script": "A special Mumbai court has officially declared fugitive diamond merchant Mehul Choksi a Fugitive Economic Offender in connection with the massive thirteen thousand crore rupee Punjab National Bank loan fraud case. The judiciary strongly criticized Choksi's persistent refusal to return to India to face trial, noting he spurned even specialized travel accommodations like medical air ambulances. This designation empowers authorities to confiscate his extensive domestic and international properties as extradition proceedings continue.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQek40ZmU2VG5jV2xISkFOWmRlZFZPVmdxbHNhRndMOTI2bHdER1dlcjBGYTRac2t4SHBibm02WGkxLXpiNXBuRzc5RDM1SkdiNEJpNlBWaFRBaDVEZ24xUmtpTEFQdWQwdFR4X2RfU1FrTmk5VEUxMnBfUl9ocWZBVWo3cjE5ZDNFVGgxUVZhVW1hWjBtaDZlckVMVjZ6NzJadlZtYllnckxwY0wta0s5THN5ZVNHMXhQLXlJN3FMVmtEVHc1TDRrcVR0N21jNWxWTkZuRURxMkNaeWpOdS1PdmxQbG9LQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Firm tasked with coal extraction at Asansol mine got contract just 53 days after formation | India News - Hindustan Times",
+      "newsletter_summary": "Questions have been raised after a corporate entity secured a major coal extraction contract at an Asansol mine just fifty-three days after its incorporation. Opposition politicians questioned how a debarred firm's subsidiary was allowed to sign a twenty-five-year agreement following a fatal blast.",
+      "deep_dive_audio_script": "Serious questions have been raised after a corporate entity secured a major coal extraction contract at an Asansol mine just fifty-three days after its formal incorporation. Opposition politicians and trade unions questioned how a subsidiary of a previously debarred firm managed to sign a twenty-five-year operational agreement following a fatal mine blast. Coal India and regulatory agencies have initiated administrative reviews to reclaim institutional governance over the contested mining block.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUWJzUTdIamNZUHNMQlZaVWdiTnRZYkdYWEdvbzlMcXRfMzdPeDdIaUM5MDhEYzJzckFkWjBuT0lPU1ZtVm4yaGZucnJMVXZpYjJkaF96b0FHWlBhSVNlNGhldjZNSUFiaG5KZGp2R1hjVlYyVDhwM2lsZ2QwcTRqb3p2YmVBVzhVUW5GZzhrMHVGaW43MzRtS29nZnoxRWVLODhKQjRCZGZSZ0JkZ3FXNEttQXZjbDVGWUVWSHdicXA2TVhmUDljeUppcTFQV3NDSjRXdUJqR2Nqb1U1VXZtS1N0ejBYYzh2cG42ZkNWM3lTa1Y4TGdjNdIB_gFBVV95cUxQMFFrN3FHcVhXQVRnbnNUcGJaUUFrV25TRm9OOUo4ZHZtMVlSeW91STFsbGdSZzlGMTg0b2t5N3NxVXFvOFBoRzQ5TUpsRkFCeUJKWmF2R2F2bU9LM2wzTk5rQ3hxV2ZteThBOTBEd1gyYXlzSlY4a2NiZHA4dkc0YWNFLXJoS2NlclJ5bTRwVS1KYUtjUGFLcTFudmRmVE1ORE1oVWVuQ0lrSDZNQks3RnQ2R2wxZ19tUXFpRW1ld3RNZm0zbU5UMmhBdUN6dVhWRm55Z1g3MlpjZTQxb2lNYUlTcTJMRFQ2MnVVTjljTER2Vy1hOERTdjdNZ2w2Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'It's Endgame': PM Modi invokes 'Avengers: Doomsday' to list 11 challenges India... - Moneycontrol.com",
+      "newsletter_summary": "Prime Minister Narendra Modi used a creative Marvel cinematic theme, referencing Avengers: Doomsday, to outline eleven legacy challenges successfully tackled by his government. The social media campaign highlighted national milestones including the eradication of extreme poverty and Naxalism.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi used a creative pop-culture theme by referencing the upcoming Marvel film Avengers: Doomsday to outline eleven persistent challenges his administration has targeted. The widely shared social media campaign showcased government achievements in eliminating extreme poverty, curbing Naxalism, and modernizing public infrastructure. Supporters praised the innovative communication strategy, which framed national development goals as the ultimate endgame for longstanding systemic problems in India.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOd3pHaVRKQ3luclpPLUFJUDFVd29YRHRBMnNwWXhEbVJUYmFSMXZKNXBtbmZmakZRVlByekMyLWlqdS1sQ0Rub1dGRFRHeGJUWk1vd2FtWGFHWE5VZXdmeEhmTkp3Y2EwckxxeVZhYzZMRVJRU01XWVE2aUxjdkkwT0ZDdmYyZGNJR1dPcVpuSm8yQWI3S1NyMmp1cDZWMDhBbmjncGgxZDhDbXJfdVdvN1VUT1lPMGZLbmdpTHlxaTUyRUV6eEtCN2QxTXFhb2pHYm51aThUdHg1dDFFd0diVE1YenVQaFRkYlc2bk1EbzhZTlJKOTBtR9IB_gFBVV95cUxOTE13RzJoSlJLaG9Nd0toWGVXV184VFNuem1uTnF0TE9uQTZobGo0RG5Sb296X2VGQi03Qzd2RDRXeWdBZ3Uxd0Q4VXlxTVFRU0J1WEdWUlNnekhnbUNBTHZjMW9qelhFeE8tamgzUGpJa0psR2t5T2V3eEJtQ0lZQjVoSW4yOHVIX0wtR01LLUF1bW9lVS1zVk1yR3A3U2QxVUEyUThpVmlpSnIwZzhndmxETmQ1MTAxdmJrdzJTX0NsUllXa2JzanpGYVRJeW5INldvYTgtcGtuX2h0bTk3UjR3X1JmcHRrSE5jclhzYzVEZzdoYVMwR3pKWUpxUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Thousands Demonstrate Against Eisenkot’s Government in Israel - The New York Times",
+      "newsletter_summary": "Massive anti-government demonstrations erupted across major Israeli cities, resulting in clashes with police officers and multiple injuries. Protesters expressed deep dissatisfaction with Prime Minister Gadi Eisenkot's newly formed administration, fueled by political campaigns led by former leaders.",
+      "deep_dive_audio_script": "Massive anti-government demonstrations erupted across major Israeli cities, resulting in violent clashes with police officers and dozens of injuries among security personnel. Thousands of citizens gathered in Tel Aviv to protest Prime Minister Gadi Eisenkot's newly formed administration, reflecting deep societal divisions and political campaigns driven by opposition figures. The unrest marks one of the most significant domestic challenges facing the coalition government since taking office.",
+      "source_name": "The New York Times",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelhNY3JfZW5hZ0hJUmFaYmRMelpOUHR6ekR0TzZEWUhma1VrR3J3SW9ERENDZlBNNUpLOHUzNU5hU1k5eHNZM1JNUlhBcUxMaEZwX3E5bW1EZERhYTZZWTQ5TndoNHB6UlNKOVpDZ2F2YkhlYkRlN1VlWm5sMFN1N0FzRzJnc1R2Z0JTcGdmdlhET2Ry?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US to deport 4,400 Somali refugees; Rubio cites terror, fraud and failure to integrate - The Times of India",
+      "newsletter_summary": "The United States administration initiated proceedings to deport four thousand four hundred Somali refugees. Secretary Marco Rubio cited national security risks, alleged immigration fraud, and integration failures as primary justifications for the sweeping removal action.",
+      "deep_dive_audio_script": "The United States administration has cleared the path to begin deporting four thousand four hundred Somali refugees, citing national security concerns, alleged document fraud, and integration failures. Officials led by Secretary Marco Rubio defended the sweeping immigration measure as a necessary step to protect domestic security. Human rights organizations and community advocates have strongly condemned the decision, warning of severe humanitarian consequences for the affected refugee families.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZnZieFlGazh1ZlM2NmdJaW9PZ3Z4LVE2OUJJRG5EeUNTbmc0MUQ5b3VNVEtaNnM1UFNodXkxbE9UUWRhbVhTWk1BcGVTSWFvWWY4eVpCZzAzX1VFTzlJTGItdHJuWHZrcFVPYU8tWXpORHppVkZiMzU1bFpiTVVLM0NPMXVJRDRMSmtzLUFvV3U4RndfRUFlV0tBWkVJOWtzNUxpNkc0OWxMQ1YyWlZqdzRWWlRKM0lhRHdpMEJNMTNFdWFvWVZyNng5dzBvbVVNbWNxRUdDbXc5X1BuTTZPWjlhS051VFdYd3fSAe8BQVVfeXFMTTZIbTB2UGVTbUQ5R2tvNVhHNEdIb2RPOE94U2xtNXZxUnozTTJRX0NlZ19CYzFJLVFJRWVrOFo0bkxmOWhiUjZvU0lxQXdiNUNMS2Ffd0gtTS1MR3AxR1dpRzdiM0lmdUtaM0NKZ2JnaWVhZDE4aDZ6OWpvODhwUFpSYWplb0JEWXpELXVCTENXcm1MNVg5VXpadlNRbmJmNGJQX2YtYTZMaDJ6aXVTakZnb2xEWnc4eV9OSzlJRndzaVNMX0ZvRy1kT3VQb3FqYzdXX0tGWklDVC1VSDNPLXkyVWJpNkJsZmtONGcwX3c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "Sports",
+      "headline": "Head 151, Inglis 99 keep New Zealand's lead in check - Cricbuzz",
+      "newsletter_summary": "Travis Head scored an impressive one hundred fifty-one runs while Josh Inglis contributed ninety-nine, stabilizing their team's innings against New Zealand. Their strong partnership successfully kept the opposition's overall match lead in check during a tense test encounter.",
+      "deep_dive_audio_script": "Travis Head scored a magnificent one hundred fifty-one runs, while teammate Josh Inglis contributed a brilliant ninety-nine to stabilize their batting lineup against New Zealand. Their determined partnership successfully kept the opposition's first-innings lead in check during a crucial session of test cricket. Cricket pundits praised both batsmen for their technical composure and aggressive strokeplay on a wearing pitch that offered substantial assistance to the bowling attack.",
+      "source_name": "Cricbuzz",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ1A1RklieV95V3dwOEtmcDZiY2t0dHhJc3BTcERMbXg2aXYyMjR2ME5iWVBiWm9ZWlFaWGdMOWhPREhsazc3T0tDbmNZRVRrS19ZOXViVEExSzg1ay1SWVhQS0JVUld5THVkT1FUMzlXTDY4ZkxHM25aTmZQUjF3X3FjMVJvcFhtZU9VRkNZcU04aDRhQ05yeGtDOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Essar Ports wins Rs 8,000-crore contract for India's largest multi-modal logistics hub in Dadri,... - Moneycontrol.com",
+      "newsletter_summary": "Essar Ports secured an eight thousand crore rupee contract to develop India's largest multi-modal logistics hub spanning seven hundred sixty-nine acres in Greater Noida. The ambitious project in Dadri is projected to create approximately twenty thousand jobs and significantly boost regional supply chain efficiency.",
+      "deep_dive_audio_script": "Essar Ports has secured a massive eight thousand crore rupee contract to develop India's largest multi-modal logistics hub spanning seven hundred sixty-nine acres in Greater Noida. The ambitious infrastructure project in Dadri is projected to create approximately twenty thousand direct and indirect jobs while significantly enhancing national supply chain efficiency. Industry leaders noted that the facility will serve as a vital commercial conduit linking northern industrial corridors with dedicated freight freightways.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN2wzdUduaVZxVlNMQzJRaDRwVm95YjZfNWpoQklwWUdYTlRwcW11TzV6UC1ybDVFeXd6WWN3M0JlbmY0VkpDV2ZzRlFpcVRqdWhpOTRaa0FwdVBETU10dXltS0lOV0plOVVHY2t0YjRiZ29MS0xNUEVkMXZtdUtQVkwzS2k5SEt0Z0IzZDZsUnNocmlIcEdTUF9RNGhZZDByOGlBaTJxb2l3eWh1SlNRWXdSSlRjOS1YdThFWHZrRzVTbVVVMzhvMzZFM2pwaHhyUG5NaC14SlZSQVZxUW1tR1VBVldCZ9IB6wFBVV95cUxOZF9MWmF5UzkweXZNZFFTMmVwU1dEMWdoTGtFN19WS0xrcmlZRHp6ekpxZ1JPOWdHT2VhZUNFRFZqRTZDUHM1TWhIWU9FUHdGdFJCc0lzQ05Vd1EwOW9mZ1NsNlUwcW9ldWNwSEYyeEx3dUM3V2t6Z3hCSFFXaExoU0p2Q0VveFNQUEMtckJvUEUybURjVHo3bUJZQkFHUWNkLXF6eDRrVEx1WnYtUWNrMDhmNDNBcVdQMFRicDExUnQzTmJ3eVVwX2VrLW5lZHR2T3BMUkZPcHRtOFhzWGVzSHVneTJyYm85a2E0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "LIVE! WhatsApp rolls out SIM binding in India, warns of deactivation - Rediff.com",
+      "newsletter_summary": "WhatsApp has officially initiated the rollout of mandatory SIM binding security features for users across India, warning of account deactivation for non-compliance. Meanwhile, Meta faces regulatory scrutiny in India and the UK over AI assistant restrictions and external integration curbs.",
+      "deep_dive_audio_script": "WhatsApp has officially initiated the rollout of mandatory SIM binding security features for users across India, issuing warnings of account deactivation for non-compliant devices. This rollout aims to curb digital fraud and unauthorized account cloning across telecom networks. Simultaneously, parent company Meta is facing government questioning in India over AI assistant restrictions, following legal challenges regarding external AI agent blocks on its messaging platform.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nbzR0TmJVZ3J6SlFBYW80bTRoM2VhOEFqLW42Mkl6WTFfZ1p0bFlrS01JODlWbVcybmVXTm5sUzZsc1BTb0VfMTFCOGhoZXpKcG1PTFAxUnpvbllQWXZZUmZIYUVSRlliYmFDaUJlUWJuQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Laxmi Prasad Palaypu-led Cow Group submits acquisition offer for SpiceJet to govt, DGCA - The Economic Times",
+      "newsletter_summary": "US-based Cow Group, led by Laxmi Prasad Palaypu, has submitted a formal acquisition proposal to the Indian government and aviation regulator DGCA to rescue troubled airline SpiceJet. The consortium's rescue plan includes a three thousand crore rupee equity infusion and a major fleet upgrade.",
+      "deep_dive_audio_script": "US-based Cow Group, led by Laxmi Prasad Palaypu, has submitted a formal acquisition proposal to the Indian government and aviation regulator DGCA to rescue troubled carrier SpiceJet. The consortium's comprehensive rescue plan proposes a three thousand crore rupee government equity infusion and an ambitious upgrade to a one hundred eighty-aircraft fleet. Aviation authorities are reviewing the financial viability of the proposal as the airline navigates ongoing operational and liquidity challenges.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRnV0c0VoRnRCa0ptWHB2YlZLcmVxMTZvRWtBdVltVmZIRS1Fdk9uNGxLeHQ2UlVrVlRxUHctNnA5dFNPU0hCME5QemNsajJBMGhTRE5RMUY1TFhfcVBNOWN0UnNvY0hsOWJsWGxqUU4zLTN3TkFSbG84U3VyOFVjbE1KSXliTm5xM25Rb1RtMGc4ZHE0VDI4QllFNDNNaTk3cGRFUGpORGtIa18zcEdzR1VnX29nM0M5a0xWbjBCeGd6d2lQNFpsVkFEZjRqWXhhQ3ZUWHZSS1k4ZC1KMjRvOVNaNGhBRTR1U3VneHplaFMxMk9NZllOQTRWMTVGaGVQ0gGGAkFVX3lxTE05Zi0yc1VGQzdrSTNkVVFMWlVaTEVXWHktTGkxQ1lJLVV5NnRtRnR3emxHcXhGWllfZkdJbzhmQjdaYWwyTTlRcHBqVDBHZm1mRHE5WGM1ZExiNHNjTXJTZlVSd0NSa2NDMDlzSDVmcUw0UHdkcEZfTVMwSVVwTVZfTGNvZU8yeGxWcFJ2eUNkZ01PSnZsSzVvMWl5RkNOX0hOa0pjUjg3RVc0djlSWEEwOUpMYzlFRndhbHctRzU5V1hYeHFWZ2xBSTRIb3d2LXRwa0pyX2lKa193bEVBcnc0T0p3M1VPdTFQSktMLW9nV0otYXVSQXBfd1gxVVNoS01sUFoxVmc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "OYO listing: CEO Ritesh Agarwal announces stadium-style shareholder meet in May 2027; all 4 lakh investors to be invited - Fortune India",
+      "newsletter_summary": "Following OYO's successful public market debut, CEO Ritesh Agarwal announced a unique stadium-style shareholder meeting scheduled for May 2027. All four lakh retail and institutional investors will be invited to participate in the milestone corporate gathering.",
+      "deep_dive_audio_script": "Following OYO parent company's successful public market debut and positive initial listing gains, CEO Ritesh Agarwal has announced a unique stadium-style shareholder meeting scheduled for May 2027. All four lakh investors who backed the hospitality firm will be formally invited to participate in the milestone corporate gathering. Market analysts view the initiative as an innovative approach to retail shareholder engagement following years of delayed public offerings.",
+      "source_name": "Fortune India",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTjZmQkhXOTYxVkhpUzhEQUdhY2hIdG1VQjN1dW1zUFplTVFGS1Ryb3P3dEZodnNUYTdKLUhiOGtMRDBmZmVET0lJQ2RmQTBUR1poWmNBaGZZNDhSbXZDbktlRVZ5ajY5NEtvNHJTZWd6X0pJNFFRSjFnTW5RMG8xc0lYc1FlWlV0YXdndTZabTBpRlh0NGxmeDlqbTM5d2FGYk1la2NVTkRmaFk3X0tIVDg4dV9Iak93Y2UyZ3V5QkpqUVRmR2U0em1GTFJZQzlqOF82ZC1FVEVvZFlXQkEwM0sxV05lYU1COUxSZEZaRGE4a05Kcm5TUXZB0gGHAkFVX3lxTE5pdHR5YzdMa3AzVGlDLUpZLVB0dlpVcThuZ1FzTkhwMzIwbkhGLW1hbWp5RWpNMHJmV29lcktLXzkxaENxUTF1R2pDMDU0UWdrRDlzbGhSUU9QTjRrcTB5bWVsM2Ytc0VUZDJCRDhVQ2l3Y2F1UDZ2bG1sOVRaaDBrckFOOVVKU19RdnI3OWtTYmo5VlVtQjByeEVPRFVlQnVwbDNJMTAtQW1CaXh4MDJXQnRPR1p0QlREMUNMVk9BVE5PdTJvTnFRWkhobXhpZ0I5Z3d3Z2piTjdBMkRYMzBFREhrSTFuUElPQ1JwNEc0ZzlBam5CQzl0dHhpdnBMYmpQcXBCdzc4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot - Al Jazeera",
+      "newsletter_summary": "Israeli Prime Minister Gadi Eisenkot announced that the military plans to maintain a long-term deployment in Gaza until complete demilitarization is achieved. Hamas leaders strongly condemned the remarks, accusing the Israeli administration of displaying blatant disregard for ceasefire efforts.",
+      "deep_dive_audio_script": "Israeli Prime Minister Gadi Eisenkot announced that the military plans to maintain a long-term strategic deployment in Gaza until complete demilitarization and security objectives are achieved. Hamas leaders immediately condemned the remarks, accusing the Israeli administration of displaying blatant disregard for ongoing ceasefire negotiations. Meanwhile, localized skirmishes and military operations continue to result in casualties across the enclave as diplomatic intermediaries struggle to bridge fundamental gaps.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak9IRUZ4UWY4bXktSG5EaG9YWFdfUUJjcDJJNml0Z3RQREhqY0ZONmRDazhvY1RuRWtGZ1R6Q09NR3hoemtYRzZ4aWhBbjFUaXM5WklnWWR5VFluanVNT24xYVczX19jSzZ0U3VIRHVHRWdwWXdPZkRnWHhBeE1NcFFYLTBRclQzbGc2akRoa0kzbVg5YkZaWXEwZXR4TXlEWFBXZNIBqgFBVV95cUxQNjNBakpWMnJDdHFXdWRsaHdnSXdEZGNxMnVxaE1UM183VmtHWXNzWG1qdlNTdUdQNllqdnlUdDc4Tm5VNXRGT09TRjVxSlZCMHFsN2E5MmVLSHZTYm5RZmd6VnlWTmZ4ZVFFb2JkWGNYNVY4VzlJTWlrc3pWZ1hJZkFUbTdHa2R2Nm5HdU1xN1JaRnlGbjB3UUFqUmhyWEQ0d0w4S2lNd3JUZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Defying Trump, Republican Congress quickly overrides his Epstein veto - Reuters",
+      "newsletter_summary": "The US Republican-led Congress decisively overrode a presidential veto by Donald Trump regarding a high-profile bill concerning the release of Epstein investigative files. The rare legislative rebuke highlights growing political friction and rebellion within Washington lawmakers.",
+      "deep_dive_audio_script": "In a historic legislative rebuke, the United States Republican-led Congress decisively overrode a presidential veto by Donald Trump regarding a high-profile transparency bill concerning Jeffrey Epstein investigative files. Lawmakers across party lines rallied to enact the legislation into law, overriding executive objections in a rare display of legislative independence. Political analysts view the move as a significant sign of growing friction between Capitol Hill and the White House on matters of public records and accountability.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Houthis claim strikes on Saudi power stations, urge port evacuations - Al Jazeera",
+      "newsletter_summary": "Yemen's Houthi movement claimed responsibility for launching missile and drone strikes targeting power stations and energy facilities across Saudi Arabia's Jazan region. The group also issued urgent warnings urging maritime workers to evacuate regional ports.",
+      "deep_dive_audio_script": "Yemen's Houthi movement has claimed responsibility for launching synchronized missile and drone strikes targeting power stations and energy refining facilities across Saudi Arabia's Jazan region. Regional authorities and Gulf nations condemned the attacks, while Houthi spokespersons issued urgent warnings urging commercial vessels and personnel to evacuate regional ports. Air defense systems intercepted multiple incoming projectiles, though energy markets reacted swiftly to the renewed security threat in the Arabian Peninsula.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Jensen Huang Affair Row: Alice Huang Seeks To Rebuild Business In Shanghai, Barred From Leaving China - News18",
+      "newsletter_summary": "Alice Huang, central to recent high-profile corporate controversies involving Nvidia, has resurfaced in Shanghai to rebuild her business enterprise. Local authorities have reportedly barred her from leaving mainland China as investigations and public interest continue.",
+      "deep_dive_audio_script": "Alice Huang, who became central to high-profile international corporate controversies involving Nvidia, has resurfaced in Shanghai as she attempts to rebuild her business enterprise. Reports indicate that she has attained minor celebrity status locally, but Chinese authorities have barred her from leaving mainland China amid ongoing regulatory scrutiny and legal inquiries. Business associates and diplomatic observers are monitoring the situation closely as her corporate network navigates sensitive cross-border dynamics.",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPamptMUR5NG5iSWpvZV9sRFl6ZndZcmdNNUMtcnlMeGdLN21DMlJOSUFrRWNSSzEteklObVA0QmNQczdNcllMUVQ2Um1BeHFoS2pnelNKeGtqazNHcnljTjl6NTVSR243ZW8tVjBralExdmdXejlhMHBibVJSVjNiV040WTQ0M1BQbHJuMlFKUU1rMzBlZlVoenZILWNfbzRLXzVMeEktQkhpRmRQdXp1YlFIYzhscnk1MC02Y01yWXJzMC1VeUtSWFV4V3duelpFSDZHNF9KR05kVE5kcUd2ejZDTdIB6AFBVV95cUxPWmx0VlRYUFhzLU9DbjVUMm1ydlhYQkZveHV3R2J0OFZ5d09GM3N1ZnRxY2hGN1FhQjduc2NNbkdCSkg4eGtuMXhjRWN1bGtsTDZhY1Azd0dOUC0zRGt1c0N2bFFMU0otSDVPclhJX0RMOGxieG1JcjRhUzVuOXBBU1d1M1kzNWZEQm5VX3RMd0pLaHdaV0d0ejJxVHRTdjZlNFhuVGNHV1RtWkx1SF96Mk9yQ1laQVNEbk01UXlyejR1Wm9jdDItMUxHMzItMTF1Mm1VNGJLdkRNc3NfclBKRXN5SFBabUR0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Luigi Mangione gets over 35 yrs in jail for killing UnitedHealthcare's CEO - Business Standard",
+      "newsletter_summary": "Luigi Mangione was sentenced to more than thirty-five years in federal prison for the calculated killing of UnitedHealthcare CEO Brian Thompson. The emotional sentencing hearing featured poignant statements from the victim's family and direct courtroom confrontations.",
+      "deep_dive_audio_script": "Luigi Mangione has been sentenced to more than thirty-five years in federal prison for the calculated killing of UnitedHealthcare Chief Executive Officer Brian Thompson. The emotional sentencing hearing featured poignant letters from the victim's son and dramatic courtroom confrontations where grieving family members addressed the convicted killer directly. The high-profile case concluded with federal judges emphasizing the severity of premeditated corporate violence and delivering a stern sentence.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQlMyUVczM2xJZzNwSEJVMVdPS01MUVE3TTAxcklsaWlWZ2NaNEVWWFZKejlTdWtKVEhSc2NLeVFCUTlqemhyZTIwMjNzdmxiQm5pQ083VkdaUm9fWkJqSzV3MF9udk9OU19JQ2NTVXRqazlxc1ZsdFhmaE9tQkQ4dGo1MTdNMEQwaTJWNE1zRXJOZ0FNSHNXR3pPbENySUtOZlh4ZFZZR0lWVFowa0MwQi1xY1ZUS28zTXJkR21ia0lHYUJaT1M4ZlRKd1F1cklLV0U1ekdB0gHbAUFVX3lxTE1DQnA1alRyVkNLNWwyb1l3ZDRwT2xwUExmdkpIemwxQ3BuMUVsZ0JjLXlLNzZYamtGV2NwRzR2SVMzQjBJdUs0VjhoSVNjR0tQNW1hVFp3QUY0WmVnSm9aRlRXWkhRdEMwLWpSNlR0aVdaMFBkUnBLajZmeUdCbjM5S2tvbVBqcEFTQnFrQWxxZmxsZS1aY3VXbnpXUklwZmp5T256ZWhSdUxyYXhOdGtfdXBZMEM1NW4zUEllTEhfM29pY0FkZlJYQWtGLWhZOGZFY1RyUFlmNVBqVQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Romania accuses Russia over Black Sea drone attacks on three merchant ships - Al Jazeera",
+      "newsletter_summary": "Romania has accused Russia of conducting drone strikes targeting three merchant ships within NATO territorial waters in the Black Sea. The attacks injured vessels, including a Panama-flagged oil tanker, prompting the emergency evacuation of two Indian seafarers to Romania while search and rescue operations continue for a missing cargo ship captain.",
+      "deep_dive_audio_script": "In major international news, Romania has strongly accused Russia of launching aggressive drone attacks against three separate merchant ships operating inside the NATO member country's territorial waters in the Black Sea. The strikes resulted in significant damage to maritime assets, including a Panama-flagged oil tanker. Emergency response teams successfully evacuated two Indian seafarers to Romanian soil for medical attention, while rescue authorities are actively combing the waters to locate a missing ship captain. This alarming incident marks a severe escalation in regional maritime security and has triggered profound diplomatic concern across European capitals regarding the safety of commercial shipping lanes.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 21
+}
