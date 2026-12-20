@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-20",
   "date_label": "December 20, 2026",
-  "edition_tagline": "Morning edition: Political legal battles, global trade updates, banking cyber incidents, and sports triumphs shaping today's headlines.",
-  "master_briefing_script": "Good morning, and welcome to your Morning news briefing for December 20, 2026. We begin with major political developments in New Delhi, where senior Congress leader Sonia Gandhi has been formally booked following a court order over the alleged fraudulent inclusion of her name in a 1980 voter list. Moving to international trade, analysts are decoding India's global import and export ledger for 2026 as negotiations around free trade agreements progress. In sports, Indian cricket fans are celebrating as Shubman Gill and Virat Kohli smashed records in Ahmedabad with an unbroken partnership, securing a brilliant series win. Meanwhile, the banking sector has been rattled as both the Bank of Maharashtra and Bank of India reported serious cyber incidents within hours of each other, prompting urgent regulatory reviews. At the borders, the Border Security Force has strongly dismissed Pakistan's claims regarding a civilian casualty, stating the deceased was an armed intruder carrying weapons and drugs. Economic fugitive Mehul Choksi has been officially designated as a Fugitive Economic Offender by a Mumbai court amidst mounting pressure regarding the multi-crore PNB loan fraud case. In West Bengal, a political firestorm erupted over a coal mine contract awarded to a firm formed just fifty three days prior. Prime Minister Narendra Modi invoked pop culture by referencing Avengers: Doomsday to highlight eleven major governance challenges tackled by his administration. In geopolitics, thousands protested against Gadi Eisenkot's government in Israel, while the United States announced plans to deport thousands of Somali refugees. Essar Ports clinched a massive eight thousand crore rupee contract to develop India's largest multi-modal logistics hub in Greater Noida, promising significant economic growth. Tech giant Meta is facing fresh scrutiny in India as WhatsApp rolls out strict new SIM binding requirements. In aviation, the US-based Cow Group submitted a formal acquisition bid to the government and DGCA to rescue troubled carrier SpiceJet. OYO founder Ritesh Agarwal announced a unique stadium-style shareholder meet for four lakh investors following their recent market debut. In global security news, the US Republican Congress successfully overrode presidential vetoes on Epstein-related transparency bills, and Houthi forces claimed strikes on Saudi energy infrastructure. Finally, Luigi Mangione has been sentenced to over thirty-five years in prison for the high-profile killing of UnitedHealthcare's CEO Brian Thompson.\n\nGood morning. Moving to international security developments, Romania has officially accused Russia of carrying out drone attacks targeting three merchant ships within its Black Sea waters. This escalation inside a NATO country's territorial waters has sparked grave concerns, resulting in the evacuation of two Indian seafarers to Romania. Authorities are actively searching for a missing captain from one of the affected cargo ships as diplomatic tensions continue to rise sharply across the region.",
+  "edition_tagline": "Morning briefing: Coal mine disaster rescue updates, Parliament Winter Session preparations, trade developments, and major cyber frauds across India.",
+  "master_briefing_script": "Good morning, and welcome to your news briefing for December 20, 2026. We begin with the tragic situation in West Bengal, where army divers have joined rescue efforts at the blast-hit Chinakuri coal mine, with the death toll rising to 50 and scant hope of survivors a week after the explosion. Moving to national politics, the central government has convened an all-party meeting ahead of the Winter Session of Parliament, urging political leaders to ensure smooth legislative proceedings. Along the international border, the BSF has firmly rejected Pakistan's claim of killing a civilian, stating the intruder was armed with weapons and drugs. In neighboring Bangladesh, violent clashes have left six people dead after the banned Awami League called for a lockdown. On the economic front, Chinese state media is expressing caution over India's recent trade pacts with the United States, European Union, and Canada, highlighting growing supply-chain ambitions. In global news, thousands of demonstrators have joined Israel's largest protest yet against the new government, leading to clashes and arrests in Tel Aviv. Domestically, a massive fire at a furniture warehouse in Surat, Gujarat, has claimed nine lives due to suffocation, leaving eleven others injured. In Rajasthan, a shocking love triangle dispute turned fatal as a woman allegedly pinned a civic leader in a bathtub. In legal developments, a Delhi court has ordered an FIR against senior Congress leader Sonia Gandhi over an alleged fraudulent voter roll entry dating back to 1980 before her citizenship. In international affairs, the Cuban president has warned of hell on earth if attacked, following provocative comments from U.S. leaders. In the United States, Vice President JD Vance faced a hostile crowd of hecklers and boos during a Turning Point USA event in Phoenix. Turning to finance, cybercriminals have siphoned off 92 crore rupees from the Bank of Maharashtra, impacting prominent accounts including the BCCI and state welfare schemes. In the technology sector, former Infosys CEO Vishal Sikka sees enormous opportunities with artificial intelligence, predicting that software development is ripe for transformation. Meanwhile, Nvidia's board has revealed it consulted U.S. national security officials before bringing back Jensen Huang as CEO. Finally, in aviation, struggling carrier SpiceJet has advised its cabin crew to explore other opportunities and spend time with family amid a worsening financial crisis.",
   "stories": [
     {
       "id": 1,
@@ -234,8 +234,173 @@
       "source_name": "Al Jazeera",
       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5",
       "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Army divers join India coal mine rescue, scant hope of survivors a week on - Reuters",
+      "newsletter_summary": "Army divers have joined ongoing rescue operations at the blast-hit Chinakuri coal mine in West Bengal. Grief and anger mount as the death toll reaches 50 following the explosion, leaving scant hope for survivors a week after the tragic incident.",
+      "deep_dive_audio_script": "Army divers have officially joined the grueling rescue operations at the blast hit Chinakuri coal mine in West Bengal. With extreme heat and toxic gas complicating the efforts of nearly three hundred rescue workers, the death toll has tragically climbed to fifty. Authorities have arrested a local individual for destroying security cameras following the blast, while thirty five bodies have been successfully recovered and brought to the surface. As days pass, grief and anger continue to mount among families waiting anxiously near the site, with officials holding out very little hope of finding any survivors a week after the disaster.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Govt convenes All Party Meeting today ahead of Winter Session of Parliament - News On AIR",
+      "newsletter_summary": "The central government convened an all-party meeting ahead of the Winter Session of Parliament. Fifty-one leaders from 31 parties attended the discussion, where the opposition is expected to raise key issues including tribal rights and banking reforms.",
+      "deep_dive_audio_script": "The central government convened a crucial all party meeting today ahead of the upcoming Winter Session of Parliament. Fifty one leaders representing thirty one political parties attended the gathering in New Delhi. Parliamentary affairs minister Kiren Rijiju urged all groups to ensure smooth legislative proceedings during the session. Meanwhile, opposition parties have indicated plans to push for discussions on several pressing national issues, including tribal rights, administrative reforms, and banking sector policies.",
+      "source_name": "News On AIR",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUGhxalM0MUNCYU9UOENkUndIdmdPa3pycUVXTFdBOG55WXloVzNrbllweUNCNkFqaWJnRmJIZmk5OTdBb3JVV0tsa1hSbFFoZEIzMjBKOE9VMzZrdDJEUVFsS0VxSWtfUzgwbVJJVGh2czBOS3lXYV9yWFJSYWNzVktBUmw5RDVUWG9EQjZNQTlSQVd3LW1uOUNObXVsenVqWi0wMFZhemlWYS1taUFib05XOGFNSGJKR1hfUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs - The Hindu",
+      "newsletter_summary": "The Border Security Force strongly rejected Pakistan's claim that a civilian was killed by Indian firing. The BSF maintained that the deceased was an armed intruder carrying weapons and narcotics who crossed the international border and opened fire.",
+      "deep_dive_audio_script": "The Border Security Force has strongly rejected allegations from Pakistan claiming that Indian forces killed an innocent civilian across the border. Calling the accusations factually incorrect and entirely devoid of truth, the BSF clarified that the individual was an armed intruder. According to security officials, the infiltrator crossed over the international border carrying weapons and a stash of narcotics before opening fire on Indian personnel, forcing a defensive response.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQXzFNdG1jMU51TEhkR0I2RWxTd2ZZOXN4cEdManhtdy1CMnBhdDdtbDB4Tkt2eWZ3Mzd4WllqQkgxaU44TWZHbFBJOUlibktVT1hTQnFBbWhTRHNyUHBmSzhDb3RJNW4tX0U3R3NRUUlXQm9rQ1Q3UEJROEt2UVI5cWlHVFVjSGJtS2gwalBsNUk1Ym5ScGJndDZoUUhIQm9LUkNTNVpHY21IbDF1RVl6enJoVFVMOWNtMF84NlhUUnZHUmJJbHpyMEFZdGpUbFE3c2pRa3dmNkpONnZFS1h5YWhn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "6 killed in Bangladesh clashes as Hasina's banned Awami League calls lockdown - India Today",
+      "newsletter_summary": "At least six people have been killed in violent clashes across Bangladesh. The unrest erupted after the banned Awami League party called for a nationwide lockdown, prompting fierce street confrontations with security forces and rival political groups.",
+      "deep_dive_audio_script": "At least six people have lost their lives in violent clashes across Bangladesh. The deadly unrest broke out after the banned Awami League party called for a disruptive nationwide lockdown. Security forces and rival political groups clashed fiercely in various cities as protesters took to the streets to enforce the shutdown. The situation remains deeply tense, with authorities deploying additional police and military personnel to restore public order and prevent further escalation.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSWliWFhqWHEzXzZBbWlOUXNiNUtmazZPMXF0bFRnd2NfYXlOZWRISlhNUTVOTi1hWnlMQTdKUzlMRURNWVpIRkF0dnVXRVFlb1NIbmlHazZhQnlVRlhyNldmZmcxY3BXOFdZcTM5UExteDliMWVMcHhKZmN6dE0zV1dQNEQ5ZlBwdS1DRmx2akRiRTBsdE9BNU9SYVBGUXNtY3pIQ18xZjFKRVNWcWpyNk9xbjQxRkE4UGoyWUs0cS1aREtYcjlXMnp4ZHVRNWhYZmRmR3djUkJzeFhyV0U2VDVBc1VIQTlOdGxXb1J1aGFLSFpTcC12MWhB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "China guarded on India's trade pacts with U.S., EU, Canada; state media sees supply-chain ambitions - The Hindu",
+      "newsletter_summary": "Chinese state media has expressed guarded reactions to India's recent landmark trade agreements with the United States, European Union, and Canada. Analysts in Beijing suggest the pacts reflect India's broader strategic ambitions to reshape global manufacturing supply chains.",
+      "deep_dive_audio_script": "Chinese state media has adopted a cautious and guarded tone regarding India's recent diplomatic flurry involving trade pacts with the United States, the European Union, and Canada. Following commerce minister Piyush Goyal finalizing major economic agreements, Beijing commentators noted that these pacts highlight India's growing ambitions to integrate deeply into Western supply chains. Analysts suggest that these trade realignments could significantly alter regional manufacturing dynamics and challenge traditional economic dependencies across Asia.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOd3JXYWZjNm96VjdSRWZqbEU0Y2dGMlRhN3prRUZSaVVRUzhUeEF0NXJ0c1FBdDN3LUxXTEdDZkR4OWZRQkJkSEl2OERQcWRDZFBULUVscG56MFdGeDZ1Mi1WQUItN0pfdUVJUHVjNTdld1NFT0tRbXgzM1RDRl8tak1KOEt6MWwzbnBCMjlqLVlpbXI4dm80QzFJQmw5WWpwSjdSM1VhTTJSbnBGWlhGdU1lczZjaUVBbFJTUThIR3VUQ0lNMFcwVzZFdnRkSmFkUnBEdnMzRzhhenVYc2ZNYTBCeGpkaHRveE1YZGtn0gH0AUFVX3lxTE5TQTUzQWhPWFYzd1Rmb1hpNkZsdVJBeXFQYURVT09nQ2xXdGJvOC1WWXVZbGI2MXJsNEIzeW9jQV8tQlAwbzBwdFhCaTdISWtjRmpYLW80RGVtTkUwOGU2MDdaWWNQQmhPOWljVXpFTV8yMi1UcmJId1l6bVUtQ3Z1bWpVWmFEeTZPbXN4YmdxY2lQU1VzSmxobDBoS082a0xCd19wRW9ySm9yOHhfT2M0Zkp2QXN1dDRKZHRnazVRNmhUdndCVVZQT214a2l3Z21ucEplX3EtQUVESzhvbTlXaHZvQ0tqTVBTb1pCSXc5NzByU3U?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Thousands join Israel’s biggest protest yet against new government - Al Jazeera",
+      "newsletter_summary": "Thousands of demonstrators took to the streets of Tel Aviv in what is being called Israel's largest protest against the current government. The demonstrations turned chaotic, resulting in dozens of police officers injured and multiple arrests.",
+      "deep_dive_audio_script": "Tens of thousands of Israelis have participated in what organizers are calling the largest protest yet against the sitting administration in Tel Aviv. The mass demonstrations turned chaotic as crowds rallied against government policies, leading to clashes with law enforcement. Officials reported that twenty nine police officers sustained injuries, while around twenty protesters were detained during the unrest. Former political leaders have urged citizens to continue demonstrating until the current administration steps down.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm8yWkVOd2RUcFNyOV9OSGpUN2hNMjNwUzJCYXEzUzF2WGk3ZUpxYlZqbU5aV2tpWGVuZS1WMldyT1l6RVNKVDBEb1RXZ3NuTnBXTUg2d25TVEFNS3JaWXcxMVkzb1lXYUVrNDhwTmJMUjdwQXFta2NJZHN4dzRzM2ZXUzBQY2swRDZzcU5obi1McHRhYTNFal9CXy1qVFdYYjgxZmM1U0RlYTTSAbABQVVfeXFMT1AzMFNuVUpuVVE5aU1lX3NubndwN1NlZE1oc3paUTJIOTE3cU80bXloU1ZOUjgxbmVQeVY3MHVPYXE2enVqMjJpbndoYlVfa1Q2dFJrcTVfUDNmQUY5a0dLQ3oyaEEtSExwemhGYXZ4QmZ4RXV2WHJUdzJkZWtyU013UHlCUjVpOVJnWC1MY1Z6enJXMjFWOHJPRVpKODUxd0hwTWVmWHA3SW1JQmJPRks?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "9 Killed, 11 Injured In Massive Fire At Furniture Factory In Gujarat - NDTV",
+      "newsletter_summary": "A massive fire broke out at a furniture warehouse in Surat, Gujarat, resulting in nine deaths. Victims primarily succumbed to suffocation while emergency crews battled the blaze, leaving eleven others injured and hospitalized.",
+      "deep_dive_audio_script": "A massive and destructive fire erupted at a furniture warehouse located within Surat's RJD Textile Park in Gujarat. Nine people tragically lost their lives, primarily due to severe suffocation caused by heavy toxic smoke sweeping through the facility. Eleven others sustained injuries and were rushed to nearby hospitals for urgent medical treatment. Firefighting crews worked frantically for hours to bring the raging blaze under control as authorities launched an investigation into the safety protocols of the industrial park.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM3hIbG9pVlVjUDVZUTUzaHNIb0lCcnZRS1Z2eGY3eEl3bUpTeXlmTUVCUzRPYXZSbEFHa2lIRjJhTGh0Tk1ibUctYTdkWkVndlFQd3pRQkxVWlJQd2h4R0c5Q3l0NTB0ZlFqeTlZMDgxcGlRRldvYVhxZk1kU3RjQVZ3M3RiWEFtMTh4WVBQNmFDY3IyQVpXRTZNbnJ6VmJqV0xQb2VxOEM1RWFXU0U2TzJQZHFvWngzNXRqanpSUjRiWTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Love triangle fight turns fatal as woman pins Rajasthan civic leader in bathtub - India Today",
+      "newsletter_summary": "A dispute stemming from a love triangle turned fatal at a five-star hotel in Jaipur, Rajasthan. A woman was arrested after police reported she pushed the son of an ex-MLA into a bathtub and pinned him down until he suffocated.",
+      "deep_dive_audio_script": "A violent altercation sparked by a love triangle turned fatal inside a five star hotel room in Jaipur, Rajasthan. Police have arrested a woman who allegedly pushed a local political leader and son of a former MLA into a bathtub during a heated argument. Investigators stated that the accused sat on his chest and pinned him down until he stopped breathing. Authorities are currently interrogating the suspect to piece together the exact sequence of events that led to the tragic homicide.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZkV0SkJodmxsOTNrRjRPNWsyanBTSEZZWk02SFRmbDd1X040UUM1MmdtZklnRzJLek81Umt0RWxubUxjZWVvU3F2cXBoZnZCWC11a3ZiQlBrZkdiR2pYMEFrMTBGWlpxVE5kQmp5em56WGlPS09kVDZSdWZsWTFGWDlQSVpJZzd5b19jVVE4Ul8ydjFiNmVHSXZjbktsWHo1bVNQclJXRzJIQ3A1b2lzNnZhaFVFNUdsMEk2RWhxd1BsRkRJWm5SM2d5TlViUXpaUThfcHhwMENzUzdtRC0xd3dPRkxQUdIB6wFBVV95cUxNRUVaYlpBWlIwUnlnSWlYY1daOXNJMmF2dVkzUDhpOWNUbTNUbDdMWm9lMFE0SmVCdloxRzBFTVdoSzl5aTdtd3NwbUg4LURjLXB5MG5oMTR0b3VTVWEzSTFjd2dCVkVPN1hybnVCYS1vOWNmTHZhM2JqWVN0dkpqWjFIcklEZk11aHNmOGd3UUJRV0VDekNzS3o4NThkRUJDbWtjOUFnWUUtdkdxcGQ4dGlTZnRhUDBNZDhLZ0JPdWRxT2l2VnZSWXMxZzJZR0RhTm44eVp5LUJMWnNoRmN6RTRCT2dHWUpBbHg0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship - Live Law",
+      "newsletter_summary": "A Delhi court has ordered the registration of an FIR against senior Congress leader Sonia Gandhi. The legal action stems from allegations regarding the fraudulent inclusion of her name in the 1980 voter list prior to acquiring Indian citizenship.",
+      "deep_dive_audio_script": "A Delhi court has officially ordered the registration of a First Information Report against senior Congress leader Sonia Gandhi. The legal complaint centers around allegations regarding the fraudulent inclusion of her name in a voter list from 1980, long before she officially acquired Indian citizenship. While opposition leaders have condemned the court order as a desperate political move by opponents lacking substantial evidence, legal proceedings are moving forward as mandated by the magistrate.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcVVOU0xLUDV3UlliTVFJZVlXeEdZU2Q4bVYta1EzcWNnZnNkSVhmWU9RLVRSaUprWndmcHBRYk1lb05xTlRHMWdmbFpyTnBfSVRtR3ZJTE9lYnJuWGlJdUEyb3h1TEJVZHJiTXdCTml4U01ydlRnNGR3bjJQSnJjZUk4S2Z5U2NqcjIzMDZyenNvMEtlS1lpWmN0cnFXRkdybkZmX2dndXlTcjdEQXVERkZQRE1sLTg5aEdXNXIxTmR4bEtLYXR0V19Rb2FzRFhC0gHWAUFVX3lxTE5zSklJYzBjNGE0SnBIWDNnSFNWZEZ5SWVHb2FKcXQyN3B1TWtfN0JGVU5UYVlSd1RacFV2eEJWdTJmNGt6MkpPV3MyZ29SSEthU3dTTEZHall6ZXdNbF94c3Y2MUowYmFYeERELVNFajNoTlJIODNENjNqM25nNXFPVkZHSGQxLVBFWHk2cEJTUXBUX1l4UnJVel9ITjJjaTNUYUdmX0U1aUktcDQwR2xZcEo1aGswYkNKLVU5TTlObVBLbVVIUUV6TXhCeWREb18yNlJyUmc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments - The Hindu",
+      "newsletter_summary": "Cuban President warned of bringing 'hell on Earth' to any aggressor following recent comments from U.S. leaders. Reports indicate the Pentagon has held secret high-level meetings regarding potential military operations and troop deployments near Guantanamo Bay.",
+      "deep_dive_audio_script": "The Cuban president has issued a fierce warning, vowing hell on earth for any adversary if the nation is attacked, following recent aggressive comments from American leaders. Media reports indicate that high level military planning and secret Pentagon meetings are currently underway concerning potential U.S. operations involving Cuba. In addition, Washington is reportedly planning to send supplementary troops to Guantanamo Bay for military exercises, further escalating geopolitical tensions in the Caribbean.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjlQTlRBalgtRkhPNVY1dHBWZE50Vkw0VHlfNzd1cFN3OS1OWXg2NjZ0bFdhb2xYMFh2cWdoWnh1eDd2cTV3NklFbXB1ZjVybjVOdGFUUGRKSWlwQjFnOThMUlFxZ2kwemJzTHN4N29seXJINzU0czVuakYyVldsakpXc1ZTLXJjLUFDUXoyVzM0NE9tUG9ZYlI4RHlEZFhhSUVVZDNQZ2tsR3RGLXUwQXR3U01KWHBDdF96b2MzZndaU3lBcTJsWk12c9IB0gFBVV95cUxNM2pfTjNRbG5ZZVRlTmQtNG81UXdUVURDRTJrX3R2akZXSW1WWnZlSU56MmQwMDViS245Qk93RUItYnVTcmVJX3A4SDhWZ092OHgxU3RXeTdNV05RdjBZbHJkS3licjc5a0N2OHA3dmNpeFZpUnZDVVdhSEhPdG5YalRMUjY1LVh2QlNKUmlQOHZaUjVlRmlXNnZNQmNEaGtkdW16UXhyZTNXQXcyVWNHX1dqdEp6bi04bkx3UXRtWm9uUUNKdmtLV0p3ZHNUT2hjdFE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Get your a** up here: JD Vance hits out at hecklers at Turning Point USA event - India Today",
+      "newsletter_summary": "U.S. Vice President JD Vance faced a hostile reception and loud booing from hecklers during a Turning Point USA conservative conference in Phoenix. Vance sharply lashed out from the stage, urging critics to confront him directly.",
+      "deep_dive_audio_script": "United States Vice President JD Vance encountered a difficult and hostile reception while speaking at a Turning Point USA conservative conference in Phoenix. Faced with loud booing and interruptions from auditorium hecklers, Vance did not hold back, sharply challenging the disruptors from the stage to come forward and face him. Despite the tense atmosphere following recent political defeats, the Vice President attempted to rally the conservative crowd and urged supporters to keep the faith.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY0IySEZ4SWVzdWJlMzRUOVlja053S01ZUENrakRXLVlFTnVYeVVraTkyLWgyWjFoaGE2NGsyUVpoeFZ4MTZoZ0dWWWpYcFhydkh3UTlaQ1o1UklaSjV6WTE4cFB5bWZ2UXJyeEFTOFIyNW5sUmxHazN2Q05FMU9ITFJ4R1p3X0UyaVBWcW5qZW1LcXNJUk9KRTlya2JUWFBpZDVtcGl1QmJOREs2YnFMbVlucUVSc0t6bFcxSzhJZUJCOFpQN3ZMYWNQQdIB0AFBVV95cUxQVWFlMGxlOElEemh0QmRiNWpMaFk4RVNScGkxYTVfWE8wdGRyY0tuNUpDU3VBTzl1WFlRdWNIZ3RtZHNvSlN1ZWxnY1Ewb29oZDZ2Ty1SRmtMZmpNakZDU01RR3o4QlF4ODFXRk9TaktFU0R6QVFiejFXbVdfdURqSTdiQlBPZFhJMDY4a1VsRS1fNUt2QVRpX0JSSlVrcGtpYVVLZFF6aFU4aEs1Tzc1M25NeFFqUlBmVWhfd2ZkM3dacG5KN2RCRXZ6QTNtck1V?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit - The Hindu",
+      "newsletter_summary": "Cybercriminals successfully stole 92 crore rupees from the Bank of Maharashtra through hundreds of unauthorized transfers. The massive fraud compromised high-profile accounts including the BCCI and various state government welfare schemes.",
+      "deep_dive_audio_script": "Cybercriminals have pulled off a massive financial heist, siphoning off ninety two crore rupees from the Bank of Maharashtra through over one thousand unauthorized digital transfers. Security experts revealed that security protocols and one time passwords were breached during the sophisticated attack. The fraudulent transactions notably impacted high profile institutional accounts, including the Board of Control for Cricket in India as well as several critical state government welfare scheme accounts.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVUJKWE8zTmp1M2gtMXg3YVhjczJ1UVY5QVJZV09mSWNqVHlNNWt2aVd5bVM0bWkxblFjei10OGxpcWNxaUZjb3U4cUVUVk1xZWVvZjNYcjNwZVFRT0MwRHU5RzdnaXpwUlNvdS1qeEpJWDJ1cnFxQUR6UWpTRzY0RjBQNUVkaXZySlJ1N2J5WUhfSXZCQUtLdTFPdU5PNEtNcjdDNW5hTzlUYUE2c1NoUThqbTlTQXZKaTVrZzdfWHBneEljRWpVRXFIQy1QUkQ0NVNRZ2J1eHlBZk5LdmwySmJ4LVB5ODVaZ2hGM0plMNIB9gFBVV95cUxNUGFPd1lUWnM1TEhId1pYbGc1dGVHYy00Y1BWRzMyWHY3QnZ1WUN0WWdhZXkySEVKV1NORXZwdVBHSFdROWVpMFZzS0twcG90bGxGbU0xT2lld3RHeDRiVTJWWXRSTXBHMDYtSHBacDRZN1p5VTVZSENOWE9VWTdDaWozLUFBN016VkVFcmIwRTJwYVJiRnJwWVNKN0hOdXEyRnZZQk8wUWtPeFFjZ3JGbGs1S0wzNUQ2b2dMS19CaGd3X2tZM05SVWpEYVdiWXItbXBPeDNhaEFpdGpqQTN6SUhkT3JXN09NLVVoVGx5N2djaFdKQ0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Vishal Sikka sees enormous opportunity with AI, and that there is enough work for everybody to transform - The Times of India",
+      "newsletter_summary": "Former Infosys CEO Vishal Sikka believes artificial intelligence offers unprecedented business opportunities. While warning that AI will reduce the demand for traditional software coders, he notes there is sufficient room for professionals to adapt and transform.",
+      "deep_dive_audio_script": "Former Infosys chief executive Vishal Sikka believes artificial intelligence presents enormous commercial opportunities and enough room for professionals to successfully transform. Speaking on industry trends, Sikka warned that software development is increasingly ripe for replacement by advanced AI models, which will ultimately reduce the overall corporate demand for traditional coders. However, he emphasized that organizations must protect sensitive corporate data from frontier large language models while adapting to this rapid technological shift.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNVHlGekoxd2tFR3FCUUhfbU9nWF9jVjZfUlVYNVlWNTR2cUNYa2t0c1YwcW5sRUlEOXlNdDNnekZQVk1WcDFmUVVGOUFJdmFGVXNhU1NLM24wY0NQUG92LW5vdk5OMkt6dUxMQzM5MTQ3VEZEQTBhR1VRTlNwOGdLc1c1eHFLbEdEQUp3ZHFtNWp6cG4zeC0tQVVtTnd5Nk9Wb2dFLW15S09scTB5VzBadlFic2padXRsLUl4UGFzR3NVQ0xPTTJLcVBPTWRQeWhfUC10OEZIenZ3Um1mNHpfNktrOUZkY011c2NwODZ3X0Q5bzVUYmhBYzAxWWNnU05lZnEwMnZ6bVRCSUZGdTVzNWpwU1UzaW00MDdxdGl3cHlHNURJWkxDbTRqb2tSUmxwNTlockVUdGpyczVYNHh2QXRuaFJBNmtwWW00NklYMHMyNXM5OHlhaEhMQjJ3TG9RcWxiV1IxaDNqcVpmenpTd1NUS1hDd2xUckU2OE1IU0piMmVTck5jZ3ExV252UE9yaXU3Tkt6WdIBnANBVV95cUxNeFdGTElWTE5SMnJIcVc1SWtYODFtYlZmV0lXdk5qSUFTMlRWRS1ZOWxDTDlhaDZPaFU2endJbVYxSFdnS1lMYnRlS2YtZEZ2UWluX2l4M2p5OHk1QTBrclZJblVqeXFZVUZpWE9MaWVlT0Y0NDBIZ2NUYkJ6Yng3bTZuekxhRVR4Y2JLbHRSYUgtQUZLNmF2cXJhbUhLcUZSemxZclFWN1c1R0w0VVpwV25PSlRHUXl3TDdvT1E0SjJURmM2SmZNRm1qd19WcUNpa054N1U0Z3N5SmQ3ZjJBWE4xcDRlQ2xhaEdQUFVNTXVtd19Zbnl0bElnajVteEZhSkxUSXdjaWpnOEc3S3hPYTBRVm9mRE5NTUJnVS1fazlEZFFZMU1CYWZhVzlMLVhtc2lMVm40NkIyTVVlalpCX0RpVGVoZkxKVmpkZ2VzdlRhZU85TEh2NzFpeTNwcXN1ZFdCMjFlakdRaDkycTFYSkE0MzlxVTdpVnBqVDR2cEg3b05xbjZJempuQVg0WGF5dDlBd0ZGT210d0Zq?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
+      "newsletter_summary": "Nvidia's board of directors consulted U.S. national security officials before reinstating Jensen Huang as CEO. The company provided congressional investigators with new details regarding White House pressure surrounding leadership decisions.",
+      "deep_dive_audio_script": "Nvidia's board of directors has revealed that members consulted directly with United States national security officials prior to reinstating Jensen Huang as chief executive. New details shared with congressional investigators outline a significant White House pressure campaign regarding corporate governance and tech leadership. The disclosures shed light on how geopolitical considerations and national security oversight increasingly intersect with executive decisions at major American semiconductor giants.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "'Explore Other Opportunities, Spend Time With Family': SpiceJet To Cabin Crew Amid Financial Crisis - News18",
+      "newsletter_summary": "Struggling airline SpiceJet has advised its cabin crew members to explore alternative career opportunities. Amid a worsening financial crisis and grounding concerns, staff have been told to spend time with family while management navigates insolvency pressures.",
+      "deep_dive_audio_script": " Embattled Indian carrier SpiceJet has advised its cabin crew members to explore alternative job opportunities and spend time with their families as its financial crisis deepens. Amid mounting operational challenges and severe cash flow pressures, staff members have been left uncertain about their futures. Legal experts note that the ongoing crisis highlights significant gaps in market concentration and the practical limits of Indian competition law as the airline fights for survival.",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRDM1RFo0amZmY01lY0JYM3U3dGsxM2lLUjJZZ2dTN2llalV4eVNQOXMwSjVuWENWdXhkbTFfS0c4X1pNamlZZlFtQmJvVC1KUkx4SnJKRnBCNjJqTkRLYi1GeFhsa21rT3hQZFhUTnFHSXowVm5CSS1GWGhUQ1NSMzd5dDF6dWpRQzdfc1FtUzRMS0kyMzNSaWozZXhZRjZwOG4wcFlWNGk0R1o3REhUeldtT3o0a3ZXeXNESzlqVXN0V1o4Sk12U0tYUDc0aV9sZHBVbFB30gHbAUFVX3lxTFB3bHFYN3dfaDZlNzhmSG5TcWN4S1NDLWRGQ2VVMWdLMTM4SUo2WXZ4YmRMbHN3aVRXQ3k0cDluem43Vm9Mc1FBVXlHSjlZNUhCLU9ESXpWVFl1b0JvaGRJMHBNWkctNWpFeXdJZXJrUmloNm92VlVqWG5VLXNqRmJiSU9IVW9kZXk4eFV6QmpJcDRJazE1czVuVmNqcGNkRUVfeHBDTzd5cmxrRnJ5OXlDOUFPY0ppRGI5cHViTDRJeTJPS3p2aTJfblB3N0ZFaUN2Slhrc18xQU1zYw?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 21
+  "new_stories_count": 15
 }
