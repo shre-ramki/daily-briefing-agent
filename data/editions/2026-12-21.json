@@ -1,0 +1,219 @@
+{
+  "date_iso": "2026-12-21",
+  "date_label": "December 21, 2026",
+  "edition_tagline": "Morning briefing on national politics, global security, trade deals, and emerging technology.",
+  "master_briefing_script": "Good morning, and welcome to your December 21 daily briefing. We begin with reports that Hindu and Christian nationalists in India and the United States share demographic fears as a key priority. Prime Minister Modi highlighted trade agreements while citing biscuits from Varanasi as a prime example of global potential. At the BJP National Executive, leaders focused on a winning formula for upcoming polls. In regional security, Sheikh Hasina warned of a counter blow after eight died in Bangladesh violence, while twenty-nine police were injured during anti government protests in Israel. Prime Minister Modi noted India is at a historic juncture with women reservations and trade deals. Andhra Pradesh is set to debut the first made in India quantum chip on Monday, marking a major tech milestone. In Jammu and Kashmir, twenty-one tourists were injured after a vehicle skidded off the road in Sonamarg. Over seventy thousand people protested in Beirut, demanding the expulsion of the American ambassador. US forces diverted one hundred seventy-four vessels and disabled seven trying to breach the Iran blockade. In the UK, a whistleblower told an inquiry about horrific abuse in care homes. Financial markets brace for Monday action with PSU bank privatisation on the agenda and key global cues in focus. The world is watching the escalating fight over AI chips as export control bills advance. Air India has taken off with its massive Airbus A350-1000, raising expectations for new US routes. Cuba's president warned of hell on earth if attacked following recent US comments. A Saudi led coalition reported a Houthi drone hit a Jeddah gas facility. In France, over seventy thousand police were deployed as seventy-three thousand people rallied against rising living costs. Finally, Russian strikes killed four in Ukraine, with Kyiv responding with two hundred drones and missiles.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Demographic fears shared priority of Hindu, Christian nationalists in India, U.S. - The Hindu",
+      "newsletter_summary": "Reports indicate that demographic concerns have emerged as a shared priority among Hindu and Christian nationalists in both India and the United States. Observers note that cross-border ideological alignments are increasingly influencing political discourse and community mobilization strategies in both nations.",
+      "deep_dive_audio_script": "Good morning listeners. We begin with a notable ideological convergence between Hindu and Christian nationalists in India and the United States. According to recent reports, demographic fears have become a shared priority, shaping political discourse across borders. Observers point out that these groups are increasingly finding common ground in their cultural and religious messaging. This cross-national alignment highlights how shared anxieties about identity and population shifts are influencing grassroots mobilization and political strategies in both democracies. Analysts are closely watching how this transnational networking will impact future electoral narratives and interfaith relations.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZVBGbW1TUDl4MlJ6TVJtNW8zSFdoY3k1S3NaWDRFQVdLR3NCX3RxOVhkWHJNa1VYT211NERVeXp1WFBIY21peVVSdk5MQVdhUElDdHBNZHhPSzdyRjJ3NXVEcEpjRUNZS0RIMVdLbTNrd3Y2eTJJaFRvUUs2aE1hTExnMGVDVF9FcVdMOUl6NjFTZzZwZnI3WUVQamxuMmtjbkRNdXRzTVNodGR0Mi1KWXhwOUZuVF9EQkRCVm0xUG9tNkJYYnNUV1Yxck1JUkswMWfSAdgBQVVfeXFMTXd4cG95ZDBQY2dyRkZWLWNKQnNsYXU2clB1cE9PTV9uM3JIQ3pEQktZcm9HeWZCRUYtOGFCYU5NdTdfcWdaZVZvbTBvY2lTS3o2Vjh2Qno4VjljNTMzVFdSdmF4TGhaSFF0d1BIdEZnNlY1MnlMRWxuNnpsZUw0TXlwUVkzQnZvV1hZVDQ1WWhSb21YTGhEUUpocGVYUGg2Smc0dURwak5qY1VJM1RmTU1mUFZ4RzV2YVhsSjJKMUk1aGpqaGJXTlEwLWk1YW91TVA1d3VNVzNW?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "PM Modi's 'Biscuits From Varanasi' Example On What Trade Deals Can Do For India - NDTV",
+      "newsletter_summary": "Prime Minister Narendra Modi highlighted the potential of international trade agreements by using Varanasi biscuits as an example. He emphasized that comprehensive free trade agreements create massive global market access for local Indian manufacturers and boost economic growth.",
+      "deep_dive_audio_script": "Moving to economic diplomacy, Prime Minister Narendra Modi used a unique example of biscuits from Varanasi to illustrate what modern trade deals can achieve for India. Speaking on the broader impacts of international agreements, the Prime Minister emphasized that recent pacts open up vast new markets for local producers, ranging from small artisans to major manufacturers. The administration is banking on these comprehensive agreements to drive export growth and position India as a global manufacturing powerhouse. Economists note that unlocking access to western markets will be critical for achieving ambitious export targets over the coming years.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb2ZkWFB6Q3N4MWxUaG9uTVZHY3VCT2h6VGV6dk1qemF2OWxoVm5JWkUybVF0am9rMnRLdWVTcG8ydzN0UE5sdnFBdkZNZkJDbzZUZGZydGw0QktpbGU1V0hScC1scGxTbjJNSmtLalMxam1OcHlaeF9NYkdyODgtZ2FTRFVPNWJ2cjROZ045cGwyeC1pLWxLZVZmcXlJODA4UGtfQTQ5dHJ1dHNkTzllbVVoU2xMMTA10gHAAUFVX3lxTFBHRDlNamt4SHNZSlJBTE5wYXFmZ2JxWkc5YjNNR3VZV2dnckhoZVJUNU5nQk40T3J1UUVrTGhkSF9saGZYZ0xuVE9TY3NIcTQyaGN0TzVKUXJuYkxIRUgxVjBzb1hVYVhscEJwYlNZUUdaeUZCMU5oZkZmNnpLa1FpMTdHYlNJUFNkYnFUb3o4V3VjOFdyZ21MT09EdUZCdV9hWHRRNEtYeXJsOXRWZ0xTUTF4X0Y0Z2gzZGQ4eG9tcg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "At BJP National Executive, Focus On Winning Formula For Next Year's Polls - NDTV",
+      "newsletter_summary": "The Bharatiya Janata Party convened its National Executive meeting with a primary focus on strategy for upcoming state elections and the 2029 Lok Sabha polls. Leaders discussed grassroots expansion, grooming young leadership, and highlighting government welfare schemes.",
+      "deep_dive_audio_script": "Turning to domestic politics, the Bharatiya Janata Party has placed election strategy at the center of its ongoing National Executive meeting. Party leaders are deliberating on a comprehensive winning formula for upcoming electoral battles and looking ahead toward the 2029 general elections. Discussions focused heavily on expanding the party base, empowering young leaders, and effectively communicating government welfare achievements to the public. Prime Minister Modi praised party workers and citizens for their dedication, while opposition parties criticized the venue selection for the meet, signaling an intensifying political atmosphere across the country.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM3lHZTRCWW8tdkRGOHJTSG8yZWxtUVBsbDdMY0dUTE9WOUVfU1ExbFZTZjUxeVpzb1hzQkVaRVE5RVFrTVVGRE9yUlBsSVNSU3FHZFR5aUZiWjE2RjRkTHVMeWxtVGlxY3FXeDg4NElXcmlScWt6SkF2NTFnYVZmVm9LRVZqZU9vSUFvTWwxWGczZHNqZmRocmtCZGEwdkVVMlQyMGxmR1ZHbEJhM0llVjBB0gG6AUFVX3lxTE5JOEVsMmxORkN1dkIxNVZab2oySGlYQ0hYSDFROXhaYW5qX1lTQ3VDWWJ3Z3BiVklsYVhPMmVrYWl4b0JoSGFMNG1ha3d3U2pqWU1LZUlZRXhtTDJKd3hmUTVrOV9Ma2NhRkgzdk9sTS1HUEwwaTZfZWlpNnAyd29zUjBXTk1WbEwtRGpYY0tPcDR3WUtBNTdjdXVSV3RrQ1cza2xnRi1lT0o0MW1VSllKMmJadVJFVmV4QQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Like Jallianwala Bagh': Hasina warns 'counter-blow' as 8 die in Bangladesh violence - The Times of India",
+      "newsletter_summary": "Former Bangladesh Prime Minister Sheikh Hasina condemned recent clashes that left eight people dead and over one hundred injured, comparing the violence to Jallianwala Bagh. She warned the current administration that every blow against her supporters would be met with a counter-blow.",
+      "deep_dive_audio_script": "In international developments, former Bangladesh Prime Minister Sheikh Hasina has issued a stern warning following violent clashes that left eight people dead and more than one hundred injured. Comparing the deadly confrontation to the historic Jallianwala Bagh massacre, Hasina accused the current administration of orchestrating political violence against her supporters. She declared that every blow directed at her followers would be met with a firm counter-blow. The escalation has heightened political tensions in Bangladesh, raising serious concerns about stability and law enforcement measures in the country.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMGN4Nm9ENWxzT1VJQXFIVHl6QzRxMnkzTlM3QTBxZUlmbGtweVp4dy1hQnh3Vnhmd0kycmI0NllSRDVtWUMxVHd3TS1zekR4RF96YTFZa09sZ1hRNC1wRVp4MGxnLUVUNmxrLWtleXZvdnNwR0RkdTJncTdiSkdFRW5qcjA5cFA0U3JNUElOQVFNTFFGbHRIRjFlWHNDYUZJVE91aTF2ODNuMVVqcmJjd1RRZEpiX0NOVWQ3ZFFOeXBvZDdkSWNkOWZNcE1PdWlVd0FqcWZDc1BPOWln?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Twenty-nine police injured as protests against new Israeli Government turns violent - The Hindu",
+      "newsletter_summary": "At least twenty-nine police officers were injured in Israel as mass demonstrations against the newly formed government turned violent. Prime Minister vowed that the administration would not surrender to right-wing riots and civil unrest.",
+      "deep_dive_audio_script": "In Israel, twenty-nine police officers sustained injuries during intense protests opposing the policies of the newly installed government. Demonstrations quickly escalated into violent clashes on the streets, prompting strong condemnation from state leaders. Prime Minister vowed that the administration would not surrender to rioting or political violence, even as internal friction mounted within security and political circles. Critics have accused authorities of mishandling the unrest, while law enforcement agencies continue deploying reinforcements to restore order across major urban centers.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUDZDYjUzQk5LWDVqQmJkTmF3NGJVWlhGd0dXTFpkRzF2cDhOR1cwQ1hqdmQ4WHlCb3JUNWpMa19BaGxnRHRzQWJxRHhzQjZiVjlQeXU1UHJoREZTY3NXbGFMZm1aT0paTG5GcjJkcVZRQVBTMXlTZHNaeGRxYlB6WlVkNlMwaGZqZnBWVjc3bGk1a2tVcTJOUzVzTlZpbC1TLUJIdzBzNGVsZ3VDMUNHR0JzVDAwVDQtZWhhYllLaG43Mm5FdkpQRG0tQU9Kcm4wVWtUNVJKSzZVNjhQU1NKMjJ1VVNSOVE3b2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "India at historic juncture with women’s reservation and trade deals: PM Modi - The Hindu",
+      "newsletter_summary": "Prime Minister Narendra Modi stated that India stands at a historic juncture driven by landmark women's reservation legislation and sweeping international trade pacts. The ruling party adopted formal resolutions praising the Prime Minister for empowering women and expanding economic horizons.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi addressed the nation, declaring that India is currently navigating a historic juncture defined by women reservation reforms and major international trade agreements. During party deliberations, leaders formally adopted resolutions thanking the administration for championing women-led development and empowering nari shakti. The government highlights these legislative milestones as proof of its long-term commitment to inclusive growth and progressive governance. Analysts note that these dual pillars of social reform and economic integration form a cornerstone of the ruling coalition's platform moving forward.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlNwM29RQ2RSMjJoUmV3S0ZBaG5kN2h2MkhFaGhoNVhBZ05lb0lhcWVYNUFXR3RJQVBIcGEzZ3VCNWpXdjVNYmZDbjRJaGFhaGdKTW1sakpDU0ltZVE2eWNFZGE3RUs3UTdaUG5wd1dXT3FTLU5mNDRCVlhvMi1CMUdLTTQwSF9SVjBDMWNIMFRMV1VxTnpaMmVWN2VLcFBrTjNDdk5sNU1ENVlJTWtUWVdBWERYbkFkN056aktTRngzTkwzRHNEMnpzdW1ZZ9IB1AFBVV95cUxPZkpkOGY0SDlOSDBXa2JwQ0loaDRLRXhuTXl5UG40ZzdZX3dMRnJGZFN6QlluTTZzT2ZYZ0NfQUFLbE81M0Qxa1pJR1N6U2FkOEdNMEtRVi1EbklJa0hEVi0tNHo4QTlvUnBhd3RZeWVYYV93emJpRnZWekJUUFJueGM4SEI1MHdXd1NrSVFXMnZraFNqR2UxeVBuell4X2JhSFQxdGg1ZXNkLWhCZnVxVFIwTGFHSk1FNm5QM2lfT3FSLUFYaGtPVmNlcEdoUTVVRGkxcg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "First Made-In-India Quantum Chip To Debut In Andhra On Monday: What This Means - News18",
+      "newsletter_summary": "India's first indigenous 10-qubit quantum processor is set to debut in Andhra Pradesh. Chief Minister Chandrababu Naidu will unveil the quantum chip, marking a significant step in positioning Amaravati as a global hub for advanced technology and hardware innovation.",
+      "deep_dive_audio_script": "In technology news, India is set to unveil its very first indigenous quantum chip in Andhra Pradesh. Chief Minister Chandrababu Naidu will officially flag off the ten-qubit quantum processor, marking a monumental leap for domestic semiconductor and quantum research. The launch aims to position Amaravati firmly on the global technology map as a burgeoning hub for cutting-edge innovation. Experts highlight that developing local quantum hardware reduces foreign dependency and opens up export opportunities to markets in the United States and Europe. The conference on Monday is expected to draw leading scientists and industry leaders.",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWxKaHI4X0F5LW9VaVlNNXB3S3lkdVJ2M3R1dy03bXJBQWtMUUN5TUVRRl9QbjF6TUdkMmh4WmJRRDdCOFBfUnJaOFY4UV9qNHk3WVBkblpZYS1WWjdDX0JYN0hmSWF6X3FVN3ZtUEZaRmJBWUctOVR1UGVRcExDMm1xZXVLeUJ1MTVudnJtdDAxeGpnelg2TnA4ZnRtUU9ILTZrSGxqR3R1akMwenlTN2FIYmxpeDJ5ZDJSbDZpQ1RKZlnSAcgBQVVfeXFMTU5saUtlMzd1dEdHR0huajNJS0NPZE96WEMySmpWTEtPUjhiWEVsT0NWTFM2NmNNMnJreFlxUTBLMXMtQnJoY3JlZlMyTG1JUUtBUzl4NERyVnlDYTRuYlc0VDQxN2Y5WWFZYnRIWUg2MXZ4TllvczJPWl9aWGVKV2lMMmtYblVoWl9FeTBXQU9Ic0ozZlA4M2t1QWVXQkFHTUJoa0ZFMmh1bE1Ra2JKdmp5TEpoTy1zaGNIYV90STM2VTN2XzJUcFM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "21 injured, one critical after tourist bus skids off road in Sonamarg - Greater Kashmir",
+      "newsletter_summary": "A tourist mini-bus carrying twenty-one passengers skidded off a snow-covered road near Sonamarg in Jammu and Kashmir. Security forces and army personnel joined immediate rescue operations, leaving one passenger in critical condition.",
+      "deep_dive_audio_script": "Turning to an accident in Jammu and Kashmir, a tourist mini-bus carrying twenty-one passengers skidded off a snow-covered road near Sonamarg. Most of the travelers on board were tourists from Kerala. Army personnel quickly rushed to the site to join local police in rescue operations. Twenty people sustained injuries and were rushed to nearby medical facilities, while one passenger remains in critical condition. Authorities have repeatedly urged caution for motorists navigating treacherous, snow-slicked mountain passes during the winter tourist season.",
+      "source_name": "Greater Kashmir",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWliQm9fRDkzZFJBcmZVanRNeEQ2T3ktR2tvR05SdDdSWWJDOUw1RkR1aktTemoxcG54eC1mbjZmTl83dG14aEtFdGVlaWxFWnlISTE0M2JkbUNwWlVKN2xiTG15a1ZGM3F5Z1piUkhkWF9hOGx0QzhNV0xDYlNaTWVrTVplT1JjMTBSR28tNEtOM205aXVNZzZKSDFtSm05QXJuc29OVzBOQdIBrwFBVV95cUxPYzlXdktTakVwLUZwSHRIbTVReDNBQVI4R0NnVlBYS1Z0eUYxd19Jd3dENUp1YUkwSFZFeDlsTHlkYlpUOXZCWDEtOVFodUdvSzFxWmFSYXFLVkYzNldWWmN5ZUpkYjdtRjB4aFFuUnozbVBISnpjTzZsUGxXNmk3MmcxOTFKNjBMZVEtWGExbkpzTy1CS0hKT1ExcVN6b0tLMTBBOFZDTGkwNHR4M0Rz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "'Expel American ambassador': Over 70,000 protest in Lebanon's Beirut in Hezbollah's biggest anti-governme - The Times of India",
+      "newsletter_summary": "Over seventy thousand Hezbollah supporters staged a massive anti-government rally in Beirut, demanding the expulsion of the American ambassador. The demonstration marked one of the largest protests organized by the group, with participants chanting slogans against foreign interference.",
+      "deep_dive_audio_script": "In Lebanon, over seventy thousand Hezbollah supporters gathered in central Beirut for what marks the group's largest anti-government rally to date. Demonstrators chanted fiery slogans and demanded the expulsion of the American ambassador, protesting against perceived foreign intervention in national affairs. The massive turnout caused widespread disruptions across the capital, with security forces deployed in heavy numbers to monitor the crowds. Organizers vowed that protests will continue without limits as political tensions in the country reach a boiling point.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQYVJHU1V4NzcyNklGek53eUc4WUNhXzRTSlQyS2pqWm5FVldlNXIxdjc1Rk52a2RWSXp5T0pmR3I0SGg2SG9JUHZjWDBIZENXM044OVVJSmZuaHBlN2FmcVdGME9uUjJ0SWZyYzF4YnNGUVZUdms1TGRXVjZuMlA2TE9TeEtRZDZldDB_SWV2RjB0VkpueVBELVZLZnJ0bjlRNWFadDl2MURDYzBHS2tLaVExNlpPSFBxOU8zRXFjaXByRDQ4aDBnRk9zNVNxc2I0eWtVek9ROTRqWXRSTXN5MUZZLW5wTnNqbEdhR3lveld6b2trY00zOUkxWFR1OUR4TVpKc0hIaHIxbW5PekFjRHFfSFBiZ9IBmwJBVV95cUxOcldaUGlGeDZtUFlvd0NPdENsdnhBTDAyNU1UU29XOTB5ZXNaeWVpLU9pLUJibnE0aHNTZ054dk5hNEJwbkM3eWl0cldOMjBuX1h1dlhMLWhwU3BvclJkeWdaUmxrZzNIdUFpN2tHY0E3a05sQXoxY2ZHN0ViQTNMQ1FYOUpSUG9CbTNtdnlHV1RoYWJYTi1rd0VSMGFoODFIZ3hCSmFuNlhuMng1V196czEwYl9ZTnlxaUtuQ3lScENVbFg5RXFSakktNGFlMzVsajlPeGxsb2RibVUzeG11OXBWM2JwWWlpVzg2am9DdWctNlJIUTBFcVpLM3pvQzZ0dGtBbUV5OHRITkpZRW1oWmFPWGNVcTAzQi1n?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "LIVE! US forces divert 174 vessels, disable 7 attempting to breach Iran blockade - Rediff.com",
+      "newsletter_summary": "United States naval forces enforcing a blockade on Iran have diverted one hundred seventy-four commercial vessels and disabled seven ships attempting to breach restrictions. The maritime operation highlights escalating tensions and logistical challenges in the strategic Hormuz region.",
+      "deep_dive_audio_script": "Turning to maritime security in the Middle East, United States forces enforcing a naval blockade on Iran have successfully diverted one hundred seventy-four vessels. Additionally, naval units disabled seven ships that attempted to breach the restriction zone. Sources indicate that the ongoing blockade is placing considerable strain on naval resources while testing American sea power in the vital Strait of Hormuz. Washington has permitted a limited number of humanitarian ships to pass, pushing back against Tehran claims regarding aid blockades.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fU0RKcDFOSUQ0QnJQMWlrR2w0bkplX09wLUVsLUpaNmRZUld2N3k0Q2szN182Y0F5NGdqbTI5U21rUXdfMnlUcEQ3Rkh5YUh5Mmg4czZxa2w1NXozZ1ZnMGRiR3A0cGRsVDBENk1aeTA5QQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Girls gang-raped, tortured in UK care homes, whistleblower tells inquiry - The Indian Express",
+      "newsletter_summary": "A whistleblower testifying before a UK inquiry revealed harrowing details of young girls being gang-raped and tortured in care homes. The probe has brought renewed scrutiny to grooming gangs and allegations that victims were prosecuted rather than protected.",
+      "deep_dive_audio_script": "In shocking disclosures from the United Kingdom, a whistleblower told an official inquiry that young girls were subjected to horrific gang rapes and torture inside care homes. The testimony has intensified scrutiny surrounding grooming gangs and systemic failures within child protection agencies. Survivors reported being abused by multiple men, with horrifying accounts of victims being threatened at gunpoint. Critics and campaigners are demanding systemic accountability after allegations emerged that vulnerable victims were often prosecuted by authorities instead of being protected.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQVNEYU5teThCR3hPbkk2RUpnS2RuTkRVaW45NnBWbU1KY1BjOGQ1RmNKWDBoZG9FY0ExOHlPM3Z5aXlWeXhJNVV5UkF0akhTXzhhdUZOS19uZHBpU3R1Y05ybldJYnNFN3J6RTNhZWJKS1lPZUs5MHROQ3NSd0VhTVlMNGZnX0FBMGNiam9yR09ZU01DSTB1Z2JvYkt5c1lJcWVVekVmdFgwcjVCbUhHQV9XNld1UVo2NkZTUUx1TDRhN1hRLVczcmpJbTNSLTUxMnFwTE1nMkRNS29oZjRz0gHmAUFVX3lxTE91WExibUhLVzlPWGExUTdfOFBzTzg2dkNPUmJjbGl2VWxfN3RHUXF5dE5OZkM5anNZN3liTWQtWXhxdmRrcnlRZmJsTUF1MFp4Y1lseWEzaDQtQk5DQXAwcUtjRTJzQmVWMzRKWjJLTWVzSWxaSTZxVUVKNDNzOHdHMjhwMmw2R1QxQTU2dHFiSS1OVkF2TjcyTWJWdXAyU0JlcW9TSUFnRHBVU2VlakppWXdLLTNmdW9NY1V0S0VWYWU3Z3dSMHlsR0x6X3EtVXJMUVJmU0lqRC1tRDBpYWl3RW5ITE5B?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Ahead of Market: 10 things that will decide stock market action on Monday - The Economic Times",
+      "newsletter_summary": "Indian stock markets are preparing for Monday's trading session with key global cues, GIFT Nifty trends, and foreign fund movements in focus. Analysts anticipate a cautious yet positive start following recent sectoral gains in PSU banks and pharmaceuticals.",
+      "deep_dive_audio_script": "Investors are gearing up for Monday trading sessions across Indian stock exchanges, with analysts outlining ten key triggers that will dictate market direction. Global cues from Wall Street and Asian markets, along with GIFT Nifty indicators, point toward a steady opening. Domestic investors are keeping a close eye on foreign institutional fund flows, currency movements, and upcoming legislative developments in Parliament. While PSU banks and pharmaceutical sectors recently led market gains, traders remain attentive to potential volatility as global economic headwinds persist.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY2ZrRm10dXoxWV9HWTVFbkFudnJyNHRyaTVLMERldFJfTmtoVnBhREw4bVU2VzJVcWJSVjZqLVVwcm9OUG1rMU1yYWw2VW53S0I1b2laOXpaQk5HUTYzeXBYZndQc0VBdzNhRTk2MzB5M21NN3ZKRmFOTzZSdWpMTkhBaTVJQUMwMDlPc0Ffc0lRQUhiNXNvVUxEbFVnVzdBUjR4OFU0bkJ5MjZNc3AwLVZQNEZ0NEpKbW1yekdsQl9lNkpNQ3VIVW4zQkN6UFlhd1NEZkZHY0JnNXEwUkRn0gHkAUFVX3lxTE05ekkyZUJSRE1SRHBROXRBSDQySFYyNXFjZF9jUl93TVQ5ZFlBSUtHRXBsRkp1ekwwQUpaalMyd0p3NjBqZ0hoejNndFNaaWN3RXNTU1NJZnRZUEJGbW5LN3JuMl9uOUc3aDdLREdiaS1BNkUzZ2U2TXFtZjlkd3BYVkVGeWFkV1lVMEVRQ2NhdkhQWE4zbGlnbFlHZmlnMElhMUNEeHpxMndnQ3JFVmNpUjVvV2FpVG9pOXdxMG1GV2lpMnVKV1NheXRBdkhtenVzY1Zvc0hCQWlLcmN1V1FlNGxKdQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Why is the world fighting over AI chips? - Al Jazeera",
+      "newsletter_summary": "Global competition over advanced artificial intelligence chips has intensified as major nations implement strict export controls. The US Senate recently approved legislation restricting chip shipments to China, underlining semiconductors' critical role in geopolitical dominance.",
+      "deep_dive_audio_script": "The global scramble for artificial intelligence chips has escalated into a major geopolitical flashpoint. Nations are competing aggressively to secure semiconductor supply chains, which are viewed as the bedrock of future technological and military power. Amid ongoing regulatory scrutiny involving major tech firms like Nvidia, the US Senate recently passed sweeping legislation to tighten export controls on advanced AI chips heading to China. Lawmakers argue these restrictions are essential for national security, though industry leaders warn of supply chain repercussions.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW00aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "PSU Bank Privatisation On Winter Session Agenda - Rediff.com",
+      "newsletter_summary": "The proposed privatisation of public sector banks and raising the foreign direct investment cap to forty-nine percent are on the parliamentary agenda. While the government eyes billions in foreign inflows, banking unions have strongly opposed the reforms.",
+      "deep_dive_audio_script": "In economic policy news, the potential privatisation of public sector banks has emerged as a key agenda item during the parliamentary session. The government is reportedly planning to raise the foreign direct investment cap in key institutions like the State Bank of India to forty-nine percent, a move that could unlock significant foreign capital. However, banking unions have fiercely opposed the reforms, warning that increased foreign participation could pave the way for full privatization and threaten job security. Financial markets are closely tracking parliamentary debates on these proposed banking sector overhauls.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR0tRZE84WmgwaGR6azR1OGEtaG1XNExTQkx3YWpmeWhLLTVfQm9ub2U1TnhIOFNLRkRvZl9tNXhpLUpIbjlhbC1UbmxaWXF1SVpWVU5MOTVrUnBpQzZVaWYzNXVQdFFZSldHUTVUNlQ3YVJOM042LU1kS2tDaXVRQld3YVlnelU5ZGs0dXA4WU9wU3BVYTdHUmtQQdIBngFBVV95cUxPZ0tJWUQ5STZwbzZGczZ2TE9QdFZpUWl3M3F3VlBVT04tSVhYQlMxNHVHNW9YY3NVREMxeVZKZTQ1cUlsSHoxMTVScVBibEhxWnFUZFVHYW53VG9FNnlZMEsxYThMdktCNkJxdDAzZUVzeTVGQ3Zxa2RIVU81Z1pLUVZ4QTBtMHdpVzBZY1dWWnRmVG5vdkNtN2lKVndUQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Air India’s Massive Airbus A350-1000 Takes Off: Is This US Route Coming? - Simple Flying",
+      "newsletter_summary": "Air India's newly inducted Airbus A350-1000 has taken to the skies, featuring prominently in recent promotional flights over the Taj Mahal. The widebody aircraft is expected to anchor the airline's upcoming non-stop long-haul routes to the United States.",
+      "deep_dive_audio_script": "",
+      "source_name": "Simple Flying",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVTZZclVGZ1pHbGpnQlVlZlprV1hkSTFpc1JIUThlTzl1TU1MRGY2c0cyNm1laHh6LUU2QXJkcWRsZXUybDZiMVphX0tGVE9LWUV5QnZhbWxOeklEbTYyMEdZdENVcmtaVzk3eHZjTWxlcjNEanRtWWZmV0wyVEY5NUZzeE1YU3UyVkhnZkxSYTA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments - The Hindu",
+      "newsletter_summary": "Cuban President warned of 'hell on Earth' if the island nation faces military aggression following remarks from U.S. political figures. Reports also indicate the U.S. military is planning to reinforce Guantanamo Bay amid escalating regional diplomatic friction.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjlQTlRBalgtRkhPNVY1dHBWZE50Vkw0VHlfNzd1cFN3OS1OWXg2NjZ0bFdhb2xYMFh2cWdoWnh1eDd2cTV3NklFbXB1ZjVybjVOdGFUUGRKSWlwQjFnOThMUlFxZ2kwemJzTHN4N29seXJINzU0czVuakYyVldsakpXc1ZTLXJjLUFDUXoyVzM0NE9tUG9ZYlI4RHlEZFhhSUVVZDNQZ2tsR3RGLXUwQXR3U01KWHBDdF96b2MzZndaU3lBcTJsWk12cw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera",
+      "newsletter_summary": "A Houthi drone strike targeted a gas facility in Jeddah, according to the Saudi-led coalition. The attack is part of an ongoing series of cross-border drone and missile strikes directed at Saudi energy infrastructure.",
+      "deep_dive_audio_script": "",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Mass protests again rock France! 70,000 police deployed as 73,000 rally against rising living costs - wat - The Times of India",
+      "newsletter_summary": "France deployed seventy thousand police officers as over seventy-three thousand citizens rallied across major cities to protest soaring living costs. Demonstrations in cities like Marseille and Bordeaux saw clashes and the use of tear gas by law enforcement.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVFlqSG9JZDRwRGxJcXdqa3hCQXg2d291S0tWSXRxclM3Z3dfeUhWWGZRQVZ1TElpdXNvU1hvanRVc0ZwYlVlS0VVTW5jNWJHNkV2eEdmRjFXaGNMeFF0dzRTNFplOTN0VDc4dnl3c3VaNEdYVkRFYzZzeU94dkFJRktRenU1SGJzM1hUX0JoTHpOaE9ZbnNJdFlPZmJnTGtzbE4wb29iNjk2eFowbVVYVXIxUjU0bFlxc0UxV3NqeEhDcE5md2RmVU5xTGxvX3NlYjVHSmMxYUwwZDdfNDBiaTFKZTRqekZuWFNjUXoybUtGUHhocTdDbnhFUkFXclpYN0lkdldfTWLSAY4CQVVfeXFMTjZCMHpZWnlETDJRek9INjlDbHdhSThEQ2xBMzFqaC1BM2c4cEhyclpOeGFscGxkaUwwNnBEMGJlRWlYYzFiM2h6WjZNZmc4N0FBSGlVN0ZsekxfRFZrZDloSEVpTG9PTTg3b2NONy1VWE9qSF9ialE0MmNod0xZNkg4QTl5NWp5V0wteGwzUGpJR3V3aXpYNnR0LVVLUTZrSHNKdEc0aEhuWEhyZ1pZSXZiRVc5MlVIeUs4YmR3bjZkT0lBdzRkeGFNRXFRWk9YLVYxbXJGejNfQ1U4OFB3RC1XVnVZeTNvbUlQTWRWYUthbzE4akhMRHFlRWFERXp6T3U1cmJJOFRxVmJsdUJ3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Russian Strikes Kill 4 In Ukraine, Kyiv Responds With 200 Drones And Missiles - NDTV",
+      "newsletter_summary": "Russian airstrikes in Zaporizhzhia killed four people, prompting a massive retaliatory response from Kyiv involving two hundred drones and missiles. Ukrainian strikes also targeted the strategic Crimean Bridge, causing disruptions to transport infrastructure.",
+      "deep_dive_audio_script": "",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc19IY3dwY1ZCYnBJMHVkVHVvWHRRZHZJT0hZNXZJUWhZX0tfZzg5QldrVFo3WGZxSFNiR0Jub1k3RVlfOEVrQ3hob0d5ekxUSmVUWE9idlhCNEVFTjFjMW9QaDROdDBBTEtFcE5mWmxhUHNYWEVDeG45VUtrRWhNMHY5YjBCNTIwejNsTURpYTJSclYtUmkya3FZcjMyNlY0dDFQZ1ZhWVpTTjFlUGs5cl93UzAzLWls0gHAAUFVX3lxTE1GNFAxUUI4NTYzQkItMndJMEk3RUpoUHVVeDktVHJESVlYTkNWLXI5c3RWZm5HMVRDd0QwTFZzZjJUdlNpWnFBem45UFoxaWNnc0dsQkIwdzNMc0pXaGVyREV0LWJIajRuQjZWZzU2MHhGM0FYSnZpT2l4ZlczbUl0NGlzeEJxRDRQMjNmdWhYY0FOSTcwaFpLR1NYWG0tU2JFSU0zQVNFRldiXzRBYmpTOHJFekxKb253MkI3cnUzMQ?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 19
+}
