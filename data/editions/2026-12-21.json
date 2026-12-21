@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-21",
   "date_label": "December 21, 2026",
-  "edition_tagline": "Morning briefing on national politics, global security, trade deals, and emerging technology.",
-  "master_briefing_script": "Good morning, and welcome to your December 21 daily briefing. We begin with reports that Hindu and Christian nationalists in India and the United States share demographic fears as a key priority. Prime Minister Modi highlighted trade agreements while citing biscuits from Varanasi as a prime example of global potential. At the BJP National Executive, leaders focused on a winning formula for upcoming polls. In regional security, Sheikh Hasina warned of a counter blow after eight died in Bangladesh violence, while twenty-nine police were injured during anti government protests in Israel. Prime Minister Modi noted India is at a historic juncture with women reservations and trade deals. Andhra Pradesh is set to debut the first made in India quantum chip on Monday, marking a major tech milestone. In Jammu and Kashmir, twenty-one tourists were injured after a vehicle skidded off the road in Sonamarg. Over seventy thousand people protested in Beirut, demanding the expulsion of the American ambassador. US forces diverted one hundred seventy-four vessels and disabled seven trying to breach the Iran blockade. In the UK, a whistleblower told an inquiry about horrific abuse in care homes. Financial markets brace for Monday action with PSU bank privatisation on the agenda and key global cues in focus. The world is watching the escalating fight over AI chips as export control bills advance. Air India has taken off with its massive Airbus A350-1000, raising expectations for new US routes. Cuba's president warned of hell on earth if attacked following recent US comments. A Saudi led coalition reported a Houthi drone hit a Jeddah gas facility. In France, over seventy thousand police were deployed as seventy-three thousand people rallied against rising living costs. Finally, Russian strikes killed four in Ukraine, with Kyiv responding with two hundred drones and missiles.",
+  "edition_tagline": "Morning briefing: Parliament adjournments, national political developments, major corporate moves, and global security tensions.",
+  "master_briefing_script": "Welcome to your morning briefing for December twenty-first, twenty-twenty-six. We begin with Parliament, where both Houses faced brief adjournments following intense opposition protests demanding discussions on Scheduled Tribes communities. Meanwhile, political sparring intensified as the Congress party dismissed the FIR against Sonia Gandhi as petty politics. In Gurugram, tragedy struck at the ILD Greens Society as a massive high-rise fire forced residents to jump, resulting in fatalities. Recovery operations at a collapsed Indian coal mine faced severe delays due to flooding, while in Israel, Eisenkot vowed the government would not surrender to violence following violent anti-government protests. In Bihar, Rabri Devi and Tejashwi Yadav pleaded not guilty as a court framed charges in the IRCTC scam case. On the political front, Prime Minister Modi criticized the opposition for parliamentary delays. In southern wildlife news, two rare white tiger cubs were born at the Chennai zoo after a six-year gap. Andhra Pradesh announced plans to unveil India's indigenous quantum chip and begin global exports. The WHO confirmed MERS cases in China, and Malaysia's Prime Minister Anwar Ibrahim faced a major political crisis after a key coalition withdrew support. China also unveiled a new stealth fighter jet. In the energy sector, the US tightened its naval blockade on Iran, turning back one hundred seventy-four ships, while two oil tankers were struck by drones off Iraq, and Indian seafarers were confirmed safe. Stock markets continued their rout with the Sensex dropping five hundred points. Tata Sons navigated leadership timelines regarding Chandrasekaran, and Sagar Defence faced IPO scrutiny. Finally, Australia forecast lower iron ore export values, South Korea denied troop withdrawal talks, and Bangladesh granted magistracy powers to border army officers.\n\nTurning now to global developments, tensions in the Middle East have escalated sharply following reports that two cars exploded west of Tehran, resulting in casualties and the reported assassination of an Iranian specialist. Security probes are currently underway. In a separate defense update, the Saudi-led coalition stated that Houthi forces launched an attack targeting a pier at the Jazan City industrial port, highlighting ongoing regional security vulnerabilities. Meanwhile, Lebanon is grappling with the future of Hezbollah as tens of thousands of supporters staged mass anti-government protests in central Beirut, leading to sporadic gunfire and casualties amid an intensifying power struggle with the nation's president. In technology news, investigations have revealed sophisticated workarounds, including unmarked boxes and replica servers, used to bypass US curbs and divert advanced Nvidia chips into China. Finally, on the political front, US Representative Ro Khanna is officially entering the 2028 presidential race, kicking off a swing-state tour in Pennsylvania and promising to challenge traditional Silicon Valley paradigms.",
   "stories": [
     {
       "id": 1,
@@ -212,8 +212,283 @@
       "source_name": "NDTV",
       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc19IY3dwY1ZCYnBJMHVkVHVvWHRRZHZJT0hZNXZJUWhZX0tfZzg5QldrVFo3WGZxSFNiR0Jub1k3RVlfOEVrQ3hob0d5ekxUSmVUWE9idlhCNEVFTjFjMW9QaDROdDBBTEtFcE5mWmxhUHNYWEVDeG45VUtrRWhNMHY5YjBCNTIwejNsTURpYTJSclYtUmkya3FZcjMyNlY0dDFQZ1ZhWVpTTjFlUGs5cl93UzAzLWls0gHAAUFVX3lxTE1GNFAxUUI4NTYzQkItMndJMEk3RUpoUHVVeDktVHJESVlYTkNWLXI5c3RWZm5HMVRDd0QwTFZzZjJUdlNpWnFBem45UFoxaWNnc0dsQkIwdzNMc0pXaGVyREV0LWJIajRuQjZWZzU2MHhGM0FYSnZpT2l4ZlczbUl0NGlzeEJxRDRQMjNmdWhYY0FOSTcwaFpLR1NYWG0tU2JFSU0zQVNFRldiXzRBYmpTOHJFekxKb253MkI3cnUzMQ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Parliament Winter Session LIVE: Opposition protests in both Houses for discussion on rights of Scheduled Tribes communities; both Houses adjourn briefly - The Hindu",
+      "newsletter_summary": "The Parliament Winter Session saw immediate disruptions as opposition parties protested in both Houses to demand urgent discussions on the rights of Scheduled Tribes communities. The protests led to brief adjournments in both chambers. Prime Minister Modi criticized the opposition's approach during his session address.",
+      "deep_dive_audio_script": "Good morning. The Parliament Winter Session witnessed intense disruptions today as opposition lawmakers staged vociferous protests in both Houses. The primary demand centers around securing a full debate concerning the rights and protections of Scheduled Tribes communities across the country. These mounting tensions prompted presiding officers to announce brief adjournments in both chambers to restore order. Prime Minister Modi sharply criticized the opposition benches during his address, comparing their conduct to disgruntled figures and accusing them of obstructing legislative productivity. With key bills pending scrutiny, parliamentary leaders face an uphill task in building consensus as political friction continues to escalate.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTGEzcTVyNWZNOWd2U1JOalM1QzZRdDRZSlljVXpzdEN0QmpVMGdIUkJFcC0xelY3ZGFlcy1LbGQ4cDVCZG9WWXN1YlM1X0EzTTY4VC1QcDBrMldGNVI5dUIwcmRRME40RWt4cVFTUWVXaEtia3RTMnBNV091Zk5DTkpKeVhubE94YVl0YTRULW1XdzhYUFY1anQwNG5KVC0ySnoyTHJldVdmb2lfeDZucmZuWThSVS1KOWRiR3luMnJXZWRabS1maFBzUE5VWlZRUDRRT19OSlNMcU1MNk94enJyTW50Qnl1QVFWZHdRSTY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Congress calls FIR against Sonia Gandhi 'petty politics', alleges bid to divert attention from public issues - The New Indian Express",
+      "newsletter_summary": "The Congress party strongly condemned the FIR registered against Sonia Gandhi by Delhi Police regarding the electoral rolls row. Senior party leaders labeled the move as petty politics intended to deflect public attention from pressing national governance issues.",
+      "deep_dive_audio_script": "The Congress party has launched a fierce defense following the Delhi Police's decision to register a formal First Information Report against senior leader Sonia Gandhi. Party spokespersons branded the legal action as petty politics driven by a deliberate agenda to divert public attention away from burning socio-economic issues. The controversy stems from ongoing rows concerning electoral rolls and voter lists. Congress leaders maintained that such coercive measures will not silence their ongoing critique of the central government, setting the stage for prolonged political confrontation in the national capital.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTGJmcjhpTnhqR0lVUnFOV0U3WEdfNElaNTFZcHdfQTctaVZNUVY5RFFpVkoyXzFHZGJyZ291ZFF5bzVjYUEtMmt2aFpkUjhMdk13cm9jY2RPZExUWTdXODlQdW5TR1l6M1Yyd3hobnVENHB4eV9PckM2T1RrS3ZrZHl1Z3YwYTN1Mzhoc01OOExJZlQ4eGNmMzFlTWdNajd4TGM4bi1wcUQ3a2Q4UVFuSVduazN3RTBMQmZfQ0w4eGR3Qk9Lcklsa3hkRU5tN2hYWmkwaWJIZDhBUnUzWmZ5V01hRHVSdW5pVmtuU9IB-gFBVV95cUxNeUJtWDExbjZYeHVHM2VlNktGS2g2SnRYNUw4NHhSSkdGdzRpdEVmNzNoVERzdzNva2hIczBfLUotR3lZUy0tMTd1U3JLZTZxYWtCNzBPVFdjU09vX0hCZVZPMWhXeHZYZU0wNHdnQ05WdXRPdzMyRm40QmdNWFplRjVqdzZJTXRiUzVzVEJoUzMtZ19NM3V1MjhmX2lJZmhoanJCSmtlMlZobWJhMEpZRmZwUzkyclBweXFuSTVkY0JqelR1aWM2WjI5cXNBQUJXTTllYUEtUmpjMXdKajMxSHNrZVkxR0c3YmJ0T0ZVYmN0RzZNSllSTmN3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Residents jump from Gurugram high-rise as fire engulfs ILD Greens Society, several feared trapped - The Hindu",
+      "newsletter_summary": "A massive fire engulfed the ILD Greens high-rise housing society in Gurugram, forcing terrified residents to jump from upper floors to escape the flames. Tragically, at least one woman lost her life after jumping from a high-floor balcony, and several others remain feared trapped.",
+      "deep_dive_audio_script": "Tragedy unfolded in Gurugram today when a massive fire broke out inside the high-rise residential complex known as ILD Greens Society. Terrified residents found themselves trapped as thick black smoke and intense flames rapidly climbed the upper floors. In sheer panic, individuals were forced to leap from balconies to escape the inferno, with harrowing video footage capturing residents dangling precariously. Local authorities confirmed that at least one woman died after falling from an upper floor. Firefighting units and rescue teams rushed to the scene to evacuate trapped families and bring the blaze under control.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcVFfWVlxcE91QzZ4cWlINUNiZ053SUFZRzB4OUpmWWxKRTlGM2M0NDBDcVNES01VWXNUMHhaYTV0STFQN2p5YVRxaWVwaGxtVktwMnpGVUN3Z1lHWmVKblk1X3pmZG00NFUyM1dEWndObzh1R0lXYnotdDJoVTdlak5fcWE0V2lYb0ZZdWxTb1JKZXZuZ25NWUtWSkp6RDQ1eEJMaU9rZU50cEs2dnEwamdGeXhTcEYza3oyejBOMEdlRVYzZTFrZHhOMHhEdzBpRkNSSkFPMXXSAd8BQVVfeXFMTW1fbEpSREYtMlN5bC1GMGl4QWczb3ZDOUlzWFFoaHdudEF4Y2Yzazc4WGVtd2hEUEhIWlJZVzNnV3h3TmhzTGdNams0UFJCTjVnNllCUVZvN0F3d192bzFScEduQUtXaGI0ZG9hcGJBYWVhYzVtVmlEUkpURHg4Z3pQNnNfbE96VEZyMjlHN00wbVRzR2wzQzU1TU9JZ1licFEwUm5Tb3lnY0o1NndwMnQybnBEWGsxajlsYzByNFNKVEhTX0trSXpEY1pYODVtMU9lWC1GZzlHdnM3aE5rQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Flooding stalls recovery of missing miners after India coal mine blast -Reuters",
+      "newsletter_summary": "Severe flooding inside the disaster-hit Chinakuri coal mine in India has severely stalled rescue operations for missing workers. The tragedy, following a deadly blast, has pushed the death toll higher while desperate families clash with authorities demanding concrete information.",
+      "deep_dive_audio_script": "Rescue operations at the disaster-hit Chinakuri coal mine in India faced a major setback today as severe internal flooding brought recovery efforts for missing miners to a grinding halt. The tragedy, which follows a devastating underground blast, has seen the confirmed death toll climb sharply as rescue teams enter the ninth day of operations. Mounting frustration among family members led to tense clashes with police forces as relatives demanded immediate information rather than compensation packages. State disaster response forces continue working around the clock to pump out water and reach the remaining workers trapped underground.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbllHM01WNXBlLWhUUzlGbm5ySG9sT2c1WEdfOG5MZTFTQlNHaVdPZFJRUVdwY0VTOVhyM2FrUTItS21pcGZfSC1PUEZ4ZjA0WGY0R1VWMmw5X2ZVVEpHU0JKRl9hdVd2Mmc4cmk2MmlseF9PVlg5SzFHVUE2SXVaV1k2ZGlCTUttS0dFZ1g4cGFEam4wX1dLR0ZTZVRzYU9NajdhRDE0cFZNUm8yY1E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Eisenkot says ‘won't surrender to violence’ after Netanyahu-backed anti-govt protesters clash with cops | World News - Hindustan Times",
+      "newsletter_summary": "Israeli Prime Minister Eisenkot firmly stated that his government will not surrender to violence following violent clashes between anti-government protesters and police forces in Tel Aviv. Prime Minister Netanyahu faced sharp accusations from cabinet ministers for stoking internal unrest.",
+      "deep_dive_audio_script": "Israeli Prime Minister Eisenkot delivered a stern warning today, declaring that his administration will not surrender to violence after anti-government demonstrations in Tel Aviv turned violently chaotic. Protesters clashed heavily with police forces, prompting sharp condemnation from political leaders across the spectrum. Prime Minister Benjamin Netanyahu faced severe criticism from coalition members, with internal ministers accusing him of stoking domestic unrest and deep societal divisions. Security forces remain on high alert across major urban centers as political volatility grips the nation.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNUDdSb1FXaDVEWHFvMmV2TGpGdjRsR2VOS21LM3lpbUtyT3paM3BKc2dpdDZQVkVpR1Q0VzF3Z0FlX0NEUE1KTTQtZGlxaE92R3BSckFMVE9aR05vaWpETjVxMzFXWG5tbHFiMTd3dzMxYmNPa2hISlhHUFVkZDJnUWx2MHJ0cDN3ZlY1TDJaM0J6X012ODd2bWMzTnZFMHhIMGN1SVF3RkxJWVZfTW8zQWFiYkRCSlQtOFg0b09oM0NnQ3AwMjdGWVh1Z3VjUXJCcThoMVVPSG5DRGxqVmoyYURoSEM1SUFVX1VsYnJ5VFR2T0J6ZHhEWXlXZHVaOFJrc1BuT19CN2o4UEJkdW5OQTdtSVp0Z2tkUTR2bWRybFhlcUU5bjJwaFA2ODRYdlNraUHSAbcCQVVfeXFMUHFfOXRwQXpLM2ZTUGxTS1hSdk1DSU96N3dFQ01JSjNqRW8wOUd6WUw1dEVYQ1NqdWYzZ3J4SFNocUdPMm1RdnBCRUp2LWVMTXZrZ0xWamNoODlXcDNUS2RBU2RMcVVjQTU1UGhINjc1cDU0T0YxRDg4VkxUdFpESUZPaDhYTC1BWFpacVJDVUNaUEc5SjY0cWg2Q0hxbWdWTVNKbmFubU95X1V4RTNYc3NabExvMURmeW55MndpMUJaQlBmenltWWwtZ3NSeGoxbk5NVEhHRUtEUG1qLTB5aXZvby1jVGFFcWtfZkJWTDRFaUhmOTFHNnRvcWhsako2NGI5VTNXSzVuazI2emhnQWRhU01YSkxObDMwZU0xaElfbzJIX2FYeXJ0TEp2X25Hb254dWtCYU0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "IRCTC scam case: Rabri Devi, Tejashwi Yadav plead not guilty as court frames charges - The Times of India",
+      "newsletter_summary": "Former Bihar Chief Minister Rabri Devi and leader Tejashwi Yadav formally pleaded not guilty after a Delhi court framed charges in the high-profile IRCTC scam and money laundering case. The Rouse Avenue court will proceed with the full trial.",
+      "deep_dive_audio_script": "A special Delhi court at Rouse Avenue formally framed charges today in the high-profile IRCTC corruption and money laundering case. Former Bihar Chief Minister Rabri Devi alongside senior leader Tejashwi Yadav appeared before the judge and pleaded not guilty to all allegations. The court's decision clears the path for a full judicial trial involving key political figures from Bihar. Defense counsels argued that the charges lack substantive backing, while prosecuting agencies prepare to present documentary evidence as the legal proceedings move forward.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNREppVEJ3Yk1UaFVWaElQVjZZX0lNUUZOMW9tQi00dzN3c2EtMG96ZmlyYjJXbHdBVTlMdm9RRm16U21yXzdhY3ZqUFBMejRhZV9xZlNOZk5KVHFTYVJrbC03MEZBLWVnNTFJRzVIdXRReW9leFU1NkdlNnZTLVg3eEE3QTVFSVgwcXA1b0xBYkxmV1NQcjA3RndGdEdiSGF5OV9QMVZ1LXpmLWR6Tm5DeXNQZ1JjS0JidUJNekdybi1sUTZZN2VwMVJFZUNhMUYtbFhNeDFkYzR2ZVMzZ3lGY29RZDY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'80% of time wasted in Parl is because of Rahul' - Rediff.com",
+      "newsletter_summary": "Prime Minister Modi launched a sharp critique of opposition leader Rahul Gandhi during the Winter Session, claiming that eighty percent of parliamentary time is wasted due to his actions. Meanwhile, opposition leaders accused the government of rushing short sessions.",
+      "deep_dive_audio_script": "Political friction inside Parliament hit a new peak today as Prime Minister Modi launched a scathing attack on senior opposition leader Rahul Gandhi. The Prime Minister alleged that roughly eighty percent of parliamentary working time gets wasted directly because of Gandhi's disruptive tactics in the House. In sharp counter-attacks, opposition heavyweights like Mallikarjun Kharge accused the ruling coalition of intentionally calling a short winter session to avoid meaningful legislative scrutiny and dodge accountability on critical public policies.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeVZEbE1mbUxyV2JqcXYwTldJMk5kNmdnU2xBM2QyRFVFUUNNTGl4LW9YbVFqSVNKamRjTjJ6Z1Vjb1VCMjR4ek9MY050VElHVFhGTE13VUNVX1V5MlZOZEI2ZlIxQ2ZKSFJPS2RtTlpOX2N5YTI2SzRwUWM0UTZQMC1tNVFNVENiTGR3b25WOWJfZlpfdXhnSjc0VDB2WVRRZHZTaE5rdm1FeFYzQWxzTlNCYUJzaWtJdloySEh1Vk9iRHdxTFE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "2 white tiger cubs born at Chennai zoo after 6-year gap, visitors to get live feed - India Today",
+      "newsletter_summary": "The Arignar Anna Zoological Park in Vandalur, Chennai, welcomed two newborn white tiger cubs following a six-year breeding gap. Zoo authorities announced that visitors will soon be able to watch the cubs via a dedicated live video feed.",
+      "deep_dive_audio_script": "Wildlife enthusiasts in Tamil Nadu have reason to celebrate following the birth of two rare white tiger cubs at the Arignar Anna Zoological Park in Vandalur, Chennai. This marks a significant milestone as the first successful white tiger birth at the facility after a six-year gap. Zoo officials stated that both cubs and their mother are in robust health under constant veterinary monitoring. To share this joy with the public, management announced plans to install a special live video feed allowing visitors to observe the cubs in real time from designated viewing areas.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWXNlZk5WeUFKUTVyR0M4dGtocGhGZTVsMkVxTW85RnNnVlVzektUMkU2cDdCQlk3Ulp2QnBTLVF6RVRfVTFoZUszTDljT2VZQ2RYemY1MlFqZ0hEekxqSUZRNFVhTXB0RXdDUTRhUXBJT0hJekZkYWp4OHFHYzh3ejJnYzJzNzdhanRraG0xcXQxN2NueUZRWkk2NFE3anloY3JsMVk5SFE3WnZvTG13Y2lNcUViR0pBcHd3SG42eXfSAcYBQVVfeXFMTmZWWVRCMmx6TWdjbTlMUDdjRHVTaVlFdy1GNFc1VmpnRjJQT2ZMUDMzdzZ2WXVacU85V3drWVJOcS1pRnVtTG1NMUFxc2M3U2VqWVNnY09menpMU1dUZWdPazNtTjFxSk94SVhUSlhZWlQ5Ml9uNHczcUtRdDBjNnRDUHAyX01zam9qaWlMR0JlYWhtbHJmQkpCU3I4RFU2Q0FMS0VncTczZWNjaXlwRTZVampNcVRtWHJjeDNQcHRTOFdwek1B?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Andhra Pradesh to unveil India's indigenous quantum chip, announce first exports to US and Europe - Moneycontrol.com",
+      "newsletter_summary": "The Andhra Pradesh government is set to unveil India's first indigenous quantum chip during a major technology conference in Vijayawada. Chief Minister Chandrababu Naidu will also flag off the state's pioneering high-tech exports to markets in the United States and Europe.",
+      "deep_dive_audio_script": "Andhra Pradesh is positioning itself firmly on the global technology map as the state prepares to unveil India's first indigenous quantum chip. Chief Minister Chandrababu Naidu will officially inaugurate the landmark innovation during the Quantum Leap Day conference in Vijayawada. Alongside the chip unveiling, the state will announce its maiden high-tech exports of advanced quantum systems and cryogenic wiring to major international markets in the United States and Europe. Industry experts view this milestone as a massive leap forward for domestic deep-tech manufacturing and research capabilities.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMmJtV2xZcU5LWWRPWWo4ZDNUVmZRLUpZXzgwRFVodjBfRzhIWHFtQVdEUVZBTlhXdFdHaXFJajlsYjZhajd5dS0wUW5LdGFMYk5ncTVwT1c1ekJHbFJJVmoyWWNFTDUya3I2RjE5ZUtrZnlsOURhOE1tdHRDZHpPVENSUTJiNjdIS2FXS1pKYUxYOERHcXF3SzJyOVJRblpnMUs3N2F6MTZxZGpQck9yd1V4bGhDaHc5Tmx2ZTN3TEhoUFBHXzFUNnBIWXdJLWhMT2dYQzk1V05qekpaSlHSAeMBQVVfeXFMUDdNdTFkaE4xN0hRWWozeXpvX3RMY2lMRWtUc0xQd3ZNTVh2VnZzX1FSdVE0SnFDZFVQYTJTa0pDM1VzRURkcWhqSEtMdzYtdE1naVdWN3VYMUdYVTBNTm0zWW5XZGxkS0RXdDU4Wi1UdEJrRWNNQTYwck02S1dxTTZFelpzR1BsNlQwd05wZ2dfWGdjT0FjeERtNkU4dmlUZ2UxUzJ0RDVDREhjaDBESnA2R3Y4Tmh6MVVzNWI2RjJacGNlRHg2c0hQNWNCOTBMQUJwal9TWTRiMHpLTm11ZVpESG8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "Fitness & Health",
+      "headline": "Middle East respiratory syndrome (MERS) - China - World Health Organization (WHO)",
+      "newsletter_summary": "The World Health Organization confirmed that China has reported new cases of Middle East respiratory syndrome coronavirus, marking the country's first infections in over a decade. Health authorities recorded three confirmed cases, including one fatality involving an underlying medical condition.",
+      "deep_dive_audio_script": "Global health authorities are closely monitoring a fresh health update after the World Health Organization confirmed new cases of Middle East Respiratory Syndrome coronavirus in China. This marks the first time China has recorded MERS infections in over a decade, with three confirmed cases including one tragic fatality. Officials noted that the deceased individual suffered from pre-existing chronic medical conditions. National health agencies are conducting thorough contact tracing and reinforcing screening protocols to prevent any wider transmission while international health experts evaluate containment measures.",
+      "source_name": "World Health Organization (WHO)",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiLXRMaGh5OFVFWlRkR3BzVjZkZzI1OS1tOV9ReXlyVmZKNjJ5NkM3aTdoVU4xaW1vWFZUV2RfaU00T1FoVm9XbHl2Ty16TklRWlRPazl3V242aGNtNjZjVHJzZnktVkV0OGNqaG5kZl9WZDA5WkJNYk9n?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim - Al Jazeera",
+      "newsletter_summary": "Malaysia's unity government faced a severe political crisis after the key Barisan Nasional political coalition officially withdrew its support for Prime Minister Anwar Ibrahim. Ministers from the coalition lost confidence, citing disputes over leadership changes within the alliance.",
+      "deep_dive_audio_script": "Malaysia's political landscape plunged into uncertainty today after the Barisan Nasional coalition formally withdrew its backing from Prime Minister Anwar Ibrahim's unity government. Leaders of the key bloc stated that several ministers lost confidence in the current administration following internal disagreements over leadership succession plans. This sudden defection strips the Prime Minister of his parliamentary majority, triggering urgent political consultations in Kuala Lumpur to determine the immediate future of the government and potential snap election scenarios.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNazJ3UmZmUWxRZVlMYzFEWHNpVl85b0xaQi1Td01fblBpSUVqMGNBc21WSHQ1R1ZYcHdlZE1wQkdNdFY3UkRIbGktZGplZ3ZSNHJiY09OVmVheENfYVpGTEtmdTlGMUFnTThael80R25iM1V6ellsMWFRTVlHbm5EendnUFJIRktSRGQ2ZDdlelBNTzZuZ2VyY0F3SXlOUjdSWEJzV1RlWmN0NW82ZlHSAbMBQVVfeXFMTW0xaHd2M2FpcGI2bEFZSVpOUzZlUkdfclFiYlp4Zjg3blZ1N2xVSFZ6c1U3bU5GYzRDUl9HT2Q5eElzZnlaX2ZRdnAtcFJGYmVQMWZ0N196YzJ1UWNVMFA0aGdyZXI3Mkl6QzIwS3pMV0xVOGtLcm5MM1phbkx3YzJETjViYkRZZ05KLWRQcDlFenM1dGVBTDkzQktueDZYMndMYkdrcHVaWG4yUmQzNlFKdVk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "In Christmas Surprise, China's New Stealth Jet Takes To The Skies - NDTV",
+      "newsletter_summary": "China surprised defense analysts by conducting flight tests for a brand-new single-engine stealth fighter jet in Guizhou. Aviation experts noted that the aircraft represents Beijing's fourth mystery fighter design developed over the past two years.",
+      "deep_dive_audio_script": "In an unexpected holiday development, defense analysts reported that China successfully conducted flight tests for a brand-new single-engine stealth fighter jet. Spotted over Guizhou province, the aircraft marks the fourth mystery fighter design unveiled by Beijing over the past two years. International military observers are actively examining the new platform to determine whether China is developing a lightweight tactical stealth fighter comparable to western fifth-generation carrier aircraft. The secretive test flights underscore rapid advancements in domestic aerospace engineering.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFo2NzJZeTZWamQyZ2JJdURacDRWNDhzVWlFemwyc0hKeGNNdTBnS3drN1FWTkZScGJ1SFVBZUc3bFd3NHlfT1NscldNRzg1UGFmWE1fa0JycEpLVGNYWjliOUNhUmRnWVdQX1dJTjQzZEJ6R0pLcFZPX0tPX3JRcWtIbzlCeFBoS00ydXB5RHVGOWhyM3JrdFNyVGtkaWlaV1Y5akQ5UUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "174 ships turned back: US tightens naval blockade on Iran as USS Levin patrols Arabian Sea - Gulf News",
+      "newsletter_summary": "The United States military significantly tightened its naval blockade on Iran, reporting that forces have redirected one hundred seventy-four commercial vessels and disabled several ships attempting to breach restrictions. The guided-missile destroyer USS Levin continues active patrols in the Arabian Sea.",
+      "deep_dive_audio_script": "Tensions in West Asia heightened further as the United States military intensified its naval blockade targeting Iran in the Arabian Sea. Officials reported that patrolling warships, including the USS Levin, have successfully redirected one hundred seventy-four commercial vessels while disabling several other ships attempting to breach maritime restrictions. While humanitarian cargo vessels continue to receive clearance under strict oversight, the aggressive enforcement strategy is placing immense strain on regional naval resources and escalating geopolitical friction across shipping lanes.",
+      "source_name": "Gulf News",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmVDbHFpVE11V1V1bG9BS0hLOEJRMzYzdTVvUTY4eDRtS09NZVpOSjk0RU9vZDAyeTlvYTVTNGpwcVgxMlVXNjBWZE5mbnZmcGdQVzJzYmdwS2dpaGdIaVNEcGJOMGo0UnF5YlpTTHZ4Z3Nyc3U0cDlMVzVFVGE5TzFMellhLXhVMHZ1UXc0UVVoZjRuZ3ZsYWhiVVlfQnhBQmpvZDA5ZXhSUExtYlpOVF9QUzkxby0tRkdfYXkycTd5X0dPX0Uwa0RWQ1A4d9IB4AFBVV95cUxPQTdPSFNjRlBkYXZoTi1rN21PeGczWVJDaHJCTk4ybERpMEhWRGNGZ3BUWF84Z0JLdERGMjVoOVB5WFYtTFJCS1JiSW95MFhJczN5MDJCYk03anN5VzRJUzNXNnZfRFoxc0MzZkxXM1UybjBXemZLWmd2am9HLWVLS1ZLTGQ5S1BfVlZrelRfbDROUXFDSG5wVVJDZ1RZWGhjQklPOGVzREt2OUZPaEZ1NXh6WWY2bHg5ck9TVDFhS3JUTXpvOVAyVDByTFhGY1hMdzJjWkt6RzEzd3pCMmZqeg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Stock Market Today Live Dec 21: Market rout continues as Sensex drops 500 pts, Nifty below 25,550; Adani Enterprises, Dr Reddy's lead losers - BusinessLine",
+      "newsletter_summary": "The Indian stock market rout deepened sharply as the benchmark Sensex plunged over five hundred points in early trade, dragging the Nifty index below twenty-five thousand five hundred fifty. Heavyweights including Adani Enterprises and Dr Reddy's led the market losers amid rising crude oil prices.",
+      "deep_dive_audio_script": "The bearish rout gripping Indian stock exchanges intensified today as the benchmark BSE Sensex tumbled over five hundred points during early trading sessions. The broader Nifty index breached key psychological support levels, falling below twenty-five thousand five hundred fifty points. Selling pressure was broad-based, with major corporate names such as Adani Enterprises and Dr Reddy's Laboratories leading the list of losers. Market analysts attributed the persistent downturn to soaring crude oil prices globally and cautious sentiment among institutional investors ahead of year-end portfolio adjustments.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWDVtNEtjZmJQVFJSRk4yZ0R1anVTUk84RHRaaHFrazRyT1FPcUlzd0M2TWNsWFFISElpeGJoLW90dlNscjlwZ0JTbWpGbVRBVlZ3SjQ2UXlDZ2cyZEFUZGhHVnRDLWF1elJvZkNMX2p5VW03OU5ZdEhYZzc1dUxLMFlSSkxScGxNMDVqcmtUZm1CMnZnNHdudEVETmZtUjE5SGFnY3hMVVZ0WHdMOUVpeU93M2IxREYxek9uZnZHR3lmV2JPU3ZZSFVn0gHQAUFVX3lxTE11dVhBV1MzMXA4MFBheEFUWlhKTzhTbldMbmpPcjVXM3JqNkFVN2dsaUQya2RSdDNyRlhVZlJjaE9uaTEweTIyMlNCZDk5U2hYOHEwOU5EeDJYZjlITnQwWFZYRzRpUHJoUjJlc0hNRXhJUUc1UXg4cVFWekZnVUNZNGk1Smg5cU1KNjBxYk41TWd2SkMzMS1mbnBGcGltQlpKeW96M012TXNGcXdEbDBCSktBRVpGVUl0dVVla2pDSTFDYXBJWlNwanRETllmVEY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Tata Sons may induct Chandra as additional director if AGM deadline missed - The Times of India",
+      "newsletter_summary": "Tata Sons is considering inducting N Chandrasekaran as an additional director to avert potential leadership deadlocks if the upcoming Annual General Meeting deadline is missed. Reports indicate that Chandrasekaran will not automatically lose his chairmanship despite looming timelines.",
+      "deep_dive_audio_script": "Tata Sons is actively weighing contingency plans to secure leadership continuity as the December thirty-first deadline for its Annual General Meeting approaches. If procedural delays prevent a timely AGM, the board is reportedly prepared to induct N Chandrasekaran as an additional director to prevent any governance vacuum. Corporate observers clarified that Chandrasekaran will not automatically forfeit his chairman position even if procedural timelines stretch, ensuring stability at the helm of India's largest business conglomerate.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOU84SUh5eUJrQ3ZvY0JWSDBYWjh4dnJJTnNNcGktVXhLMmloOVRNdUU0M2RjbW9TUjg1X3hndEdjTURmZkZfc3QyVmo3ODEweTZkS1EzbDNzOWdlR3Z4WFB1ZnpMdVFBbFRZakFWM0dPUFp2UWVabnI4ZEwyQ0dfWTBOMXk5b2drc3BUc0JlNTF4TjFSeE5Ec2RHWlVKcThRZ1d3UkpJVHdqRU10bU12b2JSNEMwOVJGSng4bUJ4SWFrcWVsRjZBR2xkaTdEZjB3NUhzczRFZmo5MTJCNnh6TlRRbWZTOU5vOFBoQXdKQWwtdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Sagar Defence IPO puts top fund houses in a spot over conflict-of-interest issue - Moneycontrol.com",
+      "newsletter_summary": "The upcoming initial public offering of Sagar Defence Engineering has sparked intense regulatory debate, placing top mutual fund houses in a difficult spot over potential conflict-of-interest concerns regarding pre-IPO valuations and massive investment gains.",
+      "deep_dive_audio_script": "The primary market debut of Sagar Defence Engineering has triggered serious discussions across financial circles regarding conflict-of-interest guidelines for top mutual fund houses. Reports highlighted how early institutional investments worth thirty-one crore rupees grew exponentially ahead of the upcoming thirty-four hundred crore rupee public issue. Market regulators are examining whether fund managers complied fully with disclosure norms and governance frameworks, casting a spotlight on pre-IPO allocation practices as primary market activity accelerates.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS01SNkZnRXBRX3BlQlpIZlhSblA5UXF0UHZGTFVyRW5wcFN5ZTNsaXZCS2VPUFdNTGJLNE1VZTlIbHJaRldJZS1Objk1TUdRSHl2ZGFuaHV5MjZ5QXltbUUwNXhzTEZvVURVRjVPTHJzRFRGNFV0cTY1QWVJN1hoRWxVQlcwSzBfd3QtWm5TdnlMUWtPYVA3QVVCLWZYbEdQaUsyVkRUZzN3MGdGQzkzV01aODNSd29zLWZIdC10RXJIOENBN25SYW54UGZIaDVZQndUMjBTQmfSAd4BQVVfeXFMTlZyOW16ZUx4NXV1eS1wRG9udmlCWGJWMUZhNnVoUE0yWjBqZmc1NUdWVUVaTGhhNnY0MXJyazFMNkZGckJGQ3JlV3MtcVFIZWd3dFZzVEZwUl9rMF94VWswd1FsWGdPZGt0Y282UTljUDZOdUtsNDJZdXktYW0xalIxbWlLQmIxNTBqVDVFUlJIX19sZUh4c2V6WHgtNFd4VFM2TTNpOGNSS2M3RXhBWnpLenNBZFpGclhleDlJUHVlNWtxRy1JYlMxRnJPaEVyRmRzTWRSMkVNaG9lRnpR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031 - Reuters",
+      "newsletter_summary": "The Australian government projected a significant twenty-five percent decline in iron ore export values, estimating totals to drop to fifty billion dollars by the year 2031 due to shifting global steel demand and market corrections.",
+      "deep_dive_audio_script": "Australia's economic forecasters released projections warning of a substantial twenty-five percent drop in the nation's iron ore export earnings over the coming years. Officials estimate that total export values will slide down to fifty billion dollars by two thousand thirty-one. The downward revision reflects softening international demand for steel manufacturing raw materials and anticipated increases in global supply capacity, prompting mining firms to re-evaluate long-term capital expenditure strategies.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXY2Mk9nX3FjWEp4NVEyb25pZ1c2T2FvNjBWUElaRGppWWVhSzJicENfNHVjRHl1UDhBS1lFTllRM1VwUGdyTExiYXEzM3RsbFVXQ1BwUWt4TnFSQmstaHFvazlpZFZUMVE0UmRKaHhycGtkRVlMdFlWSjhlaFU2LVowVkFiQTJmT2lRYVRIMEZucC1tZzdTdkR1Y0h4bU1PN0pLSjRzNkVIZnhsMjJhLWRqbVpjV28?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "South Korea says it held no talks with US on troop withdrawal or cuts - Reuters",
+      "newsletter_summary": "South Korean officials firmly stated that Seoul has held no official discussions with the United States regarding potential troop withdrawals or force reductions on the peninsula, following recent geopolitical debates over defense cost-sharing.",
+      "deep_dive_audio_script": "The South Korean government issued a formal clarification today denying reports of any bilateral negotiations with the United States concerning troop withdrawals or military force reductions. Seoul's defense ministry emphasized that no such proposals or cuts have been discussed, despite ongoing debates surrounding alliance cost-sharing agreements and regional security frameworks. Officials reaffirmed that the joint security posture between Washington and Seoul remains robust and fully operational.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUlReGdiVnhQU1dHZDJRdTM0SnJmR0Y2QXQwcW1sR1RENDFMRHhsM09YT21CNnVrazU0YXVSUm9sdzJWNUozbXZtS0VBbEZ3ZkR1TFZKeXY0M3ZKQVdTTTFiLWxPTDl5OW5RNEItSTJaWG1zWUxiVFJtMkdKamttdnNGXzc3RmJQYUNURnRuRTkwRGFFLUxscC1YN2I0aWhrZmpYc3ZfR3NMTGtT?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
+      "newsletter_summary": "Two commercial oil tankers were struck by drones near Iraq's Basra ports amid escalating maritime attacks across the Persian Gulf. Indian authorities confirmed that twenty-one Indian seafarers aboard one of the affected vessels remain completely safe.",
+      "deep_dive_audio_script": "Security sources confirmed that two commercial oil tankers sustained direct hits from drones operating near Iraq's Basra ports, marking a sharp escalation in West Asian maritime attacks. The strike triggered immediate security protocols across regional shipping channels. Fortunately, the Indian government confirmed that twenty-one Indian seafarers serving on one of the targeted vessels are safe and accounted for. Naval patrols in the Gulf have increased vigilance following the incident to protect commercial crews.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Army captains, senior officers serving in BGB get magistracy powers for six months - The Daily Star",
+      "newsletter_summary": "The Bangladesh government granted executive magistracy powers to army captains and senior officers serving within the Border Guard Bangladesh for a duration of six months, aiming to maintain internal stability amid ongoing civil unrest.",
+      "deep_dive_audio_script": "In a decisive administrative move, the Bangladesh government has granted special executive magistracy powers to army captains and senior military officers serving within the Border Guard Bangladesh. The special authority has been sanctioned for an initial period of six months to help maintain public order and internal security amid ongoing civil unrest. Legal experts note that the measure provides military personnel with enhanced authority to address unlawful assemblies and enforce law enforcement decrees across sensitive zones.",
+      "source_name": "The Daily Star",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdkdFOHE0OEJpZUMtOVBHWFJYMFpPSmVOLWJmSFprZ19sclV2T2JzNXNyeExXWlJYTi1GRGFib2tHOHRqdHNod0JqRWhhUnNqR0RkbmMzMXpPa1hLeXhNSGN2YjBUV2FxT0dwX3VGWjNyYkJIVGhiMURFTkV4NGwzMks4NGtRYWl5VTdJS1JwYlBGMjg2cV9vcEJDZ0JjWmJrUV9HZS1nbnZHZUhvTnBjX3pzR3BQY1lST1p1QmdnalVaNFVSa1MxUS0yZW4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "US-Iran War : Two cars explode west of Tehran, casualties reported - The Indian Express",
+      "newsletter_summary": "Two cars exploded west of Tehran, resulting in reported casualties and the targeted killing of an Iranian technical specialist. Security forces and intelligence agencies have launched a full probe into the incident. Similar high-profile blasts have been reported across the region.",
+      "deep_dive_audio_script": "Geopolitical tensions in the Middle East took a dramatic turn after two cars exploded west of Tehran. Reports confirm casualties and the targeted assassination of a key Iranian technical specialist and his driver in Malard. Intelligence agencies have launched full-scale investigations into the security breach. This comes amid heightened regional conflict and ongoing diplomatic standoffs involving regional powers. Security analysts are closely monitoring the fallout from these targeted blasts, which threaten to spark further retaliatory actions across the region.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdkl1M1ljYUdSaHZEc0dRRGNOXzFObUZ0MWRxMmlsWW8xWVNQM1ZtRHNYWEh1RUVOb0JVWXBWNmZqeDhkTHo2LVFkc3ZnNW5nXzByeE9odGk4elF5bDZiM09YbjVVSVFoMlQ5ZTZwZnowTzV0RDNzNGFhNUptcG1SakNHSFpjZUNSRmdxSUJNaUhhLWl2ZWV2OHhnbkRkdG9VZXBnQjRERzZaekxKUEJGeG04ZWpyaFZKS0FZZ0FJVDR6cHhMLUJfLV9uejlRSWdCZG90R2gzQldmX25mcklqUGZUU3NvWVJySjBZRzBOZUnSAfcBQVVfeXFMT1FvR0huM1pqQm5iYmgyZjJTNjVkVnByTDFrVjU5RHZhS2hqRDFiRW44bC0xQ2RKcFdWWXpQWWd3ejhTbVVMaWFOTENMRTBHX0ZteVVkTzJlVTJ4VzFlU0ZuallkQmN1dE5tR0stUlhBaFQ2ZTBjZmhIVXpLdDFLd0xQRjlqVW5DQUhuY20wekJ4UEROMHd4c0g2WU1YSjgwRWVUbExVNkl3SThHZVBPZkc5QVVkVm90ZnRvOV9YWHotRWozTGNDbnUwZDFtVnFDaGFra29lajRualdZTjJtWkJ2OEduZUJOQ25PcjVfb0VPWklacFVwdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Unmarked boxes, pretend customers & replica servers: How Nvidia chips reach China despite US curbs - The Times of India",
+      "newsletter_summary": "Investigations reveal that advanced Nvidia artificial intelligence chips continue to reach China through systemic workarounds. Smugglers and intermediaries utilize unmarked boxes, pretend corporate customers, and replica servers to bypass strict US export controls and trade restrictions.",
+      "deep_dive_audio_script": "A new investigation has exposed the elaborate methods used to bypass US export controls and smuggle advanced Nvidia artificial intelligence chips into China. Despite strict regulatory curbs, illicit supply chains utilize unmarked packaging, fake corporate customers, and replica server farms to divert crucial hardware. Recent state department cables and congressional inquiries highlight a systemic, industrial scale diversion of technology. US lawmakers are intensifying scrutiny on officials and intermediaries as questions mount over how these sophisticated workaround networks continue to operate successfully.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOU0k4SmJoN1NnWU5VY1FNdFMwb2NqaGRPd2ZtNnRnLW1kV0k4eEhTRmMzU01nbEhYQ2ZOeDVEQW1EZTlQdUhtbW50a0Zra0oySktlUnFkU1ZpWjNVVDFaYlRkX2UwQXpsWmw2VjYwUkthSWZKekhqM2dZaGlUTEIxZW4yX2JjbU9nVWxZTzlBRm5NYXZuMlJrdjNGbUNBTDVvMnQ3TFFzLVo3X0xfZjlSd3lJZzlXMXNCN1ZpeFVDa3AtUjc1M1FwRWdMUGZPWjd1a1FUV3o5U1dXUWp5Ql9GWGFwV2RfZUlSblNRRWJlRW01Z0lqaEtvR0xJRUdjQmU4cnlQYk1meUFYOWJkZ3IycmtWNzR0REk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Ro Khanna To Enter 2028 US Presidential Race - Rediff.com",
+      "newsletter_summary": "US Representative Ro Khanna is preparing to enter the 2028 presidential race as a Democratic candidate. He plans to kick off a swing-state tour starting in Pennsylvania while positioning himself as a progressive voice willing to challenge traditional Silicon Valley interests.",
+      "deep_dive_audio_script": "Democratic lawmaker Ro Khanna is making headlines by preparing to enter the twenty twenty eight United States presidential race. Setting out a long shot progressive platform, Khanna plans to launch a swing state tour starting in Pennsylvania. Known for representing California's Silicon Valley, he has publicly promised to challenge tech industry orthodoxies and appeal directly to working class voters across America. Analysts note this early campaign launch marks the formal beginning of the Democratic Party's positioning for the upcoming presidential cycle.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMjZjV0RhWENNZTkxeXVtSGoyQU1RQ3RCYlNYTjlCMmZGUDdGMVJoMzJ5MXBaeWJMSmNpTW5PVVAyLUJFY0x5WlpqWXdHLVMxcFhLWE82WE1sME1rU1ZiUDJoUlVnQWFrUHNPNkNPcDFIdDg0a294TnZCb0pIVlFtcXRxeFlIZ2hvUi03OFU5WE16azEydnlUQXFUYkg3cjBLR19OeWhVSjN3bHZXUDQzOGNRazZ4WkpuUG85dWFDMU5XZm9nNWZj0gHKAUFVX3lxTE1mYlJ1YWRGVC16QVJvWVVKMUtmY1dsRnhNZXFvdUEwVml6d1RudkVhMnREWVV6OVZfSENWdHJ1UU00NXdQRnpycHUyV0tsOFFZc2dCTy1OVmN2SHRhdkJTYnFBOTk0R0VKTlJPR1dOSnpuZlBGd24wdEoxLV9kLTdGZS0yUnNJOElneF90OFNQVV9OMUxpLXlmRG9GS0FRazlwdlF1djdwU29qTWt0Mnhfb3hmZXlwbk9QN1ctcS0zaTJDcFVLdE9XVFE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Weakened but not finished? Lebanon grapples with Hezbollah’s future - Al Jazeera",
+      "newsletter_summary": "Lebanon faces deep political uncertainty as tens of thousands of Hezbollah supporters staged mass rallies in central Beirut. The demonstrations turned tense with sporadic gunfire resulting in casualties, amid an intensifying power struggle between the Lebanese presidency and the armed group.",
+      "deep_dive_audio_script": "Lebanon is currently grappling with a severe political power struggle over the future of Hezbollah following recent regional conflicts. Tens of thousands of supporters gathered in central Beirut for massive anti-government rallies, which turned violent after reports of gunfire left at least one person dead and several injured. Hezbollah leadership has vowed defiance with no limits, even as Lebanon's president pushes back against the group's influence. Observers warn that this internal friction threatens fragile stability across the country.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWEFLWXh3Sjg2QkdWM1hhNDBSQnB1ZGo1Z3RPNkYwNXRZMzBlMElydllEWV84clgxX19BdnlRbUtZUWZVM3dpN2U1Qm5VZWRubDQwbHJUODBfVF9Wb010MUJhbW9FbjhHN3VwalgtcTBKQzNqYkNIOWt5VXFac1Y4UTJkMVJ1QVRkWWliNjQwc3p5emJNWmRKVTZzVVhtY016M1M1SmJHUkpTbU3SAbABQVVfeXFMUHhvQkhDUDZaaTFmN2FoRmRQeDc4eG5sZFVMSXo4bmJ5czNPSFFVSFlUdVM0NUF4Y2pPY2NQVVBQMWlmQWhjNW9raTFGSlF3dzgyQU9hZzVhSk5Rb0trbHQtSFUyV0paZU5mQ1JMeTJZcC1obU00aklocy1kRDlJNDhHVmRtZFJWQzVPSVUtd0dJZ2xuZmtITzA4azRvYkhQaXBrOGlsa1dFWGZ5b043Q0g?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port - Reuters",
+      "newsletter_summary": "The Saudi-led coalition reported that Houthi forces launched an attack targeting a pier at the Jazan City industrial port. The strike underscores persistent maritime and territorial security risks along vital economic shipping corridors in the region.",
+      "deep_dive_audio_script": "The Saudi led coalition announced that Houthi forces launched a targeted strike against a pier located at the Jazan City industrial port. Military officials confirmed that the attack caused structural concerns at the facility, though emergency response teams quickly secured the area. This latest assault highlights ongoing security vulnerabilities along critical commercial shipping lanes and industrial infrastructure in the region. Coalition forces remain on high alert as defensive measures are reinforced around key ports and coastal installations.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 19
+  "new_stories_count": 25
 }
