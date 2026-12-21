@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-21",
   "date_label": "December 21, 2026",
-  "edition_tagline": "Morning briefing on Parliament winter session, West Asia tanker drone attacks, market selloffs, and international developments.",
-  "master_briefing_script": "Good morning, and welcome to your news briefing for December twenty-first, twenty-twenty-six. We begin with national politics, where the Parliament Winter Session opened today, immediately testing opposition unity as the government lines up eight bills for consideration over seven days while rejecting requests for a Christmas Eve holiday. In New Delhi, tragedy struck in Sangam Vihar as a DTC electric bus plowed into pedestrians and vehicles, leaving six people dead and over thirty injured. Across West Asia, maritime security fears escalated sharply after drone strikes hit two oil tankers off the coast of Iraq near Basra ports, though authorities confirmed forty Indian seafarers aboard remain safe. In legal developments, the Consortium of National Law Universities told the Delhi High Court that it will not proceed with twenty twenty-seven CLAT UG counselling amid mounting rows and petitions over exam answer keys. In public health, China reported its first MERS coronavirus cases since twenty fifteen, resulting in one death and prompting close WHO monitoring. In Bangladesh, authorities granted special executive magistracy powers to army officers and detained film actress Mahiya Mahi following social media posts supporting the Awami League, ahead of Sheikh Hasina's anticipated return. In the markets, Indian benchmark indices faced a sharp selloff, with the Sensex shedding three hundred seventy-six points to close at eighty-three thousand two hundred seventy-seven, and the Nifty falling sixty-five percent, dragged down by rising crude prices, state-owned banks, and pharma stocks. Tech headlines saw Microsoft Chief Executive Satya Nadella warning that artificial intelligence is accelerating cyberattacks, drawing comparisons to JPMorgan Chief Jamie Dimon's remarks on cyber expenses. At corporate giant Tata Sons, reports indicate N Chandrasekaran may be appointed as an additional director if the annual general meeting deadline of December thirty-first is missed. Meanwhile, hospital operator Narayana Hrudayalaya saw its shares plunge twelve percent following the sudden resignation of Executive Vice-Chairman Viren Shetty. In international affairs, US intelligence pointed to Russian involvement in a deadly factory explosion in Serbia, while Donald Trump met with Israeli official Gadi Eisenkot to discuss Middle East strategy, and Washington faced domestic opposition over potential military postures concerning Cuba. Finally, India formally handed over the BRICS chairship to China for twenty twenty-seven following successful sherpa meetings in Jaipur, and in international cricket, New Zealand pulled off a sensational Test match victory against Australia in Adelaide.",
+  "edition_tagline": "Global political tensions, maritime security alerts, and corporate controversies dominate today's headlines.",
+  "master_briefing_script": "Good morning and welcome to your Midday news briefing for December 21, 2026. We begin with Israel, where Prime Minister Benjamin Netanyahu is facing intense scrutiny as violent protests erupt, with critics suggesting he is leveraging the unrest to consolidate his political grip. Meanwhile, in Thailand, authorities have rescued 240 migrants from island camps, launching a major investigation into a human trafficking network. In Malaysia, political stability is under fire as a key coalition ally withdrew support for Prime Minister Anwar Ibrahim, sparking fresh speculation about snap elections. In the Middle East, French Foreign Minister Jean-Noel Barrot has entered Gaza, issuing a direct call for Israel to lift its blockade amid a worsening humanitarian crisis. Maritime security is also in focus, as the Indian government confirmed that 21 Indian seafarers are safe following a drone attack on a tanker off the coast of Iraq. In a related development, the UK Maritime Trade Operations reported that two vessels were struck by projectiles in the Strait of Hormuz. In the tech sector, a new report reveals that Nvidia allegedly used compliance shortcuts and workarounds to continue selling high-end chips to China despite strict United States export curbs. In Lebanon, Hezbollah has drawn massive crowds in Beirut, with leadership warning there are no limits to their ongoing protests. In Bangladesh, film actress Mahiya Mahi has been detained amid heightened political tensions, facing charges related to a July attack case. Finally, in the United States, JD Vance faced a hostile reception at a conservative conference, where he was audibly booed during his speech and responded by challenging hecklers to come on stage.",
   "stories": [
     {
       "id": 1,
@@ -685,8 +685,118 @@
       "source_name": "Cricbuzz",
       "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmI2WmMzbjhrRTlNd3lFR3dZQnRMM051alA5UkNma0ZxXzVOaGg4c29wTnUyTU9LTE9IQ2F0V3J1N1VNYjBGbXNtajlGcjhpSExFNHh0Z0hQNEJpbldUaS1ScFYyY3BoU3RhVUUxemFxMWE3ZmNjRWhuRWpSR3cybGdXZll3ZXpTNmpndlRMWGt1aFlFb3dLRw?oc=5",
       "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Netanyahu’s strategy: Turn violent protests into a path back to power - Al Jazeera",
+      "newsletter_summary": "Israeli Prime Minister Benjamin Netanyahu is facing intense domestic pressure as violent protests continue to rock the nation. Critics and political analysts suggest that Netanyahu is attempting to leverage the ongoing unrest to consolidate his political power base, while security concerns grow following threats against opposition figures.",
+      "deep_dive_audio_script": "The political landscape in Israel is becoming increasingly volatile as Prime Minister Benjamin Netanyahu navigates a wave of violent protests. Observers are pointing to a calculated strategy, suggesting that the Prime Minister is using the chaos to strengthen his grip on power rather than seeking a de-escalation. The situation has reached a boiling point, with the Israeli President meeting with key officials to condemn the violence that has spilled into the streets. Meanwhile, the security climate has deteriorated so significantly that opposition leader Yair Golan has been granted the highest level of security protection due to concrete assassination threats. As the government insists it will not surrender to the pressure, the divide between the administration and the public appears to be widening. This is a critical moment for the country, as the intersection of security threats and political maneuvering creates an unpredictable path forward for the current leadership.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOV9EWFJUZVJqZXl6RU1hU011TzdEdDV3M01NLUNjV2VqR1l1Ry11dERLN055VUt4TjdYX2x3V3JudHdwU0dybzlsMkNCdlRaM29JWFNjckFUWUI1RXJ3X3BaTXVpdU1NdWRUYVZyMTFSTHplaFRwLW5YSUVUMGRSZ2dYQ0s1bGFNOFlybnZtaDBLX243SEI3dk9HekxsWm5aa3ludFd4N3hIX0RKSnfSAbMBQVVfeXFMTXpfX3o2T1NPajBSdFJiLVdtU1pOY19RMnhUaUNid1RFa2ZOT1EyUFRQN3FQcTNoNFhEYmxaRjY5dTBZNU5GT2tQZGZfN2huVXlVRnpaa3A3emJ5TzNNbUMyQVJTYU11Q0JsWXlyZHlsMkxEYWE5N0hsUV9mTlVkVURZTi1GYkd2RUVUMk9qV1Fmd19CWUJzRGNuRjRPLVl4QVJzbkpmcTdNY0xlcVctVlpaUmc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Thailand rescues 240 migrants from island camps, probes human trafficking ring - Reuters",
+      "newsletter_summary": "Thai authorities have successfully rescued 240 migrants discovered in makeshift island camps. Police have launched a comprehensive investigation into a suspected human trafficking network believed to be operating across the region.",
+      "deep_dive_audio_script": "Thai law enforcement has launched a major investigation after discovering two hundred and forty migrants held in island camps. This operation marks a significant crackdown on human trafficking networks that have been exploiting vulnerable individuals in the region. Authorities moved in after receiving intelligence about the camps, leading to the rescue of the foreign nationals who were found in precarious conditions. The police are now working to dismantle the syndicate behind this operation, which is suspected of smuggling people through maritime routes. This discovery has raised serious questions about border security and the reach of criminal gangs operating in Thai waters. As the investigation continues, officials are focused on identifying the organizers of this trafficking ring and ensuring the safety of those rescued. The incident serves as a stark reminder of the ongoing humanitarian challenges faced by migrants in Southeast Asia and the persistent efforts by authorities to combat organized crime.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNUhpVkdScGI3UW9KYm1jTm03aGMzS2lkQkllNk01dnVaU0lpLUk2MHp1Q1FDd1AtVVlQdndpTHVtRC1Jd3V6XzBoVENoYjVtZlVNWkY5cmF2eWR2M1pxQUxfM200UVpFZ0Y5eUd3eVdNNUp3R29LbFI0aXEwRnhfTnVvNzNtM0ZlMFRMTGFMa1Z5Rnp2azVRaVU5eWhteHhmdEJPVkRRNW9hWnBzblB3OC1GeEM1MEdGdnFvbklrem1KUm51VWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Malaysia headed for snap polls? Key ally 'loses confidence' in PM Anwar, withdraws support days after his - The Times of India",
+      "newsletter_summary": "Malaysia's unity government faces a potential crisis after a key coalition ally, Barisan Nasional, withdrew its support for Prime Minister Anwar Ibrahim. While the Prime Minister maintains that his government remains solid, the move has triggered widespread speculation regarding the possibility of snap elections.",
+      "deep_dive_audio_script": "Political uncertainty has gripped Malaysia following a significant shift in the ruling coalition. Barisan Nasional, a key partner in the unity government, has officially withdrawn its support for Prime Minister Anwar Ibrahim. This development comes as a major blow to the administration, which has been trying to maintain stability in a polarized political environment. Prime Minister Anwar has publicly stated that his government still holds a comfortable majority and is capable of completing its full term. However, the withdrawal of such a critical ally has naturally fueled intense speculation about the possibility of snap polls. Political analysts are watching closely to see if other partners might follow suit or if the Prime Minister can successfully navigate this challenge to his leadership. The coming days will be crucial in determining whether the current government can hold together or if the country is heading toward an early general election.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNa0UyeXgxU0FqYjduVEpLRnh3ZGVwaURGZ3lTN0l0WEpUR2JOWktZemFLeFV5N1RWd1drZ2RGcno2ZDdWMzY1blhBN1p0NmNHby1aZ2l2ckRBck9EVG1fWmdaLW1CT2RITFB6cDVmTFBqWnlCTldrMEY5OW1EUk1KdWRyUlFYN2xHSVNRRVE5TzB6RDRtN25DemRPVUwtUENUV1A4TnhyY1dNVGhuU0NqSHRhZ2Rpd1JETEVrbHBRRTNhTnZGcTFiNGJZTWIwcHBoa05FU0NjZktSZFpMVWVSOV9iQzFVaUc0SzNLbzJPMUl2N3hJYnlkeENQVVNic2VoU0FVbzlJVVpzN3JTOEhGamxxNTdpek1uQW5wR2s4ZVd0eE9aRjFGVFRkemxLQXNpdUFSaDI1TQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "French FM enters Gaza, calls on Israel to lift blockade - Al Jazeera",
+      "newsletter_summary": "French Foreign Minister Jean-Noel Barrot has entered Gaza, marking a rare diplomatic visit to the territory. He used the opportunity to call on Israel to lift its blockade, citing the severe humanitarian crisis and the tragic death of a child due to hypothermia.",
+      "deep_dive_audio_script": "In a significant diplomatic move, French Foreign Minister Jean-Noel Barrot has entered Gaza, becoming one of the few high-level international officials to visit the territory since the conflict began. His visit comes at a time of extreme desperation, underscored by the tragic death of a thirty-eight-day-old girl due to hypothermia. During his brief stay, Barrot issued a firm call for Israel to lift its ongoing blockade, which has severely restricted the flow of essential aid. The humanitarian situation in Gaza is reaching a breaking point, and the French government is pushing for greater access to provide relief to the civilian population. While Israel has maintained that it is managing the crossing points, the international community continues to pressure for a more robust humanitarian response. This visit highlights the growing urgency for a ceasefire and the need to address the catastrophic conditions facing families trapped in the region.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSzVwSllqd0dOc3phejV4YzBjbktQZ0lNeEw2dzNheVB5NEh0WlV1MEhnM2hHUzdudUlna3podmZ3SGlGLVNabktlZTl3aEtOdGxUTHRHMHpjSExWY3BwMkgzTUhfVk1BRWJKWVBvQ0tuakg4MGJGeE91c1NjWTMwOXRWQThJU1oweW14MEFSS3dESWZzOGY2QTkybXZBV1pxVnJaN1dUYzDSAa4BQVVfeXFMUEoxODlIbjJzcTJZQmNQZnR3ZjdlbTlWYnJ0Njc3TF9ZQkRNaDd1dk5NUmFaYWFLenRQc2RHUUhxc204WGNZN2FFY2pDSkw2aVlPNy1iYVdxdjNuRFB3VG83ZDMyMUZ3WHNKTF9KbmZaNG1mbGNZVjJUaDBtQUdFelo1dndZbXdVMXR1VldSVTF4emhfV3VyMjZhTU54REJMbU1TVDhNTG51Q1M2c2RR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq - The Hindu",
+      "newsletter_summary": "The Indian government has confirmed that 21 Indian seafarers are safe following a drone attack on an oil tanker near Iraq. The incident is part of a series of intensifying attacks on maritime vessels in the Gulf region.",
+      "deep_dive_audio_script": "The Indian government has confirmed that twenty-one Indian seafarers are safe following a harrowing drone attack on an oil tanker off the coast of Iraq. This incident is part of a broader, concerning trend of intensifying attacks on commercial vessels in the Gulf region, which has put maritime security on high alert. Reports indicate that two oil tankers were struck by drones near the Basra ports, raising alarms about the safety of international shipping lanes. A total of forty Indian nationals were reportedly on board the targeted vessels, and the government has been in constant communication to ensure their well-being. The Ministry of External Affairs is monitoring the situation closely as international authorities work to investigate the source of these drone strikes. This event highlights the persistent risks faced by merchant mariners in volatile waters and the ongoing efforts by India to protect its citizens serving in the global maritime industry.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOEI4MDlNd0g1bTZVdFhYNl9mOExWdGdYTEJDRmNfektqamYtdGdUOUdOQ2UwMWxKSHA1c2hOMGhYSS00LVFtRHFHaGpKMWU4bzdaSW5UZ0tvNDNpNjBsbnhGc3dnSGVMcWUxelJMd0JoQ1FCdHVNQ3BNYklDUGxTSU5sandjM2RLcmF2WERZeWR1bmVibGxUWkRnYjhLRk8xVmNkeHZ6YmwxbkRqb21nV25xS3ppb3VQRDRGRDlB0gHEAUFVX3lxTE43b3psY1BqbGExS2dsRFlTeG1tLWx2Ym1nWXNEdjViNmFlVWdybFptdG9fWm9vcXJwVWZDcHZuOEEwVGhidXJwR1h6VTI4bGdBQmppZFZhdVlFVmRSa2lpRHZBQVYtN055V2RPWng0Yzl6eEs3RGQ5TEpYQUxuYmw5WHExUHkwY1JpNXNmc3dnWGxrWS1ENWVROGVlRGJ5NGVSZDYzVkRRM2dtYWk1c1pBZkstRm5ZMlVFaXF1WTUzdUxla0Y?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 68,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says - Reuters",
+      "newsletter_summary": "The United Kingdom Maritime Trade Operations (UKMTO) has reported that two vessels were struck by projectiles while transiting the Strait of Hormuz. This incident follows a series of similar maritime security threats in the region.",
+      "deep_dive_audio_script": "Maritime security in the Strait of Hormuz has been compromised once again, with the United Kingdom Maritime Trade Operations reporting that two vessels were struck by projectiles. This vital shipping artery is a critical choke point for global energy supplies, and any disruption here has immediate international consequences. The UKMTO has issued warnings to vessels in the area to exercise extreme caution as they navigate the strait. While details regarding the origin of the projectiles are still being verified, the incident is being treated as a serious security breach. This follows a pattern of heightened tensions in the Gulf, where commercial shipping has increasingly become a target for regional actors. Authorities are currently assessing the damage to the vessels and the safety of the crews on board. The international shipping community is now bracing for potential further disruptions as security forces heighten their presence in the area to prevent future attacks.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds - WSJ",
+      "newsletter_summary": "A new report suggests that Nvidia utilized various compliance shortcuts and workarounds to continue supplying high-end chips to the Chinese market despite United States export restrictions. The findings have sparked a debate regarding the effectiveness of current tech export controls.",
+      "deep_dive_audio_script": "Nvidia is facing intense scrutiny following a report that it allegedly used creative compliance shortcuts to maintain its presence in the Chinese market. Despite strict United States export curbs designed to limit China's access to advanced artificial intelligence hardware, the company reportedly found ways to keep its chips flowing to customers. The report details methods such as using unmarked boxes, creating pretend customers, and utilizing replica servers to bypass regulatory oversight. This revelation has ignited a fierce debate in Washington about the effectiveness of current trade policies and the ability of tech giants to circumvent government mandates. Critics argue that these actions undermine national security objectives, while others point to the immense pressure on companies to maintain market share in a competitive global landscape. As regulators look into these claims, the incident highlights the ongoing cat-and-mouse game between tech innovators and government agencies tasked with enforcing export controls in an era of rapid technological advancement.",
+      "source_name": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 70,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Hezbollah draws massive crowds in Beirut, warns of 'no limits' to protests - watch - The Times of India",
+      "newsletter_summary": "Hezbollah has mobilized tens of thousands of supporters for a mass protest in central Beirut. The organization's leadership has issued a stern warning, stating there are 'no limits' to their ongoing anti-government demonstrations.",
+      "deep_dive_audio_script": "Tensions in Lebanon have reached a new peak as Hezbollah mobilized massive crowds for a protest in the heart of Beirut. The rally, which drew tens of thousands of supporters, was a clear show of strength by the organization. During the event, leadership issued a defiant message, warning that there are no limits to their ongoing protests against the current government. The atmosphere in the capital remains extremely tense, with reports of at least one fatality during the demonstrations. Hezbollah has made it clear that they have no intention of handing over their weapons, further complicating the political landscape in a country already struggling with deep economic and social crises. As the protest movement continues to gain momentum, observers are worried about the potential for further violence and the long-term implications for Lebanon's stability. The government is now facing a significant challenge as it tries to manage the growing unrest while maintaining order in a deeply divided nation.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd1EzVm9fWHhYQnd0bzVGOTlNSGFKT3N5VlBNZnZpQTBzcDhQa0N0b0JjNkdoSkxzSlZMZzlQWEZaOW9fNnBQQjR1cVNrWG5OSXppLTlmUUJGQmRUZXBTT1NtTGdsa1FtTDd1VkZoeFJfVzMwLXVJM3hrTDBpOUtXMklTbVk3SDh4czFDVFhCUGpmXzZXYkNlY3pURHBGVGNKQ1U4NHZKVVNFY2o1Qm52WUY1ODBYUkh6dVRaRHEzWDUyck9NV1dRajhEbzJ6RXVEQS1PNzFrX1p1SUw0NkRwMTFFN3hvZUNCXzBIVTlR0gHzAUFVX3lxTE5Bd1NRM2s1eG9BX3h0dVJYa1Y3ZjVRSmcyWHNYTFNjNjhHZ21pUjRqWFh1NV9nbTVGTG9DSGZCNkZVa1F4bHZWdEg4OFJOTVVBaXh6LU1ueUIxdnpSaHBGRjNaUHVfZ3ptNXAyeV9jaUNNMm9iQTNUMVlyZjZHdkhJb0h3WHF2MVd1MThDdDFZc20xeEQtNDUyVGZrTnRyeF9SVHpHbFlFb3VPN1RGT1I1enM4WjRCdFFyQVUzVmJ1cmVaR2FVbU5HWXVtdE9UX3o4bmxZdERsaVhKc3lMSGZMVGVTSU05X1dOVUxPMDQ1bldkWQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 71,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Bangladesh detains film actress Mahiya Mahi amid political tension - ANI News",
+      "newsletter_summary": "Bangladeshi film actress Mahiya Mahi has been detained by authorities amid a period of heightened political tension. The arrest is reportedly linked to a July attack case, with allegations that she hired cadres and supplied weapons to suppress political movements.",
+      "deep_dive_audio_script": "The political climate in Bangladesh has taken a dramatic turn with the detention of popular film actress Mahiya Mahi. Her arrest comes amidst a period of intense political instability, with authorities alleging her involvement in a July attack case. According to official reports, the actress is accused of hiring cadres and supplying weapons to suppress political movements, charges that have sent shockwaves through the country's entertainment industry. Mahiya Mahi, who has previously expressed support for the Awami League, was taken into custody and subsequently sent to a five-day remand for further questioning. This development is being viewed by many as part of a broader crackdown on political dissent and those associated with the previous administration. As the legal proceedings unfold, the case has become a focal point for the ongoing tensions in the country, highlighting the intersection of celebrity culture and the volatile political landscape in Bangladesh today.",
+      "source_name": "ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGJZUEs5YnlLOVlUVlhsbTZEWXdTWGFpWW10UGttSWU2b0hRcWMzMFlRSlRBTGlGQm9JV3p4bVZ3Vy1oZ09lbFY2cVg3dDRiZlVSeElySEotR3c5ZkxBV21hOXlJTXc4Zjd6WnZrTHdOZDAxV0J5aTd4dUZ3MXVxLTh3Y01aX2RuVXJ4cUlOY3Y3WVRLUE1MeEpIang4MHVKdXdhUlllcG5tenA0R185V3hJMkswY0dFaTZxQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 72,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "\"Get Your A** Up Here\": JD Vance As He Gets Booed During Speech - NDTV",
+      "newsletter_summary": "United States politician JD Vance faced a hostile reception at a conservative conference, where he was audibly booed during his speech. Vance responded by challenging the hecklers to come on stage, highlighting the internal fractures within the Republican-MAGA coalition.",
+      "deep_dive_audio_script": "In a tense moment at a recent conservative conference, JD Vance was met with a chorus of boos while delivering his speech. The incident, which quickly went viral, saw Vance lose his patience with the hecklers, famously telling them to get their asses up on stage if they had something to say. This confrontational response underscores the growing fractures within the Republican-MAGA coalition, as the party grapples with the fallout from recent midterm election defeats. The reception at the Turning Point event suggests that Vance, a prominent figure in the movement, is facing significant pushback from segments of his own base. Analysts are interpreting this as yet another sign of the internal strife that continues to plague the party as it tries to define its future direction. As Vance attempts to rally support, the difficulty he faces in winning over his own audience highlights the challenges ahead for the party's leadership.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWDJiUGN0bWp4VVFFb2NfSzRBRlpGbi1mLWJxSHYzOGdBYk84bWlza2x2QUE2bWFQVXZUY29KRjdZSGNpVGZNNEhMdDhKRjFyUk9wVC13dUN3OGoydVJ2OVE4T3JkaE44Q2VYYWFnMWNyaTVpb1pMTENTODhObGFabFhsODRrekxnYXdKLTk3NTdvWTVSMXg4czlSSzREbkdEVGxCNzFocW5zZDk2TXdUcTUtQURubGpyNVlBcHk2NWY1NFRUVDc0THhYOFRJUm9XeldFOGtxUXI2NVlpOXl6akZ5b2piN3h4eHc2NHRR0gH2AUFVX3lxTE05XzE2LXlkNUN0dE1qc3pOTUxXRFV4S094akUtQnhxRjdORDVwYk5JSmxUS3hDNkpiTkdocHhJdVMwUVVaTUFjcER0enBzcE0xYU9TYThSSElYRG1Ndno1cmFCbXY4XzU2dkx6MGFMTDBrWFlSNVFuc0o3cTB3LW1yZFVwTHRMVkpmcnVlYkZ1a2ZYTzltN1hrN0Jabm80Zzl6anNsNFE0YmI4Sk9OVUtEWE14Uk01dlZyS01mRnVIb0VjdnJWdi01YXFTdEI2ckY4bndidkRaSDJpUThRUENjeWZreHVEdGZqRmFOdFlCdldudU56UQ?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 18
+  "current_slot": "Midday",
+  "new_stories_count": 10
 }
