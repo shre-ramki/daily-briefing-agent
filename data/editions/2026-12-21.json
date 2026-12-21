@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-21",
   "date_label": "December 21, 2026",
-  "edition_tagline": "Morning briefing: Parliament adjournments, national political developments, major corporate moves, and global security tensions.",
-  "master_briefing_script": "Welcome to your morning briefing for December twenty-first, twenty-twenty-six. We begin with Parliament, where both Houses faced brief adjournments following intense opposition protests demanding discussions on Scheduled Tribes communities. Meanwhile, political sparring intensified as the Congress party dismissed the FIR against Sonia Gandhi as petty politics. In Gurugram, tragedy struck at the ILD Greens Society as a massive high-rise fire forced residents to jump, resulting in fatalities. Recovery operations at a collapsed Indian coal mine faced severe delays due to flooding, while in Israel, Eisenkot vowed the government would not surrender to violence following violent anti-government protests. In Bihar, Rabri Devi and Tejashwi Yadav pleaded not guilty as a court framed charges in the IRCTC scam case. On the political front, Prime Minister Modi criticized the opposition for parliamentary delays. In southern wildlife news, two rare white tiger cubs were born at the Chennai zoo after a six-year gap. Andhra Pradesh announced plans to unveil India's indigenous quantum chip and begin global exports. The WHO confirmed MERS cases in China, and Malaysia's Prime Minister Anwar Ibrahim faced a major political crisis after a key coalition withdrew support. China also unveiled a new stealth fighter jet. In the energy sector, the US tightened its naval blockade on Iran, turning back one hundred seventy-four ships, while two oil tankers were struck by drones off Iraq, and Indian seafarers were confirmed safe. Stock markets continued their rout with the Sensex dropping five hundred points. Tata Sons navigated leadership timelines regarding Chandrasekaran, and Sagar Defence faced IPO scrutiny. Finally, Australia forecast lower iron ore export values, South Korea denied troop withdrawal talks, and Bangladesh granted magistracy powers to border army officers.\n\nTurning now to global developments, tensions in the Middle East have escalated sharply following reports that two cars exploded west of Tehran, resulting in casualties and the reported assassination of an Iranian specialist. Security probes are currently underway. In a separate defense update, the Saudi-led coalition stated that Houthi forces launched an attack targeting a pier at the Jazan City industrial port, highlighting ongoing regional security vulnerabilities. Meanwhile, Lebanon is grappling with the future of Hezbollah as tens of thousands of supporters staged mass anti-government protests in central Beirut, leading to sporadic gunfire and casualties amid an intensifying power struggle with the nation's president. In technology news, investigations have revealed sophisticated workarounds, including unmarked boxes and replica servers, used to bypass US curbs and divert advanced Nvidia chips into China. Finally, on the political front, US Representative Ro Khanna is officially entering the 2028 presidential race, kicking off a swing-state tour in Pennsylvania and promising to challenge traditional Silicon Valley paradigms.",
+  "edition_tagline": "Morning briefing on Parliament winter session, West Asia tanker drone attacks, market selloffs, and international developments.",
+  "master_briefing_script": "Good morning, and welcome to your news briefing for December twenty-first, twenty-twenty-six. We begin with national politics, where the Parliament Winter Session opened today, immediately testing opposition unity as the government lines up eight bills for consideration over seven days while rejecting requests for a Christmas Eve holiday. In New Delhi, tragedy struck in Sangam Vihar as a DTC electric bus plowed into pedestrians and vehicles, leaving six people dead and over thirty injured. Across West Asia, maritime security fears escalated sharply after drone strikes hit two oil tankers off the coast of Iraq near Basra ports, though authorities confirmed forty Indian seafarers aboard remain safe. In legal developments, the Consortium of National Law Universities told the Delhi High Court that it will not proceed with twenty twenty-seven CLAT UG counselling amid mounting rows and petitions over exam answer keys. In public health, China reported its first MERS coronavirus cases since twenty fifteen, resulting in one death and prompting close WHO monitoring. In Bangladesh, authorities granted special executive magistracy powers to army officers and detained film actress Mahiya Mahi following social media posts supporting the Awami League, ahead of Sheikh Hasina's anticipated return. In the markets, Indian benchmark indices faced a sharp selloff, with the Sensex shedding three hundred seventy-six points to close at eighty-three thousand two hundred seventy-seven, and the Nifty falling sixty-five percent, dragged down by rising crude prices, state-owned banks, and pharma stocks. Tech headlines saw Microsoft Chief Executive Satya Nadella warning that artificial intelligence is accelerating cyberattacks, drawing comparisons to JPMorgan Chief Jamie Dimon's remarks on cyber expenses. At corporate giant Tata Sons, reports indicate N Chandrasekaran may be appointed as an additional director if the annual general meeting deadline of December thirty-first is missed. Meanwhile, hospital operator Narayana Hrudayalaya saw its shares plunge twelve percent following the sudden resignation of Executive Vice-Chairman Viren Shetty. In international affairs, US intelligence pointed to Russian involvement in a deadly factory explosion in Serbia, while Donald Trump met with Israeli official Gadi Eisenkot to discuss Middle East strategy, and Washington faced domestic opposition over potential military postures concerning Cuba. Finally, India formally handed over the BRICS chairship to China for twenty twenty-seven following successful sherpa meetings in Jaipur, and in international cricket, New Zealand pulled off a sensational Test match victory against Australia in Adelaide.",
   "stories": [
     {
       "id": 1,
@@ -487,8 +487,206 @@
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
       "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Parliament Winter Session Begins Today With A Test For Opposition Unity - NDTV",
+      "newsletter_summary": "The Parliament Winter Session began today, setting up a major legislative test as the government plans to push eight bills in seven days. The Centre has turned down the opposition's request for a Christmas Eve holiday, while opposition leaders hit out at the administration over denied discussions on tribal rights.",
+      "deep_dive_audio_script": "The Parliament Winter Session opened today in New Delhi, immediately bringing political friction to the forefront. The central government has signaled its firm intent to push eight crucial bills through both houses over just seven days. However, this aggressive legislative timeline has sparked pushback, with the administration turning down an opposition request for a Christmas Eve holiday. Meanwhile, opposition leaders like Congress Chief Mallikarjun Kharge and KC Venugopal strongly criticized the ruling coalition after adjournment notices regarding Adivasi rights were denied. With fiery debates and multiple adjournments already shaking up proceedings in both the Lok Sabha and Rajya Sabha, this session promises intense political showdowns in the days leading up to the holidays.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmpKVzRubU44OXZGZ0FldlRJOEpfTkI3OVMxY0lHX1VpTVNLNXA4SEltZDdaWk5VSTVMUEdtOElzbDhsS3F4TkpCYkVXV2V6MmJKQld1Zm1tVlpvTzJWZkRaX1p2WGpLeGRjSzR0TFJXZ1d0SUlOV0RHSjFRYmpsNldpTmZ0Y00tTDJmeGQ3bGtuVUx3dWgwTmxGZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Keen to push 8 Bills in 7 days, government rejects Opposition’s Christmas Eve holiday request, sources say - The Indian Express",
+      "newsletter_summary": "The Union government has lined up a heavy legislative agenda featuring eight bills to be cleared in a seven-day window. Rejecting pleas from opposition MPs to observe a holiday on Christmas Eve, parliamentary authorities maintain that work must proceed without disruption.",
+      "deep_dive_audio_script": "The legislative agenda in Parliament is facing sharp resistance as government managers push to clear eight major bills in a tight seven-day window. Sources indicate that the administration firmly rejected appeals from opposition parliamentarians to declare a holiday on Christmas Eve, insisting that parliamentary work must continue without calendar interruptions. Lawmakers from various regional and national parties have questioned the timing during a major festival week, but floor leaders maintain that urgent national legislation requires uninterrupted attention before the winter recess concludes.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR1A2bzVBaU5HVGg5Ulhub250T0pzd3k3WEFfb1VGU0tvNnNEOC1OdXlKZ2RiQVFRR1F6NjZUVGRPcTFybVl4MXFWTzhZenU1Zllfd3pRUENpOHlzbXhZZlBUcUw1UWNzODRQUFRDb1lGZHdhR0V4cHRwSERubGFGUW9mcndNWUNLZjdyQy1uWEVuNFNiRlhReU5iTEF1VEJwaXJsejRTRFpmWUJiZHgwMks4OUtuTjlmX2NTNW9oWURVelBOYlExWkxoVjF6Q2Fob2FBQWowal9qU2xJ0gHjAUFVX3lxTE1HUThqVGlJMlM4eWROWVhFYVhJa0pEeTgzanQ0YUhwdG9YWnU5eWxzSXlRemJnSTUxVlM2aWJ5MWtpaTdyUV9POHJCcGZjLVdLRm5Mb0oyVVdESjZXOGR1bXNOZGplSnlrSnRNdk5MZEhjUlpYNkxmWk13d2tRSlg0YTZfMTZNSlRJRnlJc09uZEJfaHh1TXUtTkp4YzVGZlhlblBGU2RhSzdaNGtvZ25SZGNyVGFLOFNRcElHNE5hTEI4WUdrU3ZKQXdzZHhJNC1WVXVjZnUyS2FTSmlrWEk1bkJR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "Two commercial oil tankers were struck by drones off the coast of Iraq near Basra ports as regional security tensions escalate. Indian authorities confirmed that forty Indian seafarers on board the targeted vessels are safe and accounted for.",
+      "deep_dive_audio_script": "Geopolitical tensions in West Asia flared up significantly after drone strikes targeted two oil tankers operating off the coast of Iraq near the critical Basra ports. The attacks have sent fresh jitters through global energy markets, raising immediate concerns over maritime transit safety in the Gulf. However, the Indian government quickly stepped in to reassure the public, confirming that forty Indian seafarers serving across the two vessels are entirely safe and that diplomatic missions are closely monitoring the unfolding situation to ensure their swift return.",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjJhVkljblRSbmllcW85R05rdGRtR3RySUppYktYd2pLMkxKQlRIT3JIZXhRd2t0NVc1MWJnVVA2dE9YM3hVczNiaEJ6c3VMakx4bVphbHo3X3JkRlFYdDhYRW1ERjY4cXA2a1R2VnIzTnM3TkdQVzNEODNySWlLaE9XMVk5d1djUlQwRmJmNUVtS2MwSjNDQUVVaWQ4OE9xbVJNdldycm9YeXBaQVlNRnRhRkdiVEE30gG-AUFVX3lxTFBTTTdQWGNyVWlvQTV3V19sdUY4UG10Z0gzRUNucFhuV1NzRkVPWGZFOWlKZTFRcHRSaGktLTBMUVBYM1dtY1p4X2ZZOW5ZN1ZKdVpibkdZMnBFNjFRY3pqaUMyQzZhYlV4NUNMb3JGdENiMk5iV1ZTdTR5WFpLQUpYbkRNZFo3RmlvS0tZeWxzYnhFVEppWTNEYUhYOWxWelBNaHZrajdQeURmdWI2UV9IMnE4TW1qOWhuWkFHTUE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "DTC electric bus ploughs into several people in Delhi's Sangam Vihar, crashes into wall; 5 rushed to AIIMS - The Times of India",
+      "newsletter_summary": "A Delhi Transport Corporation electric bus plowed through pedestrians and vehicles in South Delhi's Sangam Vihar before crashing into a wall. The tragic accident resulted in six fatalities and over thirty injuries, with multiple victims rushed to AIIMS for emergency care.",
+      "deep_dive_audio_script": "A horrific road accident shook South Delhi when a Delhi Transport Corporation electric bus lost control in the congested Sangam Vihar neighborhood. Eyewitness reports state that the vehicle plowed indiscriminately through multiple pedestrians and parked vehicles before finally slamming into a boundary wall. Tragically, six people lost their lives, and over thirty others sustained injuries, with five critical patients immediately rushed to the All India Institute of Medical Sciences for emergency trauma care. Local authorities have launched a detailed inquiry into potential mechanical failure or driver negligence.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcm1MRVY4NG1hTWJXZ0Nxekp3ZnJudWpHSWFkSFlfVUpHc0FnczJQaHRRUm81M2RwM1ZMa01ObV9zRllfQzlnZ0FxWkkzYTNjT2hWeDJmUmhlcU1ZbHBxTDlvNXhaT1lHMGpRc3djLXRpNUU3cDE1enFrRHc3TFhyYUpiRjR2NFBqMFVhb2RUYlRUUTZOS0RVZnpNNExxTnJ2QUxiQ3VKUFQ0b21lQXpPbC0wRVRURm03MDdkQ19HV3RSdVRPNWUxNWFucmU4SlhIV2tpTEllQ0h3TVA5MlAwN0pZRHJtQ3Q1VkhmOXJoalM1anJXVVhGMERaV3FPN3BJR0U2SXFXaw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Won't Proceed With 2027 CLAT-UG Counselling: Consortium Of NLUs Tells Delhi High Court - Live Law",
+      "newsletter_summary": "The Consortium of National Law Universities informed the Delhi High Court that it will not move forward with the 2027 CLAT-UG counselling sessions. The decision comes in the wake of mounting legal petitions across multiple high courts challenging exam answer keys and crowded rank lists.",
+      "deep_dive_audio_script": "A major legal hurdle has emerged for thousands of law aspirants as the Consortium of National Law Universities formally informed the Delhi High Court that it will hold off on twenty twenty-seven CLAT undergraduate counselling. The announcement follows a flurry of writ petitions filed across at least five high courts challenging the entrance exam results, answer keys, and alleged irregularities that have left high-scoring candidates facing acute uncertainty amid crowded ranks. The judiciary is expected to review the technical evaluations before counselling schedules are revised.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUl9zOHN1XzE2ckdBZDBDclZOM0ZxMzRQSVJoNjhnU2w4Y0ZrUXZKYlE2U0pqZnhkaXo5X2VGcEpWTThrRnlqS0hNZkJQR2dvbzZhTzVCT2RrOWVaQmlaNkxEWUlOMVlsY19ZYkFZRlliVHJ5eVp3VF9wV2pTMktBWlpQMC05bFlrcFdzTUdCS0hhTXFpTGpObHoyUTY2OVVhQXdQeTlnSHV4SlUzbEHSAbMBQVVfeXFMTUw0aG1NNzNmdVQ2TjJYT2hSYmdzM1dHV1lBRk1qZGJtVUdaOTF0SHV5QVNUclFHVGI1ZjdWMjZfR01neWZ6SzJ3YVc4cHRETldWM0gydjJpUlhINFRLemNOZ2JyaGNvUmZPUmZxQm9ibmxfSUY0MjZCMGJpck1rRmd3anlxcnNzd1RTa19lZWVKRGZwcWluRVZxTjFmVmdGYTZGakhCS0ZGOWxvTTQ0cDN2Ujg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "\"Clear dictatorship\": Congress's KC Venugopal hits out at Centre over denial of discussion on Adivasi issues in Parliament - ANI News",
+      "newsletter_summary": "Senior Congress leader KC Venugopal slammed the central government after opposition demands for a parliamentary debate on tribal rights were rejected. The dispute triggered fresh adjournments in both houses of Parliament as opposition MPs staged protests.",
+      "deep_dive_audio_script": "Political friction in Parliament intensified sharply as senior Congress leader KC Venugopal accused the ruling administration of exercising clear dictatorship after parliamentary authorities blocked discussions on tribal rights. The refusal to take up adjournment motions moved by the opposition sparked vehement protests inside both the Lok Sabha and Rajya Sabha, leading to multiple adjournments. Opposition lawmakers argued that refusing to debate critical Adivasi issues demonstrates an authoritarian streak, while treasury benches maintained that parliamentary rules were strictly followed.",
+      "source_name": "ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObnZpZlZ4MUUzQzVJanVkUTJlOUJ2a1Rxbm1sVG9xV000dC1kRV9kSzc2TF9mU3g3N0FkUXhSNDNUVllpYXMwQkFJcUN1WGRWQVhmLXA0Sm54RXlPUUI2b1pvY1NLM0hWQWhmdGN5eXR2eE5SZzN4clRiaGxBajZzdXBPR0ZtMDRXaG9HaFBvOHdndW1yZTFWZkJ2LVgwODMyVFV1WjVFdHVLemZ1cldHbzhZNkNCVEhtQ1ZFamNObWQ2bkRSamVHMEM4dV8xRGd3Mk1IOWxTVnoxVThaRnVWYXQ0VGR2Zk9kbWFTYkZEVGdMR3BHaDdybmhkR2dnNDEzU0h5MHFtNWZIOTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "Fitness & Health",
+      "headline": "China reports the first MERS coronavirus cases since 2015, including 1 death - India Today",
+      "newsletter_summary": "China has confirmed its first cases of the MERS coronavirus since 2015, resulting in one fatality and two active infections. The World Health Organization has initiated investigations and issued alerts regarding symptoms and potential cross-border risks.",
+      "deep_dive_audio_script": "Global health authorities are closely monitoring a new viral alert out of China, which has confirmed its first MERS coronavirus cases since twenty fifteen. The outbreak includes one confirmed fatality alongside two individuals receiving medical treatment. The World Health Organization has initiated formal investigations into the transmission vectors, prompting public health agencies worldwide to review clinical guidelines regarding respiratory symptoms, spread mechanisms, and travel advisory protocols.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUVo4VkdQZjMzY29oRDdiOXFTbWdyRDFTZ3ZNSnpEa2h6SEhSX085ZDRJX1BsVGpOOWRPMDh1cXNUNm9jYklCdHE5MWtsRzNvZVNOWnRmME5DM1owOFRsNTJhLThHTGplcUtfVUROb2FTRzNoanRYNlEzZzczOWZrZzJac1J3UlMxbk5WVUpiOGVyTnFIMDhOR3pqWm9iMGM1Q2tWV3Z0Ym1ZTHVhSmljc3JNaGtsQlZuZjYyNXhXRDhYVHROanFuM21TOHZMTTBtZm8xQUJ0ZlB1UXpibnQ1UEtEMmpBcTBRcWRKZlFoRDZlWC1yR1HSAfsBQVVfeXFMTWY0Tk9DRWF5UEowZFd1M1pIM3pJUFVCZms2MTVPUnVRVVZXeTYyMDNVMlBVQ0xSY1labk40Q1A2TzE3MFRoR2NLLXBxYjFOX1dPd3dpRWhqU2ZySUpNZmlKcjBuRjFXWHVLRzRuRHlPbHBNLXk3cGlOX08wX0FWb2R5elZfVFRhdm9LbGZiRWJfdWctREJaTlR0b2VMb2MwSWVCWDA2UHlReTVrdGp5cUg4X3VyYi1leDFPakIyZXdDRzcwYjNJdEFJaGVZcHVsOHRjTzdtMXhrM3haN0QyVFotWmhmTjU1bzh6ZTk0OGxKQnNzWUk0ZENsQmM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Bangladesh Shields Army With Special Border Power Ahead Of Sheikh Hasina's Return - NDTV",
+      "newsletter_summary": "The interim administration in Bangladesh has granted executive magistracy powers to army officers deployed across border units. The move comes amid heightened political unrest, road blockades, and intensified security measures ahead of Sheikh Hasina's anticipated return.",
+      "deep_dive_audio_script": "In Bangladesh, the government has moved to grant special executive magistracy powers to army captains and senior officers deployed in border security units for a six-month duration. This strategic tightening of security coincides with escalating political turmoil, including felled trees, highway blockades, and demonstrations by supporters of former Prime Minister Sheikh Hasina. Authorities have deployed over one hundred thirty border security units to maintain public order and crack down on dissent as tensions remain dangerously high.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVF9jdF9udVhvR3FRdmxROUc4TkpjTDF2dDI2d0NDWjZRNUtlQ1BxbTRLRVZyTkFJLXgwNWVBakNKSDBTVVRYLU9JcktxaTVXa3ppR3RxOEE1ZjM0NV9ncXVkcWVRMzVpZlF6ZWliNWFQd2RlZXZ1REJOLWlrckZBQzVjOTFjUUJPT1FJOGdLMGMxVmxhR0VTTFpBdDBZamFDMFhsWlplVjhVVkZQT1h4dU1YU2VLSS1rRmVXemVR0gHGAUFVX3lxTE1MTGNiRTl4b2EzVUlPME55RmZxY1ZmdUUwcFRtVEs4Zjl6eVEyLWZPUEUyZ01CVzVVcXFTMjdtY2lCZXpvbFlDSXZfN3hNdTMtdFhoWnFmSElwOGxJYzFKY1JYVE5YMThNQnQ4YVlvdkxGSUJycW0taV9UQmd1TzhNVHYtWW1NUHh4MUJ4dTMzQUEzTnFUSV90Q216NkFhTU5xalVfODJodFc3d0pKVnBfNllaOGhfelJ2bGJ0Q3pnZ0ZmLU1xdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Indian shares fall tracking higher crude; state banks, pharma drag - Reuters",
+      "newsletter_summary": "Indian benchmark equity indices closed lower, pressured by surging global crude oil prices and heavy selling in state-owned banks and pharma stocks. The Sensex shed three hundred seventy-six points to close at 83,277, while the Nifty 50 declined 166 points.",
+      "deep_dive_audio_script": "Indian equity markets faced a rough trading session, with benchmark indices sliding sharply as investors reacted to rising international crude oil prices and broad-based selling. Public sector banks and pharmaceutical counters emerged as the primary drags on the market. By the closing bell, the benchmark Sensex shed three hundred seventy-six point five eight points to settle at eighty-three thousand two hundred seventy-seven point eight two, while the Nifty fifty index declined one hundred sixty-six points to finish at twenty-five thousand five hundred sixty-two point five five, marking a one-month low.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Microsoft CEO Satya Nadella understands why JPMorgan CEO Jamie Dimon compared paying AI labs for cyber de - The Times of India",
+      "newsletter_summary": "Microsoft CEO Satya Nadella has echoed security concerns raised by JPMorgan chief Jamie Dimon regarding the rising costs of AI-driven cybersecurity. Nadella warned that artificial intelligence is making cyberattacks faster and cheaper, urging companies to establish more robust digital defenses.",
+      "deep_dive_audio_script": "Microsoft Chief Executive Satya Nadella has weighed in on remarks made by JPMorgan head Jamie Dimon regarding corporate spending on artificial intelligence labs for cybersecurity. Nadella noted that he fully understands the financial sentiment, warning that generative artificial intelligence is empowering hackers to execute cyberattacks faster and cheaper than ever before. Emphasizing that malicious actors are breaking defenses quicker than security teams can patch them, Nadella called for a fundamental reset in corporate cybersecurity investments to give digital defenders a fighting chance.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMimANBVV95cUxQZUM4MV9Nbl9nTXZyTzBYd052TmtzVWV0YlEwUnhaWWJrTWt4M3Y0aDJ0VmU4VkYzRXBDbnhaOWo2d0VGTzd0RkJaZ19VcFByMlplODNBbEtxZDhEWVpOWFBibnFRZFdpNGRBd0UyUXpZb0JGdlo4WmhTWmpfY3RkWF9sOEVFZUVjak1FQk1RTl9GNUJHYVd2U2VDZnptLWNnS1BHOTBqa1JoT0xMclFMbXRCd1BwRlNtS2ZyYzl4ZURxQ1VlSFpMTFI5MVE1YmYtTmJEYUI1NjhhRjQxblA1eDQ4UkZJZlNQd1YzaXJvb3pVaUFWN1ZHM3pnQ2tLNUgxMWJTNWpIS2ZJOFFaelZQZFJXalNRa1cwTkFIMmpvY0xRTFNrMmthb0hJNk1mWUNzZEJPQ0FzYXJzV3kweGdDZVJFRmdmOGtJRlF3TU9ZTHFGbTVDVUdZZ0JBek1XUEhDcE1BWTNhTm5RczVGT3JqX2M0ZTZhNTRUNHpiMTY5aGdfZm0zdWtBUHVvNDdZc1VrZ0xsZUdLa2zSAZ4DQVVfeXFMUG41YWZENFFYdjQtRk55VFI1Qm9wRHZwYmFSeFRSLXVqdXg3bGJVeWVDQ2Eyc3pkZ0kxUXlER1d2Vi1NU3FRbHJLcTVta3ZmRmhnRF9peU5BZ1VXa1JHQ3lGenh6eU1FbHlnekhpaUwzampkcy1BVlIyaDR5SGpYeHBWNEdJOC04NVJWMVNHZnkxTWt2ejM0bFJCRDVJR0VaR2REUWxRT0QyUmFJVGo0dURBdDRSN05BX1dWYllmeXV1Qy1ZdE8wNnNXYkhhTWZ1aUw2QVdZWEhHS2R2U2tZU3lpbW1VcF9kX282WDdLUExXdW9heFZkT3EtbzRMZDFCdk9FVy1pLWpROEFwd3laVkNhOTR5WWdGcFB5UjVlak5ERHA2OXhienZOYS16UWFoNEl6NDlxRldFai1OeUdKQ09OTUY0VGdlZWZ3TTJBZzZrTW5kUTZLUTZnMW1aNmJCUVE1VmdPRnc1Rk5IM2NYWnFIbmhCa1pXeGdnUXAxUUhBSjI0cDg4UkhHSjN0N2owUjRXdXc0RF8talpwbG13?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Morning",
+      "category": "Corporate Style",
+      "headline": "Tata Sons may appoint Chandrasekaran as Additional Director amid uncertainty over AGM as December 31 deadline looms - Livemint",
+      "newsletter_summary": "Tata Sons is considering the appointment of N Chandrasekaran as an Additional Director if the company misses the upcoming December thirty-first annual general meeting deadline. Reports indicate his leadership position remains secure despite administrative delays.",
+      "deep_dive_audio_script": "Corporate circles are closely watching Tata Sons as the crucial December thirty-first deadline for holding its Annual General Meeting draws near amid procedural uncertainty. To ensure governance continuity, reports indicate that the conglomerate may induct N Chandrasekaran as an Additional Director if the AGM schedule faces unavoidable delays. Market analysts have clarified that Chandrasekaran will not automatically lose his overarching chairmanship post, ensuring steady leadership at the helm of India's largest business house.",
+      "source_name": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRUYzSUpOTktMNXdfSDltOFpuRHJ6Rno0UVh3MjNJSkNTamJQS0JoUXFEaUM3aVFNVlB4VHpjdml4a2cyTG9IR01UUVgybkdUNmM2RDVfX2o3dHJpb25QdkpCR0QwbnlIQWhra3I5TlNPbjdPX1pld3hhSkkweVlMTW9qVVVfNENoeFQyWnkxZlFTZVBMcW5WZlpibWFhZS1vV1FJdmVMTWNQYnZ0Q1J1SjVJeVMyWEl3RHdWbUU1ZzVJM2IyeHFPUDdSYW1zMnk3WFh6NFl5MVo0eVdaNXlqbndlaXVuUEthSEhDVTZWSmhhWUhSQ2trVjlaMzBucWgydEJvVUV30gGLAkFVX3lxTE5Oa001TDFWSzd1UnZINjlKdS1oai1VVGJrVVlxS3o1bktmM0ZfazlTdDBLclhPUVRmSWVrZEwwUU1XV2VGOV9fNi02Sk4xcUJ5S3V5YUxmX0JPclZGbzRVOFpUV2pUQnMzUEdsLTVTSlJ0cjl4bllMV0UxU3d1M00xWHh5WUdmRFNTU0U3LTkyR2Y4czlOMkxLYW1WNGdqVDRMU1J6N1BGXzZoQncxYjFGY3lTTmoxZm15cGl5LXp2MkxOdEVqT0hORVN6OXdPYV9fTThvVlZxTHcwTzdmNTV4T0lZbklNLUhmN3QzWGFtaVotVm8wX0pzN19VeldqVFFqZGplZGRsekRPNA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Explained - Why Narayana Hrudayalaya shares fell 12% on Monday and what lies ahead - CNBC TV18",
+      "newsletter_summary": "Shares of hospital chain Narayana Hrudayalaya plunged nearly twelve percent following the surprise resignation of Executive Vice-Chairman Viren Shetty. Investors reacted strongly to the leadership exit, triggering one of the steepest single-day selloffs for the healthcare stock.",
+      "deep_dive_audio_script": "Healthcare sector investors experienced a jolt as Narayana Hrudayalaya shares crashed by nearly twelve percent in a single trading session. The sharp selloff was directly triggered by the unexpected resignation of Viren Shetty, the Executive Vice-Chairman and son of founder Devi Shetty. Market participants scrambled to reassess the institutional impact of the leadership departure, making it one of the most severe drops in the hospital operator's market history while analysts evaluate the firm's strategic roadmap ahead.",
+      "source_name": "CNBC TV18",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeDVaS1ZMbWU2RU9MTHo0NGZfbnFUNUJZWWs5cGRkNVZqem0xLW1uMkNDVm5KTnFiMXRQT1A1VW1DVzBvRUZZa1R6YmZmQThMUHdBNWQwRVVtaXMxSUJHN0VlZWtVVWc5M0xiRWJZNUx0bGhReW1CeGE5WjBlZnV4dUNoSFlQV2NrUk5DNEozOG82Y20yZ0FiSS1VVFpRQlZDUWwtQ3dOUmlBUkM2NnZ2RzA2Qk4xekxxWmh5WW9QcFhsS09LcnAwcVM0eHhqbm9XaDdjNjZxaWF5TWlpSE9yTGxB0gHnAUFVX3lxTFBlY3V0OGtZUC1HLUJjT0ROWGRxMGxjMXFzVlNJOGp2cThfajVkQjBxblhzNlNReEdXVVlZc0pkWGpDbFp5VFJZZkJpMHloUUNsZmwzdU9maUs5bGpkbWlWOHRkaUNBYjFnUWlrekhRNFhvSEF0RzhoeTl0WHR2eTQzSVdXTWxSNzRkd0Zab1pBbTRFZDZPSTFlSE1Cc2luUmVCLUdHYVdfVWZrLUlMOXU5RmNiLWV4WkxrelNyUjNTazdDTDdscjkzNTZFRW1JclRZV2NxUjFoV204TmYyek9Ha3RzQkRqUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Catch up: America blames Russia for Serbia blast; Eisenkot condemns anti-government protests - The Economist",
+      "newsletter_summary": "US intelligence has attributed recent deadly factory explosions in Serbia to Russian intelligence operations. Meanwhile, Israeli official Gadi Eisenkot addressed ongoing political demonstrations as international investigators move in to assist local authorities.",
+      "deep_dive_audio_script": "International intelligence circles are analyzing fresh disclosures after United States officials publicly blamed Russian operatives for a series of deadly factory explosions in Serbia. European investigators are mobilizing to assist local authorities in establishing the precise cause of the disaster. In parallel developments across the Middle East, political figures like Gadi Eisenkot have spoken out against domestic anti-government protests, signaling shifting political dynamics as diplomatic missions navigate heightened security concerns across multiple global flashpoints.",
+      "source_name": "The Economist",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVBSRkFGcldjRkI3azU1LV9oOGhGUl9UR0RCc0F3elN5eFNnRl96SE1rVWJvaWlxVUpDOFplQmxaUEw0eTJDM0RzMHVtMGFscXZCX3lyeVY4a1AzemFLT1ozeEFIaVhfZFk3V2JRNDVQRi1ZandIelpZTlg0SGg2NDRmTXFzamjOSjYxdkFadndMNzllQ05B?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "In meeting with Eisenkot, Trump hoping to draft ‘playbook’ on Middle East — report - The Times of Israel",
+      "newsletter_summary": "Donald Trump and Israeli official Gadi Eisenkot are slated to meet at Mar-a-Lago to formulate a comprehensive diplomatic playbook for the Middle East. The high-stakes meeting follows multiple phone consultations following recent government formations.",
+      "deep_dive_audio_script": "Diplomatic efforts regarding Middle East strategy are taking center stage as incoming US leadership prepares for high-level talks with Israeli official Gadi Eisenkot at Mar-a-Lago. Reports indicate that the discussions aim to draft a cohesive strategic playbook for regional security and political alignment following a series of phone consultations. Analysts are closely watching the engagement as a litmus test for future bilateral coordination and regional policy formulation in West Asia.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1NvX3JFOHJzaGFRT1ZGd1pQLU9WZm9SVC1uQndNZHV6b2VTdXNtNV9qMW9xdFNnVXQ0WTdaX1ltZUJnX3N2T29xN0FDYjFlQXpOSlBfNlp2b2YyM2JseWNoVllka2VjbUEtVlFvOGxvTElGSWo3R292Xy1yRDFtSE9kTHRGS3NjMUdpamw2LVhZOFdHWkhUVWNEenJISHBiTlgwekxFT0llazlu0gGyAUFVX3lxTFBDSEozRDY0NWtTMlFwN0piUVduRWF6UGZJSEZNMVhXdWhtSEdLYTlIRU0xOW5ZNVZ4NDRMZ0VXTlFsZkU5OW1pU0NtYzg0blBpNV9KYi1tYkRpdEdLSGZSZWRvUzIyLXllWnRJbENKNVM2ZXBueXNjWlBfMUJsOThhaXpaWWFRTlV0XzFpRmZnbnBsc3dnTnBGNVgwalo5LUdkNzFEX1BUNXd0eE45RU52ZVE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Mahiya Mahi arrested after posting in support of Awami League - The Daily Star",
+      "newsletter_summary": "Bangladeshi film actress Mahiya Mahi has been arrested following social media posts expressing support for the ousted Awami League. Police detained the actor citing provocative statements and pending legal cases tied to earlier political unrest.",
+      "deep_dive_audio_script": "Showbiz and politics collided in Bangladesh as popular film actress Mahiya Mahi was taken into police custody following social media posts supporting the Awami League. Law enforcement officials stated that the detention was executed based on provocative online commentary and a pending legal case connected to past civil unrest. Following her initial detention, a court remanded her into custody for five days as part of an ongoing probe into political demonstrations.",
+      "source_name": "The Daily Star",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWU5BZFd1enFlR2ZZdWdfSmVkLUNva3ZoakZSODNVT3VLczFLai05MGhmOWs0dzJJYUVCVmd1VFNqSk5RM3kySUxkVGxaelhRampKVmZUN0pBLUxWNWw5WDNnYjhtMlJLenhlS0k4WEVNRzVWR2xYbWRRSEhSdlpfdEJaRXhpSThfYUEtVC12M2dYb0pYbWJ0ckNJTnAybTZHZmFBQ3FR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump eyes Cuba, but Democrats threaten big showdown over any military action - The Times of India",
+      "newsletter_summary": "Incoming US administration proposals regarding Cuba have sparked strong pushback from congressional Democrats, threatening a legislative showdown. Cuban leadership has vowed fierce resistance against any foreign intervention as Washington contemplates deploying troops to Guantanamo Bay.",
+      "deep_dive_audio_script": "Political tensions in Washington are mounting over potential US policy shifts toward Cuba. While incoming administration figures eye strategic moves and the deployment of additional troops to Guantanamo Bay, congressional Democrats have threatened a major showdown, insisting that the executive branch must consult lawmakers before undertaking any military action. In response, Cuban President and government officials have issued stark warnings against foreign aggression, raising diplomatic stakes across the Caribbean.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOb3Ryck01N3lxWk9aeWdpMDFGUXlrVUIwZ203YXhHdFJBZmpOQm1tSWdGenQ3UE5JRzd6UFJZdl9WSWFnX096c0lPNE5zRzNnOXFBQW1jZGpRS2h3akhId2lYQkVxdWJmZjhFT0xvYk1lRlNCMFJXZEwzdXlraTZ0YTR3aWljUWZLTHpfMl9MeGhYaWp5UG5QdGRDRkFFNlRwUGVXSGNYcDZEdWhZeHhzdFlqSTZnbVV3REYxX1h1UFhIb1NfeUkyMk1NSVpBYm1lQkhqa0puMDBkYWswX1Z4Q9IB5gFBVV95cUxOZnVwVmhnYzlMQnN1UEN0X0IzVUJDQ1BHaWFJVUZfSC1hWjMtcjFPWDNiaU1aUlFCVUl5c3FJSi1IMklQVE5RQzlLQnZYTkxhUnVBR1Rxdk5wa3pneXlGRVRPWHF0bGdmTkRIdko5cGpZU1J0Tmc3Y3hqT3hHLVFEQlBvTzBPc0FJV1ZFTEFOY3NpaXJaeTQ3c2E0TFM4d24zOTJWdmRwckkxemptMnotN0M1MVh1ZU1Wc0thY0NLRmFDVUVDRC16R184Z1NvanZhanFoT3VmcVRRekRVUnhseDlnOW8wUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "India formally hands over BRICS chairship to China for 2027 - News On AIR",
+      "newsletter_summary": "India has formally handed over the BRICS chairship to China for the year 2027 following the conclusion of sherpa and sous-sherpa meetings in Jaipur. The transition wraps up India's active deliverability agenda within the multilateral bloc.",
+      "deep_dive_audio_script": "India has officially concluded its diplomatic tenure leading the BRICS bloc, formally handing over the chairship to China for twenty twenty-seven. The handover followed the successful fourth meeting of BRICS Sherpas and Sous-Sherpas held in Jaipur, where delegates finalized multilateral cooperation frameworks and reviewed India's extensive deliverability agenda. Ministry of External Affairs officials highlighted the successful consensus-building achieved during India's chairmanship across multiple economic and geopolitical domains.",
+      "source_name": "News On AIR",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2lYRGZ0bk5MaTdYc3I3VmliNGcwWWpQaVRNT1BSckNSVW9jQjliOTl0dUdOc2hUSU9lOEltVDUzUmlNdG5LdEJhZXk5YmVEbDFQSXQ5b3lCdi16d0d2QjNya1c4bUE3MTA0RFdLb0dvdndaYkxLRnNVeFpBbWtIc0w3OEpBYktNOVFNNDZuWkxzRzdTRzFQc2VoWE5PVTlBNHhjY1VZUHY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Morning",
+      "category": "Sports",
+      "headline": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
+      "newsletter_summary": "New Zealand secured a dramatic and famous Test match victory over Australia in Adelaide, overcoming sweltering heat and a rookie bowling attack. The historic win shakes up the standings in the ICC World Test Championship.",
+      "deep_dive_audio_script": "In international cricket, New Zealand pulled off a stunning and dramatic victory against Australia in the second Test in Adelaide. Led by a resilient rookie bowling attack and stellar performances from Ravindra, Fisher, and Rae, the visiting side successfully managed the punishing heat to defend their total. Captain Tom Latham praised his bowlers for their grit and tactical execution, a historic triumph that causes significant movement in the latest ICC World Test Championship standings.",
+      "source_name": "Cricbuzz",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmI2WmMzbjhrRTlNd3lFR3dZQnRMM051alA5UkNma0ZxXzVOaGg4c29wTnUyTU9LTE9IQ2F0V3J1N1VNYjBGbXNtajlGcjhpSExFNHh0Z0hQNEJpbldUaS1ScFYyY3BoU3RhVUUxemFxMWE3ZmNjRWhuRWpSR3cybGdXZll3ZXpTNmpndlRMWGt1aFlFb3dLRw?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 25
+  "new_stories_count": 18
 }
