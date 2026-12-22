@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-22",
   "date_label": "December 22, 2026",
-  "edition_tagline": "Escalating regional conflicts in the Middle East, military tensions in Cuba, and a landmark sentencing in the UK.",
-  "master_briefing_script": "Good morning. We begin with a major escalation in the Middle East where Kuwait has officially condemned Iranian attacks after the Islamic Revolutionary Guard Corps claimed they struck a U.S. Patriot missile site. This follows reports of a drone strike on a Kuwaiti air base hosting American forces. Meanwhile, in the Strait of Hormuz, an oil tanker was hit by an unknown projectile near the Basra port. Fortunately, all twenty-one Indian seafarers on board are reported safe. Shifting to the Americas, the U.S. military is conducting high-stakes training drills near Guantanamo Bay in Cuba. This move comes amid rising tensions and warnings from the Cuban government regarding potential security threats. In South Asia, we look at the aftermath of Nepal's devastating floods from this past August. Reports indicate that a combination of national pride, political decisions, and a lack of data sharing from China significantly worsened the catastrophe. Turning to defense, Japan’s navy is preparing to shrink its fleet, leading to a critical debate on whether advanced drone technology can effectively fill the gap in their security strategy. In the United Kingdom, a former councillor has been sentenced to a life term for a horrific case involving the drugging and raping of his ex-wife over thirteen years. Finally, near Tehran, an Iranian technological specialist has been killed in a targeted car blast. Reports suggest the individual was allegedly leading a chemical weapons program, drawing significant international attention to Iran's internal security.",
+  "edition_tagline": "Midday briefing on the DTC bus tragedy, JSW's massive Singur investment, and shifting market trends.",
+  "master_briefing_script": "Good afternoon, this is your Midday news briefing for December 22, 2026. We begin with the tragic DTC bus accident in South Delhi, where Rekha Gupta has unveiled a ten-point safety plan including mandatory speed governors and stricter driver vetting. Moving to international affairs, India has issued a sharp rebuttal to Pakistan regarding the Reko Diq blast, while Sheikh Hasina has announced her return to Bangladesh between December 25 and 27. In economic news, Union Minister Piyush Goyal is addressing the Lok Sabha on trade agreements with Canada, the US, and the EU. Meanwhile, new government regulations now prohibit foreigners and OCI holders from participating in anti-government protests. Prime Minister Modi has also shared emotional reflections on Yogi Adityanath’s parliamentary contributions. Tensions remain high at the Chinakuri mine site as families clash with police over ongoing rescue efforts. On the political front, Priyanka Gandhi and Akhilesh Yadav are finalizing seat-sharing talks for upcoming assembly polls. Tourism concerns are mounting in Goa due to taxi system disputes. In the Middle East, reports reveal a foiled plan by Benjamin Netanyahu to strike Iran, and five Indian seafarers are safe after a projectile hit their LPG tanker in the Strait of Hormuz. Markets are struggling, with the Sensex down 446 points and banks facing a severe cash crunch. Finally, JSW Group has announced a massive 45,000 crore rupee investment in Singur for an EV plant, and we have the latest gold and silver retail rates across major cities.",
   "stories": [
     {
       "id": 1,
@@ -377,8 +377,173 @@
       "source_name": "The Times of Israel",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJtLUVIZjFHWDNCYVc2UFl2RXlaNER4WmM3LUMyRHBGWnI1c1l4NlhRUnptc01UM1k2dU91SXJNc1c4NnZJMURmS01BLUJETkQ1bEx2YmZ2WnFHbEpXRnhRVFRhdUUyM1dmQkd2R3NsVHZra3RXck0zbURTXzZlcWJFcmpfQnJxNlBMZ1pnYXI5SDBESl9MQnBHdU5ubEdieUNGcENQMmgtSWhjUnFzTGVWeGPSAboBQVVfeXFMUG1tNUlycWZ6eEpIa25IcW9RV0pFMkVnOFI3bndWOFM1ejFjSXBLLTZFTEdPdUxOa2JDT1RKU3pUbFd2Q1FtZ2ZsWkkyX1NOaTJNVFByaWJGRlhBOEJ2c2pXdWpYbzZ2OUgtZmUwMU9HLW9feTdNMkV6QkF6ZERlV1YyN29QN05tNXNIQVBNWHU0TG5pN2g2OUNnaE9XeVBMYUNBbXlPd01XcTFvWGtHV28wUG9NT2Z1OEN3?oc=5",
       "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "DTC bus accident: Rekha Gupta announces 10-point safety plan; proposes speed governors, driver checks - The Hindu",
+      "newsletter_summary": "Following a fatal DTC bus accident in South Delhi that left six dead, Rekha Gupta has proposed a comprehensive ten-point safety plan. The initiative mandates the installation of speed governors and rigorous background checks for drivers to prevent future lapses.",
+      "deep_dive_audio_script": "The capital is reeling after a horrific bus accident in South Delhi that claimed six lives and left over thirty people injured. In response to the tragedy, Rekha Gupta has announced a ten-point safety overhaul for the Delhi Transport Corporation. The plan is aggressive, focusing on the immediate installation of speed governors in all public buses to curb reckless driving. Furthermore, the administration is moving to implement mandatory, recurring driver health and background checks to ensure that only qualified personnel are behind the wheel. CCTV footage from the incident has sparked public outrage, showing the driver losing control and blaming brake failure, a claim that is currently under intense scrutiny by investigators. As the city mourns the victims, the focus remains on whether these new safety protocols will be enough to prevent such a catastrophe from happening again on Delhi's busy roads.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNFMtaWo5dWQ3czkwOVFmME94OXRtVTB3b0QwRFZudGVIazl2WXJSOVpXRkNjZF9nLURLY0dhWlJ1blJBRG0xaWVrY1VmWlZLQ2lHMnp2dm5zdERFZlRJcllDNEJoeWlyT3B5c3Y3ZDlwRTVoa1B6WUp4aXY5OU5yUGVCTHUwT3lRS2J1dldIRE0zbHp3R2s4eHhtcjg2T0RaTDJOMnRNQ3BYbHJjZkJqRFdfUHlNVmxuY0lNbGlzaEFIYklkMmdGUG9PZVVibjlfTl9ja0JvcmJQVkZMSTdPQ2ZLUU5CTXJKbVk2X1pBNXJ5TkXSAfoBQVVfeXFMUFI4WVhHalppREpKQmVKUWhBMGF1eEhUWHVnZXN6REVseDNfNXBXaEMwd2dXNVBlcXdJcUUxOVN2NXBaNlRJbkg4eDE3aHJtV0s5Q2lUV3lpaDdyLTBGRGhBSjQ0bnFva21BTk90M3NQUUlYb19URXg3d21TNkhfYjl5bUxjYy1CbU44YmVtSzZRb1hXbzRLT0twN3ZZRV9MRjRtX0o3ZmNjQXpJWkNsZ3Q3aFlwV2dYUjc5c0pxd05aTkg1eGw1WEFpMlhrMVJxSEc3N3lSbUVOUlNhTGxOOHBRUlpnOXNGWW13VHFsUUlGR0g4T2hyVDQ1dw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "‘World knows Pakistan’s track record’: India's blunt message to Pakistan over Reko Diq blast claims - The Times of India",
+      "newsletter_summary": "India has issued a stern response to Pakistan's attempts to blame it for the recent deadly attack at the Reko Diq mine. New Delhi emphasized that the global community is well aware of Pakistan's history of sponsoring instability and urged them to address their own internal security failures.",
+      "deep_dive_audio_script": "Diplomatic tensions have spiked following a deadly attack at the Reko Diq mine in Pakistan. Islamabad has attempted to shift the blame onto India, but New Delhi has responded with a blunt, sharp message. The Indian government stated that the world is fully aware of Pakistan's track record, dismissing the allegations as mere propaganda. This comes as a Canadian firm has declared force majeure at the site, citing the security situation. India’s response highlights a growing frustration with Pakistan's tendency to point fingers at neighbors whenever internal security lapses lead to violence. The international community is watching closely, as the attack has not only disrupted mining operations but has also reignited a war of words between the two nations. India remains firm, insisting that Pakistan must focus on its own internal governance and security failures rather than peddling baseless narratives to deflect from the reality on the ground.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcnI1ek5jRGZtMEtkV2NRWm44TTF4dVlGb05PT3dRb0NyZEQ3ZkNoZnlHSF9DcW1UVVMwT3VWQkN5bjdJb0VKZEhMdFNON2gwVGZhNklZMmxsM0YwN0xnUE80bTRkZmY0dTE5QTJqbXdWYU9xRUZlclMzeEotTC1UUGRaRTAxclFjY0QzQm5UTjhaNnZSNjI2dHpCb2VJQldYVzhObHNNWVZSMTJacGF4RTRrVXl6dEhFYkxBRmlnOENqR2dXbGZUTVdTcVRQQXhRV2lWWkYwNm1VS2RnRFZ5RTc0ejU3OE1CN1lEYndRdjlWb2pL?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Will return to Bangladesh any day from December 25 to 27: Sheikh Hasina - The Indian Express",
+      "newsletter_summary": "Former Prime Minister Sheikh Hasina has announced her intention to return to Bangladesh between December 25 and 27. This declaration has prompted nearly 100 Awami League leaders to book flights from Kolkata to Dhaka, signaling a potential shift in the country's political landscape.",
+      "deep_dive_audio_script": "The political situation in Bangladesh is poised for a major development as Sheikh Hasina has announced plans to return to the country between December 25 and 27. This announcement has sent ripples through the political establishment, with nearly one hundred senior Awami League leaders reportedly booking flights from Kolkata to Dhaka to coincide with her arrival. The move comes at a time of significant uncertainty, with the current administration facing pressure and internal challenges. While the Ministry of External Affairs has expressed concerns over recent loss of lives in regions like Madaripur and Gopalganj, the focus is now squarely on the potential impact of Hasina's return. Supporters are preparing for her arrival, while observers are questioning how the current government will respond to this high-profile homecoming. It is a critical window for Bangladesh, and the next few days will likely determine the trajectory of the nation's political future as these key figures prepare to land.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNnJmbGNCLWUtR29sbWUxUWh2ck44UGZTbDZtTWlVSklxSnFaRkVIamM2TnVCcmo4VFZsNDF1Y2FZczd1ZHpKTnFGNnRtTWtkQmd3aVEyRFVpa1VFNmVyeHIwVmpIY1ZJbVZlQzJJWldkalY0LXp1UkJfVmlkN01vdS1jQUFzZzJybDU4VVVMN0MxSGthSDU4MHFaUlpIM3E2ZEVTSdIBqwFBVV95cUxQdTgwTXlMYnJmdFJXOHR4M3ZQRldmQzV6ZU9fb2FmYm1fVzg0ZmRBNTdJa2ZZR2oxQV9KMHRMeW5YcGs0T3A0aFBDR1pRenJGai1vM3hNN0pGSlFCVzVyeEt1XzRZS3dnbVpGVGxSOW1jRGY5a0tiWHYzYVh6VnVrTTZnZFpsY09IcF9NQUpGc3BnOUhZa0piWGVYeDFRV1Q4d0FWekhCVFhkWkU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Union Minister Piyush Goyal to make statement in Lok Sabha today on trade agreements with Canada, US and EU - News On AIR",
+      "newsletter_summary": "Union Minister Piyush Goyal is scheduled to address the Lok Sabha today regarding ongoing trade agreements with Canada, the US, and the EU. The government aims to clarify its stance on protecting sensitive agricultural sectors while pursuing broader international trade deals.",
+      "deep_dive_audio_script": "All eyes are on the Lok Sabha today as Union Minister Piyush Goyal prepares to deliver a crucial statement regarding India's trade agreements with major global partners, including Canada, the United States, and the European Union. These discussions are highly anticipated, as they touch upon the delicate balance between opening up markets and safeguarding India's sensitive agricultural sector. The government has maintained that any trade deal will be negotiated strictly on India's terms, ensuring that the interests of local farmers and domestic industries are not compromised. This statement follows a period of intense scrutiny over what India is gaining in exchange for tariff reductions. As the minister takes the floor, the opposition and industry experts will be listening closely for details on how these agreements will impact the broader economy. It is a pivotal moment for India's trade policy, as the nation seeks to expand its global footprint while keeping domestic priorities firmly in place.",
+      "source_name": "News On AIR",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMmFrNUVNY2R2SE55My1Cd1owZjUxZnRnaVlybmIyZ1lPLTR2ZjFoVldnT3praVl1eDhUTzNJbG9USV9HSnZRSF8tTjAxcWlKT1NTQk5HWTVwc3JWZUxodFdaS0puLTRmXzJCcDJnbGpJODVNYWZ0Ukp4WWJkVkZMc1BvM3lqTkFlQ3JzM1FPNnAxNlBocVhkcWtkMWhVWUVXTTFnWG9DZUwtLWZQTUtSeDN4YURha3l6RWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "India bans foreigners and OCI holders from participating in anti-government protests - BBC",
+      "newsletter_summary": "The Indian government has implemented new immigration rules prohibiting foreign nationals and Overseas Citizen of India (OCI) cardholders from participating in anti-government protests, strikes, or marches. The move follows recent political controversies and aims to restrict foreign involvement in domestic political activities.",
+      "deep_dive_audio_script": "In a significant policy shift, the Indian government has officially banned foreign nationals and Overseas Citizen of India cardholders from participating in any anti-government protests, strikes, or political marches. These new immigration rules are being framed as a measure to maintain domestic order and prevent external interference in the country's political affairs. The decision comes in the wake of recent controversies, including public rows involving foreign figures and their comments on Indian internal issues. While the government asserts that this is a standard regulatory update, it has drawn sharp criticism from opposition leaders, including members of the Congress party, who argue that it infringes on democratic rights. The move raises complex questions about the extent to which foreign residents can engage with the local political landscape. As these rules take effect, authorities will be closely monitoring compliance, and the debate over the balance between national security and civil liberties is expected to intensify in the coming weeks.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFczFVQ3VsTk92V0s3TVBRS2t4dUstQ1dxd2hST0MxTC1TMnB0NlZjNVJYRmRpMHJwZ2h2dW9TMmFrMExJeVIxam1BYUFFQnpzVVV6dVN6LVhUTEk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "'His tears would not stop': PM Modi recalls UP CM Yogi Adityanath’s emotional speech in Parliament - The Times of India",
+      "newsletter_summary": "Prime Minister Narendra Modi recently recalled an emotional speech by Uttar Pradesh Chief Minister Yogi Adityanath in Parliament. The PM used the occasion to highlight the state's progress in health infrastructure, noting that the number of medical colleges in Uttar Pradesh has risen to 94 under Adityanath's leadership.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi has shared a poignant reflection on Uttar Pradesh Chief Minister Yogi Adityanath, recalling a moment in Parliament where the Chief Minister was visibly moved to tears. The Prime Minister used this memory to underscore the dedication and emotional investment that his party leaders bring to governance. Beyond the personal anecdote, the Prime Minister highlighted the massive transformation in Uttar Pradesh's health infrastructure, noting that the number of medical colleges in the state has reached ninety-four under Adityanath's tenure. This, the PM argued, is a testament to the government's commitment to development, contrasting it with the previous administrations that he claimed were indifferent to poverty. The speech also touched upon the necessity of women's participation in decision-making for India to become a developed nation. It was a clear effort to rally support and showcase the tangible results of the state's current leadership, framing the emotional connection as a driver for policy success.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc2ViU2d6R09oUjRGNGtHSWctRmFCcEFxQWQ2THpudS04dEpLY3VIQ2VPeFdjTDV0NlcxUEJJRk5tMGktZHdKUm9RYjRLMkQ0ZHlPNGJDMUYxTGxPLXRfV0NHVWZnS2NUUUJJMmVqY0Vkbm1ZNXUwX0JIT091MU5DSmJ5aU5wWnlaV2dXVVZrOVVnT2xuMEMzZjAzVVhFLXBnOXdMY0NzZkszSFRBRXRmV1N2REM2bm1XS2xjU255SlM5RkgyVkhfd3otVnNjVHBBelJHQ3RDcHJjNHpFZ1hJQm9EMTk0aWk3N0xvTm80bEY2YmZX?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Grieving families clash with police over mine recovery efforts - Reuters",
+      "newsletter_summary": "Tensions have escalated at the Chinakuri coal mine in Asansol as grieving families clashed with police over the slow pace of recovery efforts. The death toll from the explosion has now reached 50, and authorities are facing intense pressure to provide accountability and justice for the victims.",
+      "deep_dive_audio_script": "The situation at the Chinakuri coal mine in Asansol has turned volatile, with grieving families clashing with police as they demand faster recovery efforts for their loved ones. Eight days after the devastating explosion, the death toll has climbed to fifty, and the frustration among the families has reached a boiling point. While the central government has vowed to provide complete justice and hold the guilty accountable, the families on the ground feel that the response has been inadequate. Political figures, including Rahul Gandhi, have expressed interest in visiting the site, though local leaders have advised against it while rescue operations are still underway. The scene is one of profound grief and anger, as the community struggles to come to terms with the scale of the disaster. The authorities are now walking a tightrope, trying to manage the delicate rescue work while containing the rising unrest among those who have lost everything in the blast.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Priyanka Gandhi, Akhilesh Yadav join seat-sharing meeting; SP chief says 'everything is closed in the file' - ANI News",
+      "newsletter_summary": "Priyanka Gandhi and Akhilesh Yadav have held a high-level meeting to finalize seat-sharing arrangements for the upcoming Uttar Pradesh assembly polls. The Samajwadi Party chief indicated that progress has been made, stating that the details are now finalized and ready for implementation.",
+      "deep_dive_audio_script": "The political landscape in Uttar Pradesh is shifting as Priyanka Gandhi and Samajwadi Party chief Akhilesh Yadav have concluded a critical meeting regarding seat-sharing for the upcoming assembly elections. The discussions, which have been ongoing for weeks, appear to have reached a breakthrough, with Yadav signaling that the matter is effectively closed and the plans are ready. Reports suggest that Priyanka Gandhi submitted a list of ninety seats, and both parties are moving closer to a formal alliance that could significantly alter the electoral math in the state. This partnership is seen as a strategic move to consolidate opposition votes against the ruling party. While both sides have remained tight-lipped about the specific distribution, the tone of the meeting suggests a high level of cooperation. As the 2027 polls approach, this alliance will be a major factor in the political narrative, and the formal announcement is expected to be made in the coming days.",
+      "source_name": "ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSmZFQTZpVF9tMGdlVmZTSE1maElINk16bEhKdFJZS0djZ3ZuYmxXek4zQXNnR3IwdVoyX1BiTlpvQndOMld1Wk5xSFBqeVo1Ym9JZkxBU1ZzNDhOTDRiNjNfUmotbmdIMzN0UXlMVWNORTRZcTViMEE2UFNoOWpDeUhGVXNENHRaRDJaeWxWeVloaXhvOVNUdTNaRC1FbVNKQUM4OUxQOFNfbGIxV2hzUXJCLVljendzZXhFWVBDeXZqNE9idXotWGVZQ0Qtdm1kTEZtUm9jTEJHTEtmOE5WSWg1NEhTYVh3MzNVOTlOallaaUQzcV9TVDM2UHI?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "Goa wants tourists. Is its taxi system driving them away? - The Indian Express",
+      "newsletter_summary": "Goa's tourism sector is facing a crisis as visitors complain about exorbitant taxi fares and a lack of reliable transportation. Industry leaders and influencers warn that the state's reputation is at risk, with some calling the current taxi system an enemy of the state's own tourism growth.",
+      "deep_dive_audio_script": "Goa is a premier tourist destination, but it is currently grappling with a reputation crisis driven by its controversial taxi system. Travelers are increasingly vocal about the high costs, with reports of fares as high as one thousand rupees for very short rides. Industry experts and even prominent business leaders have criticized the system, suggesting that it is actively driving tourists away and damaging the state's brand. While Goa is trying to pivot toward more experiential and hinterland tourism to attract a different class of visitor, the basic infrastructure of local transport remains a major pain point. Operators are reporting growth in other areas, but the taxi issue continues to cast a long shadow over the visitor experience. As the peak season continues, the pressure is mounting on the state government to intervene and reform the taxi sector to ensure that Goa remains a welcoming and affordable destination for everyone.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWTVUdWptY3pDc3MtOUhUanVtdlhvQmg5NkxtV0gyT1FPd3RFb056a2VEaGxfMHZCVFhoZ2JxWm1BLUx3TThaVGQ2bVp3LWlsbDkyU0pBbU9tUGROTnJzdXQtVXF0OEtzTmlmOTFZdGQ0RV9LQWo5aXNKajgtSEx1TUYzMUw4UUhhQzBoUEZJV19sSDEzY2JkcW9uR3dZRlRWYTgtTmxnTlpGUjFQeFBOT1ZlY3Rac1k?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Netanyahu Planned Iran Attack On Last Day As PM. How It Was Foiled - NDTV",
+      "newsletter_summary": "Reports have emerged that Benjamin Netanyahu planned a major strike on Iran during his final day as Prime Minister. The operation was reportedly called off by key officials, including Gadi Eisenkot and Avigdor Liberman, preventing a potential escalation in the region.",
+      "deep_dive_audio_script": "A startling revelation has come to light regarding the final days of Benjamin Netanyahu's tenure as Prime Minister. Reports indicate that he had planned a major military strike on Iran, an operation that was ultimately foiled by his own inner circle. Key figures, including Gadi Eisenkot and Avigdor Liberman, reportedly intervened to call off the imminent attack, fearing the regional consequences of such a move. This account has sparked intense debate in Israel, with some viewing it as a necessary check on power, while others see it as a deliberate act of sabotage against the former leader's authority. The incident highlights the deep divisions within the Israeli security establishment and the high-stakes decision-making that occurs behind closed doors. As details continue to emerge, the focus remains on how close the region actually came to a full-scale conflict and the implications of this near-miss for future security policy in the Middle East.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZEtocXJ3RmRkaVdDMHF6ZVIwQllia3hJb2tFSWEtSll4RElSTjJfcER1dlAxRUZlUlFkNDJ3QzF2VGxYYWRKZVNWcmcxNnAxeDJxaUdqVC0zdFd5Nm51S3lua3E3ZUFPLXZfMVFua01nNEdINktpRF9WcTdRd0FXMnowa3VXeVJUeV81QTBzLW9RMDQ3STk3M0NMYVBFU042Ulg2WE1meTV5UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "LPG tanker with 5 Indians onboard hit by projectile in Hormuz - Rediff.com",
+      "newsletter_summary": "An LPG tanker carrying five Indian crew members was struck by a projectile in the Strait of Hormuz. Fortunately, no injuries were reported among the Indian seafarers, and authorities are monitoring the situation as part of a broader series of maritime security incidents in the region.",
+      "deep_dive_audio_script": "Maritime security in the Strait of Hormuz has become a major concern after an LPG tanker was struck by a projectile. The vessel had five Indian seafarers on board, and thankfully, all of them are reported to be safe with no injuries. This incident is part of a worrying trend of attacks on commercial shipping in the region, which has prompted the Indian government to keep a close watch on the safety of its citizens serving on international vessels. Minister Sarbananda Sonowal has acknowledged that multiple ships with Indian crew members have been targeted by projectiles in West Asia recently. The government is coordinating with international maritime authorities to ensure the safety of Indian sailors and to monitor the security situation in these volatile waters. It is a tense situation for the families of the crew, and the incident serves as a stark reminder of the risks faced by those working in the global shipping industry.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY1psaWM1bmF6TGZ5VzZ6QXRkbFpNemFxZllfWVV3Q1piVG51OXNqRXN2UDFpNWJyRk9LaC1Jam5fZVJiOEdOSG1GekFscnpJaktHbklNcVJYS1JNQ2lJS0Z1SHRUaHFQUVRXS0Rmb0otQ2llZXFudVNhdjdQaHpjNlQ4c3c5NUpYZkFsTXl5bHg3SXE1VFdwN1BNMWkySnM5R25ZWU5fbmtkTknSAbABQVVfeXFMT0EtZlNXa3QwMGc1bkh3M0w5YldWVnI0cHVDOVpNdnQyZ1JNZUVlVE8tS3l1ZHhsWUF5UlNTWmRtZHpQTlV4RmtYejEyREZZRURXUlVTZDk5cFRkM2hlUTZ6YlNlbVczTHJIeVBfMGhxYlRYUXlMRzBTODZ6YXRqMThZOXRGRllZNVlmWXJialFBUldBNzR6TTRwYy1NTkNQaHM3ZzF6U3M3a0QwR0dhTVQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Stock Market Today, Dec 22: Sensex falls 446 points, Nifty closes below 25,500; broader market weakens - BusinessLine",
+      "newsletter_summary": "The Indian stock market saw a significant downturn today, with the Sensex falling 446 points and the Nifty closing below the 25,500 mark. Investors lost approximately 8 lakh crore rupees in market value as broader market sentiment weakened due to rising crude oil prices.",
+      "deep_dive_audio_script": "It has been a rough day for investors on Dalal Street, as the Indian stock market experienced a sharp decline. The Sensex shed four hundred and forty-six points, while the Nifty slipped below the twenty-five thousand five hundred level. The broader market sentiment was clearly negative, with investors losing an estimated eight lakh crore rupees in market value within just four hours of trading. The sell-off is being attributed to a combination of factors, including rising crude oil prices and a general sense of caution among institutional investors. This marks the second consecutive day of losses, and analysts are watching closely to see if this is a temporary correction or the start of a more sustained downward trend. For retail investors, the volatility is a reminder of the risks inherent in the current market environment, as global and domestic pressures continue to weigh on equity valuations across the board.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmd2U0pZTzJFMzdVYWNESjlnZ3YyT2xpNktLeXpUSDlQNTc4S055NDY2MHNXZ202VW42d2NRQVltbGNpRkV0TnYxSmlUdWZZcTZPMFhFb2VTcFV2VVl6bnJKN25hcEQwMDFuYmxrYlYyN2NsY3JXVGRobzJKeHpfa2dUcDU4VC1NRlNHY1BXdzRGVUw5MDdfc0JMdWM0bmdOQUhnYXhrMVliRFVKZW1OcnlCQUFqeS1iZkVjZEM5NU9CM1FCSDlB0gHOAUFVX3lxTE5GNV94WGNfUks3WTREOW4tQWktNWlISEkwdmRpRDgxaF9MZEtVU19nRGhDZkxEM0lwNndzTXAyT0JFdzZsbnlKNmNad29Xc0Z3Mm5RbUtVMGFYNThYaXJIZ2Nlek1kSElWZlE2ZXZuVUJLWG5MU3FPN01UZ1NXd2p0Zy1kV21reDBYSHM5dDVaVE9RbmVpeU1LbDd0NmJUcUNXRGF3UmNUblJTY0dwUHVMbTZENGJmZGdERktjVklPQllRbFNvQXJyaUItWG9B?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Indian Banks Face Worst Cash Crunch Since 2010 on Tax Drain - Bloomberg.com",
+      "newsletter_summary": "Indian banks are currently experiencing their most severe cash crunch since 2010, driven largely by a significant tax drain. The liquidity squeeze is putting pressure on the banking sector, forcing institutions to navigate a challenging environment as they manage their reserves.",
+      "deep_dive_audio_script": "The Indian banking sector is facing a liquidity crisis of historic proportions, with the current cash crunch being described as the worst since 2010. This severe tightening of liquidity is primarily attributed to a massive tax drain, which has sucked significant capital out of the system. Banks are now struggling to manage their daily operations and lending activities as the availability of funds has plummeted. This situation is creating a ripple effect across the financial markets, making it more expensive for institutions to borrow and increasing the pressure on their balance sheets. Analysts are concerned that if this liquidity squeeze persists, it could dampen credit growth and hinder economic activity in the coming months. The central bank is expected to monitor the situation closely, but for now, the banking sector is in a defensive mode, trying to navigate these turbulent waters while waiting for the liquidity situation to stabilize.",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcFpGR0dnbmhLX3ozcUJaZG5kUjdTdFZMbks3OUplR3VrRTdYSkR4X3NxR2xJSTdCR2o3bVF2dHFxZGlRSFVCcWEwTkFReE1SbG1BS3hDMDRuOWQ4SS1XZVIyaVg4SVV3MVp1YndZYzNQcXlWaFVlR0lSUHJDVEU5MGh1NUs4MnBLZ1JMWEsxYXFvY2N6UDBHMHBzWmhmQndZYkI2QlUwNnVzX2c2RVVB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "JSW Group to invest Rs 45,000 crore in Singur; plans EV plant, industrial park and township: Suvendu Adhik - The Economic Times",
+      "newsletter_summary": "The JSW Group has announced a massive investment of 45,000 crore rupees in Singur, West Bengal. The project includes plans for an electric vehicle plant, an industrial park, and a township, marking a significant industrial revival for the region nearly two decades after the Nano project exit.",
+      "deep_dive_audio_script": "In a major boost for industrial development in West Bengal, the JSW Group has announced a massive investment of forty-five thousand crore rupees in Singur. This ambitious project includes plans for a state-of-the-art electric vehicle plant, a sprawling industrial park, and a modern township. The announcement is particularly significant as it comes nearly two decades after the departure of Tata Motors' Nano project, which had left the region's industrial future in doubt. This new investment is being hailed as a potential game-changer for the local economy, promising to create thousands of jobs and revitalize the area. The JSW Group, led by Sajjan Jindal, is looking to capitalize on the growing demand for electric vehicles in India, and Singur is being positioned as a key hub for their manufacturing operations. As the project moves forward, it will be closely watched as a symbol of industrial renewal and a test of the state's ability to attract large-scale manufacturing.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORFRRZVZXY25HeTI1OEZjbGVrb05XWWJkT0pwQUJxSEl4Tkx2UTE4VlpiZ3JkOXplWXpRajZINjhJNXp0a1h2bjNzYnJibnZPMHJCdUdIUHdETUhFX0U3a0hzOVdncG5ZNk8yTnplQk9oSng2dzBfSVdYRkRqa1RWcjg1dXZaYmdjNEkwLXhaNGRzbFNacmwza2dnVThveFRsV3pyb2d6N01sRHM0TEdpVFpocjdNNnR3LW0xZVM2T3l2Yl95Wm5Lc1JKMUhZcWxSUm1UTmpHdTdnVE1OMUQ0LVZnWU9FaVE5ZEhsVTRRdVZncEF6MFVvQ2ZxdVg0WjJDOUpjWHZCS015eW5iT2NZ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Gold, silver prices today, 22 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi - Livemint",
+      "newsletter_summary": "Gold and silver prices have seen fluctuations today, December 22, across major Indian cities. Retail rates for 24K, 22K, and 18K gold, along with 999 fine silver, are being closely tracked as market demand remains soft amid a firm dollar.",
+      "deep_dive_audio_script": "Gold and silver prices are in the spotlight today as retail rates fluctuate across major Indian cities, including Chennai, Mumbai, and Delhi. Investors and consumers are checking the latest prices for 24-karat, 22-karat, and 18-karat gold, as well as 999 fine silver. The bullion market is currently feeling the pressure of a firm dollar, which has dampened demand and led to a slight dip in prices. Gold has seen a decline of around five hundred rupees, reflecting the broader global trend where precious metals are struggling to maintain their momentum. For those looking to buy, the current market presents a wait-and-see situation as analysts suggest that prices could remain volatile in the near term. Whether you are looking at jewelry or investment-grade bullion, it is a good time to keep an eye on the daily updates as the market reacts to shifting economic indicators and currency fluctuations throughout the day.",
+      "source_name": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWGJjallBRnR2Wnp5aHJDREN2WERLaDQ3SVRoMWVLb2c2MkFHOXVBQ0x5cXluNXhvX0ZSX0F5VDBkZE0tMkxKMm9mWVdJTWlOQmROR241SmpZR2hIMUlfbENLSm02bU0wRjBxOERCUE9qYUI3TV93SksySnZETUpIdVQ3emJkdTAxbUtDQ05fM1RXY2JoV2ZZRldyUlBRdEh4Q2ZDVUk3M1pNLWtnNHJ2RVZKVl91MWNzTFZMWm1pSzlnYm9qUlJVcURSeUloUUdpSURBNEVkUU13eHFfTDRHYk94WkVQaVhPUU1PSEdGZVpwclkzVURRc29pWGpyR18t0gGGAkFVX3lxTE9UelNOXy14MkJueThDbHNNOWExWXo1NFppOG9sRW9XQnhBYTRBM3lLdWVTeWFjWjU5WURvekZvOFpYV3VPbzd1MlUza1VjYjh1VTFxY0hpU2ZfWU5aaFVULXVPVlBhaXNnMTVJOUM4OXFja1kyZmJzcFZ3QWxFdzl0R2Q2M3JuNlBFNDZ5YVRHZUJ4WlluX2pNamIxVjN1bnpJWE03LUdYcXBvYVV5U0tzR2lpUFdGT1A0ZUE3NGpHeXg5aWtwSGdSZnFQV2ZsUFBKYlVtN2lQekhpVmdlaWVLdW4wYWdWbEFVdHNGaENmWEpCTGhlR3lvNnhPczRFZ19TWHlHQlE?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 7
+  "current_slot": "Midday",
+  "new_stories_count": 15
 }
