@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-22",
   "date_label": "December 22, 2026",
-  "edition_tagline": "Global geopolitical tensions surge, fresh immigration rules take effect in India, and financial markets react to shifting trade policies.",
-  "master_briefing_script": "Good morning and welcome to your briefing for December 22, 2026. Starting with national updates, the Home Ministry has amended immigration rules, officially barring foreigners and Overseas Citizens of India from participating in anti-government protests, strikes, or marches. In tragic news from the capital, a runaway Delhi Transport Corporation electric bus plowed into vehicles and pedestrians in South Delhi, leaving six people dead and over thirty injured. Moving to regional politics, Trinamool MP Kirti Azad faced a Lok Sabha seat change after defying party whips, prompting a sharp public feud and a jilted sister remark directed at Mahua Moitra. In Ladakh, the owner of the Hotel Grand Dragon was arrested alongside five others in connection with Himalayan ibex poaching, prompting the Lieutenant Governor to order a Special Investigation Team probe. On the diplomatic front, External Affairs Minister S Jaishankar lauded Prime Minister Narendra Modi's recent four-nation tour, emphasizing that the world now treats India on its own terms while safeguarding sensitive agricultural sectors. In international affairs, the UN Security Council has chosen veteran official Catherine Pollard as interim chief following a deep deadlock between the UK and UAE. Tragedy struck Indian expatriates once again as a severe truck and bus collision on a highway in Sharjah, UAE, killed twelve people, including multiple Indian workers. In the Middle East, conflict intensified as Iran's Revolutionary Guards claimed responsibility for a strike on a US missile defense site at Kuwait's Ali Al Salem base, while two more ships were attacked in the Strait of Hormuz. Meanwhile, violent protests broke out in Israel after demonstrators torched a tree near deputy Prime Minister Yair Golan's home and assaulted an Arab driver. In the Russia-Ukraine war, Russian strikes on Zaporizhzhia killed four people, and Ukrainian forces targeted the strategic Crimean Bridge, halting rail traffic. In global technology and business, the US Senate passed strict new AI chip export controls following a major Nvidia scandal, while Anthropic drew sharp criticism from researchers after introducing controversial restrictions and demo-demotion messages on its models. On Wall Street and global commodities, US stock futures and oil prices climbed as investors weighed artificial intelligence momentum against looming inflation risks. In Indian markets, falling gold prices triggered over 50,000 bank notices to borrowers facing potential auction risks, and investors are closely tracking key stocks like IIFL Finance, BEML, and GE Shipping for the trading session.",
+  "edition_tagline": "Morning news briefing covering international diplomacy, political upheaval, regional conflicts, and major corporate developments.",
+  "master_briefing_script": "Good morning, and welcome to your news briefing for December twenty-second, twenty twenty-six. We begin internationally, where the United Nations Security Council has backed Catherine Pollard as interim Secretary General following a leadership deadlock, marking the first interim leader in over sixty years. In Dhaka, the Bangladesh government continues sweeping arrests, filling jails with actors, singers, doctors, and journalists ahead of Sheikh Hasina's potential return. Meanwhile, Iraq has ordered an urgent probe after a drone strike killed an Iraqi fighter and three Iranians, heightening regional tensions. In the United Arab Emirates, a tragic truck-bus collision on a Sharjah highway claimed twelve lives, including nine Indian labourers. Tehran has alleged an Israeli assassination after an Iranian scientist was killed in a car blast near the capital, with security officials vowing painful revenge. In Florida, Donald Trump is scheduled to meet Israeli strategic affairs figure Gabi Eisenkot for the first time to discuss Iran, Gaza, and Syria. Over in Asia, new imagery has emerged capturing China's mystery single-engine stealth fighter, sparking debates over whether the pilotless jet functions as a drone. In Britain, a shocking Pelicot-style case concluded with a man sentenced to life imprisonment for drugging his wife and inviting other men to assault her. Finally, in corporate news, Adani Ports and Special Economic Zone is actively evaluating port expansion plans in Panama, eyeing Samba Bonita due to its strategic proximity to the Panama Canal.",
   "stories": [
     {
       "id": 1,
@@ -201,8 +201,107 @@
       "source_name": "Al Jazeera",
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
       "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Who is Catherine Pollard, the new interim Secretary General of UN - The Hindu",
+      "newsletter_summary": "The UN Security Council has recommended Catherine Pollard as interim Secretary General following a protracted leadership deadlock. This marks the first time the United Nations will appoint a caretaker leader in more than sixty years amid deepening diplomatic rows among member states.",
+      "deep_dive_audio_script": "The United Nations Security Council has backed Catherine Pollard to take over as interim Secretary General following weeks of voting deadlocks among member states. This development marks a historic turning point, as the global body is set to appoint its first interim leader in more than sixty years. The decision comes amidst heightened diplomatic friction, notably involving a deeper UK and UAE dispute that stalled traditional succession plans. Observers note that Pollard steps into this caretaker role during an exceptionally volatile geopolitical climate, where she will be tasked with steering the organization through numerous ongoing international crises and maintaining administrative stability until a permanent successor is successfully chosen.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVm1tTlBPU1JQZ3FEU0VOSmx5b3poeTB3RFFrb29XMkljTG95cGZvd2hYR3pibm8taFlURGtrLThQdTF3WnNwMTFoVVdWcVkyZmlaZi16U04yQmE5UXdMSXFMc1g2SlMxVTlITHBvWEZ1SFFKYTYxcWkyTU9JUFNQUEVTbGctLXRrd2ZlazVHS0VnSUlZODJSQy1rY0NteVB6MHN3bk40Wk9FZWYwY2Ztb2JOdmIyRkNaSG1zb2NoZ1lheU5DbzJB0gHOAUFVX3lxTFBCbFllYjlvTm4zdV9uc2VScWVpSTVIS2lOSkJvbmdqelNKS0VPcUl5dWFKb203QVJRRTFWNlpjalJuZ0VlOC1aYmlLemFEcnNwVHJHendUTWpZcjVsX2MwSEtYTjNpejNiSGlacFBhOGtLWEJpWklNWTVDRVlFMTRRcE8xRXFnVmZOTWRCM2otQ1VWYmY0amFPVWUzZXZ3MDFkSmVNX2M4cGZOWGVfWmQ5NVFVWVNrRnBESGZURGplOHpvTmhMRXktY1hLczVn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Hasina-spooked Bangladesh govt filling up jails. Actors, singers, even doctors not spared - India Today",
+      "newsletter_summary": "Authorities in Dhaka have accelerated mass detentions, filling local jails with actors, singers, doctors, lawyers, and journalists. The sweeping crackdowns come ahead of former Prime Minister Sheikh Hasina's potential return, reflecting deep-seated political anxieties within the current interim administration.",
+      "deep_dive_audio_script": "The political climate in Bangladesh remains intensely volatile as the government ramps up mass detentions, filling municipal jails with prominent figures ranging from actors and singers to doctors and journalists. Recent high-profile arrests, including journalist JE Mamun under the International Crimes Tribunal framework, highlight a broader crackdown by authorities who appear deeply unsettled by the prospect of former Prime Minister Sheikh Hasina returning to the country. Human rights organizations and legal professionals have expressed severe concern over the sweeping nature of these detentions, warning that the systematic targeting of diverse professionals threatens civil liberties and deepens political polarization across the nation as authorities tighten control ahead of anticipated unrest.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcVoyWjA5SWtGSG93UTJBRi1FU1FxN1ZvblJLNzl5VzJlOGdHMmJfQzFWelphQjVlU0kwOHdGcXVYaXpvbDBXZzNzUEhvM2VJV0Z6cVZLbEN6dnh0dkp3X1MtbkdZRGRuZ2JJMUtHRzA3MnpCUjY5TzNLSnJyZGdobGVHWVlvOTd6azhXX2ZQRHY5X3lYblhiQWNIeEtFRWJobmpWNWRhUEUyeE9Wd3p4NjFzcG9sT0Rxb2NKUW1zNGRrdUdOU2FIX25CRTJ5bDN5YlZnOFFRNHVsQlB3QVluUGZhS0hGSjAwd3VZ0gHwAUFVX3lxTE9TR1JTTEtqdEJyNmFpVDgtTERHbE9FSVNCN2ttQ0Jja0liTDAwck1vM18zRnFBMGljQXdHemFWbWk4b2djdk5CME1pUVVkampkQllhOGdLQVlZSFY3WjdIWG02WUVJRndrUTJJOG9ybnAyTEZHZFB6ZlNjZTZnczRoOE1JNFl3QThnMHRlS2d3UkZGLUZQbXNzN2QxLWp4WE5pQ0tjMFItcXR6cnRFOFVhM2pta091S0k4TmNqT1Z1a2Vpc3BIaHNYVEROczdjeEowU2p1Wjg1d0hwN042U0ZJdkFaUGZpRk9vSnR6M1ZIVg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians - Al Jazeera",
+      "newsletter_summary": "The Iraqi government has launched an official investigation following a deadly drone strike that killed one Iraqi paramilitary fighter and three Iranian nationals. The incident has intensified security concerns across the region amid soaring geopolitical tensions.",
+      "deep_dive_audio_script": "The Iraqi government has formally ordered a high-level security probe following a deadly drone strike that resulted in the deaths of an Iraqi fighter and three Iranian nationals. Officials have not yet attributed formal responsibility for the attack, but the incident has immediately triggered severe regional anxiety and diplomatic fallout. Security analysts note that the strike underscores the fragility of Iraq's internal security landscape as armed factions and external state actors continue to operate across porous borders. The upcoming investigation is expected to face significant scrutiny from regional powers as Tehran monitors the probe closely while threatening retaliatory measures for perceived security breaches in neighboring territories.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHVHWXFZTkRmcTBZUUg5b0JvY05abVBub1NuS0pqLWs4dno3ejBPanNPSWxmd004X1BRdkJJbFNFaTRWXzBVWEFZTXFYdk9OS0pfTlNlb1VEOGNUc0xCbUFVZXU5Slp2NllQYWw5QXN2bi01cEpNNkR4RUxxNmhCQUpEX19hRnNwd0VxQWRBV0YyRXRqXzJQay1sTGJiWDJaZWhISTY0MWNVWW5Z0gGyAUFVX3lxTFBnOHFJV3V1ZU40d1hJQ2lWSUFqRTU5UnV2SURTVkpQeEc1YnFQc0FJcEVXT2RZQjRLb2IzeFVHNkcyYTdKZ1Fhd3l3QWc4MmVvc09EOHZfY1NVVGxWZnU1eDk4WlUyNmZHTmQxYTlBQ0tBMlJQaXI4ckZWckE4Y0djRHRBdVg4RDlQOUVXV0RiN3J1NW1aUmU3MVNEOE9PbzE0cG5Sem9LLUtqNEIyYWxadHc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "9 Indians Among 12 Labourers Killed In Sharjah Truck-Bus Collision - NDTV",
+      "newsletter_summary": "A tragic highway collision in Sharjah, UAE, left twelve labourers dead, including nine Indian nationals. A heavy lorry rammed into a stationary bus, prompting immediate consular assistance and condolences from diplomatic missions for the affected families.",
+      "deep_dive_audio_script": "A devastating road accident on a highway in Sharjah, United Arab Emirates, has claimed the lives of twelve migrant labourers, with nine of the victims being Indian nationals. Initial reports indicate that a heavy lorry collided violently with a bus carrying workers. Local emergency services responded swiftly, transferring casualties to nearby hospitals while diplomatic missions coordinated repatriation efforts. This tragic incident highlights the ongoing safety challenges faced by expatriate workers in the region and has prompted renewed calls from community leaders for stricter highway safety regulations and enhanced transport protocols to protect daily commuters.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR28tOVlVblprZm9ib242NktGNTBIV21iamhvRkIyYkFlVXFZZTFUb0NPSzJ3YV9RTkwtUXFTTWY2Zi1QUzVEZlN1WHM0aWhvdmszOTNTdUNHNkVoMlBuNDVueXlkelU2VWlyM0pGZW5XUTNQaW5vTHg5VEdoU24yQU9NWmFCYk1HbklqOVlYTjMzRzhrLW4zMGVWSmhuZFdrZkRKMUJiblhlejDSAbMBQVVfeXFMTkRXT0o0U180YjZRdUZKQi1kUjNPSUNnRjAzV0RrYU9CUVJqZVBJa2JRM1hfRGQtWmM0Sk1IdTd2cHpRTGQzcHlGckszbkREcWpFbi00ZGtTNlBLTnlnWXF5dHptamNaenhRSjB0SXhueEJSVW9xZVpmRWxsbEFTYmpVZWJvQlczcmIxRVNMV29tR2t6Y00yTHAwLUhjTmpBcHdPTy0xMUV4Qzk4a2xMcFVpT0k?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iranian scientist killed in car blast, Tehran alleges Israeli assassination - India Today",
+      "newsletter_summary": "An Iranian scientist was killed in a targeted car explosion near Tehran, prompting high-ranking Iranian officials to blame Israel for the assassination. Iranian leadership has promised painful retaliation, escalating fears of a direct confrontation between the regional adversaries.",
+      "deep_dive_audio_script": "Tensions in the Middle East have surged following the assassination of an Iranian scientist in a targeted car explosion near Tehran. Iranian state media and security chiefs quickly blamed Israel for the attack, describing it as a hasty operation that will be met with severe retaliation. Sources indicate the victim played a significant role in Iran's chemical research sector. Senior military figures have vowed painful revenge, raising alarms across international capitals that the incident could trigger a broader military escalation across the region, severely complicating diplomatic efforts to stabilize ongoing conflicts involving proxy groups and state actors.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXh3ejV4dFlJS05GNDFjX0hLQllfQVMwbWVtLXkwT2RQMDAycmhMOGlzaGF2MHhJc3FCYjdoU05fcDE4Rmw0TUxNM3NVVWdwbTdsNXc3Y1JxdGVqNklpSmN6NENreGh6MjNaVzV1SEdmQzRVMi1qVHBnc1JNekRDbnJmRWFkVlFvNElYMktJX0RYak1tSG5Xai05LUJub0NuUndwX3RabV9KMzdPYk1qcDN0dVgxUldmSHZyUXg1QVFhQdIBxwFBVV95cUxQeU5WN2JDX0R3c053WXZDNkNjeU50eUdqZ1VrRWJJUFFuVlg2a1lVMEZoNjViNUFMcklJRlBPcHVVanZ6d1ZkRTRKalJ0YVlWZlJsZE91TVllMVZ2ZHVRM0VmMTBSZ2ZVdjBPbUl6b3FzekNuZDk0dlJMRmdxbnQ5LURCMmY0V1k0WFVEaXNQT1BEUjZwVG94dzRlMXRjbXZqdlI3cUNtN1BndVExOFVZMmtBb2x3cDR2NEQ4WG5WZDEwczFGWnF3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
+      "newsletter_summary": "Donald Trump is set to hold his first face-to-face meeting with Israeli politician Gabi Eisenkot at Mar-a-Lago. The high-profile discussion will focus heavily on security strategies regarding Iran, ongoing operations in Gaza, and regional stability.",
+      "deep_dive_audio_script": "US President-elect Donald Trump is scheduled to hold his first direct meeting with Israeli opposition figure and former military chief Gabi Eisenkot at Mar-a-Lago. The high-stakes agenda centers primarily on coordinated strategies regarding Iran, ongoing military operations in Gaza, and broader geopolitical dynamics across Syria. Eisenkot arrives in the United States following internal political friction in Israel, where he noted that current leadership did not adequately consult military stakeholders during certain strategic handover planning phases. Analysts expect the Florida talks to heavily influence upcoming US-Israel policy coordination as Washington prepares for a major transition in Middle Eastern diplomacy.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "China's new mystery stealth jet spotted. Is the pilotless fighter also a drone? - India Today",
+      "newsletter_summary": "Photographs of a new single-engine stealth aircraft have been spotted testing over Guizhou in China. Aviation analysts are actively debating whether the mystery machine is an advanced pilotless fighter jet or a next-generation combat drone.",
+      "deep_dive_audio_script": "Aviation observers and defense analysts are closely examining new photographs capturing a mysterious single-engine stealth aircraft undergoing flight tests over Guizhou province in China. The unidentified aircraft features advanced aerodynamic lines reminiscent of Western fifth-generation fighters, prompting intense speculation regarding its primary operational role. Experts are currently debating whether Beijing is developing a vertical-landing stealth jet comparable to the American F-35B or testing a sophisticated pilotless fighter that bridges the gap between manned aircraft and autonomous combat drones. Military authorities have not yet released official specifications, leaving global defense think tanks to scrutinize every detail of the newly spotted prototype.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV1FjaDRINml2X05zOThEMVNjRHZlRXlnbkp0UE5XLXlsYlFwODkxVXFDckRHMVFSZkhjcGxkUWxKSDBGOFlxb2paZjdKeFNDTFZNWkNUVTA1ODNQOE5zWGdoSDh4N3ItdmQyQUNidjVGOHc1cW9SWmF4VGhNclFNVlluTkJxSGFjZHpvMThTaDEwR2YyaG5jY1kwY0JFOGVUWWdQcG5CaEZGbFBZZUFIOFlvNGJEdHhzaGNUZmFrVVdITzlrTGN1eHRjSHg0eFNsVU80VjRzczlubWRVcHNWd0Y4OWhneDYw0gHuAUFVX3lxTE05RHlmNk9FdzNfaG93R2gzMjd4NHRUQ2RHMU91bExzM29xNWo2VGtVSzBYcko5Um5xb1NYSmNVY2VnZFhEQmY0TjgtQ3NZT01OR0tnVV9XMF95NXJBTFZGRzh3YWVIamdxQmR2YVgxTDdnZUZsYmsyNHljODdRWnNDSVlNUDZWckRmb3U1WEs5LUlabzRBYVJLNmlvZUdVaHF6dXJVTkNzQkdqRksxVDRrWVQ2aTFFZ3hEUWhoQ2FDdllLMGVEVzBwOEFDWlFjSWFmR2pEZkY1U01SOEN4OWVpR0hKVmd3SmZvUU9PM2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "UK man gets life sentence for drugging wife and inviting other men to rape her - The Times of India",
+      "newsletter_summary": "A British court has sentenced a man to life imprisonment for secretly drugging his wife, Joanne Young, and inviting multiple men to rape her over several years. The high-profile case has drawn widespread praise for the victim's extraordinary courage during the trial.",
+      "deep_dive_audio_script": "A British court has handed down a life sentence with a minimum term of twenty-four years to a man convicted of systematically drugging his ex-wife, Joanne Young, and inviting strangers to rape her in a horrific case bearing stark similarities to the Pelicot trials in France. Justice system officials praised the extraordinary bravery of Joanne Young, who has been widely hailed as a hero of our times for testifying against her abuser. The verdict brings a measure of closure to a deeply disturbing investigation that exposed horrific domestic abuse and triggered renewed national conversations regarding victim support, consent laws, and tougher sentencing guidelines for complex sexual offenses in the United Kingdom.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQblFxWlFKVXYwOXoyUGl2TVh5VDNBSy1JYm5LNUFjQjQzc2FCUUdBMzM4NnhlN2o1MU5DMFN1Y3dJUGhGMHZWSTg1djVhdVBZZEg4cWtzRTZ6aWVLeS1qSnVlTDNoQmZCaTBGVTJacjlFcmUwMWJrZFlGTU9BTWJYbkkwUXcxdFpBSFVJLWlqU0Z0dlJxQW5CdFIzODZqaEdTODhzQTV6MlA1TG1BV0pOVDlkQldMMlF6WERSTUdqMnFUa0FuSDc0WVQwUnA3WHJPM0NUX2FzMkdPMnNHWEhTc1U0QQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Adani Weighs Panama port expansion plans: Samba Bonita’s proximity to Panama Canal draws APSEZ - The Economic Times",
+      "newsletter_summary": "Adani Ports and Special Economic Zone is actively reviewing expansion plans in Panama. The firm has set its sights on Samba Bonita due to its strategic geographical proximity to the Panama Canal, signaling further international maritime ambitions.",
+      "deep_dive_audio_script": "Adani Ports and Special Economic Zone is actively evaluating new international expansion opportunities, focusing heavily on Panama port development plans. Company executives are reportedly drawn to Samba Bonita because of its highly strategic geographical proximity to the Panama Canal, one of the world's most critical maritime trade arteries. This move underscores APSEZ's ongoing global strategy to diversify its logistics footprint beyond domestic shores and establish a major operational presence in Latin American shipping lanes. Industry analysts anticipate that formal feasibility studies and infrastructure proposals will progress through regional regulatory channels in the coming months as the conglomerate seeks to solidify its international maritime footprint.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSmJEZWZIN2RWV0RoQ3dFQjBSSkg5OUNwMERkRThtaEl2dlFoSTlnLVdmdDRfNGtjYUZkMmZUSWVnclM4VkdwMWVLY2swaXl4UWlkSjBOSlpjSFBRUDZvVy1MS0N6QUdycl95TjBiamFieGhzZFJfWkJuV1JVS0hDNkF3bjBSVG90eHJMMFp4czJHUGpqdGlkak9mSnJFUEw4VG1mNGNEMjg0RzNtRTh6bmVLaHktbnJwcnhRemVWN3VRQ211S3AtVnc0LW5PaEt6UVFBbFVnRGFEV3BvdEtZSWRqX2tHaGJLYnBSdF9WbzZpSUI5T3pKMkQwX0hHYUpEbjRROGNvRUN0NmZ5WTNJZFpsXzViOGN2SWNZ?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 18
+  "new_stories_count": 9
 }
