@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-22",
   "date_label": "December 22, 2026",
-  "edition_tagline": "Morning news briefing covering international diplomacy, political upheaval, regional conflicts, and major corporate developments.",
-  "master_briefing_script": "Good morning, and welcome to your news briefing for December twenty-second, twenty twenty-six. We begin internationally, where the United Nations Security Council has backed Catherine Pollard as interim Secretary General following a leadership deadlock, marking the first interim leader in over sixty years. In Dhaka, the Bangladesh government continues sweeping arrests, filling jails with actors, singers, doctors, and journalists ahead of Sheikh Hasina's potential return. Meanwhile, Iraq has ordered an urgent probe after a drone strike killed an Iraqi fighter and three Iranians, heightening regional tensions. In the United Arab Emirates, a tragic truck-bus collision on a Sharjah highway claimed twelve lives, including nine Indian labourers. Tehran has alleged an Israeli assassination after an Iranian scientist was killed in a car blast near the capital, with security officials vowing painful revenge. In Florida, Donald Trump is scheduled to meet Israeli strategic affairs figure Gabi Eisenkot for the first time to discuss Iran, Gaza, and Syria. Over in Asia, new imagery has emerged capturing China's mystery single-engine stealth fighter, sparking debates over whether the pilotless jet functions as a drone. In Britain, a shocking Pelicot-style case concluded with a man sentenced to life imprisonment for drugging his wife and inviting other men to assault her. Finally, in corporate news, Adani Ports and Special Economic Zone is actively evaluating port expansion plans in Panama, eyeing Samba Bonita due to its strategic proximity to the Panama Canal.",
+  "edition_tagline": "Escalating regional conflicts in the Middle East, military tensions in Cuba, and a landmark sentencing in the UK.",
+  "master_briefing_script": "Good morning. We begin with a major escalation in the Middle East where Kuwait has officially condemned Iranian attacks after the Islamic Revolutionary Guard Corps claimed they struck a U.S. Patriot missile site. This follows reports of a drone strike on a Kuwaiti air base hosting American forces. Meanwhile, in the Strait of Hormuz, an oil tanker was hit by an unknown projectile near the Basra port. Fortunately, all twenty-one Indian seafarers on board are reported safe. Shifting to the Americas, the U.S. military is conducting high-stakes training drills near Guantanamo Bay in Cuba. This move comes amid rising tensions and warnings from the Cuban government regarding potential security threats. In South Asia, we look at the aftermath of Nepal's devastating floods from this past August. Reports indicate that a combination of national pride, political decisions, and a lack of data sharing from China significantly worsened the catastrophe. Turning to defense, Japan’s navy is preparing to shrink its fleet, leading to a critical debate on whether advanced drone technology can effectively fill the gap in their security strategy. In the United Kingdom, a former councillor has been sentenced to a life term for a horrific case involving the drugging and raping of his ex-wife over thirteen years. Finally, near Tehran, an Iranian technological specialist has been killed in a targeted car blast. Reports suggest the individual was allegedly leading a chemical weapons program, drawing significant international attention to Iran's internal security.",
   "stories": [
     {
       "id": 1,
@@ -300,8 +300,85 @@
       "source_name": "The Economic Times",
       "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSmJEZWZIN2RWV0RoQ3dFQjBSSkg5OUNwMERkRThtaEl2dlFoSTlnLVdmdDRfNGtjYUZkMmZUSWVnclM4VkdwMWVLY2swaXl4UWlkSjBOSlpjSFBRUDZvVy1MS0N6QUdycl95TjBiamFieGhzZFJfWkJuV1JVS0hDNkF3bjBSVG90eHJMMFp4czJHUGpqdGlkak9mSnJFUEw4VG1mNGNEMjg0RzNtRTh6bmVLaHktbnJwcnhRemVWN3VRQ211S3AtVnc0LW5PaEt6UVFBbFVnRGFEV3BvdEtZSWRqX2tHaGJLYnBSdF9WbzZpSUI5T3pKMkQwX0hHYUpEbjRROGNvRUN0NmZ5WTNJZFpsXzViOGN2SWNZ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site - Al Jazeera",
+      "newsletter_summary": "Kuwait has issued a formal condemnation following Iranian attacks on its territory. The Islamic Revolutionary Guard Corps claims to have successfully struck a U.S. Patriot missile site, while reports confirm a drone strike on a Kuwaiti air base that currently hosts U.S. military personnel.",
+      "deep_dive_audio_script": "The regional situation in the Middle East has taken a dangerous turn this morning. Kuwait has officially condemned a series of attacks by Iran, following a bold claim from the Islamic Revolutionary Guard Corps. The IRGC asserts that they have successfully hit a U.S. Patriot missile site, marking a significant escalation in the ongoing regional conflict. Reports from the ground indicate that a drone strike targeted a Kuwaiti air base, which is known to host United States forces. This development has sent shockwaves through the region, as nations scramble to assess the damage and the potential for further military retaliation. The incident highlights the fragile security environment in the Gulf, where the presence of U.S. military assets remains a primary point of contention. As international observers monitor the situation, the primary concern remains whether this strike will trigger a wider military response or lead to a tense diplomatic standoff between Kuwait, Iran, and their respective allies.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iraqi Security Media Cell: Oil Tanker Attacked By Unknown Projectile In Basra Port - State News Agency - Forex Factory",
+      "newsletter_summary": "An oil tanker was struck by an unknown projectile near the Basra port in the Strait of Hormuz. Authorities confirmed that all twenty-one Indian seafarers on board are safe and unharmed. The incident is currently under investigation by the Iraqi Security Media Cell.",
+      "deep_dive_audio_script": "A concerning incident has emerged from the Strait of Hormuz, where an oil tanker was struck by an unknown projectile near the Basra port. The Iraqi Security Media Cell has confirmed the attack, which has raised immediate concerns about the safety of maritime traffic in this critical energy corridor. We have some positive news to report regarding the crew; all twenty-one Indian seafarers on board the vessel are confirmed to be safe and have not sustained any injuries. This incident comes at a time of heightened regional instability, and authorities are working to determine the origin of the projectile. The safety of the crew remains the top priority for the shipping company and the Indian government, which is monitoring the situation closely. As investigations continue, the maritime industry is bracing for potential security adjustments to protect vessels operating in these volatile waters, as the risk of further unprovoked attacks remains a significant concern for global energy markets.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjhoV2xFTWZEdldOdzlBTFhyanV5WHRJMDZiLTllTFNEWVl1Nzdoek1UOUtMTHhlMi12X2swdTJabDNXVXhVLVBHV1lzLUM2Y081X0xkQXVvVlVCQW1IRHpQOU4wWVdCX0JMelhhT0Q5dmJqSnpFbllhd2xvVVVhXzYxRzlvOFUyS3lwemtWTXdwTUNH0gGaAUFVX3lxTFBXVXZTem85YUotUmo4ZG1kd0p4YjFPd2x1YlZXNDludjhoaDdKSG5EZlFDWWJidzhCRS0ydWFudEY1ZWlNbFVLNnBHbEZ5dFFuTjUzT1BNc2dseTBvMncyM0NzRXNtU3l0S2hKMnZPT1FZajZqYmpZdi1WVHNKVU9GVmVraC1iQ1RTRlJ5X3I4TDdlUE9icFNkSlE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US military holds drills near Guantanamo Bay in Cuba as tension rises - Reuters",
+      "newsletter_summary": "The U.S. military is conducting training exercises near Guantanamo Bay, Cuba, amidst escalating regional tensions. The move follows warnings from the Cuban government, which has vowed a strong response to any perceived threats, following recent comments from U.S. officials regarding the island nation.",
+      "deep_dive_audio_script": "Tensions in the Caribbean are reaching a boiling point as the United States military begins a series of training drills near Guantanamo Bay in Cuba. The Southern Command has confirmed that these exercises are currently underway, a move that has drawn sharp criticism and concern from the Cuban government. The atmosphere is increasingly volatile, with the Cuban President vowing a hell on earth response if the nation is attacked. This rhetoric follows recent comments from U.S. political figures that have been interpreted as threats by Havana. Analysts are warning that the situation is becoming a diplomatic powder keg, with both sides digging in their heels. The presence of U.S. forces so close to the Cuban coast is being viewed by many as a show of strength, but it is also raising fears of a potential miscalculation that could lead to a direct confrontation. The international community is watching closely, hoping for de-escalation before the situation spirals further.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "How Pride and Politics Contributed to Nepal's Flood Catastrophe - Rediff.com",
+      "newsletter_summary": "A new analysis suggests that Nepal's devastating August floods were exacerbated by a mix of national pride and political mismanagement. Reports highlight that a refusal to coordinate effectively and a critical data gap from China hindered rescue efforts and disaster preparedness during the Bhotekoshi crisis.",
+      "deep_dive_audio_script": "The devastating floods that hit Nepal this past August are now the subject of intense scrutiny, with new reports suggesting that national pride and political maneuvering played a significant role in the scale of the disaster. Critics point to a Nepal-first approach, championed by local leaders, which allegedly led to a reluctance to seek international assistance or coordinate effectively with neighbors. A critical factor in this catastrophe was the silence from China, which resulted in a massive data gap regarding water levels and dam management. This lack of information meant that local authorities were caught off guard when the waters began to rise. The role of the Armed Police Force during the Bhotekoshi disaster is also being questioned, as the controversy over rescue operations continues to grow. This tragedy serves as a stark reminder of how political ego and a lack of regional cooperation can turn a natural event into a full-scale humanitarian crisis for vulnerable populations.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVG8tMTh6NDFrbUd1b0xCWWRvbkx3dVRjVHZEckkwRERjTHdzaWE1VlV4SVlCc1VYT2ZrTHZ1NUtQNEgxT08wMmozVnB2MW9Yam9TWUR0OE0tbGFFdVRyNlV0LVBuMXBkVkk2U0NSMG8wVDY0MXdNRGJOVE1JcV9MdnpCUUFScmxPSnVDRGNFMmNnYjZkU1Uxc09iMllEZzZMRWllZm5ZajVuOFVGcndVdWhYalBMTmpDZC1DYnNLdURlODFZamxUd0RBQWNldTFZVmFxSHV1aXVTMlJp?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Japan's navy is set to shrink. Can drones fill the gap? - Reuters",
+      "newsletter_summary": "Japan is planning a significant reduction in its naval fleet, sparking a national debate over defense capabilities. The government is exploring whether the deployment of advanced drones can compensate for the loss of traditional vessels as part of a broader four hundred and ten billion dollar defense overhaul.",
+      "deep_dive_audio_script": "Japan is at a crossroads regarding its maritime security as the navy prepares to shrink its fleet size. This shift is part of a massive four hundred and ten billion dollar defense overhaul that has sparked significant public debate. The core question facing policymakers is whether advanced drone technology can effectively fill the gap left by retiring traditional naval vessels. While the government argues that drones offer a more cost-effective and modern approach to surveillance and defense, there is considerable public opposition to the rising costs associated with this military buildup. Furthermore, analysts are questioning whether this strategy is primarily aimed at countering the growing influence of China in the region. As Japan moves forward with these plans, the integration of autonomous systems into the navy will be a closely watched experiment. The success of this transition could set a precedent for other nations looking to modernize their military forces while managing limited budgets and personnel.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0FaTHpadnNzVlFGaTNFeWpoNVNyQVhhVGpoTjRuWE1lNnl2U0w1WS0tSVZyOUI4ckVucG9RRzBqcXRLVk9BX1FYVkEzaGNiUkNpbjVFTXk5NUtuVVduSUJsejZTUHdFMHN3SkZkbDg4bU50czhhUFgyaC1sNjN5NWdNTGxoazVibE9rZk9BMWJrM1kxWVJUYWk0OFFfbFBMTVE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Ex-UK councillor gets life term for drugging, raping ex-wife for 13 years - India Today",
+      "newsletter_summary": "A former UK councillor has been sentenced to life in prison for the systematic drugging and raping of his ex-wife over a thirteen-year period. The case has drawn national attention, with the victim being praised for her bravery in bringing her abuser to justice.",
+      "deep_dive_audio_script": "A harrowing case of domestic abuse has concluded in the United Kingdom, with a former councillor receiving a life sentence for the systematic drugging and raping of his ex-wife. The abuse, which spanned thirteen years, has shocked the nation and drawn comparisons to other high-profile cases of long-term domestic exploitation. The victim, Joanne Young, has been hailed as a hero of our times for her immense courage in coming forward and ensuring her abuser faced the full weight of the law. Her testimony was instrumental in securing this conviction, and her story has since led to a surge in calls to rape crisis charities across the country. This sentencing serves as a grim reminder of the hidden nature of domestic violence and the importance of supporting survivors. The legal system's decision to hand down a life term reflects the severity of the crimes and the profound, lasting impact such abuse has on the lives of victims.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNU1iWEQxMzBrSG1jY3VZRGRrbC1ZUHh0cmUySkltdEU5aTM1elREcGhmRU83SDVaV0s3LWJKRkpNOU1fV1pnTHItcGNRVUQ1NGplM3pJdUVxUHJEbWVVbEJ2blZ2Ums0NHRFcnptX3RlN3Nva2VYMmZGZWZOVUVTRGhiaU5EelJ4cDQxZjU1aDFMeTZiSXRDLWxrbE9VVklqay1NdkdFVE5IajZhZnF6aHhTTjhSeE83bU80Y2lRQkVXMU1WUkhkWURacG9mSlIzd1VkVzJQdmpVMVR0bkR4TWY3N29QV29ZeWJvNWEwWnhUZkdYamM5VDIwYzFYQ1RpQlHSAYcCQVVfeXFMUE1WQ3hkUkg5UGpuOGJGb0xGSGFMazRTUzhrc1Y0aG1XV09neXIyZU9nQVhBbW4zN2FNREhSdktCZXp3YTFvLW9Ic2ZGQTBtN05SQ3BHeUlDTFN1c0Q3eE1jV0c5M08xbXQ4ZGo5dU12eU1Hd3JhNGF0bmdiTVhjZGplcEw3N3JoSndWQnNhQUhud21PaTg3dEoweFMyQWRTc3RtMHRRT2l0dk11b3k2MlpXbVVOZXFFNkdvNVZ6WHdIOWNjVHBqXy1Xa0dmUU9CeC1zQldlTnFWN0FLdHNxUkRXZ09kRWFLNlM3cS13MWZITVNlNEs1WVQtQVRpYW9KRTRLMUswZGc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iranian ‘technological specialist’ killed in allegedly targeted car blast near Tehran - The Times of Israel",
+      "newsletter_summary": "An Iranian technological specialist was killed in a targeted car explosion near Tehran. Reports suggest the individual was a key figure in Iran's chemical weapons program, leading to intense speculation regarding the nature of the attack and potential foreign involvement in the assassination.",
+      "deep_dive_audio_script": "Security in Iran is under the spotlight this morning following the targeted assassination of a technological specialist near Tehran. The individual was killed when their vehicle exploded in what appears to be a carefully planned attack. While official details remain limited, reports are circulating that the deceased was a leading figure in Iran's chemical weapons program. This development has immediately raised questions about who might be behind such a precise operation and what it means for Iran's internal security. The incident has drawn significant international attention, as it highlights the ongoing shadow war that continues to play out within Iranian borders. Analysts are now looking at the potential for retaliatory measures and how this event might impact regional stability. As the investigation into the blast continues, the focus remains on the implications of losing a high-level expert and the broader message that this assassination sends to the Iranian scientific and military establishment.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJtLUVIZjFHWDNCYVc2UFl2RXlaNER4WmM3LUMyRHBGWnI1c1l4NlhRUnptc01UM1k2dU91SXJNc1c4NnZJMURmS01BLUJETkQ1bEx2YmZ2WnFHbEpXRnhRVFRhdUUyM1dmQkd2R3NsVHZra3RXck0zbURTXzZlcWJFcmpfQnJxNlBMZ1pnYXI5SDBESl9MQnBHdU5ubEdieUNGcENQMmgtSWhjUnFzTGVWeGPSAboBQVVfeXFMUG1tNUlycWZ6eEpIa25IcW9RV0pFMkVnOFI3bndWOFM1ejFjSXBLLTZFTEdPdUxOa2JDT1RKU3pUbFd2Q1FtZ2ZsWkkyX1NOaTJNVFByaWJGRlhBOEJ2c2pXdWpYbzZ2OUgtZmUwMU9HLW9feTdNMkV6QkF6ZERlV1YyN29QN05tNXNIQVBNWHU0TG5pN2g2OUNnaE9XeVBMYUNBbXlPd01XcTFvWGtHV28wUG9NT2Z1OEN3?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 9
+  "new_stories_count": 7
 }
