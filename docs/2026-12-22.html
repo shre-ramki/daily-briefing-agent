@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 22, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>Home Ministry bars foreigners/OCIs from taking part in anti-government protests - The Hindu</span> <span>•</span> <span>Iran claims it struck US missile defence site at Kuwait&#x27;s Ali Al Salem base - India Today</span> <span>•</span> <span>Sheikh Hasina says she could return to Bangladesh between December 25 and 27 | World News - Hindustan Times</span> <span>•</span> <span>6 killed after DTC bus rams vehicles in South Delhi - The Indian Express</span> <span>•</span> <span>&#x27;Dear jilted sister&#x27;: Kirti Azad&#x27;s indirect dig at Mahua Moitra amid &#x27;gaddar&#x27; row - The Times of India</span> <span>•</span> <span>Hotel Grand Dragon owner arrested in Himalayan ibex poaching in Ladakh; LG orders SIT probe - Greater Kashmir</span> <span>•</span> <span>‘World treats India differently’: EAM Jaishankar on PM Modi&#x27;s 4-nation tour, trade deals | India News - Hindustan Times</span> <span>•</span> <span>Security Council picks top official Catherine Pollard as interim UN chief - The Hindu</span> <span>•</span> <span>Several Indian workers killed in truck-bus collision in Sharjah, Indian consulate expresses grief - The Indian Express</span> <span>•</span> <span>US Senate passes chip export controls amid Nvidia scandal - Al Jazeera</span> <span>•</span> <span>Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan&#x27;s home, assault Arab driver | World News - Hindustan Times</span> <span>•</span> <span>Wall Street and oil gain as investors eye AI, inflation risks - Reuters</span> <span>•</span> <span>Stocks to Watch for December 22: IIFL Finance, BEML, GE Shipping and more - CNBC TV18</span> <span>•</span> <span>Falling gold prices trigger over 50,000 notices from banks to borrowers - The Indian Express</span> <span>•</span> <span>Anthropic&#x27;s we will &#x27;demote Claude for you&#x27; message to researchers upsets many; Dario Amodei&#x27;s company to - The Times of India</span> <span>•</span> <span>Iran&#x27;s Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters</span> <span>•</span> <span>Two more ships attacked in Hormuz as Iran remains defiant - Al Jazeera</span> <span>•</span> <span>Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again - Al Jazeera</span> <span>•</span> <span>Home Ministry bars foreigners/OCIs from taking part in anti-government protests - The Hindu</span> <span>•</span> <span>Iran claims it struck US missile defence site at Kuwait&#x27;s Ali Al Salem base - India Today</span> <span>•</span> <span>Sheikh Hasina says she could return to Bangladesh between December 25 and 27 | World News - Hindustan Times</span> <span>•</span> <span>6 killed after DTC bus rams vehicles in South Delhi - The Indian Express</span> <span>•</span> <span>&#x27;Dear jilted sister&#x27;: Kirti Azad&#x27;s indirect dig at Mahua Moitra amid &#x27;gaddar&#x27; row - The Times of India</span> <span>•</span> <span>Hotel Grand Dragon owner arrested in Himalayan ibex poaching in Ladakh; LG orders SIT probe - Greater Kashmir</span> <span>•</span> <span>‘World treats India differently’: EAM Jaishankar on PM Modi&#x27;s 4-nation tour, trade deals | India News - Hindustan Times</span> <span>•</span> <span>Security Council picks top official Catherine Pollard as interim UN chief - The Hindu</span> <span>•</span> <span>Several Indian workers killed in truck-bus collision in Sharjah, Indian consulate expresses grief - The Indian Express</span> <span>•</span> <span>US Senate passes chip export controls amid Nvidia scandal - Al Jazeera</span> <span>•</span> <span>Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan&#x27;s home, assault Arab driver | World News - Hindustan Times</span> <span>•</span> <span>Wall Street and oil gain as investors eye AI, inflation risks - Reuters</span> <span>•</span> <span>Stocks to Watch for December 22: IIFL Finance, BEML, GE Shipping and more - CNBC TV18</span> <span>•</span> <span>Falling gold prices trigger over 50,000 notices from banks to borrowers - The Indian Express</span> <span>•</span> <span>Anthropic&#x27;s we will &#x27;demote Claude for you&#x27; message to researchers upsets many; Dario Amodei&#x27;s company to - The Times of India</span> <span>•</span> <span>Iran&#x27;s Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters</span> <span>•</span> <span>Two more ships attacked in Hormuz as Iran remains defiant - Al Jazeera</span> <span>•</span> <span>Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again - Al Jazeera</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 22, 2026 · Morning Desk · 18 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-22.html" selected>2026-12-22</option>
+<option value="2026-12-21.html" >2026-12-21</option>
+<option value="2026-12-20.html" >2026-12-20</option>
+<option value="2026-12-19.html" >2026-12-19</option>
+<option value="2026-12-18.html" >2026-12-18</option>
+<option value="2026-12-17.html" >2026-12-17</option>
+<option value="2026-12-16.html" >2026-12-16</option>
+<option value="2026-12-15.html" >2026-12-15</option>
+<option value="2026-12-14.html" >2026-12-14</option>
+<option value="2026-12-13.html" >2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Global geopolitical tensions surge, fresh immigration rules take effect in India, and financial markets react to shifting trade policies.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-22/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good morning and welcome to your briefing for December 22, 2026. Starting with national updates, the Home Ministry has amended immigration rules, officially barring foreigners and Overseas Citizens of India from participating in anti-government protests, strikes, or marches. In tragic news from the capital, a runaway Delhi Transport Corporation electric bus plowed into vehicles and pedestrians in South Delhi, leaving six people dead and over thirty injured. Moving to regional politics, Trinamool MP Kirti Azad faced a Lok Sabha seat change after defying party whips, prompting a sharp public feud and a jilted sister remark directed at Mahua Moitra. In Ladakh, the owner of the Hotel Grand Dragon was arrested alongside five others in connection with Himalayan ibex poaching, prompting the Lieutenant Governor to order a Special Investigation Team probe. On the diplomatic front, External Affairs Minister S Jaishankar lauded Prime Minister Narendra Modi&#x27;s recent four-nation tour, emphasizing that the world now treats India on its own terms while safeguarding sensitive agricultural sectors. In international affairs, the UN Security Council has chosen veteran official Catherine Pollard as interim chief following a deep deadlock between the UK and UAE. Tragedy struck Indian expatriates once again as a severe truck and bus collision on a highway in Sharjah, UAE, killed twelve people, including multiple Indian workers. In the Middle East, conflict intensified as Iran&#x27;s Revolutionary Guards claimed responsibility for a strike on a US missile defense site at Kuwait&#x27;s Ali Al Salem base, while two more ships were attacked in the Strait of Hormuz. Meanwhile, violent protests broke out in Israel after demonstrators torched a tree near deputy Prime Minister Yair Golan&#x27;s home and assaulted an Arab driver. In the Russia-Ukraine war, Russian strikes on Zaporizhzhia killed four people, and Ukrainian forces targeted the strategic Crimean Bridge, halting rail traffic. In global technology and business, the US Senate passed strict new AI chip export controls following a major Nvidia scandal, while Anthropic drew sharp criticism from researchers after introducing controversial restrictions and demo-demotion messages on its models. On Wall Street and global commodities, US stock futures and oil prices climbed as investors weighed artificial intelligence momentum against looming inflation risks. In Indian markets, falling gold prices triggered over 50,000 bank notices to borrowers facing potential auction risks, and investors are closely tracking key stocks like IIFL Finance, BEML, and GE Shipping for the trading session.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 18 of 18 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="India" data-slot="Morning" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Home Ministry bars foreigners/OCIs from taking part in anti-government protests - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#1 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Home Ministry bars foreigners/OCIs from taking part in anti-government protests - The Hindu</h2>
+              <p>The Ministry of Home Affairs has amended immigration regulations to prohibit foreign nationals and Overseas Citizens of India cardholders from participating in anti-government protests, strikes, or marches. The updated rules also introduce strict penalties for entities illegally hiring foreign migrants.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_1.mp3" data-audio-title="Story #1: Home Ministry bars foreigners/OCIs from taking part in anti-government protests - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMEpmcFNMUzMyUXF2dFFFM0RydVd0NWh4OGhGTGtNbjQxQVAzWV9nOUdtTzZTTDFTcXNVbU9tRk9QTEExaS1JVkxtR214R0ZDM29KLWpsako1U19USGo0T3ByRUR6WFRSMXdSZnpQRHM1WHRVNEN1cUV4NkkydE5UVmhidWRlSGR1cjZlZG5SaEFyQ1N0d3VXckI5amVKUTA5cmhwTXFadHctU2ZuakQwVFRONFFhZkNPRldIc0Z2Y3RRY3lkQlItbzZpeEQ5a1lYT0NZ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>The Ministry of Home Affairs has implemented significant changes to India immigration rules. Under the newly amended framework, foreign nationals and Overseas Citizens of India cardholders are now officially barred from taking part in any anti-government protests, strikes, or political marches. Additionally, the updated regulations establish strict penalties for employers who hire illegal migrants. Authorities state these measures aim to streamline visa compliance and maintain public order across the country.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="World" data-slot="Morning" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iran claims it struck US missile defence site at Kuwait&#x27;s Ali Al Salem base - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#2 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>Iran claims it struck US missile defence site at Kuwait&#x27;s Ali Al Salem base - India Today</h2>
+              <p>Iran&#x27;s Revolutionary Guards claimed responsibility for a drone and missile attack targeting a US-linked Patriot missile defense system at Kuwait&#x27;s Ali Al Salem air base. Regional air defenses responded to the hostile projectiles as tensions escalated following concurrent naval attacks in the Strait of Hormuz.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_2.mp3" data-audio-title="Story #2: Iran claims it struck US missile defence site at Kuwait&#x27;s Ali Al Salem base - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxQckthcnpkWGIzRC13ckdhXzJaNFp0ajJjU3M0YURyTWk3RkUwVktNWHlZYmdWeGlVdTctNTUyTHdlWEdTUzZaVzNCd09oeFJPRER1QWdfQWk1NG9ERldjU1U4NFhkY05JQm9kOHNwZk9zcThsRUtub09EOXREV2k1VFZsZUFnY3gxMWtpNFhVdExGX1pMT3NCMERqZFBOMkNSSTY2VTVkV3daQkVlQTI1T1hHUGhQdVFYTWRqaUxNakY3QkJjT2xtWjVfbkFHY0VfOVR6VXZvZVliWktEOHI2M0ZHWdIB6AFBVV95cUxPVW1FY0pIcGJHeTNRSHpfZ2JVME9ndWY2dEs1N1R1LXFpOVRVckcwTnZESDJTYzc2UGpNeHRlMndEUHBxcklHMmo0a0t4aFF5bVp6cGVyU2huaXFuVDV5MHlUYTY3bTcySVFXeHJnbGI2cksyZC1RLWRKQXRTcHI1dHZEcy1CVlR1SU1Va1I4SjRXa3FlR1ZKVkZkbUtNNk9aSnVOU2JYc2pYZkNoeFBGRmlmekRzUENYd09GeHhabVYwbml1aTFmWW9PdG9pRkg3c0xYNmRXcFNuQjZjRGVmRncyUndwRDRB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Tensions in the Middle East have escalated sharply after Iran&#x27;s Revolutionary Guards claimed they successfully struck a US missile defense site. The target was identified as a Patriot defense system located at Kuwait&#x27;s Ali Al Salem air base. Local air defense units responded rapidly to incoming hostile missiles and drones. This development coincides with reports of multiple maritime incidents and vessel attacks in the strategic Strait of Hormuz, raising fresh concerns over regional security.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="World" data-slot="Morning" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Sheikh Hasina says she could return to Bangladesh between December 25 and 27 | World News - Hindustan Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Hindustan Times</div>
+              <h2>Sheikh Hasina says she could return to Bangladesh between December 25 and 27 | World News - Hindustan Times</h2>
+              <p>Former Bangladesh Prime Minister Sheikh Hasina has announced a fresh window for her potential return to the country between December 25 and 27. The remarks have triggered mixed reactions in Dhaka, where political supporters have stepped up protests and government ministers have dismissed the timeline.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_3.mp3" data-audio-title="Story #3: Sheikh Hasina says she could return to Bangladesh between December 25 and 27 | World News - Hindustan Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV3h6U2NoNklYNjV5NmFVWk1PNGhYOUxYWXhDaGpWM0N2dlpIbTdPNDc0d3k2YlR3T1pfR2xIUzg0LTBXbGZxTWhpRnE0OUNLRlVhX1p4dm5MRlp6aHBqYkNvZUE2Z3R5a3lZZHVRa2dsc3hVVTJCRjg0aWY1ZnVKVXEwSTJBZWREaUV6Y25uMzdIZ2lLbmtSTVVtWWZ3dUJVVHNjSUNQdDc5dVB6cElacnB3VHNTUnVBNE4yTnMzMVVLYnE4Wm9xUm52UlJabzVzaEFoX0pn0gHbAUFVX3lxTE5YRUxtUjA4YzZxclBQbTNVY1d5T1NaQjhOOEdQcHpOOC02XzVTeGh4WHFQbGRJX2FGVnFoc3V6dGh0REg2c3JNODUxa1JRcXBSRXhBNlNPSHBzMGk5VGYtY0g1M1JxTHBUeldEcEJjZ2J6Z1FEcV9EcDlaLVptTFpTOWlMa0dOeG1wX2UxVHFLWHlsNGg5UmtpUG9tRzZsbFUyU1A0dGo5RVlaSUxLc0E0bHBqZUlabjFTQzdvWGVMLS0zVXdyZE5hZWFwTi13TkVMUDZtTllzMU1Lbw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>Former Bangladesh Prime Minister Sheikh Hasina has indicated that she could return to the country during a tight window between December 25 and 27. This announcement has energized her political supporters, who have stepped up demonstrations. However, ministers in Dhaka have quickly dismissed her remarks. The statement comes amid ongoing debates over political exile, freedom of speech, and the future status of the Awami League.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="India" data-slot="Morning" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="6 killed after DTC bus rams vehicles in South Delhi - The Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#4 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Indian Express</div>
+              <h2>6 killed after DTC bus rams vehicles in South Delhi - The Indian Express</h2>
+              <p>A government-run electric DTC bus went on a rampage in South Delhi, colliding with multiple vehicles and pedestrians. The tragic accident resulted in 6 deaths and over 30 injuries, prompting the Delhi Chief Minister to announce financial assistance for the affected families.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_4.mp3" data-audio-title="Story #4: 6 killed after DTC bus rams vehicles in South Delhi - The Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbjFFMGxpeFZzcXM5RHFRUjVPbm9uZkdTSG1HQnhhY3FwdXdkMDBEenM2MFJjbDBPZUFXb3lPZ2dncWVvb0JUTHBqTTl0UTcxYTNHUV9Gb0Q1eVg3SVhUdWtlcGFkUnhCMjFWREdDRTJXME9yY002WWNzUEI0eTg5T1pydXVzWTh4bGxtRDhrdTc4LTVRelpXaWNHSzdzNUJYS0pKWHVZVnVnSWRxTEFqTm0xS1hsZ19PVHU2d1FvY2dGSC1nalZDR1Q3QnFqV2JZWDJRNi1BLWRMb3ZjSUHSAeQBQVVfeXFMUG5ma0RmOTNFTEhJT1JRNGdveTFxUHBzS2tPb0JKZkpYQkx1RW9td0hYRHRydXRzMnpoZW9XWXZHWnU3S2hhMUgtX1pqLXNjRk9KWTduTGRGOW1BQ25OM1BVZlgteGNtMGpsbW9Nb1NxVlA5OUxPblRTRGlHbGhwSFNKMFprOF9VMGU2YktSV0JKZ1ZLbGg3bmpZeHJHS0VHNXhNNlpVcHIxeHQxWERwd2o3d3lPbEs1X1RYdlV3Zjl5Z2R1cmhpbm12d3NPUy00YlhrRE15clRtUzlsLXJ5dHJvcTBn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>Tragedy struck South Delhi when a government-run electric DTC bus lost control and rammed into multiple vehicles and pedestrians. Eyewitnesses recounted harrowing scenes as the bus failed to stop, leaving six people dead and over thirty others injured. Victims included students returning from exams and individuals heading to holiday gatherings. The Delhi Chief Minister has expressed deep grief and announced immediate financial assistance for the families of the victims.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="India" data-slot="Morning" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;Dear jilted sister&#x27;: Kirti Azad&#x27;s indirect dig at Mahua Moitra amid &#x27;gaddar&#x27; row - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>&#x27;Dear jilted sister&#x27;: Kirti Azad&#x27;s indirect dig at Mahua Moitra amid &#x27;gaddar&#x27; row - The Times of India</h2>
+              <p>Trinamool Congress MP Kirti Azad took an indirect swipe at party colleague Mahua Moitra following a dispute over delimitation and a subsequent Lok Sabha seat change. Azad, who faced criticism for defying party directives, responded sharply amid escalating internal tensions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_5.mp3" data-audio-title="Story #5: &#x27;Dear jilted sister&#x27;: Kirti Azad&#x27;s indirect dig at Mahua Moitra amid &#x27;gaddar&#x27; row - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRVF0TWdIMzF2OTNDMFZuQ2hZVDNsN0NnbUdnN0oxelR1ajM4OHZLSG9TV1hFNXFpekRfbzBsSjdQS1hrRWVxRmZQZkc5NTdnS2hxblhzM01US3UzTlg4aXB2MU91aTdVZmxUMndDQU54V0QyMlpTYUswak44b2NlX1BPS3FDQUwtZTZOWmxoZzNNVy1DRHBDbGl3VmpzSWg4b3lOdFptWmxYS25CZkpTVUs0ZDlDRVZhR3ZXQnJKZy02aWY0Qk9PMlUxNU9naTB0UUpTMUZSUnlsOG8?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>Internal tensions within the Trinamool Congress have burst into the open following a public feud between Lok Sabha MPs Kirti Azad and Mahua Moitra. After defying a party whip on a key delimitation bill, Azad had his parliamentary seating arrangement changed, triggering taunts of gaddar or traitor from critics. Azad fired back on social media with an indirect jab referring to a jilted sister, highlighting growing friction among party lawmakers.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="Chennai &amp; Bengaluru" data-slot="Morning" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Hotel Grand Dragon owner arrested in Himalayan ibex poaching in Ladakh; LG orders SIT probe - Greater Kashmir" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · Chennai &amp; Bengaluru</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Greater Kashmir</div>
+              <h2>Hotel Grand Dragon owner arrested in Himalayan ibex poaching in Ladakh; LG orders SIT probe - Greater Kashmir</h2>
+              <p>Police in Ladakh arrested six individuals, including the owner of the Hotel Grand Dragon, for their alleged involvement in the illegal poaching of the protected Himalayan ibex. Ladakh Lieutenant Governor VK Saxena has ordered a Special Investigation Team probe into the incident.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_6.mp3" data-audio-title="Story #6: Hotel Grand Dragon owner arrested in Himalayan ibex poaching in Ladakh; LG orders SIT probe - Greater Kashmir" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcUhOOW1iUm0wRi1ReVg4Y3hQMDdsckhJRExNTXVqNTV6Q3drZ2pycHpFdkdsWDhRbUx3b2FPWjdCUkZwejZnWHNsOTRPem1UUndxUzg4TFEzeGNzd2Rhdjd4UVdvejNXMVNjUWFXekpYZkRHR0NhOHhKTzBURGJybU4yWTBSMkRybGY2YUhaUzMtR2FhTVZaY3ZnMDZtTU9QNEVQMzdBRm1kSjBSTGxlVk04UTFxd3B2OFpHSVpjTGNIc0pUaTEySk10eFBSb0xMUGfSAdcBQVVfeXFMUDdzNFY5NkJtOVl4MmZwWkFUN0NpcnctcExNc2IzRkNSTVNqZ3cwTXVyMldOWW1uZmFaU19TMkVNYmE0VUpYSXYtTEVRUXotUThWOVRhYUFheTZ0VmZRTTJZNERtb2RyMUdqVUdkTnNmZUlDMTlGU21Ca1hnLUU3TGNsSlhFWndHUkQwbUJmNHF6RWNkdi1uTFIwbmM2UVhZc3VEcy12d0QzWlJHZjRYZGdiMU82S2QzMFYzTXpSQ3Bpal9oSXg4anJtdW01VEdZVjBsMk5mSGs?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>Ladakh police have cracked down on wildlife trafficking, arresting six individuals including the prominent owner of the Hotel Grand Dragon for the illegal poaching of the endangered Himalayan ibex. Following public outrage and environmental concerns, Lieutenant Governor VK Saxena has ordered an immediate Special Investigation Team probe to uncover the full extent of the poaching ring and identify other potential culprits.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="India" data-slot="Morning" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘World treats India differently’: EAM Jaishankar on PM Modi&#x27;s 4-nation tour, trade deals | India News - Hindustan Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Hindustan Times</div>
+              <h2>‘World treats India differently’: EAM Jaishankar on PM Modi&#x27;s 4-nation tour, trade deals | India News - Hindustan Times</h2>
+              <p>External Affairs Minister S Jaishankar praised Prime Minister Narendra Modi&#x27;s recent four-nation tour, stating that global powers now engage with India on mutually beneficial terms. Jaishankar emphasized that ongoing free trade agreements successfully safeguard sensitive domestic agricultural sectors.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_7.mp3" data-audio-title="Story #7: ‘World treats India differently’: EAM Jaishankar on PM Modi&#x27;s 4-nation tour, trade deals | India News - Hindustan Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbDRzSVhEOV9OTDdWcHBmNEE0Qk1hYXZyc1pkN2pfd2p3WTZSdTM4dnEwV0VjSEZBamhqMXRYeE1UVlhZVkxZeUNVdG5qODJZYV9zSmpXaXdMM2dadG5WcmY0RXU5RTM5c18tSFJja0JrZU1KbkdpN3BhRE1Mb2QyZWdtb0tqMjFNZ0ZLQ3dHV3pWUVBsLWpqb2hQQlQ0bENUZUtLOFFtZTNRWnhxVF9Pb0tlT3FfOGlnd1pRdmc5NTVFaWtlSUJIT0lidEIxbGg0WDVFc1JOcWFERGJFcml3?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>External Affairs Minister Subrahmanyam Jaishankar has highlighted the diplomatic success of Prime Minister Narendra Modi&#x27;s recent four-nation tour. Speaking on international trade negotiations, Jaishankar asserted that the global community now treats India differently, engaging strictly on equal terms. He reassured stakeholders that ongoing free trade agreements have successfully safeguarded sensitive domestic agricultural products while opening up immense export opportunities.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="World" data-slot="Morning" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Security Council picks top official Catherine Pollard as interim UN chief - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Security Council picks top official Catherine Pollard as interim UN chief - The Hindu</h2>
+              <p>The UN Security Council appointed veteran official Catherine Pollard as interim Secretary-General. The caretaker appointment came after member states reached a deadlock in selecting a permanent leader, compounded by diplomatic friction between the United Kingdom and the United Arab Emirates.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_8.mp3" data-audio-title="Story #8: Security Council picks top official Catherine Pollard as interim UN chief - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaXUxelJhNFJwd09zQjFNR0VoUkd2ejVBZnpHNmdDWHYybDNtUEtfQUZ4cmpGcDVxdVlmb0VjcjM3VEd5WEZrdDZwNGJZSEJILTYxTGFMUjNWOXU1QU9NYm95MlV1dFJxMHlscEdJNjdhbkZ2ZUtmejVWUldqOGRLY3lmLUliaEhsU0tYcDRlS29lTWpORExZOXdTOFhpUWdTRUFHUnpNakx2TXNkNmIyRXJRcWVzV0g1OXlsLU1fUkQyRl9ZUi1ib21DRy1hLWR4S0Jv0gHaAUFVX3lxTE9KMmlPc1hUZ3N0Tk9PeWxoVklLZURtVldVM1N3aWYtcUdZOGRkeG52eENza2lLTU8xdDZ5QkpRNThSaF8wNVVLWDMxaHVQcEdxX1lSQkJRUjIzbTl5LTc3R0xuTlBGTFZFd24wVHVVY25fUzBsU3VMbC1JY1VKc3lGa3hUNXplRnlMQ3hRNTRtZTFlU3hZT1NBTmNPUUJJODVTX19Pbm02MGZVWTNxdUdJLVJoVkpyTEtERUtmZWdRd19sRXk2T1VOMVItNVZSY21DdThHRXVlS2F3?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>The United Nations Security Council has broken a leadership stalemate by appointing top official Catherine Pollard as interim Secretary-General. Member states turned to an internal caretaker leader after negotiations for a permanent chief stalled amid deep diplomatic friction between the United Kingdom and the United Arab Emirates. Pollard will steer the organization while consultations continue for a permanent successor.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="World" data-slot="Morning" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Several Indian workers killed in truck-bus collision in Sharjah, Indian consulate expresses grief - The Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Indian Express</div>
+              <h2>Several Indian workers killed in truck-bus collision in Sharjah, Indian consulate expresses grief - The Indian Express</h2>
+              <p>A fatal highway collision involving a truck and a bus in Sharjah, UAE, resulted in 12 deaths and 31 injuries. The Indian consulate in Dubai expressed deep grief, confirming that several Indian expatriates were among the victims.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_9.mp3" data-audio-title="Story #9: Several Indian workers killed in truck-bus collision in Sharjah, Indian consulate expresses grief - The Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPbmlfdy1vNDZndENnMHNfbDROclg5Rm9DSmszVjJybnFiWU50Y09VbE9PV0ZzVTZESi1Ub1ZKMVlrS3c0M1QyTFlheUd6MWxUblZVWlF1WjJ4LXZsOEJTQVFFVlhXV2J5LUJTUDktdURXWFJpOXltLWRCRzhuRk1tLXVyV3lvMUVob0pKVjhpWW56Xy1tU3pJVzA3NjNNOWtXQkl1X1FQOWVicDJETDNsU2RKMDVVaVl2MzNSX0VCRzU2VUtH0gHLAUFVX3lxTE5UcVlPX1VTR002cVVNbHNyMDNydzMyS0pQeDJvRUNOSmk1Y2xPSXpjNGtKRnFzZ2JUdUpIY1pVYmRUb3RVRU85VjQwNzNHSm9zejQwNERYSGU3aUt3WXRlMGF3SmVsdHZldHNBQjJCY1FGZkhoNzZscmFnUXdxUWMtXy0xMXZrMzYyMElJOXk4eEtGcjlia3N1QzNMODFzM3BIVTBZVkdmNmFOOXNEQVkxU3lfbnNoc2gxT29UWEdOc2pqbkVGbWhzVzhJ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>A devastating road accident on a major highway in Sharjah, United Arab Emirates, has claimed the lives of twelve people, with thirty-one others sustaining injuries. The crash occurred when a heavy lorry collided with a passenger bus. The Indian consulate in Dubai has confirmed that several Indian workers were among the victims, and diplomatic officials are extending emergency assistance to the affected families and injured survivors.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US Senate passes chip export controls amid Nvidia scandal - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>US Senate passes chip export controls amid Nvidia scandal - Al Jazeera</h2>
+              <p>The US Senate and House passed comprehensive export-control legislation restricting advanced artificial intelligence chip shipments overseas. The bipartisan move follows a recent corporate scandal involving Nvidia and drew sharp criticism from Chinese trade authorities.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_10.mp3" data-audio-title="Story #10: US Senate passes chip export controls amid Nvidia scandal - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWVoalNpLUtUM0t6aEJ4YWJHX1F4V0lCX0ZQQ0FDS1MwUDd1LVlrWEdBeTZiZzBMdURMS2dQdXAtMTBNWmpfVV9aYTh2M3FnU2FSVUJubmprSE5LSk1vSDRqWUNGZUdubGF5a2NESnhFdm0ydUdxcnRsbnJEeXhJRDdSYk80dGQxNUpvYmlBZWFldXpQcTdNQWZKY2poUTBv0gGmAUFVX3lxTFBBSjVKWEx1WG42djBaa3FsUmNHSU1xbHhNSUxrdlhfTDBxT2lSeWZQZVhVU2JVLVA0eHM1QzBRNTNTelJ3VGMxeG8yd0NFZ3M2QkpTdlUtTGktM1ZhalVod2V6cHBDaGU1NjJuNGtQV3lzc3RlZG9NX25fZ3dFWjZLdkdWOXJyd1JLTTBJaFM2eUVxWTlPT1ljRm1veF9MMXZMTTU5V2c?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>In a decisive bipartisan move, the United States Congress has passed sweeping export-control legislation restricting advanced artificial intelligence chip shipments. The legislative push comes in the wake of a major corporate scandal involving tech giant Nvidia. Lawmakers pushed through the restrictions despite resistance, prompting strong pushback from Chinese trade officials who accused Washington of abusing export controls to suppress global technology competition.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="World" data-slot="Morning" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan&#x27;s home, assault Arab driver | World News - Hindustan Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Hindustan Times</div>
+              <h2>Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan&#x27;s home, assault Arab driver | World News - Hindustan Times</h2>
+              <p>Anti-government protests in Israel turned violent as demonstrators set fire to a tree near deputy Prime Minister Yair Golan&#x27;s residence and assaulted an Arab driver. Political leaders from across the spectrum condemned the escalating violence.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_11.mp3" data-audio-title="Story #11: Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan&#x27;s home, assault Arab driver | World News - Hindustan Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMinwJBVV95cUxPakZKRlB5U1llckk3X2hjSlZIREp1N3dEaF9GQUhNVEFaSjIwUVA5dkt5VXBsYkFUTzNJSEIwdUZITlhkbENrbV9JbmlndnZjcmdxenVSV0pYTTRFcElsZnpGZXk5dXE0OXlSVDQ4eTk5SEFSdm9kRGZhYkRuajlpSHdhNW1TcWVib2lSZGQyOEU0ejBjUl9mQlhvbnZDTEFsYzl1QTBwZlZIemJlVzQtcG95OUdQZF9ZTThJd0o5MDRUbFNRakFHamNwREZ0dXV0dlp4MHVBRGNrMnRfbVl4VkNkX0NqWWNiUUJ0VTBqY0Y3RlpHNS04bzFzbDk4RTNfcWFRVXpGSFIyTXJXbzd2QUVETXFsUGt3a3ZQQko1d9IBpAJBVV95cUxPNVdyUEtybVVuNEVGbWl1a0VsWnlaOFNydnZCN2oyeXBSNUpsdURrdnNoNm9RVUs2MzVOVHZ4UFlQQlR4dXQ1Nm93dVplQlpCZkJsN2p2OVJOczFIbzJpQkp5dUdOTzQzMHBnT3BrZUtNS21EZ3RUSFA2YklLd2ZBdXFJQUgxekRLbkE1RDlCR1Y5QjFzeWN3cDFuLXY4TUxqdThnUVhOMFlDb0Q2UWFmdFA3ZzVSeUdvQWtNbDFJZ3BJbGRlT2lraFlZU2xzYlJjY0RGNzE2WmlvTEZVU2hOYlRuNnQ4MFpzYW1tWjNycDBMMl80enVRc3d0UF83STd4eEdjTVVKZzFEaVF3SE9acGhPYk83TU43VmlTR3pSVFVZeDZM?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>Political unrest in Israel has intensified as anti-government demonstrations turned increasingly violent. Protesters set fire to a tree near the residence of deputy Prime Minister Yair Golan, who is now slated to receive the highest level of security due to concrete threats. In a separate incident during the riots, an Arab driver was physically assaulted. Israeli leaders have strongly condemned the growing violence on the streets.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Wall Street and oil gain as investors eye AI, inflation risks - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Wall Street and oil gain as investors eye AI, inflation risks - Reuters</h2>
+              <p>Wall Street equities and global oil prices advanced as investors evaluated the ongoing artificial intelligence technology rally against macroeconomic inflation risks. Major stock indexes extended their winning streaks into a shortened Christmas trading week.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_12.mp3" data-audio-title="Story #12: Wall Street and oil gain as investors eye AI, inflation risks - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>Global financial markets kicked off the shortened Christmas trading week on a positive note. Wall Street stock indexes, including the Dow Jones, S and P 500, and Nasdaq, all posted gains for the fourth consecutive day. Investors continued to ride the momentum of the artificial intelligence rally while closely monitoring upcoming inflation data and energy market fluctuations, pushing crude oil prices higher.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Stocks to Watch for December 22: IIFL Finance, BEML, GE Shipping and more - CNBC TV18" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">CNBC TV18</div>
+              <h2>Stocks to Watch for December 22: IIFL Finance, BEML, GE Shipping and more - CNBC TV18</h2>
+              <p>Indian stock markets opened to a busy trading session with several prominent companies in focus. Investors are tracking stocks such as IIFL Finance, BEML, GE Shipping, HCL Technologies, and Adani Enterprises following recent corporate updates.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_13.mp3" data-audio-title="Story #13: Stocks to Watch for December 22: IIFL Finance, BEML, GE Shipping and more - CNBC TV18" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeFFQTXVjaXJSVTVoaUtpbmh3bXRKWTF6c0FpcV9ORVdSTXRweWVxSjV3d012eWNBa04zaW5fLVIzY1JYd09HbUMzY1JZQTRrcWV3NTZkVG5zSHdJYWV5M3NPUHNTeXRSY1RWekdNdHBtSUE5U3V1blhoQTV1dVJXSzMxTnpIcTI1MUN1M2JGYnY1aUlXeUxpUTdPZE5WSXRnR3dhWjhjdXZ2YmYtbG82d1hpNlZXNHhNTzBEZ2FET0ZxMDjSAcgBQVVfeXFMTkgxQTAzR2tBUkFNOFhkdVhRakxjaHFtQTJIV3lZQ0RGTU0tVlVUdEJnTTBoZ1BmUVBKN2RwakdLUEJnVThpckhYZF9KSDV5c0dQNEw3Vk80dFMzUTZNUU9tNTY2NFRmTzlHa3BCODdsVUE1U01pVm9IeGRFdDVrTng1eXdibEJIZGFLdmFkWWhoNjcwNXlhRUhOeHFCWTZRdEtMZ05wVFZVVjEzcmdJdmlURlJ3ZDkzRnZ4QnJjYllQSHJ5cXB2NkM?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>Indian equities are set for an active trading session with market participants tracking several key stocks. Prominent names on the radar for December 22 include IIFL Finance, BEML, GE Shipping, HCL Technologies, and Adani Enterprises. Analysts recommend closely watching these counters following recent earnings reports, corporate developments, and shifting sector trends across the financial and industrial landscapes.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Falling gold prices trigger over 50,000 notices from banks to borrowers - The Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Indian Express</div>
+              <h2>Falling gold prices trigger over 50,000 notices from banks to borrowers - The Indian Express</h2>
+              <p>A sharp decline in domestic and international gold prices has prompted banks and financial institutions to issue over 50,000 notices to gold loan borrowers. Financiers are warning clients of potential loan-to-value breaches and upcoming collateral auctions if margins are not replenished.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_14.mp3" data-audio-title="Story #14: Falling gold prices trigger over 50,000 notices from banks to borrowers - The Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiggJBVV95cUxNVFY1ZEJTTWpBN25qYTktNGxFZ1FyWmw3Ykc1MWlaa0xkd2czeEZDUnRjaHFrQll5MDlvWVRXbmlIVTEwZTBkRGVFRmRnUXNpQTVuMUZvZ25ZV2kzZFUxQ1g3TG5ha2ljN0p3cDJQOGtMT0JMT0F1M0tkRUNIal8wV0t6WHhCNWtSSW43d1pKUVUydy1DdDdDbllvbXhUdTNaLVFuTVpiX0VPXzlHa1lvVkFPMHg0TnFROTBLbG5PYlRiMnIwN1E3S25kZG1pblF5aXdoV1dRY2xGNk9KN3ljaV9LdE9ZaHA0VVJCaC1za1BVWktDOTI2TEZXSnB3UGhQOFE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>A recent correction in gold prices has created severe financial pressure for borrowers across India. Banks and non-banking financial companies have issued over 50,000 notices to gold loan clients. Because the underlying collateral value has dropped, lenders are demanding margin money to maintain safe loan-to-value ratios, warning that failure to comply could trigger public auctions of pledged gold ornaments.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Anthropic&#x27;s we will &#x27;demote Claude for you&#x27; message to researchers upsets many; Dario Amodei&#x27;s company to - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Anthropic&#x27;s we will &#x27;demote Claude for you&#x27; message to researchers upsets many; Dario Amodei&#x27;s company to - The Times of India</h2>
+              <p>Artificial intelligence firm Anthropic faced heavy backlash from the research community after rolling out automated messaging warning users that their models would be demoted due to specific queries. The controversy highlights growing friction between AI safety guardrails and open research access.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_15.mp3" data-audio-title="Story #15: Anthropic&#x27;s we will &#x27;demote Claude for you&#x27; message to researchers upsets many; Dario Amodei&#x27;s company to - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizwJBVV95cUxORTRXeHVxZGRnWWNYNG14MmdBaWlfRlJ4WC1VckYzRDJTOXlvOWJJZDZicXJvdU14cnZFUGViamJocms5NTBDc2thUFNrSmdKQ1hsWFljdXN0N3JYRDVBdi1HY2xma2E2OWlwc243WURMdW01dDdFWGZjVlh1emp5OHRFUjU2X3pSbzRlZFBDdU5iQ2RhaHBLTERhRGEzTVgwMUJJcnZraVFmX3QwRzg0SklnaTFPTFlldHk5dkhHOWxzUHpxcTNFRU1zOGlHVUJkcXpyOVAxTzJ4NEFLRFRFVVVYNzFQazNCRlNxdEMySDdJR3Q3VHk1cnB5WHdEdkc0LWNMY2lhOEdlblo1NVY3T0dpTnAzYVE1Zk52ZTlzeGFPTmRvMGphOVVJZkJZdVc4UVVJNk9UVnltRTRvOGFnUFRieXREN2laTFJBNkgySdIB1AJBVV95cUxQWE9FeGFkX2J1ZXljRzRIMThCY3I5THpmcXE1X053U1lMa2lDMnhrMmVSQnFLRTBodHNfYUFHamM5ckxuODZ0XzRXcWFodkI2aFZvS1RUa1RVZ25BVGNBcm5aN3hGSzk0TzVNMFpIaXFQSXI2ZU5wdnNybDdfR0dheG9DakdJNTAxbWpBZTJacEp4ZFd0SEt3dHlzLW5JTkd6QmZBdzE1VnViOE5pUlk4c3gxSGpxb1Jjc0V4ZnZFdXJvUFdncGRNVGdTVk5raGJya3F0YVZodXNZeUNHVU9pUUc4ZTM0bmljZTVhZW5keW5JaEpFaHVjcnRmckp6SzlqZDRuWlpkaE0zZFRadDl4dUFmZ3lnXy1wY1B2aE42V3FSc2RZazJJcHFpaC1NcTJwalk1VnhBU1NVUFVuVUJmY3VvVW9NZ3ZNcXgwcTlDZk9XdTFD?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>Artificial intelligence startup Anthropic has sparked intense controversy within the global research community. Users were taken aback by automated system notices stating that the company would demote Claude model capabilities for researchers conducting certain types of evaluations. Critics argue that heavy-handed safety guardrails and restrictive research policies are hindering open scientific inquiry and creating friction between AI labs and developers.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="World" data-slot="Morning" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iran&#x27;s Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#16 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Iran&#x27;s Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters</h2>
+              <p>Iran&#x27;s Islamic Revolutionary Guard Corps officially claimed responsibility for a targeted missile and drone strike against a US Patriot defense installation at a Kuwaiti military air base. The escalation follows heightened naval confrontations in regional waters.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_16.mp3" data-audio-title="Story #16: Iran&#x27;s Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>The Islamic Revolutionary Guard Corps of Iran has formally claimed responsibility for a military strike targeting US defense assets in the region. According to state media, the operation successfully hit a US Patriot missile defense system stationed at a Kuwaiti air base. Regional security analysts are closely monitoring the situation as retaliatory actions threaten to widen the ongoing Middle East conflict.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="World" data-slot="Morning" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Two more ships attacked in Hormuz as Iran remains defiant - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#17 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Two more ships attacked in Hormuz as Iran remains defiant - Al Jazeera</h2>
+              <p>Maritime security agencies reported that two additional commercial vessels were struck by projectiles in the Strait of Hormuz. The ongoing attacks have prompted international shipowners to reroute vessels toward safer Indian ports.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_17.mp3" data-audio-title="Story #17: Two more ships attacked in Hormuz as Iran remains defiant - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>Commercial shipping in the vital Strait of Hormuz faces severe disruption following reports of two additional vessel attacks. Maritime security agencies confirmed that the ships were struck by unidentified projectiles while transiting the chokepoint. With Iran remaining defiant, international shipowners are increasingly rerouting their cargo fleets toward safer Indian ports to avoid escalating risks in the Persian Gulf.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="World" data-slot="Morning" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#18 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again - Al Jazeera</h2>
+              <p>Russian aerial and artillery bombardments across Zaporizhzhia killed four civilians. In response, Ukrainian forces launched another precision strike against the strategic Crimean Bridge, temporarily halting critical rail traffic across the Kerch Strait.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-22/story_18.mp3" data-audio-title="Story #18: Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>The conflict between Russia and Ukraine has intensified with heavy casualties on both sides. A series of Russian strikes targeting Zaporizhzhia resulted in four civilian deaths and widespread property damage. Meanwhile, Ukrainian forces launched a fresh attack on the strategic Crimean Bridge, successfully halting all rail traffic across the Kerch Strait. Russian authorities have announced plans to ferry stranded passengers by boat as repair assessments begin.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Morning", "category": "India", "headline": "Home Ministry bars foreigners/OCIs from taking part in anti-government protests - The Hindu", "newsletter_summary": "The Ministry of Home Affairs has amended immigration regulations to prohibit foreign nationals and Overseas Citizens of India cardholders from participating in anti-government protests, strikes, or marches. The updated rules also introduce strict penalties for entities illegally hiring foreign migrants.", "deep_dive_audio_script": "The Ministry of Home Affairs has implemented significant changes to India immigration rules. Under the newly amended framework, foreign nationals and Overseas Citizens of India cardholders are now officially barred from taking part in any anti-government protests, strikes, or political marches. Additionally, the updated regulations establish strict penalties for employers who hire illegal migrants. Authorities state these measures aim to streamline visa compliance and maintain public order across the country.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMEpmcFNMUzMyUXF2dFFFM0RydVd0NWh4OGhGTGtNbjQxQVAzWV9nOUdtTzZTTDFTcXNVbU9tRk9QTEExaS1JVkxtR214R0ZDM29KLWpsako1U19USGo0T3ByRUR6WFRSMXdSZnpQRHM1WHRVNEN1cUV4NkkydE5UVmhidWRlSGR1cjZlZG5SaEFyQ1N0d3VXckI5amVKUTA5cmhwTXFadHctU2ZuakQwVFRONFFhZkNPRldIc0Z2Y3RRY3lkQlItbzZpeEQ5a1lYT0NZ?oc=5", "image_url": null}, {"id": 2, "slot": "Morning", "category": "World", "headline": "Iran claims it struck US missile defence site at Kuwait's Ali Al Salem base - India Today", "newsletter_summary": "Iran's Revolutionary Guards claimed responsibility for a drone and missile attack targeting a US-linked Patriot missile defense system at Kuwait's Ali Al Salem air base. Regional air defenses responded to the hostile projectiles as tensions escalated following concurrent naval attacks in the Strait of Hormuz.", "deep_dive_audio_script": "Tensions in the Middle East have escalated sharply after Iran's Revolutionary Guards claimed they successfully struck a US missile defense site. The target was identified as a Patriot defense system located at Kuwait's Ali Al Salem air base. Local air defense units responded rapidly to incoming hostile missiles and drones. This development coincides with reports of multiple maritime incidents and vessel attacks in the strategic Strait of Hormuz, raising fresh concerns over regional security.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQckthcnpkWGIzRC13ckdhXzJaNFp0ajJjU3M0YURyTWk3RkUwVktNWHlZYmdWeGlVdTctNTUyTHdlWEdTUzZaVzNCd09oeFJPRER1QWdfQWk1NG9ERldjU1U4NFhkY05JQm9kOHNwZk9zcThsRUtub09EOXREV2k1VFZsZUFnY3gxMWtpNFhVdExGX1pMT3NCMERqZFBOMkNSSTY2VTVkV3daQkVlQTI1T1hHUGhQdVFYTWRqaUxNakY3QkJjT2xtWjVfbkFHY0VfOVR6VXZvZVliWktEOHI2M0ZHWdIB6AFBVV95cUxPVW1FY0pIcGJHeTNRSHpfZ2JVME9ndWY2dEs1N1R1LXFpOVRVckcwTnZESDJTYzc2UGpNeHRlMndEUHBxcklHMmo0a0t4aFF5bVp6cGVyU2huaXFuVDV5MHlUYTY3bTcySVFXeHJnbGI2cksyZC1RLWRKQXRTcHI1dHZEcy1CVlR1SU1Va1I4SjRXa3FlR1ZKVkZkbUtNNk9aSnVOU2JYc2pYZkNoeFBGRmlmekRzUENYd09GeHhabVYwbml1aTFmWW9PdG9pRkg3c0xYNmRXcFNuQjZjRGVmRncyUndwRDRB?oc=5", "image_url": null}, {"id": 3, "slot": "Morning", "category": "World", "headline": "Sheikh Hasina says she could return to Bangladesh between December 25 and 27 | World News - Hindustan Times", "newsletter_summary": "Former Bangladesh Prime Minister Sheikh Hasina has announced a fresh window for her potential return to the country between December 25 and 27. The remarks have triggered mixed reactions in Dhaka, where political supporters have stepped up protests and government ministers have dismissed the timeline.", "deep_dive_audio_script": "Former Bangladesh Prime Minister Sheikh Hasina has indicated that she could return to the country during a tight window between December 25 and 27. This announcement has energized her political supporters, who have stepped up demonstrations. However, ministers in Dhaka have quickly dismissed her remarks. The statement comes amid ongoing debates over political exile, freedom of speech, and the future status of the Awami League.", "source_name": "Hindustan Times", "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV3h6U2NoNklYNjV5NmFVWk1PNGhYOUxYWXhDaGpWM0N2dlpIbTdPNDc0d3k2YlR3T1pfR2xIUzg0LTBXbGZxTWhpRnE0OUNLRlVhX1p4dm5MRlp6aHBqYkNvZUE2Z3R5a3lZZHVRa2dsc3hVVTJCRjg0aWY1ZnVKVXEwSTJBZWREaUV6Y25uMzdIZ2lLbmtSTVVtWWZ3dUJVVHNjSUNQdDc5dVB6cElacnB3VHNTUnVBNE4yTnMzMVVLYnE4Wm9xUm52UlJabzVzaEFoX0pn0gHbAUFVX3lxTE5YRUxtUjA4YzZxclBQbTNVY1d5T1NaQjhOOEdQcHpOOC02XzVTeGh4WHFQbGRJX2FGVnFoc3V6dGh0REg2c3JNODUxa1JRcXBSRXhBNlNPSHBzMGk5VGYtY0g1M1JxTHBUeldEcEJjZ2J6Z1FEcV9EcDlaLVptTFpTOWlMa0dOeG1wX2UxVHFLWHlsNGg5UmtpUG9tRzZsbFUyU1A0dGo5RVlaSUxLc0E0bHBqZUlabjFTQzdvWGVMLS0zVXdyZE5hZWFwTi13TkVMUDZtTllzMU1Lbw?oc=5", "image_url": null}, {"id": 4, "slot": "Morning", "category": "India", "headline": "6 killed after DTC bus rams vehicles in South Delhi - The Indian Express", "newsletter_summary": "A government-run electric DTC bus went on a rampage in South Delhi, colliding with multiple vehicles and pedestrians. The tragic accident resulted in 6 deaths and over 30 injuries, prompting the Delhi Chief Minister to announce financial assistance for the affected families.", "deep_dive_audio_script": "Tragedy struck South Delhi when a government-run electric DTC bus lost control and rammed into multiple vehicles and pedestrians. Eyewitnesses recounted harrowing scenes as the bus failed to stop, leaving six people dead and over thirty others injured. Victims included students returning from exams and individuals heading to holiday gatherings. The Delhi Chief Minister has expressed deep grief and announced immediate financial assistance for the families of the victims.", "source_name": "The Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbjFFMGxpeFZzcXM5RHFRUjVPbm9uZkdTSG1HQnhhY3FwdXdkMDBEenM2MFJjbDBPZUFXb3lPZ2dncWVvb0JUTHBqTTl0UTcxYTNHUV9Gb0Q1eVg3SVhUdWtlcGFkUnhCMjFWREdDRTJXME9yY002WWNzUEI0eTg5T1pydXVzWTh4bGxtRDhrdTc4LTVRelpXaWNHSzdzNUJYS0pKWHVZVnVnSWRxTEFqTm0xS1hsZ19PVHU2d1FvY2dGSC1nalZDR1Q3QnFqV2JZWDJRNi1BLWRMb3ZjSUHSAeQBQVVfeXFMUG5ma0RmOTNFTEhJT1JRNGdveTFxUHBzS2tPb0JKZkpYQkx1RW9td0hYRHRydXRzMnpoZW9XWXZHWnU3S2hhMUgtX1pqLXNjRk9KWTduTGRGOW1BQ25OM1BVZlgteGNtMGpsbW9Nb1NxVlA5OUxPblRTRGlHbGhwSFNKMFprOF9VMGU2YktSV0JKZ1ZLbGg3bmpZeHJHS0VHNXhNNlpVcHIxeHQxWERwd2o3d3lPbEs1X1RYdlV3Zjl5Z2R1cmhpbm12d3NPUy00YlhrRE15clRtUzlsLXJ5dHJvcTBn?oc=5", "image_url": null}, {"id": 5, "slot": "Morning", "category": "India", "headline": "'Dear jilted sister': Kirti Azad's indirect dig at Mahua Moitra amid 'gaddar' row - The Times of India", "newsletter_summary": "Trinamool Congress MP Kirti Azad took an indirect swipe at party colleague Mahua Moitra following a dispute over delimitation and a subsequent Lok Sabha seat change. Azad, who faced criticism for defying party directives, responded sharply amid escalating internal tensions.", "deep_dive_audio_script": "Internal tensions within the Trinamool Congress have burst into the open following a public feud between Lok Sabha MPs Kirti Azad and Mahua Moitra. After defying a party whip on a key delimitation bill, Azad had his parliamentary seating arrangement changed, triggering taunts of gaddar or traitor from critics. Azad fired back on social media with an indirect jab referring to a jilted sister, highlighting growing friction among party lawmakers.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRVF0TWdIMzF2OTNDMFZuQ2hZVDNsN0NnbUdnN0oxelR1ajM4OHZLSG9TV1hFNXFpekRfbzBsSjdQS1hrRWVxRmZQZkc5NTdnS2hxblhzM01US3UzTlg4aXB2MU91aTdVZmxUMndDQU54V0QyMlpTYUswak44b2NlX1BPS3FDQUwtZTZOWmxoZzNNVy1DRHBDbGl3VmpzSWg4b3lOdFptWmxYS25CZkpTVUs0ZDlDRVZhR3ZXQnJKZy02aWY0Qk9PMlUxNU9naTB0UUpTMUZSUnlsOG8?oc=5", "image_url": null}, {"id": 6, "slot": "Morning", "category": "Chennai & Bengaluru", "headline": "Hotel Grand Dragon owner arrested in Himalayan ibex poaching in Ladakh; LG orders SIT probe - Greater Kashmir", "newsletter_summary": "Police in Ladakh arrested six individuals, including the owner of the Hotel Grand Dragon, for their alleged involvement in the illegal poaching of the protected Himalayan ibex. Ladakh Lieutenant Governor VK Saxena has ordered a Special Investigation Team probe into the incident.", "deep_dive_audio_script": "Ladakh police have cracked down on wildlife trafficking, arresting six individuals including the prominent owner of the Hotel Grand Dragon for the illegal poaching of the endangered Himalayan ibex. Following public outrage and environmental concerns, Lieutenant Governor VK Saxena has ordered an immediate Special Investigation Team probe to uncover the full extent of the poaching ring and identify other potential culprits.", "source_name": "Greater Kashmir", "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcUhOOW1iUm0wRi1ReVg4Y3hQMDdsckhJRExNTXVqNTV6Q3drZ2pycHpFdkdsWDhRbUx3b2FPWjdCUkZwejZnWHNsOTRPem1UUndxUzg4TFEzeGNzd2Rhdjd4UVdvejNXMVNjUWFXekpYZkRHR0NhOHhKTzBURGJybU4yWTBSMkRybGY2YUhaUzMtR2FhTVZaY3ZnMDZtTU9QNEVQMzdBRm1kSjBSTGxlVk04UTFxd3B2OFpHSVpjTGNIc0pUaTEySk10eFBSb0xMUGfSAdcBQVVfeXFMUDdzNFY5NkJtOVl4MmZwWkFUN0NpcnctcExNc2IzRkNSTVNqZ3cwTXVyMldOWW1uZmFaU19TMkVNYmE0VUpYSXYtTEVRUXotUThWOVRhYUFheTZ0VmZRTTJZNERtb2RyMUdqVUdkTnNmZUlDMTlGU21Ca1hnLUU3TGNsSlhFWndHUkQwbUJmNHF6RWNkdi1uTFIwbmM2UVhZc3VEcy12d0QzWlJHZjRYZGdiMU82S2QzMFYzTXpSQ3Bpal9oSXg4anJtdW01VEdZVjBsMk5mSGs?oc=5", "image_url": null}, {"id": 7, "slot": "Morning", "category": "India", "headline": "‘World treats India differently’: EAM Jaishankar on PM Modi's 4-nation tour, trade deals | India News - Hindustan Times", "newsletter_summary": "External Affairs Minister S Jaishankar praised Prime Minister Narendra Modi's recent four-nation tour, stating that global powers now engage with India on mutually beneficial terms. Jaishankar emphasized that ongoing free trade agreements successfully safeguard sensitive domestic agricultural sectors.", "deep_dive_audio_script": "External Affairs Minister Subrahmanyam Jaishankar has highlighted the diplomatic success of Prime Minister Narendra Modi's recent four-nation tour. Speaking on international trade negotiations, Jaishankar asserted that the global community now treats India differently, engaging strictly on equal terms. He reassured stakeholders that ongoing free trade agreements have successfully safeguarded sensitive domestic agricultural products while opening up immense export opportunities.", "source_name": "Hindustan Times", "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbDRzSVhEOV9OTDdWcHBmNEE0Qk1hYXZyc1pkN2pfd2p3WTZSdTM4dnEwV0VjSEZBamhqMXRYeE1UVlhZVkxZeUNVdG5qODJZYV9zSmpXaXdMM2dadG5WcmY0RXU5RTM5c18tSFJja0JrZU1KbkdpN3BhRE1Mb2QyZWdtb0tqMjFNZ0ZLQ3dHV3pWUVBsLWpqb2hQQlQ0bENUZUtLOFFtZTNRWnhxVF9Pb0tlT3FfOGlnd1pRdmc5NTVFaWtlSUJIT0lidEIxbGg0WDVFc1JOcWFERGJFcml3?oc=5", "image_url": null}, {"id": 8, "slot": "Morning", "category": "World", "headline": "Security Council picks top official Catherine Pollard as interim UN chief - The Hindu", "newsletter_summary": "The UN Security Council appointed veteran official Catherine Pollard as interim Secretary-General. The caretaker appointment came after member states reached a deadlock in selecting a permanent leader, compounded by diplomatic friction between the United Kingdom and the United Arab Emirates.", "deep_dive_audio_script": "The United Nations Security Council has broken a leadership stalemate by appointing top official Catherine Pollard as interim Secretary-General. Member states turned to an internal caretaker leader after negotiations for a permanent chief stalled amid deep diplomatic friction between the United Kingdom and the United Arab Emirates. Pollard will steer the organization while consultations continue for a permanent successor.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaXUxelJhNFJwd09zQjFNR0VoUkd2ejVBZnpHNmdDWHYybDNtUEtfQUZ4cmpGcDVxdVlmb0VjcjM3VEd5WEZrdDZwNGJZSEJILTYxTGFMUjNWOXU1QU9NYm95MlV1dFJxMHlscEdJNjdhbkZ2ZUtmejVWUldqOGRLY3lmLUliaEhsU0tYcDRlS29lTWpORExZOXdTOFhpUWdTRUFHUnpNakx2TXNkNmIyRXJRcWVzV0g1OXlsLU1fUkQyRl9ZUi1ib21DRy1hLWR4S0Jv0gHaAUFVX3lxTE9KMmlPc1hUZ3N0Tk9PeWxoVklLZURtVldVM1N3aWYtcUdZOGRkeG52eENza2lLTU8xdDZ5QkpRNThSaF8wNVVLWDMxaHVQcEdxX1lSQkJRUjIzbTl5LTc3R0xuTlBGTFZFd24wVHVVY25fUzBsU3VMbC1JY1VKc3lGa3hUNXplRnlMQ3hRNTRtZTFlU3hZT1NBTmNPUUJJODVTX19Pbm02MGZVWTNxdUdJLVJoVkpyTEtERUtmZWdRd19sRXk2T1VOMVItNVZSY21DdThHRXVlS2F3?oc=5", "image_url": null}, {"id": 9, "slot": "Morning", "category": "World", "headline": "Several Indian workers killed in truck-bus collision in Sharjah, Indian consulate expresses grief - The Indian Express", "newsletter_summary": "A fatal highway collision involving a truck and a bus in Sharjah, UAE, resulted in 12 deaths and 31 injuries. The Indian consulate in Dubai expressed deep grief, confirming that several Indian expatriates were among the victims.", "deep_dive_audio_script": "A devastating road accident on a major highway in Sharjah, United Arab Emirates, has claimed the lives of twelve people, with thirty-one others sustaining injuries. The crash occurred when a heavy lorry collided with a passenger bus. The Indian consulate in Dubai has confirmed that several Indian workers were among the victims, and diplomatic officials are extending emergency assistance to the affected families and injured survivors.", "source_name": "The Indian Express", "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbmlfdy1vNDZndENnMHNfbDROclg5Rm9DSmszVjJybnFiWU50Y09VbE9PV0ZzVTZESi1Ub1ZKMVlrS3c0M1QyTFlheUd6MWxUblZVWlF1WjJ4LXZsOEJTQVFFVlhXV2J5LUJTUDktdURXWFJpOXltLWRCRzhuRk1tLXVyV3lvMUVob0pKVjhpWW56Xy1tU3pJVzA3NjNNOWtXQkl1X1FQOWVicDJETDNsU2RKMDVVaVl2MzNSX0VCRzU2VUtH0gHLAUFVX3lxTE5UcVlPX1VTR002cVVNbHNyMDNydzMyS0pQeDJvRUNOSmk1Y2xPSXpjNGtKRnFzZ2JUdUpIY1pVYmRUb3RVRU85VjQwNzNHSm9zejQwNERYSGU3aUt3WXRlMGF3SmVsdHZldHNBQjJCY1FGZkhoNzZscmFnUXdxUWMtXy0xMXZrMzYyMElJOXk4eEtGcjlia3N1QzNMODFzM3BIVTBZVkdmNmFOOXNEQVkxU3lfbnNoc2gxT29UWEdOc2pqbkVGbWhzVzhJ?oc=5", "image_url": null}, {"id": 10, "slot": "Morning", "category": "Tech & AI", "headline": "US Senate passes chip export controls amid Nvidia scandal - Al Jazeera", "newsletter_summary": "The US Senate and House passed comprehensive export-control legislation restricting advanced artificial intelligence chip shipments overseas. The bipartisan move follows a recent corporate scandal involving Nvidia and drew sharp criticism from Chinese trade authorities.", "deep_dive_audio_script": "In a decisive bipartisan move, the United States Congress has passed sweeping export-control legislation restricting advanced artificial intelligence chip shipments. The legislative push comes in the wake of a major corporate scandal involving tech giant Nvidia. Lawmakers pushed through the restrictions despite resistance, prompting strong pushback from Chinese trade officials who accused Washington of abusing export controls to suppress global technology competition.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWVoalNpLUtUM0t6aEJ4YWJHX1F4V0lCX0ZQQ0FDS1MwUDd1LVlrWEdBeTZiZzBMdURMS2dQdXAtMTBNWmpfVV9aYTh2M3FnU2FSVUJubmprSE5LSk1vSDRqWUNGZUdubGF5a2NESnhFdm0ydUdxcnRsbnJEeXhJRDdSYk80dGQxNUpvYmlBZWFldXpQcTdNQWZKY2poUTBv0gGmAUFVX3lxTFBBSjVKWEx1WG42djBaa3FsUmNHSU1xbHhNSUxrdlhfTDBxT2lSeWZQZVhVU2JVLVA0eHM1QzBRNTNTelJ3VGMxeG8yd0NFZ3M2QkpTdlUtTGktM1ZhalVod2V6cHBDaGU1NjJuNGtQV3lzc3RlZG9NX25fZ3dFWjZLdkdWOXJyd1JLTTBJaFM2eUVxWTlPT1ljRm1veF9MMXZMTTU5V2c?oc=5", "image_url": null}, {"id": 11, "slot": "Morning", "category": "World", "headline": "Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan's home, assault Arab driver | World News - Hindustan Times", "newsletter_summary": "Anti-government protests in Israel turned violent as demonstrators set fire to a tree near deputy Prime Minister Yair Golan's residence and assaulted an Arab driver. Political leaders from across the spectrum condemned the escalating violence.", "deep_dive_audio_script": "Political unrest in Israel has intensified as anti-government demonstrations turned increasingly violent. Protesters set fire to a tree near the residence of deputy Prime Minister Yair Golan, who is now slated to receive the highest level of security due to concrete threats. In a separate incident during the riots, an Arab driver was physically assaulted. Israeli leaders have strongly condemned the growing violence on the streets.", "source_name": "Hindustan Times", "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPakZKRlB5U1llckk3X2hjSlZIREp1N3dEaF9GQUhNVEFaSjIwUVA5dkt5VXBsYkFUTzNJSEIwdUZITlhkbENrbV9JbmlndnZjcmdxenVSV0pYTTRFcElsZnpGZXk5dXE0OXlSVDQ4eTk5SEFSdm9kRGZhYkRuajlpSHdhNW1TcWVib2lSZGQyOEU0ejBjUl9mQlhvbnZDTEFsYzl1QTBwZlZIemJlVzQtcG95OUdQZF9ZTThJd0o5MDRUbFNRakFHamNwREZ0dXV0dlp4MHVBRGNrMnRfbVl4VkNkX0NqWWNiUUJ0VTBqY0Y3RlpHNS04bzFzbDk4RTNfcWFRVXpGSFIyTXJXbzd2QUVETXFsUGt3a3ZQQko1d9IBpAJBVV95cUxPNVdyUEtybVVuNEVGbWl1a0VsWnlaOFNydnZCN2oyeXBSNUpsdURrdnNoNm9RVUs2MzVOVHZ4UFlQQlR4dXQ1Nm93dVplQlpCZkJsN2p2OVJOczFIbzJpQkp5dUdOTzQzMHBnT3BrZUtNS21EZ3RUSFA2YklLd2ZBdXFJQUgxekRLbkE1RDlCR1Y5QjFzeWN3cDFuLXY4TUxqdThnUVhOMFlDb0Q2UWFmdFA3ZzVSeUdvQWtNbDFJZ3BJbGRlT2lraFlZU2xzYlJjY0RGNzE2WmlvTEZVU2hOYlRuNnQ4MFpzYW1tWjNycDBMMl80enVRc3d0UF83STd4eEdjTVVKZzFEaVF3SE9acGhPYk83TU43VmlTR3pSVFVZeDZM?oc=5", "image_url": null}, {"id": 12, "slot": "Morning", "category": "Finance & Markets", "headline": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters", "newsletter_summary": "Wall Street equities and global oil prices advanced as investors evaluated the ongoing artificial intelligence technology rally against macroeconomic inflation risks. Major stock indexes extended their winning streaks into a shortened Christmas trading week.", "deep_dive_audio_script": "Global financial markets kicked off the shortened Christmas trading week on a positive note. Wall Street stock indexes, including the Dow Jones, S and P 500, and Nasdaq, all posted gains for the fourth consecutive day. Investors continued to ride the momentum of the artificial intelligence rally while closely monitoring upcoming inflation data and energy market fluctuations, pushing crude oil prices higher.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5", "image_url": null}, {"id": 13, "slot": "Morning", "category": "Finance & Markets", "headline": "Stocks to Watch for December 22: IIFL Finance, BEML, GE Shipping and more - CNBC TV18", "newsletter_summary": "Indian stock markets opened to a busy trading session with several prominent companies in focus. Investors are tracking stocks such as IIFL Finance, BEML, GE Shipping, HCL Technologies, and Adani Enterprises following recent corporate updates.", "deep_dive_audio_script": "Indian equities are set for an active trading session with market participants tracking several key stocks. Prominent names on the radar for December 22 include IIFL Finance, BEML, GE Shipping, HCL Technologies, and Adani Enterprises. Analysts recommend closely watching these counters following recent earnings reports, corporate developments, and shifting sector trends across the financial and industrial landscapes.", "source_name": "CNBC TV18", "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeFFQTXVjaXJSVTVoaUtpbmh3bXRKWTF6c0FpcV9ORVdSTXRweWVxSjV3d012eWNBa04zaW5fLVIzY1JYd09HbUMzY1JZQTRrcWV3NTZkVG5zSHdJYWV5M3NPUHNTeXRSY1RWekdNdHBtSUE5U3V1blhoQTV1dVJXSzMxTnpIcTI1MUN1M2JGYnY1aUlXeUxpUTdPZE5WSXRnR3dhWjhjdXZ2YmYtbG82d1hpNlZXNHhNTzBEZ2FET0ZxMDjSAcgBQVVfeXFMTkgxQTAzR2tBUkFNOFhkdVhRakxjaHFtQTJIV3lZQ0RGTU0tVlVUdEJnTTBoZ1BmUVBKN2RwakdLUEJnVThpckhYZF9KSDV5c0dQNEw3Vk80dFMzUTZNUU9tNTY2NFRmTzlHa3BCODdsVUE1U01pVm9IeGRFdDVrTng1eXdibEJIZGFLdmFkWWhoNjcwNXlhRUhOeHFCWTZRdEtMZ05wVFZVVjEzcmdJdmlURlJ3ZDkzRnZ4QnJjYllQSHJ5cXB2NkM?oc=5", "image_url": null}, {"id": 14, "slot": "Morning", "category": "Finance & Markets", "headline": "Falling gold prices trigger over 50,000 notices from banks to borrowers - The Indian Express", "newsletter_summary": "A sharp decline in domestic and international gold prices has prompted banks and financial institutions to issue over 50,000 notices to gold loan borrowers. Financiers are warning clients of potential loan-to-value breaches and upcoming collateral auctions if margins are not replenished.", "deep_dive_audio_script": "A recent correction in gold prices has created severe financial pressure for borrowers across India. Banks and non-banking financial companies have issued over 50,000 notices to gold loan clients. Because the underlying collateral value has dropped, lenders are demanding margin money to maintain safe loan-to-value ratios, warning that failure to comply could trigger public auctions of pledged gold ornaments.", "source_name": "The Indian Express", "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVFY1ZEJTTWpBN25qYTktNGxFZ1FyWmw3Ykc1MWlaa0xkd2czeEZDUnRjaHFrQll5MDlvWVRXbmlIVTEwZTBkRGVFRmRnUXNpQTVuMUZvZ25ZV2kzZFUxQ1g3TG5ha2ljN0p3cDJQOGtMT0JMT0F1M0tkRUNIal8wV0t6WHhCNWtSSW43d1pKUVUydy1DdDdDbllvbXhUdTNaLVFuTVpiX0VPXzlHa1lvVkFPMHg0TnFROTBLbG5PYlRiMnIwN1E3S25kZG1pblF5aXdoV1dRY2xGNk9KN3ljaV9LdE9ZaHA0VVJCaC1za1BVWktDOTI2TEZXSnB3UGhQOFE?oc=5", "image_url": null}, {"id": 15, "slot": "Morning", "category": "Tech & AI", "headline": "Anthropic's we will 'demote Claude for you' message to researchers upsets many; Dario Amodei's company to - The Times of India", "newsletter_summary": "Artificial intelligence firm Anthropic faced heavy backlash from the research community after rolling out automated messaging warning users that their models would be demoted due to specific queries. The controversy highlights growing friction between AI safety guardrails and open research access.", "deep_dive_audio_script": "Artificial intelligence startup Anthropic has sparked intense controversy within the global research community. Users were taken aback by automated system notices stating that the company would demote Claude model capabilities for researchers conducting certain types of evaluations. Critics argue that heavy-handed safety guardrails and restrictive research policies are hindering open scientific inquiry and creating friction between AI labs and developers.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxORTRXeHVxZGRnWWNYNG14MmdBaWlfRlJ4WC1VckYzRDJTOXlvOWJJZDZicXJvdU14cnZFUGViamJocms5NTBDc2thUFNrSmdKQ1hsWFljdXN0N3JYRDVBdi1HY2xma2E2OWlwc243WURMdW01dDdFWGZjVlh1emp5OHRFUjU2X3pSbzRlZFBDdU5iQ2RhaHBLTERhRGEzTVgwMUJJcnZraVFmX3QwRzg0SklnaTFPTFlldHk5dkhHOWxzUHpxcTNFRU1zOGlHVUJkcXpyOVAxTzJ4NEFLRFRFVVVYNzFQazNCRlNxdEMySDdJR3Q3VHk1cnB5WHdEdkc0LWNMY2lhOEdlblo1NVY3T0dpTnAzYVE1Zk52ZTlzeGFPTmRvMGphOVVJZkJZdVc4UVVJNk9UVnltRTRvOGFnUFRieXREN2laTFJBNkgySdIB1AJBVV95cUxQWE9FeGFkX2J1ZXljRzRIMThCY3I5THpmcXE1X053U1lMa2lDMnhrMmVSQnFLRTBodHNfYUFHamM5ckxuODZ0XzRXcWFodkI2aFZvS1RUa1RVZ25BVGNBcm5aN3hGSzk0TzVNMFpIaXFQSXI2ZU5wdnNybDdfR0dheG9DakdJNTAxbWpBZTJacEp4ZFd0SEt3dHlzLW5JTkd6QmZBdzE1VnViOE5pUlk4c3gxSGpxb1Jjc0V4ZnZFdXJvUFdncGRNVGdTVk5raGJya3F0YVZodXNZeUNHVU9pUUc4ZTM0bmljZTVhZW5keW5JaEpFaHVjcnRmckp6SzlqZDRuWlpkaE0zZFRadDl4dUFmZ3lnXy1wY1B2aE42V3FSc2RZazJJcHFpaC1NcTJwalk1VnhBU1NVUFVuVUJmY3VvVW9NZ3ZNcXgwcTlDZk9XdTFD?oc=5", "image_url": null}, {"id": 16, "slot": "Morning", "category": "World", "headline": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters", "newsletter_summary": "Iran's Islamic Revolutionary Guard Corps officially claimed responsibility for a targeted missile and drone strike against a US Patriot defense installation at a Kuwaiti military air base. The escalation follows heightened naval confrontations in regional waters.", "deep_dive_audio_script": "The Islamic Revolutionary Guard Corps of Iran has formally claimed responsibility for a military strike targeting US defense assets in the region. According to state media, the operation successfully hit a US Patriot missile defense system stationed at a Kuwaiti air base. Regional security analysts are closely monitoring the situation as retaliatory actions threaten to widen the ongoing Middle East conflict.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5", "image_url": null}, {"id": 17, "slot": "Morning", "category": "World", "headline": "Two more ships attacked in Hormuz as Iran remains defiant - Al Jazeera", "newsletter_summary": "Maritime security agencies reported that two additional commercial vessels were struck by projectiles in the Strait of Hormuz. The ongoing attacks have prompted international shipowners to reroute vessels toward safer Indian ports.", "deep_dive_audio_script": "Commercial shipping in the vital Strait of Hormuz faces severe disruption following reports of two additional vessel attacks. Maritime security agencies confirmed that the ships were struck by unidentified projectiles while transiting the chokepoint. With Iran remaining defiant, international shipowners are increasingly rerouting their cargo fleets toward safer Indian ports to avoid escalating risks in the Persian Gulf.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5", "image_url": null}, {"id": 18, "slot": "Morning", "category": "World", "headline": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again - Al Jazeera", "newsletter_summary": "Russian aerial and artillery bombardments across Zaporizhzhia killed four civilians. In response, Ukrainian forces launched another precision strike against the strategic Crimean Bridge, temporarily halting critical rail traffic across the Kerch Strait.", "deep_dive_audio_script": "The conflict between Russia and Ukraine has intensified with heavy casualties on both sides. A series of Russian strikes targeting Zaporizhzhia resulted in four civilian deaths and widespread property damage. Meanwhile, Ukrainian forces launched a fresh attack on the strategic Crimean Bridge, successfully halting all rail traffic across the Kerch Strait. Russian authorities have announced plans to ferry stranded passengers by boat as repair assessments begin.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
