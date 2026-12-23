@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-23",
   "date_label": "December 23, 2026",
-  "edition_tagline": "Global geopolitical shifts, major trade and tech breakthroughs, and key domestic developments dominate today's headlines.",
-  "master_briefing_script": "Good morning, and welcome to your daily news briefing for December twenty-third, twenty twenty-six. We begin in Florida, where Israeli official Eisenkot praised Donald Trump as the best friend of Israel after their Mar-a-Lago meeting, with Trump confirming no immediate plans for military action against Iran. In Bangladesh, former Prime Minister Sheikh Hasina plans a return, prompting roughly one hundred Awami League leaders to book Dhaka flights between December twenty-fifth and twenty-seventh. West Bengal faces intense scrutiny following a coal mine disaster, while families clash with the government over rescue and compensation delays. On the economic front, India celebrated major trade breakthroughs this year, securing strategic bargains while safeguarding sensitive domestic agriculture products. Prime Minister Narendra Modi launched the CM Kamal Yojana in Varanasi, transferring ten thousand rupees directly to beneficiaries while highlighting the self-reliance of Nari Shakti. Parliament saw fierce disruptions as Mallikarjun Kharge mounted an unprecedented attack on the Rajya Sabha chair, drawing strong condemnation from the treasury benches. Meanwhile, the Lok Sabha passed Supplementary Demands for Grants, authorizing an extra one lakh ten thousand crore rupees in spending. The Gauhati High Court sharply criticized the farcical functioning of the Assam Foreigners Tribunal system, ordering an urgent judicial review. Prime Minister Modi also hit out at the Samajwadi Party during a Varanasi rally, renewing his jungle raj charges over past security lapses. In Eastern Europe, Ukrainian President Zelenskyy showcased a successful FP-7 missile strike on Russian targets, while the death toll in mysterious Serbian munitions plant blasts rose to twenty as Russia denied involvement. In the Gulf, escalating tensions saw several merchant tankers hit, including vessels carrying Indian crew members. The US House unanimously passed a chip export control bill, signaling tighter restrictions aimed at China with major implications for global technology supply chains. In aerospace, Elon Musk’s SpaceX achieved a historic milestone by catching both the Starship and Super Heavy booster rockets upon reentry. Finally, West Bengal’s Singur is officially back on the industrial map as the JSW Group steps in with a forty-five thousand crore rupee investment for an electric vehicle plant and integrated township.",
+  "edition_tagline": "Morning briefing on high-stakes geopolitics, domestic disruptions, economic policy shifts, and national developments.",
+  "master_briefing_script": "Good morning, and welcome to your December twenty-third morning briefing. We begin with regional diplomacy where India-Bangladesh tensions simmer as former Prime Minister Sheikh Hasina signals a bid to return, prompting a scramble among senior Awami League leaders. In national capital news, dense fog paralyzes Delhi with over one hundred flights delayed across major airlines while the air quality index touches three hundred nineteen. In political updates, the Congress party has shared a nineteen eighty-two news report to counter allegations regarding Sonia Gandhi’s voter roll status. Internationally, US President Trump met with Israeli Prime Minister Eisenkot, confirming no immediate plans for new military action against Iran. Back in Delhi, a tragic DTC bus crash involving driver negligence has sparked severe safety scrutiny. Prime Minister Narendra Modi praised Uttar Pradesh Chief Minister Yogi Adityanath for expanding healthcare infrastructure, highlighting a rise to ninety-four medical colleges. In Odisha, tragedy struck as nine workers died of suffocation from generator fumes, prompting a four lakh rupee compensation announcement by the Chief Minister. Tamil Nadu politics saw sharp exchanges as Udhayanidhi Stalin delivered a controversial double-meaning jibe. In Ahmedabad, a tragic dowry suicide of a newlywed woman has triggered a police probe. Across borders, a Pakistani airstrike in eastern Afghanistan killed twelve people, drawing heavy condemnation from the Taliban government. In immigration and labor news, US firms face steep cost hikes of up to fifty lakh rupees per H-1B worker under new rules, alongside tightened green card travel regulations that risk ten-year entry bans. In corporate leadership, the government has appointed former Nokia India head Tarun Chhabra as the new BSNL chairman and managing director for three years. Meanwhile, political scrutiny has hit food delivery platforms, with MP Raghav Chadha accusing Zomato and Swiggy of looting customers through hidden checkout fees. Finally, the Indian rupee logged its worst drop in nearly three weeks, pressured by foreign capital outflows and a surging US dollar.",
   "stories": [
     {
       "id": 1,
@@ -167,6 +167,171 @@
       "deep_dive_audio_script": "Years after a high-profile industrial pullout left the region economically stagnant, West Bengal's Singur is firmly back on the development map with a massive new electric vehicle project. The JSW Group has proposed a staggering forty-five thousand crore rupee investment to establish an advanced EV manufacturing hub and an integrated township. State Chief Minister Suvendu Adhikari assured the public that the necessary land will be directly purchased rather than forcibly acquired from farmers. Local leaders and industry analysts view the ambitious initiative as a transformative economic turning point for the local community.",
       "source_name": "NDTV",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmZvcHgyT1FvbHZFYzVHZzYyN29uZEl2QUVTSG54UGpyektQRVFoZzJpLXEtSzY5QkRwekdFbFI0YXYyb1lBNzJ2bVVMa3RJcVh4S1ExTGNyaGJ4ZzNGbzg2UGR0RVFFbkRiM1p3U0g5U3c5U2w3ZFh1eTY1dHlweTFFVkhqMlF5eHF2eEJRd3R1SnBXMlhIbElpazhmTG52cjgzZkVtTDVRc0l1QXBHcWdSSk3SAbwBQVVfeXFMUGROa2pIRG8yOFBWazFsWkswelVaVjdoLVdBLVB3U3FydFRJWmNSZzNMRGFCbWMtaEZuQ1J2NlFGbWNDX29UMUVOWHloQUN2QkJCbW1NNG9xWDhXaTJiaE1kYWFKX0dUS0I0M3MwRzdTOE9UYXJtN1RTeE8yQkl1VnRRQjZhNVFCSWdlRm9tcmZHaGM3UldiTkdvZWgxUUcwamQ1SGN2R3o4YWEtWU5yMzVEU3ljbHZoUkN6VVY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "India-Bangladesh tensions simmer as Hasina signals bid to return - BBC",
+      "newsletter_summary": "India-Bangladesh diplomatic tensions are rising as former Prime Minister Sheikh Hasina signals an intent to return from exile. The move has triggered a frantic rush among senior Awami League leaders to book flights from Kolkata to Dhaka, while Bangladeshi authorities tighten security measures ahead of her potential arrival.",
+      "deep_dive_audio_script": "",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UMUtRcTZDT1FIYWtWeTlFank2b0k5bldCTUVaNFNNY1RRQ3g5bDVYRUNqZV92RndNaGxsQWY5Y3BMVGZ3dVdaN2xYaDUzSmRMYnNaQzJmcXlhTzg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Flight operations for all airlines hit': Air India, IndiGo issue advisory amid dense fog in Delhi - The Times of India",
+      "newsletter_summary": "Dense winter fog has severely disrupted flight operations at Delhi airport, with over one hundred flights delayed and twenty services cancelled. Major carriers including Air India and IndiGo have issued travel advisories, while the city's air quality index climbed to a severe level of three hundred nineteen.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdnp2YWRyYzhIUWVnOVdOdkFJNzFNaHNSWHdnWElEUzFTSVhkbnZ5RXRFb21oMWNQVUlOZUxiVUs0WXdyaUJSZHREZ2JpQlpjeHZpZWtMNlAwYlkzci1aNlhjY2xUUmhSSDZkNTV0ZHB3NjVEWUpxTnRETlJzcHpHZjlDRjM3ZXg0Qjg4c2FwaDJ3Q3lyY2xnbjlMeEdwbng1aExQU1czb2w5UG9lNHU0a2MxSkVFYmZ3MUJKaHBwQ0k5OFRURkNrOUJ1VTdoSEtCSUpNMldITjR5ancxcWdFdENpdUZybkRxdUwxWkpFMEpfN1VGVFE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Bid to defame ‘demolished’: Congress shares 1982 The Hindu news report on Sonia Gandhi’s name deletion from voter roll - The Hindu",
+      "newsletter_summary": "The Congress party has released a nineteen eighty-two news report from The Hindu to counter recent BJP allegations concerning Sonia Gandhi's voter registration status. The release aims to debunk accusations of electoral malpractice after Delhi Police filed a formal first information report regarding the historical voter list case.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRlRVQXp4RWp2V1M1cHFjZlBtbkpXOHhSUHJjWV9FMFRRalRrbnMydmk4MVF3YWhHQ2RtdEwtbzlUYXUzdmh6R0pfZjItRXZudEtzQXpEN00tQzk0MEtLSEJLdHBKVGFVN0RESDZpdGdPVEI1a0NDenI1MTRFakNtTWRZT2dJOUVIX3BhaTRYZ3k2LVZVSHJDMDMzY2NYVzY1Q2FYV1JzbkNpSEc0SDNySEdKSHFwS1JlR1RPNmRYajlfSWtnMVFMMWowYjZvYWRHSlV3Mk1udTdVRFhaX2lBQWpUNjA5R0tKN2c0SS10d0RPSnI1Znc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran - The Hindu",
+      "newsletter_summary": "US President Trump held discussions with Israeli Prime Minister Eisenkot, stating there are currently no immediate plans for fresh military action against Iran. The meeting also addressed ongoing regional stability, with Trump emphasizing support for Israel while expecting troop movements in neighboring zones.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVc1VnFTbEM4VHlGUzZuNnZvalN2Wk9yR25nLXBGWkJ6a2hSa05IYXFuSTdyQkRXQlBJQWNtUk5wUWU1WTdxLTVvMkZDWHIwM2Zjd19odHBiQzZ4dW1LQ1c4Mm84S2RhRGd6Mk9meHhEclpFUldLSkJOVkZmSjJJdEJENjRPaFlBd2d4cDFMR0tUSjJWaWZGUUx6YTVFUdIBpAFBVV95cUxNWjg0RThDSTN0MUx6SDZTN2Fadnk0ZzRKZjFpRTVyR3NiRE5pS3J4M1hPLVBZMXk3bS14NndyaDZCMkc4V3V4UFVnVTk5b0RfdVB1dDlSWnYyODl1cjNKYTQtMlVJVVFXTGF5M0szNmFTVzZoUHZ1V0F1ZnJCbUFjS1hfbzFYcDB3V0pmenFJa2F2cGZhRjJtbzEyUTFqMWJNa01tSw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Delhi DTC bus crash: Driver seen with leg folded on seat as bus rams into vehicles - The Indian Express",
+      "newsletter_summary": "A major Delhi Transport Corporation bus crash has exposed severe safety lapses after CCTV footage revealed the driver sitting with his leg folded on the seat. The Delhi Transport Minister explicitly ruled out mechanical brake failure, pointing instead to driver negligence, speeding, and systemic recruitment gaps.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVm9NQ1k0REF1WEp0U2ZQeHpHSWlYNk92X2Z3R2xoUUw3NmFQU2FCRDFzSDFWYjByV2xJby05TVV0NFExR1BvbHpsZkdxWkU1V3pYWUxzREhmNGNCOHhpVXB5RTFmVm9tR3J1ZjkzdWs3Ri1FVkFOTURVc2ZzMVRzeGlRSWxxVTFUSGFodWlhMWgwbmd0ckRKaHVRY2tqdzZVUE9PbGJNQmh6Ym9CRWp0Nkg4ZjJfU0VHb0FZVUtlWm5ZeGvSAcoBQVVfeXFMTTdfdDF4RGdfSVZPRHVJU2xNRG5hRXFNcXdBTElZTHEyUEYwR09FZWxrdmlBck9kUTFJYWpPNjFxWW8zS0d5N0oyR0JEM0s4a1dkUVRwdVNoWFBjSDRtOWswZHQyQ0hySnIzZktrVkFVOGZYSC02MVVUY1kwVFNVR3BXQkZPZVFmbE1TN3RwVXdFeW8tSWttTmJ0LVBPbUc0ckxxNWRYZDZhQ1RoRTc4ZDY3RDVnSVpIYjgtek9KVERUVFBCd3hWWHZpQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "In Modi's pre-poll Yogi praise, a hint at BJP's chief ministerial candidate for UP - Telegraph India",
+      "newsletter_summary": "Prime Minister Narendra Modi strongly lauded Uttar Pradesh Chief Minister Yogi Adityanath for expanding state health infrastructure, noting that medical colleges grew to ninety-four under his tenure. The pre-poll praise is widely viewed as a clear signal regarding the BJP's leadership face for the upcoming state assembly elections.",
+      "deep_dive_audio_script": "",
+      "source_name": "Telegraph India",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc2xQNnZZemhDWnpFSnc0Yk55VTY4aWEtS21oSnE2dUs2clhOaVBxblpxOFRqaVR6cjNSbkZwTzFlWjNnQ1lHUHFxNlJQbzFKeXI1Zkp5MmJKN0ttOFo2anJYOFBHSDJGUi1USHhWeFR1OUJ0QWdxZDV2Zm1XbTlkZUladDhQaUdYYkJCNU5YNjBLSjd0aW80OC1aT2JfN2ZIUG1LWlV0TXZZME1rUm1xOW1oMzV5OWFOelFMMjg0OGNUS0RmeTlDWjQ4S3lJQdIB0wFBVV95cUxQLUlYZmVBN1pqZVFSX1Iyd3hlSEgxVmdhR1lhSmtPRTJWUFlweHlYQ25zTXY5NzlTVDBVQ0NrTG5USzRJd0N1S3VvRWVFcVE0dXNicTE3eXVjcl9ZSXVId2JzclVHTjNSRTlMYWtsZk5zQXpLYnRTeVJMYTB6cnluZFNpNUFGUVhsQ2MwQUJUYTRiVGU5cWdvd3RUeFpXQ2RBczN4S3c3UUpwWmhWNEdxRzBKRjJBX2xhUTZUTERJUnQ5YnZjTmtzcjliN2Z0UVZNYkgw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "9 workers die of suffocation after generator fumes fill house in Odisha; CM announces ₹4 lakh aid for kin | India News - Hindustan Times",
+      "newsletter_summary": "At least nine migrant workers died of suspected carbon monoxide suffocation inside a residence in Odisha’s Kandhamal district after generator fumes filled the enclosed space. The state Chief Minister expressed deep grief and announced an ex gratia financial assistance of four lakh rupees for the families of each deceased worker.",
+      "deep_dive_audio_script": "",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbDJnRW1MdjVUa1p0M093VXUzRjNVXzVCRnRqZ0dXQzNCck03aWpSVUZPWnN0YjVEU0FFUFZvS25zejhfWmRSdGhDamxLOXJZYmVsNThrTjZNaHBRTVFaSUZ1SUk1aXJzczBjSnlzNUV2dl9KX3RNTGQzbTRDVHFGSGRjWVctM0kzaE1YTnRacWN2bUpKNS1penB6WjlEaEpkaUwteU9DR0gxVTNlelhvblQ5RG1JajlqWGRDSnhYbU0zck9BbEpwejVmSjl3MUw2RXU3alRTSmVCc3ZuWnMzM0JOdzl4UkkyRkxGZEZ2YnQtc2FOdHBReDRTSjkzQdIBgwJBVV95cUxQZUVHLXdSY3hqeTdLWXFuTERDWkY1X2dYaGxMa21DOHg5ZUdvMnNZWUZaZ3MxS0g1Yk8wbndNN281U3hMdE1ZLWpwZVJ6NF9zVEw5R0VpdkJieXJWTGtTSkVnNXo4aExpUG16eTdiR3RrZjNmdl8ydlFqSFRSNDNiVTBBRlV4OUVuSjdLQlRFRk9OeFBXU1AwQUhBR1B1dzdPMUdVQjd1YlBBNThjbGJta3c1a1l4T082NDhIUnkySUFIZENPbmFRNld3UTVQWEU0OWJlVS1TUzZKZllhM284dTBROE56bU80SFpPWmNmQ0FQVmtZaVpnYmFCWkRfaE5HSDlz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "‘I am talking about the car’: Udhayanidhi Stalin's ‘double-meaning’ jibe at CM Vijay over MLA's SUV trigg - The Times of India",
+      "newsletter_summary": "Tamil Nadu Minister Udhayanidhi Stalin has sparked political friction following a controversial double-meaning remark aimed at Chief Minister Vijay regarding a ruling party MLA's luxury SUV. The comment has drawn heavy condemnation from coalition partners and opposition leaders across the state.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPWjVUVzd0U2xhdkRBbXk3RHI5RmwxV1F2UDNXeXBaQTEyTlVlelZjZDdia3FtODJSY2J5Y0JlTXlaVXFXb0lfMm1oYW9yUGw3Q1JsYndvNjVYcFVnUVFsc21WazJxNTFLS1hwSnd0ZkY0cUtIcGRoNlNFejhDa3FNLXk3VE9UaWZKZkx0M1dEd0RTbGQtWmtFMVFURExDaFptNEJ1elRfZlcyVnJxR0xvWmxiV3lGRjcxaFNQSXZJTHZ1T0kwem5EemJDeW9CSk9aVHRRTTQ3blAtUTJ0aDZKQS11bnh3WFRYa2lTcGRNSXhMRERHMEx5WEl1NzUzOWNpWVQyam9lU29uZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Burn marks, chopped hair: Ahmedabad woman dies by suicide 4 months after wedding - India Today",
+      "newsletter_summary": "A twenty-five-year-old newlywed woman in Ahmedabad died by suicide merely four months after her wedding, exhibiting severe burn injuries and chopped hair. Police have launched a comprehensive investigation into allegations of intense dowry harassment and torture by her in-laws.",
+      "deep_dive_audio_script": "",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMTc3TlpNTkR2WTBrZ0YtQ2ZRZDJSWmtSOVowRmpQd29SWVd4dVEySU5fMEc0MlNKYmRjSjItSG4zSzJ5eWdOd20xVXlTdGxtZ2luLUtfMzR3OWp1XzU5eDNXWHlyR1ZUSlJySk5JbHFUOVo4M05LS2ZfX0tOU0NlTS1ESEh4Vmg4dzBael9KTU91VFJDX0JVaVNHX1NaSTlBZEViRV9INDhDazhWZ2l0bUU3Nk92b1RlU2JUc0U4QTRUN18wbzBuZTZaSXFPXzZL?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters",
+      "newsletter_summary": "A series of Pakistani airstrikes in eastern Afghanistan resulted in the deaths of twelve people, including children, according to the Taliban government. The cross-border attack highlights rapidly escalating security tensions between Islamabad and Kabul following strikes on multiple residential sites.",
+      "deep_dive_audio_script": "",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Hiring one H-1B worker could cost US firms Rs 50 lakh: What it means for Indians - The Indian Express",
+      "newsletter_summary": "New US immigration wage rules taking effect on February 9, 2027, will drive the hiring cost for a single H-1B worker up to fifty lakh rupees or fifty-five thousand dollars before salaries. The substantial financial hike poses significant recruitment challenges for US corporations and puts prospective Indian tech professionals at risk.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU3FxSzFrT0VRWW9HR3RUN0dVQUdnajlzRmRURzEtekdqTEljcUxVelFHcFJBc0lWaU96YlQ3aTl1aF9HdS1Kd1lOYUZ6SEJpclhVY05CQk80X3daNGtCYWtsbThPdUF2MWdMTTVFY3g4UVN1LTIxUkc0bnprVHAxZ1F1elcxS3hDZ0RYY3hzblNvc3hwSndjS0s0dk14SmtfMUFIaGFsdmZuUmtDWDVnbkpqSzNZZ1VpNTF1NExsdGVoVWFaUUlIcGN4NWtpZC1Kb2x4MlBXUEx0UHPSAeIBQVVfeXFMTnhVbUFkM0VEN2dtOHNpTFl6MmVxRWtVMFd2YUhtTmt4WjNpa1pzQUNXSkZaQ0lScHRoYnBjS0l3Z3h2OExSZWx5NDM4WnkyMFhEb19ZdmlTajd1ODh0blJESDdoWlcyWjhZbWgzRnJxNzhKY25aalo4a0NLeE5JWGhtTURHeUxyclo3OHhralhFY2pGQ2VMVE5yTFNHQTRmT2RaTy04cGNMdkJidmplekJnZkRPaGpQekZYSVlEN0E3MzEzd2lqaHQ2ZnNUZzZsMV9tZWM0NXFnUWc2Q0dqQ2k0UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US tightens green card rules, could trigger 10-year ban for immigrants - The Times of India",
+      "newsletter_summary": "The United States has introduced stringent new green card guidelines that could impose a ten-year entry ban on immigrants who travel abroad under specific unauthorized conditions. The sudden regulatory shift has sparked widespread concern among Indian expatriates and green card applicants regarding international travel risks.",
+      "deep_dive_audio_script": "",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1Y5cE91U2kwVUNoLUpEeDh6LXFoa2VHaWE3bFNxSjU1djlYMkN5YmltQzFvcHlQbEIxeUFPLUZsZUhXUnNnNTJYY1c4bG5BRF9GWFNQZzVJUWpxSElRMjcwdHZ4dXRJZzJCeG82eUtjMDJHU1RXWXkycUgtbEJJVnlhM0hwYWtuZTNUQTluTzRPSHFJbEHSAZsBQVVfeXFMUEg0VjBtb2FrcHFlNzZQOVA0eGRUckh0dFRjUklfSUlkQVlvSzVzQld4bUdMMHlZTkk1blRpMG1fbXFQdEFSTTFUNjBWeEVITE1SRF9XNWF2NnFZd1pJNUNTdW5xajd1U3F5eXR6WHBEc2YyWERHSTFGWXRob2llbGcxWVpidW91MEZOUjJmMHQ3dS10akNMVzR3NjQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "Corporate Style",
+      "headline": "ACC approves Tarun Chhabra's appointment as BSNL CMD - ET Telecom",
+      "newsletter_summary": "The Appointments Committee of the Cabinet has approved the appointment of former Nokia India executive Tarun Chhabra as the Chairman and Managing Director of BSNL for a three-year term. Chhabra becomes BSNL's first private-sector chief executive, tasked with steering the state-run telecom operator through its ongoing revival phase.",
+      "deep_dive_audio_script": "",
+      "source_name": "ET Telecom",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHRtMGJoWFd5dzFwVzlyMUdUYXFlaG1UR0oyd3N3VjBiTF8xYnk2LVUyVUZfdklROGVLN0lxa2ZUUi1JdndZdXhhU0VJX0piT2pfNWRtVHBGLThZY0FodWVsYUM0YjVIcERuOFRiam9TQWZSR3IySlZPZ2xCWElYMmc2TmRKTVpvOG52cXVvQkNaNTNZX25hemRGSHZrbV9pNTZRMWdwMGpSSWhPNklreNIBwgFBVV95cUxQcU8xN0UxX2RNc2hHZmxyV1VTaV9jekFzQmg5b0dYQzQzVnY4TXZyRnBZbjhSS3VqZTA5ZUpQN3VwRm0tQm93RkViTE1tVWtncS1wZ3N6c0xKTFpNbkV3UEdrMG1wdHJJNGY3MmEtUmR5TTUtaTFaT3pkbTZxXzUwdFBRbkYxVlktMjVVR3oyVUxHYjdVWERxRVVpckRQcm5rdG9TYXNLTkFWUGxrOE04Vk9iY3cwdDQ2ZFVFeEF6TUU0Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Zomato, Swiggy are looting customers at checkout, says Raghav Chadha, explains how - India Today",
+      "newsletter_summary": "Member of Parliament Raghav Chadha has publicly criticized food delivery giants Zomato and Swiggy, accusing them of levying hidden checkout fees ranging from one to fifteen rupees. Chadha demanded urgent regulatory transparency, highlighting aggressive commissions and additional deductions impacting both consumers and restaurant partners.",
+      "deep_dive_audio_script": "",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNb2E1d00ydHdSQklnbUZEYnJfVk9KcHpCckk5NEIwNU5GTWtDbDlOb01VNDJGeGRidURmMVB6ai0xTnR1XzdVMGZpeUt5NTVsa3VDWDBya0NPQ2x2OFE1enA3bk9neUVWT1lROVBlTmNRTG1PY2JXQ1VJV1pyYlJtRGdIbWNDS05mNzZPUGVSYlNCdmNvQWRyLXl0TTMwVThqT2NSNm0yNWVNemh6QTlpcG84OTJlSVhYd19HamVlckhsX2dodGZtN1JLSlUtSHpzb0otVDlYVTREaFNkSzVPQkViWXFGZmtRUnh1ZjUtU20wMDho?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Rupee logs worst drop in nearly three weeks troubled by outflows, dollar - Reuters",
+      "newsletter_summary": "The Indian rupee registered its steepest single-day drop in nearly three weeks, burdened by persistent foreign portfolio outflows and a strengthening US dollar. Currency analysts note that elevated crude oil prices and a robust dollar index continue to weigh heavily on domestic currency stability.",
+      "deep_dive_audio_script": "",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1WM2hTX2t6QklCc2pxQVN6TzNIdGdzcTUtRk9rcWJvZkR5UDdFanRuYUFyM3pRSC0zUEFCV2QzODdBcWRZV011WmZ6XzRkMzczR2U0clBxOUZ1aE9SWWJoa0E0MHdGb1RJdzFBeFp0WURkUDRVWlNaMmc0V0kxb1IxMVBkT2E2dlY2NEZRT0JLaHBIdGhGQlVKX0tFVzlnY1pqSXdIcDFNUm1fRGJIbW8yWWQ?oc=5",
       "image_url": null
     }
   ],
