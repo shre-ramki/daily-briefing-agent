@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-23",
   "date_label": "December 23, 2026",
-  "edition_tagline": "Tragedies in Bengal and Odisha, political shifts in Uttar Pradesh, and rising global tensions dominate today's headlines.",
-  "master_briefing_script": "Good morning. Today's top stories begin with the political fallout in West Bengal, where Rahul Gandhi was blocked by police from visiting the site of the Chinakuri mine tragedy, which he has labeled a case of criminal negligence. In other news from the state, four workers have died following a toxic gas leak at a steel plant in Durgapur. Meanwhile, in Odisha, nine migrant workers have tragically suffocated after generator smoke filled their home in Kandhamal, with Prime Minister Modi announcing two lakh rupees in compensation for the victims. On the political front, star cricketer Mohammad Shami is making headlines with his potential entry into politics, as he was seen at an NDA rally in Hapur alongside Prime Minister Modi, sparking rumors of a move to the Rashtriya Lok Dal. In financial news, the CBI has successfully extradited fugitive Rishi Levi from the Philippines in connection with a two hundred thirty-nine crore rupee bank fraud case. Globally, Pakistan has launched deadly air raids into Afghanistan, while tensions in the Middle East are escalating as Iran reports two more oil tankers hit by naval mines in the Strait of Hormuz. Additionally, the United Nations Security Council has recommended Catherine Pollard as interim chief following a leadership deadlock. Finally, Indian markets are trading lower today as rising crude oil prices dampen investor sentiment, while the US faces severe winter storms that have disrupted over one thousand flights.\n\nMoving to our top story in international security and technology, investigative reports from major publications reveal that advanced Nvidia semiconductor chips have been discovered inside Iranian drones used in attacks against American forces in the Middle East. This startling finding has raised serious questions regarding global export controls, supply chain leakages, and how sophisticated American microprocessors ultimately found their way into Tehran military hardware despite strict trade sanctions.",
+  "edition_tagline": "Midday briefing covering major political controversies, defense updates, conflict escalations, and market movements.",
+  "master_briefing_script": "Welcome to your midday news briefing for December twenty-third, twenty twenty-six. Starting with domestic politics, DMK leader Udhayanidhi Stalin has expressed regret over a contentious double-entendre remark directed at Chief Minister Vijay and MLA Tharahai Cuthbert, following sharp backlash from various political fronts. In defense developments, India's mega thirty-five billion dollar Rafale deal is nearing closure, featuring a prospective assembly line in Hyderabad and integration of indigenous missiles like Astra and Rudram. Internationally, Ukrainian President Volodymyr Zelenskyy has slammed Russia as utterly asinine evil after massive missile attacks killed at least ten people hours ahead of a planned Christmas ceasefire. In judicial news, a public interest litigation filed in the Supreme Court seeks an independent CBI and judicial probe headed by a former Supreme Court judge into the fatal Chinakuri mine explosion. In local transport updates, the Delhi Transport Corporation has initiated termination proceedings against the driver involved in the Sangam Vihar bus crash, after preliminary checks confirmed that brakes were functioning and the bus was moving at thirty-nine point seven kilometers per hour. In geopolitical developments, a poignant gift offered to Donald Trump by an Israeli Prime Minister's son highlights the high human costs of the ongoing conflict in Gaza. In corporate strategy, Tata Group Chairman N Chandrasekaran has laid out five key priorities for the conglomerate, emphasizing resilience against lasting market volatility and major investments in manufacturing and cybersecurity. Finally, in financial markets, multi-commodity exchange gold prices recorded an increase while silver remained relatively flat across major Indian cities.",
   "stories": [
     {
       "id": 1,
@@ -564,8 +564,96 @@
       "source_name": "Moneycontrol.com",
       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZGw5cTc4ZTNCV01GMFUtLWFGckFwTWtfaWR2ZThzQmhHeWRZM3NKZ05pR0FIaG1EWHFvUTd0V29HeUdrMnhkelR2Mi1fMlhESEVZT0lpUEIwM0tRRkJPZ2tvT2V4SVQwWEpTbVpfbDZldjJYX2w5VFJlLUNoS1BrX1pjQmZNU2Q1UzJydS1mcXVpbnkwM2k3NmRJR3BScGVGMzEzMDlwMmY0VUlwSWRNb2EtUGtBaGhXdnJxanhsTEFtdjjSAcgBQVVfeXFMUC16cXUzSmVPZGVkS2RibWQ3TFE3bUhoUjVoWEljczBsVkpOeFh5RHBPbW9pU0NpTi1FbC1zSFZteG5ObXIzeVlPNEZZREdlb2x6cmZKUmZMTnNSR21BSEdrOWFabUtpTjVGVGpkU2NvdGZrWnZTeXdPM3M5eXpFNWZCTzdaSW1wSXBEMFdQM0dkNXlTNWxSbkMzeVpEMUdOX05oWXlyM3RUa3ZfV0NIZVBYN2FBTFI4Z3RsdjEzOXNkalg5Q0J0T2s?oc=5",
       "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Udhayanidhi Stalin expresses regret over double-entendre remark against CM Vijay, MLA Tharahai Cuthbert - The Hindu",
+      "newsletter_summary": "DMK leader Udhayanidhi Stalin has expressed regret following widespread criticism over a controversial double-entendre remark involving Chief Minister Vijay and MLA Tharahai Cuthbert. The comment drew sharp rebukes from political opponents who labeled it vulgar and disrespectful toward women.",
+      "deep_dive_audio_script": "Tamil Nadu politics is witnessing a fresh storm after DMK leader Udhayanidhi Stalin expressed regret over a controversial double-entendre remark aimed at Chief Minister Vijay and MLA Tharahai Cuthbert. The comment immediately triggered massive outrage across political circles, with opposition leaders slamming the statement as vulgar and disrespectful. Critics argued that the remark reflected poor political discourse, forcing the ruling party to address the fallout. Supporters and detractors alike have engaged in fierce debates over the incident, which underscores the high-stakes political rivalry in the state. As the controversy unfolds, political observers are watching closely to see if further apologies or disciplinary actions will follow.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNT3pFdlF2VEJaOFlPSm8zWUpDUmFGaDRRMnQ5ZHlpLXg1MUs0ODZhUzRvRFdxbUdTaEtTNllMQ3NYT1pseFVLbjVfTUE4Q3dqRGpQVlpYdEtmblRpVlhIUjh2Y0xxUU9XLW40dUxlRnlhRk40VTdROUp2Nnp1Y21RSEkyRWJrUDM0SXlBODNfSlZpblZzOV9TQTFfTkF2?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "Exclusive | Rafale deal nears closure, assembly line in Hyderabad; Indian weapons on board - Firstpost",
+      "newsletter_summary": "India's massive thirty-five billion dollar defense deal to procure one hundred fourteen Rafale fighter jets is nearing final cost finalization. The proposed agreement includes setting up a domestic assembly line in Hyderabad and integrating indigenous missiles like Astra and Rudram.",
+      "deep_dive_audio_script": "India and France are closing in on a landmark thirty-five billion dollar defense agreement for one hundred fourteen Rafale fighter jets for the Indian Air Force. Sources indicate that the final cost negotiations are nearing completion, with plans to establish a dedicated manufacturing and assembly line in Hyderabad. In a major boost to domestic defense manufacturing, these French-built aircraft are expected to be equipped with indigenous Indian weapon systems, including Astra and Rudram missiles. This integration highlights India growing self-reliance in military hardware and opens potential pathways for exporting homegrown defense technology to global buyers. Industry experts view this development as a monumental step for India's aerospace sector.",
+      "source_name": "Firstpost",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2xDX1lmai1WeUEycGg3WWVNYkRLVHFaNnQtN0d3Vlc4Y0JHUC1GdmdXOF9QamwwdjQtQm85RDU0QU1ST0ZyaTJOZ0wtT1E1Q2tuY29hczhFSzB0SEhkajhiM0x3X2Nkekc1S2NZb0F0R2EyVlRrMTNTbzdLajdQUG1QcUxROGRiOTdUMEp0NkRhRENhVG9HMzVDdVhIMTc2NGdiVVpWRUx1UF84VGhDNVI4c3VIQmF4UnFwTTRsSjhqQXpmbWItbTgtY1Q3U0lfN1YxWEpsQWp0RjV1dng3QzBubXZtUVRRNm1pV3R3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "'Utterly asinine evil': Zelenskyy slams Russia over massive attack ahead of Christmas ceasefire - The Times of India",
+      "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy strongly condemned a massive wave of Russian missile strikes that killed at least ten people across Ukraine. The deadly bombardment occurred just hours before a scheduled Christmas ceasefire.",
+      "deep_dive_audio_script": "Ukrainian President Volodymyr Zelenskyy has launched a blistering attack on Russia, describing a wave of deadly missile strikes as utterly asinine evil. The barrage hit multiple population centers, including Kyiv and Zaporizhzhia, resulting in the deaths of at least ten civilians just hours before a proposed Christmas ceasefire was set to take effect. International leaders have condemned the renewed violence, which once again highlights the devastating human toll of the ongoing conflict. Rescue workers remain deployed across affected sites as authorities assess infrastructure damage and mourn the loss of civilian lives amid shattered holiday truces.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNM1FpUXAzZE96LXAyQ1ljUEZ6YkIxTFROdUNGWFdGYnVUZG1zRUNyWWF6aHZ3enBaVEdOUjJyd0FPTE5IdC11YU5oTUZTcUFGaEFqQ29XcWZ3Skk5RWFmOHczeVZ2TG9ZNjJzT0FvX2QyanBCbzFvR0d0aXBlUzROQlZaTy1mWHNtcmczNGhZYTFleHIwN0JkVVRTemxSNlgtWHRiUTFLYTB4OFhod29DbUVWMFgzQndrQVpHUng0VDdOOE1CU0dqZkhoeE1GM3dERzFUVGZnRTNaRFdUZFVPN3p4OWlXYXo2UDZhbTB0RnNyamxZdlk3eFhWUdIBgAJBVV95cUxNTXUtTnVadk1FLUh3dTN6bGNLX2hVZHNrMF9pWjlOaHc2M2lUUDBOYVZSXzMwdmxvVXZBTzRpdm9lSFdTMVZTYUpuMDF2VVJBNEFmTHFiNy12aXJ6STVwN3RHRHhzUWVWbEdxZmcxUkg1UG5pdHUtQ3BUbHQ4SUlTcElmU2R3RzdFQlJEbk1TTUROaGdRMjJORWhNbzVSeEtvdnkwRG1rNXF2YnlPVUwtd2FBNWpmWGhRaFg4aUdiR2RSTFRKQ2l1emtOakdobUhPcEVQdW4zbUY5OFl5MUFRZllXcEdueUpfLXZjT2d1UktxM1F3US1EZ3pPRGR1VnZl?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Chinakuri Mine Explosion: PIL In Supreme Court Seeks Judicial Inquiry Headed By Former SC Judge, CBI... - Live Law",
+      "newsletter_summary": "A public interest litigation filed in the Supreme Court demands a comprehensive judicial inquiry headed by a former apex court judge into the deadly Chinakuri mine disaster. The petition also calls for a CBI investigation into safety lapses and accountability.",
+      "deep_dive_audio_script": "A public interest litigation filed in the Supreme Court is seeking an independent judicial inquiry headed by a former Supreme Court judge into the catastrophic Chinakuri mine explosion. The petition calls for a Central Bureau of Investigation probe into alleged safety lapses and regulatory oversights that preceded the disaster, which claimed multiple lives. Opposition parties and safety advocates have raised serious concerns over the awarding of the disaster-struck mine to a firm with limited mining experience. As the federal coal ministry faces intense scrutiny in parliament, petitioners are demanding stringent accountability to prevent future industrial tragedies.",
+      "source_name": "Live Law",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ2ttX1VBWUZVR3ZVMU9hM0t5bGhuekNhb3VpVWEtSGFkSVNKbHNyZ0ZHYTJWdnlxYUpGZ084d2RzWmRRdkR6REJLQnRHQi15ZTVQalI4QTE2RVFhZUl5aDFIejJIOXlSSm9mZ3FPNkQ4am5lWVFKaFI5OTBYSUxLazZhbTc0SmxadHdJZ1M4LUhPTndkYXJEOGFVTUpGR2NhTDc1Ql8yM2t2MUY4VWZZUlhqYUxzV1N1Sno5bEh5WHR0c3dEUnVyQ2ZfaFNOQjFZdFdrQWNtV1Y2RlllMEtJ0gHkAUFVX3lxTE9Vd1dvaUlDcjhFZXREcVRWcGRjZ2dKMmRZVkhmaWwxXzdrVndNU19xbjJRMnVOd19TMENGSkhESGdWVkdwcEU3Z1JqbXQzcmppa3E0dU0zRGtidWVDeUFwMUpLNE5fSTQ3RzAyRENOVWxNbU1nMndjOXBNWFJSVkl6X0FudkhfYUhtMmRKRU54NUZ4WTdIdUhFZ2ZvWUZ4Y2xwQzJDdWptNjVfZEx4WmVaMkxyazNpaXI4S0xyd0lvaE9STHB6eEp3ZUc2LVA0NjdRc2ZQNjFPNm5hTXVaZnN1V3VpSw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Midday",
+      "category": "Chennai & Bengaluru",
+      "headline": "DTC initiates termination of Sangam Vihar accident driver, initial probe finds brakes working, speed at 39.7 kmph - The Hindu",
+      "newsletter_summary": "The Delhi Transport Corporation has initiated termination proceedings against the driver involved in the fatal Sangam Vihar accident. A preliminary technical probe revealed that the bus brakes were functioning properly and the vehicle was traveling at thirty-nine point seven kilometers per hour.",
+      "deep_dive_audio_script": "The Delhi Transport Corporation has initiated formal termination proceedings against the driver at the center of the recent Sangam Vihar bus accident. Preliminary technical findings from the transport department ruled out any mechanical brake failure, confirming instead that the vehicle's braking system was fully operational at the time of the crash. Data retrieved from the bus indicated a recorded speed of thirty-nine point seven kilometers per hour when the incident occurred. The findings have intensified public anger and calls for stricter driver vetting, even as grieving families cope with the aftermath of the tragic collision.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcTFVR19jWXZFdzJWT1ZadmhOb0FMOVY0MnctM0ZSQkNyYjZHal9lWVlhekV2NWo4RFdtakFTcjJZZ0FpMTZsM1NsaFVsT180V2N2T3Q2M2poaVdWTXJoU2tld3VsalEtTWdCeVYzMGpLZGtFNWY2S2NqUEduY0VLcDBiZWpEYjlSbFZzSWQwRTJGeUpxa0FOS2pXbjY1RGxNYjBZRFp2UVFldUlsbXY3LUhKZUt6WmZHQm5RaGxFRHBac0czeEQ4ZVlzSjhreF9ndGx1WlJyTTJoNXlfMFpmY19IM0RDSzNsR2xHd1JKR2lHNnk5bm0wYi1yWmtMd0NVOUlN0gGKAkFVX3lxTE8zMmFLcDZWYURuSGRIdXRVOEZvVGo3eHdMTE02ZXpBLU1yLXQ5RWcwOUFFNUJhclhCMkxteTZvUktSZ0NBR21nZzhqU3JDd2t0VmUtREFmbzZqY0FNN0ljMEFLWW1IZUJNZS1landKV1VDaWRvdlp5ODNFRTlPWWJyaVNJRU4zLTJHd0FKbGphVWUydXNhaXlRSGhkTHZGNHVweFRGYzRVR2tFaWxLR0VSUUVIYlV6RVp1NHJhWHA5eGRyTzBwVHJzREc4akU2OGRqVzc0FkU1SVhnaWowa0JXeVVDcUprMXlzOEJlSTJselVKVmpCcVRnZHVGNXJwYVAyQ1B5OEJQTFd3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Israel PM's Son Died In Gaza. His Gift To Trump Carries A Powerful Message - NDTV",
+      "newsletter_summary": "A symbolic gift presented to Donald Trump by an Israeli Prime Minister's son highlights the personal tragedies and high political stakes surrounding the ongoing war in Gaza. The gesture underscores enduring geopolitical alliances amid regional tensions.",
+      "deep_dive_audio_script": "A poignant gesture captured global attention as an Israeli Prime Minister's son presented a symbolic gift to Donald Trump, carrying a powerful message regarding the heavy human cost of the ongoing conflict in Gaza. The meeting between high-profile political figures comes at a critical juncture for Middle Eastern diplomacy, touching upon regional security, strategic pullbacks, and evolving US-Israel relations. While leaders discuss potential military strategies concerning Iran and regional actors, personal stories of loss continue to humanize the broader geopolitical struggle. Observers note that such symbols reflect the deep emotional undercurrents shaping international alliances today.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQnRkc3pCaE1scXhwU1lPS2tJdUpqZFNiN2xDWnBHZHAweloyNmd6Q21Wa0ZxczRfbVZBUm9vVkdaNUVoMmFvWEszSFF6MHlhdVZLNnNJaUNMVXJmS1VlcHdmTmxCQmpCdjhBQXdnV2ZfU2pyaVhVRFJYdzQ3TUFKX2Z6bzNjaEwyRHIwa1dQRlBzeVVhM0JmR1JfWTBHX0xJcGVwdlhjQUZqbGNPM2xSZ1BNRdIBuwFBVV95cUxOZl9PLS1sUUpHaW9NSWNFMkhkSzdDcVotTExTSW9NdWFOaVdVSWFNeXpVVm9HeTFzWXJfUTNUY044UGE4SDVaTWFadTlrMElrYjJrTlI1TVBiUkYxTjBhc2N5ajl1aDB5TFoxRzNldTVEZ29iX0o0UUNoTEN3VTJYbTBPSEFRYTZ1dTBFM3dfaU1NelpWU0stQWRTUUJpdXR2ZFg0Vlh5Vnkwa0Y4elA3S2VhUHlDTkpZNzU4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "'Never take that loyalty for granted': Tata chief Chandrasekaran spells out five priorities for... - Moneycontrol.com",
+      "newsletter_summary": "Tata Group Chairman N Chandrasekaran has outlined five core strategic priorities for the conglomerate, emphasizing resilience against lasting market volatility. He also highlighted major upcoming investments in manufacturing, artificial intelligence, and advanced cybersecurity platforms.",
+      "deep_dive_audio_script": "Tata Group Chairman N Chandrasekaran has unveiled five strategic priorities for the conglomerate, warning employees and stakeholders that economic volatility has become the new normal. In an exhaustive leadership letter, he emphasized that customer loyalty should never be taken for granted and announced aggressive expansion plans targeting half a million manufacturing jobs. Furthermore, the group is heavily ramping up investments in cutting-edge technologies, including a dedicated cyber assurance platform designed to mitigate emerging risks in the Agentic AI era. Business analysts have praised the roadmap as a balanced approach to industrial growth and technological adaptation.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ2k0a3VYQ2p1SXh2Y3I5QUJMV1JuNWZFazlKVVdKUzNFcnEyNnhObWh4U2QwSmEtNnZSNEFVZDFxb3ZnZDFISVBzUWEyNHhSb3didE9oemRRaWtnRUhVaGZTeWs5RV9RY3I4NWw2anpyVGo5bzZhajN6bXl0X1lUb0EwOXFTbWRMMzYwSVRLLWJTZXhwaW9aMzl2UmlreWJlYWhtVTNjSERncUtSU1NrVWtXRUFkaWI5OU1KekgwYVMyeWc1NVY3S2l1MjVYNDlMZDJLZ3c5d3ZsN0UwQVJQUVBTU1FXbWc4QXA2V0VaNENLblNRUnVj0gH8AUFVX3lxTFBheGI4WUt6THFaeGVkWTJscWtOcmx1SUJORHhhTUlVanFjMXdTMVNGNmNQc3JkYlptWFJXZk5iZjFTcjQ3ZG9lZzdMMHE3c2wwNkluT3pUV3k4NUNHbFFXdlF3ZlNzVi13bFU0UlhkVXhfRld2SXNxcFp1SWp2NGxrckFxaFdEb05abElYTzZzZ09MT0lJWmc0Q0prYmhmb2l1cy15dlpTUlRsbWNyRFIwVTdFZ0hycGxmUHlFaUZheTc1UkpyZmZ6ZzltN29VUVBMcVVBQWREeDlWVXBDOWNqbk9RRGFrU2VkR1JEbnFmTFBRRWhvaFNPZW5NWQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Gold And Silver Rate Live Updates On December 23: MCX Gold Price Rises, Silver Flat; Check City-wise 18K, 24K, 22K Gold Prices Today - NDTV Profit",
+      "newsletter_summary": "Gold prices on the Multi Commodity Exchange recorded an upward movement, while silver remained relatively flat across major Indian metropolitan markets. Retail buyers continue to track city-wise variations for eighteen, twenty-two, and twenty-four karat gold purity.",
+      "deep_dive_audio_script": "Precious metals are seeing mixed trends in Indian markets, with Multi Commodity Exchange gold prices registering a notable increase while silver prices remained largely flat. Retail jewelers across major cities like Delhi, Mumbai, Chennai, and Bengaluru report steady consumer interest despite fluctuating spot rates for eighteen, twenty-two, and twenty-four karat gold. Market analysts attribute the gold uptick to safe-haven demand amidst global economic uncertainties and shifting currency valuations. Investors are closely monitoring commodity charts as year-end trading volumes begin to stabilize across domestic bullion exchanges.",
+      "source_name": "NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNLVhnanZabkU3bm1aZ1hKTktITmlZamg0NkE3TF9TLXVFWWYzWDF5RWhONGI1YWhWTThlOV9ndmstdjBGZVB3bkoyOEU1VkpQRHRSSWhOMU9ha0RYOVJRdFpuNEdoSXExeGhfeTNiX0VKZ1ZaQ2dHcmlhLVlwcVhUREhLLTRsTTcxc2VuZk1iWVFCV3RHdVVGM0xRQVVkS0lGdFhXOE43QWRLZnlqdDN5WlVsamhIVHRvb3M5b1JfWlEwODBDaS1SSjZ5X1lTTnJfaVp6R3ZFOW9tLUxBcmxhX1BVMl81RE9WWjlGdFNFMDBJMDgzek42RzMzRXBZMk1mSDNPVVdOeXA4UGV0RU1GVFBIUFc5RVXSAZ8CQVVfeXFMTmZrRUdHTVFQYURJWkhkMG4yakpUV1VyYkhwYkdDRktmYy1hM2NYV1c3ZVg2b0NQTWRMcVlNNTNwZTBJelNCUjAzQmthb2E2LVlON1JJRDByTThWbk5pdG50bUJhTmdDVHhUYzUxR3JBS254Tm1WMmw0am56SzBTWFFBeC1ZU3Jrb2tiN1FjeEhnUmw4Y1NQRjdnTUNrdFB6eGNaeF82RnFIRHR1VzBfeTE1SXBOWVAxREdVUkRUdkJrWk5QX3NyeDZ3ak16dFJ2UkxNNFN2em16bUZOSVQ5aEc1N0thLUVTTEFEVmtrTS0waktuSkxPQmoxRlJIMjY3T0tvbW9SUlBxbHoyTUNDSm9uanVqdl9OWDNlRW1iYkk?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 21
+  "current_slot": "Midday",
+  "new_stories_count": 8
 }
