@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-23",
   "date_label": "December 23, 2026",
-  "edition_tagline": "Morning briefing on high-stakes geopolitics, domestic disruptions, economic policy shifts, and national developments.",
-  "master_briefing_script": "Good morning, and welcome to your December twenty-third morning briefing. We begin with regional diplomacy where India-Bangladesh tensions simmer as former Prime Minister Sheikh Hasina signals a bid to return, prompting a scramble among senior Awami League leaders. In national capital news, dense fog paralyzes Delhi with over one hundred flights delayed across major airlines while the air quality index touches three hundred nineteen. In political updates, the Congress party has shared a nineteen eighty-two news report to counter allegations regarding Sonia Gandhi’s voter roll status. Internationally, US President Trump met with Israeli Prime Minister Eisenkot, confirming no immediate plans for new military action against Iran. Back in Delhi, a tragic DTC bus crash involving driver negligence has sparked severe safety scrutiny. Prime Minister Narendra Modi praised Uttar Pradesh Chief Minister Yogi Adityanath for expanding healthcare infrastructure, highlighting a rise to ninety-four medical colleges. In Odisha, tragedy struck as nine workers died of suffocation from generator fumes, prompting a four lakh rupee compensation announcement by the Chief Minister. Tamil Nadu politics saw sharp exchanges as Udhayanidhi Stalin delivered a controversial double-meaning jibe. In Ahmedabad, a tragic dowry suicide of a newlywed woman has triggered a police probe. Across borders, a Pakistani airstrike in eastern Afghanistan killed twelve people, drawing heavy condemnation from the Taliban government. In immigration and labor news, US firms face steep cost hikes of up to fifty lakh rupees per H-1B worker under new rules, alongside tightened green card travel regulations that risk ten-year entry bans. In corporate leadership, the government has appointed former Nokia India head Tarun Chhabra as the new BSNL chairman and managing director for three years. Meanwhile, political scrutiny has hit food delivery platforms, with MP Raghav Chadha accusing Zomato and Swiggy of looting customers through hidden checkout fees. Finally, the Indian rupee logged its worst drop in nearly three weeks, pressured by foreign capital outflows and a surging US dollar.",
+  "edition_tagline": "Tragedies in Bengal and Odisha, political shifts in Uttar Pradesh, and rising global tensions dominate today's headlines.",
+  "master_briefing_script": "Good morning. Today's top stories begin with the political fallout in West Bengal, where Rahul Gandhi was blocked by police from visiting the site of the Chinakuri mine tragedy, which he has labeled a case of criminal negligence. In other news from the state, four workers have died following a toxic gas leak at a steel plant in Durgapur. Meanwhile, in Odisha, nine migrant workers have tragically suffocated after generator smoke filled their home in Kandhamal, with Prime Minister Modi announcing two lakh rupees in compensation for the victims. On the political front, star cricketer Mohammad Shami is making headlines with his potential entry into politics, as he was seen at an NDA rally in Hapur alongside Prime Minister Modi, sparking rumors of a move to the Rashtriya Lok Dal. In financial news, the CBI has successfully extradited fugitive Rishi Levi from the Philippines in connection with a two hundred thirty-nine crore rupee bank fraud case. Globally, Pakistan has launched deadly air raids into Afghanistan, while tensions in the Middle East are escalating as Iran reports two more oil tankers hit by naval mines in the Strait of Hormuz. Additionally, the United Nations Security Council has recommended Catherine Pollard as interim chief following a leadership deadlock. Finally, Indian markets are trading lower today as rising crude oil prices dampen investor sentiment, while the US faces severe winter storms that have disrupted over one thousand flights.\n\nMoving to our top story in international security and technology, investigative reports from major publications reveal that advanced Nvidia semiconductor chips have been discovered inside Iranian drones used in attacks against American forces in the Middle East. This startling finding has raised serious questions regarding global export controls, supply chain leakages, and how sophisticated American microprocessors ultimately found their way into Tehran military hardware despite strict trade sanctions.",
   "stories": [
     {
       "id": 1,
@@ -333,8 +333,239 @@
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1WM2hTX2t6QklCc2pxQVN6TzNIdGdzcTUtRk9rcWJvZkR5UDdFanRuYUFyM3pRSC0zUEFCV2QzODdBcWRZV011WmZ6XzRkMzczR2U0clBxOUZ1aE9SWWJoa0E0MHdGb1RJdzFBeFp0WURkUDRVWlNaMmc0V0kxb1IxMVBkT2E2dlY2NEZRT0JLaHBIdGhGQlVKX0tFVzlnY1pqSXdIcDFNUm1fRGJIbW8yWWQ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Rahul Gandhi stopped from visiting Chinakuri mine - The Hindu",
+      "newsletter_summary": "Rahul Gandhi was blocked by police from visiting the site of the recent Chinakuri mine tragedy in West Bengal. Gandhi has publicly condemned the incident as a result of criminal negligence and described the deaths of the workers as murder.",
+      "deep_dive_audio_script": "In a significant political development, Congress leader Rahul Gandhi was prevented by police from visiting the site of the Chinakuri mine tragedy in West Bengal. Gandhi, who had traveled to the region to meet with the families of the deceased miners, faced a blockade that stopped him from reaching the site. He has been vocal in his criticism, labeling the incident a result of criminal negligence and going so far as to describe the deaths of the workers as murder. The incident has sparked a heated debate over safety standards and government accountability in the mining sector. Local authorities cited security concerns for the restriction, but the move has drawn sharp condemnation from opposition leaders who argue that the government is attempting to suppress the truth about the horrific conditions that led to the loss of life. The situation remains tense as political pressure mounts for a transparent investigation into the tragedy.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNExKeFRidnNLNjV2OUxtckZrVE5WbVRUV2t2NkNWSE5tbk42T29JdjdjeFc1b21UOXZOWEdLTVE2VWRDWmxmUmlMSnU0VUxmaUtiRERKMi0ySmdqODNfSUpMd0Jyal9Zd2k3eDFJR21QeGpKcndUOW1sb2E0WHk2R25WdU8wakU3Wl8yUVc3dzN2Y0dYQXNUemUwcUprbVE0OE4xMzR3YTItMXFhNmVwLTZkWWtHeW9lNVd0enFvMXFNQ04w0gHLAUFVX3lxTE4yLTBEeFd6NFl2RkF0X0pDZ0hWbVJob3ZNOUlSS0k2UVNIQXV5MEQ0cWtzaHpiWlRtMUl0RDhSakFNR1o2SnNKNkp5cjhIbmcwa0RDNl9EVmVuQWtza2ViSlJXNkJXelR3NE5jUlg3azR5RVEyT0dTc1dNWmtNeC1jTlVEOWVXZXRHblJIZHYtclpoUE9YZDBpMDBtakxqVDkybGZ0Z0x0SE51RnNVUi1ILXVfaGRfNkxoYXRPRGxwWGlVX05rb0NHUlJF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Modi on the banner, Charan Singh in the heart: Noorpur readies for PM’s visit - The Hindu",
+      "newsletter_summary": "Prime Minister Narendra Modi is visiting Uttar Pradesh to engage with farmers and the Jat community. The visit includes the unveiling of a statue of former Prime Minister Chaudhary Charan Singh in Hapur.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi is currently in Uttar Pradesh for a high-profile outreach program aimed at connecting with the farming community and the influential Jat population. The visit is centered around the legacy of former Prime Minister Chaudhary Charan Singh, with the Prime Minister scheduled to unveil a statue in his honor in Hapur. This move is widely seen as a strategic effort to consolidate support ahead of upcoming electoral cycles. The atmosphere in Noorpur and surrounding areas is charged, with banners of the Prime Minister displayed prominently alongside tributes to Charan Singh. The visit is expected to address key agricultural concerns and solidify the ruling party's ties with the rural electorate. Observers are closely watching the rally for any major policy announcements or political signals that could impact the state's political landscape in the coming months, as the government seeks to balance development narratives with traditional regional sentiments.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOHZ0UjZGQXRXemdZblpNRHVITXFYU1FCUUFWNWFkb09yQzdMWU5GM0toS3pDYWpiMVI3cnViZEhFMnNVb01XcnJocXhFaXFTZVlaX0tiVTZiQmxIUW1KZUZfeGFXSTdncEJCVTZMLW5OVEI2V2tBemZMbW4zTUpBeklyZWxDNGVCQlBEM3NjcXM1T0ZhSUJEaVdlRC1sbTAyeVZCazV2R2ZSN3JJWkNVZEhBZjhVdVRJd1duNHhUYjFxamR5TkVqWnZpZDA2WWZDUzFnOVE2QzhWR0VUMlhPZ9IB5wFBVV95cUxNUGpBMWRrRDlXalo4NU1fRFZBNVg0NVM4Nk5RYjI2MGhpbFh0MEZtMG1OWkU2ODUwUWhTam9UdmtYU21JVFhBMnFKMnk4WW10Vmx1ZHptcU9jc1JnRWZ4WDFMc1QwUXJFbHdZMW5YUkhZWHNPUkVaZWFGRWJtaU82ZzdmdHBodTYwcG5hVXRPbnpLNnViUWR6UkJuNE9nQ194YkNrekxQdG5sMzhXdGZqeWZQZTFYeTFjc2RYRmxDaF84ZGtwdDN1d2ZYMmphOUVES1JfQkUyejV5RVJ0TUVlUDZuTkRYYzA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "Sports",
+      "headline": "Mohammad Shami, star cricketer, set to join politics - The Hindu",
+      "newsletter_summary": "Star Indian cricketer Mohammad Shami is fueling speculation about a political debut after appearing at an NDA rally in Hapur. Reports suggest he may be fielded by the Rashtriya Lok Dal in the 2027 elections.",
+      "deep_dive_audio_script": "The world of sports and politics is colliding as star Indian cricketer Mohammad Shami appears set to make a significant career transition. Shami was spotted at an NDA rally in Hapur, where he shared the stage with Prime Minister Narendra Modi and Chief Minister Yogi Adityanath. This appearance has triggered intense speculation about his political future, with reports indicating that Jayant Chaudhary’s Rashtriya Lok Dal is considering fielding him as a candidate from Amroha in the 2027 elections. For many fans, seeing a prominent athlete step into the political arena is a major talking point. While neither Shami nor the party has issued a formal confirmation, his presence at such a high-level political event is being interpreted as a clear signal of his intentions. The move could potentially bring a new dynamic to the regional political scene, leveraging his popularity to influence voters in the upcoming electoral cycle.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmlWS2pYMExzanVpdXpJR2lXSGJFREhZUnVNX2JaUWFOTVphS1c3SVhoZXREaWNZMm1hV3NsaHhVXzM1Q3Z6LVdzenBfNVlfLVVzTE9DLTZBQzZId21kblBvS3JCaGZFOEpiLVR1dnhTZ0hjQ3ZJTzBMSXQ5R1hFY05nZGV1UEUtUUxuQ1IwMzVEUjl3cUcybkdTYVZ3NW5MNFNXVTZ1NGtTX1FnNjg0ZTRtV1FJR3U2cUVFc2ltWmLSAccBQVVfeXFMTzJPOXg3RXlKRW81eVFTdVg3MTRKSjJtMHNkaU1RU1RleEszWUIwelUwTmx1LXhUSXhZMjZRZDIxQ01OSjJpNlhYQVZYSmZ0N19tbHhIZmw2M1pGWThUTVlyQm9NSkI4cFhVZElOaWE0Sk1XQXZPY2VqTGtKWmVJQjNEaGR6OEE4Z25wTGNSUXh4a3VoNEhLZkdqWVFyV0hEQ0FKSjF4SEVIZmEyaXRUQlBxMFhQV3dxODJxcWRVTE1XMTNJMkVqWQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "9 Workers Suffocate To Death After Generator Smoke Fills Odisha House - NDTV",
+      "newsletter_summary": "Nine migrant workers died from suspected carbon monoxide poisoning in Odisha's Kandhamal district after a generator was left running inside their home. Prime Minister Narendra Modi has expressed his condolences and announced a compensation of two lakh rupees for the families of the victims.",
+      "deep_dive_audio_script": "A tragic incident has occurred in Odisha's Kandhamal district, where nine migrant workers lost their lives due to suspected carbon monoxide poisoning. The workers were reportedly sleeping in a house when smoke from a generator, which had been left running inside, filled the room, leading to their suffocation. Local police have confirmed the deaths, and the incident has sent shockwaves through the community. Prime Minister Narendra Modi has expressed his deep sorrow over the loss of life and has announced a compensation of two lakh rupees for the families of each of the victims. This incident highlights the severe risks associated with the improper use of power generators in poorly ventilated spaces, a common issue for migrant laborers living in temporary accommodations. Authorities are currently conducting an investigation to determine the exact circumstances that led to this avoidable tragedy, as the state government faces calls for better safety regulations for migrant workers.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnFaVW81dHN2TFpEWnhUbkRHemNyVWRZYmRFam1TcE92QXZFSDdnNmpnT0xnMWlkbmJsdWZLNGlZM2w2RmpTb0lBWngybVNvMWh2aHJkTFhNTGVOdUNjVUxqQkdXMjJTNE0xNVdYTkRHdFE1N0tuUGg0djEydFZiakN3V2xsU1I5WlhzNE1TcjRvUUtpVzN5U2tiVnlJazFmaEhwZFkzVU4yX2xvMDd30gG3AUFVX3lxTFBReHpxem9FenVWajhBUFN4dFRWT3huQXN3SzUzLUd3QXNldXZBaTVfLTNCWVZkTTZ5Z3FXdWJCYllVV3pleEZjaUo3SlVBZVl1RGhwNXBTbkQ1SnM3YU84OWo1UW1TS3ZOT285YmdhWDZmVG9rclhhX3p3X2JPWEFfLWNzVkYzaUhrb1NKTHB1NURIQUt0U0hSdWswa3k3NVRkMFdMUWU5Nnk2TGhKSFBwMC1QTUE5SQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "CBI brings back Interpol red notice subject Rishi Levi from Philippines in Rs 239-crore bank fraud case - ANI News",
+      "newsletter_summary": "The CBI has successfully extradited Australian national Rishi Levi from the Philippines. Levi was wanted for his involvement in a 239-crore rupee bank fraud case related to NAFED.",
+      "deep_dive_audio_script": "In a major breakthrough for Indian investigative agencies, the Central Bureau of Investigation has successfully brought back fugitive Rishi Levi from the Philippines. Levi, an Australian national, was the subject of an Interpol red notice for his alleged involvement in a massive two hundred thirty-nine crore rupee bank fraud case linked to the National Agricultural Cooperative Marketing Federation of India, or NAFED. The extradition comes after a sixteen-year-long pursuit by Indian authorities to bring him to justice. Reports indicate that Levi had also allegedly received a four-crore rupee commission as part of the fraudulent scheme. His return marks a significant victory for the CBI in its ongoing efforts to track down economic offenders who have fled the country to evade prosecution. The agency is now expected to proceed with formal interrogation and legal proceedings to uncover the full extent of the fraud and recover the misappropriated funds.",
+      "source_name": "ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQakYtMFN4aGlDWmxpamp2RHktQVppNEJ5NTlfbGZIYjRSOTVkNE5sem9sN1FrT01WeHZudXdwbFF2R1l2T0FvUnhOcEtYLTZ1TUdoQVhSb3Z5bTgwYjFXbUI2SktERmhVbmVyYnpYcGJGWUxUTHg5b0RWNHpnd2E1R0JCMjBvbU5CSHpvTU1YRktXS29kaTNkY2RzR01ENmNJMW5rQUZDd2V3VmFEQTY0Y3hRbk5pbVl0RDY0VFVHVHhIMjd4Q3FKNzVHOGlMWGRaaTZlbUhjVFE5TEVfcEFNSVd1ajlZQ3hxWHFHX2JXNS02RVBBdGFQa1lkWWY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Another Tragedy Hits Bengal As 4 Die In Gas Leak At Factory In Durgapur - NDTV",
+      "newsletter_summary": "Four workers have died after inhaling toxic gas at a private steel plant in Durgapur, West Bengal. The incident occurred just days after the Chinakuri mine tragedy, raising concerns about industrial safety in the state.",
+      "deep_dive_audio_script": "West Bengal is reeling from yet another industrial tragedy, with four workers losing their lives due to a toxic gas leak at a private steel plant in Durgapur. The victims reportedly died after inhaling carbon monoxide, which leaked within the factory premises. This incident follows closely on the heels of the recent Chinakuri mine tragedy, sparking widespread concern regarding industrial safety standards and the enforcement of labor regulations in the region. Local authorities have launched an investigation into the plant's safety protocols to determine if negligence played a role in this fatal accident. The repeated nature of these industrial disasters has put the state government under intense pressure to conduct a comprehensive safety audit of all factories and mines. Families of the victims are demanding accountability and compensation, as the incident serves as a grim reminder of the hazardous conditions that many industrial workers continue to face daily.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjc2cVd4UkRwdTRFbmRyQndIN0FTSGxzWVZGMDI0ZjRSVGNLSEVpZEZlZjNkTEt1bEtlNW9rQktLVHA2QndMbHE4QVBGY0tkVHNLaVpnbnh2WTZKbzBuMUNBQzQtSFR1NXpXOTlCVEZwcXRxcVoxNW5XbDJZQ05IVEVpc1RjVXJmblRSbjc4Y0xPbTRDcUg3dlQxVDd0b1I5NWRHSU43YkRacS11eU1qVlNR0gG6AUFVX3lxTFBTRlExREQ5dUJweWdvT3hIT2tHVUVORmQybi1VS3lLSlJHLXFLV1JFNjl6Y2pqdXZMa0lfcjdzU0VqYVhNZDB3NWJLTzBNVGlod2plRDFVb0I4ZUpFaHllTnNNYm5lS0w2N1BmelFhdzJQeUdSaWp3Yk5nbXBCMmxkSHg0OG9WVElSVEhVQ2o2Tk1VQXIzekUxQTVSeDRsbXdFRE1DXzJKRlZKV05WU0tka2dzcWxlcnhodw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Pakistan launches deadly air raids on Afghanistan - Al Jazeera",
+      "newsletter_summary": "Pakistan has conducted air raids inside Afghanistan, resulting in at least 12 civilian deaths and 20 injuries in Paktika province. The strikes targeted what Pakistan claims were terrorist hideouts, while the Taliban reported that civilian homes were hit.",
+      "deep_dive_audio_script": "Tensions between Pakistan and Afghanistan have escalated sharply following deadly air raids conducted by the Pakistani military inside Afghan territory. The strikes, which targeted the Paktika province, have resulted in at least twelve civilian deaths and twenty injuries, according to reports from the region. While Pakistan maintains that the operation was aimed at destroying terrorist camps and hideouts, the Taliban administration in Afghanistan has strongly condemned the action, stating that the missiles struck civilian homes. This cross-border military activity has drawn international attention and raised fears of further instability in the region. The incident has prompted calls for restraint from global powers, as both sides trade accusations over border security and the presence of militant groups. The humanitarian impact on the local population in Paktika is significant, and the situation remains highly volatile as both nations navigate the fallout from this latest military engagement.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "Iran has reported that two additional oil tankers were struck by naval mines in the Strait of Hormuz. This follows a series of similar incidents, causing global concern over maritime security and energy supply chains.",
+      "deep_dive_audio_script": "The maritime security situation in the Strait of Hormuz has deteriorated further, with Iran claiming that two more oil tankers have been struck by naval mines. These incidents are part of a growing pattern of attacks on vessels in this critical waterway, which serves as a vital artery for global oil shipments. The strikes have caused significant alarm among international shipping companies and energy markets, leading to increased insurance premiums and calls for enhanced naval protection. The Strait of Hormuz is a major chokepoint, and any disruption here has immediate consequences for global oil prices. As maritime agencies and international powers scramble to assess the situation, shipowners are increasingly looking toward alternative routes or seeking safety in Indian ports. The ongoing tension in the region continues to pose a major challenge to global energy stability, with no clear resolution in sight as the frequency of these attacks appears to be rising.",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnJIZkFwSDlQcmJCS21MUFpsdnBCYkl2eGp1b3FJbU5ETlpMTEtSYlowaW5DQmhYcTU1TUw5dHVKa19lckRHZ3dhSGN6SUhlTG5LaG1TdnVfR3BTWmN4Ynhpekx5dmdBX3ZGdVRrc2NxTWJLTDJGYXBsZVh2dW1IWS1IM2NNb21LbVR4SmlxWlBlaHE0b09xc013d1pUVUJQODVFb2VCMEJNa3d3c1FUcllOMETSAboBQVVfeXFMTktTc1V5enRLaWE3T0Q3amFJcUVXd0wtZ0dWeV9sLTJpSzc1ZlY3WnZWeW5ybjBmelh1MnlzbnE3VkFTME1PazBwaHFMdUVuV3ROQ2ZpUm5sV3V4MWZCN1ZsM3hZTGNDZi12LXU3SmVXUEV5ZDZnR3lpNzVYa0FBNVBHVDBXWlpWY3UyMTlwTzA4ME5rYXM3NkEyNS1TdTFwM2dZWVBwNk4ydUJ2Z05Mb196c1JnU1gyWE1B?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "UN Security Council recommends Catherine Pollard as interim chief - Al Jazeera",
+      "newsletter_summary": "The UN Security Council has recommended Catherine Pollard as the interim Secretary-General. This decision follows a prolonged leadership deadlock at the United Nations.",
+      "deep_dive_audio_script": "In a move to resolve the ongoing leadership crisis at the United Nations, the Security Council has officially recommended Catherine Pollard to serve as the interim Secretary-General. The decision comes after a period of intense diplomatic deadlock, during which member states struggled to reach a consensus on a successor. Pollard's appointment is seen as a temporary measure to ensure the continuity of the organization's operations while the council continues its search for a permanent leader. The UN has been facing significant challenges, and the lack of a clear leadership path had raised concerns about its ability to address pressing global issues effectively. With Pollard stepping into this caretaker role, the international community is hopeful that the organization can regain some stability. Her experience and diplomatic standing are expected to be crucial in navigating the complex political environment within the UN as it works toward a more permanent solution to its succession crisis.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmRNVFl0bXBpZ3dGakFLMVJNQ0hWLXBzMTFNeFQ1UlNmMGRoME4yTjdIZ0xodW1ORFZzd1k1cEFPSFZWZk9tUXcxaDFHRzFab3F3Q29vaVV6dURxcXVwWUdyRE5KZDlQWVNPVEdIUi1FVF9DOHBJaVptTXRjWFZ6eWdOc1VjWEh3Sk5DMnVmdHpjbTdnTGhTY0FfQ3NlM0JncGRFVmlvbm5ad03SAbABQVVfeXFMTlloV1oyTkNsdFcwazJfdVhnM01Xa1IxbGY1NlUxUkc5VTdTQm05b2ZEU0VtR29FdmtBX0lSbG0wbGNpQmxVV3NrY1FaMGVyYmtOX1UtV3ZzeFkxQms5RlNtQVBQUW9XWnp5UUpXVTRBX3l0djE4d1gtb3pFZnhpaGVvS25aSm1VM1RNLWc4V19QUTFpSVdtT1pEcjBaelNZREdwbE9WQmdkOUJmeEd0VE0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Indian shares subdued as oil rise dents sentiment - Reuters",
+      "newsletter_summary": "Indian stock markets opened lower today, with the Sensex falling 133 points. The decline is attributed to rising crude oil prices and continued foreign fund outflows.",
+      "deep_dive_audio_script": "Indian equity markets are facing a challenging start to the day, with indices trading in the red as investors react to negative global cues. The Sensex has seen a decline of one hundred thirty-three points in early trade, reflecting broader market anxiety. The primary driver behind this subdued sentiment is the surge in crude oil prices, which typically puts pressure on India's import bill and inflation outlook. Additionally, persistent foreign fund outflows are continuing to weigh on market performance. While some sectors are showing resilience, the overall mood remains cautious as traders monitor the impact of these macroeconomic factors. The Nifty is also trading flat, mirroring the Sensex's performance. Market participants are closely watching for any signs of stabilization in oil prices, as the current volatility is expected to persist in the short term, keeping investors on the sidelines until there is more clarity on the global economic front.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Gold Rate Today, December 23: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities - NDTV Profit",
+      "newsletter_summary": "Gold prices in India have seen a decline for the third consecutive day, falling by nearly 1,500 rupees this month. Investors are monitoring market trends as prices remain below 1.24 lakh rupees on the MCX.",
+      "deep_dive_audio_script": "Gold prices in India have continued their downward trend, marking the third consecutive day of decline. So far this month, the precious metal has shed nearly one thousand five hundred rupees, providing some relief to buyers but raising questions for investors. Today, gold rates across major cities like Mumbai, Hyderabad, Chennai, Bengaluru, and Kochi are being closely tracked by consumers. On the Multi Commodity Exchange, or MCX, prices are currently holding below one lakh twenty-four thousand rupees. Several factors are contributing to this price movement, including global market trends and fluctuations in the rupee's value. While the drop in prices is a welcome development for those looking to purchase gold for the upcoming wedding season, market analysts suggest that investors should remain cautious and keep an eye on international gold price movements, which often dictate the local market trajectory. The current dip is being viewed as a correction in a volatile market environment.",
+      "source_name": "NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPM1gta2d6SnhaU2dZVC1iRWhrcU5WeXBZVzN0QXZfRjBsN0NKMnd4b0s4TTZ6czl6VGpVVG5DcnNCazJsZ1U2QmFEUFFhUnRFMDNmaDNHZkZSQy1taUZLcklTLWd4TEw4Y0I5b2I4ZElaMjMzWFdmWldVOTExMlFzUVlfMWxZRUQ5a1p6T1pCcnBZRWZXeHlKUGtrYXh6YVo0clZQSWFXTmo1V0kzWG9pWmhoRU5NYkpDaWZoVU9EWWthSzRiR2hhdjhjOHpLTkg4T0xfSFFaTzNqWUNRSHdPakRPTk5DdE9tT19ZSDM3aW8zTjVBZEhnOU9PWDQ0QdIBhgJBVV95cUxQb0k2dDJuZHprT2NzTTk2T0MtM1pJaV9JT2FmNlhQWGMzV3ZCaFlKbFpsYW5LMXdIRlFTcHl6STl2SXFEWmhWZE8zS2tWODdFaVdCOHpwSnd3UXpNeGVNN3VMb0VEYTRmWHNtckFKc2x0dFVzYm5YZnNkNGZQVHhDLWZxRWZqN2FWb2hxODlycGFaSVNzVEd3d0tzWnN4b0swdS1VYWY3QzVtRDJVWHA1WDliVm56YzZOSDQ3bTYxT3VXX0tpWnVzRU95NGYwaU5BcnRlcDFJeHJ5ZkVPdkVGOFUyeHNvWUswN2NDWmVHY3lyZF8yd1lBUEJ0WmdtekVDN2YtTkln?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "SEBI board decides to scrap additional disclosure framework for FPIs; all you need to know - Upstox",
+      "newsletter_summary": "The SEBI board has decided to scrap the additional disclosure framework for Foreign Portfolio Investors (FPIs). The move is aimed at easing compliance and has also included an overhaul of SME IPO rules, including a reduction in the minimum application size to 1 lakh rupees.",
+      "deep_dive_audio_script": "In a significant policy shift, the Securities and Exchange Board of India, or SEBI, has decided to scrap the additional disclosure framework for Foreign Portfolio Investors. This framework, which was previously implemented to enhance transparency, will now be removed to ease the compliance burden on foreign funds. The decision has sparked a debate, with some political figures arguing that it could reopen loopholes and represents a step backward for market regulation. Alongside this change, SEBI has also announced an overhaul of the rules for Small and Medium Enterprise IPOs, which includes reducing the minimum application size to one lakh rupees. These moves are part of a broader effort to streamline market processes and encourage more participation from both foreign and domestic investors. Market participants are now assessing the long-term impact of these regulatory changes on market transparency and the ease of doing business in India's financial ecosystem.",
+      "source_name": "Upstox",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONk16UG42ZG1xZ0gzaTIzTDJhQzB4VDhMNVozTTdfbEtGcWk0bTM1VUh2RGx5eER5RGxmV0VXZ3g5VkRzMkd1SENkREM4SzFkaTJlM1dYcG4tdHVSOW1aOWJnTlF4b3E4RGpCaHFycnEwMWc0dnBWRHAxejB6MjI2MEFyX1dZS0U4S2pYMUNWeldiMVFLNUE2bGh1NjJUcnl5dy1GaDlZekVvS1kxM1QzRG94NXd1SXlUZ012Q0RmclQwVHlSTGhGRWJQeDZaMDVuQVhSOEtYbEZPcjA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Key takeaways from Donald Trump-Gadi Eisenkot meeting - The Hindu",
+      "newsletter_summary": "Donald Trump met with Israeli official Gadi Eisenkot to discuss regional security, specifically focusing on Iranian nuclear threats. Trump expressed support for Israel while also commenting on the need for an Israeli pullback from Syria.",
+      "deep_dive_audio_script": "A high-stakes meeting between Donald Trump and Israeli official Gadi Eisenkot has provided new insights into the shifting dynamics of Middle Eastern security. The discussions were primarily focused on the threat posed by Iran's nuclear program, with Eisenkot warning of an unbearable price if chemical arms are used. Trump, for his part, reaffirmed his support for Israel's security while also emphasizing the expectation for an Israeli pullback from Syria. The meeting was also notable for Trump's critical remarks regarding Prime Minister Benjamin Netanyahu, which have added a layer of complexity to the already delicate relationship between the two leaders. As the region navigates these evolving alliances, the takeaways from this meeting suggest a continued focus on containing Iranian influence, even as internal political tensions within Israel and the broader international community remain high. Observers are now waiting to see how these discussions will influence future military and diplomatic strategies in the region.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU3F2X2xNdGNQbXo1M09fa2FQSUpWUV9vdklJdDA5UHVGS201VzJILXVLcXNvUU9MZ3UzM2tub1V2ZlV3ODlUWE1KZGZmSkpDQl9GX3BDX2xncWUybVZFbVR2X0ZqejZ1VnQ1dzg1VHJRRER0eGtnZnFicEw4eFkxN2NVNFMySVhzUE9LVjN3VVVZSFpiSExBSjVndi1paTIyaVZxUmNJZTVERThJSlRVbHRxYzdwUWVk0gG_AUFVX3lxTE1Hd0RzaTRDU0RPcHVzajVCQzcydEV4Q2pVNnlCWFBhdmpQMmlkTTJ5OTNTM005TDZVQmZFSXJNbmNLT0Z0T3ltVmxmZWhCSG1tVDJlcENGOXotMWM3Tkg0TzBoWHRrTjB6dVJyOERhdnRzVmtWdlZaak0xNWpEem5GQ2tfd0lTQ3gzcGVKTExsUTR0YTJ5cjdHLTVyNi1iN3RYRmFwZnhkZHRrSllTRUNob3ZzY0xVVWZSOW1MZkNn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US storm disrupts over 1000 flights, leaves 200,000 without power ahead of Christmas - The Times of India",
+      "newsletter_summary": "A severe winter storm in the United States has disrupted over 1,000 flights and left 200,000 people without power just before Christmas. Nearly 40 states are bracing for snow, severe weather, or rain as holiday travel plans are significantly impacted.",
+      "deep_dive_audio_script": "The United States is currently grappling with a massive winter storm that is wreaking havoc on holiday travel plans just days before Christmas. The severe weather has already led to the disruption of over one thousand flights, leaving thousands of travelers stranded at airports across the country. In addition to the travel chaos, the storm has caused widespread power outages, with approximately two hundred thousand homes and businesses currently without electricity. Nearly forty states are under alerts for snow, severe weather, or heavy rain, creating a challenging environment for emergency services and utility crews. As the storm moves across the nation, officials are urging residents to exercise extreme caution and stay updated on the latest weather advisories. The timing of this weather event is particularly difficult, as it coincides with one of the busiest travel periods of the year, further complicating logistics for families attempting to reach their holiday destinations.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSUd2NEJvbHpGYlctSC1kZUdVYnBrYjdLUWk3SzMwVEdmajNHRUdhMkt5ZWdQamxHek9QbV92c3Y0TWdMTHJEY09xbU5pelZhNlY5WklISzV6M3pyTU9TbU5tTm1MUVpCbktQczhiZEk4aVVsVUdheXlWaExLSDBjaExmRWpmUWQybnFXdFh1b0hGbHpCUy1MbGQ3TjB6eWNYOXNDZUpIZ1RoamV4Ulg4NDlaemRwX2tJUGJIV1ppdklPVFlFYWtCOTRuQ19mckZ5enV5Z20zRzEwa2FITUxyQmlSZnRWMkdS?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Latest landslide in southern Peru kills at least 23 people - Reuters",
+      "newsletter_summary": "A landslide in southern Peru has resulted in at least 23 deaths. Rescue operations are currently underway as authorities assess the damage caused by the disaster.",
+      "deep_dive_audio_script": "Tragedy has struck southern Peru, where a devastating landslide has claimed the lives of at least twenty-three people. The disaster, which occurred following heavy rains, has caused significant destruction in the affected area, burying homes and blocking roads. Rescue teams are working around the clock in difficult terrain to search for survivors and recover the bodies of the victims. Local authorities have declared an emergency in the region, as they coordinate relief efforts and provide support to those who have lost their homes. The scale of the landslide has made the rescue operation particularly challenging, and there are concerns that the death toll could rise as more areas are reached. This event serves as a stark reminder of the vulnerability of communities in the region to natural disasters, particularly during the rainy season, and has prompted calls for improved infrastructure and disaster preparedness measures to prevent such losses in the future.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire - Al Jazeera",
+      "newsletter_summary": "Russian forces have launched ballistic missile attacks on Kyiv and Zaporizhzhia, hitting infrastructure and homes ahead of a planned Christmas ceasefire. The strikes have resulted in at least 10 deaths.",
+      "deep_dive_audio_script": "In a grim development ahead of the proposed Christmas ceasefire, Russian forces have launched a series of ballistic missile attacks on Ukraine, targeting the capital city of Kyiv and the region of Zaporizhzhia. The strikes have caused significant damage to critical infrastructure and residential homes, resulting in at least ten confirmed deaths. The timing of these attacks has drawn sharp international condemnation, as they occurred just before the truce was scheduled to take effect. The strikes have once again highlighted the ongoing intensity of the conflict and the vulnerability of Ukrainian cities to long-range missile fire. Emergency services are currently working to clear the debris and provide assistance to those affected by the destruction. As the world watches, the prospects for a lasting ceasefire remain uncertain, with both sides continuing to engage in military operations that have devastating consequences for the civilian population and the country's infrastructure.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "‘Deeply alarmed’: US Jewish groups condemn anti-government protest violence in Israel - The Times of Israel",
+      "newsletter_summary": "US Jewish groups have expressed deep alarm following violence at anti-government protests in Israel. The riots, which followed a rally against the government, resulted in dozens of injuries and 45 arrests.",
+      "deep_dive_audio_script": "The political climate in Israel has reached a boiling point, with violence erupting at recent anti-government protests. US Jewish groups have expressed deep alarm over the situation, condemning the clashes that saw dozens of people injured and forty-five individuals arrested. The unrest followed a mass rally organized by opponents of the government, which quickly descended into riots on the streets. The incident has highlighted the deep divisions within Israeli society and has drawn international concern about the stability of the country's political institutions. Israeli President has met with key political figures, including Gadi Eisenkot and Benjamin Netanyahu, to call for calm and condemn the violence. As the government faces increasing pressure from both domestic protesters and international observers, the situation remains fluid. The incident has sparked a broader conversation about the state of democracy in Israel and the challenges of managing political dissent in a highly polarized environment.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNXptT004ZVJaS09TVm5jempETXZ1TnV2Y3pDeF9uY3ZQX3dncmpJdmRRaGllRTh4RGgzSmxBbWxDRTJYVFVUX21BS2V6SW5aVGdzMUNtQXhJTXM0ZVotdTdqcmhVU00zR205cXRkWXhtbjJNUW5MQ1o1NlZocVBvdUNLSTdGZDNtc3FycHRIcXpBaFl6dW1VdnFNTFd0ejBDTVFHMDhHOUp3bUxiZEZ0NE9aTdIBuAFBVV95cUxORWhuRVNlUjhyczN1a2MwcThsbW45cE5Pd1FUU1FJU2JTNG1FVFFTSTNud3FYVlJpUy1rY0tDRzJfZTRBSkNCZkhCRVJDU0ZqUzNSdE85X0RHdGF5V2pRbEVZTHFzY0d5OTlwSHIwbG93Y2NUdXg1UjdTTzltVHhoakZaTnF3c0VRbFZCSFdCaDNSZHE1LVRrOFB6S19kT3lTZHRlN2RTdE4xS1BjbGhPSG9sWnBSWjJE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut - Al Jazeera",
+      "newsletter_summary": "Hezbollah supporters have intensified anti-government protests in Beirut, blocking numerous roads across the city. The demonstrations have led to clashes, with at least one fatality reported, testing the group's influence over the Lebanese government.",
+      "deep_dive_audio_script": "Lebanon is facing a period of heightened instability as Hezbollah supporters step up their anti-government protests, blocking major roads throughout Beirut. The demonstrations, which are among the largest seen in the city, have led to nightly clashes and raised serious questions about the group's ongoing influence over the Lebanese government. At least one person has been killed in the unrest, further escalating tensions in an already fragile political landscape. The protests are being viewed as a direct challenge to the current administration's authority, with many observers questioning whether Hezbollah still holds the ultimate power in the country. The economic and political crisis in Lebanon has created a fertile ground for such dissent, and the situation remains highly unpredictable. As the government struggles to maintain order, the international community is closely monitoring the developments, concerned that the ongoing protests could lead to a broader collapse of state institutions.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjc3MnJBWDg0QjJfaTFmUFZhYUU4UkduX1lNd1p6YWZTTTZWSzZ1R3h0RTNySkRtZFZNcjdJTjF5TFo0VTJ6SWpQazhnTWRJOTFxMTE1eHlCckh1Q2ZlSlhwRE13NWZ2UTdEeFo5aHByM19rZnRydlNiQnRYQmdKWFcwdE5yV0pMM2NjZXhTWVp4Zi0zQXpzWHJJVmpyemvSAaQBQVVfeXFMT2o4Rk9rcjU5VkRYV0IxVmdwakxGMDhIVnh6VWFsLUx0cEdRREdIZFdDMlI5alRycTJndWpuXy1fMHRBeUxsTGxWdDhyTmtRR1R4WU14ZG5ZeHBoVTVZSmVaNDctb0pmdi1hQTYtbjhuVWdzcnVfdk5hWWNjOExxR1hVZTJ6cW90eVJIQVp2cEhEajdBek1UNGhmcWNZYmJZdE9ROW8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Mystery drone attack kills one Iraqi and three Iranians: What do we know? - Al Jazeera",
+      "newsletter_summary": "A mystery drone attack in Iraq has resulted in the deaths of one Iraqi and three Iranians. Iran has vowed a harsh response, while US forces have also conducted strikes against Iranian-backed militias in the region.",
+      "deep_dive_audio_script": "A mysterious drone attack in Iraq has left one Iraqi and three Iranians dead, triggering a wave of tension and promises of retaliation. Iran has publicly vowed a decisive and harsh response to what it describes as a terrorist assassination, while security officials in the country have promised revenge. The incident has further complicated the already volatile security situation in Iraq, where US forces have also recently launched strikes against Iranian-backed militias. The exact origin and intent behind the drone attack remain unclear, fueling speculation and increasing the risk of a broader conflict. As both sides trade accusations and threats, the international community is watching closely to see if this incident will lead to further military escalation. The situation underscores the complex and dangerous nature of the proxy conflicts currently playing out in the region, with the potential for sudden and violent developments that could have far-reaching consequences.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ3JmelZyVFB4VkdYRlJJMWNOWG1RZkFtVEd5RHEwV1FGQXFOVGNnaWFQS01lLTh6dWdXT29kN1BMU0R2ZzNyN2NWaG51R1lCVS02bkc2SWhzc0RJZDdpdmVIb1hJejlvTEtRSlkzMWR2ZUk1R3ZwS2tuSHhhdl9iZE0zU0hCRkdEbGxsNzhYd2ZSOXBLRnBNZlBHSlNkQk5ybmtXWVA0UVlwb2o1RlpHTUZKY9IBuAFBVV95cUxNeHpwdVFqelExaVVoVTVtc1liN0J3SDRZdTZEZEZrN21wZk5zckFfMERCODE4X0x5QkdyeWhFVVZDbzdHQ1VHaWt0X3JzUHctNmFnaG1FdEIxUlZIdC1ibnRuM0JaMmRFNVdOXzBURlFEbnlfUDktTW9QbFdrSWdIOHhTa1hqTEdZb0wxNlVHekM4amx0alhVQjRHbXR5MEJnWDg4UVFYU25weXBmODhFWHpMSnpadXBi?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iran undergoes another shutdown amid energy woes, flu outbreak - Al Jazeera",
+      "newsletter_summary": "Iran has ordered a nationwide shutdown of government offices due to severe natural gas shortages and a flu outbreak. This marks the third such shutdown in a month, highlighting the country's ongoing energy and public health challenges.",
+      "deep_dive_audio_script": "Iran is grappling with a deepening crisis as it undergoes its third nationwide shutdown of government offices in just one month. The closures are being driven by a combination of severe natural gas shortages and a widespread flu outbreak, which have put significant strain on the country's infrastructure and public health system. The government's decision to shut down offices is an attempt to conserve energy and manage the impact of the shortages, but it has also highlighted the broader challenges facing the nation. The situation has drawn international attention, with some foreign officials even commenting on the energy woes. As the country navigates these difficulties, the public is facing increasing pressure, with many expressing frustration over the recurring shutdowns and the lack of a long-term solution to the energy crisis. The combination of health and energy issues continues to test the resilience of the Iranian state and its ability to provide basic services to its citizens.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3VFMVREREVsWUdvUUhHSzlnOHJ4QWY5T0lmTGxybHMtUktmbkJNSE4yYmpYdWI0cFAtRlduWmIyLUFHajdEbkNTQTdVNXU3NGZDbUxHa2Zzd1lWWHRjNE5VUERWckItNHN0SWhUbzdPTk54VzN0V3BLbVJCbkhycmpZVVc4Q19ubzE1aXRla0xVN2FxRFdoanU3bWF1VmI0Z21ha01n0gGrAUFVX3lxTE0zc2ZMT2VBMnA2MzdQYV9pUm1uc0ZCcER6QW1WTEk1VjZOelVxU3R4b01ZUHpyLWN2Yzh5LWlBdVJkZmJZdkc3cGRMUzc5cW9ZYmVQdHkyZVhoZEQtRFViV1FKM1pJTGU4VUZHbFZ0WVJra0E5RU1LUWNsdHNEeEdydVEyZGl5MFhERm9nMHI2SkFhZ19CUEhra1BGeHh3Z1RIYUlkWno3Zy1JVQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Nvidia chips found in Iranian drones used to attack US forces: Report - Moneycontrol.com",
+      "newsletter_summary": "Investigative reports reveal that advanced Nvidia microchips were discovered inside Iranian drones used in attacks against American forces in the Middle East. The findings raise serious regulatory concerns regarding global export controls and how sensitive American semiconductor technology bypassed trade sanctions to reach Tehran.",
+      "deep_dive_audio_script": "Investigative reports have revealed a startling security breach, showing that advanced semiconductor chips designed by Nvidia were discovered inside Iranian drones used in recent military attacks against American forces across the Middle East. Experts note that these microprocessors, normally restricted by strict international export controls, somehow bypassed global trade barriers to power foreign military hardware. This discovery has triggered urgent investigations by regulatory authorities in Washington to map out complex supply chain loopholes and third party distributors that allowed sensitive American technology to reach Tehran, posing a significant challenge to future export enforcement policies.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZGw5cTc4ZTNCV01GMFUtLWFGckFwTWtfaWR2ZThzQmhHeWRZM3NKZ05pR0FIaG1EWHFvUTd0V29HeUdrMnhkelR2Mi1fMlhESEVZT0lpUEIwM0tRRkJPZ2tvT2V4SVQwWEpTbVpfbDZldjJYX2w5VFJlLUNoS1BrX1pjQmZNU2Q1UzJydS1mcXVpbnkwM2k3NmRJR3BScGVGMzEzMDlwMmY0VUlwSWRNb2EtUGtBaGhXdnJxanhsTEFtdjjSAcgBQVVfeXFMUC16cXUzSmVPZGVkS2RibWQ3TFE3bUhoUjVoWEljczBsVkpOeFh5RHBPbW9pU0NpTi1FbC1zSFZteG5ObXIzeVlPNEZZREdlb2x6cmZKUmZMTnNSR21BSEdrOWFabUtpTjVGVGpkU2NvdGZrWnZTeXdPM3M5eXpFNWZCTzdaSW1wSXBEMFdQM0dkNXlTNWxSbkMzeVpEMUdOX05oWXlyM3RUa3ZfV0NIZVBYN2FBTFI4Z3RsdjEzOXNkalg5Q0J0T2s?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 15
+  "new_stories_count": 21
 }
