@@ -1,0 +1,175 @@
+{
+  "date_iso": "2026-12-23",
+  "date_label": "December 23, 2026",
+  "edition_tagline": "Global geopolitical shifts, major trade and tech breakthroughs, and key domestic developments dominate today's headlines.",
+  "master_briefing_script": "Good morning, and welcome to your daily news briefing for December twenty-third, twenty twenty-six. We begin in Florida, where Israeli official Eisenkot praised Donald Trump as the best friend of Israel after their Mar-a-Lago meeting, with Trump confirming no immediate plans for military action against Iran. In Bangladesh, former Prime Minister Sheikh Hasina plans a return, prompting roughly one hundred Awami League leaders to book Dhaka flights between December twenty-fifth and twenty-seventh. West Bengal faces intense scrutiny following a coal mine disaster, while families clash with the government over rescue and compensation delays. On the economic front, India celebrated major trade breakthroughs this year, securing strategic bargains while safeguarding sensitive domestic agriculture products. Prime Minister Narendra Modi launched the CM Kamal Yojana in Varanasi, transferring ten thousand rupees directly to beneficiaries while highlighting the self-reliance of Nari Shakti. Parliament saw fierce disruptions as Mallikarjun Kharge mounted an unprecedented attack on the Rajya Sabha chair, drawing strong condemnation from the treasury benches. Meanwhile, the Lok Sabha passed Supplementary Demands for Grants, authorizing an extra one lakh ten thousand crore rupees in spending. The Gauhati High Court sharply criticized the farcical functioning of the Assam Foreigners Tribunal system, ordering an urgent judicial review. Prime Minister Modi also hit out at the Samajwadi Party during a Varanasi rally, renewing his jungle raj charges over past security lapses. In Eastern Europe, Ukrainian President Zelenskyy showcased a successful FP-7 missile strike on Russian targets, while the death toll in mysterious Serbian munitions plant blasts rose to twenty as Russia denied involvement. In the Gulf, escalating tensions saw several merchant tankers hit, including vessels carrying Indian crew members. The US House unanimously passed a chip export control bill, signaling tighter restrictions aimed at China with major implications for global technology supply chains. In aerospace, Elon Musk’s SpaceX achieved a historic milestone by catching both the Starship and Super Heavy booster rockets upon reentry. Finally, West Bengal’s Singur is officially back on the industrial map as the JSW Group steps in with a forty-five thousand crore rupee investment for an electric vehicle plant and integrated township.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "‘Best friend of Israel’: Eisenkot praises Trump after first meeting at Mar-a-Lago - The Times of India",
+      "newsletter_summary": "Israeli official Eisenkot praised Donald Trump as the best friend of Israel following their initial meeting at Mar-a-Lago. During the discussions, Trump stated that the United States has no immediate plans for new military action against Iran. The meeting underscores ongoing diplomatic alignments between US leadership and Israeli defense strategists.",
+      "deep_dive_audio_script": "Good morning. Israeli official Eisenkot recently met with Donald Trump at Mar-a-Lago, walking away with high praise for the American leader whom he described as the absolute best friend of Israel. During their extensive talks, Trump clarified that Washington currently holds no immediate plans for new military action against Iran, easing some regional tensions for the time being. The high-profile encounter highlights close bilateral coordination regarding Middle Eastern security, even as Israeli officials debate the long-term viability of aerial campaigns against Iranian infrastructure. Analysts are closely watching how this burgeoning strategic partnership will influence upcoming defense policies across the region.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcHJmUUxfWEdrNTUwMHNFME05QWdHOWVWdzF0cFc0TnNYYTMySEszYXJKRDFWdXZnYjlmWDUwMndrWkRjbkg2bVpnV3NxTkhyZzU1UVlFUDNrNjljeGdZVVJ0N0tpYkdkNkJfRHE3MEhYcDJEMmt6TzZYcDlLUUNNaHVobmJnQWlCN2kyanF6MlkyR3VkT21NTFk0UDlGRXU1SHhoa0Y1TU1lWkN0QW5qSjBKZml4V2pRVUU4TWpFbVBzUl9OeHU1WVFDVnNJWGRybU1jWS16RVhjM2Qzb21Gc3pHTE9qeDJRb2RyUldFVQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Sheikh Hasina plans return to Bangladesh, around 100 Awami League leaders book flights for Dhaka between Dec 25-27 - ANI News",
+      "newsletter_summary": "Former Bangladesh Prime Minister Sheikh Hasina has announced plans to return to the country. Around one hundred Awami League leaders have booked flights to Dhaka between December 25 and 27. The move comes amid ongoing political unrest and diplomatic calls for restraint following recent deadly clashes.",
+      "deep_dive_audio_script": "Former Bangladesh Prime Minister Sheikh Hasina is preparing to return home, triggering a flurry of travel bookings among her political allies. Approximately one hundred senior Awami League leaders have already secured flights to Dhaka scheduled between December twenty-fifth and twenty-seventh. This planned homecoming arrives amid a backdrop of severe political unrest and recent deadly clashes that have kept regional security agencies on high alert. Neighboring countries have urged utmost restraint as political stakeholders navigate this volatile transition period in the capital.",
+      "source_name": "ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYVVFRFNCQk5kaVcyWl84VG5uMFdqOWZZM0ljOEpaeTJkNUN6MzhjNjBTYXZhd3NIX2pLMndDM1N6SUpFUHljZDY3S1hLWEdwaFc5RHE5MTY3dEwtdG05ckdGWGRVN2t4VjF2eTJERGg1M1dwTHg5S0FiRjJWZUt0cmIyZUhYRThaYV9lTGMzOWItM3ZabURNYnZoRUh4ZGlN0WNObHJkc05vWTg1SmI4cXJxZnRqb0JLRXhaYm9qTzZFSjdpVERUXzVaWWtlZVNXRlhwbkxxQlJLLUVybFNXRlJJeTRmb051akx2ZVRjZUs1OVVKXzFOdDNBZFpUbjg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "India’s coal mine disaster: Families clash with government over delays - Al Jazeera",
+      "newsletter_summary": "Families of victims in a recent Indian coal mine disaster have clashed with government officials over rescue and relief delays. Protesters demanded better safety standards and opposed privatization moves in the sector. Authorities have since pledged permanent employment compensation to next of kin following local protests.",
+      "deep_dive_audio_script": "Tensions boiled over following a devastating coal mine disaster in India, as grieving families clashed directly with government officials over perceived delays in rescue and relief operations. Coal workers and relatives staged angry protests demanding strict adherence to mine safety protocols and a complete halt to ongoing privatization efforts in the state-run sector. Opposition leaders have aggressively questioned authorities regarding accountability for the miners' deaths. In response to the intense demonstrations, the Eastern Coalfields Limited pledged permanent employment to the families of the victims to defuse the volatile situation.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ092MWxOeExlaE1nOFFXTGtoalgzVjBlclJjNERMSnJaczF6OGJ5dEFsMnBabmdCX29FOWFSdF9DS3FmUEhqVEk1S3d3cGpjNTM4Y0RUdjBuR3hIQWJaTkZ1d1c5SkRINUFUTVJuTEtlbEhvZFJoSy1jOHFqZzFxdzVUVTNaZ1Bud3BRN1d5XzRCNTRmMXhHUUxWQWlucl92NjNtVWhRWHJNOVNqN0syOG9BSdIBuAFBVV95cUxNZlFWRm5iZ0dUajNwWm9VTzJBNThnZFhfRnBKYjRyTlU0RWtpTU5ULXpEZUZCanN6UTlGOFZ2SG81ZDkzMlQxc3c3RVh4QnM5ckRENWxpTVdFd29aYWhpdHJvdjM3YWRhY3FDV3RYcWhENzRtM3NWOEoxSng0TC1ESE5jeTEwMFk1QW1YTm9OSUVpQmphQlpjNUw5SE5OS3hnczNvc0ttYU5sMFFDcWx4OTl1V3phM0w3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "The year India struck big bargains: What its biggest trade breakthroughs bring to the table - The Times of India",
+      "newsletter_summary": "India concluded several high-profile international trade deals over the past year aimed at boosting manufacturing and exports. External Affairs Minister S. Jaishankar highlighted that these agreements successfully safeguard sensitive domestic agriculture products. The strategic bargains are designed to drive long-term foreign investment into key industrial sectors.",
+      "deep_dive_audio_script": "India has capped off a remarkable year of international diplomacy by securing several major trade breakthroughs across multiple continents. External Affairs Minister S. Jaishankar emphasized in a recent parliamentary statement that these newly minted agreements were negotiated strictly on Indian terms, ensuring that sensitive domestic agriculture products remain fully safeguarded. The overarching strategy is designed to catapult domestic manufacturing capabilities, expand export volumes, and attract substantial foreign direct investment. Economists note that these comprehensive trade pacts will significantly reshape India's commercial footprint on the global stage as the nation enters the new year.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUGdhVDJXN0hBYnlNbzJKbnJteDhWa2p5MFBLMXNBWUhLSldnSTQ1SmN1clozTGhHbXFsQ0ROVWJYeE51X1dMTmhlZlU0NDR5cTU5a0M3d2tSR1NZOF9hSVdHTmFnbTBCZzNIWTQ2eWdVbXV0ZG9ndU5qYmhScmJENTdoTl9XZjV6Y3lkaEF0SEdxQzdEbjBBcFVtYk1NNVdKWkNsRzFHYW5iSTcxY1A5QWNWS21LSWVNZmgybUJ3RS1TWGVfT1dGdjJZNV9aREU0STJ2OWxfb2JRTWZlLTB0MlEyaERJT3VTN1N5Q2NvTXdRbDU0NWM4RHUyRHRfWnlIUzZBaWJtQVhyRl81djUxdUd0LXEzbmkt?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "CM Kamal Yojana: How to check online if ₹10,000 credited to your account? Step by step guide as PM Modi transfers money - Livemint",
+      "newsletter_summary": "Prime Minister Narendra Modi transferred funds under the newly launched CM Kamal Yojana, providing financial support to beneficiaries. The program highlights the economic self-reliance of women under the Nari Shakti initiative. Opposition parties have criticized the payout amount, questioning its sufficiency against past economic hardships.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi formally rolled out the CM Kamal Yojana during a high-profile public event in Varanasi, directly transferring ten thousand rupees to eligible bank accounts. The government positioned the ambitious welfare scheme as a major celebration of the self-reliance and empowerment of Nari Shakti across the region. Beneficiaries can now easily check their account status online using a dedicated step-by-step portal guide provided by financial authorities. However, the rollout has also sparked political friction, with opposition leaders questioning whether a ten thousand rupee payout adequately compensates families for years of prior economic suffering.",
+      "source_name": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNTVAydmpQV3liXzVobXhrOGtXcHZJVElsN0FfSzRCZGlVRm9oUXIzRkRtV01USUViV2ZqUm5kQVE5aXVFWVJXZFlzNkNhVmZHQ0VyQlBjSUZpX0k0QlN4cE9ONjBPLWVxSjlEMGtkd3ozU09JRzNCVzNOMjNWRkdTdnpobHp6eW81TTFoVlpRbmRaWHllRjJJUE1JRFM3WnVrMzlsUkVNbkRsd2NYaDNYTXRBREtfcm9OYmFlZG1YeDZ1Ml9hQjFEem9GdGtra2I5NXRrR0tJTmtyUkdWWllQYUFFeTlOYzZMMllZOGpGZTRDalZucmltU1dqR3hPNmhIVGJZWTA2czRYZ1h2NzRqTTBB0gGXAkFVX3lxTFBmUXpEMGp4OXpMTlhZbjZtZ04wdW5sbHZCU0syQ0RhM01GX0JYT1U2YzRTczRLZzk0RE8xRDdGNEs5OW1zRC05V3dDdGE0X1RvSjhRdHJDdXVpSjN5Ykszb2JYSUNKMUNnMmNsdDZUX05qZHRXYVRGRkdnNXhkLUExR0RlbHhuLVRDZ1V4YTRUSllCWncwdjVCc2dJWEhSd1V1VnBsb2poTUVWem9mQzlBLUtNYWZMWmdaTWlsNk9IZnBZWmJHTUZMU0tUVFY4OUd3V29iZTFTTXJKMnlLTzU5VFZ1bVZTYlZ2Qm5IMHFoZl9ZUFlQVVJqT2dSdHEwaUhrZmFmcDZCbmFCbHR2LU1HTEtyQy1sZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Kharge mounts unprecedented attack on Rajya Sabha chair, draws fire - The Times of India",
+      "newsletter_summary": "Opposition leader Mallikarjun Kharge launched a sharp attack against the Rajya Sabha Chairman during parliamentary proceedings. Treasury benches strongly condemned the remarks, accusing the opposition of disrupting democratic decorum. The standoff erupted as legislators debated crucial tribal rights and land ownership issues.",
+      "deep_dive_audio_script": "Parliamentary decorum reached a boiling point during the winter session as opposition leader Mallikarjun Kharge mounted an unprecedented verbal attack on the Rajya Sabha chair. Kharge alleged that the presiding chairman occasionally acts in alignment with partisan interests, triggering immediate and fierce protests from treasury ministers led by JP Nadda. The chaotic standoff occurred as the house attempted to debate pressing matters regarding tribal rights under the banner of Jal, Jungle, and Zameen. Senior ministers condemned the remarks as a direct assault on constitutional institutions, deepening the political stalemate in the upper house.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVXhQX24zVWhBSXc1NnlCemM2MWlGbFFuUnFZVU10UHVLa3l1RXFuTXJheElrRldsZG50czNYSzl1NElZdUJHckR0UFV5bDhIa0FBd1hFNjVQbUJ4ZmVsZmpLa2dNSFM4NS1FazBXWmFsbUttcWVySkhVZlluYVJnTmlZcjR4bGxzRmZqXzdKWEJ3VlhTVlo4U1NEUTg1STREaUZ2cXRBekVBQ01EN1h3WjFsNVVNaXB2a0YyRjEtdFR1T05SU3lyS1NMb09BX0U?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Gauhati High Court flags 'farcical' functioning of Assam Foreigners Tribunal system - Bar and Bench",
+      "newsletter_summary": "The Gauhati High Court sharply criticized the operational integrity of the Assam Foreigners Tribunal system. The bench flagged fabricated evidence in citizenship cases and labeled the tribunal's functioning as farcical. A comprehensive judicial review has been ordered to overhaul current adjudication procedures.",
+      "deep_dive_audio_script": "The Gauhati High Court has issued a scathing critique of the Assam Foreigners Tribunal system, explicitly condemning its daily operations as farcical. The high-court bench pulled up tribunal authorities for manufacturing incriminating evidence to wrongly declare a local woman an illegal immigrant, setting aside previous arbitrary orders. Legal experts have long voiced concerns over inconsistent tribunal rulings, prompting the judiciary to step in with mandates for an immediate operational review. The ruling is expected to impact thousands of pending nationality verification cases across the northeastern state significantly.",
+      "source_name": "Bar and Bench",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOelJSRVF3YW5JOWV0MDZhMUVwTnlkbWJsbEdKa0JPUW1MSnZIbk1ReGRkTHBmM1RTV2psZWtVLTN6c2hJMWcxY3QyZUp4YWs5NGdMWHByTnZKU2c3NG1PZkFvaGlhYVg2N3RFYURPZW5IV0dabEVLU3VnSXRFdWQ4ZWF5U2NaYS02UUd2Y2s3VkRGc2FfS0phMEQ3NEh0LVpHRW1STy1mVWZ4UzlEVzR6XzBGODZzU2VtYnd2VVR1SmZhX3PSAdABQVVfeXFMTkdTTjBBYXY1ZzhPVVdIX1B4ZTVCM1dkRDJSRENhcFZQM0ZtLTltVVc2VFdsMVBYQnpxUS1PYS1pbllCRENFcm1vQVY2SWhSdzJKNTBsc0FYcVB5Um0ydndHMVdLX1BadGtMRWlsUjk3S3lKNjFZVnNoc2ROU2g0MUJVbmQyczNRcG9XZ3RmeDRjendHVHk3WnZoRnhNNk5iclZTNl9mMDNyUWxRbzBzeGgtZnZPVWUwU0lSM2dJTFNUNGtZWlhOR3k0Z1lpYWFWMw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "HIGHLIGHTS | Winter Session Day 2: LS passes Supplementary Demands for Grants, authorises extra Rs 1.10 lakh cr spending - The New Indian Express",
+      "newsletter_summary": "The Lok Sabha passed the Supplementary Demands for Grants on the second day of the winter session, authorizing an additional one lakh ten thousand crore rupees in spending. Parliament also agreed to schedule a dedicated tribal issues debate to resolve ongoing opposition logjams. The financial approval covers key developmental outlays across central ministries.",
+      "deep_dive_audio_script": "During the second day of Parliament's winter session, the Lok Sabha successfully passed the Supplementary Demands for Grants, authorizing an extra one lakh ten thousand crore rupees in government spending. The legislative proceedings also saw a breakthrough in the ongoing stalemate, with the government agreeing to a full debate on crucial tribal issues requested by the opposition. Lawmakers debated various budgetary allocations aimed at bolstering welfare infrastructure and developmental projects across the country. Financial analysts note that the supplementary funding will support key executing ministries through the remainder of the fiscal year.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZE9sY3Z6V2ZHRE5icjR2SjBQTlZ0LUQ1VDEyQmNCRkExc252VHJVVjNpb1BoT2NncndJTnNpRlowYklfM3FYZndmcTZXTTYzT2duZ2plY1pPMEJFcmliQkcwcWE5NG9YLTJGa3RpQkdzRzVMRVZ2cDBIczRQRmdDUHpha3IxRWN6Ym85MlpNckFlZzhNZ1ZXZEtn0gGnAUFVX3lxTE1zbVJkeVdKbzQtZ2lxQlRkSFRHREIwSURsRTkwNFV0SVdYa29rRzN6dmcxTHB5aGZRRTRDenR2cXB1STZDSjlvXzBJd3lHb1dHMG01S0pKMTZDRTF3b054T1QwMWJZaHRxVTdoUTRXSFEyODBwbkFEYzR2U0RoaVR5bDZTTGFqdUNLUWc4eFZYMFBBbjMzV09TdVpMVVFld05HNFJSSy1N?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "‘SP’s rule was a dark time for daughters’: PM Modi renews ‘jungle raj’ charge at Varanasi rally | India News - Hindustan Times",
+      "newsletter_summary": "Prime Minister Narendra Modi launched a scathing attack on the Samajwadi Party during a political rally in Varanasi. He accused past administrations of presiding over a dark era of lawlessness and compromised women's safety. Modi also praised Chief Minister Yogi Adityanath for expanding local medical and healthcare infrastructure.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi intensified his pre-poll campaign rhetoric during a massive rally in Varanasi, labeling previous Samajwadi Party governance as a dark time for daughters. He renewed familiar jungle raj charges, emphasizing that the state suffered from rampant lawlessness and compromised public safety before the current administration took charge. Turning to health infrastructure, Modi lauded Chief Minister Yogi Adityanath for aggressively expanding medical facilities, noting that the total number of medical colleges in Uttar Pradesh has climbed to ninety-four. The political address sets a sharp tone for upcoming electoral battles in the heartland state.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUi1SSHpzb2lia3pudW1HaV9Ba1ZkOTZ1aHlYTjlTUWVXSk0teU16NXphYy1TZWF0LW1Cb2JKUkZKOVdYT2tnWUQzRF80eTF2al84VmU1Y0Q3dVZYNGozNnVBb2tqMlNqUDZEZEZtS1dpczRUaXpuS3hHV3J5VnVTM3BKOTFsQkU3TG9ZYjJkNVNFbmIxUEZlN2ZGQlNPR3E0aW5QLTl5ZnBYYUFfckpIRUxpVU9paXliTUdOeDFnbW8xMUlOdjA4YmtwUHVPa3NHa1FXOVM3bnkzSG5DbnFDZXA3Zm5sOS16ZWF6YjZsQXNiUTAwTU9CUHZ3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Zelenskyy shares video of '100% effective' FP-7 missile strike on Russian target; why it's important - The Times of India",
+      "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy released footage showcasing a precision strike by the FP-7 missile system against a Russian military target. Ukrainian officials hailed the weapon as highly effective in countering entrenched enemy positions. Military analysts are evaluating the strategic impact of these advanced domestic munitions on the frontline.",
+      "deep_dive_audio_script": "Ukrainian President Volodymyr Zelenskyy has shared verified video footage demonstrating what he termed a one hundred percent effective strike by the FP-7 missile system on a designated Russian military target. Defense officials in Kyiv emphasized that the successful deployment highlights the growing precision and operational readiness of domestically developed strike capabilities. Military analysts are closely examining the footage to assess how these advanced munitions are altering tactical calculations along active frontline sectors. The release comes as both sides continue heavy aerial exchanges in the protracted conflict.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWUpoMjVOVnBtZktya1VnRG4xMHI2cVhYM1hwb1dpVjFLc2gzSWZNakZucmxRT2ktb3RVMjVwblJKVzJ4d3RDNXUtSHktUzdackQ0ajNnUzgySmhNeHFfNXZnVlpYVlgtc2dReUE4WmxHZEhRcTJzLUlHSDlER3Y0ckhDZFRlXzNZYV9nWFl3TWo5TlZiQmlJYWFfcDNoT1UzRHp5clpBb0hlbFhRSVREMGhVYjFNdGlNTnVxS3pCS3BqTGE3MHV5RTh4VGlubG5CVVo0TmxHVXczZU96NGZuSFhBeEdTRmJCQmJ5UVRPRG01QlVlQ2dnbl9JZjhPbzAyOEFiMzFpS1NfUHc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Death toll in Serbia blasts rises to 20 as Russia denies involvement - Al Jazeera",
+      "newsletter_summary": "The death toll following massive explosions at a Serbian munitions factory has climbed to twenty victims. International investigators are probing the incident amid allegations that drones may have ignited the facility. Russia has strongly denied any involvement in the deadly blasts.",
+      "deep_dive_audio_script": "The tragic death toll resulting from devastating blasts at a Serbian munitions factory has now risen to twenty people. European Union investigators are dispatching teams to the site to determine the exact cause of the explosions, following preliminary intelligence suggestions that hostile drones may have targeted the facility. While foreign observers and local reports examine potential external links, Moscow has vehemently denied any involvement in the incident. The disaster has prompted urgent security reviews across defense manufacturing installations throughout the broader Balkan region.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOXy1XbnZOc25IWC1Ic0JjU3doWWFYVGJwdzRIQXZ1d1k0N0NscXZMeFY4bWdKNXhMaFJFTWhyLThLZnRPcnhtdGE3Q25rWFN2bS1aSmRpbTM2bXVwX2pISmNnM25WNS1QTnFucjBfNVgtOHJNWkY1SnZGeWpicW5aWHBNMHhXbDl2V2FybUtYMWNRUGNxUV85LUNfbkJycXFHdUc1c1BidEJZUlotRUtZ0gG0AUFVX3lxTE5yYkNZSFhsOTJSRWo3MDA4a0d1UF9MNm93aFJNTzVuTkFJN2ZodmFqZ0J5TjgwOE9lMzlNQmdQWVNLSTROM294aEwyMlUxT0VvQURRSmFzM3EyOURRVHFNMzBHNnd4SEFveWVTSVZNcFpIOUxjNVhMZU1IM1ROUE5MOGxuQW41cWxCRmpPTnRUVkVkbzYtdVhjNlF6VmhBTDE3MzJnbnZxd1MxNENHaVR6bXE0Tg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Several tankers hit off Iraq and UAE in latest Gulf escalation - Reuters",
+      "newsletter_summary": "Multiple commercial oil and gas tankers were struck by projectiles off the coasts of Iraq and the UAE. The attacks affected vessels carrying international crews, including Indian seafarers, though no casualties were reported. Maritime authorities have raised security alert levels across key shipping lanes in the Persian Gulf.",
+      "deep_dive_audio_script": "Maritime security in the Middle East has hit a critical juncture after several commercial tankers were struck by unidentified projectiles off the coasts of Iraq and the United Arab Emirates. Officials confirmed that an LPG tanker carrying Indian seafarers was among the vessels hit in the Strait of Hormuz, though thankfully no injuries or major environmental spills were reported among the crews. Shipping authorities and port operators have immediately elevated threat levels across vital Gulf trade corridors. Governments are monitoring the unfolding situation closely to ensure the safety of international merchant shipping personnel traversing the region.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "US House passes chip bill 331-0: What Trump's China crackdown means for India - The Times of India",
+      "newsletter_summary": "The US House overwhelmingly passed a major semiconductor export control bill by a vote of 331 to 0. The bipartisan legislation aims to tighten tech restrictions against China and protect advanced supply chains. Industry observers are analyzing how these sweeping rules will impact technology manufacturing ecosystems in India.",
+      "deep_dive_audio_script": "The United States House of Representatives has unanimously passed a sweeping semiconductor export control bill with a decisive three hundred thirty-one to zero vote. The bipartisan legislation aims to enforce a stringent technological crackdown directed primarily at China's advanced manufacturing and artificial intelligence sectors. International trade experts are currently examining what these rigorous export barriers mean for India's growing ambitions in the global electronics and semiconductor supply chain. Meanwhile, foreign governments and domestic industry bodies across Asia are reviewing the potential ripple effects on high-tech commerce.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdFJsdFEyS3RvbVNzTUZLR1hTZFY2RktIQXNjdUFPREh4ZURCNW1FajFiVnd1S1lZcGh3b0E0SVBpRDJGSlZRWmhkQkZWcnRad0lKTGxZQmgwckdtaTA2T1BLaUpETzNXZHJUSzE0ZEw5UW51WnVxV1l5dVRNRVBMMkIySGM5RHJ1SDJwX0FIYjZpS3RDZnBrMlZfWExqVXg2MHRZNTlBc1lCT20ybm92ODZJY3hwZXdTVmQ3ejIwSWE4TUNhV0dJZjFoM0JFZWRidnhLdXpraTNMdXpEV0ZvRTdvMmE4enpjbk5uYkplQlZVclXSAfgBQVVfeXFMTkNDaXJTOTVVb2tIbG9VZDM0a1VyWFpZbnNmS2RJcXVmM1VGX1RBeWhGZlFwVm9WS2UxSjdISkxNeXFXbkFkMF9IU0xwSko0TVFRMDh3QVpxT2YyWW91cWNfY2thSDlGVlZVNVpIc1FmQjhpSk5SZzh0eG1adnlkWnJjODRaSTVvVjhNS3BfdTROaktTbm91ZHZHaVl5QW1vMFA0UFlLeEQ2RkpPODB0QnE1TEFYelVZTXpCS2VlQXU5dGFlRll2cUR4MWE4Z3p5aHNnZE1xRjdCOWtyYmIwdG5OY0ZNb3B4TWJPVEhEbncyT2l2TVhNSEw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Elon Musk's SpaceX makes history, catches both Starship and Super Heavy rocket - India Today",
+      "newsletter_summary": "Elon Musk's SpaceX achieved a historic aerospace milestone by successfully catching both the Starship spacecraft and Super Heavy booster. The precision tower catch was completed during the latest flight test without incident. The achievement marks a major leap toward fully operational, reusable heavy-lift rocketry.",
+      "deep_dive_audio_script": "Elon Musk's aerospace venture SpaceX has etched its name in history books by successfully executing a flawless dual tower catch of both the Starship spacecraft and the massive Super Heavy booster rocket. During the latest high-altitude test flight, robotic mechanical arms latched onto both returning stages upon atmospheric reentry with pinpoint accuracy. Space industry veterans have hailed the feat as a pivotal turning point that brings fully rapid reusability closer to reality. The successful double landing opens up unprecedented possibilities for interplanetary transport and heavy payload deployment.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRUI1cmtpREhIaXZwaHhHSUd3SnhucmdPb2ZrUnBPcWoxanROQXdILTdlZUVNdHdUbDBUQmFnUWxGRFA4azczM1hMbW9wYUhEMGFxdVEtbU1lVU9OSXZ2U0lVRjhXSzBOajNZLU93MDM0cnhLNjhpTmltT3FBUmx3emwtQ05ONFZTMzFEQzhDZHl5cUdway1iLUNSX3RMcmZ1LWstR25hQ0JSNWVxaHQtSEJ3ZFBLZFByeVUtWWpBNk1od3dNZEI4dUJRb1NNemdt?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Years After Tata Pullout, Singur To Get New EV Project, Integrated Township - NDTV",
+      "newsletter_summary": "West Bengal's Singur is set to host a major electric vehicle manufacturing hub and integrated township led by the JSW Group. The industrial project entails a massive forty-five thousand crore rupee investment in the region. State officials confirmed that land acquisition will be entirely voluntary rather than compulsory.",
+      "deep_dive_audio_script": "Years after a high-profile industrial pullout left the region economically stagnant, West Bengal's Singur is firmly back on the development map with a massive new electric vehicle project. The JSW Group has proposed a staggering forty-five thousand crore rupee investment to establish an advanced EV manufacturing hub and an integrated township. State Chief Minister Suvendu Adhikari assured the public that the necessary land will be directly purchased rather than forcibly acquired from farmers. Local leaders and industry analysts view the ambitious initiative as a transformative economic turning point for the local community.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmZvcHgyT1FvbHZFYzVHZzYyN29uZEl2QUVTSG54UGpyektQRVFoZzJpLXEtSzY5QkRwekdFbFI0YXYyb1lBNzJ2bVVMa3RJcVh4S1ExTGNyaGJ4ZzNGbzg2UGR0RVFFbkRiM1p3U0g5U3c5U2w3ZFh1eTY1dHlweTFFVkhqMlF5eHF2eEJRd3R1SnBXMlhIbElpazhmTG52cjgzZkVtTDVRc0l1QXBHcWdSSk3SAbwBQVVfeXFMUGROa2pIRG8yOFBWazFsWkswelVaVjdoLVdBLVB3U3FydFRJWmNSZzNMRGFCbWMtaEZuQ1J2NlFGbWNDX29UMUVOWHloQUN2QkJCbW1NNG9xWDhXaTJiaE1kYWFKX0dUS0I0M3MwRzdTOE9UYXJtN1RTeE8yQkl1VnRRQjZhNVFCSWdlRm9tcmZHaGM3UldiTkdvZWgxUUcwamQ1SGN2R3o4YWEtWU5yMzVEU3ljbHZoUkN6VVY?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 15
+}
