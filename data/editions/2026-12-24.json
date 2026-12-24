@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-24",
   "date_label": "December 24, 2026",
-  "edition_tagline": "Morning updates covering geopolitical developments, domestic political tensions, financial markets, and global travel disruptions.",
-  "master_briefing_script": "Good morning and welcome to your December 24 morning news briefing. We begin with former Bangladesh Prime Minister Sheikh Hasina planning to end her exile in India and return home on December twenty-sixth. In domestic politics, Samajwadi Party chief Akhilesh Yadav has cautioned Congress leader Priyanka Gandhi against labelling political allies as gaddars amid crucial seat-sharing talks for the Uttar Pradesh assembly elections. At the United Nations, the General Assembly has appointed Catherine Pollard as caretaker Secretary-General following a leadership deadlock. In cross-border security, Afghan forces have carried out airstrikes in Pakistan, escalating regional tensions. In Canada, immigration authorities have placed eleven thousand Indians on a deportation list amid a broader crackdown. In Singapore, an Indian bus driver was shot dead by police after a dramatic expressway rampage that injured twenty-one people. Back in India, dense fog has blanketed Delhi under an orange alert, severely disrupting flight operations and morning commutes. In Parliament, the Winter Session saw banking bills referred to a standing committee amid fierce opposition protests over proposed public sector bank reforms. Meanwhile, women members of Parliament felicitated Prime Minister Narendra Modi at an NDA meeting for the women reservation law and recent trade deals. In natural disasters, Nepal has declared hundreds of missing persons dead, bringing the total flood death toll to four thousand five hundred sixty-two. In Europe, Russia and Ukraine have begun a temporary two-day Christmas ceasefire following a day of heavy strikes. In security news, reports indicate an assassinated Iranian scientist previously led the country's covert chemical weapons program. On financial markets, Indian shares traded subdued as US inflation data reinforced interest rate hike bets. In corporate news, Carlsberg India shares registered a strong twenty percent listing premium after making their public market debut. In commodities, gold prices saw minor adjustments across various Indian cities, while silver hovered near fourteen-month lows. In banking security, financial institutions are tightening rules and reviewing one-click payouts following recent cyber scares. Globally, the United States and China have agreed to extend their trade truce by six months amidst ongoing discussions over chip export curbs. Finally, severe winter weather has severely disrupted holiday travel across the United States, delaying thousands of flights on the busiest travel day of the season.\n\nStarting our morning update with national security, Bangladesh Prime Minister Tarique Rahman addressed the Defence Services Command and Staff College graduation ceremony, emphasizing that his administration will make absolutely no compromise on national security while calling for heightened armed forces preparedness. Turning to international conflict, Russian strikes killed at least nineteen people across Ukraine just hours before a planned Christmas truce, drawing sharp condemnation from the European Union over mounting civilian casualties. Meanwhile, in Thailand, search and rescue operations have entered their third day for an Indian woman tourist who went missing during a scuba diving excursion off the Pattaya coast near Koh Sak.",
+  "edition_tagline": "Morning briefing covering global security, domestic developments, markets, and international trade.",
+  "master_briefing_script": "Good morning and welcome to your daily news briefing for December 24, 2026. We begin in northwestern Pakistan, where a tragic suicide bombing at a funeral ceremony in Khyber Pakhtunkhwa has claimed at least twelve lives and injured dozens more, drawing swift condemnation. In New Delhi, a horrifying domestic murder has shocked the capital as an airline manager allegedly beat his wife to death following protracted disputes over the birth of their twin daughters and household disagreements. Moving to Southeast Asia, an Indian bus driver was fatally shot by police in Singapore after a chaotic two-hour expressway rampage that left twenty-one people injured and forty-five vehicles damaged. In aviation news, Union Minister Ram Mohan Naidu has saluted flydubai Captain Smit Machchhar after his heroic actions were praised by Prime Minister Narendra Modi. On the economic front, India's Union Cabinet has approved two major railway projects worth eleven thousand two hundred twenty crores rupees in Odisha, alongside highway expansions. Meanwhile, SpaceX is facing a severe lawsuit filed by the mother of a twenty-four-year-old employee who allegedly died by suicide following eighty-hour workweeks and denied medical leave. In Thailand, the search for a missing thirty-one-year-old Indian tourist who disappeared during a scuba diving excursion off Pattaya has entered its crucial third day without a trace. In geopolitics, Israeli strategic affairs minister Ron Dermer and Eisenkot have returned following high-level US talks, reportedly aligning with Donald Trump on regional red lines concerning Iran. Domestic financial markets saw a sharp downturn today, with the Sensex plunging around eight hundred points and the Nifty slipping below twenty-five thousand three hundred, led by heavy losses in Tech Mahindra and BEL. In corporate strategy, Donald Trump's new review targeting white-collar job offshoring has placed India's massive Global Capability Centers, especially in Hyderabad, on high alert. To counter ongoing airspace closures over Pakistan, Air India has announced plans to significantly expand its international operations out of Mumbai. In infrastructure updates, Maharashtra Chief Minister Devendra Fadnavis has confirmed that Mumbai airport's Terminal 1 will not face total demolition at once, ensuring operational continuity. Maritime security updates confirm that two Indian seafarers are safe following a tanker attack off the coast of Oman. Looking broadly at the global landscape, a comprehensive review of twenty-six highlights ongoing geopolitical shifts, including conflicts in the Middle East and evolving trade dynamics. Finally, the United States and China have agreed to extend their crucial trade truce by six months, even as Beijing released a scathing annual report accusing Washington of persistent World Trade Organization violations.",
   "stories": [
     {
       "id": 1,
@@ -498,8 +498,184 @@
       "source_name": "NDTV",
       "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcnprc193cUlfZ0ZaaFQxdjZzbzRwd1JSeU1Nb1kwellGQUhDODhDa1A2c3NFSURiVEJtR0tQc0ozSGdwd3ZzVXN6Vkg5MGY0RVJEUmo3dm0ydFdCa25tYzdaYWpxWkVLd2JxV0ZFNWlNYk53WjlGcXhUZi0wZzRROUF6TVVhVGF5VmRHY3AzNGduaE1qbkkwRl80d2xhdnFWc3oxdV9ueURSVUlvbTJoRHJDd9IBuwFBVV95cUxOeEhycmEyc1Z0QTB5X1dLWWg3Rld6Y0syVENwSUNobTJzUTRJRE1RMW9jVW1MZ0sxQzFhMk9Mb1k1QkVzc05FZE9LTDBtMWxPVUpfdW1VTk83VjI3MnVWYlBPbXpraWVkVi1yMFptbHlibDlnRDlIa0doYXU4NlRJX1dVSk9pd2ZXWE5xYlJhREN1OUZwQVJSdnl3VWxpTk12VFZSZnh5alpmb2JqakxDejNYaG91TjRMNmlJ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan - Al Jazeera",
+      "newsletter_summary": "At least 12 people were killed and over 30 others injured in a suicide bomb blast during a funeral ceremony in northwestern Pakistan's Khyber Pakhtunkhwa province. Police and rescue officials confirmed the high casualty toll as emergency services rushed the wounded to nearby hospitals.",
+      "deep_dive_audio_script": "A devastating suicide bombing struck a funeral ceremony in northwestern Pakistan's Khyber Pakhtunkhwa province, leaving at least twelve people dead and over thirty others injured. Security forces and rescue teams rushed to the site immediately following the blast to transport victims to nearby medical facilities. Local authorities have cordoned off the area as investigations into the attack continue, highlighting ongoing security challenges in the region.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG1wRVlpdzJweXBYRlFKQnhRenk1ckdiTEc5cFNDTWp4VE9aMWU1WXB1REU1NGhWZHdCSVpnX0pfeUpmNzVZeWd2OFJOcms2ZGlGTXV0MzR1UF9Ld3pzWmtZa3NyT2p5MEZ4ZzZsZVVUeGUzdDJnN0hBZDlKTXBnekVnQ1NMY0MtMkJyTHBJTWhnOVBCSDZmVUpadFRjNVRWakk4eXNtVU8ybS1yQktrUFcxdm5OOXA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Fights over twin daughters, a diaper trigger: Delhi man hammers wife to death - The Indian Express",
+      "newsletter_summary": "An Air India manager in Delhi allegedly beat his wife to death following continuous marital discord and arguments over the birth of their twin daughters and daily chores. Family members alleged prolonged torture and abuse, leading to a police investigation into the tragic incident.",
+      "deep_dive_audio_script": "In a shocking incident in Delhi, an Air India manager allegedly battered his wife to death following a heated argument triggered by a diaper dispute and ongoing marital discord. Relatives of the victim have come forward alleging severe domestic abuse and continuous torture ever since the birth of their twin daughters. Police have registered a case and initiated a full inquiry into the tragic event.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQejBpUm44djRMUWV5eGN0UnlGV2d3RnVGeHJobUlMaHRnV0RaMll0YkpvWEtKcDRyTE5ETnVGd25SWTM0Y2dmRXNyd2F0cUVDbnlJTUFkajFZbFR3RmNrWWZJelRRYXlJVzRYQkEzZm9MQkpsRDM5cHJsZXhDcHpVcTlicDMxTVU3cmMwQmtJeFJwbDV5RE5YdGw3R2RLMHhxcXhxcndiWjFhQjJEa1dtTDQyc1lHUHRSa2FpZml5MF93X2xt0gHLAUFVX3lxTE9pZFZMOEJoLVZkWkNSLWxJTnU0aWlMdnc1elJjS05ZbVVKRVM5SGJyNjZCb1RRZHotdWJLa1l6bW5vTGhHeGRhaFk2emUxLUZOWElpMmJMM0ZfU3JyME9BUURfbmVua0dOSXI1TjVBTkZFMU9kX2JXYXlrYXZjVUxobGVxX3lVVDVlemo1ZXJBQ3FkSHIwTEMycTNoZjZQZFU5VVBIeDJ4RGVtVXA3ZjRCdmlSZFB3UDcwY09BSkE3cEJCRm9NalZNcEFF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Indian driver shot dead after 2-hour bus rampage in Singapore that injured 21 - India Today",
+      "newsletter_summary": "An Indian bus driver was shot dead by Singapore police after going on a dramatic two-hour expressway rampage where he rammed into 45 vehicles and injured 21 people. Authorities stated that lethal force was necessary to protect public safety after negotiations failed.",
+      "deep_dive_audio_script": "An Indian bus driver in Singapore was fatally shot by police after a dramatic two-hour expressway rampage that left twenty-one people injured and forty-five vehicles damaged. Law enforcement officials stated that the extreme measure of lethal force was required to halt the out-of-control vehicle and prioritize public safety. Investigations are currently underway to determine the motivations behind the erratic driving spree.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSzM1aU5EXzlSa0NHU3JxbUdONWNKSUZOcjQ5LVB3dTEtUS1DU3o5WjBxNEZnVWpQVVd1djZPcWN3eHpCbXd3Q0FTTUlIQlMyNEppVXBaOWdLMV9VbF9UcUE5YkpBLTNqZzBWeTFZZWpDam1FWEpBbXVMb1NHNWo5VHhNWWIxSFBOXzl2d0h0c0hDV0FDTXpoRGdMaER1REFrNTRiVFBxUWRBSHBJZWFJcmFSSkhIN1pXQWJJc0Q4UURULW1TSWdOSHlWdi1CZnJlbUhUQw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "\"Proud moment for entire aviation fraternity\": Ram Mohan Naidu salutes Capt Smit Machchhar after meeting with PM Modi - ANI News",
+      "newsletter_summary": "Civil Aviation Minister Ram Mohan Naidu praised flydubai Captain Smit Machchhar following his meeting with Prime Minister Narendra Modi. The meeting celebrated the pilot's extraordinary courage and presence of mind during a critical mid-air situation.",
+      "deep_dive_audio_script": "Civil Aviation Minister Ram Mohan Naidu has expressed immense pride, saluting flydubai Captain Smit Machchhar after the pilot met with Prime Minister Narendra Modi in New Delhi. The high-profile meeting honored Captain Machchhar for his exemplary courage and quick thinking during a demanding aviation emergency. Leaders across the sector hailed his professionalism as a shining example for the entire global fraternity.",
+      "source_name": "ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOGNFcGRNa0xQSndVOWVsUmg1U3E4cXRPblU3eENGdnBENVI1SEZ5cGtkNmg2bkU1RzBscVZKREFoaWN3UWM3bDRBdVdqWXdjUVVKWDRBeWpSeElUdnI5YnBCcUxSNHdOd2FqNHNXWVVNeUEwWjNnQ1dJdHNpUXZMWnRNSDMtb0dneWNrVFpPbWtqaUNZcldmdjlaRk9sYU1fNTZRUWFnWmJoVmpscmxUcVpLZE11ZEg3QlZaanVkeFhyNWgxVndaZW5CR0o1bXFOaFYtNlMyYUJ5TEczQ29TWjJydkdfdDRtUm9WQktrVFljNWI2SVZ6WkpodVBoME0yUWNyWkUtNks2S2M?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Cabinet approves two railway projects worth Rs 11,220 crore: Ashwini Vaishnaw - Moneycontrol.com",
+      "newsletter_summary": "The Union Cabinet approved two major railway projects in Odisha valued at eleven thousand two hundred twenty crores rupees under a public-private partnership model. Railway Minister Ashwini Vaishnaw stated that the infrastructure upgrades will enhance connectivity, logistics, and economic growth in the region.",
+      "deep_dive_audio_script": "India's Union Cabinet has officially greenlit two major railway infrastructure projects in Odisha totaling eleven thousand two hundred twenty crores rupees under a public-private partnership framework. Union Minister Ashwini Vaishnaw highlighted that the investments are designed to dramatically improve regional connectivity, boost freight logistics, and accelerate industrial growth across eastern India.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOV9nQ2ZXdUEydkVDUUFlVzdBSms0bVVocU1TS0RHUUxWekp4cU5PQldoczVnSXFVMXhBb1FQSjZiNUtzZXYzQWRtLVg5UWFEYUp4OUgwX0Zqb1RvVERMbkxHSUZidEFfRmRJb3kwLXQ2OHJ1ZDAxNjcxS0RZS1B3VU9lbDJfWHlnZkN1R3dLX3owd1dYWjBpYzJSVnplNzM3WkRMQVBqams4b2xZaEhCYjE2cmRIWTZOalp3MTR0bzZkTmZWLTlUNUM1clFZQdIB0wFBVV95cUxPLWpjUmQ4SzRvTk1BYzFPWHplOXptak1wYWYzUFB4alViRFc2U21FZTc2a2JUN3hJRlAxOXJTTVI3Wnh2NkM4eXhERmVqWjlKQklyTGdUYWp5c2dCU0phaWNDS29qNFJBYlpsT2owZ2ExM3FwZkVIRzlrdEk1cF9zMjBaQzRxSDI2UndxeGpRR0xEWU5pajF5cWxMdnpESXVsU1dKRk9ScVNIT2xEMzVyT3h1Um5KYTM1Zm95Smd5eHBoU1lMQXlQUFlXOC1HZ3l1VEI4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Elon Musk's SpaceX sued by mother of 24-year-old employee who died by suicide: He allegedly worked 80-hou - The Times of India",
+      "newsletter_summary": "Elon Musk's aerospace company SpaceX is facing a wrongful death lawsuit filed by the mother of a twenty-four-year-old employee who died by suicide. The legal complaint alleges the worker endured extreme eighty-hour workweeks and was denied essential medical leave.",
+      "deep_dive_audio_script": "Elon Musk's space exploration company SpaceX is facing a heavy lawsuit filed by the mother of a twenty-four-year-old former employee who died by suicide. According to the court filings, the young engineer was subjected to grueling eighty-hour workweeks and allegedly had necessary medical appointment leaves repeatedly denied by management, sparking broader workplace safety debates.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOM0xVZk1RdnJYVUw1cHJwaUF5alhTNEMtcXM1UkdtQTQ1UDY5YmcwMms0Y25vSVhxcElKYkZ5VDFLSi1fRkRudGRwc1FvRVZUQVlSWnFmb0ExUTVyOXd5cnd1TzhlM3J4RlNDTmhGeEhwaHl6b1o5WWpzamFzYlB0NmxlNVJxbE5fNWFtZ1VuSjZvbURmTU9jTWNTVXlQSHFuMTdPN01ZZVpSS1RRWkRLNHdSVEl5YnR5aGlEVUFIdVRPQl9SSUZwVnNfZ09GMGkyRkZiMWx0R1EweXEzYTNtal9XZGsyaXhVVUxNRFZNNkJWVklISlBOR1dYWW1LMF9iZF90LV9WNmJxZkNNUmFOMUlRSFFrLXhhTldHbndXbHFfWTBrQUxrc09WMFBjTjkxS05LODhwaU4yNFM1Z3J3aTBjZzdLQ21NRHNVU1dvRmpJeXdFNXfSAdsCQVVfeXFMUFV1OENENDJoYWxVR21fS2I5N09xczBfd3VDT0dyMHhMY2ZTLVdNcUNqTTNJSXBlS040SjBvcFdfUDlWSUYzNWRzMndWTUNmZUt3empyVnVxdFBmTzVtemNJUk4yb3Q5T1VEVDI5WWlVSHVTV1pyMlpHXy10VXdPT21sNktLeGZSZmxHc2NOdGp5MXQzcGJPQkNOOGRvNUpRdlhIT3hCeHZmdlNUZlZOakt1QWNxQnEwVzN5S3FGeXB3Z0tnMFZCdW9fWHduaENabXNKemNIalBHTjJUS1o0TzllZzJVdElJdW5MRlcyZm5pa04zOWE5Ymx2ZnNpQXNaRDhNOW0wcUl4SFg2MF9qNE42ZUxORmpxTi1ueXEzNmRWTU03ZGR6UXVUbzV1MHdyOFJFeFlQRGdBTWd5bldzVWZDaUJ1WUlCUVdYTlhCZUZiVE1nUHI4LS1IbVU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Indian woman goes missing during scuba dive in Thailand, no trace as search enters third day - Firstpost",
+      "newsletter_summary": "The search for a thirty-one-year-old Indian tourist who went missing during a scuba diving excursion off the coast of Pattaya in Thailand has entered its third day. Local marine police and rescue teams continue search operations as family members file formal complaints against tour supervisors.",
+      "deep_dive_audio_script": "The search operation for a thirty-one-year-old Indian tourist who disappeared during a scuba diving excursion off Thailand's Pattaya coast has entered its third consecutive day without finding any trace. Marine rescue teams have deployed extensive underwater searches while local authorities review safety protocols, following formal complaints filed by the missing woman's family against the diving supervisor.",
+      "source_name": "Firstpost",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYkR5eGxjREduOW03aXVWWXl2MjZmRk1BaXJQYUl3M3p3S0QxTkVRLUpvc3RjeDgxLWd3bjYwcDhodmM5eTdteVpVdlE1cEl1d2hwVEs0YktHVWdjRHlVYnVqU1VGZ09ZUEZJOHNZaWpmUFk5bVNHcmZidWNsdHBMVDhOOEdUZEM4ZGRMeWVuV1FZZnRrSWd0LVZzOWxCRFVEYndCUE9lYmw1dXNhTUlVcFNCYi16WkZkV2hyMzRzbmpGWGZ4N3hvT05SYlZIVjJ4aU0w0gHYAUFVX3lxTFBaZGM4WWNFdk9Xd3l5SGdXNlR1bGNvRkI5WXkxeFZKc1JSbGZwbWFHRHItVmt3b0VpYklSUlV3MGdhUG5EbGdLSEJmdmlTTXlHNkh4a3RITzY5VXhZLWtmdjk0M0JKU1JoT0RDZG5Ta3daM19iY0V2eGJNOGRuQWpBZjduQlFVOHE1RUtwaG1CQVVMT01TSkdSMkJ1OEt3WHZxOXN2bGt5c3Z2V2JKRUtyc0tEaVhqRWxRVnJScS1pMzRpMGFqajNqaEtSQjIzT3FPV3pTdjJTRA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Eisenkot lands in Israel following US trip; said to agree on Iran ‘red lines’ with Trump - The Times of Israel",
+      "newsletter_summary": "Israeli strategic affairs officials returned to Israel following critical high-level meetings in Washington DC. Reports indicate discussions with Donald Trump yielded a shared understanding regarding strategic red lines concerning Iran.",
+      "deep_dive_audio_script": "Israeli strategic affairs representatives have returned to Israel following a series of high-stakes diplomatic meetings in the United States. Sources close to the discussions report that Israeli officials and incoming US leadership have reached a preliminary consensus on critical strategic red lines regarding Iran's regional posture, shaping upcoming defense calculations.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0lhandNaDZjcEJFZDIwNEVZdTF6ZzRIZEZfTVBNUGNQdnMyVWdXd0d3NmxPZE1CcVd1S0NjUTVudmJNZGdRMkJTN1l2ckhRZG1OWk41QmlGNzU1NlNOZTgyYV8zQmVJanE1eU1CTU1sRkE1U0RjLUtFSW1oRG4zd2I5WWNKQ0pUdG1IbnF2VGVfWUdTS1VUUnZfdWhBbHJDTkJ6bU41a0RUTGVPQi1vbk5iSnlEbkXSAbwBQVVfeXFMUGR2a25JYVc3WEhiUlZSVk5RNktETzhZUmhKNVJxZ240R2hiZUpjMmlWbm1PUENNT2RSOVpBZDdzSXhpaVd2bVk2V0JHMWRuam12aWtuSjc3NkZkY0Iwc1dFWG1yZjBJYVcyc3pFakRoblh4eGg1MW5TQ1FIV0VvYy0yZ1RHLTNLZjZfN1EybXJWQUdOX3JfZlNFbDRvZ05DSXZWY0ZucHlzTVRRQ09KMWFYcy15c1lJOEl0WHo?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Stock Market Today Live, December 24: Sensex drops about 800 pts, Nifty slips below 25,300; Tech Mahindra, BEL lead losers - BusinessLine",
+      "newsletter_summary": "Indian stock markets experienced a sharp sell-off, with the Sensex crashing approximately 800 points and the Nifty dropping below the 25,300 mark. Heavyweight tech and defense counters, including Tech Mahindra and BEL, led the session's major losers amid rate hike fears.",
+      "deep_dive_audio_script": "Indian equity markets faced a severe downturn during today's trading session, with the benchmark Sensex plunging nearly 800 points while the Nifty slipped below the crucial 25,300 threshold. Market sentiment was heavily pressured by ongoing worries over US Federal Reserve rate hike trajectories, with major corporate names like Tech Mahindra and BEL leading the list of losers.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkF4UXMzaHJlc2k1Ti1rUWhwZzc1OWhDVEFMY3dpRXQwU0FKdGFEdDUtTE56bnN4RW54Z0U2OFBveWM5SjFqNU9NTWJBbXl0WTJLNjd0OEVxZHJESzdDbzgxUlc4ZnZNeERMU212ZEtud29KR1JHSzc5d1Zla09IVUlkZjA3VWNlcm95a0pUZVNfRkxBSGdJODR5MW9yRnAyZzhYdFlCbWdXUGpBTEJTZTNoLUdnZDMtakl3WUpoR3JnZXNXVjVRLVl30gHQAUFVX3lxTE5ybW9MWGVWNEQ5bkFVVmRoOFo0T21pNERYV2ZPTjFLZGFBbVp4ZlBzem9CeWdhQVFtNjFJb0gtYnM4M21RQ0Z0OHptWng5TV9xWVhDa3Rtak1GaG1iUkVORnVLd3lZcGFiVFhILVdpYW0wN0pGQzlOb3JOQS1SZUwxb0NIU1g2TVFuckpwTzAxUG04Y3J3THkwOXhoU0RPME1VMVN0RXBsX1RGWnNTdjB4cWhKdXdfUERERjJ5QlgxRzFyWEk0N0RPRnNicm9yUFg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Trump moves to curb US job offshoring: What it means for India's GCC boom - Firstpost",
+      "newsletter_summary": "Donald Trump's administration has initiated reviews aimed at curbing US white-collar job offshoring, putting India's expanding Global Capability Center sector on alert. The policy review has sparked intense scrutiny over hundreds of thousands of corporate tech roles based in hubs like Hyderabad.",
+      "deep_dive_audio_script": "The policy push by Donald Trump's administration to curb US white-collar job offshoring has placed India's booming Global Capability Center sector on immediate alert. With hundreds of thousands of tech professionals employed across major Indian urban hubs like Hyderabad, industry leaders are closely evaluating potential regulatory impacts on transnational corporate outsourcing.",
+      "source_name": "Firstpost",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV2dyS2hnLVVwV2t0WTJQSTRjUzcxaUZvbkF6aEdOQi1tdmhfOXVlU3ZBWmZBRi1DWUFvUjZ1dGJTZGhjYmRtdVFhWXE0MUp5YzFod3c1V1VQS3l6VUp4X2h2NHZ1RDJRWFphSG5ZN2RJTHJpZ3JzejNLcU5sSjkwY1QyTzdaZ05yNXN4d1Nka3HSAZYBQVVfeXFMUEY5XzZTTlQzYkc0QnpDWEdWVEF4QjVnaVhiU3FpcExmWi1wM2YzeXRaZ0RUQXYzbnQweDMwRDhPVEpaN1VSdGpNWnAxWGdjVm43RURlUXJUVTRSa3NWQmJaMF9ub3FNOVBtYmoyQmtIVEYtYlpTSm5WMzk1OEZJQXRtNDJNMmRzb25aRzJxT2ZkN0N2ZHBR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Air India expands Mumbai international operations to offset Pakistan airspace closure - Reuters",
+      "newsletter_summary": "Air India is significantly expanding its international flight operations out of Mumbai to offset ongoing operational constraints caused by Pakistan airspace closures. Company executives outlined strategic plans to restore Mumbai as a major global aviation hub starting in early 2027.",
+      "deep_dive_audio_script": "To effectively offset the continued operational challenges posed by Pakistan airspace closures, Air India is heavily expanding its international flight routes out of Mumbai. Senior executives announced comprehensive strategies to double overseas departures from the city, successfully restoring Mumbai as a primary international aviation gateway for the airline.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzlSVnVYRjFmU0NqeWU5TnBNcHBnRzJQWkM0X3dRWnVyUWNSYXZqbjVhdG1idzVTYTlwMDRnQkRJQWhNdHlSa3pRYVBZckw1aWtlSE9MVThQU3l6cF9pRzBDWHUxeXNIYzBaMS1rQzMwNTJqdlM3cEE5NHpYUkhVaV9SRVVEZ2ZoS1dKRzBTX0MwZ0lqSGJyYm5iYkM5NXZIQTVibzVuOFRseEgyM0tyMG9USGVMejNWdUtZYTVuamJKT2ZtTXJr?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Mumbai airport's Terminal 1 will not be demolished in one go, CM Devendra Fadnavis says Adani Airports wi - The Times of India",
+      "newsletter_summary": "Maharashtra Chief Minister Devendra Fadnavis confirmed that Mumbai airport's Terminal 1 will undergo phased redevelopment rather than a single total demolition. Adani Airports agreed to preserve foreign airline slots and avoid wholesale displacement during the modernization process.",
+      "deep_dive_audio_script": "In a crucial infrastructure update, Maharashtra Chief Minister Devendra Fadnavis has confirmed that Mumbai airport's Terminal 1 will not be demolished all at once. Following discussions with Adani Airports, authorities agreed to a phased redevelopment plan that ensures foreign airlines can maintain their operational slots without sudden disruption.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNYUlVZks1YmZwR3V3RkFzOFNxWTNXOU9WVUo4TXlkTVc2TzRUWjd4eXdKUk41ZzVaek4zZm9sMGZTZ3AtZFRrM2VQLUZCMHJFN3Y3a2Z6QTV3ZXVlQ3ZuVkcyNWtyd3FyNFN4NXRIeE1WelJkVk1uWjluclViZzgwV3NjTHFXTFZMZC1UOTJvdllmQUVvcmFFajUtUkdSSE1jeDdKRG5PcDZmWGI5ZFdxYjZFalJLZHpTWUd3YUNzT1lKRVdfcGFRU3lkZmxVc1ROQ0JEUktvek5zY2YtZEp4OFd0LTdjV2hlSkhoajdUU3NNY2RUV2NIQzlDa3BsbW1pVWp2RGdKNkdPN0lnaDBYdTh4NWNPMXJVRTk3NWRrSExxTE5vMEN4cFZXeE9sT0RLcVBLeS1JZ180RGZfelMtRWQ4QzRKU01PSjM4empNeUtUSW5wQ0puQnBUZVhLN3M1MGdQUE1iMmdnWlVoWmw5Vm13dlUtb25LUm1LMXB30gGDA0FVX3lxTE01NWxSSDQ5Y2pMZHM2Qk1hLXJLUDctUDZ2YkczZWhrYTkwazlYSUQtNW02NXl0eWJvQTNFY3pJYzY0R1UtVWNPRmpzX0ZxRUVWdWptZlpOVTY5anJFendSMFVnMzgzcU9DZ3JsUV9uQ1dKdnFKQ0lmTy1hTkQzVGlYbUtqSUtCaGpGVzRSNnpRVGlkazhSa2lwbnltTUgxaHY3d0RCSnhKckxWZ0sxV3JFTkd1VTNTNmpHMTVWLWZHR2JmSFRuNDVTbG9YUVJJTFd0MXdBaDRpZjZpakh0Qm9MdDIyem14NjJrUFJZcGVpLXYwT0NPanFCUjl6eHlDeE1ONUJDbTlaemxWUFhLaHViUGNzZjB6R002dWV0RWVXWHBMekxUR3o0a043SmJCVzkxdWZWemRvTk5RR091X3pqTU45Z1Nvcnc0TTdVaWEzNHlaZ0xvZDRwSjVRWTZsS21BODUzbm9XNFBzbU1hLVRwTHhFSFlpajcxMjAyYkN6b3BlQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "India confirms two sailors safe after tanker hit off Oman - Gulf News",
+      "newsletter_summary": "Indian authorities have confirmed that two Indian seafarers are safe following an unidentified projectile attack on a commercial tanker off the coast of Oman. Regional maritime security agencies continue monitoring shipping routes in the Gulf following a series of vessel incidents.",
+      "deep_dive_audio_script": "Indian diplomatic missions have officially confirmed that two Indian sailors are safe and accounted for following a hostile tanker attack off the coast of Oman. Maritime security agencies in the region remain on high alert as international task forces investigate the projectile strike, which underscored ongoing vulnerabilities along key commercial shipping corridors.",
+      "source_name": "Gulf News",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeTNvWUtva1JoZFFuS2QxbWVrWnI4UU94SW1Wak0tczFPRVZlYThobFVvWVQ2eXJxYk1TVG9FUzZkUU9MT1FCcHh3bFlIam84RTQtOGlsekJFcmtvamZ0dk5nbFlHQUJBbjZOOXFkOEFkR2hFTUJWNU5aQ1o3d1VvRkp0Z200YTlsY2p5SzJLa1hPa2N0RUdLSnpQRFNPdmdKaks5VlBIVTMtaEE0Y1RNR1VENVVZLXdnTkx5UVRGUTRwd2w2XzRVbG1R0gHfAUFVX3lxTE5BWDZ2QlExaFNUMmRrZ2hFZXFUajZxaVRNN2JqZE5ZR2xaZXZ2VEFDNmFXeTlYUENOZ1IzR0sxcVp0d01GaDJqVzh4T3h0Uk0xcE90YjU1dmsxcWV1R3FHS0k4MTZzWXFVbnBIM1RiSjlwWTJodmhoVFBmTThvMGhwU2VDb3gycUtnSTMyeER4Nk5DbWhpN05fbDZkSDkxeUUyVlNTb1JJcDFZU0pLeU5GSGpOOTZLV2RCc1Z5dFFnQUZZS0tQc0JzRVVMUjZYUno1TXFqb3h6czhPQVBYX0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "The world this year 2026 - The Economist",
+      "newsletter_summary": "A comprehensive retrospective review of 2026 highlights a year defined by profound geopolitical turbulence, leadership upheavals, and shifting global balances of power. Major analyses point to conflicts in the Middle East and economic shocks as defining pillars of the passing year.",
+      "deep_dive_audio_script": "As the year draws to a close, major international publications have released comprehensive retrospectives examining the defining events of 2026. Analysts note that the past twelve months have been marked by extraordinary geopolitical turmoil, leadership changes, major military conflicts in the Middle East, and ongoing technological shifts that have restructured the global order.",
+      "source_name": "The Economist",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFFTVE9rUVNqdHdlMFRfYjlJMVMxMDRITEI0ekhZc0NKZjY0ZlZFUlBiMkhCUko3TEZNTUtiWlJwaTh3a1pRbkJPUXpFRTJyUk5HQVdvZkIxbE1SOEdocTl3OXZUZUx6dmZvbW9nM21LSHBoS0tybWxmb2FCMUlYbS12bGhTcXJI?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "US and China extend trade truce by 6 months - Al Jazeera",
+      "newsletter_summary": "The United States and China have officially agreed to extend their ongoing trade truce for an additional six months. The diplomatic extension comes despite lingering tensions surrounding semiconductor export controls and bilateral tariff disputes.",
+      "deep_dive_audio_script": "In a significant diplomatic development for global commerce, the United States and China have agreed to extend their existing trade truce by another six months. The temporary agreement manages to avert an immediate escalation of bilateral tariffs, although underlying tensions regarding advanced semiconductor export laws and manufacturing restrictions continue to persist.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0ZWUlFiWkFRc3d3RVBlbVJEbUxUeWtPX3Q4MWpIMkNuc2FiYi1DUTQ4MzNlb1BPWXkxZUhxQWZ1ZWVZUHctRzdDc2kxWmVXUk1Fb0lzSzczV3Z6WjJxdGhhb2F2cU1kUXVyTVRUOHI5Yk5icHhqUjQyVEpwUkJiRGlvVDU2MGZaTzV5OHo1ZWhiaVVsZFNON0szMTdQV2piZkF5MkFJcHowMXFqTExmMDJJNDnSAboBQVVfeXFMTnM5eFhqeUFSSnhBV2htMFp4bnV2alJBNFVuZTZTLWJEMzF1Y3FaUDFLc29aOGltcXB1ekIwbGFkZTM2Y3p0N1pfQ09JZk56R0V3TE5DRzZCaXJVUzk0RDFTZVNqVjNVMFA2YnhMV1ZkdFNQamJHZEwtMDVTYzhDTlVPRmpDQ25lb0F5SDhRZG9Gb0YwMVAyd091X24zZ1RjdEhlOGVoNC1ka3ByZlJ1eGtYUDRBUy1sYUtn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "China commerce ministry releases 2026 report on US compliance with WTO obligations - Forex Factory",
+      "newsletter_summary": "China's Ministry of Commerce released its annual compliance report criticizing the United States for allegedly undermining World Trade Organization rules across 12 distinct areas. Beijing urged Washington to correct its practices amid ongoing tariff disputes and proposed chip export controls.",
+      "deep_dive_audio_script": "China's Ministry of Commerce has published its official annual assessment reviewing United States compliance with World Trade Organization obligations. The report accuses Washington of violating international trade rules across twelve distinct areas, specifically pointing to protectionist measures and proposed semiconductor export controls as drivers of global trade instability.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVy1wZUpyNXBlNE9nSmlPbERUUVZXODRwLWtVa1dHTDFVM2hNZ005UURTdFF3OG1xWV9faXJ4RkI4R2FSa3N6SmFLWnlsc1p2M01SamNkZFZQd1FtdWtlSWtKUlRNc21lZWdub0tiRXE3NEUzSXRnSHJNUVFEQTJselVkQWVRSElGYUdtY3BEUnN5SkVqaEZv0gGcAUFVX3lxTE1fVXJmOGNjQnNwQjBYTnI1UTFVU084QWRvSkdGMlBlQzFnYmEzMlNXTDhmUzlXWm1LbGJ0dnl1LXN5eE9GTlp6b2g3TElkNUVKb1FER2pvTFdSZ2oxXzliVUNJZkttcnlvZVpPYUJwNWwwNXBCS2todFgwVXgzT1NSYm8wbzk4TGU1OExjV2JtbV9KVmNoeVJ3Yzc5Uw?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 23
+  "new_stories_count": 16
 }
