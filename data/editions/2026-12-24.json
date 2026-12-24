@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-24",
   "date_label": "December 24, 2026",
-  "edition_tagline": "Global developments, cross-border tensions, geopolitical updates, market shifts, and infrastructure challenges dominating headlines.",
-  "master_briefing_script": "Good morning, and welcome to your December 24, twenty-twenty-six briefing. Starting internationally, Catherine Pollard has been sworn in as interim United Nations chief following an unprecedented leadership deadlock that left the global body without a permanent leader. In regional conflicts, Afghanistan launched retaliatory airstrikes on a Pakistani facility, claiming sixty casualties, while New Delhi strongly condemned attacks on residential areas. In domestic news, Prime Minister Narendra Modi met Flydubai captain Smit Machchhar, praising his exceptional courage after he foiled a cockpit attack. Meanwhile, former Bangladesh Prime Minister Sheikh Hasina's spokesperson announced plans to return to Dhaka on December 27 using the land route. In political developments, cricketer Mohammed Shami met Prime Minister Modi at a Hapur rally, playfully deflecting political debut queries. Back in the capital, dense fog paralyzed Delhi Airport, stranding passengers inside aircraft for hours as over one hundred fifty flights faced severe delays and cancellations. In West Bengal, the National Human Rights Commission issued notices over a fatal coal mine tragedy at Chinakuri, while the Calcutta High Court questioned directors over safety lapses. In infrastructure, Ladakh secured one point five acres of defence land in Nubra Valley to develop a civilian airport terminal at Thoise. In Gurugram, high-rise safety came under intense scrutiny after a major apartment fire, prompting the founder of DLF to criticize government handling. Internationally, a two-day Christmas ceasefire between Russia and Ukraine took effect, welcomed by international leaders as an important step toward peace. In trade, the United States and China extended their trade truce by six months to avert fresh tariff wars. In defense, Türkiye and Saudi Arabia are exploring joint production of fighter jets and military drones. Economic news featured President Trump criticizing the Federal Reserve over interest rate hikes, contrasting with positive year-end stock market performance. In corporate finance, Nvidia's H-1B filing data revealed top software engineers earning up to four crore rupees. In international security, Pakistan released footage of its strikes, drawing strong condemnation from India. In travel mishaps, a search entered its third day for an Indian woman missing after scuba diving off Thailand. In immigration updates, Canada placed nearly eleven thousand Indians on exit lists as part of a wider crackdown on overstayers. Finally, the World Meteorological Organization reported that an exceptional El Niño climate pattern is peaking in January, with impacts persisting well into the new year.\n\nUS intelligence agencies have uncovered a major geopolitical development, revealing that Nvidia semiconductor chips were found inside Iranian drones used in attacks against American forces in West Asia. Investigations highlighted how commercial technology components found their way into military hardware, raising critical questions regarding supply chain security and export controls for advanced electronics. In domestic politics, the Epstein files bill has officially become law after Congress successfully voted to override a presidential veto, marking a significant legislative rebuke and forcing the release of withheld government documents concerning the high-profile case.",
+  "edition_tagline": "Morning updates covering geopolitical developments, domestic political tensions, financial markets, and global travel disruptions.",
+  "master_briefing_script": "Good morning and welcome to your December 24 morning news briefing. We begin with former Bangladesh Prime Minister Sheikh Hasina planning to end her exile in India and return home on December twenty-sixth. In domestic politics, Samajwadi Party chief Akhilesh Yadav has cautioned Congress leader Priyanka Gandhi against labelling political allies as gaddars amid crucial seat-sharing talks for the Uttar Pradesh assembly elections. At the United Nations, the General Assembly has appointed Catherine Pollard as caretaker Secretary-General following a leadership deadlock. In cross-border security, Afghan forces have carried out airstrikes in Pakistan, escalating regional tensions. In Canada, immigration authorities have placed eleven thousand Indians on a deportation list amid a broader crackdown. In Singapore, an Indian bus driver was shot dead by police after a dramatic expressway rampage that injured twenty-one people. Back in India, dense fog has blanketed Delhi under an orange alert, severely disrupting flight operations and morning commutes. In Parliament, the Winter Session saw banking bills referred to a standing committee amid fierce opposition protests over proposed public sector bank reforms. Meanwhile, women members of Parliament felicitated Prime Minister Narendra Modi at an NDA meeting for the women reservation law and recent trade deals. In natural disasters, Nepal has declared hundreds of missing persons dead, bringing the total flood death toll to four thousand five hundred sixty-two. In Europe, Russia and Ukraine have begun a temporary two-day Christmas ceasefire following a day of heavy strikes. In security news, reports indicate an assassinated Iranian scientist previously led the country's covert chemical weapons program. On financial markets, Indian shares traded subdued as US inflation data reinforced interest rate hike bets. In corporate news, Carlsberg India shares registered a strong twenty percent listing premium after making their public market debut. In commodities, gold prices saw minor adjustments across various Indian cities, while silver hovered near fourteen-month lows. In banking security, financial institutions are tightening rules and reviewing one-click payouts following recent cyber scares. Globally, the United States and China have agreed to extend their trade truce by six months amidst ongoing discussions over chip export curbs. Finally, severe winter weather has severely disrupted holiday travel across the United States, delaying thousands of flights on the busiest travel day of the season.\n\nStarting our morning update with national security, Bangladesh Prime Minister Tarique Rahman addressed the Defence Services Command and Staff College graduation ceremony, emphasizing that his administration will make absolutely no compromise on national security while calling for heightened armed forces preparedness. Turning to international conflict, Russian strikes killed at least nineteen people across Ukraine just hours before a planned Christmas truce, drawing sharp condemnation from the European Union over mounting civilian casualties. Meanwhile, in Thailand, search and rescue operations have entered their third day for an Indian woman tourist who went missing during a scuba diving excursion off the Pattaya coast near Koh Sak.",
   "stories": [
     {
       "id": 1,
@@ -245,8 +245,261 @@
       "source_name": "BBC",
       "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fakcwTXlrakNfaG1PTlFDemw0QURoVVh2QzZjZ2kwc2pPelFaT25ta1dGNXRvazliWUh2aGE5amk1V1NScW9ZU0EwVWFhdU8zZjFCNEY3dWh0ckE?oc=5",
       "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26 - The Hindu",
+      "newsletter_summary": "Former Bangladesh Prime Minister Sheikh Hasina plans to end her exile in India and return home on December twenty-sixth. The UN has urged India and Bangladesh to resolve the return issue in the spirit of good neighbourly relations while Dhaka authorities confirmed travel logistics are underway.",
+      "deep_dive_audio_script": "Former Bangladesh Prime Minister Sheikh Hasina is preparing to end her prolonged exile in India, announcing plans to return home on December twenty-sixth. This high-stakes political homecoming echoes her previous historical returns in nineteen eighty-one and two thousand seven. The United Nations has urged both India and Bangladesh to navigate the transition in a spirit of good neighbourly relations. While Dhaka reports that the Awami League supreme leader has navigated travel protocols, questions remain regarding her exact route home as regional diplomats closely monitor the security implications of her arrival.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEY2OTZqZnlFRFllWnBJQzdPTEpSelhGa2l4bjgwX3VhdTF4SWJNbE5XT1dHRk9MUWZiSXhrNy1hYzY1QWxlcDdCZnFsamoxajRpcFlVb0xmclVTYklhaTRtUndiaG9MbHowU2UyREFDX180QWdZd0RQbzBJNDdUSnozY25LTUlrTFMwUF9GcVAyQk9waVZOVUdLMUpub2RHSkp0a0pObzZuNUQydlJlNmNJSVBqWEttc3FTcjVYM1JBX1F5Y1dXT29tMkNkNWNCSjZXNERjSlbSAd8BQVVfeXFMUHNvM2tCNHFGYzQtQUQ5Tm9ZLTFBUHlwQzdjM1ZJT0pmVmtEMVU4LW1hMVpSUHBfcDNERDZKcVpGMTRkYTU5cHhmZlJuV2FPTkZkRFFXNldFQ0JRWDBPbHNSSVJMU3pwNGRzYU53czZBOXNpcWhNVm02OTE2MzNYYV9KbWpYMVR6X1BObFN1bVZiLWZPTVNNLURvUHNmaUl3ZFhGcEpHMk9odDJDTFFraFF6NFA1THluX1NrWlJXb0FZT09SQTRldU91azFNdVBWYndCZlhfdzRTYjNyTEdYTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Not right to call allies ‘gaddars’, Akhilesh Yadav tells Priyanka Gandhi - The Indian Express",
+      "newsletter_summary": "Samajwadi Party chief Akhilesh Yadav has cautioned Congress leader Priyanka Gandhi against using terms like gaddar for political allies during assembly election preparations. Both parties are working to finalize a seat-sharing arrangement for the upcoming Uttar Pradesh polls while smoothing over friction.",
+      "deep_dive_audio_script": "Samajwadi Party president Akhilesh Yadav has voiced strong displeasure during a meeting with Congress leader Priyanka Gandhi, stating it is entirely inappropriate to label political allies as gaddars. The friction arose as both parties attempt to iron out a crucial seat-sharing pact for the upcoming Uttar Pradesh assembly elections. While Congress leadership defended calling out perceived political missteps, senior strategists from both sides are working behind the scenes to keep the alliance intact and sideline loose cannons as election season heats up.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUp6cG0ybFpHQjRSR1JSOEZSRmdValdPUVh2TlVHdm1lTkc2bVpNWmFHd0lKRXJ1c241NC1BdVFKQkNxaklDUk1jMnJPWlVrWjNYQnFOMTFlc1hzZnZ5Y2diUDhvS1NxVl9EMkhmMGJFRUlNRHN4QnBnR0xlYnRxcnpNaF9vVm5saUxiZnVOdzF1MkMwbWtXUXhXSHFEdkNMV0RVdFRHMEJmSXRnOWhFRjFtYVdHeVFDWWVxaU9JakptTDlJM1cxcTBxWU5tRFZ0VXhCYVliUWsxSmQxYWNUNTZZVXVmQdIB7AFBVV95cUxQXzVuX2E2VlhQWmJIQ2NPR1pCN1lVYk8xcUFjMXVFTlh5MUhwbVlkMWs3WmR3ZnR4eVNuRThRTTFTS2VBT0h0Nk9RZGEyUUxMVVhQU0t1RHlja3EyWnNmT2w5LVNtaWc4am16X1dqV0V4N2JsaGZvbFNlWW85aE5oUWFydkhicmx0aUhPM203cHJJSUJQcEgwXzhnelIwNVJaOGlHVUVfBnVJR2p2RVM5aWRMb21tOVdVd2FhMlNwWW9uMVhwdTd6TTdocGp2THAyaktlX0hmYVVKWU9XSm8tRVZiUlNsR0V6MURObg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General - UN News",
+      "newsletter_summary": "The United Nations General Assembly has appointed Catherine Pollard as caretaker Secretary-General following a leadership deadlock in the Security Council. India backed the appointment of the first woman interim chief while criticizing the Security Council for its ongoing leadership stalemate.",
+      "deep_dive_audio_script": "In a significant diplomatic development, the United Nations General Assembly has appointed Catherine Pollard as the caretaker Secretary-General. This move comes after the Security Council failed to pick a permanent leader for the first time since nineteen sixty-one. India threw its weight behind the historic appointment of the first woman interim chief, using the platform to strongly call out the Security Council over persistent leadership deadlocks. Pollard was formally sworn in as multilateral agencies seek to revitalize global cooperation.",
+      "source_name": "UN News",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jZ3E0NVhGR3dZT2VjeGtqZXJHcUxfYmpFMDFZODVXcWhqOTR3dEhGTm83SzRWaEJsUFdOYnRyZllpclJTNzNSOWs0NDZXM3hCNUZGc0VLWQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Afghan forces carry out strikes in Pakistan, ministry says - Reuters",
+      "newsletter_summary": "Afghan security forces have carried out retaliatory airstrikes in northern Pakistan amid escalating cross-border violence. The Ministry of External Affairs and United Nations missions have confirmed multiple casualties and expressed deep concern over the worsening regional security situation.",
+      "deep_dive_audio_script": "Tensions along the border have escalated sharply after Afghan forces carried out military airstrikes targeting positions in northern Pakistan. The ministry confirmed the operation following earlier cross-border bombardments that resulted in civilian casualties inside Afghanistan. International monitors and UN missions have reported multiple deaths from the exchange, prompting regional condemnations and renewed calls for immediate restraint between Islamabad and Kabul as cross-border hostilities intensify.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "11,000 Indians On Canada's Deportation List Amid Immigration Crackdown - NDTV",
+      "newsletter_summary": "Canada has placed approximately eleven thousand Indian nationals on an exit and deportation list as part of a major immigration crackdown. Official reports indicate that over fifteen thousand Indians are currently removed or awaiting removal, making up the largest cohort of foreign nationals affected.",
+      "deep_dive_audio_script": "Canada has intensified its immigration enforcement, placing eleven thousand Indian nationals on an active deportation and exit list. Government data reveals that more than fifteen thousand eight hundred Indians have either been removed or are facing imminent deportation, representing roughly one in five foreign nationals targeted by the crackdown. The stringent measures focus heavily on visa overstayers and unauthorized residents, reflecting Ottawa's broader policy shift toward tighter immigration controls.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzBIQmhwbmlfZzdaYV9NZkFfUW5Mb0duZmRZTjZwWFlVX2o5bEQyWHRkTlllX0hGSS1KMm9JZXpUbkVpSVRjWVNtQ0VoeHQwdXk0MWdZODFQcFZxeENZUENIeEZ5UWRNek42TGx1eW93QXZHamFMV0ZScEQ3VmVsamxFVmdGc2hVcFNwam5nUnY0ZXJVRjFRVzh4Q3h1SmJJNmZGbnJURXdiSjZHaUtj0gG3AUFVX3lxTE9UaER0OVA2V0k0YWJDNzdSSU9OY3hFNERFUjNsUk9sU3FfTEdGZGR4UFkwUVVxOXMzUC1ZczlOX0RWcVZLck40NUdscGwzcFRWOTNoLThheHlCRFVhcGtwSzg5MVl6c0trQlpHUFVRM2JoVmhVQ3RaTkVEVXd3VXk1dWFxQkRydVpiRXdoTmFmWFNzRFlFWWNlQkRJazg5bGEwUzIyX0xfQVBGck1zQmRVekNVdWE0TQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "'Public safety comes first': Indian bus driver injures 21 in Singapore; shot by police - The Times of India",
+      "newsletter_summary": "An Indian bus driver was fatally shot by police in Singapore following a dramatic expressway rampage that rammed forty-five vehicles and injured twenty-one people. Local authorities defended the use of lethal force in the interest of public safety while the employing firm issued apologies.",
+      "deep_dive_audio_script": "Public safety officials in Singapore have defended the fatal police shooting of an Indian bus driver after a chaotic expressway rampage. The driver rammed his vehicle into forty-five different vehicles, injuring twenty-one people during a high-speed chase before officers neutralized the threat. Singapore police emphasized that public safety came first during the rapid intervention. The transport firm that employed the driver has since expressed deep regret and issued apologies for the tragic incident.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQnc3NldldHVMZDRBX2EzdTB6Yml4NTFzdG9lR0JlS2VsS0JIWVR0b0xsOHdUQUMtWllheEZFWEFlNklGc3hCRnBrT0R4WnhDcjZoT1FzcVh2T18wOEpQclEtQVMxNTBDeThKVnNkc3FoSFU3TkFLc2VERks5bWFFWDhVYUp2ZFF0eWJFTElfcFdvUG9GNDZHaU12aEd2QjF2c2hEZy1nSzlmUnZUb0xYbU4tblVaQjRFc3JGSW1DVzE5MnBHRFhvellGZGl2MWdLeGJWMEZ5SVJhNWRkV1Q2bU9hMXNKcktPcmVlOUVqUXZKNExic2RRSElqUmRNQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Dense fog blankets Delhi, orange alert issued; flight operations disrupted, office goers struggle - The Hindu",
+      "newsletter_summary": "A thick layer of dense fog blanketed New Delhi, prompting authorities to issue an orange weather alert and causing major disruptions to flight operations. Reduced visibility severely impacted morning commuters across several parts of the capital city for the second consecutive day.",
+      "deep_dive_audio_script": "A blanket of dense fog has paralyzed parts of New Delhi, leading the weather department to issue an orange alert as visibility dropped sharply across the capital. Flight operations at Delhi airport faced severe disruptions with numerous domestic flights cancelled or heavily delayed for a second consecutive day. Office goers and early morning commuters struggled to navigate major thoroughfares as low visibility and high air quality index levels prompted advisories for residents to limit outdoor exposure.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFNHZGVydW5Reks2WHRhQnNtMkI1Zi1xQWRsU0hscDl5QVUyNFZhMFpZYXJ4VUNEZWxlLV80eHdveDExNGFlMW9iVWlja20zMmFYbm9MaFl2OVBHaXZwcFU2NTd4U0RFRnB0bEV0dTJJd25fRFhkWTh0YUpWXzFab3RtcG9WMlkzZmNvUkVkLVZUVXdrU1VqZllsbnhmMUxrUlNvMUZPT3I5ZHdTSzZhT3ZScEdYenctc1lzMWh6TlRPUjlBQWZwWg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "The Hindu's LIVE updates on Winter Session of Parliament on December 24, 2026. - The Hindu",
+      "newsletter_summary": "The Winter Session of Parliament witnessed intense debate as key banking reform bills were referred to a standing committee. Opposition parties strongly protested proposed public sector bank reforms, particularly measures concerning foreign investment caps.",
+      "deep_dive_audio_script": "Parliamentary proceedings during the ongoing Winter Session saw high political drama as crucial banking reform bills were officially referred to a standing committee of finance. Opposition lawmakers staged protests against proposed public sector bank reforms, which include provisions to raise foreign investment caps. Critics argued the legislative changes push the commercialization of nationalized banks, while government floor leaders defended the measures as essential for strengthening the broader financial ecosystem.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWRlaWt4T1FRWVJxUXBNMXRRNWgwS0ZZcmU0eGlULU8tOVRyRjF0bVBnMm9MRC1tZDEtTThUOHEzZEt1VUZ0SGdHVXRPbWhUOS1iTWlrV2ItcnR1S3pPdVlRa2ZUU0hlYVg2Y2RQNzVqdEhJWXFWdVF0eEF3dmtYV1hFUVpZeFVrX056VjhDbW0wemNvZGVMQVhJS1hxZVJZWUl4aGJHZ2Z1RmpBTlNOOWlWaC1nLWRXQi1xMmZaY3DSAccBQVVfeXFMTnlFSFFFcEhQQmVORmUyenZtWHVMNWliUExlQTdZSXJnamFCV0RFcnczNXBkY1U2ZzQ4SWo4bGRUN2hWa2lBeVdhTDV2ZTE1clJjRzdvMFJnWWRXVU5ZYXNGTHRCSzRCenBFdzQwSUZQbzdWMHQ5QlhkeXA4dHpYVUdVQmZUX3Y4LWxFUG53a3gwSUNUNEpnNEJOYkhSSzFkLUJHNkhuRzYyVGduWHd0R2s0dU1kcUhHYTBqLXRIT3BsQUZxUjYzaw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Women MPs felicitate PM Modi at NDA meet for women's quota law, trade deals - The Times of India",
+      "newsletter_summary": "Women members of Parliament felicitated Prime Minister Narendra Modi during an NDA parliamentary meeting for enacting the women reservation law and securing key trade deals. NDA leaders rallied behind his leadership while countering opposition criticisms.",
+      "deep_dive_audio_script": "Women members of Parliament belonging to the National Democratic Alliance felicitated Prime Minister Narendra Modi during a special parliamentary party meeting. Lawmakers lauded his leadership in passing the landmark women's reservation legislation and securing favorable international trade pacts. Senior NDA figures used the gathering to showcase party unity and aggressively counter opposition criticisms, highlighting grassroots welfare achievements and progressive economic reforms enacted under the current administration.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdEp0eEd3YkFyWW03ZWFGcTdYUDAtSU9IX3dwWVZuTW1wZkxYblNmblVxemVJWENuY2lnQUZObFhqeW9YcnhUbDkxVVVDRGtqOVN5MXY3dHpoQ2hwUkcyUThEUHZsZWRxLTlzc2o3cS1XNWd2aFJVZElQMlJqWXEzZkRsdHlhX25ySmRaTlJreGpaa0YxVGlpTGkwX2h1Yzh6RTFlUkdBYXpyOWd6Y1RaLWRnMW0wcjE4cy0xWnRmdDVHQkd4YWV1VHk3cXF0VEJLLXExOHY1V1M?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Uttar Pradesh Assembly polls: the seat-sharing between SP and Congress - The Hindu",
+      "newsletter_summary": "Top leadership from the Samajwadi Party and Congress have stepped in to finalize seat-sharing talks for the upcoming Uttar Pradesh assembly elections. Both parties are streamlining negotiations and sidelining dissenting voices to secure a stable electoral alliance.",
+      "deep_dive_audio_script": "Top leadership figures from both the Samajwadi Party and the Congress have taken direct charge of negotiations to finalize a seat-sharing formula for the upcoming Uttar Pradesh assembly elections. To prevent friction, both parties have worked to sideline loose cannons and streamline communication channels between party bosses. Political analysts note that smoothing over these alliance talks is critical for presenting a united opposition front against the ruling coalition in two thousand twenty-seven.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjlfcnJaT1g0a0FlZjFheXA3cDMwTzByMEZQVmxtRXYzbllleHJZTEdXd1RTTkdvNk4xYml0eHcwd25qU0YzcEFtZTNlQklKNnZ4ZG1mWk9kcDZ3Z2xNMWZJT1BCMDJ0WnppZUFPY1JSOXhINGl1cENyVDdLTW9adlBMV3hzOG03eDBaSl9qNVZoWnRoQnpFZ0ZQYzJKV0NkcmNrMVZleFJJWWxTUGlVTkFnajNBN0MwRjg00gHCAUFVX3lxTFA1ZWlXNGFOZFRLWnU1Q3JVTmc1R29IaE1RX0hfNi0zLXVFWThiTG5SdXc4N3RPaW5ScWVOVUpNdi1zNlFrMWNhNTB0eHo3NGlETGh3ekpKV0NHelgzYkdzWXVLb0R6OVlSWjhGNm9WQmE3QjZiYV80bzV6ZHZjeUpzVl91T3VKT1lmc09tcVpOc3RLOGY0S1pfRGlWSGRJZ3BJeGFTNDd4V3RUZEdmN1ZOQ1ZUdmlrWnVtZmNPSHpLQW93?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead - Reuters",
+      "newsletter_summary": "Nepal's official flood death toll has climbed to four thousand five hundred sixty-eight after authorities officially declared hundreds of missing persons dead following glacial collapse floods. DNA testing and recovery operations continue along major river basins.",
+      "deep_dive_audio_script": "Authorities in Nepal have confirmed that the death toll from catastrophic glacial collapse floods has reached four thousand five hundred sixty-eight after hundreds of missing individuals were officially declared dead. Recovery operations and DNA testing along river basins such as the Bhotekoshi and Trishuli rivers have helped families identify victims swept away months ago. The disaster has prompted renewed calls for infrastructure resilience and glacial lake monitoring near the Chinese border.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHEtQzhkRFNrY1lZTWE0cXZidll5eWFvRUFoaUp6T3JDRlUzMS1LWVB6c2FEREY2cEZZR2pobWt2OEVBdlRyd1Q0VXdRWGt0VE51STYtVmdwUjlrLXdjWXBqb1FDYmt4Ymp1UDg2anJ5QlFuNW8tajBFMFh5Z0xfdnc4UnhBbENyQnc5UlY5VlhtSFFySEx6SS1mZjhUamZ5QTVvb2ZYM0xPSjdvdVROLVRiV0tSRHNsTWxoSUdfSHE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes - Al Jazeera",
+      "newsletter_summary": "Russia and Ukraine have commenced a temporary two-day Christmas ceasefire following intense waves of reciprocal airstrikes and bombardment. Ukrainian leadership has indicated readiness to extend the holiday truce if security conditions hold.",
+      "deep_dive_audio_script": "A temporary two-day Christmas ceasefire between Russian and Ukrainian forces has officially taken effect following a heavy barrage of deadly strikes and military bombardments across the frontlines. The truce offers a brief respite for civilians caught in conflict zones. Ukrainian President Volodymyr Zelenskyy noted that Kyiv remains open to extending the holiday ceasefire past the festive period if opposing forces adhere to the cessation of hostilities and halt missile attacks.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Assassinated Iranian scientist led country’s chemical weapons program – report - The Times of Israel",
+      "newsletter_summary": "Intelligence reports reveal that the recently assassinated Iranian scientist was the director of Tehran's covert chemical weapons and missile programs. The targeted killing near Tehran has heightened international scrutiny over Iran's undisclosed military capabilities.",
+      "deep_dive_audio_script": "Recent intelligence assessments indicate that the Iranian technological specialist killed in a targeted car blast near Tehran was the primary director of the nation's clandestine chemical weapons program. Slain scientists had long contributed to covert nuclear and missile development efforts. The assassination has triggered intense international intelligence evaluations and placed renewed spotlight on Tehran's suspected chemical warfare stockpiles and regional security posture.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcklIT3lVcHJRRHdjNG1vVEF5LVI5MVJ2Vkx4QkU1akRjMHR0ZXlEZzl4NGJ6OFZySUtIVmxnTHNQeHhLVmN5UWxGcm0yYzQyQ3hhT2Jsci1SYl9UWGtWd1FmdDE0N2JhcXBueHVpZ0dHYWQ0SmRIaGMzanVmX1UzSTJzZmluQW5SQTBDWTMzWEFhQ0w3bDI1aWpLeTktdGlDdTdIWDJVYklhQdIBrwFBVV95cUxOdjE2NWFGdXNzZl9kcG9LbERWcmU2aXRDNzhjRFkyMnVDTU9jcFF0cG0tMkMxbUR5SkVZWDY5eE52Ti1jbGFLZlgzNVJGNVMyODNoZ3F6c1BVZkMxZkNWWm5uLXdrR1gyZnZsR2I1ZHI1cGFFck5ZY0Ryb1BnVy1fRjVFajB2ZVJzOWZEWm5wSmtiTmV0V0tDWHdXTVQ2RW5pUFpLRWY1OTVMdXRnS2xr?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Indian shares subdued as US inflation data reinforces rate hike bets - Reuters",
+      "newsletter_summary": "Indian benchmark indices traded subdued as stronger-than-expected US inflation data reinforced expectations of further interest rate hikes. The Sensex and Nifty slipped in early trade amid broader rate hike fears across global markets.",
+      "deep_dive_audio_script": "Dalal Street opened on a subdued note as fresh United States inflation figures reinforced market expectations of imminent interest rate hikes by the Federal Reserve. The benchmark Sensex shed two hundred sixty points while the Nifty slipped seventy-three points during early trading hours. Investors reacted cautiously to global economic pressures, weighing currency fluctuations and foreign institutional capital outflows against domestic macroeconomic resilience.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Carlsberg shares clock strong 20% listing premium; how should investors trade? - Moneycontrol.com",
+      "newsletter_summary": "Carlsberg India made a stellar public market debut, with its shares clocking a strong twenty percent listing premium. The Danish brewer's Indian unit is now valued at approximately 3.2 billion dollars as analysts issue positive ratings.",
+      "deep_dive_audio_script": "Carlsberg India made a triumphant entry into the public markets, with its shares recording a robust twenty percent listing premium over the issue price. The Danish brewer's Indian subsidiary is now valued at three point two billion dollars following the strong market debut. Financial analysts have issued widespread buy calls, suggesting that the company can brew up to forty-one percent returns as domestic consumption trends remain highly favorable for the beverage sector.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVldpMHlpMGowalE1Q1ctb29VeklhX0QyOXNCN01ndVJkcFRhWWVkUmVVR2tlR2JSVl8wTWh1cEJBQVJteENBd2pqVV9xZHdhVWRORVNjUHBlWTdDdTZlOElNdS1uUzhrTWU2azZvUVVpSXRkd1Q3Qkx2WnlTYU1IeHUybFRKXzFFTW5oTFRkLTcxLTQzMnI0U2QxdDhYemFRNzFfcDQ0c1VsdzJTd1BjbHhZbk5nTklKUUl2aHNkLTVGamFwdWtmT3Z3M3NKb2VER2lSeEoxeGhVQdIB3wFBVV95cUxNTV9oQlVlXzBNd2tSUWVqSzlscHR3NG5HdHk3R3cyQlhsZGl4Um0xNVZ3WUZYZkVtUVNUWlhfb195VmRpeXFxY3lpS3BqMFJBRHZnUkVkQVc5RDQzdTY4NG53REF2REFOWXgyajFXQjh4bjl5bmhkTGFCSThjdlpmeV96MF9tbmdUbE9MVWx2V0VJT0M5amFzVU1JazNHdWs0NS1pbWpsSDRuTGhIX1htTG9scnU0eURfSU42bGlINGVJaFpJX2JWLUtURGN1VjdnbkZBcGxEN1B3UGJTMHY0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Gold Rate Today December 23: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
+      "newsletter_summary": "Gold prices recorded minor upward movements across multiple Indian cities, gaining roughly 300 rupees per ten grams in Delhi. Despite the slight rebound, yellow metal prices remain down for the month while silver held steady near fourteen-month lows.",
+      "deep_dive_audio_script": "Gold prices saw a modest recovery across major Indian cities, edging up by three hundred rupees per ten grams in markets like Delhi. Retail jewelers from Tanishq to Kalyan Jewellers report steady festive demand even though bullion remains down by over one thousand rupees for the month of December. Meanwhile, silver prices maintained stability, hovering near fourteen-month lows as retail investors monitor international commodity trends and currency movements.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOb1JOTHVIc1ZfS09RRHQwNlNIZlNRU0lxVmhvOXhWam1jTVhMZGxMSHZQZ25SZHZucFJ2NWR2OHhEWlc3bVJkVzF0ZEpXRUxXdmdVYW1HSmc3TkVlYWloNTFwUHRGUTl5dVl4cHV4ejE5c3Q0OWtiWUdKNzFoellrZHdZQUFfY09na2tXTFh4NHItU2lkX19iSXRoNGU4N1Yway1UODFKUlVuS3EyZGFfMHNldkJ6NWtiaDhPaElGRzMxTXhaYVhFU0NPUEtjQVVMdU54U3M3NE42SFU3WDY0QWZ5aEhRRnBGdGQ0M0p3eVBXLXZvM0twLUlYc0NpbWtPTzUwcEUxbmVhdkgtUlNRTWlyY1hKVDI5TXJscjdLVUJiSlnSAaoCQVVfeXFMUF83WHNiSndhR2xKRWk3RktFdDVsa0FEWXduOE5pTmIzdXoza1RWcURCYlQySmd1Y0FzY2FqYjZhQTdPOU93QlBMQ1Q5bW9XNWhTcVpNVnd0X1hQdEdVT215VUJ6Y0pXeUREd0JReExmSjIySWJjeU83TU5wUU01alZGWlBCWnBMOFg0ZV9pSTlPekt6UTZETWo0N20wdHlwakRXQUFTRVNQbTF1UjM4UXVUbXh0dGtIQTBneVVGRGNHOTJnZUtlQ3FLYU01VExiR3ZCaVNyN3Z4VW1lNk05TkZZam5lckVYV0hyc0hlTDY3TGdkak5iUTYyVnp6ZUJNSEMxNm1BUTNxaEpnTkNEU3ZxUjNYRFFscmxLUXByYjNlME9ZZlRfVEpEUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "No more one-click payouts? Banks tighten rules for business payments amid cyber scares - The EconomicTimes",
+      "newsletter_summary": "Indian banks and payment gateway providers are tightening cybersecurity rules and reviewing one-click business payouts following recent cyber security breaches. Regulators have flagged numerous vulnerabilities, prompting a scheduled security overhaul meeting in January.",
+      "deep_dive_audio_script": "Indian commercial banks and digital payment providers are moving to restrict one-click payouts and enforce stricter transaction authentication rules following recent cyber security scares. The Reserve Bank of India has stepped up cybersecurity audits, flagging dozens of exploited vulnerabilities across financial networks in the wake of recent bank breaches. Industry stakeholders are scheduled to meet in January to finalize enhanced threat mapping and security safeguards for business payment systems.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQc1o3OFBKdHd1c1JvajhZR2k4d0x1MUtpbUxnZEJjUjF5QzNrTXpYTkVVNlZIdV9aMll6MW9OYXltOWp5dndZVGc3RmdjN1VVRXRpb2JJcHY4NHhsRFQteVpDeXc3cGh3TldkaExnQ2R0V20xYlE4MzJQZ1ZqSVlpSHlwQ3hadUZkOFZYMlZ4UGJxc1MyS0xNTE9wMl9KWktQZE01RjJNbkxzOENMWjVSLTViRUxLQ3ZFdUhOVnZNSHVjYVh2eVM5NUJ6Zk1Uemo5YkJOQUczWUlJRXRDb29Ka2ZPeklyNURyczh6dklOQXlpYktkMmkyTzNqMkV6NndNM1E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people - The Guardian",
+      "newsletter_summary": "Singapore police fatally shot an Indian bus driver after a high-speed expressway rampage that left twenty-one people injured and damaged numerous vehicles. Authorities maintained that lethal force was necessary to protect public safety.",
+      "deep_dive_audio_script": "Law enforcement authorities in Singapore have reiterated that public safety remained the top priority when officers fatally shot a bus driver following a violent expressway rampage. The driver had rammed dozens of vehicles, injuring twenty-one individuals before police intervened during the high-speed chase. International wire services and local authorities have confirmed that investigations into the driver's actions and the transport company's safety protocols are currently underway.",
+      "source_name": "The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDA1VmJlVjN1cnJZelRGcmsyRHhSUzZrQi0yZmVTZlN1NzczODU4cFlIeUk4VWNQa21PamVTX1NSNTlUc1M5S1pGNUdNWVFrclEwY01NcWFKOFgwLVp0U0dQcEFXSUs0S2lrT2puU0dQcU5hcnA4cktRQWVJdlhsMXdVUkplUjBMZW9jc213WGthSUVZS1hqaGJMR1QtV0JjMXFWLWtucDlVamNxR3dkNDdn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "US, China Agree To Extend Their Trade Truce For 6 Months - NDTV",
+      "newsletter_summary": "The United States and China have agreed to extend their ongoing trade truce for an additional six months. The temporary agreement comes despite persisting bilateral tensions surrounding artificial intelligence chip export curbs and legislative proposals.",
+      "deep_dive_audio_script": "The United States and China have reached a formal agreement to extend their existing trade truce for another six months, averting immediate tariff escalations. This diplomatic extension comes despite ongoing bilateral friction regarding artificial intelligence chip export controls and legislative trade bills under review in Washington. Economic analysts view the six-month extension as a stabilizing measure for global supply chains as negotiators continue discussions on tech and manufacturing policies.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMklSVThMbmp0TzRRbnpsME9sdnBxbDl2bjZUQ1pjaDNKdWJjOG1vWEFYWHd6aENrM3N0a3VzYm9WdGdyQ05qOW9ERHZUeTdxWmVVOGI5akNxT3VabGVmc1FKSDBVaUE1ZGR6c2VoR2kzNmg4dlhCalAtZmJ5OTVndHhDNDBfOFhVZjFxTXpsblllU2w4ZXJOMU9hRjVuV0xqWlJBZXlmTGZOR0tMbmEwTk9HWlNVMVpGeWpTdWhCMXhwUDNLcDBuclBNdzBkeVFTSmc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Severe weather disrupts busiest travel day of US holiday season, delaying thousands of flights - The Times of India",
+      "newsletter_summary": "Severe winter storms and heavy weather have disrupted the busiest travel day of the United States holiday season, delaying thousands of flights. Blizzard conditions in the Midwest and flood threats in the Northeast impacted travel schedules nationwide.",
+      "deep_dive_audio_script": "Severe winter weather has severely disrupted holiday travel across the United States on what marks the busiest travel day of the festive season. Winter storms bringing whiteout snow conditions to the Midwest and flood threats across the South and Northeast have resulted in thousands of flight delays and cancellations. Airports from Seattle to New York reported lingering disruptions and power outages as millions of holiday travelers attempt to reach their destinations.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeU5XWDcwbE1KRkhnZHJ3ZlRheVN5LTJpdS0tcGxxa1dVX0g2cXJHMksxbldXYTBNRXBoZlM1Z1BFUmVIbHdBT0RZbHlWaldnRVpfQ2g2TzRIUm9LOHByTUx6dWtaMHJMZ21qbjNiazN2c3k0VjRtdm1wRnZ1d2pQbGR5Q0NraFFrZERkRGVPNTk0eWluWThZRWFtR1A1aC0tRGdObUlOOWlTR1Z6cTMwTHpFY2k4Yk5NYk40T0ltNjR3RnZnOENISUcxQlpGQ0tid1hIR1VmUVVYUnNYeUxQaUstRWxnamx6QmZMeTF2aThsYTNxTlc0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Tarique Rahman Speech At Defence Services Graduation Ceremony | No compromise on national security: PM - The Daily Star",
+      "newsletter_summary": "Bangladesh Prime Minister Tarique Rahman stated at a graduation ceremony that his government will make no compromise on national security. He called for enhanced armed forces preparedness and visited the inauguration plaque at the Defence Services Command and Staff College.",
+      "deep_dive_audio_script": "Moving to regional defense developments, Bangladesh Prime Minister Tarique Rahman delivered a firm address at the Defence Services Command and Staff College graduation ceremony. He asserted that his administration will maintain an absolute zero tolerance policy regarding any compromise on national security. The Prime Minister stressed the vital importance of continuous military preparedness and modernization for the armed forces. During his visit, he also inaugurated specific commemorative plaques at the institution, highlighting the government's commitment to supporting defense personnel and national defense infrastructure as regional security dynamics evolve.",
+      "source_name": "The Daily Star",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNG9lQVgwUk51WDlrcXV2UkZROFloODJNMV9majhFT2dBaHNiaHRpTUF0ZUdVaVVnTlFqWGV4SU9JcTM1ZDk2akZJZVRRUHIwTkE0SUZoTVN5VVdOVUNKN3U0c2g3ajZ4VzlxVDlYaTFMS2xDRTNIalc0UGxmUU81TWdqVDlJSnot?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "19 killed as Russia pounds Ukraine hours before Christmas truce; EU says ‘brutality on full display’ | World News - Hindustan Times",
+      "newsletter_summary": "At least nineteen people were killed after heavy Russian bombardment targeted Ukraine just hours before a scheduled Christmas truce. European Union officials condemned the strikes, describing the massive missile and drone attacks on civilian infrastructure as brutality on full display.",
+      "deep_dive_audio_script": "Turning to international news, relentless Russian airstrikes killed at least nineteen people across Ukraine just hours before a proposed Christmas truce took effect. Missile and drone attacks pounded critical infrastructure and residential areas in Kyiv and other major regions, drawing fierce condemnation from the European Union, which stated that Russian brutality was once again on full display. Ukrainian leadership noted that warnings had been communicated to international partners prior to the onslaught. Humanitarian agencies and emergency services are working around the clock to rescue survivors from damaged buildings while assessing the devastating impact on power grids.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR01oc1JPTko1RWRWRzBIaVJoSXdudU01SW9zVG1IUkNMeGV4ZHRBR3FpV3Axbk82aHR4OGxnRVlTd25vdW1yR3IwemdxdzlBT0FXeEYzRzhsYV9UMmg0QktBcDhuOGRlNEtxY1dGMU40Qm1fVm1pSkg3eDhwSWJQM3dNWkliUm9UcFo1Z1RvWk5ydmFNWmJZYlQ5blNnbXZ2Uy1wZnBYUTNrYi02RnA1ZGRndk1CVkdnUjBhYXFZQVF6cm5EakpRU051cTFma3AtbDZpMUs5U2tsRnRxWUNjM0tDWV9Rd9IB6wFBVV95cUxQaWsyWGNBcUNENXhpZ1hJYUxFQmtqZUV5TTJ2dTc0czctV19aYnZwcGYzdFNqdldMS3BueG5ycXFXUElqNXhsa1BSTk1ESGRiQU5VWUdzdGdYaHJpMFM5djV3TV92N1pXZU1TQ19nRkdlS1FBTGVlcm4zZG1KRUZWYUgzWnlrczE3WkFvWk5ydmFNWmJZYlQ5blNnbXZ2Uy1wZnBYUTNrYi02RnA1ZGRndk1CVkdnUjBhYXFZQVF6cm5EakpRU051cTFma3AtbDZpMUs5U2tsRnRxWUNjM0tDWV9Rd9IB6wFBVV95cUxQaWsyWGNBcUNENXhpZ1hJYUxFQmtqZUV5TTJ2dTc0czctV19aYnZwcGYzdFNqdldMS3BueG5ycXFXUElqNXhsa1BSTk1ESGRiQU5VWUdzdGdYaHJpMFM5djV3TV92N1pXZU1TQ19nRkdlS1FBTGVlcm4zZG1KRUZWYUgzWnlrczE3QWdUS3Z5dGQwTDVNOVVzZXV5ZzRLb212bWhiVkY4SlQxVWhhb1dvV3FrQzRKOC1uazluMUYxQS1zQjRObkFOT0JHVFBuZnRNeEg2Njd4UEg0algxYzRIZVdQWGNfeUx1MkFn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Indian Woman Missing After She Went Scuba Diving Near Pattaya 3 Days Ago - NDTV",
+      "newsletter_summary": "An Indian woman tourist remains missing three days after she went scuba diving near Koh Sak off the Pattaya coast in Thailand. Local authorities, marine police, and rescue teams have intensified search operations, but no trace has been found so far.",
+      "deep_dive_audio_script": "In an ongoing search operation in Thailand, an Indian woman tourist remains missing three days after going on a scuba diving excursion near Koh Sak off the Pattaya coast. Local marine authorities, navy units, and volunteer rescue divers have expanded their search grid across adjacent waters and coastal areas. Despite extensive underwater and surface searches, search parties have not yet found any trace of the missing tourist. Consular officials are reportedly in close touch with local law enforcement agencies and supporting the family members as search efforts continue into their third day.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcnprc193cUlfZ0ZaaFQxdjZzbzRwd1JSeU1Nb1kwellGQUhDODhDa1A2c3NFSURiVEJtR0tQc0ozSGdwd3ZzVXN6Vkg5MGY0RVJEUmo3dm0ydFdCa25tYzdaYWpxWkVLd2JxV0ZFNWlNYk53WjlGcXhUZi0wZzRROUF6TVVhVGF5VmRHY3AzNGduaE1qbkkwRl80d2xhdnFWc3oxdV9ueURSVUlvbTJoRHJDd9IBuwFBVV95cUxOeEhycmEyc1Z0QTB5X1dLWWg3Rld6Y0syVENwSUNobTJzUTRJRE1RMW9jVW1MZ0sxQzFhMk9Mb1k1QkVzc05FZE9LTDBtMWxPVUpfdW1VTk83VjI3MnVWYlBPbXpraWVkVi1yMFptbHlibDlnRDlIa0doYXU4NlRJX1dVSk9pd2ZXWE5xYlJhREN1OUZwQVJSdnl3VWxpTk12VFZSZnh5alpmb2JqakxDejNYaG91TjRMNmlJ?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 22
+  "new_stories_count": 23
 }
