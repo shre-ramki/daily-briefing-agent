@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-24",
   "date_label": "December 24, 2026",
-  "edition_tagline": "Morning briefing covering global security, domestic developments, markets, and international trade.",
-  "master_briefing_script": "Good morning and welcome to your daily news briefing for December 24, 2026. We begin in northwestern Pakistan, where a tragic suicide bombing at a funeral ceremony in Khyber Pakhtunkhwa has claimed at least twelve lives and injured dozens more, drawing swift condemnation. In New Delhi, a horrifying domestic murder has shocked the capital as an airline manager allegedly beat his wife to death following protracted disputes over the birth of their twin daughters and household disagreements. Moving to Southeast Asia, an Indian bus driver was fatally shot by police in Singapore after a chaotic two-hour expressway rampage that left twenty-one people injured and forty-five vehicles damaged. In aviation news, Union Minister Ram Mohan Naidu has saluted flydubai Captain Smit Machchhar after his heroic actions were praised by Prime Minister Narendra Modi. On the economic front, India's Union Cabinet has approved two major railway projects worth eleven thousand two hundred twenty crores rupees in Odisha, alongside highway expansions. Meanwhile, SpaceX is facing a severe lawsuit filed by the mother of a twenty-four-year-old employee who allegedly died by suicide following eighty-hour workweeks and denied medical leave. In Thailand, the search for a missing thirty-one-year-old Indian tourist who disappeared during a scuba diving excursion off Pattaya has entered its crucial third day without a trace. In geopolitics, Israeli strategic affairs minister Ron Dermer and Eisenkot have returned following high-level US talks, reportedly aligning with Donald Trump on regional red lines concerning Iran. Domestic financial markets saw a sharp downturn today, with the Sensex plunging around eight hundred points and the Nifty slipping below twenty-five thousand three hundred, led by heavy losses in Tech Mahindra and BEL. In corporate strategy, Donald Trump's new review targeting white-collar job offshoring has placed India's massive Global Capability Centers, especially in Hyderabad, on high alert. To counter ongoing airspace closures over Pakistan, Air India has announced plans to significantly expand its international operations out of Mumbai. In infrastructure updates, Maharashtra Chief Minister Devendra Fadnavis has confirmed that Mumbai airport's Terminal 1 will not face total demolition at once, ensuring operational continuity. Maritime security updates confirm that two Indian seafarers are safe following a tanker attack off the coast of Oman. Looking broadly at the global landscape, a comprehensive review of twenty-six highlights ongoing geopolitical shifts, including conflicts in the Middle East and evolving trade dynamics. Finally, the United States and China have agreed to extend their crucial trade truce by six months, even as Beijing released a scathing annual report accusing Washington of persistent World Trade Organization violations.",
+  "edition_tagline": "Midday briefing covering global security developments, domestic political clashes, market movements, and international updates.",
+  "master_briefing_script": "Welcome to the Midday news briefing for December 24, 2026. We begin in the Gulf of Oman, where the Indian vessel Desh Mahima carried out a swift rescue operation following a projectile attack on an oil tanker that left two Indian crew members missing. Meanwhile, in Pakistan, at least 15 people were killed and 12 injured in a devastating suicide blast in Khyber Pakhtunkhwa during funeral prayers. In domestic politics, BJP workers sprinkled Ganga water on a road in Asansol following Rahul Gandhi's visit to a coal mine blast site, drawing fierce protests in Parliament. The central government has also initiated extensive online safety consultations, flagging grave threats from revenge porn and digital arrests while proposing strict new AI content labels. Moving to regional governance, the Centre has firmly debunked claims of a supply blockade or cargo ban in Lakshadweep, pushing back against opposition allegations. In national political sparring, Union Home Minister Amit Shah slammed Rahul Gandhi over his remarks and warned him that he might end up isolated. On the economic front, global stocks received a Christmas lift after the United States and China agreed to extend their trade truce for six months, even as domestic Dalal Street indices suffered a major slump with the Sensex tanking 786 points and the Nifty closing at 25,280 amid IT and FMCG selling. Gold prices edged higher to 1.28 lakh rupees per 10 grams on firm global cues. In aviation, Air India Express and IndiGo announced plans to restart flights to Saudi Arabia starting in January. Globally, smart glasses are facing growing privacy pushbacks, and in West Asia, three oil tankers were attacked off Iraq's Basra port alongside ongoing incidents near Oman. In geopolitical shifts, Donald Trump criticized Benjamin Netanyahu during a meeting with Israel's new prime minister while Palestinian Christians received holiday entry permits. Finally, the death toll from Nepal's devastating flood disaster rose to 4,568, and a severe El Nino-linked landslide in Peru claimed at least 23 lives.",
   "stories": [
     {
       "id": 1,
@@ -674,8 +674,195 @@
       "source_name": "Forex Factory",
       "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVy1wZUpyNXBlNE9nSmlPbERUUVZXODRwLWtVa1dHTDFVM2hNZ005UURTdFF3OG1xWV9faXJ4RkI4R2FSa3N6SmFLWnlsc1p2M01SamNkZFZQd1FtdWtlSWtKUlRNc21lZWdub0tiRXE3NEUzSXRnSHJNUVFEQTJselVkQWVRSElGYUdtY3BEUnN5SkVqaEZv0gGcAUFVX3lxTE1fVXJmOGNjQnNwQjBYTnI1UTFVU084QWRvSkdGMlBlQzFnYmEzMlNXTDhmUzlXWm1LbGJ0dnl1LXN5eE9GTlp6b2g3TElkNUVKb1FER2pvTFdSZ2oxXzliVUNJZkttcnlvZVpPYUJwNWwwNXBCS2todFgwVXgzT1NSYm8wbzk4TGU1OExjV2JtbV9KVmNoeVJ3Yzc5Uw?oc=5",
       "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Indian vessel Desh Mahima carries out swift rescue operation in Gulf of Oman - News On AIR",
+      "newsletter_summary": "The Indian vessel Desh Mahima executed a prompt rescue operation in the Gulf of Oman following a projectile strike on an oil tanker. Two Indian seafarers remain missing following the attack. The Ministry of External Affairs has strongly condemned the escalation in regional maritime threats.",
+      "deep_dive_audio_script": "The Indian merchant vessel Desh Mahima carried out a swift rescue operation in the Gulf of Oman after an oil tanker was struck by a projectile. Officials confirmed that two Indian crew members are missing following the attack, which highlights mounting security risks for commercial shipping in West Asian waters. The Ministry of External Affairs has strongly condemned the assault and is working closely with regional authorities to locate the missing seafarers.",
+      "source_name": "News On AIR",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaDlkNHB3ckU2RGs0Q0l0RTBIMkJSSUpZaFhuSDQ3WHJpNmplUGZlTV8zZUVFUHRwT0pZRXJCNGp4MjFhS0s4YkpCdmxTTTBvRHZIMzhXTFYxT21MQ0lZeVZVeThYUktzcVV2UEhfV2lPZ1M3cWVZVFQwd0JzRVJPcUhYSDNYMzgzTjFrUmZHN2duS0xjOEU3SUZ1NmVWajRoMHBFcWM5UGM5S0xxdE4wTTE2ZWsydjdoUFI1M0tmRks?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "At least 15 killed, 12 injured in suicide blast in Pakistan’s Khyber Pakhtunkhwa - The Hindu",
+      "newsletter_summary": "At least 15 people were killed and 12 others injured in a suicide bombing in Pakistan's Khyber Pakhtunkhwa province. The attack occurred during a crowded funeral gathering, triggering widespread condemnation and heightening security concerns across the region.",
+      "deep_dive_audio_script": "At least 15 people lost their lives and 12 others sustained injuries in a devastating suicide bombing in Pakistan's Khyber Pakhtunkhwa province. The blast ripped through a crowded funeral ceremony, causing massive casualties and sparking immediate rescue operations. Local authorities have placed security forces on high alert as investigations into the perpetrator network continue.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVWdkQ3l3MXBKaFdSVXBTeENyanhYRDl6VUR0SkxGZUxmN2hwcmp2T2dzRUlIWmd2YllVcjM5NVFZUHFSR2tJOEVsZFY5X1N4MjBaT0hZanRFeXg0a3ZFMXlXbG9ESkFkWTZJTUlhUThPYzJreUxzZllsN1JCSEVFQUw3T2lFLXRKLXJXem5ubmdpTHhSRG9teWZqQkJoQXczUTdIelo1alpnbzlxczN0ZnlWRjZBSGlucEhsbTJSM0ZPS3FtVFdCMTFjcE11QQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Bengal mine blast: BJP workers sprinkle Ganga water on road after Rahul Gandhi’s visit to Asansol - The Hindu",
+      "newsletter_summary": "BJP workers sprinkled Ganga water on a road in Asansol after Rahul Gandhi visited a local coal mine blast site. The symbolic purification ritual sparked sharp opposition protests in Parliament, leading to brief adjournments in the Lok Sabha.",
+      "deep_dive_audio_script": "Political tensions flared in Parliament after Bharatiya Janata Party workers sprinkled Ganga water on a road in Asansol following Rahul Gandhi's visit to a coal mine blast site. Opposition leaders strongly protested the purification ritual inside the Lok Sabha, calling it divisive politics. The uproar caused considerable disruptions, forcing parliamentary proceedings to be temporarily adjourned.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSXRyb0VieV9KdnluUGVZaVp1dEgwdWtZNF9vSXFTOEVSbklSUVJzZ3ZFQ1otUlJaUllIWlFJVEdPZktEenpsQy12Tml4T0RHYVJiV1plNEtxSnF1elFncjBhZEZfQWwyU2RZY3p5WFRscXhJOGxUMVpxWHVtdDhFTTU5X01DWE9wQXZha2kwak9HbjFYNTVIZmRrS3hsaENmUnZCTWo5V3dHUXVpQVdESXUwbjI3ZVRKZU5EeHFVRzFRSFZ0a2JHcnBpQVN3dXppdHNXS1lCMVhRa1B4ZThaNjhaZDk2VkQ2YkNmYmJXU01DclB5dWt3dkN30gGAAkFVX3lxTE1NeWZCdzY5MWJHbmtueEdxY1RFWVRaa3FzMWtYa3R1WGc5S3VXYmthU29YaEVKVjMxMmluUmE5dTdTR1lzbHp5WXBDS0M3VzlYMW1XdzRHWEU0ZE44NnNlNUduN1RjMXJIOUdIZHlGbll5d0JUckdOMlJJc2JQSkRxa2lmcHpkQmQtRGRPaTlZZ0lZazR0ZEVJdW1HeGlQVFpmME1JbGdTcVpYaUF4Q0Rac05UdTYtdVhGRzFPWUVyNVlrLXlsMzZ4c0U0ZTJaUDFLa3NtaG5wU0kyYy0xYjlocG1fNmJqNkpWZ2hiOGFnUUxQWFJndEJEb0RWVl9qVF8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "Govt starts online safety consultations, flags threats from revenge porn, digital arrest | India News - Hindustan Times",
+      "newsletter_summary": "The central government has initiated nationwide online safety consultations to combat rising threats like revenge porn and digital arrests. The comprehensive legislative framework also proposes mandatory artificial intelligence content labels, bot disclosures, and stricter algorithm transparency.",
+      "deep_dive_audio_script": "The central government has launched extensive public consultations on online safety to address surging cyber crimes such as revenge porn and digital arrest scams. Unveiling a massive policy framework, authorities proposed mandatory artificial intelligence content labels, clear bot disclosures, and stricter oversight of digital recommendation algorithms. Officials emphasized that online intermediaries must enhance user verification to protect Indian citizens.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSG1PM0d3QVBVSGpIRDZlclJOMXBzN0lTSjUtd2ZYMEl6SWpCWjVpYTdPLWFMZGlYUnNzLXhrYUV0NFlZdzFXWWtjSWRRb0Itbkt5aTR2VWsxUlJJd0Y0d0N6WUxFUDRTUDdZN1FqZ0dDM094VlZKNlJSTnlRYktiQTU3Q1JUTngxb0Q3WE1vM2RYaElqUzhTYVQyRkRzQnFKVFZBWDJPQnd5cmtzS2RPSlZwMjRzdFlYd3NObVNFbTJZTHcxRlE4SlZBelp4eHdIX0JJaTdaVUZxMFpidEc5WU5ZSlhvaXM5cUNoWXRfZXpXbDVWNjhScUd2dHBydk91S3pDWFlyZFpmaU3SAZACQVVfeXFMTjQ5aS0xdUtmU1ExeGR2RVh6UUFkZFR3bXRZMmNuWWVRRzB5NzBJdWp1Q2U5VGpFTTd2X25QWjhLXzFsdExpODF0QjZzdUctWDFNTjFwQlRGTEhtcUZqUmVLYmVrUG9PT3lfVU0wR0hqTzJZNU80V2N2UnBWWHhHMEFjdTc3eHRUbE9tbk4xZ0pwX1hOekFabHlWSno2dGN3alhUQmp2bFVQanNEU0J2bTlxN0xWUEdUUzVsdDYtMkJoTmhqNGphdU1ZTTBPb1FqdkdkeTdoRjhPS0liMnRuWmhLLUZkb1hYZzNfZFdaT3VaUFZfRlVhbEg1UFlfVzdFNUQ5TzBkQUJQaWptZTJmY1I?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "No blockade, no supply ban: Centre debunks claims over Lakshadweep cargo movement - The Times of India",
+      "newsletter_summary": "Government sources have firmly debunked allegations of a supply blockade or blanket cargo ban in Lakshadweep. The clarification follows opposition protests and letters from political leaders demanding an immediate review of transit restrictions in the union territory.",
+      "deep_dive_audio_script": "The central government has strongly rejected claims of a supply blockade or blanket cargo ban in Lakshadweep, dismissing opposition allegations as baseless. Government sources clarified that essential cargo movement continues without interruption, countering recent protests and letters from political figures who had raised concerns over local unrest and transit restrictions in the islands.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQnZUWV9LUVk2U09NRHZwV1dobWhXLTVwRldOM2NIcHRuZmR6ckd4TF91LUFWM1VzLUVpR21ES0Jkb0taNTgtR0JRU3I3TUMzOXVLc1MxeFdnQU81d2dudFM4Q0FwLVRZSVVpVktQOWpNMWc5NnBZODlPNEFBSkRBSXlfZXY3T0ExbXVibUIwdlFDMzF4MnRjbDBpdnVnSVd1SFl0cENfWGstMGNFMjdHNG56bnNmLWRHZ2N0YWVIeGJDSGlLdkQ3UnpweVdIMUZ2empiajBxYlhrdVRHVTV1cg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "'Always Moves Around In Anger': Amit Shah Slams Rahul Gandhi Over 'Gaddar' Remark - NDTV",
+      "newsletter_summary": "Union Home Minister Amit Shah launched a sharp attack against Rahul Gandhi, criticizing his political rhetoric and warning that he might alienate his own allies. Shah contrasted the BJP's inclusive coalition approach with what he termed Congress anarchy.",
+      "deep_dive_audio_script": "Union Home Minister Amit Shah launched a scathing critique of Rahul Gandhi, accusing him of constantly moving around in anger and branding political opponents unfairly. Shah issued a pointed warning that such aggressive posturing could end up alienating Gandhi from his own political allies. The senior BJP leader contrasted his party's coalition-building record with the opposition's ongoing political strategy.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjhWOTRzYkVnNWYzQVppYnZGNTFTWDc4WlFsNzZ6cS1oR2V4MnB3aXlDcWpqNXVHYkU0TVptLW5XeFBBdjVDNEdKdjRta2poNTdMV3VzcUhfTUpnYkZhelBRYmFMdGxPYVBRdG04U1VWVnZtaVFEb2NwZXhTRVRGWktPTnRSbGdIMldvby1SRFo4SUxYbHgxS1h2T3h3dE9rQk0wLVJhRy1XdkZ5czlxTXJ3eHk4Zi15?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 68,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Stocks get Christmas lift from US-China trade truce, dollar firm - Reuters",
+      "newsletter_summary": "Global equity markets received a positive holiday boost after the United States and China agreed to extend their bilateral trade truce for an additional six months. Despite lingering tensions over semiconductor supplies, the agreement helped steady investor sentiment worldwide.",
+      "deep_dive_audio_script": "Global equity markets received a positive Christmas lift as the United States and China agreed to extend their existing trade truce for another six months. Even though friction over semiconductor technology persists between the two superpowers, the extended trade pause reassured investors and lent firm support to the US dollar across major currency exchanges.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "Air India Express, IndiGo to restart Saudi Arabia flights from January - BusinessLine",
+      "newsletter_summary": "Low-cost carriers Air India Express and IndiGo have announced plans to resume flight operations to Saudi Arabia starting in January. The carriers are gradually restoring routes to key hubs like Dammam and Riyadh following previous schedule adjustments.",
+      "deep_dive_audio_script": "Indian carriers Air India Express and IndiGo have announced the scheduled resumption of flight services to Saudi Arabia starting in January. Following temporary suspensions and route adjustments earlier, airlines are restoring connections to key destinations like Dammam and Riyadh, providing much-needed relief to travelers and business commuters in the sector.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUy16V1pPTUVieGtnaGgxamVVNjRPS0xYb3BzV1VVZ0Z0cXpoZkVxVDhSZF9TNUpRdG9NMVhya3dZcmlDdlVTNjdlS21ZNnJMWUt5NkQwMVl4U0ZzZXRxT2hyNkVlYldCQ0JkN1NKMG4wUVZwNWEtSnVxajhmek9hV0hWUTZTZTYyUmYyWkVIb2xiN1VJR3M5RkMtNnhYYWdpSV9JeUk3dF9TZmE5Wldrbnp6bTI1U1A2ZzJoTDBSaHJFd25PejY4QUxBYUhIZV9WRkdWZmtZc2dyZ9IB4AFBVV95cUxPLV95Q0d6LUp1XzYtY1otcHJBVWtqT3NVYlBZX0EyWTJMUWg1TTN3MUJZamhUMklIZkx4cmhLNWlqaUZJUG52MTFBTVVONm4xNFRPLWMxMlhUMmJQWDgtNVVVRGdHMWxndUllQ3lPby00TVFzYkp6TVJYUWhVSzVMOGpXMHRoZkxCM2pGZFJQZlMtZDFSQzZBSXltLTNFUVlVUkhKYmI2WHZJeWxqeFluMnA3czlOUlVVN1U1SXR1QXdUc1huaHplSE1OZDJKbmNlLTVGWDk3MGhNNmVXOXVJbg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 70,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Stock Market Close: Sensex tanks 786 pts, Nifty at 25,280; IT, FMCG indices slump 2% each - Business Standard",
+      "newsletter_summary": "Indian equity benchmarks suffered a sharp sell-off, with the Sensex plunging 786 points and the Nifty settling at 25,280. Heavy losses across information technology and fast-moving consumer goods indices dragged markets down amid growing inflation jitters.",
+      "deep_dive_audio_script": "Dalal Street witnessed a sharp sell-off as domestic equities took a heavy beating driven by inflation jitters and US Federal Reserve rate hike concerns. The Sensex tanked 786 points to close lower, while the Nifty slipped down to settle at 25,280. Sectoral indices in IT and FMCG bore the brunt of the downturn, each plunging around two percent during the session.",
+      "source_name": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRjZnbmo3NXphUmZNVmlDUUlkYnJic29hTjY3OUg3bENtTW1oaUdrMTE3YzdBTTdGNzZBekZNRWJoVS1mTnphODFWZGdYOF9MU29Pd2xwYl9BS0xSbHk1MVU1OUJaTG1iV25jQ0RVeEZaUGkzX2UwdHJWSXVsWWxVVUQ5ZlQxNFNlTm1TaFFCbl8xRkZPZ09tZ0RCbDRLMEh3YTQ0UUcwMW5mTzZUXzB6UTY5enBfbGRiNDFtSXNXSWZNOWxZNklrb2FwU1dyM0V2RmFVNTVnUk9CVnROZUNGckRaZklYdjFYTUR4dlM3ejdsbk1ZcmlXMGY5R3ZDeUXSAYQCQVVfeXFMTmxtbDk1d0hoXzFucjdBQ3VtMFQ5RGNDS250QnNrdnZKc2lSdGJ1dzFEUm10c0xlRUFsMXdKN3gxRnJlRGJjbHNtTHZCdkROMVAxWWxNRG9MaXpLOEpwSm41bnJFYTFRZ0Y2VWNqMGVnNUs1VE4yQTFYLU9fa0VOR19HYWlzODIxeGl1eEE2OTRsUldLNHU4aXZVandzRlRfdkJlT080UU91QjZVaGVyZndUX19XUGh2ZTNzYTAyV1UxMFhOU0xzWjZ5djhKNjZ6dnE2MHF4eUJvUFhuV2tSYk5VcjNVUWo1eHVJSUJSNFJrRmUzVmFjZGJJcl9SbXdHNEt3UzM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 71,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Gold Rate Today December 24: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
+      "newsletter_summary": "Gold prices extended their upward momentum across major Indian cities, trading firm at approximately 1.28 lakh rupees per 10 grams. Bullion gains were supported by positive global cues and steady festive demand across regional bullion markets.",
+      "deep_dive_audio_script": "Gold prices extended their gains across major cities in India, supported by firm global bullion cues and steady domestic demand. Yellow metal prices hovered near one point two eight lakh rupees per ten grams for standard purity. Analysts note that safe-haven buying continues to provide strong price support across regional markets from Jaipur to Coimbatore.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOcVViOHp6Q1l3WEs4dHV5aG8wMTEtSnBBU29iamhuYUktTzFVNXdEem1VZ0tKS18yc3lNVkFjYVk0WVJ5Q2Q1TjhPU2hVZGQ4VkE0bzJkeTVFc29HSlNUaDVSMW1oUzAwYmdBdTg0eGJVSngyb0ptYk9YdXJCR2Z0NmdiU1Rrb1ZlSzYyTzEySjNkRkw2eWZhcjVnUm1lSjJNOW5Ia2lvbTgyRllodjZBSjhOWTd3b01wNHNlMjAtUHZSNlpTUmgxejI1SzFQNDFBV2ptRzFMNjFmSE5uLWpiVjhPOWdsV3FHOGxRY2xjWFh5NFZVdVpVc2tNLURiZGxNeFUtZ2hlVll4bE1BU3NpeEF3Tm9BUzZwWUJjRWQ1a0VLeEXSAaoCQVVfeXFMTjNYaFJpbGZjY3JaUXc4TDFLME15RVh4aHY1Mkd5YmtWY08tSFgtaHNvSS1OYzZaRlpzTXBiVWJkNTZBWjI2eUtRb1hZMTlBUEJYdEVURGs0NWJrTl8zODA0UFl6djBYRkEtSV9SM0F5cjY0enpuSGVwcmxteXEyN2JJTjFJN21xUmJjX3ppSnhpNkt2elhGUjFtLUJxeU1ocGc1ZDdnSFRCdzJUZlh2cGJUX19uQTFFNEtRVHdzcExHS2lRYVQzM2I1UDAxZnphNFJlekp1WjBWZ3lGLTZISENUd3hiTUZsVXZEaC04ZjBBUVBmeXZfNElGV0tvU3FEb25BT2xWVHRXYk82R2Yzb1QwRXpILWJkM1MzdTg1RmQ1OWhmS3d5cW03QQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 72,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "Smart glasses face growing global privacy pushback - Reuters",
+      "newsletter_summary": "Smart glasses equipped with cameras and recording features are encountering increasing regulatory and public pushback worldwide. Regulators are raising serious concerns about continuous surveillance and the lack of explicit consent for bystanders in public spaces.",
+      "deep_dive_audio_script": "Wearable smart glasses equipped with integrated cameras and recording capabilities are facing mounting regulatory and public pushback across the globe. Data privacy watchdogs are expressing alarm over continuous surveillance risks and the absence of clear indicator lights for bystanders in public spaces. Tech companies are now facing pressure to implement stricter privacy safeguards before rolling out new hardware.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG9GaDU1NjBVbUg1TXM4STZnbE9LRkJZb05SWUpFelNUZUFMcS1TdkxEbWE4OU1CQUh6V1FsTlJyZnRzSUE3cWZHMzQwMFJKaC1wTHpmRDhPV3BwSDhwZWd0enVRZXFxNWRpTEVGVDY0OXZOaG91ME9RSEZOSUxfdVJwMDluVDYyOGxPQ3NPQ2RiNUFocmFR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 73,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Oil tanker hit by projectile off Oman coast; 2 Indian seafarers missing; MEA condemns attack - The Times of India",
+      "newsletter_summary": "An oil tanker operating off the Oman coast was struck by a projectile, resulting in two missing Indian crew members. The Indian government has condemned the maritime attack and initiated diplomatic efforts to secure the safety of affected mariners.",
+      "deep_dive_audio_script": "Tensions in West Asian maritime routes escalated further after an oil tanker off the coast of Oman was struck by a projectile. The incident left two Indian seafarers missing, prompting an urgent response from Indian diplomatic missions. The Ministry of External Affairs has strongly condemned the attack, reiterating calls for the protection of international commercial shipping lanes.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVU1ycnhNUHg2aDVhQjNEblk0cVVRLXY1M00tOFdmOVJva0E3MW9pbmZxUGdrd3NtQ1BEazBFTmlJS1RBUldBWUpocXBhVUlKWHpUZzBFT1ZlaDB4Sm1aTHpXcUllb1JtN25qRUE3RUZfNFZLYW5QT1JZTXNOWWo2MTRCNjNUeDBOU2xWSDBBU1p1cm9uQk5UT3F1Zm5KbUkxZkxBdm5lUDFoczljWGQxamJqQTFRcDdZelJyVkhweWR6ZVRHOHd1ejM3LUE1OVJZY1hUbVF2aXk1R2kteWhHcTQ1UkNpZzZCUEpqNVd3UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 74,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Trump Turns On Netanyahu With 'Sabotage' Jibe As He Meets Israel's New PM - NDTV",
+      "newsletter_summary": "US President Donald Trump criticized former Israeli leader Benjamin Netanyahu during a meeting with Israel's newly appointed Prime Minister. Trump accused Netanyahu of political sabotage while discussing regional stability and post-conflict arrangements.",
+      "deep_dive_audio_script": "In a striking political development, US President Donald Trump used strong language against Benjamin Netanyahu during his meeting with Israel's new prime minister. Trump leveled a sabotage jibe at the veteran Israeli leader while outlining expectations for regional stability, marking a notable shift in Washington's diplomatic engagement with Israel's new government.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVU9tRTZNMGExQTdFRkM3QXNzQ19HQlQtZjZfUmRkdHJGelhQUmRtS052dWgxeDZXa3dwMmM5c0RNRFhOVFBzQTZFRDVKb29TTU4wMEM4NHFoX1VFZk5EaXZUWm42V3VWM2lRNU9PUUY2dFd2RnpxeWxPeG5qNjhJaWcyUmhGdkFkX2hUa1NsQldicXNnV2NBRjB2TXI1RmZCZXFDeVVjdmFFZFFBaWNLT2djWFF0S2l4dTNRUjJRTjLSAcgBQVVfeXFMT1llX01HaXNqRHRubzhLLWlSdENvU1c4MXUzeUtWZUtjNjFCZ0ZDQTJvaHFNWl9GaXppN2NrbkhiV2lJTkdYSm12QTMzbnl6aGh6SXJOT05vSGhqdF9ub0Y1bmU5MDdBOEZYTzQ1Z3REcGpIYXNUVnNfb0plNlNTd0VaNkdkTWpPUzVDR3c5RXhQbjBTbXJHWFg1NGtLMy1HeHkyZHduN3d1MDJmMjloU3ZzaHRFWG94SlR3U19pQl81SmFUZFo2Z3A?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 75,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Death toll from Nepal flood disaster rises to 4,568 - Al Jazeera",
+      "newsletter_summary": "The confirmed death toll from Nepal's catastrophic flooding disaster has climbed to 4,568 as rescue teams recover further remains. Authorities have formally declared hundreds of long-term missing persons dead following extensive DNA identification efforts.",
+      "deep_dive_audio_script": "The official death toll from Nepal's severe flood disaster has risen to 4,568 as recovery operations continue across river basins. Authorities have formally declared hundreds of missing individuals dead following DNA identification processes along the Trishuli River basin. Families are being assisted by disaster management agencies to claim remains and receive government support.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGo2T1kxRFV2Y29TcEI1SlZ5VXBKVU81TW1xell4Q1NSd2UxcEJUSTEwSWxjNVVhazNQdHU4cVAtdHZqSXBRWHlSRThxcFBaSjktdHRpaWszbVJCMDlQRXlUOWY5MWRWUFQxZzF6UmZCWGw5dUswRmVCX2FGUzI4Ynphc0M3cWpLOXBxS1pieFR1M043LS1v0gGcAUFVX3lxTE1mVmNWUW5zODdzb285YjV2amM0bWdpZWlKUHgzUG05bE1oci13a0M0VFZ2VmItMFM3Yk1TVEJOQ3c2Zk9meEZfQlZRLW9lTEx3czU5aEVfaVJlODZRUVdnRTYzdjZSM0dQbXUwc1MybExYdGdIdk03ZWNMWTZVSEhUUXlLQ3kyTHFVRHZaM3lVSUlyWnpSSHZ4VEctVQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 76,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Palestinian Christians to be given permits to enter Israel during Christmas - The Times of Israel",
+      "newsletter_summary": "Israeli authorities have announced that Palestinian Christians will receive special entry permits to enter Israel for Christmas celebrations. Thousands of pilgrims have gathered in Bethlehem, bringing renewed hope for a local economic turnaround.",
+      "deep_dive_audio_script": "In a seasonal humanitarian gesture, Israeli authorities announced that Palestinian Christians will be granted special entry permits to visit holy sites during Christmas. Thousands of international and local pilgrims have gathered in Bethlehem for the festivities, expressing cautious optimism for a cultural and economic revival amid ongoing regional challenges.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXdZanFHdmhqS0k2UGlLZW94bmk0ZnpveWpYWmxUMVE2MjJPWjdxQmR0bmpQUC0wTXlqTi10MnZtU2xHN0xHaV8xQlFEQmh2SGpLVEt0cHVMcElVd1hlX1U0OWU1b2VTT1p4RUhIa0NzY1kyWGpRdklIQjVTTi1sdUZxUGd1U0wydEVNZGhPd0lVYzFscnRFMi1iRUFHRlo0bUsxMXZ2WGRVOU95ZlhhRWtKS1lhcmhtSlHSAb8BQVVfeXFMUHAxWXZFX1Zsby11cWdoMVRVbmg0SnNGTV8zQm5lMk4xeEJvVDVBRVBMTkF6Rk1aX3lxd3ZKdmRFcVVVaUJhejVSLVBMYVhSak5ZeE91dllnb3JKcndrWWRzcnF4aUZ0M1RzUU5FZ0duaW9RN3Rzb0dERUg1aEhJaGdtX2hhU1V4SUE0ZG00Y2NQb1NEQ3NFbWZTN1AzLUhwZlBlTG1naGl0VFBwRUVmS29tLUhLZmdZOXR0TWZ3MHM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 77,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "At least 23 people die after a landslide in Peru amid warnings about the effects of ‘El Niño’ - CNN",
+      "newsletter_summary": "A massive landslide triggered by severe weather linked to El Nino has killed at least 23 people in Peru. Emergency services are struggling to reach cut-off areas as rescue efforts intensify following national emergency declarations.",
+      "deep_dive_audio_script": "A powerful mudslide triggered by extreme El Nino weather patterns has left at least 23 people dead in Peru, with local authorities warning that the situation remains critical. Emergency response teams are working around the clock in difficult terrain to rescue trapped residents and clear blocked roads, prompting broader emergency measures across South America.",
+      "source_name": "CNN",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY21hb3A0T3ItNWNBd3ZSSmQ2OHhMTjFDaFNWVVZzTjdaclhyMkoxU1ZnNVl5RHRBYXI3VmxjSF8wVnZVa19pTGUyLThma0lqbmJfbzU4czBYMlJmRHNneFN5czdIalVkbWd0eXp0QUI1WWN2YUtLSmZ5cTZCSGRHRm5ScldpblhXc1NoYkhGRXhZa2FSQzdmX0FoaU03eXZl?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 78,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
+      "newsletter_summary": "Three oil tankers sustained damage following drone and projectile attacks near Iraq's Basra port. The incident prompted temporary disruptions to local oil exports and heightened security alerts across Gulf shipping routes.",
+      "deep_dive_audio_script": "Three oil tankers were targeted in separate drone and projectile attacks off Iraq's Basra port, disrupting regional energy logistics. Iraqi authorities temporarily suspended oil exports from affected terminals as naval security forces scrambled to secure Gulf waters. The attacks compound ongoing security concerns for commercial vessels operating throughout West Asia.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 16
+  "current_slot": "Midday",
+  "new_stories_count": 17
 }
