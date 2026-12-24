@@ -1,0 +1,252 @@
+{
+  "date_iso": "2026-12-24",
+  "date_label": "December 24, 2026",
+  "edition_tagline": "Global developments, cross-border tensions, geopolitical updates, market shifts, and infrastructure challenges dominating headlines.",
+  "master_briefing_script": "Good morning, and welcome to your December 24, twenty-twenty-six briefing. Starting internationally, Catherine Pollard has been sworn in as interim United Nations chief following an unprecedented leadership deadlock that left the global body without a permanent leader. In regional conflicts, Afghanistan launched retaliatory airstrikes on a Pakistani facility, claiming sixty casualties, while New Delhi strongly condemned attacks on residential areas. In domestic news, Prime Minister Narendra Modi met Flydubai captain Smit Machchhar, praising his exceptional courage after he foiled a cockpit attack. Meanwhile, former Bangladesh Prime Minister Sheikh Hasina's spokesperson announced plans to return to Dhaka on December 27 using the land route. In political developments, cricketer Mohammed Shami met Prime Minister Modi at a Hapur rally, playfully deflecting political debut queries. Back in the capital, dense fog paralyzed Delhi Airport, stranding passengers inside aircraft for hours as over one hundred fifty flights faced severe delays and cancellations. In West Bengal, the National Human Rights Commission issued notices over a fatal coal mine tragedy at Chinakuri, while the Calcutta High Court questioned directors over safety lapses. In infrastructure, Ladakh secured one point five acres of defence land in Nubra Valley to develop a civilian airport terminal at Thoise. In Gurugram, high-rise safety came under intense scrutiny after a major apartment fire, prompting the founder of DLF to criticize government handling. Internationally, a two-day Christmas ceasefire between Russia and Ukraine took effect, welcomed by international leaders as an important step toward peace. In trade, the United States and China extended their trade truce by six months to avert fresh tariff wars. In defense, Türkiye and Saudi Arabia are exploring joint production of fighter jets and military drones. Economic news featured President Trump criticizing the Federal Reserve over interest rate hikes, contrasting with positive year-end stock market performance. In corporate finance, Nvidia's H-1B filing data revealed top software engineers earning up to four crore rupees. In international security, Pakistan released footage of its strikes, drawing strong condemnation from India. In travel mishaps, a search entered its third day for an Indian woman missing after scuba diving off Thailand. In immigration updates, Canada placed nearly eleven thousand Indians on exit lists as part of a wider crackdown on overstayers. Finally, the World Meteorological Organization reported that an exceptional El Niño climate pattern is peaking in January, with impacts persisting well into the new year.\n\nUS intelligence agencies have uncovered a major geopolitical development, revealing that Nvidia semiconductor chips were found inside Iranian drones used in attacks against American forces in West Asia. Investigations highlighted how commercial technology components found their way into military hardware, raising critical questions regarding supply chain security and export controls for advanced electronics. In domestic politics, the Epstein files bill has officially become law after Congress successfully voted to override a presidential veto, marking a significant legislative rebuke and forcing the release of withheld government documents concerning the high-profile case.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock - Al Jazeera",
+      "newsletter_summary": "Catherine Pollard has been sworn in as the interim UN chief following a leadership deadlock. This marks the first time the United Nations has named a caretaker secretary-general after failing to reach an agreement on a permanent leader. The General Assembly oversaw the crucial transition during its resumed session.",
+      "deep_dive_audio_script": "Catherine Pollard has officially taken oath as the interim United Nations chief. This development comes amid an unprecedented leadership deadlock at the global body, marking the very first time the UN has been forced to name a caretaker secretary-general due to member states failing to agree on a permanent successor. The appointment took place during a resumed session of the UN General Assembly. Observers note this transitional period highlights ongoing challenges in multilateral diplomacy as international delegates attempt to bridge deep divisions moving into the new year.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLXJGYUxQcWtFaldEWFdJQm94eWVTUTluZG5wcVlMR3Njbi1VdDhZVUpoUHVEV05RbEg5RUxaSTVKUWtRUWY3ZHBnY093d1JGWVc1Q3g5MUhhQzJFdkp4Um5zS1NldkUxM1R5cVMxSmxmejhMVkl0UVd4X3hRV2xpUW1mWUliRFQ5UmVha1N5MFk5UEhwYkRSYjlRdXVSNzNZaTNtZGN0RWQweFQyUTdCcElBY9IBuAFBVV95cUxPYi1LV0JrSW5iaTIwSXhUTDN6TDJJTzU4RkF0d2VhdzQyOGpmUWtWUnlWVDhJUllUaDJfVnZ3dml6clcydE9tX0ZhYTlyREh2RlY5UWNUQ2tqUzZBb2oteklfNDh1dnVCNkFrLURGc0lOVDY2czkzZFp0cktyWFhDYVN5dkN6X0VSbEpLTW9zU2NfMElOT0ZtcHVZZEhxRXdlck5oam51OXREeWRZMlZZY2lGald1XzQx?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Afghanistan strikes Pakistani facility, claims 60 killed or wounded in retaliation for attacks - The Times of India",
+      "newsletter_summary": "Afghanistan carried out retaliatory airstrikes against a Pakistani facility, claiming sixty casualties in response to prior attacks. Meanwhile, India strongly condemned the air strikes conducted by Pakistan on Afghan territory, voicing serious concerns over civilian safety and regional stability.",
+      "deep_dive_audio_script": "Tensions along the regional border escalated significantly after Afghanistan announced it carried out retaliatory airstrikes targeting a Pakistani facility. Afghan officials claimed that sixty individuals were either killed or wounded in the operation, which was launched in direct response to earlier cross-border incursions. Meanwhile, New Delhi issued a strong condemnation of the military actions, specifically criticizing strikes hitting residential areas on Afghan territory. International observers are closely monitoring the situation as military exchanges intensify between the two neighboring nations.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMkxlWTJJN0NRU3pqdGgzNEp4MG9JM0xsZmhleWlCUi00VUN4bVp4cm5GMk41Vnc1ajdDTlZpY0lRcUlpR212NzdyVENZY09IdWFyZjhEVTY2Q0t6QnM0SDA5cHU1WDVlaVZoQ3ZURDU1SzdranFnQVowM1gwRzd6ak1SdldIMnhyd0JCdHA1T0xSc2RJVVVTenZTalhhRlpuOEVjZ20zM0JHRFYwc1B0RW1XbFFDSkgtVTdVU0IyY2xicG1YTzFwcnVlU3lHQlA3enFlZTVDYi1hUjJoX0VkRzA5eGwzTEx3YUg2VkdVcEE4WG1LSUNSOV9GRFQ0SEh1dmc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Courage knows no altitude': PM Modi meets Flydubai captain Smit Machchhar who foiled cockpit attack - The New Indian Express",
+      "newsletter_summary": "Prime Minister Narendra Modi met Flydubai captain Smit Machchhar along with his family to praise his exceptional bravery. Captain Machchhar successfully thwarted a dangerous cockpit attack during a flight, earning widespread national and international acclaim for his split-second heroism.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi warmly welcomed Flydubai captain Smit Machchhar and his family following an extraordinary act of bravery. Captain Machchhar made headlines globally after single-handedly foiling a dangerous cockpit attack mid-flight. During the meeting, Prime Minister Modi lauded the pilot, stating that his courage knows no altitude. The captain's quick thinking and immense composure under extreme duress successfully prevented a major aviation disaster, earning him widespread admiration across India and the Middle East.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTE9xaUNYcDBnMnpuYW80WU1wN2R5dU1GXzVKQmw0OGV5cGV0NUVxZGhPaU9LQTVBQUd2MUtuNldZREFVMEx6TXJtM1h6M3hFZjBGQW9IQmZLdTFJWkR3TVhjb2F1bGtHWVdDVG12NEZxcmFKcnJMUHRWN29uNlA1c2pjR3RZY0N4OUNTSTV4Mmt0bFFuUTB2dkdXcmdIakt3bmp6M3dFbk1UWHZHRFhIY3pnbkZOQURmcnp4ci15alNHLXRpRnpTT2NJWTRjd3o1U1gyRHhhYnNsUTJvZEVkMkhn0gHvAUFVX3lxTE1LWnRSZ1pWMU9oUUo2VlZSVlVpdzhaQmdCVXNnNE95WHVBZXRyc2xvd3U5U2Y5ellhcGY0a2xoaTFENmNscW9DWlh1d3ZTOU5uVXRVQThrMk1jLXdkUVVfdW50WWYxalpuTlc5RGdOOGpKYm5UM0gwWEpOWlFWTWI2RjVKOWNGNEJNQ1ZxVDhLWjRHNzdyc0VWamNIWGpSb2drMF80U2I0MUp2aDdPQ09EeGFtVnB4azYxTExiMnVPb1NjTDB6ZVM4cEVFRGpkTVE2WUwyNWdDME9JSjFRcFVyYTVXaGpKOGtEYzAwbGZR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Booking Tickets For December 27 To Dhaka': Sheikh Hasina's Spokesperson To NDTV - NDTV",
+      "newsletter_summary": "Ousted Bangladesh Prime Minister Sheikh Hasina plans to return home on Saturday, December 27. Her spokesperson confirmed travel arrangements are underway, with supporters instructed to gather as potential homecoming preparations move forward.",
+      "deep_dive_audio_script": "Ousted former Bangladesh Prime Minister Sheikh Hasina is reportedly preparing to return to her home country on December twenty-seventh. According to statements given by her spokesperson to media outlets, travel bookings are currently underway, with aides indicating a preference for the land route. Awami League leaders and supporters have been asked to gather as anticipation builds around her planned homecoming. Dhaka authorities have maintained strict oversight regarding fugitive political figures as security measures remain heightened ahead of the weekend.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObWdScVMxRFNub1hsRXBBV05wTFNzT3Z6aDlMSUhVSUMwX0pOVS1TWDVRcVJYUDRWdUttOEFTdF9uSm45bDgtN0NHRzJpR1gwM0JGZ0ZzQllKZTBQNXVVVWR1X0M4WVBRelZrZlRPc0tIeVp2aW56NlBTTHBzY2dfcDY5RmRCalJRQmh0U2dCbWpfX2ZZZHF3Y1NuNm9hRGhNemVFRzhJUGc4bldVRVhIR2UtSmxDQ1NGRzN6S3kyeGhzTk8teURmYUJkSUhSOXFyZTViTDBwWHVQUjd0SjRQYWN1aw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "Sports",
+      "headline": "Modi hugs cricketer Shami at Hapur rally; pacer deflects queries on political debut - The Hindu",
+      "newsletter_summary": "Indian fast bowler Mohammed Shami met Prime Minister Narendra Modi during a political rally in Hapur. The warm embrace fueled speculation regarding a potential political debut, though the pacer deftly deflected direct questions about joining electoral politics.",
+      "deep_dive_audio_script": "Indian fast bowler Mohammed Shami became the center of political speculation after sharing a warm embrace with Prime Minister Narendra Modi at a public rally in Hapur. The high-profile interaction immediately triggered rumors about the pacer potentially entering politics, possibly with the Rashtriya Lok Dal. When pressed by reporters regarding his future political ambitions, Shami batted away the inquiries with a classic yorker response, stating he would decide what to do when the appropriate time comes.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVkZ6NmRNZ0g5VFluTWZvbkVSUTNERmdjdXBkSEt1NzdieFo4TFVqaFFjdG8zTmtDM0g4dzBBRHJBdk1ma0FpMlNVZmlqcFpQTVQ5dEVsa0dHVzVxUGVkLUlqUU5JTkpsMTVoYjlEaC1xTVo3eGtrTFNQamhYYnNkUU5CWWw4ZmtNa3dUUzFsc2Y2bjJHU0tveGRLWlE2QmJFZHN6ZWFIYmE2ck9PNUFyWUU5TjNlY2dRWG0zUkhVSnEzaDVwY2d5bnB2ejZseWZzQzJCalloYkLSAd8BQVVfeXFMTVZtRV9NeGhUX1lTdnVGN2hJYzdUU0VTelBDM01SZWwxRkFfUjg2eW5NMWRiVlI4QzVhSnlCdDl6Wk5JMV85Q3NuVjU3aGlJTGVfLW1IQk9lSGNxLVFKOC1SVFpWSnFUdUQzOUNyZksteFp6YmJLal9PYy1IcGRjTTV1bkhsS1hSbUNKTFQ2eHB0VkZVbnNSQmJ5UjBDYVVCUHRibFVaNEdkdEF2WGh5X3U3QkhHNjRwdklyRVJWTWota3l1Nl9FOEVxNmxBMy13eWZHcTFBUHk4TmNmbGlIdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Dense fog paralyses Delhi Airport, passengers flying to parts of India stranded inside aircraft for hours as flights delayed - The Hindu",
+      "newsletter_summary": "A dense layer of fog severely disrupted operations at Delhi Airport, causing delays for over one hundred fifty flights and canceling twenty services. Stranded passengers faced hours of confinement inside grounded aircraft as airlines issued advisory warnings.",
+      "deep_dive_audio_script": "Severe winter weather wreaked havoc in the capital as a dense layer of fog completely paralyzed operations at Delhi Airport. More than one hundred fifty flights experienced major delays, while twenty services were canceled outright. Passengers traveling to various domestic destinations reported being stranded inside aircraft on the tarmac for hours. Airport authorities have issued fresh advisories warning of continued disruptions as low visibility conditions persist across northern India.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa004VWwzNXF1bkxGcHRhSmFWTmIxVVNuOVktb1VHd3RRZXJ0RURfaUxKSFQ5M3JpUnJkaTBkcmgzTGFrQkl2cU1UNnJKc3ZCSW5JdjduTGhWeTJNWTlEVE9nVGM0eVVmTHlCLTNsSkM4U2hjc1hBSUJ3RTRuNHJpLUVFUUthSkoxWWVIQUF6MHA2QnFvMlB0Mk5fVF9zenBNM3JHU1c5V0M1TUF5RlY1VVRhYWhqUzJ2R0tFRHZsZllyVk92TGVJbERZRE9CcnJWRXpWSV8yMNIB3gFBVV95cUxNOGJWcUo1RkE4aUxORWR1bVVheFBDazh3QWZRS3F6UW5xMkRmOWdmM2k4T1JfcUx1MmNpcnRFTV9BZ29ZME16S2lpVVptLVNoSzQ5NHhkazlxWjN4WEFDUmwtSGtsX295SGtBaFdjUWJzMTdMckdkUV9xZlFBQXN5ZEZObExoY2R1TE9sQUttNXJ0T0NIN3kwWVlJNGpsV0VVRlB6SXNRZjQyV0NTREc3TF9Hc19jdUo2RjA4c205SVZzVVdGaDR2Tm1PdTNrNHNJelFiLTFZeVpZNTduNnc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety - The Hindu",
+      "newsletter_summary": "The National Human Rights Commission issued formal notices to the Union Coal Ministry and West Bengal officials following a fatal mine blast. Meanwhile, the Calcutta High Court questioned mine operator directors regarding safety lapses and accountability.",
+      "deep_dive_audio_script": "The tragic coal mine explosion at Chinakuri continues to draw intense legal and administrative scrutiny. The National Human Rights Commission has stepped in, issuing formal notices to the Union Coal Ministry, the West Bengal government, Eastern Coalfields Limited, and the Directorate General of Mines Safety. In parallel, the Calcutta High Court began questioning directors of the mine operating firm regarding their direct roles and safety lapses. Families and opposition leaders continue demanding strict accountability following the confirmation of multiple casualties.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUzFrUFB0SGYyQ0k3aE1YM19lRkdBNHUtUDJJV1FxNmt1aUl0dDNMbXhpMHdNTUd6MV9PQV9UQnVKYjAtUndIR19ZcVRCQ3pfNzE3UFM5d19GTjBaeGhZQlpVWXYzeGl2RDNYU2tTNEhPUHhsc05RZTU0LVBtTnlmRzZxSVE4WUFoZXN3LVptVUJXSnNpME9CY21BZlNlcFlrQXVHcUdNakJMd3FxUTFFNjN5MGI4TzhKY0s1NUJNcVFpazJyZ1pPUGVVMUpuUUNIT0xqdXp0bkdlRGJ2bFVJQWQ3TVF6eXEyT3JZSWZaZUJDZ9IB-AFBVV95cUxON0xlNDZ5UF9MdXB3UldZUlR4Sy04TGhINm94MjZaZ3psUms2d1hXdW90NHJNbDVSUzlNNWRCTnJrQzFSbTNqNE9NWjNKbHA0QmtLazViRkhpQ2VBeFZHc0xpSTBmZHVxaDY2U2JVUGNocXlzV2l5TEhjeU5VbU85UzVGX2ZTbnpWcFdkeE9MZUZRMVBySlpFeVZ6WlFweVVwTmN3TU9ubE0xU0ZLam9YRnNkU3BhQUg5N0J1ZVhDWl9aYXVONGk3dDdha0ZrOEo2YjVvVFZ1NG1aRGV6SDlpUm1TVm1DMGJobENlTDVVYkg2Zm8wUkxGWg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport - The Hindu",
+      "newsletter_summary": "Ladakh has secured one point five acres of defence land in Nubra Valley to develop a civilian airport terminal at Thoise. The strategic project aims to boost regional air connectivity and reduce travel times in the sensitive border region.",
+      "deep_dive_audio_script": "Ladakh has taken a significant step toward improving regional infrastructure by acquiring one point five acres of defence land in the strategic Nubra Valley. A quadripartite memorandum of understanding was signed to facilitate the development of a civil airport terminal at Thoise, nestled between Pakistan and China. The new civilian facility is expected to drastically cut down travel times for residents and tourists alike, bypassing long road journeys from Leh and significantly boosting year-round air connectivity in the high-altitude frontier.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZElKRkJKOGdteWl2YzMxV3Vhb1hleklUWVVDalhVdnBxck52Q1Zlb1dIWHBWa0dhS3p5SWhZQ3dPM2lUNEJ2Q21vYjFYNldyRmdRS1dXZVhyVXVxWUtMbUpHQnc2NU5DaFluN2NhblZZN2xuVFJqSzhEMUxiZzQ2LXBCRWoyeHV2RjdCZDRzRk9QZThZbEVpRmpvZ1Bla1lqLVNubUhBc0NuQ3YyQkstbWtZQUVNM0ZoWTVMelpWVnRRWVZsSm05V0s1SEdOcmdFUTA3QVVDbmNmZm9DUGZrUVF1RXFSMjhqZUdXWDVBSUnSAfcBQVVfeXFMT19ab1FRbU1lOURGVjJDekRMTnNVRmhhV0xuN0xKcEtNbnpIZHh6MURjZ2M5eVF6dDh2RWFpQ0hWQ2duX0ZGRHFaQlZvMDMzc2dYN1ZvZEQwRFpwejZMWE1fR1psV1hGQ2ZDbTBSb21RVFdxR2NQU2E3VHE5cEFLNXNhQnRWMVpOMVJoU2RVRllaMnlaRUo0c2kwSmJSQTMzYnh2WGxPbVFUclh0UlNMaGtGb2VObGhFUlhqbXlsSEo1MmlqNDJJZmVuTFpCSTN3MzVpLWptZFdxYjM4RElsVTBCUHJQRm91N29SUXVWLW8xNGJhdkc1Yw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "India News Updates, 23 December 2026 | Calcutta HC questions mine operator’s directors over role in Bengal mine blast - The Indian Express",
+      "newsletter_summary": "The Calcutta High Court intensified its investigation into the West Bengal mine blast by questioning directors of the operating firm. Multiple arrests have been made as authorities crack down on attempts to destroy evidence and evade responsibility.",
+      "deep_dive_audio_script": "Judicial scrutiny surrounding the West Bengal mine disaster deepened as the Calcutta High Court directly questioned the directors of the operating company regarding their accountability. Directors and general managers defended themselves by claiming they were being made scapegoats, but investigators presented evidence of severe safety oversights. Police have already arrested multiple individuals, including two suspects accused of destroying CCTV camera footage and hiding critical operational documents to obstruct the ongoing probe.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdzlDVVpkNmF0Tjg2a0pDeWJkYjhEbGo4SUJEMHNQUVU4UUdwUnpweGlkT3pueFFmRnp4cDExUS1aODJRa1VLQjdReHY5UU5RNG5saU1NMlA5UnlER2JtaUFDVXZIdmxfRThPZ0NvTExHUEZ0cVNwOFpjMzMyNGhQNkdlaXgtRTg1ZEpqbU9wMlJoUVRBeFRaSjBoZWF5M3Zkdk81OElRV21CQnBCRG1EMzhieVJMUE1uRUdQQWt0RGVEM2J6VnNlRlB4Q1h5OXNvUDJXNHlva0lEektQYklZZzR1a0ViM2xHd1djbUs5Y0FjZ0tOVXVpQkRQbVlGeFlz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "Corporate Style",
+      "headline": "'Hand over Gurgaon's maintenance to DLF': Founder blasts govt over handling of high-rise... - Moneycontrol.com",
+      "newsletter_summary": "Following a deadly high-rise apartment fire, a prominent real estate founder publicly criticized government handling of urban infrastructure. He urged authorities to hand over Gurugram's municipal maintenance to private developers like DLF as safety crackdowns and global tenders for firefighting vehicles begin.",
+      "deep_dive_audio_script": "Urban infrastructure management in Gurugram faced fierce criticism following a tragic high-rise apartment fire. A prominent real estate founder publicly blasted state authorities over their handling of municipal maintenance, suggesting management be handed over to private developers like DLF. In response to the crisis, the Haryana government has ordered a rigorous fire safety crackdown across high-rises in Gurugram and Faridabad, announcing plans to float global tenders next month to procure specialized firefighting vehicles.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMy1UamN5ejctbWYwdmZ0VDl1QzItU3UtRXFuMk9ET2FhQ1JkZkNGVHJxcWhfWG1oQlBUWDVvbUYxUldJa1VKNTI4N2lfNl9iWnBvazQ4NGgzVDRDUkd4WlducXBtTDZTdktsaGxfaGVpN2JYMkoxNEc0OUk0UlBib08tTjExNjBCdm1tdm4wV01RVmlvejAwTU5jaGI5a2RDMzdOZkg1cXZfc2ZwQWpvSGpYQXJmR0JIbmtvdmU3ekhBZHEwd2gwWjNSLTQ2SENDUjhFR0NUR3RCS2vSAeABQVVfeXFMTVNuUExpVlphN19ZVXpXaGJyWk1LOG9KcWNRc01Jcmg1WVY0bmFUTnk0a0c0MVpaUXM5Rl9tTlJuTU15RFg2QzQ5UTdaVkhtMi1MUHRIdklHa3NiV1ZVTUpqWDFVcjBzSlVVM3NweFZlS3k4WDRKOG9MWFlIMXZaUE9oVFdFSXhCeENJaGEzd2FQWTgyc1FuSURnR2hlVUtlckZXWnFMMWpveUVsVENRZzZDNGVLcWdjcFFIZkhOV2ZjYVREeHZpWlYtcEpNbG1xREVhZFl0SnZBeVR2T3l0Y20?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump: The Christmas ceasefire between Russia and Ukraine is in effect, an important step towards peace. - Forex Factory",
+      "newsletter_summary": "A two-day Christmas ceasefire between Russia and Ukraine officially went into effect, drawing praise from international leaders. President Trump hailed the temporary truce as an important step toward achieving lasting peace, while Ukrainian officials signaled openness to extended terms.",
+      "deep_dive_audio_script": "A temporary two-day Christmas ceasefire between Ukraine and Russia officially came into effect following a period of heavy hostilities. International leaders quickly welcomed the truce, with former US President Donald Trump calling it an important step toward eventual peace in the region. Ukrainian President Volodymyr Zelenskyy indicated that Kyiv remains ready to consider extending the ceasefire past the holiday period if Russian forces uphold the agreement, raising cautious hopes for diplomatic engagement.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGlFZXRSVjFDb3Flem4welEtVmI1T3YycF9xRDNIQmx5ZVZpSUp3NFBjTFQ3aktYWXJTT1hLNFdjT1VFZ2VhTU4ySEVKM0NhYUdoWEtldERHZ0p2MzBYcWwtY3dLMUNkU09OMF80aUdSUVc4eWthUHNtcHdGaDBkdUwwM05JSEpraXhpWnVpRTVWaUxoWjNnYTFCQ1ptRDTSAaQBQVVfeXFMUFJPYS1Wc0tsOFRFNEFKVU1sNUlWc2hjZjIzQ3ZjTl94eUNRTGNneExaOXVPeTdxblpmbGhReTFMUlNJQmM4X0lQYXVCMk1ySDhtRGNmUXNQdzBZNlphZXo2ODNsa2tJcEY1Nlh4SVE5VW1nT0NyVmxIV04zOG1YRW8tWWZvUkt1Y0ZmNjAwVGhXQllBWEExUW1NMkswMFRlNUJMelk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "US, China extend trade truce by six months as Trump seeks to avoid fresh tariff war - The Times of India",
+      "newsletter_summary": "The United States and China agreed to extend their ongoing trade truce by an additional six months. The move aims to prevent a fresh tariff war and alleviate market tensions surrounding semiconductor and artificial intelligence chip export curbs.",
+      "deep_dive_audio_script": "Global financial markets received a year-end boost as Washington and Beijing agreed to extend their existing trade truce by another six months. The proactive move by the Trump administration aims to avoid triggering a fresh tariff war that could disrupt global supply chains. The extension offers temporary relief regarding ongoing tensions over artificial intelligence chip export restrictions, helping push Asian stock futures higher and supporting broader year-end market rallies.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdU1VNjBuZW1IdWZxa0FuemQ4c0JRY2h3c1hCLW5rMk9aWDlHT3hUYmRlZDZuQmZHemRJc1V0aVlpWFd3WWlZOE1PX3NzR0NMa1Z1TzZqQTYyVzVjdmNOWVFLSTBaNXFVejQybGVoM2xpN2tDLTdRSTRvU3ZTNXhKRF8zREt5MmIyd0RmbXhaVU9YY19leEMzUmJQa3Z3Y296cjJOejJQRlJWR2NzaENtYnpOYXhNMXBLa3Rnb0RVRjRtODZ5UjZtV0tDeGhVeG9CMjNwalhjVlZMUEppLWkxNkQ0bFJQejJv?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Türkiye, Saudi Arabia explore joint production of fighter jets, drones | Daily Sabah - Daily Sabah",
+      "newsletter_summary": "Türkiye and Saudi Arabia are actively exploring opportunities for the joint production of advanced fighter jets and military drones. The bilateral talks highlight deepening defense and industrial partnerships between the two regional powers.",
+      "deep_dive_audio_script": "Defense and industrial ties between Ankara and Riyadh are expanding rapidly as officials from Türkiye and Saudi Arabia explore joint manufacturing initiatives. Current bilateral discussions focus heavily on the collaborative production of advanced military drones, fighter jets, and specialized defense equipment. This strategic partnership reflects a shared push toward regional defense self-sufficiency and closer technological cooperation within the Middle Eastern and Mediterranean aerospace sectors.",
+      "source_name": "Daily Sabah",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOajJwdlB3MHRUeGhiN3c3WGgwUVlyMTd3SW9BNTNQRzU4NjJsNV9VR1RuQVhfa1IxeDhWY0lTQXQyWW9obmd0Rks2VHZrbEdJR1dFZTlYZzB1cTRmclkzTTQ2SmVZcmJMUV9LWEpmeVNjTDg0NGo0SnZFOVNxVE9MQ0F3TDZuVHRqaUdoRWRqdklycTJYTERDMjUxWks4QmszcDdHZ1Q0Nnd3X0thY09US1dn0gG3AUFVX3lxTE1MV2gyWWg0TFhqcFZpOUpKTzIxajZpdkJZRmM4cVBlNy1PN2JLZ1lLZDlJQmZYbU1xUEp4bTYxLWpGTjNydmUxa1BfLVF2RldwdTNvRTN1WDRSRVlsOWE3Z3UzRVA5ZV8tbjg0VWRKZlhzWGRWMzRLZWVwRnlob3pVcTRXZnY3X0lEcGpQYTJVVy1KUW9ZR0cwUHo3OThuOFRNUDFPajYxdzlwNEhHMm1ZcDlkU0YtSQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Trump: The biggest problem we have is the Fed, and their ridiculous interest rate hikes! - Forex Factory",
+      "newsletter_summary": "Former US President Donald Trump launched a sharp critique against the Federal Reserve over its ongoing interest rate hikes. He argued that monetary tightening remains the nation's biggest economic hurdle while advocating for aggressive rate cuts.",
+      "deep_dive_audio_script": "Economic policy debates in the United States intensified as Donald Trump publicly targeted the Federal Reserve, labeling its monetary tightening and interest rate hikes as the nation's biggest problem. Despite core inflation readings hovering near multi-year highs, Trump continued pushing for aggressive rate cuts to stimulate business growth. Financial markets have largely brushed off the political friction, with major equity futures remaining buoyant as investors weigh potential shifts in future monetary leadership.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUm5KQkUyMDYzcjF4NUROdEVLSXFDUXdHczVaS1RucktZU2FBdXdmUFY5d3lObkZNblB4Y1EtQy1PS3NBWm92cU1qdEMzZEpkLVFLOVBTN1hhOUpfd0lVdHRxYUN1T0I0ODEzZVVZS0dNSUhjakR4SGRCdjA4bzJPX0xqTFhVckUzNmfSAY8BQVVfeXFMUFZMRDdfYUprVzU5RmVQT0VNQVltcHZDMUJMbmZrcF8wd3h2QW1HRUFkVThXa3VRZFdkaXJGZWpVSlQtMGVvTFdjMC0tYWZNSTdwQ0VfWG9iaVFpdHprOTRLZ1pubE9vbXVYeTdwaHplUnhGQXRsSENsZHRoUVVZc1gwZlhRa0tVaXZ5QklWTEU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Stocks to Watch Today: Carlsberg India, Bharat Electronics, Xtranet Tech, TVS Motor, Coforge, Hyundai... - Moneycontrol.com",
+      "newsletter_summary": "Investors are tracking key stocks including Carlsberg India, Bharat Electronics, TVS Motor, and Coforge amid active market sessions. Broad corporate updates and sector-specific developments continue to drive dynamic trading across major Indian indices.",
+      "deep_dive_audio_script": "Traders and investors are keeping a close eye on several key stocks as market sessions resume across Indian exchanges. Prominent names featuring on the watchlist include Carlsberg India, Bharat Electronics, TVS Motor, Coforge, and Hyundai Motor India. Institutional activity and recent corporate announcements across diverse sectors are expected to dictate market momentum, providing ample opportunities for short-term traders navigating year-end portfolio rebalancing.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEFVaEtOaENtczk5OEZmUWN5SHdLcl9Xb3dFZFJrQmxEaFk2emljdzk3MVdWQ3JsTUg0a29hUHVramo2T3RRNWhWUW1rQ19nUndLZ2dEQ3NKM0tOU1pDUEpHWVJMWUZmSjNaLTlGR0o4OTNnLUxUaXoxa2UwWGdQWm9xeXZhWDZKMHd2MXBmR3htYW5DbFEwWW01ZngwSlRvNm9qa3FNbUtEWHFnVk54ME52ejdVTzB4blAyeEpseDMtcFBNMllBMFBpazZBdmN6QU5lbUE3bFJIV3dPSE50SHpMNXpTSzVpUnJJN0hBcFdacFpBdjRicEVVX3E1RE8xZHNCczcwaHNTanBtam9QdVZrS2YwODByR1VJUEExWkdscS1kQkc4am9Zdm91Y0RtQzdGM1JHMVJ0OXlXeldhMDF30gHHAkFVX3lxTE4wQW5GbV8zLVhuNHJ4VkRnMEUxUUo1VGJLZ0wxaG5yeWtGUXhqcks3T2lndmh5aU5wZWlFYy1xeTdPbDN2UUU4UC02ZElYbmh2MHJ5azdzc2ZuRkJaTHhHbE53ck1nQmxWNXNXU0xNZzBsMmpRWXNOU0d4bC1fYWdLQmNITDFBRFU4cEU3TzhpZDVQejQ5WE5ZbEhOMHBMVWl0RHgzTWFDTGtyU1hSLUl3VU9kUzJmd2V0UllGN2hFdHBpV1VlZnpINEJicjNPbkN0M1N0NFhwTHVYXzBiSkVVNEdBbEprQkNHNFdka1I1VXF1dUsybmItWDZ2RDdSZ0N4WHh5Y01CTU1UR2hnZHZOTGNEc1duZ0xleENlUkZ6RW83ZE9uYUk3enBJMXA1eWkzbmxnVHZ2ZUJrNWt2YnhKUlFxT05Ycw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Nvidia employee salary data revealed, H-1B software engineers get up to Rs 4 crore - India Today",
+      "newsletter_summary": "Recently revealed H-1B visa filing data shed light on Nvidia's compensation structure for technical talent. Software engineers can earn up to four crore rupees annually, while top legal executives command even higher figures.",
+      "deep_dive_audio_script": "Newly disclosed H-1B visa filing data has provided a rare glimpse into the lucrative compensation packages offered by semiconductor giant Nvidia. According to the federal filings, top-tier software engineers based in the United States can command annual salaries reaching up to nearly four crore rupees. Meanwhile, executive positions such as vice presidents of legal can pull in even higher remuneration packages, highlighting the immense financial investment tech giants make to secure elite global talent.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRWNVNEpSbHoybE9VNkUxSjdzZW1SY2FRSXBIalNiYk01Zks2bmdfaEpKRXFUR2R2eTd1TFpGQzFWNk9IdEVnTGdHTTJXMGNxSmJETDlkRjN2OVI2dFAyMm5xYzhwMlVmdjJ0LWx4ZFVQbDBuVEtNVVV6S29vaW5uc0dyaXd0eVBpNDJfLXJ0ZTcwdURPRkFxYzEwSUc0Z3pkLUJia2VmUmZLS21mZHE0Yl93VFVicFJyRldjb0s0VE1MaGZDWnNtTVRtVHVqczBSQmRaZU9aT3JjNEpyMDg1blR3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Pakistan Releases Afghanistan Strikes Video, India Slams Attack On Residential Areas - NDTV",
+      "newsletter_summary": "Pakistan released video footage documenting its recent military strikes inside Afghanistan. The action drew sharp condemnation from India, which specifically criticized attacks targeting populated residential sectors.",
+      "deep_dive_audio_script": "The diplomatic fallout over cross-border military actions intensified as Pakistan officially released video footage documenting its recent airstrikes inside Afghanistan. The release prompted an immediate and firm response from New Delhi, which strongly condemned the military campaign for striking civilian residential areas. Regional analysts warn that the escalating propaganda and kinetic exchanges risk destabilizing an already fragile geopolitical landscape across South Asia.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS1dMd3FYMlgtOWxXelFyV3RhWURsOC00Q3gxLU9DaUNaRFpXMExNNFRCWVpWT2RJLWlSSUZVTEFhMjZrUWM5clVnVklXU2xHY2h3RWU0UVUzekppUkVibXo1RHQ0QldFM1V3MzVDcTZDV05BMFllZXVYcXhxTmxDSXM1TkRZWGVRWGIzZEZSSGtDLXN0TWtPaWRYbnJDS01JU3RBd3RkdXdNOXJJMVZfdFRvcHVHZ2NyblZr0gHDAUFVX3lxTE5SNFJHU0JzOG10bkg5UlRPNnpmelB5M1VEMEF0a2dPSTZSa21hT2U1WU55SENVMmJzSWZKM29ablotVDRnUWtpd2FsVWZwdWh2VExDU3lVS05EMDN1bU93Ti1SdXZqd0xTbHpxUFptNDBwZ1p3N2lJM3JoeGhkM0R6YUVNUlBZN2hFMnZzWUltQkpSZ0tsNm55cDNCSzBBeDBpR3dSZGs4S01DSXNGWnluMEd4QkVjX2dOSHIzRHYtZXZjMA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Indian woman goes missing after scuba diving in Thailand, no trace after 3 days - India Today",
+      "newsletter_summary": "Search operations entered their third day for an Indian woman who went missing during a scuba diving excursion in Thailand. Local marine authorities have found no trace of the tourist despite extensive underwater and surface sweeps near Pattaya.",
+      "deep_dive_audio_script": "Rescue teams in Thailand are struggling to find any trace of an Indian tourist who went missing during a scuba diving excursion near Pattaya. As search and rescue operations entered their third consecutive day, maritime authorities expanded their search grid around Koh Sak and surrounding waters. Family members and local diplomatic missions are coordinating closely with Thai emergency services, though adverse diving conditions have severely hampered underwater recovery efforts.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR3FiUzM4eEF0aVpjeXljbWdQZEJqMjlsTnN1UENvbVRwdmR0WmF3ZzV0ODJMd1V1T3RYeVlXMlEzd3JDLW1NV3FINENVSndfR0hiNktGcE52Vk5vd2pLaGJFUVBZLXFTLVltQmlqZW5ja2VQRVNndE5lemcxeFFSSkgzZkpMS1Q4X0Npc212Z3VyRi1uUm01RUJNY3JyZlFYLWZ4ekNZWHRQcWxKYWpkbTV2SDFsVjFJa3BkZ181MGhHeFk1Y3p3NkN5QzluRWdF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "1  1  ,000 Indians put on exit list as Canada targets overstayers - The Times of India",
+      "newsletter_summary": "Canada placed nearly eleven thousand Indian nationals on exit lists as part of a sweeping immigration crackdown targeting overstayers. Deportations nationwide have surged significantly as Ottawa tightens visa compliance rules.",
+      "deep_dive_audio_script": "Canadian immigration authorities have intensified enforcement measures, placing nearly eleven thousand Indian nationals on official removal lists amid a broader crackdown on visa overstayers. Recent government data indicates that Indians comprise roughly one in five individuals facing deportation as Ottawa steps up efforts to remove non-compliant temporary residents. Total removals across the country have risen sharply over the past year, reflecting a much stricter immigration posture by Canadian authorities.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMDNacXpQV0poc0xWeFRpZjR1dUtIZUhmc2dHcDM3emZ4NVhpaVpCZ2NUTTF5QXllbkluYjNzdEtWaUh5R2FFdzB0NGt4TV8zNl9NX3RCWDhuY1ZFWmVzd2tFLUU3YTBxUm02emR1Q2xxY1A0bWMwSEd1eWtObC0zWFlMNmc0SjhQTGV0c2d3ZWpUWFJUN3Z2Z2tyQVJDT0Y2ajdrdERWb0djUVdQM016VnlFVDVTbXVnZUh0bnR1N3VkVmJ0SnlBbjh3SGlWN3QyWXVfeWdFVDk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Fitness & Health",
+      "headline": "UN says ‘exceptional’ El Nino will peak in January, then remain strong - Al Jazeera",
+      "newsletter_summary": "The World Meteorological Organization reported that an exceptional El Niño climate pattern will peak in January. The severe weather phenomenon is expected to maintain strong impacts globally well into the upcoming year, testing climate readiness.",
+      "deep_dive_audio_script": "The World Meteorological Organization has issued an updated climate advisory, stating that the current exceptional El Niño weather pattern is expected to peak in January. Meteorological experts warn that even after reaching its peak, the phenomenon will remain strong and continue producing severe global climate impacts well into next year. Agricultural sectors and government agencies across vulnerable regions are reviewing climate readiness plans to mitigate potential disruptions to food security and weather patterns.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdGk4aDctaEhlMGJCbHEzc1J1UDgyU2R3THNFY1ZzRnBySkxva2FJSHI1U3ZEczZTUUNHU0NXVTk3akZDb1FwdzlDS1EtWW9naUtsV3FocG1yRmVRY1ZBWXJWV1AwUnNFcGxGV3pMZVNVNUYtdGNWVTJTdUh0ZEJVU1BmS0VUcHdoUjE4R2I5dlpmU2RsUEZ4aVNNM1F3dURIMHV2NkJBdWVQMWRqaHfSAbMBQVVfeXFMTUFuT3ltb1MtX2dQNHduYnhfS2dkVVBiYUFJTXFLcTZScUZXY3Q5bVY3RzFoXzFLYks3ZHBpeHBwZ2JYb1NJTVE5UzBDb05JekJER093bk9CZ3prTXplY01mZk1hcFZUUWluTDN0WGVzcEd0X2tKV3IxVHhZWDZmM3Q3VHQxeDhYcUw3cG04QXhkWWZvLUxlMU5wc3NNTWk1R1ZObDZHNWk2b1FJRlBHaEF5ZGM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Nvidia chips found in Iranian drones used to attack US forces: What US intelligence discovered - The Indian Express",
+      "newsletter_summary": "US intelligence investigations have discovered Nvidia semiconductor chips powering Iranian drones used in attacks against American military forces in West Asia. The finding highlights vulnerabilities in global electronics supply chains and has triggered intense scrutiny over how advanced commercial technology reaches sanctioned military programmes.",
+      "deep_dive_audio_script": "Recent investigations by United States intelligence agencies have revealed a troubling supply chain breach. Officials discovered that Nvidia semiconductor chips were used to power Iranian drones deployed in attacks against American military forces stationed in West Asia. This finding has raised urgent questions regarding global export controls and how advanced commercial electronics find their way into sanctioned military hardware. Security experts are now examining the multi-tiered distribution networks that allowed these processors to be acquired and integrated into combat systems. The discovery highlights the growing challenge of dual-use technology proliferation in modern geopolitical conflicts, prompting calls for stricter oversight among semiconductor manufacturers and international trade regulators.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdXVzQUt5SF9sbUtoUW02MGhSd2Fscm1DZ20zVHZpV0Y3SkdxM05kUjdxaXBRZnZHUXlpTVltTi1BTlFxNHh3NlNITENhTUttY04yc2tqOXNLYmhlZHBfbFhWd3lhY29janBzRVdtZUllODM0STVqbUVPOEQ1ME8xSzVWLXdHLTU0YWxlZHliT0Q2Q2F6dkNtZEQtRVhLLV84ZVhrNVZLbTA5X0Q3OE96N3haRGZtU2RGcEJRVEhBY3VHVEFXZ3JZUVl3YUZ2MUtudnfSAdgBQVVfeXFMT003QjJlR2FNdEZFeFJVUWV0RHkxYmdpVWYtcHNoSVVUTUF2ZFRESFVQclZKbS1QSzB3NmkxNEFGOEJoXzZIMXQyNERFZWxoYTdkU05OZTNCMVItVndsNUo3SGNnNmFGWEhNZG9sT21OQklxY2hocklfdnVzQUJaYlljOTk4RzRPOW1XdXlKYWtUNnBLZ29KN2c1dC1sTmQ4QUVRSjFra3JFWjE4anYzSDhxeXIzby1rOGZFaUZ6TF8zZnp0MUdmbUZhdUpfSmxhNVpscTJHMHRq?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Epstein files bill becomes law after Congress overrides Trump veto - BBC",
+      "newsletter_summary": "The Epstein files bill has officially become law after the United States Congress successfully voted to override a presidential veto. The legislative action marks a rare and significant rebuke, compelling the Department of Justice to release previously withheld documents related to the high-profile investigation.",
+      "deep_dive_audio_script": "The United States Congress has successfully overridden a presidential veto, allowing the highly anticipated Epstein files bill to officially become law. This rare legislative override represents a major political rebuke and mandates that the Department of Justice release previously withheld federal documents associated with the case. Lawmakers from both political parties pushed the measure forward to ensure complete transparency regarding the late financier and his associates. Public interest groups and legal advocates who have long fought for the disclosure of these files welcomed the congressional action. The Department of Justice is now required to process and publish the records, bringing years of legal battles over institutional secrecy closer to a definitive resolution.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fakcwTXlrakNfaG1PTlFDemw0QURoVVh2QzZjZ2kwc2pPelFaT25ta1dGNXRvazliWUh2aGE5amk1V1NScW9ZU0EwVWFhdU8zZjFCNEY3dWh0ckE?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 22
+}
