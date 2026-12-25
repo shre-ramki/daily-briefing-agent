@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-25",
   "date_label": "December 25, 2026",
-  "edition_tagline": "Morning briefing covering global diplomacy, domestic reforms, economic updates, and security developments.",
-  "master_briefing_script": "Good morning and welcome to your December twenty fifth news briefing. We begin with global updates as Pope Leo XIV delivered a Christmas Eve appeal for unity in a complicated world, expressing hope that the peace of the holiday season will spread worldwide. In technology policy, Union Minister Ashwini Vaishnaw stated that WhatsApp and Arattai interoperability should be mandatory for Made in India platforms, as the government released a massive consultation paper on online safety. Domestically, the central government has raised the job guarantee from one hundred to one hundred seventy five days in drought hit rural areas across five states. In judicial news, outgoing Delhi High Court Justice Girish Kathpalia mounted a scathing farewell address, heavily criticizing the total opacity and arbitrariness of the collegium system. Meanwhile, geopolitical tensions persist in the Middle East and Gulf waters, where two Indian crew members went missing after tankers were struck off the coast of Oman, prompting strong US warnings to Iran. In national politics, Akhilesh Yadav responded to Rahul Gandhi's gaddar remarks by stating there is no villain greater than circumstances. Northern India experienced a natural jolt as a magnitude four point eight earthquake struck Himachal Pradesh's Kangra district, with tremors felt up to Chandigarh. Prime Minister Narendra Modi held a warm conversation with Nepal's leader Balen Shah to strengthen bilateral ties. In Singapore, police fatally shot an Indian bus driver following an expressway rampage that injured twenty one people after a prolonged standoff. US President Donald Trump announced that a clear plan regarding Cuba will be formulated within a few weeks amid mounting regional pressures. In the banking sector, both Bank of India and CSB Bank reported security breaches and cyber incidents, leading to temporary digital service suspensions. The Ministry of Electronics and Information Technology released a draft framework rejecting blanket AI regulation in favor of fostering innovation with necessary safeguards. The Reserve Bank of India barred exclusivity clauses in cross-border remittances while permitting UPI and card linkages to FASTags. At the United Nations, India voiced strong support for Catherine Pollard while criticizing the Security Council's failure to name a successor to Secretary-General Guterres on time. In North America, severe Christmas Eve winter storms caused widespread flooding, power cuts, and over five thousand flight disruptions. In regional security, Afghanistan claimed sixty casualties in retaliatory strikes following border clashes with Pakistan. Bangladesh signed a significant defense deal for Chinese J-10CE fighter jets as former leader Sheikh Hasina eyes a December twenty seventh return. Finally, in South America, El Nino fueled mudslides and torrential rains killed dozens of people in Peru, triggering national emergencies across the region.\n\nStarting with international geopolitics, US officials have pushed back against Iranian claims that tankers are hitting underwater mines in the Strait of Hormuz. Authorities state the shipping lane remains open for all commercial vessels except the Islamic Revolutionary Guard Corps, amid escalating maritime security concerns in the Gulf region. In a related maritime development, drone attacks targeting three oil tankers near Basra have forced Iraq to temporarily halt oil exports. The strikes have caused over seven hundred million dollars in damage and impacted regional energy supplies, with multiple vessels carrying international seafarers caught in the crossfire. Turning to crime and justice, an Indian national incarcerated in a United States federal prison has been sentenced again for running an elaborate elder fraud scam. Using contraband communication devices, the individual targeted vulnerable Americans and collected hundreds of thousands of dollars in illicit cash. Finally, in global weather news, countries across South America are battling deadly floods and landslides driven by extreme weather patterns. Twenty-six miners trapped underground in a flooded Bolivian gold mine were successfully rescued after enduring two days stranded inside.",
+  "edition_tagline": "Morning intelligence briefing covering breaking regional security, global tech policies, international incidents, and financial updates.",
+  "master_briefing_script": "Welcome to the Morning briefing for December 25, 2026. We start in West Bengal, where the truck driver accused in the Nadia school van tragedy was killed in an alleged police encounter while fleeing custody, as compensation packages are rolled out. Turning to international affairs, Bangladesh has halted cargo trains from India ahead of former Prime Minister Sheikh Hasina's planned homecoming amid tense political friction. In global warnings, US President Donald Trump issued a sharp Christmas Eve warning to Iran over regional strikes, while also commenting on Cuba's weakened state and upcoming trade restrictions on AI chips. Domestic law enforcement saw significant breakthroughs as the CBI brought back key Mahadev betting app accused Anil Agrawal from Dubai in connection with a six thousand crore rupee scam. Meanwhile, the IT Ministry has proposed a sweeping online safety framework allowing users to opt out of recommendation algorithms and register VPNs. Canada has issued strict warnings that citizens and OCI cardholders joining anti-government protests in India face deportation. In Srinagar, a major fire near Dal Lake gutted several huts and houseboats, though all tourists were safely rescued. Amid tightening US immigration policies, a growing number of Gujaratis are turning to the reverse donkey route through Mexico to escape deportations. In the Maldives, authorities have imposed a strict nationwide ban on Christmas celebrations, citing religious conflicts. In Singapore, an Indian bus driver was shot dead by police following a two-hour highway rampage that injured twenty-one people after he rammed dozens of vehicles. In corporate and tech updates, Donald Trump has ordered a review of white-collar job offshoring through Global Capability Centres, posing fresh questions for India's one hundred billion dollar sector. Multiple banking cyber security incidents have rattled institutions like Bank of India and CSB Bank, prompting temporary digital suspensions. Smartphone forecasts indicate potential sales declines of ten to twelve percent in India, while a jailed Indian national received an additional fifty-four month sentence in the US for running an elderly scam network. Finally, Catherine Pollard has been sworn in as the first woman caretaker Secretary-General of the United Nations following a leadership deadlock.\n\nUS President Donald Trump has announced a 100 percent tariff on anthracite coal imports, set to take effect from January 11, 2027. The administration claims the aggressive policy will make American coal mines boom and protect domestic energy production. Meanwhile, in international cricket, Australia's Travis Head is holding steady after New Zealand finished their innings with 384 runs in the Adelaide Test match, impacting the current World Test Championship standings.",
   "stories": [
     {
       "id": 1,
@@ -267,8 +267,239 @@
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdENIZ3pjdVBTMmM1N2J5VUdkcXNxZWxTYlFvX3VWV3JuX1FSbTd1TndtWFNGRFVXcHEyaXRLZlRfS3pOMTlDYllxWkpaRlhKbTZCeXNheXowa3ppT1E3UTduSTZaS01Vd2EyYnNaa2dtVjB1WS1SZEJIQko0RTlMNnowS21QTDRZS3FveEFsRnhPUnFPSDBlVjcwWnozNzEwTmZfdjFHTkNpWkFSbVFfajlUdkg3d3V2amppcjJ3U25EdDQ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Bengal school van crash: Accused truck driver killed in police encounter - The Hindu",
+      "newsletter_summary": "The truck driver accused in the fatal Nadia school van crash in West Bengal has been killed in an alleged police encounter while trying to flee custody. Meanwhile, Chief Minister Suvendu Adhikari visited AIIMS Kalyani and announced twelve lakh rupees in financial aid for the victims families.",
+      "deep_dive_audio_script": "Good morning everyone. We begin today in West Bengal, where the truck driver accused in the tragic Nadia school van accident has died during a police encounter. Authorities stated he was killed while attempting to flee custody following the crash that claimed multiple young lives. In response to the tragedy, local leaders including Suvendu Adhikari visited AIIMS Kalyani to meet affected families, announcing twelve lakh rupees in financial assistance for each grieving household. The incident has triggered intense political reactions across the state regarding law enforcement actions.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFVrOHJoWExJQ1JhZnhhUmtuUzV5SHVsLTJsVGZ3X1BVZnZYMVZBZFhsanh0YWRZTzRfYnphN3RObmVDeDQ1bGZQMnhhRnZtUkNtXzF5U21kNlVRLVc5LXY5V3hZeXl0X0ViTGZJVVF0RHhpQ0JlWWFjRlVxNWxaMVdYZm4xcjE2RHZPNnE3djJfTGk5MnVNcEJsYkdtUlRJQVNnRDF0TEl4bFRLZG55ZkRnWXFEMi1iakQzOFE2OXNpbXdYbExNVHBOVDZ5VmJ6OUxySFdFVWJGUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Bangladesh Halts Cargo Trains From India Ahead Of Sheikh Hasina Homecoming - NDTV",
+      "newsletter_summary": "Bangladesh has suspended cargo train services from India ahead of the planned homecoming of former Prime Minister Sheikh Hasina. Political analysts warn of a volatile forty-eight to seventy-two hour window as Awami League supporters prepare to gather at the border despite local authorities condemning the move.",
+      "deep_dive_audio_script": "Moving to international developments, Bangladesh has officially halted cargo train operations originating from India. This abrupt suspension comes directly ahead of the highly anticipated return of former Prime Minister Sheikh Hasina. Former diplomats and regional observers have flagged the upcoming forty-eight to seventy-two hour period as extremely delicate. While Awami League leaders remain defiant and urge supporters to gather near the border, local security forces have dismissed the demonstrations as publicity stunts amid mounting political tensions.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXRVNHZ3VFVrdkIxV0F5SEtlREo1MWVEN3ZQcGYtLVpMSnk5OHlkbmttajRfcjVHcTZKSXhwMWkzemg3Q2VGZ2pDRzVUWkRNTC04WmEwRjVSX0dEVlRBMlo5SkU4V2Nuc3pOX0N0dWt5OFU3S3Z4V1NoV0hzbkVuWkkzbGt5U2xHMnpJUkROVmYyQjFXanZIUTNMLV9VSUNjb204b0tMRWk5N3ZsNkMtNFEzNG9oZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’ | World News - Hindustan Times",
+      "newsletter_summary": "US President Donald Trump issued a severe Christmas Eve warning to Iran, stating the nation will not survive unless it alters its behavior following recent Middle East strikes. The remarks coincided with Saudi Arabia intercepting a Houthi missile and broader discussions regarding regional security.",
+      "deep_dive_audio_script": "On the global stage, US President Donald Trump delivered a blunt Christmas Eve warning directed squarely at Iran. During his remarks, Trump asserted that unless Tehran changes its aggressive posture, the regime will not survive much longer. The warning follows active military exchanges in the Middle East and Saudi air defenses successfully intercepting a Houthi missile. Analysts are closely monitoring Washington's rhetoric as diplomatic and security friction escalates across the region.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPUUZ4ZHJRMF9wVnozNENEdzhydVhXTWpYZThIYjl1TnlkSDAwbFhVbVdkaUJkd3RYUnNFRjhOZnVEMDRHMnQwcnJ6UUR3NkpyQXExUXRFRDc1NmVndURQWVlfc0YwR3VBaGJNY1NsUWhfOUxDbkY4XzJLMlJlX3MwNFRoM1pqdmthT09nOVlNZFFKVDkyYW5XZ0ljT0R5M1NSVmRzazN3MUg0U3dzX0FGYlVHRXNkZnVoWTB2dHB0TGxFLUZraHMzOXdtX3BiUHU0akVPT0x3YThQWkt3WTBBbnhfV2tTYkdlcU5tcTRNLTZvRE9UNzBRVkFYdng4RFJ6Y3dPblFyYjdrX1pHQVVIcXNGdzJKSWsxeVRDSy1iQ3BJc0Z5N2N3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Birthday cake, 2 knives, beheading, CCTV trail: Mystery shrouds murder of Coimbatore techie Swathi - The Times of India",
+      "newsletter_summary": "Coimbatore police are investigating the brutal murder of a techie named Swathi, whose torso was discovered in a burial ground on the eve of her birthday. Investigators are currently analyzing CCTV footage and searching for the missing head while opposition leaders question local safety measures.",
+      "deep_dive_audio_script": "In domestic crime news, a chilling murder mystery has gripped Coimbatore following the death of a young techie named Swathi. Her torso was recovered from a local burial ground on the eve of her birthday, bearing horrific injuries. Police have launched an intensive manhunt using CCTV trails and recovered two knives from the scene, while opposition figures have raised serious questions concerning the effectiveness of women safety forces in the state.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQb280em1VWmVDSmxYY0lrY1E2SkdwZ1E1WGh2RkNiWmZNblpOb2V0ZGhvM21PUHAzcDdRcWJjTE4xaHM5dlpyZGZFcFUyb0lTeXNLakJZclZjSWxwSjhwNkRaQW9yTFdkdFh0akViX0lXVkF2UkEyT2JjMlQ0cC1qZ3ZFamN1WVhBNEUwSS1ROTAxNUtEMU1Mdk92VlJDV1Q0Tzk5X0ZtZ0NRaGFoNkVBSlpfY2lfMkF2WHU5MVV2N1JtQ1cwWXF2d20wLU5sQXN0d1dMUDdXZXNEQnJyR19sM3l0LWlOaU1OajBlbTNFUlZnMENXNkxDRWU4TVJSRVBfdjhZ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Govt proposes sweeping online safety framework; users may get option to opt out of algorithms - Moneycontrol.com",
+      "newsletter_summary": "The Union IT Ministry has published a comprehensive online safety consultation paper proposing mandatory VPN registration and algorithmic opt-outs for users. The framework also advocates for platform interoperability, allowing users to cross-message between services like WhatsApp and domestic alternatives.",
+      "deep_dive_audio_script": "Turning to digital policy, India's IT Ministry has unveiled a sweeping online safety consultation framework designed to reshape social media and messaging platforms. Under the proposed guidelines, internet users may soon gain the explicit option to opt out of recommendation algorithms entirely. Furthermore, the paper floats mandatory VPN registration standards and cross-platform messaging interoperability, potentially allowing WhatsApp users to communicate with domestic apps like Zoho's Arattai.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSkVCWFRTU09tRGZfTU56c29ORkpGODhscXpGOUhPeU1jZENmbzVKLTRxOFY5OVpPeU5kVnUteDY0U2NiY0U3enllbmNjUFVJd0NfN0ExeGVucjlTUmloX1NkNlhpUmZTclZxUktrOWJHaENRRkx5c3NncFo5TWdibnQwMlhaVU1MTEczYWFwZ1JyNVZFUG5OVjF2b2NxRDhtS3B3Z20tT05ZcWl1VVB4bUMtc1pkYW1hRFl2Vjc2RjljeFp1ZnNZOTIyNHgtNWRPUEV4TkT4LTJDNURVVGNBWGVDUdIB6AFBVV95cUxNdFVoR25vd2wwbHBBbHd0WjJaV3Z5dlNLR0l3dVdnV01iX2t4eDhLWFpxNThvZWJVeTdNS0VMSHRWYkhDZGZNVWlsaE9xWjdOUFI1UUpkdmQyM2IydDUzb01iT2QxNHR5Q0pDQ1ZrMEo0R3VQY0xEbHhtZnlhQ2dleGF1ZmxTejRNWWNpSk4zenY3YndOZ05WMjltWXlKYjlsd3J5VXR6T2lhLUJHU2pYOVBxc1hhXzdUUVl2YnQzSmV1WVJKSHZZcHVYVjNTelBQVjB3WkFNZklpbGdqb3F3VGp3OUZscWJT?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Join anti-govt protests in India, face deportation: Canada warns its citizens - India Today",
+      "newsletter_summary": "The Canadian government has issued an official travel advisory warning its citizens and OCI cardholders against joining anti-government protests in India. The Bureau of Immigration reinforced that foreigners violating local demonstration laws risk immediate deportation or entry bans.",
+      "deep_dive_audio_script": "In international advisory news, Canada has formally warned its citizens and Overseas Citizens of India cardholders to stay away from domestic protests across the country. Ottawa cautioned that participating in anti-government demonstrations could lead to swift deportation or canceled travel credentials. India's Bureau of Immigration has backed strict enforcement, noting that any foreign nationals violating local public order regulations face immediate denial of entry or extended stay restrictions.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjRTOGdSMTR5dUY2X1p0TDhHTEk3Z3p6dUY3b1RLY2tsMFExMHdxR1NpZEllTnphVjZXN29QajJQb05VUUlVT3B6TUFXN2NXOEkxN1h6SUswQ2UtTHdNaEJxN3JOSmZPTmdsWGhuRXNCeVRrZnFPaHlxQmtYYkN3OVBCZmFsc3MtTVVYUldPUWhUZ3lUVjJhUkYteVFQcVVwYncyQUxpdHNzZXIzZnFFZ1IzellKRlRjTWh1cDBRc1IyLUVBcU5ia184TGJvYVJIeUZXTDFR0gHbAUFVX3lxTE9OZVBld3JxOEF2VnpkbWwyRUlQY3EzdE5HNmI4bzZINlpjR0RRcklwamRwejRlSnh3R1F4LWtVbWU5T3NfOThhc3l6RXI1dXpWVmFDSnpBaUNOZGlVcGRPRVptRlNxdUZwbllCMDVCVkw5UWhqM2Fwd1VwQVZKNE9iQ1VPMHl6V2dZaVpUeXp4Z0txMEV2MTlvWGNZUHBWX1U1WnM4Nkc1S2dxclhHU0dYbE50MER1dnhUbnlEUGRRa1JFWVlvc2dncXJwSXF0RU5vMEJZdVpFUEtZVQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "CBI brings back key Mahadev app betting accused Anil Agrawal from Dubai - The Times of India",
+      "newsletter_summary": "The Central Bureau of Investigation successfully extradited key Mahadev betting app accused Anil Agrawal from Dubai. Agrawal is linked to the massive six thousand crore rupee illegal betting network scam that has been under intense multi-agency financial investigation.",
+      "deep_dive_audio_script": "In financial crime enforcement, the Central Bureau of Investigation has successfully brought key Mahadev betting app accused Anil Agrawal back to India from Dubai. Agrawal is considered a central figure in the massive six thousand crore rupee illegal betting and money laundering scam that has drawn scrutiny from multiple federal agencies. His extradition marks a major milestone in tracking down high-profile financial offenders operating offshore.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQajhDSUxLTVF3MU45TllrZGd2NDdtZUhSdHNNSWdEMkkzRVJOS0RoaElrZWhxZHlPeUFWcl93ZXRiMU9MLUZDWWRPdTk1dl9WUzRZS0pZUlk2dHlnQ2ZIRVpjSEMwNUpXekFYUWF0MVNsU2hyVDd0dUpHMy1teDZBNlpVeUZvRmRYeVp5UU4yOEtsM1h6al9WTEFET0pDc3hJQVNYOUJDRWlmaTdkdlJVTTFqeUVDRHI2cVhiWEl5N3Y3LW9fTTlIRHozcndXVU1fZ0E2VXp3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "J&K: Fire breaks out near Srinagar's Dal Lake, several huts gutted - The Times of India",
+      "newsletter_summary": "A major fire broke out near Srinagar's Dal Lake, destroying multiple houseboats and wooden huts. Emergency fire services and local authorities managed to rescue all tourists safely, though extensive property damage has been reported.",
+      "deep_dive_audio_script": "Turning to regional incidents in Jammu and Kashmir, a major fire erupted near Srinagar's iconic Dal Lake, gutting numerous traditional houseboats and residential huts. Firefighting teams rushed to the spot to battle the fierce flames amidst freezing conditions. Authorities confirmed that prompt rescue operations ensured all tourists were safely evacuated from the danger zone, though property losses remain significant.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2d3RkNKRi01QjJQdHJFQUJRZUZfS2lueGI3VXVVYjdlUWJJa0xTajlEc0p6UlJOaGNhVjhPd3Y4V3A1X1ZjUHI4ck80ZF8wZzdQVmVDYzB3MGJGc1hMY1pnUjNqWk9lenE2X1RnUzY1WGVJTFM1NThGNFNOTTFlX1g4R2c0bmpWVlZOaEpvdUJhZGszbFBVdVdWV3l0Y0hVWWVLam9oOG5ybmwyWXVXcW42MnR4d0NGd1ZtVk9BUHExOHk1N05EaXNn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Amid US crackdown, Gujaratis hit reverse ‘donkey route’ - The Times of India",
+      "newsletter_summary": "In response to intensifying US immigration crackdowns, many Indian nationals from Gujarat are utilizing a reverse donkey route through Mexico. Investigative reports highlight that extensive illegal migration networks are now facing heightened scrutiny from enforcement directorates.",
+      "deep_dive_audio_script": "In migration news, tighter immigration enforcement in the United States has prompted a curious counter-trend, with several Indian nationals, particularly from Gujarat, hitting a reverse donkey route via Mexico. Rather than risking immediate deportation or harsher detention scrutiny under renewed US policies, migrants are navigating alternative pathways. Meanwhile, federal enforcement agencies have placed numerous unauthorized travel agents under investigation for operating illicit cross-border networks.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYzdHRTk5WGw0MU5KWUlveXNJdnY4c2Iyc2M5UE96bFNqV2JuZ0xtX2VXeVRKcTFZT3I0b2lYWm1HTmlsekZEcUphbXJfTE9pTzg1NzdSdnZVLVAta0wyOHVFTEppWG5kNktJZU1aY0N4M25xX0ROREJNR1p5V1h5ODNpVG95UjVLaGVkVXNJMUNBMHd4Sk5uLTdUM25xTlRnMWpKLUJZT3g2Z1BQY0toVzU2UnF2bktzbXNGRg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’ - Al Jazeera",
+      "newsletter_summary": "US President Donald Trump described Cuba as a failed nation in a weakened state while confirming that Secretary of State Marco Rubio maintains frequent dialogue with Havana. The comments have fueled international speculation regarding potential diplomatic shifts or military posturing.",
+      "deep_dive_audio_script": "Back on the international front, US President Donald Trump characterized Cuba as a failed nation currently operating in a very weakened state. Trump noted that administration officials, including Marco Rubio, are in frequent communication with Havana. These remarks have intensified global speculation about potential diplomatic realignments or heightened economic pressures directed toward the island nation.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3hNUlVDYUVJNUFtZS13Qk4xTl9fS2ZlWFRueTdpajVramRKZEg2dGp6LWx2YUM2NEVqaHd1U1ZZLTBWWVZTc1Z1OV9VTGlvaXNkYVRqRHBqbGFtZWhOQWI5VEZWTmkteV9BU3VKTnAwQ19mVlJwTC1aWG9iR2hxa3lkOVJBcm02eHhHWEdSMlRmNVlzcTZ5YWdMbzFxUmMyT0xQMlRaY1ZvRDjSAbABQVVfeXFMTmZLYng5YURmb2hMMGw4b3UtZlppZmRTQThMQUtwQmtCZ3ptaWdiZ1hCZDhoOVVQRVBoSzcxNng4RU1qWDFQRDd3ZGVWd3p1TWxCbTJmeURjRFVXMXN5REtidDlTQ2Q3d0h6N0FkYkNTd2hCZDV4RnV5NF9PejZXX2tGUmN0cEo3OS1UbVUxcXowTWc2MjNjWFRHRjRFeTNhbV8wUk5lR0ZsZ0RtdDY0M1Q?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "'Contrary to Islamic faith': Maldives bans Christmas celebrations; warns businesses and tourists - The Times of India",
+      "newsletter_summary": "The Maldives government has imposed a nationwide ban on public Christmas celebrations, declaring such festivities contrary to Islamic faith. Local businesses and international tourists have been warned that legal actions will be enforced against any public holiday displays.",
+      "deep_dive_audio_script": "In regional cultural updates, the Maldives has implemented a strict nationwide prohibition on public Christmas celebrations. Government authorities declared that festive events run contrary to Islamic traditions and warned commercial establishments and international tourists alike. The crackdown includes restrictions on holiday decorations and public gatherings, leaving travelers adjusting to the sudden policy shift.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQ3BtaFVhU2ktTHJNbk1xRzc3MnlOTkdvRkVCbkdGM2JlSmY0bVhPVFNoMXI4d3BGLXF6dHpNdThESnQ4S05zZm5hMXJ3SnhTYVVKSEtMRk00VnpYaExfRUhOaFhwTGQwRzZrT2VfZXk3ajFBQUVqdEFrZ2dSdkJxOE0ycFZrV0FaU0FfaHA0WkdrT3lNTzlrVzJ4WDh0QmE3SVpYOHBleEZyREFDajBadllyM0NvekhaUVB3X09iSjVkVFpSUnRScy1QVXVDQU1pNWF2cmpYYnVVQzRnbENRSml0dlpjOWM4a21KdVYzQ29xakFmT0VqbC0tYzMzVjRFYnpIR9IBigJBVV95cUxQM0NmR2s5MjNiRDY0WGJTRVl2Tm5KV295aU9pVnQzWlc5d3Rqc0NmN0g1a1Z4ZHBucXlGOGp6R1haX1ZBVGUwczVWZk5CY2UzUnltbWRtSlZvSllFTU9mRjFVc1F6NnROaEVHcl9ldW41WFRWc3pyMk5uSnZXOHJ4U2pXZDVyQmRvV2pJdVl5VEM3Rl9Jd0xxS2dfSGl4dnVyQTlTQWNxRXRfOTRMQXMwYVJMdzBpZTNoYl9xdnV1UjFLMUU4OW1kVnpXeEcwNGNEbUhKUWVJejdnREJiQnlzNS1pLVdZTmZMeFdZdGlpbEF2Y19RYmxWQy1VRFpFMDJKRGpIN21UZ3FZZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Indian Bus Driver Shot Dead By Cops In Singapore Wanted To \"See Aliens\" - NDTV",
+      "newsletter_summary": "Singapore police shot dead an Indian national working as a bus driver following a two-hour highway chase where forty-five vehicles were rammed. Investigators revealed the driver exhibited bizarre behavior and claimed he wanted to see aliens during the rampage that injured twenty-one people.",
+      "deep_dive_audio_script": "In international news from Singapore, an Indian bus driver was shot dead by police after a dramatic two-hour highway rampage. The driver rammed his vehicle into forty-five separate automobiles, injuring twenty-one people before law enforcement intervened. Subsequent investigations into the unusual incident revealed that the driver exhibited erratic behavior, reportedly telling authorities during the episode that he wanted to see aliens.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2dvV19vX2taSmxGeU1yUHdHZHpQdzJxa2IzUHQwR0lQY1VRSGtBNXprRk9VRm43WktNNkhscXZhOXdMZUhfdThIM0FjXzY3MVB4NjFTbWxKZDAyeDBFWVBoY4y-fcsbhTPndm6BqNisOzV1lRpZn5j7LHVb0_MCeB3WymuRYqD8LP_46t0-TO0WHD-Ag40Br1pEVDZBICV2MI?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Trump orders review of offshoring of American jobs through GCCs - The Hindu",
+      "newsletter_summary": "US President Donald Trump has ordered an official review into the offshoring of American white-collar jobs through Global Capability Centres. The directive has raised immediate concerns across India's booming one hundred billion dollar GCC and IT outsourcing sector.",
+      "deep_dive_audio_script": "In corporate and economic news, US President Donald Trump has ordered a formal government review targeting the offshoring of American white-collar jobs through Global Capability Centres. This executive policy push has immediately triggered alarm bells across India's one hundred billion dollar outsourcing and tech services sector. Industry leaders are assessing how potential regulatory hurdles or tax shifts in the United States might impact back-office operations established across Indian tech hubs.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWWZaMHYzUXVoLTB3SXhvdEVGLU1BSWVLUXBXNGp3aEM5eEk3dkhGZ2pvUUtwMy1tcFZ3ZXBDU08tTFZIOHVmQzJzdnc5Qm1JbkwxNWVyN3ZIR1FJYzQxYnB2cWNha3hPS1pMSFdTVWVXRU1WSkl4NWNtSWdBTF9qY1VQOTFyZGhtNTM4TGtfYjlhTWJCQXBIZFFsNlRENHNkZG0xc19BeDBQbUJVZlc0dl90ZDg2NUR4LW4zM21uUjA4akNlSVHSAcwBQVVfeXFMUEM4MUt6NzRta2k0bldiMmFTY0RnNkx1OWxuUW1XcEs4Y3BPLS1VSHhTcHNCZEx4NGIxZFZBWDhDb0E0T0NWQU1nalZrZm5vbWVTQUZjNmlRQm54R2JrMHlTb0gyVXV6bDBWb3V6Y3VHRk81aHcyREEzek05aWlGdU4yaDlxLXVHakRHQnpNNE9JU2pqNzVFUTdtUDFUYkx4U2xLQk1DdlNaMm5JTXpCRUN0b1U0c3Rua1A5ZkdBZ0M0MFIxSE05LVdTZEk5?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "From Bank of India to CSB Bank: Cyber incidents put banks’ digital security under scanner - Fortune India",
+      "newsletter_summary": "Recent cyber security incidents at Bank of India and CSB Bank have placed institutional digital infrastructure under severe regulatory scrutiny. Bank of India temporarily suspended digital fund transfers following a breach, while SBI Life reported a separate security event.",
+      "deep_dive_audio_script": "Turning to financial markets and cybersecurity, a wave of digital incidents affecting institutions like Bank of India and CSB Bank has put the banking sector's online security under intense scanner. Bank of India was forced to temporarily halt digital fund transfers and online services following an unauthorized cyber breach. Similar security events reported by entities like SBI Life have prompted financial regulators to demand stricter compliance and robust technological safeguards across digital banking platforms.",
+      "source_name": "Fortune India",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNUY4dFZ2cER2eV9QYWJBQlVEaG0tUjRUMDZkWkRyam5nR2N0c0VZWERIem5YUXdFTFdNYUZpSU9WZmJ6cGVmOExKcnN6RHloWktmZDB4d0pFVDdNN0wwaWgxMGRLSjRwX1ByTnRpY04td1FTbGhjeUZyd09GWkpyS1VWZWdJQTZLUG8xUWZydmNROHpjQ3FDWHRRbW4xN1RnUllIeWFRb3VaTS0ybklBRDN2WmtzaXNmTldhVWFjR29YM1RMU3d6VWtSZWhfSzQ5M0NsdDliLTRWMEs4WThqSnRB0gHvAUFVX3lxTFAtTVdFZ3hRaTNQMGtKaVk3RkdsMUFfenMzRkVEXy1Kd0ZITUcwZ09Cbm9XSU1EZ3FRY2NNb0tudE1GZnpkZVFURG1wekdHaXFORUFiMmxrVjFsaXpyN0dNQjJaaXRlcld3OWhpRVR5a3VGYkMtNGJXekNPNXF6M0ZtQzZ6aUxISVo0Vl9uUkd5c05oZkhUcDdMX3FGZGhwWVpfOTN6U3kwUUh2Y1hRSU4yT3A5UzZRdVMzM3hvY3BRR3pWVXUxaXV0bkdvdk5xUmdOQW00TUdMb0JoejlQYm5DRXRPNGtWQU1IVUF2SWZJ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "iPhones may ring at lower volume in India for first time as smartphone sales expected to dip 10-12% - The Economic Times",
+      "newsletter_summary": "India's smartphone market faces a projected shipment dip of ten to twelve percent, with entry-level device prices anticipated to rise significantly. Industry analysts suggest tightening consumer demand and escalating component costs will impact handset sales throughout the upcoming year.",
+      "deep_dive_audio_script": "In technology and retail trends, India's smartphone market is bracing for a challenging period with overall sales expected to dip by ten to twelve percent. Analysts indicate that rising manufacturing costs will push entry-level smartphone prices higher, potentially altering buying patterns across budget segments. Brands are adjusting their inventory strategies as market maturation and shifting consumer economics impact device upgrade cycles nationwide.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxObkJGcWhwU0M5OW9NUTE3Z2FDVWllMWx0T0NTNXNNeVdIMEtpV0RoX3hYbW0waHUxWDVhNjlOQWpibzdhYTZTM3JXQ0NUcG5NdG5mdFNYWEhZU256STJ0alh3bFkzOUxkeS1RNlZwZmVueUkxQzFGbS1TOEdCekRqdFh4Z2MyRGdDVXNYUjJCV0NXM1JkUmhHeTE3cDVBcEZHd1VhNW5CMlZPTWI3UW9EWTBSQ0UtNnFCLWIwdWxLbjUtSFZLS1Jfb3dJcU1lRFBWdnpaM1MyOXFwakttd3F2YnVqdGZJbXplVktwNlYyZVNLbkdvWWgyOFlQVUN0clppcHZZVXhGUjFqMEh6Y2FnWGJUZjZsZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "‘Lots of problems’: Trump to sign AI chip bill despite warning of trade fallout with China - The Times of India",
+      "newsletter_summary": "US President Donald Trump announced he will sign a sweeping export bill restricting Chinese access to advanced artificial intelligence chips. While acknowledging potential trade retaliation and market volatility, the administration insists the legislative crackdown is necessary.",
+      "deep_dive_audio_script": "In artificial intelligence policy, US President Donald Trump confirmed he will sign a rigorous export restriction bill curbing China's access to advanced AI chips. Although acknowledging that the measure will likely cause trade retaliation and stock market fluctuations, Trump emphasized that national security priorities outweigh commercial friction. Beijing has strongly criticized the move, accusing Washington of weaponizing global trade.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYzVPMkpCaENVVWdVZkZRUlQwaEp2V3F1eVZpbWlzZldZRG80QUoxNG5BOEhHemxQWExtRExwal9UalNmRnBHTkRaRmpqSTlFaDZQRl9yUnZqZnVLQ2U2OEY1N0w0ZXZMcTMxbUFFWWYzSzFWTC1WaVFpWUpsNFdHalM5aEpvVGQ2X3RlYkJvbl9sZGlWT3dIUmdvVEhKUHp3SzIzRUdUcDEtbHNkX3Z2dV95eFFrWmlwVFlMdjh3bmFTeVNjV3I1N3EyaWliT3FhdWMtcENVa1RTYVRtbGpkRW9jc01wVkVuUkxtd0FSNA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Ukrainians doubtful of lasting ceasefire, but it provides a glimmer of hope - CNN",
+      "newsletter_summary": "Citizens across Ukraine remain skeptical about the prospect of a durable ceasefire amid ongoing conflict, though diplomatic discussions offer cautious optimism. Local populations continue navigating wartime conditions while monitoring international peace initiatives.",
+      "deep_dive_audio_script": "In international conflict coverage, Ukrainians are expressing widespread skepticism regarding the viability of a lasting ceasefire, even as diplomatic talks offer a fragile glimmer of hope. Civilians across the country continue to endure harsh wartime realities while cautiously monitoring whether international mediation efforts can produce a stable and enduring peace agreement.",
+      "source_name": "CNN",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN015U1dhZ0hoUUg5S25pLVFvOGxyY0hWWHh2dFVfRzhmZkJBeUEyRVg3X2hpdTdqd3dLdUtpekxhbFNDNXNBQ1hGOTY2em1XR2Q3OTQ0OUhROTd6UXVVUGRPQWdreTRaeTFqUTBkakp5c0w5dzFfLTRLb1RFaTdMd0FB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Catherine Pollard becomes first woman chief of UN, appointed Caretaker Secretary-General - Deccan Herald",
+      "newsletter_summary": "Catherine Pollard has been sworn in as the interim chief of the United Nations, becoming the first woman to lead the organization as Caretaker Secretary-General. The appointment follows a rare Security Council leadership deadlock that delayed traditional selections.",
+      "deep_dive_audio_script": "In global leadership news, Catherine Pollard has taken the oath of office as the interim chief of the United Nations, historicially becoming the first woman to serve as Caretaker Secretary-General. Her appointment comes after the UN Security Council faced an unprecedented leadership deadlock that prevented standard selection procedures for the first time in decades. Member states have welcomed her interim stewardship as a vital stabilizing step.",
+      "source_name": "Deccan Herald",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczZFV3NkVE9OalpvYVF5eUxsYjhjYVFXSEYzbkJQVXhFWWE5aFkwNHZUdm55eWNzZ3ltdTMwUUh5dWhjMHBKR1B3UzBSRm44YVp1eEx5TXNuRnk1dUNLR0RPUHZ1OGREbkRweFhlcnAxUm1HRUV3MWQ1MzhXX0lweUNCRHpjMUk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Indian national gets additional 54-month sentence for running fraud scheme from jail targeting elderly - The Times of India",
+      "newsletter_summary": "An Indian national imprisoned in the United States has received an additional fifty-four month sentence for operating a call center fraud scheme targeting elderly victims from behind bars. The criminal enterprise successfully collected substantial sums through deceptive financial tactics.",
+      "deep_dive_audio_script": "In legal updates from abroad, a jailed Indian national in the United States has been handed an additional fifty-four month prison sentence. Investigators proved that the individual managed a sophisticated call center fraud operation from inside his prison cell, specifically targeting elderly citizens and fleecing victims of significant financial sums. US courts have emphasized strict sentencing for cross-border financial scams.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMjVVVmdlX2JueGQ1bjAyb01taFZQN3RmQnhpWFI4TkhJVERQWjQ0Zjl2dk5pUC1jVDR3SFBqaVdpMEFrTW41bzdzUWcwcGJxQVJiajlGQUJPaG9NMnlSRUR4Wi0zZDVkOUlXSG5RcVIzTTl3bWJERTRHNWdmQ2ZISERtWTVNaTZ6dlQ5X0JzOWFlRWlNOHBjN0h0Ri1NV2U1cTB5eldLXzhCMUF2N2l2SHhYNTZtaGJ1Y2NzZUpEZmpSalQ4d1pHYXNWMWw1ZkYzU2dzdWZoRUItZC10ME0tdHZkUzlNSzNtUElnMmZtbFJBc3NBaVo2YmRXb1RMNmFJYnRJ0gGIAkFVX3lxTE9qQnN6emtfZEJ0X2xFYVJVbmJWU3p4aXFqTDRFNWJ4UC00dHV2SGlUNU1objRJSVhRNTRnMVotaXA3MXM2R1dyb3FTTVh2OE0xMVBhb2JjcHFvVzN0VW1uTE9EME1BVng2dlZTMUJUcUQzYzNwUENhZ2c5ZnZXMVRjUTVTYk1rWkhRdURHUjc3czZ0bnVEbm5GMGxlZHRxZGFoalI1UVBzZkQ4eDU2aU5vaEF2akRCQm4zdUk0Y1MxdWRRdHllQnBiYU80UHZXRVpLV0t4ZUN4WUItRURES2tWWEhBTVU5ODJLVlk5ZWZtNi0xcjhwRk1jQWFFZ3kweXdnOGtHTlRITA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Make our coal mines BOOM': Trump announces 100% tariff on anthracite coal imports - Moneycontrol.com",
+      "newsletter_summary": "US President Donald Trump has announced a one hundred percent tariff on anthracite coal imports starting January 11, 2027. The administration states the move is designed to boost domestic coal mining operations. Critics and market observers are watching the global trade implications closely.",
+      "deep_dive_audio_script": "United States President Donald Trump has announced a dramatic one hundred percent tariff on all anthracite coal imports into the country, scheduled to take effect from January 11, 2027. Proponents of the policy argue that the severe import duty will revitalize domestic energy sectors and make American coal mines boom once again. However, international trade analysts are scrutinizing the potential ripple effects on global supply chains and energy pricing. As we approach the implementation date, markets will be watching closely to see how exporting nations respond to these sweeping trade measures enacted by the administration.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa1g4T0NvckZacXFDM19CMzBFQUVyaFhlOTVNVUpIQnhfemdGMFpnVGNOd1R2aGtyTVA4T25xdXY3YjJYalFVV2dkMGZVRDllaUZoT3lDUHhZNEZjU2FEZUN2NkpYMlV6amdPLWF4YlE2QTdQZ3BWUXc4YWZWOFAwOF8zR25QNmk4enhKc3BPRFRSekROdmZUSFFLY2pVTk9CMFdwdUFIRzU4aFlaZGNlQ3RJLUZib19oSVdyTGxqNXBqMzJDNDNJRk5LM1JjSndNdUtmcC14TC0zZmF3VWNiNg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "Sports",
+      "headline": "Australia's Travis Head steady after New Zealand finish with 384 in Adelaide Test - Cricbuzz",
+      "newsletter_summary": "Australia's Travis Head remains steady at the crease after New Zealand posted a strong total of 384 runs in their innings during the Adelaide Test. The fixture has significant implications for the World Test Championship standings as both teams battle for crucial points.",
+      "deep_dive_audio_script": "On the cricket pitch, Australia's Travis Head is displaying a steady hand after New Zealand concluded their first innings with a formidable total of 384 runs in the Adelaide Test. The New Zealand side put on a resilient batting performance to post a challenging target on the board. This match carries immense weight for the World Test Championship standings, where every single session can alter the race for the final. Fans and analysts are tracking Head's innings closely as Australia attempts to anchor their response against a disciplined New Zealand bowling attack.",
+      "source_name": "Cricbuzz",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZVhFWWhoekt3MElPY3B2aHlDV05HbjlPRUIyMzNHWk5UNXk1UGVGa25rTG9WaEd0N1dCQUE5OF9EZHFaUl8ybjZSTEFuR1hrQkVZV0E5bVozNEdGaFpWWTFOb3N0Yzl5cDBTZks4UlZNQkdveU5sdWJhSFNGZFJ2c0FsV0RxZm8xbjJ2QS1ZZ3pvSXRFX2NCbm1KZDljRjNVU012QmgwQmVwVWpaTXpGQWJ3TVRWd0ZBakJFcl8tOWR4N1k?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 24
+  "new_stories_count": 21
 }
