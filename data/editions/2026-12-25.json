@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-25",
   "date_label": "December 25, 2026",
-  "edition_tagline": "Morning intelligence briefing covering breaking regional security, global tech policies, international incidents, and financial updates.",
-  "master_briefing_script": "Welcome to the Morning briefing for December 25, 2026. We start in West Bengal, where the truck driver accused in the Nadia school van tragedy was killed in an alleged police encounter while fleeing custody, as compensation packages are rolled out. Turning to international affairs, Bangladesh has halted cargo trains from India ahead of former Prime Minister Sheikh Hasina's planned homecoming amid tense political friction. In global warnings, US President Donald Trump issued a sharp Christmas Eve warning to Iran over regional strikes, while also commenting on Cuba's weakened state and upcoming trade restrictions on AI chips. Domestic law enforcement saw significant breakthroughs as the CBI brought back key Mahadev betting app accused Anil Agrawal from Dubai in connection with a six thousand crore rupee scam. Meanwhile, the IT Ministry has proposed a sweeping online safety framework allowing users to opt out of recommendation algorithms and register VPNs. Canada has issued strict warnings that citizens and OCI cardholders joining anti-government protests in India face deportation. In Srinagar, a major fire near Dal Lake gutted several huts and houseboats, though all tourists were safely rescued. Amid tightening US immigration policies, a growing number of Gujaratis are turning to the reverse donkey route through Mexico to escape deportations. In the Maldives, authorities have imposed a strict nationwide ban on Christmas celebrations, citing religious conflicts. In Singapore, an Indian bus driver was shot dead by police following a two-hour highway rampage that injured twenty-one people after he rammed dozens of vehicles. In corporate and tech updates, Donald Trump has ordered a review of white-collar job offshoring through Global Capability Centres, posing fresh questions for India's one hundred billion dollar sector. Multiple banking cyber security incidents have rattled institutions like Bank of India and CSB Bank, prompting temporary digital suspensions. Smartphone forecasts indicate potential sales declines of ten to twelve percent in India, while a jailed Indian national received an additional fifty-four month sentence in the US for running an elderly scam network. Finally, Catherine Pollard has been sworn in as the first woman caretaker Secretary-General of the United Nations following a leadership deadlock.\n\nUS President Donald Trump has announced a 100 percent tariff on anthracite coal imports, set to take effect from January 11, 2027. The administration claims the aggressive policy will make American coal mines boom and protect domestic energy production. Meanwhile, in international cricket, Australia's Travis Head is holding steady after New Zealand finished their innings with 384 runs in the Adelaide Test match, impacting the current World Test Championship standings.",
+  "edition_tagline": "Global tensions peak, cyber security breaches hit financial institutions, and political milestones shape the news landscape.",
+  "master_briefing_script": "Good morning, and welcome to your Morning news briefing for December twenty fifth, twenty twenty-six. Starting with geopolitics, Canada has issued a stern warning to its citizens and OCI cardholders against joining anti-government protests in India. Meanwhile, diplomatic circles are bracing for a difficult forty-eight to seventy-two hours as border tensions flare amid reports that former Prime Minister Sheikh Hasina is planning a return to Dhaka. In domestic news, West Bengal has witnessed another police encounter with the fatal shooting of truck driver Rubel Sheikh, who was accused in the Nadia school van accident, sparking fierce political clashes. In Delhi, a seventeen-year-old boy was tragically lured by friends, taken in a Thar vehicle, and shot dead in Madhu Vihar. Reflecting on the political year, commentators are analyzing how Prime Minister Narendra Modi navigated challenges from Gen-Z voters and delimitation efforts in twenty twenty-six. In Coimbatore, a massive police deployment involving sixty personnel is underway to trace suspect Sanjay following the brutal murder of a woman techie. Across the nation, leaders gathered to pay glowing tributes to former Prime Minister Atal Bihari Vajpayee on his one hundred and second birth anniversary. Internationally, Japan has agreed to a record ten billion dollars in U.S. troop hosting payments, boosting support by fifty percent over five years. In the UK, a judge denied Kiran Kaur permission to appeal her deportation to India, ruling she failed to integrate. In the financial sector, Bank of India suspended internet banking, mobile transactions, and QR payments following serious cyberattack attempts, while CSB Bank also reported security breaches. SpiceJet employees have raised alarms over two hundred and ten crore rupees in salary dues and voiced concerns regarding the CEO's exit plan. In technology and business, Anand Mahindra offered a forward-looking perspective in his New Year message on artificial intelligence and software engineering. Geopolitical tensions also persist as Bilawal Bhutto's warning deflates Pakistan's victory claims regarding Operation Sindoor. South Korea's customs portal suffered a suspected AI-driven cyberattack exposing the data of eight hundred and sixty thousand travelers. In the Middle East, hundreds of Palestinians gathered in Bethlehem for Christmas Eve celebrations under tight security permits. Finally, Russia launched a heavy blitz on Ukraine ahead of a fragile Christmas ceasefire while continuing to claim military momentum.",
   "stories": [
     {
       "id": 1,
@@ -498,8 +498,195 @@
       "source_name": "Cricbuzz",
       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZVhFWWhoekt3MElPY3B2aHlDV05HbjlPRUIyMzNHWk5UNXk1UGVGa25rTG9WaEd0N1dCQUE5OF9EZHFaUl8ybjZSTEFuR1hrQkVZV0E5bVozNEdGaFpWWTFOb3N0Yzl5cDBTZks4UlZNQkdveU5sdWJhSFNGZFJ2c0FsV0RxZm8xbjJ2QS1ZZ3pvSXRFX2NCbm1KZDljRjNVU012QmgwQmVwVWpaTXpGQWJ3TVRWd0ZBakJFcl8tOWR4N1k?oc=5",
       "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India - The Hindu",
+      "newsletter_summary": "Canada has officially warned its citizens and Overseas Citizenship of India cardholders against participating in ongoing anti-government protests across India. The advisory highlights potential legal risks and security concerns for foreign nationals joining domestic political agitations. Authorities urge all affected individuals to maintain neutrality and avoid demonstration sites.",
+      "deep_dive_audio_script": "Canada has issued a strict advisory cautioning its citizens and Overseas Citizenship of India cardholders against joining anti-government demonstrations within India. The warning highlights mounting legal risks and security vulnerabilities for foreign nationals taking part in domestic political agitations. Officials have strongly urged all travelers and cardholders to steer clear of protest zones and maintain strict neutrality. Analysts note this advisory comes amid heightened sensitivities regarding foreign participation in local political discourse, prompting diplomatic vigilance from both Ottawa and New Delhi as the situation continues to unfold across multiple urban centers.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPampGNW9QdXNkZ01VVnhDZW1Da0xzSVlWcm1waWdXZ1NBOVRJMWh1NHA4bi1ILVV5a2N5WWtjSHpjUWFBZ3lhdnJ1VjZscVZ5Z0dBX1Bsd3JtUWU0STE0S3NMV1pRdE5XM3dxN1lsVXE1SnN5NGQ2OTFqVzZaX3BlRzBJN1BGenNYUV9WUE8tdmdudU9TSkdtWklRZ21OeWYwX0V2by0tSkMwYlJuUFpXRHRGNE84UFV2NmNpVU9PeHE2WkdvRWFsQkluS3FTbXNJMnFHMEIyNlZzTG5VSzNYWXNHYkhyY0FDaXZwdDRqaUp0QdIB-AFBVV95cUxQbzRzdDlCbDlhSEMyVjA4MzBFOHJwek9lSHMtcHhraWV0dkdpV2RTNXBic2preEJtY2ctUlFkNktERDNCRV9QcDRBQUMxcmt0eXdnZEJFMWU1ckZpTjlfQ2hDYURZLVY1aGhIZWgyR3NkeUMxaFRVNHJMY0Z1TWZsQzJmbUlZeWJCc0hOX214cnpTNTcxWE5SLU9SVDR6ZG5hV1hYQ2l6ZVhZS1BreWR6N2FHdnRKdVViNGJ4OGI1SGlXekNuT2MyQ3ViRHE0cXRNSHk0WkpzNk9sU1FLMGkzcy1LcjZoYnVvTmQtS3hfQ2lBNGE0Sl9GdA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "'Very difficult 48 to 72 hours': Ex-diplomat flags border tensions as Sheikh Hasina plans Dhaka return - The Times of India",
+      "newsletter_summary": "Former diplomats have warned of a tense forty-eight to seventy-two hours along the border as deposed Prime Minister Sheikh Hasina plans her return to Dhaka. Awami League leaders report active preparations are underway despite ongoing unrest across Bangladesh. Security forces remain on high alert to manage potential border escalations.",
+      "deep_dive_audio_script": "Diplomatic circles are bracing for a very difficult forty-eight to seventy-two hours as border tensions spike following reports that ousted Prime Minister Sheikh Hasina is organizing her return to Dhaka. Senior Awami League leaders confirmed that preparations are moving forward despite widespread civil unrest across Bangladesh. Regional security forces have been placed on maximum alert to handle any sudden cross-border movements or escalations. Observers fear her homecoming could trigger fresh political clashes, forcing neighboring administrations to closely monitor troop deployments and intelligence feeds along the frontier.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVU5uWDFQNGdkMmRlWGhlOU9oanEyTUVtMG95eWF6cHBhTFZ1cDB5ckVIWVFoX0dkTk1HRHhpUU43SWxETlRONGlfX0ptTmNJMV9pNU53UTNLbVZQOGdaYmIwT3pvSkVwYmVDSXRlcjNmOUR5SVBvTUNMbm83UER0cXVvakxxcTdNS3FoLW5MRlc2WjZsSGpJS1lXaEZPdWZYQ2JiQXJJRTRfX2xEMmZpRzhldUNtcWVweTdhUHFpWnQ3aUJicWQ2RjRlRVIyVS1Zbmp4MVplYWpfODYwR2x0LV81eUxOTFAwUU9NcXlKQUZ4V2lEcjIzU1RLcDJpLTl0T1lKdTdTdnRPdGVUdnfSAZMCQVVfeXFMTXpHRWZLWXFrWm9zR3FfTmlFS1RfQU1obFIzZTRqV1MxSm5IaXBLck9xNWtVeGZQUTJ6RkdUVzgwTUtLZmlYNEV0a21WZjlyWWRXdXpqOXhveGdnTXJvRFJaYjUyaEl2VEhnSlEyc3RHT2hJY3czaEVOQ2dMZmUzRkMwaXl0T2pvUzFVenlJR09BYVZzTG1lSFB2NWRjMzU2TnZHRFdtajJqRnFMMHljTUE3R1NIcHVmNmdibzA5eURfQktubk5HSk5PRmVzbi16NFFldmxFVWZEeHFrZUwzY3k5MEUyY01TRWZUYnpram11WFU2c2VBNEgxUHNMWmk5cUFBRndCVUQ0Z0JkdHAyWlZjRzA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Truck driver Rubel Sheikh accused in Nadia school van accident shot dead in police ‘encounter’ - Telegraph India",
+      "newsletter_summary": "Truck driver Rubel Sheikh, the prime accused in the tragic Nadia school van accident, was shot dead in a police encounter in West Bengal. The incident marks the seventh such police encounter under the current regime, triggering intense political sparring between the BJP and TMC over rule of law.",
+      "deep_dive_audio_script": "In West Bengal, truck driver Rubel Sheikh, who was prime accused in the devastating Nadia school van accident, has been shot dead during a police encounter. This event marks the seventh fatal encounter reported under the current state administration, drawing sharp condemnation and debate. Political heavyweights from the BJP and TMC immediately clashed over the incident, with opposition leaders arguing that extrajudicial actions cannot replace institutional justice. Law enforcement officials maintain that the suspect attempted to escape, forcing officers to retaliate during the operation.",
+      "source_name": "Telegraph India",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3Fna2xPOXhxcnZWREVyX0FSY3pZQkFEblEtYUJqd3EwSDFBcUhOcDRtdmZOdVZ6LTltNmdPS3JfVFcydUhQbFBmc2I3OUJWNGliTWZyNkpaOW5NQVNIRjJVZjJTbU5VTnZTXzdnQjVGSFd6UGRKV2JnTUpqTGFpV3NNUmtRTHB1cFNUTDJxdnhlakR3VTJkYmFaNkFnaF9nY0RtYXp0QmZ3R0s3ZVhUX05xY2p5bU5GOXhKb1hPa00yVG5yLVNkcEMtN1c3RVHSAdQBQVVfeXFMTTh5Zjk5LUw2cXYyZzZWZHVtaTMyWDBtOXc3OTZPcW1aSzVvaEktMGFyaG9UbFlBOTNGRDh6TWNlcy15TDlQN0ZPTkhMVmFRSXZCZEhob3FxZDBBQmE3NUpwREZKd19OMDRzRHJGdU5LU3RuSWhGMFRXcEQ5TjRCQ2h3cWxFdS1KX2hDdU5hTEhjYUtMUUtPQWhaQ2FtM3JhT2FwMEhFYVIxZnp2azdra3lzX3NMcGJDdGVvOXZnMmxkTVUtYll2eXAySWJOcjNXX1l5YUI?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "17-Year-Old 'Invited By Friends', Taken In Thar And Shot Dead In Delhi - NDTV",
+      "newsletter_summary": "A seventeen-year-old class eleven student was brutally beaten, suffered a broken spine, and was shot dead at point-blank range in east Delhi's Madhu Vihar on Christmas Eve. Police reports indicate the victim was invited out by friends before being found dead inside a rented Thar vehicle. Investigators have launched a comprehensive manhunt.",
+      "deep_dive_audio_script": "A brutal murder has shocked East Delhi after a seventeen-year-old student was lured out by acquaintances on Christmas Eve and shot dead inside a rented Thar vehicle in Madhu Vihar. Medical examinations revealed the victim suffered severe beatings and a fractured spine before being executed at point-blank range. Police teams are currently reviewing CCTV footage and interrogating mutual acquaintances to piece together the motive behind the horrific crime. Local residents have expressed profound outrage, demanding swift accountability and enhanced policing across the district to curb violent youth crimes.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFZQSXF5TjhDWFJHS2t1ZGZmU21ySmRmczJKaG5SNjZjSlhVc01XdGhzZEVwOHllXzNTTzRaUkROekZyYlJ2dmRRWlBjalMzWEdSUnd2TUoxcEJUMGpBVGJHYWxnSXVTTk5sV091UFJUVVdTSWRnQ2E1d3E0a0dJT2FWS1MtNE9rdWpKNEJjNTZQOE9iQ1V1ZGNMOTNkNjRORjNnZVY1Y29Ob25ydGIzRA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "PM Modi in 2026: Tested by GenZ, sealed by Delimitation - The Hindu",
+      "newsletter_summary": "Political analysts reviewing the year twenty twenty-six emphasize how Prime Minister Narendra Modi's administration balanced mounting Gen-Z political discontent with strategic legislative maneuvering. Despite widespread labor revolts and regional shifts, the ruling BJP expanded its national footprint. The looming delimitation process remains a critical anchor for future political configurations.",
+      "deep_dive_audio_script": "Political analysts examining the year twenty twenty-six note that Prime Minister Narendra Modi faced unique political tests, ranging from vocal Gen-Z discontent to widespread labor protests across various states. Despite grassroots friction and regional opposition wins, the BJP successfully consolidated and expanded its governance footprint nationwide. A major factor cementing these political gains has been the strategic framework surrounding impending delimitation exercises. Observers point out that these dynamics have fundamentally reshaped the electoral playing field, setting the stage for high-stakes political contests as the decade progresses.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQmhfeDI2Y1UtTXBjZmxKRVZpbGVrOFZ6bm9qVXhrOGNTMW9jelpkQlpMdW1VZ0kycTVJbFR5WDRIdXNucHAwazMwNWZOaWJNeFAwLVRsUVpFMmFQN2JuRjEtU3lhRDBEdER3Z3F5MlZPOWVMM2FFOHB2dnhJX3FaQktSZXZKYjZIaU15a2pnWjBybExsT1ZYVVF1QWFlM2FJcEYwVHhZUFlDZ2w1NnFhem9n0gG4AUFVX3lxTE1hd2N1VW1nVHAteVBzbGNqWThQZEFPdF9laFQ3ZVlFc3ZCUkpZbGU5SzJoZnMxY2NwbmJEV0VaOGgxS0tXdVRwcUVGV0p3b0E4bUpFakhvNzgtNFN4RU10V212YktkazJ4bmp3ZkdwUDkyYVJzZDlNV2tnN1owTC0zcGtRMEV5eXdKU3J3Q1k1ZkROSnRvd0J4bHVheFp2NzNLbUM3QlQ3VzNyWFBObUg0cWRwam13eDE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Coimbatore murder: 60 police personnel deployed to trace suspect Sanjay - The News Minute",
+      "newsletter_summary": "Tamil Nadu police have deployed sixty dedicated personnel to trace suspect Sanjay following the brutal beheading of a woman techie in Coimbatore. CCTV footage and physical evidence, including knives recovered near the crime scene, are central to the ongoing manhunt. Opposition leaders have criticized local law enforcement efficacy.",
+      "deep_dive_audio_script": "In Tamil Nadu, Coimbatore police have mobilized a special force of sixty personnel to hunt down prime suspect Sanjay following the gruesome murder of a young woman techie. Investigators recovered crucial evidence, including two knives and a birthday cake trail, which has helped establish a detailed CCTV timeline leading up to the attack. Political leaders from various parties have expressed deep concern and questioned the effectiveness of specialized security units. Law enforcement teams are scouring neighboring districts to apprehend the fugitive and uncover the underlying motive behind the horrific crime.",
+      "source_name": "The News Minute",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQjlRcThqUWlQTUhYNXBKU2NZR3d3dVgtRi1BUTIwMGxxblh6UlhuMVlFeDBHaUoxMnhCU3NkWldYSzhxanEwcVR6dHhnV29JUnR3MWltVGFSZU5lODFNc2RKZmNWNDA3T0JCNXY4dDFVV1JRX05EbEVTWHhZSzIxWVh3NVBwS05aR096cDhQY21mM2hCMHpyV2ZZdDc0cUlkSU9oZEtZaEVMOWUxQ21Neg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "PM Modi Pays Tributes To Atal Bihari Vajpayee On His Birth Anniversary - NDTV",
+      "newsletter_summary": "Prime Minister Narendra Modi led the nation in paying solemn tributes to former Prime Minister Atal Bihari Vajpayee on his 102nd birth anniversary. Dignitaries, including the President, attended memorial events featuring musical tributes by artist Maithili Thakur. Leaders across party lines recalled Vajpayee's enduring legacy of political civility and statesmanship.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi led the nation in honoring former Prime Minister Atal Bihari Vajpayee on the occasion of his one hundred and second birth anniversary. High-ranking dignitaries, including the President, gathered for commemorative events that featured moving musical performances by artist Maithili Thakur. Leaders from both the ruling coalition and opposition parties reflected on Vajpayee's legacy of democratic statesmanship and political civility. Events held nationwide served as a reminder of his visionary governance principles and enduring impact on Indian public life.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYzJvVkRTNUxoOUc1OUpGdHE2QUw2Si1wMHZ3LTR2SFAyVFBFd0Y5QVVobUcwR0o3WjBtNGd5UzhxRnlHU0hvOVNoM1ctMTBYMDNkWnphMWVjNXZES1U5VGxhcnlRY0ZGQVp1RmlJWlRPaHlBWXNJUGt5UFdKV3o0WXRsdVZwVG4zU1Z5LVA3Q2QyLTF2SkFQWlNvekltamJKNmlNSW9HbHoyZUd0LVc3c9IBuAFBVV95cUxQTUpoNUY0X242dlhtS3JTbGZyeWpQQllDRUI4czdsd2d0aWRqbGllZWw3Unc1QlhOZlNabUQ5RTNjVDRibDU4YWQ2TEhteWtITkpYQVZQeVE2eEt2MHR4c2JaR3JSeDM2UnA5MEtKckhsRkZ4c2QzNnBDOGMyZGVsNjR2LUJWZGMxaU4zNDMyOU56YWxzUDg4bWJHR251YW42Z29UTkdUUmNJN2VyM01mNUozV1QyYjVj?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
+      "newsletter_summary": "Japan has agreed to a record five-year financial package totaling approximately 10.25 billion dollars, or 1.66 trillion yen, for hosting United States military bases. This represents a significant fifty percent increase in support from previous allocations. The agreement underscores strengthening bilateral security commitments amid rising regional defense pressures.",
+      "deep_dive_audio_script": "Japan has finalized a record-breaking five-year financial agreement committing approximately ten point two five billion dollars, or one point six six trillion yen, toward hosting United States military forces. This new package marks a substantial fifty percent increase in Tokyo's financial support for U.S. base operations compared to previous terms. Government officials emphasized that the enhanced funding reflects growing security challenges and a shared commitment to regional stability in the Indo-Pacific. The agreement reinforces bilateral defense ties while addressing American demands for allied burden-sharing.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "UK judge denies Kiran Kaur permission to appeal against deportation to India, saying she failed to integr - The Times of India",
+      "newsletter_summary": "A UK court has denied Kiran Kaur permission to appeal her deportation to India, ruling that she failed to integrate into British society. Kaur, linked to a high-profile criminal cover-up case, had sought to challenge her removal order. Immigration judges firmly upheld the deportation directives.",
+      "deep_dive_audio_script": "A United Kingdom immigration judge has rejected Kiran Kaur's request for permission to appeal her pending deportation to India. The court ruled that Kaur, who was previously implicated in concealing a high-profile murder, failed to demonstrate sufficient integration into British society. Legal representatives had pushed for humanitarian relief, but the judiciary firmly upheld the removal order. Authorities are now clearing administrative hurdles to execute the deportation in accordance with national immigration regulations.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOc3lIV05GQVFIZW0wSVd4TTRGaDFncVpTM3VCS1lSWDlhbGliblR6WTdiSEVFeldMQjdNVUluMkx0SHNIYkg0VmdvQW5hZjF5M19QRTk5eDYyVjBDNWRqd2dKT2JkTGx0M21fZWdmX0lDa2YwTnd2NVBuemFpckdBQkwwSmlwUVl4TWdKa0RtbjV0a2FIbEg4elBXa3pDbG9GWmRFLWdIbmgta3ExWEVxZTVKc01ENWZOSmE4OXBGMXhsY3YtRWJwWmxrQUdmdVZub29jcjRVOVJGUEN1MFpwczZaa2RmLVEtaVJ1UFRhZGpEcUFQOV9ZY0pjRExFZFluNHViRWFxTFZPdFd6LWMtM25mRmRET3pS0gGeAkFVX3lxTE9mSUNmMXduLTYtQzNHOHNEWGNxVUtVdHVZUFVKeW1GQjN5YWR1YndabXFWbERMc1Bndjg3MGoySEJ5anp4am5XcmxoYUswdTM1eEtLWjh3cmttWnRKSERXTmRxZzBsU2VMOG1OWThibnVpclIzU21ITkpPeXpwU21EYy05T2ZnRWhJU2JkVkxaX0JFNFFiMHFtQ1BoWDFpSlpGaDVaSEdyNnQybThndWFFTDljM3pZZXh5em1rXzUzR0VqSllWdkoyUlA2YVR2eERiYmRnZ1dqNFk4enRuZFFHRmlWbFd6R09MM2VUcUJGTlRnS2xEMHhKVDlXcHdPMkNwaUNjVjdXdmNWdlRYM0U3LVQ5WVNfc0w1UzJoNlE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Bank of India suspends internet banking, mobile transactions and QR payments amid cyberattack attempts - BusinessLine",
+      "newsletter_summary": "Bank of India has temporarily suspended internet banking, mobile transactions, and QR code payments following sophisticated cyberattack attempts. Meanwhile, CSB Bank also reported unauthorized transaction incidents and security breaches. Financial institutions are actively upgrading their cybersecurity frameworks to protect customer data.",
+      "deep_dive_audio_script": "The Bank of India has temporarily suspended key digital banking services, including internet banking, mobile applications, and QR code payments, following detected cyberattack attempts. This incident coincides with reports from CSB Bank regarding unauthorized transactions and security breaches within their digital infrastructure. Cybersecurity experts and internal tech teams are working around the clock to isolate threats and restore secure server operations. Regulators have urged all banking institutions to heighten surveillance and reinforce defensive protocols against evolving digital threats.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSUd4bHJzWlBoYWNUUDZydmd5YVkwa0xDd0k3UlJJS0Y0YzVJeHNBVmNIZ3JraGhrUldta3BDYkw4WTlLOEx5Sk5mSUZ0N0VQSUkycnJUT1RYSWJxUTdjZ1BmZS12Q1kxcUV6X3ZqdUJfaTJXT1ItaXgzZnRBT1ExMzZnUW9iLUwtWkdfQVhiR3lZNUYxbkVuUzMxYkh2ajJybFc0VEJPM01jWDdaTGdqeGxUVjlzSk5lQktZcXZOR19fYlotYUJfbWQzVGVvUHpvdkFlYnpGWm4zZkhTQ01mZDh30gHoAUFVX3lxTE9WUmJUNU5wS0laX05RN2prb3NBaF9QY0pXalZtQnFiTUxXRGlrNHgxaDJLVll5M05mOVN6SVNiZGNyNl84QU45Zk1GeWd6MFFzRW1uTHFEbkpUS3dWQVFONHltZ0RqbDR1QjJPbF91X09ZZjBfbUNER3V4MFNrSlppUm5IZksxX1BiaExMNWZSTG9RblBscGVSQk9iRzJFQ3dUY2RMWl4TkVWNmE4YVV3ZHpaZVk2NXgxbktRRW8yLXFOb1dxMlJEYkNrRmVham4wX3BNck1HQk80TkhGXzdGakE3cjQ5Wmk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Rs 210 Crore In Salary Dues: SpiceJet Employees Flag CEO's 'Exit Plan' - NDTV",
+      "newsletter_summary": "SpiceJet employees have raised alarms over two hundred and ten crore rupees in pending salary dues and accused leadership of facilitating a CEO exit plan. The airline faces mounting pressure as senior pilots resign and airport authorities demand office vacancies due to deepening financial crises. Staff members have announced plans for major protests.",
+      "deep_dive_audio_script": "SpiceJet is facing an escalating internal crisis as employees flag two hundred and ten crore rupees in unpaid salary dues while alleging a clandestine exit plan by the chief executive. The financially strained airline is also grappling with the resignation of senior pilots and eviction notices from government-run airports over unpaid dues. Labor unions and affected staff have organized plans for mega protests early next month to demand immediate financial settlement. Industry analysts warn that these compounding pressures threaten the airline's operational viability.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNjYyd05YR2duR2RPbW5EV25WS2ZjZE5HWUtray0tM192cjUzOFdrNkZwRnZ0S1Zsc0RraGlMT2N6cl9lQkUtd19XWHdlR1JGSjR5LWpueHBOak5RLWtrMXhwdTA0VklZZmpIUTI3WDBTSDFyV0hVNFBMUTRZb1pFZVB2WVIzUkd0OGFkdnZIVFlNejNIMGRZeW00VGlEcXFUQmxhMXBpQnVqWno5UUtSdlB1MGU4RWVaUlVpUjIzWnprVWt1amc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "If AI can write code, why hire thousands of engineers? Anand Mahindra answers in New Year message - Moneycontrol.com",
+      "newsletter_summary": "In his New Year message, Mahindra Group Chairman Anand Mahindra addressed industry anxieties regarding artificial intelligence writing code and replacing traditional engineering roles. He highlighted that AI will fundamentally transform IT services business models and create expansive new opportunities for Indian tech talent. Mahindra emphasized that AI could become the defining consumer technology of this era.",
+      "deep_dive_audio_script": "In his reflective New Year message, Mahindra Group Chairman Anand Mahindra tackled industry-wide anxieties regarding artificial intelligence writing software code and reducing human engineering teams. He argued that rather than eliminating talent, AI will reshape traditional IT services business models and unlock unprecedented opportunities for Indian engineers. Mahindra compared the technological shift to the rise of the smartphone, predicting it will generate fresh growth vectors across industries. Corporate leaders have welcomed the perspective, viewing AI as a catalyst for productivity rather than a simple displacement tool.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ3FtSkpZVndvY05WS0h6aXN5Z1VhQTJocHd4S3QxVTdkWldTejB3RGNPZEdCaU9vOHphemRMMFBVUndRX245VGFfYzV1YW9DdnR4VWluR1pSbU44TVlDcXR0eDdmNDVIeHdfd090eURxTG9feTlEZnRCZ2wxNkZSRjA3a2s5RVp6emVpVXZOX01tb0IxaHUwc3Fxam1OMEYyNnI4dnVvN29ZbDhwNUZlbk50TVR0UG9lMVFrcGpxaF9GYnNOQ3YyT2xOcEE3Vzcwa3JtZk85MXN3WjZDRmpCTE42QS1fNTTSAewBQVVfeXFMUEZQd1BEQzExMTZpVmkzX1p6MTBCZXZLdTBoc09ISzFKZzlVRWxJUkhkZXVPSDRnWTMtb01VQkoyOC1EdDRNWEY3STBNeVRwNFdHR3hKWVdKWjFHU05yRmktNS1EVVRnaFF3NHIxZWl5WDh3bGV1Wm1JbTFtb2tLOElVY2hydGxObXQ4emtqODR1RDlEb3d4RGhNeGRBSlZaUjRpNEdfZGg0TjdhbVI4R3VMaDJjRjNpX3haTjUtWm9tUlVIRk1ZWHNzX3pmUVFaSVV5LWpqaUlPYjZPUVg3bER2MlhYT3E1ZmlldUw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Op Sindoor still underway: Bilawal Bhutto's warning deflates Pak's victory claim - India Today",
+      "newsletter_summary": "Bilawal Bhutto's recent statements regarding ongoing security operations have undermined official Pakistani claims of military victory. Emphasizing that Operation Sindoor remains active, Bhutto called for national unity and a democratic reset to address internal crises. Political commentators view his remarks as a significant acknowledgment of unresolved strategic challenges.",
+      "deep_dive_audio_script": "Recent remarks by Pakistani leader Bilawal Bhutto have effectively deflated official claims of military victory by highlighting that Operation Sindoor remains actively underway. Speaking to the press, Bhutto emphasized the urgent need for national unity and a democratic reset to stabilize the country amid compounding economic and security crises. Observers noted that his candid assessment contradicts official narratives of triumph, pointing instead to persistent vulnerabilities. Security analysts continue to monitor cross-border developments as political friction persists within Islamabad's ruling circles.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM3NlU1pXVWJOd1ZRTEpuZFJraVZyVjdqNk1id1VPSDRSTkVxX0pqRnYwd2ZUYi1IRUd4TVRPT0xZVXFmTTN4clpBOVZoWERwYWl1dUwtRWxNNlBlaXVWbU5XUzJIZkdpd0R0TUt0NmY3aWJYU3RPVzBxVUE0ZlVVbDQ1UzE1SU1wYmxDbWVucnh1N2pWY25VSF8tRU1hcWIyVzFvbVFLSEptMHEzRjNJMW5xX0o5cjVkdURjTHJXelB4bjQ2M09sMC1VU0U2UU1waUVYcw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+      "newsletter_summary": "South Korea's customs agency reported a major cyberattack potentially driven by artificial intelligence tools, exposing personal data belonging to approximately 860,000 travelers. Authorities have launched an extensive forensic investigation to contain the breach and secure vulnerable digital portals. Travelers are advised to monitor their accounts for suspicious activity.",
+      "deep_dive_audio_script": "South Korean customs authorities have confirmed a major cyberattack, suspected of utilizing artificial intelligence capabilities, that compromised the personal data of roughly eight hundred and sixty thousand travelers. Government IT specialists are conducting exhaustive forensic investigations to plug security gaps across national immigration portals. While efforts to secure affected databases are ongoing, officials have urged citizens and international visitors to remain vigilant against potential identity fraud. The incident highlights growing concerns over sophisticated AI-powered cyber threats targeting critical state infrastructure worldwide.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations - Al Jazeera",
+      "newsletter_summary": "Hundreds of Palestinian Christians and pilgrims gathered in Bethlehem for Christmas Eve celebrations amid strict security permits for entering Israel. While attendance has improved compared to previous years, local hoteliers report that many establishments remain shut due to ongoing regional economic pressures. Celebrations proceeded with messages of peace and resilience.",
+      "deep_dive_audio_script": "Hundreds of worshippers and international pilgrims gathered in Bethlehem for Christmas Eve celebrations under tight security and limited entry permits into Israel. Attendees noted that this year's atmosphere feels noticeably improved compared to previous periods of heightened conflict, bringing a glimmer of hope to the region. However, local business owners point out that despite high hotel occupancy forecasts in certain areas, many hospitality venues remain closed due to lingering economic hardships. Church leaders delivered heartfelt messages focused on peace, resilience, and the enduring spirit of the holiday.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3pKQ193WnNGN3dsbWQwdEtMbWJqTmtCbkVQV1FqSmJ5QVV5Y1B0eFZKWmE2T2c0X0R1VXpRVEhCXzZSbkFxTGxfN0lPVE85c2t3YXIzcGJ3YzI2UGNKaUFDUkhVWFV4RUZFZF9yb3g3TGFQRmFIWG5tZ2ZHbVYxa3lRWTJzbzhyU2xTQTVfVWo5NnFJVkhwaGFlZkJFMnliNDRfc1JCVTBFZWVoX3FxZ21PNFBpWXA50gG-AUFVX3lxTE5WM0ZuWndhMVBjU2Nmd2VWNmZ5NzlydEhnYXVQR2Z2MEg2YnBQdnNvQjBUb0U3Y2lqVmpJQnYtTGhBOWJCZ0JKaUVFODgwNVdRdDc3RF83N0o1SmFzSFo4MWFONTh5Qmp3cnRoS3RpWHllM3otdFNuaE15REtvbW1MX1BOeDVKZjRiMnFubEwzeUVXVkFpekhwY0RNa0FKZGR4Z1RmcEgzNHcxMGl2Yjl2RGRNQVlMank4RVg3RUE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Russia launches blitz on Ukraine before ceasefire, insists it is winning - Al Jazeera",
+      "newsletter_summary": "Russian forces launched a massive aerial and ground blitz across Ukraine just hours before a newly negotiated Christmas ceasefire took effect. Moscow continues to project confidence in its military momentum, while Ukrainian officials remain skeptical of lasting peace. Frontline troops remain on constant combat alert despite the truce.",
+      "deep_dive_audio_script": "Russian military forces unleashed a heavy barrage of airstrikes and ground assaults across Ukraine immediately prior to the implementation of a holiday ceasefire. Moscow's leadership continues to project unwavering confidence in its strategic momentum, while Ukrainian defenders maintain constant combat readiness along active fronts. Although the truce has brought a temporary reduction in direct clashes, local populations remain deeply skeptical about its long-term viability. European leaders and President Zelenskyy have urged all parties to extend diplomatic efforts to secure a permanent cessation of hostilities.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlNTTzE0NTRLeUlTbWFFaWRkNV9CUzJWY1d4bEZWM05fTnVhcE83UERKMXdCR1ZaVlhrT3lkeHkxbUtRczBxQ2t4NHdZRUpmeVI2R3ZnRll3RGdvZEpxa0JZcmhHOW9FUzNRMmljUTdqQ2xSNWhTelgxUG1zQjBwYVRyUdIBuAFBVV95cUxPUmROUzhmRjBHd0pSa3lid2xHd29jb3kyRTlQcE9tSTVMdVR5cXl2QjJiWTZBTXQxdGNJWm02YV9OdXhqanQxZHN2RVM5cGRFaFlpWXJfcXRNdjF0OHZVcUdELVczekZ6S1gwNEwtclpFbVh0QjdvV08zOWItWFU3VjhRc0syMVBZLTM0YkJqREJWRnlIUXZxMlppUUpCMXhoZ1VrZTNZRmNKQWhqR0wwUU5YZkZ4aUtz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Afghanistan claims retaliatory strikes on Pakistan - DW.com",
+      "newsletter_summary": "Afghan authorities have claimed responsibility for retaliatory military strikes inside Pakistan following deadly air raids in Paktika province. Islamabad has rejected the Afghan Taliban's airstrike claims as frivolous, while international bodies confirm multiple civilian casualties. Regional diplomatic friction continues to escalate along the disputed border.",
+      "deep_dive_audio_script": "Afghan authorities have officially claimed responsibility for retaliatory military operations targeting Pakistani territory following deadly air raids in Paktika province. Islamabad has firmly dismissed the Afghan Taliban's claims regarding airstrikes in Khyber Pakhtunkhwa as baseless and frivolous. Meanwhile, United Nations missions and international observers have confirmed multiple civilian casualties resulting from the cross-border exchanges. India and other regional actors have condemned the escalating violence, urging immediate diplomatic dialogue to de-escalate tensions along the border.",
+      "source_name": "DW.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnNOZjdnSWk0QVg5MjVNU1BQbDRYdjI1SUIwUlE0MlpJUjJIanRWSmlVUkRoUzRzdXRmOUJKaHQ0ZXBTelFuckFvRTdIbkVtbDJkQzVrNjYxVGNqaWd1QmF1UWpoSmlyek1HYUlCOGRxTEJCT0tlQzluV2sxYnNiNWdMUU16dWV6QnNr0gGLAUFVX3lxTE5JdzRrYUZSSTJ1S3BfSGF4T2NtUlAzVzAwaXhSZzhVR0pMRE80eGU1QmR0MEZYNUZ4LS16VnNnWGoxU0lWQ0cyRTFqYWZoVllEMnQtTWotWEx1bnBhLXIwR3FHRU0xdjZfZ0Y3TEZfaUNpamRPZUhMdkxycVRYVlNXRWpUXzVtaW80c2M?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 21
+  "new_stories_count": 17
 }
