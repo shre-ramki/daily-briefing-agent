@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-25",
   "date_label": "December 25, 2026",
-  "edition_tagline": "Global tensions peak, cyber security breaches hit financial institutions, and political milestones shape the news landscape.",
-  "master_briefing_script": "Good morning, and welcome to your Morning news briefing for December twenty fifth, twenty twenty-six. Starting with geopolitics, Canada has issued a stern warning to its citizens and OCI cardholders against joining anti-government protests in India. Meanwhile, diplomatic circles are bracing for a difficult forty-eight to seventy-two hours as border tensions flare amid reports that former Prime Minister Sheikh Hasina is planning a return to Dhaka. In domestic news, West Bengal has witnessed another police encounter with the fatal shooting of truck driver Rubel Sheikh, who was accused in the Nadia school van accident, sparking fierce political clashes. In Delhi, a seventeen-year-old boy was tragically lured by friends, taken in a Thar vehicle, and shot dead in Madhu Vihar. Reflecting on the political year, commentators are analyzing how Prime Minister Narendra Modi navigated challenges from Gen-Z voters and delimitation efforts in twenty twenty-six. In Coimbatore, a massive police deployment involving sixty personnel is underway to trace suspect Sanjay following the brutal murder of a woman techie. Across the nation, leaders gathered to pay glowing tributes to former Prime Minister Atal Bihari Vajpayee on his one hundred and second birth anniversary. Internationally, Japan has agreed to a record ten billion dollars in U.S. troop hosting payments, boosting support by fifty percent over five years. In the UK, a judge denied Kiran Kaur permission to appeal her deportation to India, ruling she failed to integrate. In the financial sector, Bank of India suspended internet banking, mobile transactions, and QR payments following serious cyberattack attempts, while CSB Bank also reported security breaches. SpiceJet employees have raised alarms over two hundred and ten crore rupees in salary dues and voiced concerns regarding the CEO's exit plan. In technology and business, Anand Mahindra offered a forward-looking perspective in his New Year message on artificial intelligence and software engineering. Geopolitical tensions also persist as Bilawal Bhutto's warning deflates Pakistan's victory claims regarding Operation Sindoor. South Korea's customs portal suffered a suspected AI-driven cyberattack exposing the data of eight hundred and sixty thousand travelers. In the Middle East, hundreds of Palestinians gathered in Bethlehem for Christmas Eve celebrations under tight security permits. Finally, Russia launched a heavy blitz on Ukraine ahead of a fragile Christmas ceasefire while continuing to claim military momentum.",
+  "edition_tagline": "Midday briefing covering global developments, political flashpoints, technology regulations, and domestic updates.",
+  "master_briefing_script": "Welcome to your midday news briefing for December twenty-fifth, two thousand twenty-six. We begin in Bangladesh, where ousted prime minister Sheikh Hasina's party has announced her planned return on December twenty-eighth, raising national tensions. In the United States, an Indian-origin man in Mansfield has been charged with murdering his wife with a sledgehammer. Back in India, several people remain trapped following an explosion at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills. Meanwhile, the Bangladesh Human Rights Watch chief has raised alarms over targeted attacks on minorities. In Jammu and Kashmir, Mehbooba Mufti faces sharp backlash from the BJP over her appeal to separatist leaders' families. Pope Leo has issued a Christmas wake-up call focusing on artificial intelligence risks and global conflicts. In corporate finance, Singapore-based Straive has filed for a three thousand crore rupee IPO in India. The Ministry of Electronics and Information Technology is weighing a new law to regulate artificial intelligence amid rising deepfake concerns. In eastern Europe, Russia and Ukraine continue exchanging accusations over Christmas ceasefire violations. China has accused the United States of weaponising trade as President Trump prepares to sign a new chip export restriction bill. President Trump also stated that Marco Rubio is engaging with Cuba, describing the nation as heavily weakened. In maritime news, two Indian sailors are missing following a projectile strike on a tanker in the Gulf of Oman. Finally, in South America, the death toll from a devastating landslide in Peru has climbed to sixty-four as rescue operations press forward.",
   "stories": [
     {
       "id": 1,
@@ -685,8 +685,162 @@
       "source_name": "DW.com",
       "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnNOZjdnSWk0QVg5MjVNU1BQbDRYdjI1SUIwUlE0MlpJUjJIanRWSmlVUkRoUzRzdXRmOUJKaHQ0ZXBTelFuckFvRTdIbkVtbDJkQzVrNjYxVGNqaWd1QmF1UWpoSmlyek1HYUlCOGRxTEJCT0tlQzluV2sxYnNiNWdMUU16dWV6QnNr0gGLAUFVX3lxTE5JdzRrYUZSSTJ1S3BfSGF4T2NtUlAzVzAwaXhSZzhVR0pMRE80eGU1QmR0MEZYNUZ4LS16VnNnWGoxU0lWQ0cyRTFqYWZoVllEMnQtTWotWEx1bnBhLXIwR3FHRU0xdjZfZ0Y3TEZfaUNpamRPZUhMdkxycVRYVlNXRWpUXzVtaW80c2M?oc=5",
       "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Ousted Bangladeshi PM Hasina to return on December 28, party says - Reuters",
+      "newsletter_summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return to Bangladesh on December 28 via the Benapole border, according to her Awami League party. The anticipated homecoming has put security forces on high alert nationwide following intense political upheaval and subsequent legal rulings against her.",
+      "deep_dive_audio_script": "Political tension is mounting in South Asia as ousted Bangladeshi prime minister Sheikh Hasina prepares for a high-profile homecoming. Her party, the Awami League, announced that she will return to Bangladesh on December 28 through the Benapole border. This announcement has immediately put security agencies and border patrols on high alert across the country, given the turbulent political climate and legal challenges she faces. Authorities are bracing for potential large-scale gatherings of supporters and critics alike as the scheduled date approaches.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "37-year-old woman from Gujarat murdered by husband at US home - The Times of India",
+      "newsletter_summary": "A thirty-seven-year-old woman originally from Gujarat was murdered by her husband inside their home in Mansfield, United States. The suspect allegedly used a sledgehammer in the attack before remaining in the residence, leading to his swift arrest by local law enforcement officers.",
+      "deep_dive_audio_script": "A brutal crime in the United States has left the Indian-American community in shock. A thirty-seven-year-old woman originally from Gujarat was killed by her husband at their home in Mansfield. According to local police reports, the suspect used a sledgehammer during the fatal assault and subsequently stayed inside the house alongside the body until law enforcement arrived and took him into custody. Investigators are currently probing the domestic dispute that led to this tragic outcome.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSXBBY1pPdXoyb1JkbTl0X1YtajBCMXhsQlBQZXVBSUpqNF9Dam5aNDFrMTZhQkZqOUpWOEU3a3A3eXE1ZWJOeVZ5UmhtTFpxbjlMRVp2UWtCOGdqLW5vQnFSZk1FeTNlMTMzcnpHaERpTVpXaFduRjJHbDdiSWQ4eWl3MEcxQW1QZjVvTGFMdEhvNWhKalZFazdBQklIaDJvUldaRW1YbFlLLVB6T3Rwb041T0hZcGlTWEVZd2VlUzRKeTM5YVMzSWdzdndUZkk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Several feared trapped in ‘illegal’ rat-hole coal mine in Meghalaya’s East Jaintia Hills - The Hindu",
+      "newsletter_summary": "Several miners are feared trapped following a blast at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills. Local authorities have dispatched specialized rescue teams to the remote site to locate survivors amid ongoing concerns regarding unsafe mining practices in the region.",
+      "deep_dive_audio_script": "Tragedy has struck the mining belt of Meghalaya once again, with multiple workers feared trapped following an explosion at an illegal rat-hole coal pit in the East Jaintia Hills. Emergency response teams and disaster management squads have been rushed to the remote location to initiate rescue operations. This incident highlights the persistent dangers of unregulated rat-hole mining in the state, which continues despite strict judicial bans and safety warnings from environmental authorities.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbEo4Nmo0X0JEQnBJZnVqbjdRRGxsZG1jUXhoREc5ODdrR3dyUVpqZDVMajJZU1F3dXRXM1Q4SlY2M1FYYmJicGg2OFFBWUgtZ1dkQnJSY2UwMWZHWU9sMWtDZVBIWUt3bEJYTDBSU0FGWTAxcXlMTVRzN2tRU3MtMkJFMXRRZldjcllVOGxjd1NFY1BOMzAzVk8xckVodTJhVjg4eDFPNUJoamg2Y0HSAbQBQVVfeXFMTzZialNoWmo0YjBKTl9IQ21zOElaVWdjb0F3ZkhrTGp1bFMtQTczYTRZWElLa1V0VTNjZGVhY3BlYlR3MmxRNHNQLTVUb1N6c2pOampzNjJSSEVjMy1FVFZrRlZmY25yb1RBa2NNYS1rRlVhT0pIUDNJMFlTVmtnMjdxdDNWeXdDeHU5QzVGcGRucHhMcUtZM3U1alJtSHViS3BpWUduRHRLNEhncXdTY2xFbVlS?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "'Bid to eliminate Hindus': Bangladesh Human Rights Watch chief raises alarm over attacks on minorities - The Times of India",
+      "newsletter_summary": "The Bangladesh Human Rights Watch US secretary general has raised serious concerns regarding escalating violence against religious minorities. The official warned of targeted efforts to eliminate Hindu communities, drawing comparisons to historical conflicts and urging immediate international intervention.",
+      "deep_dive_audio_script": "International concern is growing over the safety of religious minorities in Bangladesh. The United States chapter secretary general of Bangladesh Human Rights Watch has sounded a severe alarm, alleging that ongoing attacks on minorities represent a systematic attempt to eliminate the Hindu population from the country. Comparing the current climate to historical turmoil, human rights advocates are calling for global diplomatic pressure to protect vulnerable communities and ensure accountability from local authorities.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMlY3S2cxUlpRMXpLSWV5SlZCVFNBTnV1MnVmMVpYd28ta3h4MXQyeVlMRGZKamxnWDhZYThJWTRrMzF5dG1UdFdTZmNIa2EwV1JLMkxFclpTWkViMmZ4cFdEUUR5OUM3dFdBUm1Pei1adlpuMVZsTlphcU9ucW1hSEJ5SjVyZ19PX181X29nSzEzazlyTkpuVHJLeDFlaUhkUjljZTl2d3R0bENuR3RZdzh5ZW10SUNENVlBWnRCc2c4TWZHSWxESjhGb3BldW1lQW5Sc0N1SFY3RU14NFgtVWdXYVBfbHZHUmJjUERUUDVRUHl6ZjJZQWVFYThOYmxYdzVqSTZDRy1VQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "\"Projecting Villains As Victims\": Mehbooba Mufti Faces Backlash Over Her Appeal To Separatist Leaders' Family - NDTV",
+      "newsletter_summary": "PDP chief Mehbooba Mufti faced sharp criticism from the BJP following her recent appeal regarding the families of separatist leaders in Jammu and Kashmir. Critics accused her of romanticizing individuals connected to militancy, while rival regional leaders debated the nuances of mainstream political integration.",
+      "deep_dive_audio_script": "Domestic politics in Jammu and Kashmir have heated up after Peoples Democratic Party chief Mehbooba Mufti appealed on behalf of the families of separatist leaders. The Bharatiya Janata Party launched a scathing attack against her remarks, accusing the opposition of projecting villains as victims and fostering sympathy for anti-national elements. Meanwhile, other regional figures debated whether the relatives of former militants should be welcomed into mainstream democratic politics without prejudice.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZk9mOWN6bk5Ob3k4MFk0eHppZERyRjcxRUhGTW1HNy1BSGhGM3hlR0s5TEh3cFo5bjdZWjNuLUlSeUNnNzdHLTFRdjVILURSaTIwX2lBMnJHLUxPdTFwUVFObnVBZjlISmFhdVc5Vk5oZ3V4d2ltaTRRa2txeUg3akhlVTVqTlVGOGQwaEVxZlU1aURJMDNqdEdLVnBRaTlaVVpPX1FNLUp4ZjBJd2RTR0ItUnF6Z9IBvgFBVV95cUxNcEZtdWxUQlBYSkszdHA3dVJMRHB3MnFZdC1UOXhaX2FuczRCUEFYM3dOV2pHdzFqcWRZRmphUmlFelc4S0NfRU1WTWx4QmdzdzIwRUV1cjllUm9ZUkJzOFgtRU1WQm9raWVGRG9qU3hVUU5ySEh4OXRWYXMySk9LakhQcDBfWVpWUV9FTjF4dDNmenFSMXNoX1lnb1NOMC00QTlIZy1qTFdKVThaU29POFh0M29TZUpkWVJ4X2hB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 68,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
+      "newsletter_summary": "Pope Leo delivered a prominent Christmas message warning humanity against the unchecked risks of artificial intelligence and ongoing global conflicts. The pontiff urged leaders and citizens to prioritize human dignity and ethical values over algorithmic dominance during his traditional holiday address.",
+      "deep_dive_audio_script": "In his Christmas address, Pope Leo issued a compelling wake-up call to the global community regarding the rapid advancement of artificial intelligence and the persistence of destructive wars. Speaking to the faithful, the pontiff emphasized that humanity must urgently re-evaluate the ethical implications of modern technology and place human dignity above cold algorithms. He called on world leaders to work toward genuine peace and ensure that technological progress serves the common good rather than division.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "After Fractal Analytics, Singapore's Straive files for Rs 3,000 crore IPO in India - Moneycontrol.com",
+      "newsletter_summary": "Singapore-based AI services provider Straive has filed draft papers for a three thousand crore rupee initial public offering in India. Backed by EQT, the firm joins a growing wave of technology companies pursuing public listings on Indian bourses.",
+      "deep_dive_audio_script": "The Indian primary market is witnessing strong momentum in technology listings as Singapore-headquartered AI and data services firm Straive files for a three thousand crore rupee initial public offering. Backed by private equity major EQT, Straive follows closely behind other analytics giants seeking capital through Indian stock exchanges. Market analysts view this move as a strong endorsement of India's robust tech ecosystem and deep investor appetite for artificial intelligence enterprises.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3NETU91SEFwQUktNGN6dEJKT3ZtUzYyX1hsU0NIQ2hKOHpIbTRwT3lTNkljTXg4Zmo0N1ZXSFRTSVJBbE14VXdONlJTdXh3WFRoa1k0bGZHN3A4eHFYNHZOcHlNelFWTEFReS1QczRkbUlOeHJBa0VKWjBuNndfVTc2QUJnd3NzX3M3amNFVTBCNUJEbjd2OVlqNnR3MG41cE1NbDItNGhQRXBXTElrTmR5Um44TTRDWGNwOXBoT1R3el84bXdrNFRHakpPcDFEQTFBYnZoUWhSQdIB3wFBVV95cUxNeWtaQ2I0WnBQMHFoWGRxOE9qSFV4THgxSmxMYkxOVk9DSEdleXRlNjhIcFl5WG84Q0NYRXNVOHZ0bnBMTGJOQk5VVzNGWlpTMzdwb3Jqd1hhbGxmcEJqWE9SOS1Ca0lvVk5CbzNZOGZYTEswZzhxNHVsOU8yYTE1Y3JPM1dJaXVIeVBrZGhieVdmWVEwdVgtQnVDMkM5Q2xqei1sb09BaEptZXNiWTlvLXRHT3JJaDU0MGRFdnJnbnB1cHhXa21zUkNmN1lTQkZ1ZGdZZXZEWF9fUzdqSUww?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 70,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "Govt weighs new law to regulate AI amid concerns over deepfakes, privacy - The New Indian Express",
+      "newsletter_summary": "The Ministry of Electronics and Information Technology has released a consultation paper proposing a comprehensive regulatory framework for artificial intelligence. The draft measures focus on establishing lifecycle accountability, data privacy safeguards, and mandatory safety testing before public release.",
+      "deep_dive_audio_script": "India is moving closer to establishing formal legislation for artificial intelligence as the Ministry of Electronics and Information Technology puts out a comprehensive consultation paper. Driven by mounting concerns over sophisticated deepfakes and data privacy violations, the proposed framework aims to extend strict accountability across the entire lifecycle of AI models. Under these new guidelines, technology developers may soon face mandatory safety evaluations and compliance checks before releasing their systems in the Indian market.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVlzUHg4a2JTSkplRFc3blBmTWlXTTMyaEZiS0JjQ2lCUEJvS3JjUi14MDFBbjljT1l5MGxoZFpIbnBFc0lvQkZLMEttUmQ4VDRaU1BTRTlSM3U0TEdnTmtfc0Q4Z3JRSTRaaHlHMVVUR05kNVVOOV9WNk5DWC1pUW0zMzhRUGEwazFlYlBUMnB4dWwwRDVDOEt5Si1yaldMR09HVWU3SHl2c3RMNHlTSGlMZkZ3cWZFbnRVbkxwWGNmZzDSAdABQVVfeXFMUEszNkhxYUZHendMT05VcEFadWJocjRUbEJFTTdXaDVZakZGaHNjMWhqcFgwMXFCLWhrWTJFXzRmQXZGT0NibFZTLWRNVGRGT0hBTXNpTm1YYmpUNk5vdzJDT2dfYzRXTEdWUWtVSENrOUNfb3JvUXBRdlBfd1JYSG5sZzVwb2ZqcDlKUEFtaDZ4MTFHWHZFbkNEZG9xLXFYd04zUHZqRGt0elNpVF9xNUF1ZWJETWdTcDE3QWhNSnZQWVlIZmMtcUZzT2FlNkR6aA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 71,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Russia and Ukraine swap accusations over Christmas ceasefire - Reuters",
+      "newsletter_summary": "Russia and Ukraine exchanged accusations regarding multiple violations of a temporary Christmas ceasefire along the front lines. While the brief truce provided some respite for civilians, the Kremlin has resisted international calls to extend the cessation of hostilities.",
+      "deep_dive_audio_script": "Despite a brief holiday respite, tensions remain high in eastern Europe as Russia and Ukraine trade blame over repeated breaches of a temporary Christmas ceasefire. Military spokespersons from both sides reported numerous violations along active combat zones. Although the short-term truce offered a measure of relief to beleaguered civilians, the Kremlin has firmly pushed back against external appeals to prolong the cessation of hostilities, leaving prospects for a wider peace agreement uncertain.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 72,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera",
+      "newsletter_summary": "Beijing has strongly criticized Washington for weaponizing international trade as US President Donald Trump prepares to sign legislation restricting advanced semiconductor exports to China. Chinese officials warned of resolute countermeasures against measures they claim harm global supply chains.",
+      "deep_dive_audio_script": "Trade friction between the world's two largest economies has escalated further. China has accused the United States of weaponizing global commerce as President Donald Trump prepares to sign a stringent new bill restricting Chinese access to advanced artificial intelligence chips. Beijing issued a stern warning against the legislation, promising resolute countermeasures and arguing that such protectionist measures threaten international supply chains and disproportionately impact developing nations.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWRkc3p0bmRnLVNJU1E3VHA2eDRoVHBKYXdiTlp6dWxrSmtPLUdUTVp6ZG9FVG5XVkt2b2d0ZEU0STRIb1JWV1U4aTF1OG1vZUFweUI5RVBWWDNna1o0TFdUcm1ySERJNWdRUFVuSm5UUEFPWUF5em1jLUlXdkdEQ21sT1RWWVZDdnVYNzBqUzhhZWFrc2l3WE1USVZMaUxYM1MzWGVuUHBZdHNZdGpRTnU5SdIBuAFBVV95cUxNdFhfQVFtUVNnME9YYlJRUHZnSXBuU0RpR1pPOVlQN01SclpNTlVYMmlpQ0ZTOHhMV2c3MC16aWhLOEtoaWhlUVJScjEyaE1QYW93c24tVEFaRUltQ0FHXzNPUXhXX25nZGw0SHVSNUN2Mm9CdFhsdDVBZzExcHU2VHJBb0ZDdHF2cE9kUHNvMGVCZnZpYUhETnFLbzd6ZjFjaTZlUlpsMU80SVNEaG1MYjhILUlJYk9t?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 73,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters",
+      "newsletter_summary": "US President Donald Trump stated that Secretary of State nominee Marco Rubio is currently in communications with Cuban officials, describing the island nation as being in a highly weakened state. The remarks follow heightened regional tensions and precautionary military drills in the Caribbean.",
+      "deep_dive_audio_script": "United States foreign policy in the Caribbean is back in focus as President Donald Trump revealed that Marco Rubio is actively engaging with Cuban officials. Describing the island nation as operating in a deeply weakened state, Trump's remarks coincide with heightened US pressure campaigns, naval exercises near Guantanamo Bay, and local civil defense drills in Cuba, prompting close monitoring by international observers.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 74,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "2 Indian Sailors Missing After Projectile Strike On Tanker In Gulf of Oman - NDTV",
+      "newsletter_summary": "Two Indian crew members are missing following a projectile strike on an oil tanker operating in the Gulf of Oman. The vessel, carrying thirteen Indian nationals in total, sustained significant damage, prompting regional coast guards and maritime authorities to launch search and rescue operations.",
+      "deep_dive_audio_script": "Maritime security in the Middle East has suffered another blow after a commercial oil tanker was struck by a projectile in the Gulf of Oman. Out of thirteen Indian nationals on board, two sailors have been reported missing following the impact. Regional maritime authorities and naval patrols have launched extensive search operations to locate the missing crew members, while the vessel has been secured and assessed for structural damage.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2RBX0pWejRvZ3FEZllZZGdsem02YkxOeDBiN3ZmUnd4a3BPZ2lGeU1GYjllbGEtN2kyT0lXOUgtS2NPZ3BrZ2lmNnZYWWZIVU9PU1hQWlBuV2VXc0dmYTRiNlhyRTFrVEQzckx3WlNZNEh2TkkyckVzZUVIRG1qb3RpYmhVN1RuaGdqNVItWGdXeHRLalh4WlN5RWFJU21oMno2LVZIYWJZQmRUZmo4YXRKbHFzZ9IBvgFBVV95cUxPbmZMcEJnZV9zU2o3OU11NzdSRF8yRGJmNkl6TS04bk1kenFIaFVQdE8zRlhBMzJtNEFWb2E3d19BdkNrNkQyY0RPQXpYd3Q3VjhkNXcxYnRBcE53UG5SdnQtV2IzandZdkVKTjVBZU02MXk2ODBhb3g5RFlGWFRWUm9LZXQxMkYyVThxOTdRTlNVcmhMdTRrQnRQRXYwNlNtMTVrR0o1S0NJUm5HRnM2VXR1Vkl1czdSN2ZTRm9n?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 75,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Indian-Origin-Man Kills Wife With Sledgehammer In US, Then Sleeps Beside Her Body; Arrested - News18",
+      "newsletter_summary": "An Indian-origin man was taken into custody in the United States after allegedly murdering his thirty-seven-year-old wife with a sledgehammer. Police discovered the suspect sleeping beside the victim's body inside their home following emergency calls from concerned relatives.",
+      "deep_dive_audio_script": "A horrific domestic tragedy in the United States has led to the arrest of an Indian-origin man accused of killing his wife. Investigators report that the thirty-seven-year-old woman was bludgeoned to death with a sledgehammer inside their home. In a chilling development, police officers found the suspect asleep next to the victim's body when they arrived at the scene. Local authorities have formally charged him with first-degree murder as the community reels from the shock.",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUDBzRS1SWF91SmlhNEwxYkN6Y1FSbnhRLXhSTTd4ejlWUXBxc0lzMjctdXVhZEh3bnNqbHh0SjV5ZHFHZWI5V01pUV9SVkxiaGZMTENjaHI4bDVoUGxKV2pNc3dEZzA5dVpiaGdBTTNGelRINEdycjN4QU5rVnUtQ3k1LXdMTWhFUjM0X3B5QlFlUU1XOXZybl9wZ3V1VUVmVGtzR3BKOGs0QWp1OVlUa0p5U2puZjM3c0dudTJpbHUzNmpFSHZiZmd4c05VdVVzZ1dv0gHYAUFVX3lxTE1uOEhRVDZzWk5vTDlaN2plMzlwaHk5SFdWek9jdjRtEURuTXZiZkdzRUpuZXhwcDVvWkdOYlpBZ3pqUVZBNW9pR3Fidm5MRnJSbHJnY21GSUo3TWNBNWh1LVNUc1hhMkhEeU1YRmdrcFU5eWpHNm1yQmJvUkxYcVJFN1FralZPRGlhVlJXRnlxTGV6bTlfZHQyLWdGT2xILWFsN1k3aFBqcTI4Z2doVlFXWE9tdEg4eDhPNlpPXzFvT0h4UHJ0cE0za3hDckxmeWp3YlI5TXRuZA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 76,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Peru landslide death toll climbs to 64 as rescue operations continue - Al Jazeera",
+      "newsletter_summary": "The death toll from a massive landslide in southern Peru has risen to sixty-four as emergency crews continue searching through thick mud and debris. Heavy seasonal rains linked to El Nino have severely impacted remote mountain highways and residential settlements.",
+      "deep_dive_audio_script": "Rescue workers in southern Peru are facing daunting conditions as the death toll from a devastating landslide climbs to sixty-four. Heavy downpours, exacerbated by regional El Nino weather patterns, triggered massive mudslides that buried vehicles, including passenger buses, along remote mountain highways. Specialized civil defense teams, aided by military personnel, are working around the clock to clear debris and search for survivors trapped in the affected valleys.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVRtME82V1EzOFkyOTVUek0wQVBaTmhMSjQ0ZzF6WmJJRllqS2JCLWZxUXFOWEhMNF9ZSVoyR3dacV9fZHk1YmNmYTd3R2hHZVZodXQ2S2dna25pSGFQWUZjT2VBVGpOdlplcmxsaTZIS2NhcDVYSEg2UEl4MldnMGprOURzUUFyZ1FtRFBKeVlUcWVZbE5ndS04c21nQno4aHI3cWRvLVRPd2NqblM00gG0AUFVX3lxTE5VU1RiMVlrYnJBczhJZnV5STdoN2JvakxYSkdLSS0xNnZJbkxuNElLWmxRdGxBUkQyZm9fcDNCRjBjMUFuOTNmNU42LXVWUkJPMUNCOXNFc0JIRDh1Sl94NGhTazliUkxlQUg3Qi1lUERMbl95MUlmaXVUSVFfVV96OVV3a0p5TzFQUTFabEtyaDhuZHNWMkYzcVV2RlZvZjREZzN2UWlNcWdrNGtYMUJMbC03TA?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 17
+  "current_slot": "Midday",
+  "new_stories_count": 14
 }
