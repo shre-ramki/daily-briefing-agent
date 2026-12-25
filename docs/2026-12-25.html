@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 25, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>Pope Hopes &quot;Peace Of Christmas&quot; Will Spread Around The World - NDTV</span> <span>•</span> <span>WhatsApp-Arattai interoperability should be mandatory for Made-in-India platforms: Vaishnaw - Moneycontrol.com</span> <span>•</span> <span>Centre raises job guarantee to 175 days in drought-hit areas of five States - The Hindu</span> <span>•</span> <span>&#x27;There Is Total Opacity &amp; Arbitrariness In Collegium System&#x27; : Justice Girish Kathpalia Mounts Scathing... - Live Law</span> <span>•</span> <span>Two Indian crew missing after tankers struck off Oman coast - Al Jazeera</span> <span>•</span> <span>‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark - The Indian Express</span> <span>•</span> <span>Magnitude 4.8 quake jolts Himachal&#x27;s Kangra, tremors felt in Chamba and Chandigarh - India Today</span> <span>•</span> <span>‘Had a warm conversation’: PM Modi speaks to Nepal&#x27;s Balen Shah, says both sides committed to strengthening ties | India News - Hindustan Times</span> <span>•</span> <span>1.5-Hour Standoff, Then Gunfire: Why Singapore Police Shot Indian Bus Driver - NDTV</span> <span>•</span> <span>Trump: Will Figure Out Cuba Plan Within A Few Weeks - NBC - Forex Factory</span> <span>•</span> <span>Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile - Gulf News</span> <span>•</span> <span>Banking cyberattacks mount as BoI, CSB Bank report security breaches - The Hindu</span> <span>•</span> <span>MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards - Moneycontrol.com</span> <span>•</span> <span>RBI bars exclusivity in cross-border remittances, allows UPI, cards to be linked to FASTags - Moneycontrol.com</span> <span>•</span> <span>Pope Leo, on Christmas Eve, appeals for unity in &#x27;complicated&#x27; world - Reuters</span> <span>•</span> <span>India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time - The Hindu</span> <span>•</span> <span>Christmas Eve chaos in US: Flooding, power cuts and 5,000 flights disrupted - The Times of India</span> <span>•</span> <span>Afghanistan Says 60 Killed In Retaliatory Strikes On Pakistan - NDTV</span> <span>•</span> <span>As Hasina eyes Dec 27 return, Bangladesh’s fighter jet deal with China puts India on edge - Deccan Herald</span> <span>•</span> <span>El Nino fueled mudslides kill dozens in Peru trigger national emergencies across eastern South America - DW.com</span> <span>•</span> <span>Bessent: IRGC is lying when it claims tankers are hitting mines in Hormuz. The Strait is open for all except the IRGC - Forex Factory</span> <span>•</span> <span>Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera</span> <span>•</span> <span>&quot;Nightmare Of Adult Children&quot;: Indian Man Scams Elderly Woman From Inside US Jail - NDTV</span> <span>•</span> <span>South America battles deadly floods as El Niño threatens more heavy rain - Reuters</span> <span>•</span> <span>Pope Hopes &quot;Peace Of Christmas&quot; Will Spread Around The World - NDTV</span> <span>•</span> <span>WhatsApp-Arattai interoperability should be mandatory for Made-in-India platforms: Vaishnaw - Moneycontrol.com</span> <span>•</span> <span>Centre raises job guarantee to 175 days in drought-hit areas of five States - The Hindu</span> <span>•</span> <span>&#x27;There Is Total Opacity &amp; Arbitrariness In Collegium System&#x27; : Justice Girish Kathpalia Mounts Scathing... - Live Law</span> <span>•</span> <span>Two Indian crew missing after tankers struck off Oman coast - Al Jazeera</span> <span>•</span> <span>‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark - The Indian Express</span> <span>•</span> <span>Magnitude 4.8 quake jolts Himachal&#x27;s Kangra, tremors felt in Chamba and Chandigarh - India Today</span> <span>•</span> <span>‘Had a warm conversation’: PM Modi speaks to Nepal&#x27;s Balen Shah, says both sides committed to strengthening ties | India News - Hindustan Times</span> <span>•</span> <span>1.5-Hour Standoff, Then Gunfire: Why Singapore Police Shot Indian Bus Driver - NDTV</span> <span>•</span> <span>Trump: Will Figure Out Cuba Plan Within A Few Weeks - NBC - Forex Factory</span> <span>•</span> <span>Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile - Gulf News</span> <span>•</span> <span>Banking cyberattacks mount as BoI, CSB Bank report security breaches - The Hindu</span> <span>•</span> <span>MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards - Moneycontrol.com</span> <span>•</span> <span>RBI bars exclusivity in cross-border remittances, allows UPI, cards to be linked to FASTags - Moneycontrol.com</span> <span>•</span> <span>Pope Leo, on Christmas Eve, appeals for unity in &#x27;complicated&#x27; world - Reuters</span> <span>•</span> <span>India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time - The Hindu</span> <span>•</span> <span>Christmas Eve chaos in US: Flooding, power cuts and 5,000 flights disrupted - The Times of India</span> <span>•</span> <span>Afghanistan Says 60 Killed In Retaliatory Strikes On Pakistan - NDTV</span> <span>•</span> <span>As Hasina eyes Dec 27 return, Bangladesh’s fighter jet deal with China puts India on edge - Deccan Herald</span> <span>•</span> <span>El Nino fueled mudslides kill dozens in Peru trigger national emergencies across eastern South America - DW.com</span> <span>•</span> <span>Bessent: IRGC is lying when it claims tankers are hitting mines in Hormuz. The Strait is open for all except the IRGC - Forex Factory</span> <span>•</span> <span>Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera</span> <span>•</span> <span>&quot;Nightmare Of Adult Children&quot;: Indian Man Scams Elderly Woman From Inside US Jail - NDTV</span> <span>•</span> <span>South America battles deadly floods as El Niño threatens more heavy rain - Reuters</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 25, 2026 · Morning Desk · 24 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-25.html" selected>2026-12-25</option>
+<option value="2026-12-24.html" >2026-12-24</option>
+<option value="2026-12-23.html" >2026-12-23</option>
+<option value="2026-12-22.html" >2026-12-22</option>
+<option value="2026-12-21.html" >2026-12-21</option>
+<option value="2026-12-20.html" >2026-12-20</option>
+<option value="2026-12-19.html" >2026-12-19</option>
+<option value="2026-12-18.html" >2026-12-18</option>
+<option value="2026-12-17.html" >2026-12-17</option>
+<option value="2026-12-16.html" >2026-12-16</option>
+<option value="2026-12-15.html" >2026-12-15</option>
+<option value="2026-12-14.html" >2026-12-14</option>
+<option value="2026-12-13.html" >2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Morning briefing covering global diplomacy, domestic reforms, economic updates, and security developments.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-25/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good morning and welcome to your December twenty fifth news briefing. We begin with global updates as Pope Leo XIV delivered a Christmas Eve appeal for unity in a complicated world, expressing hope that the peace of the holiday season will spread worldwide. In technology policy, Union Minister Ashwini Vaishnaw stated that WhatsApp and Arattai interoperability should be mandatory for Made in India platforms, as the government released a massive consultation paper on online safety. Domestically, the central government has raised the job guarantee from one hundred to one hundred seventy five days in drought hit rural areas across five states. In judicial news, outgoing Delhi High Court Justice Girish Kathpalia mounted a scathing farewell address, heavily criticizing the total opacity and arbitrariness of the collegium system. Meanwhile, geopolitical tensions persist in the Middle East and Gulf waters, where two Indian crew members went missing after tankers were struck off the coast of Oman, prompting strong US warnings to Iran. In national politics, Akhilesh Yadav responded to Rahul Gandhi&#x27;s gaddar remarks by stating there is no villain greater than circumstances. Northern India experienced a natural jolt as a magnitude four point eight earthquake struck Himachal Pradesh&#x27;s Kangra district, with tremors felt up to Chandigarh. Prime Minister Narendra Modi held a warm conversation with Nepal&#x27;s leader Balen Shah to strengthen bilateral ties. In Singapore, police fatally shot an Indian bus driver following an expressway rampage that injured twenty one people after a prolonged standoff. US President Donald Trump announced that a clear plan regarding Cuba will be formulated within a few weeks amid mounting regional pressures. In the banking sector, both Bank of India and CSB Bank reported security breaches and cyber incidents, leading to temporary digital service suspensions. The Ministry of Electronics and Information Technology released a draft framework rejecting blanket AI regulation in favor of fostering innovation with necessary safeguards. The Reserve Bank of India barred exclusivity clauses in cross-border remittances while permitting UPI and card linkages to FASTags. At the United Nations, India voiced strong support for Catherine Pollard while criticizing the Security Council&#x27;s failure to name a successor to Secretary-General Guterres on time. In North America, severe Christmas Eve winter storms caused widespread flooding, power cuts, and over five thousand flight disruptions. In regional security, Afghanistan claimed sixty casualties in retaliatory strikes following border clashes with Pakistan. Bangladesh signed a significant defense deal for Chinese J-10CE fighter jets as former leader Sheikh Hasina eyes a December twenty seventh return. Finally, in South America, El Nino fueled mudslides and torrential rains killed dozens of people in Peru, triggering national emergencies across the region.
+
+Starting with international geopolitics, US officials have pushed back against Iranian claims that tankers are hitting underwater mines in the Strait of Hormuz. Authorities state the shipping lane remains open for all commercial vessels except the Islamic Revolutionary Guard Corps, amid escalating maritime security concerns in the Gulf region. In a related maritime development, drone attacks targeting three oil tankers near Basra have forced Iraq to temporarily halt oil exports. The strikes have caused over seven hundred million dollars in damage and impacted regional energy supplies, with multiple vessels carrying international seafarers caught in the crossfire. Turning to crime and justice, an Indian national incarcerated in a United States federal prison has been sentenced again for running an elaborate elder fraud scam. Using contraband communication devices, the individual targeted vulnerable Americans and collected hundreds of thousands of dollars in illicit cash. Finally, in global weather news, countries across South America are battling deadly floods and landslides driven by extreme weather patterns. Twenty-six miners trapped underground in a flooded Bolivian gold mine were successfully rescued after enduring two days stranded inside.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 24 of 24 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Morning" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Pope Hopes &quot;Peace Of Christmas&quot; Will Spread Around The World - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Pope Hopes &quot;Peace Of Christmas&quot; Will Spread Around The World - NDTV</h2>
+              <p>Pope Leo XIV delivered a powerful Christmas Eve address appealing for global unity in an increasingly complicated world. Speaking from the Vatican, the pontiff urged believers to embrace the spirit of peace and goodwill. The message resonated widely across international communities celebrating the holiday season.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_1.mp3" data-audio-title="Story #1: Pope Hopes &quot;Peace Of Christmas&quot; Will Spread Around The World - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1JjdlNuazdVRTEyeEF0bDZpLTdreXYtWTRqTklnMkFHcHdXZC1uOUV4U3ZtMmdFYl9DTGpvNldadVBOSHduYUNOdVRkX1FOMk82TnM2V3NaUWhCc05FSWlEMWJYd25qTTZ1SHItbzBNejA3ZkVrLVpmTzVrSGxTMlJWdnBHRDNaeUltb2MzaFU3M0M4TkEyUEpvZHVocnQ30gGoAUFVX3lxTE1wc3FPc1pqTzdSUVBsU3dKS25vbE51a0VLMURGclVzd3h1OGdvZF9nU0R3LXNUdDZPd3F6WjQ5NlpKTlNJdjhfc0FMV3pJQUo0T2E0Vl96VmdPemlnTGxzaXNmUXROZ3VETGpRYmw5YW9xSkdpUEVIOGJJLVNieUJ2NXFfYWJ6enVGYkN5aXpfX1llaFlfZTl6dDhsbVlfdVJucDdiVWtvTw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>Pope Leo XIV delivered a powerful message of unity on Christmas Eve, appealing for peace in an increasingly complicated world. Speaking during traditional holiday observances, the pontiff urged global communities to look past divisions and embrace the true spirit of the season. Observers noted the strong emphasis on brotherhood and compassion as St. Peters Square radiated holiday spirit.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="WhatsApp-Arattai interoperability should be mandatory for Made-in-India platforms: Vaishnaw - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#2 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>WhatsApp-Arattai interoperability should be mandatory for Made-in-India platforms: Vaishnaw - Moneycontrol.com</h2>
+              <p>Union Minister Ashwini Vaishnaw stated that messaging interoperability between platforms like WhatsApp and Made-in-India applications should be mandatory. The remarks followed the release of a massive government consultation paper focusing on digital safety, algorithm transparency, and user verification safeguards.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_2.mp3" data-audio-title="Story #2: WhatsApp-Arattai interoperability should be mandatory for Made-in-India platforms: Vaishnaw - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOGZrS0ZORjFXSmRVa3VGUFhUS2JVbm1oTkd0ZVg4T3NFZ1M2amNRZnE2V25VQzc1UjFYZDZlb0lwak9pYVhTSExYbTZmdTlyNWZJQUEwaGdWZGVFLTY1ZUUtcktxbnZkZjBRMHVIWTliVHlKYzlKdU5yZmdJYUZSR2F5cXdqalBnTGFGeGxmQVR3b29JTm8zNlR1bXNxeXJOMlVaNlB0aENfWXpIc3lUdHNVd1lxbVFWdlphcFViT0RRRnpmZHVZU0tkcGVTRFpTZXZsQ2t6Ukh5R09iNXN6MDhxYzlMX1hja3ZzMmFsX3djX01GNUdkMzgwSjQ1VjDSAYQCQVVfeXFMUFNTVVdxY3ZUMnVjcnJfUi0tX3VPZHB4V28wY085OEsxWDVHRlZtR1QzQmdheW9aQl9ueEYzZmtHNlpSZklrX1VVTXdmTkV6VVJ5bGFaLUZ0Skc3T1c4UUsybV94VmUxZ2NDdTAxYW9POUpWVTFkY2kwdWs5aGN6VUN5aERvbDU5ZGpYTzd6WkxiRzRKVUdsdkU5RlEtOE1PSThfWkg0WUVaa3A0FmtqLXZTU0FEaDJraWp2YmEwQUVweVhDYXdEUzlVbVoxYnJyRnphVmRwMURtUjFsanJtaFozZ051MVRXalVuTFg2TXJYbGtUejdwcUVIcTJUTlJlRkF1Yy0?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Union Minister Ashwini Vaishnaw has called for mandatory interoperability between global messaging services like WhatsApp and homegrown Indian platforms like Arattai. This push comes as part of a sweeping two thousand page online safety consultation paper released by the Centre. The proposed regulatory framework emphasizes enhanced safeguards, user verification measures, and mandatory disclosure of algorithm changes by major technology companies.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Centre raises job guarantee to 175 days in drought-hit areas of five States - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Centre raises job guarantee to 175 days in drought-hit areas of five States - The Hindu</h2>
+              <p>The central government has increased the guaranteed rural employment duration from 100 to 175 days in severe drought-hit districts across five states. The additional fifty workdays aim to provide immediate financial relief to vulnerable households facing acute agrarian distress.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_3.mp3" data-audio-title="Story #3: Centre raises job guarantee to 175 days in drought-hit areas of five States - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ0NsUThEaUQzak1fWURGTWMzQ09ZX2NUQTdINkFwWmRWMnRpb1plSDd0V3NEelBTUXVmN2tkdU1BV1hXMV9Tcl9CRjVFcnQ2V0E1X1FzOVByNEo4NElXdDRQc2xjd3JHNklKZDFUSGthS1ZHazNQcjBoN2ttWE9jMVBRQ1N0SHZaNktlMHNCUnVEV3FYUDRsUHBfemlJb0ZSUnptRHY3Wm4yV3JTM214dXFvbGZDbmhFNFNoTk5ZSEdpQlRFU09nQlN1dEVSajTSAdYBQVVfeXFMTVZaQlF6X1VuVnFZa3laQko3U2JPa29BM2xrMi14YzNXRWhzWHFTdzdmVl96OExLUXZEVzBXUE9NWmhEUHItZFY0OGYzZjYzMElYdmpSZkkxLTBRTjYzWFZnbDFIQlRJOXhBRHpWaEVWdjByNnBfby00TGhuQlhxYnVfTnpSakE3V0JGRzhsVEFaNThFMnhnTUNGYzZINVh6WmljbDJaY3N5MVBkVkZKMjQwaFdTVjlUNzM2OTFYai1kOHZKWTZ4eDJzT3JqMlZ5Qk9vQkowQQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>The central government has stepped up rural support by raising the guaranteed employment duration to one hundred seventy five days in severe drought hit areas across five states. Eligible rural households will receive an additional fifty workdays under the welfare scheme to combat acute livelihood stress. State district commissioners have been instructed to fast-track implementation while parliamentary committees continue evaluating broader attendance and verification protocols.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="Hot Topic" data-slot="Morning" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;There Is Total Opacity &amp; Arbitrariness In Collegium System&#x27; : Justice Girish Kathpalia Mounts Scathing... - Live Law" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#4 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Live Law</div>
+              <h2>&#x27;There Is Total Opacity &amp; Arbitrariness In Collegium System&#x27; : Justice Girish Kathpalia Mounts Scathing... - Live Law</h2>
+              <p>Outgoing Delhi High Court Justice Girish Kathpalia delivered a scathing farewell speech criticizing the collegium system for lacking transparency. Justice Kathpalia stated that appointments remain arbitrary, adding that he reached his position despite the existing institutional framework rather than because of it.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_4.mp3" data-audio-title="Story #4: &#x27;There Is Total Opacity &amp; Arbitrariness In Collegium System&#x27; : Justice Girish Kathpalia Mounts Scathing... - Live Law" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS19yelVFWjhENVBvRk1KRGw0VnNrdG91Z2NWRXdjbXNzZXJwNHlxdVlUb1lGcHpvWUV0T2ROUTRNNUtmY2lGc3YwQ3RyMnhZRWdmLTJ1R1BTZDU1cDlabk1pdERCN2U3alNrdGw5RVBmcy1iMEdjWHItcHl0M2d4MVpDTzRDQkNMM3JRb2ZSRE5YNVk1VDd0Uy0xcmM3VFBtS2ZmNWk0a1NIR3ZBT0ozcVFoNkxZaHBGem1LbkZCaEU0cUt4ejlwVXhwVGJ0SFQ4OTFLTFdOYTfSAd4BQVVfeXFMTi1oOXZDNnJVSFF3bzRHNFNRYWZTekpKZU5MamZZSFJDZ2dpRHFwYWhPbXRFNURFS0tXU2pPOWdMamZpQTI4TWVLYnJmQ0E3NVNSR2ZkZVFtY0JEQWNIejZ4ZV9Ba1NKdEtmbGJjMXJyOFpyVDE4ZlZNVGNOTVBsS3VuOEU5dDlKMkVnem1SNHVwdDVxbi1qbUx4MHlkd1ZyS0RROG9NTTlJQUxrNkgtY3lZWTFKOGtrUWdzS251cVRXYldDOEFiYVNhQm5ETUVMSHR0T3dlV0ItWDhIVGxR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>In a remarkable judicial farewell address, outgoing Delhi High Court Justice Girish Kathpalia launched a scathing critique of the collegium system. Justice Kathpalia publicly denounced what he termed total opacity and arbitrariness in judicial appointments. His candid remarks sparked widespread debate across the legal fraternity regarding structural reforms in how judges are chosen for India superior courts.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="Hot Topic" data-slot="Morning" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Two Indian crew missing after tankers struck off Oman coast - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#5 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Two Indian crew missing after tankers struck off Oman coast - Al Jazeera</h2>
+              <p>Two Indian seafarers are reported missing after commercial oil tankers were struck by projectiles off the coast of Oman. Maritime security agencies confirmed that multiple casualties occurred during the attacks, prompting emergency search and rescue operations in the Gulf region.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_5.mp3" data-audio-title="Story #5: Two Indian crew missing after tankers struck off Oman coast - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXZsNDlaaHZ3TEgtN2N3N2VjQXZLTFY4UlV1ekRQNFhzQlNGM2V3ZVhGanZ2anRPUlYzQThwdVhYU0hmVTd1a2VtSkZMUlV5Q1lFREdYTnhtbzJEWWxUc1NiQnRWdlFOSEtLOTJZcVducjBYX1NhMkoyWVQ1RkoxeUpwU2JZVDYybzlSNjh0OU9rbVBXalB5UEJ5MGFZWHQ2Q1RR0gGoAUFVX3lxTE9KbDZLVlNXZktyYzdRVU1YTzYwLXNvc2c3Nk5FWmN6TE9LZGRDeDVLY1FSVnQtMHFScDA5bjZYRlU0QURyUWpjemJMcDVPYTFfSkNacXZYTFpjMjNjM1N6d2NYZ3cwT2lFdTFEUDJFbUNzU2VfZ1RIeDVLYmpDS1JPNnN1OEJIUnRGaUpVejlOazF0MXp3bkxleHY1THVhV1Bjb2tvQVAxWQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>Two Indian crew members are missing following a violent projectile strike on commercial oil tankers operating off the coast of Oman. Maritime security agencies reported multiple casualties as emergency rescue teams rushed to assist the affected vessels. The incident has raised serious security concerns for international shipping lanes across the Gulf region as authorities investigate the origin of the attack.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="Hot Topic" data-slot="Morning" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark - The Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#6 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Indian Express</div>
+              <h2>‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark - The Indian Express</h2>
+              <p>Samajwadi Party leader Akhilesh Yadav responded to Rahul Gandhi&#x27;s recent &#x27;gaddar&#x27; remarks by stating that circumstances dictate political actions. The comments came amid escalating war-of-words between opposition allies regarding cross-voting and ideological firmness against political opponents.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_6.mp3" data-audio-title="Story #6: ‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark - The Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxOdTR0Qll6QmtBdzdJZmVpWU4tSEFqWFEzNEswSXRiQi1qdGR5MXg0d3FuRUpFNmxoeFVIb1BMa2VXa3RlcEdrZ3dzR2VjTzA5b0Y2aVBfYkRNQ3FXWUpYV0lWZ0FqdjZzM0tMTmtPakZfU3ZldVJLbDBlWUIxMXhMc1YycnJhWHJTVmd1MEFxQXJBRlNfdzVXOTYwOWtnazJJeUhBTnFtcEw2TjdPLW5SQXhYU0NCUm45dHVEQ2hyNWhjTzhuMjZMWXdZd9IB0gFBVV95cUxOQmRzVHloendRcFFkODA3S2RRWDg0Um5JWjFnTm41Wk9LeWl5OU40UU9rX0pSUmVwMmM3NEhkbFJOT3JVTmFINW1BVlBaeXltM1l4QVdLTWFTY2NlZENodVI4dy1BZGwzYVdZTk9GT3czR2o5NmhWeWIwRnJ2NXVMb1FsOEFTUWIxYXlCZElJS3VyVG1BVzk4dTJMZzg1cTNITFgxQm1kVHBPUkdSN2lVNTFXZmptaTV2aFFTZTByZHNNX3hjeG9XZm9WalJQRVNIV3c?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>Samajwadi Party leader Akhilesh Yadav weighed in on Rahul Gandhi controversial traitor remarks by declaring that there is no villain greater than circumstances. The exchange highlights deepening friction within opposition ranks over political loyalty and resistance strategies. Meanwhile, youth factions have intensified verbal campaigns as party leaders draw distinct lines ahead of upcoming electoral battles.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="Hot Topic" data-slot="Morning" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Magnitude 4.8 quake jolts Himachal&#x27;s Kangra, tremors felt in Chamba and Chandigarh - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#7 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>Magnitude 4.8 quake jolts Himachal&#x27;s Kangra, tremors felt in Chamba and Chandigarh - India Today</h2>
+              <p>An earthquake measuring 4.8 on the Richter scale struck Himachal Pradesh&#x27;s Kangra district, triggering widespread panic among residents. Strong tremors were felt across Chamba, Dharamshala, and as far south as Chandigarh, though no immediate damage or casualties were reported.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_7.mp3" data-audio-title="Story #7: Magnitude 4.8 quake jolts Himachal&#x27;s Kangra, tremors felt in Chamba and Chandigarh - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZnl1U2t6TXNMZVVxYkFBQUc0MG9aMnhsNXlJY1B4aE0wclYtTUp2TDhpOUNidEp3UlFsbnFnRkdPdGdoVmxJYURZSVBpLUJESnVLY0dTY2hPUHFrYl9OVzlGbFlBNW84ZWtaWWRhSUlFcU5YeUtZY3hMN254TF8wLXZmSDF1R08wM3JjSlFJbkhMRjhUUWlIMXdLWWlfbXgwcnQ4bVFsTTRrZWx5b1QzendpSTJzVzVyUGl1OHp6bkF0clFXZVRaeE1NZjFrdW9XbXRWbWVJa25QQzNiZFBTQ2hrbzMyZ9IB6wFBVV95cUxNd0pHQU5jYno3UE9LVU90LU1pQi1jekt0TlZRWG03SzFPaDZEaXFxeEZFV2ZFcmdISUd0T3k2YW5sc0FkdzEtNk5RbG50VWhVaEtLd1FDZUZMQVVhQ2JKbmR3MFFHbS1IRUpYbHZjdmhFa3ltbzN5OVZibVM5ckhKSTd5NXd3anh2eXZ0VW9wdkpvNXlsSFUtVXN1d1Fzc3pQQkJTUEFCMW9faldUNkxWMTF1MXI3TnI0TnZPYlRvcVFLSl9veVNnUVdpN25ET0NsOERncFhKcncwaGw1M3RWVDBXdG44QXlxNlRZ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>A moderate earthquake measuring four point eight on the Richter scale jolted Himachal Pradesh&#x27;s Kangra district, sending panicked residents out into the streets. Tremors were felt strongly across Dharamshala and Chamba, extending all the way down to Chandigarh in neighbouring Punjab. Local disaster management teams initiated surveys to assess potential damages, though no casualties have been reported so far.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="Hot Topic" data-slot="Morning" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘Had a warm conversation’: PM Modi speaks to Nepal&#x27;s Balen Shah, says both sides committed to strengthening ties | India News - Hindustan Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#8 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Hindustan Times</div>
+              <h2>‘Had a warm conversation’: PM Modi speaks to Nepal&#x27;s Balen Shah, says both sides committed to strengthening ties | India News - Hindustan Times</h2>
+              <p>Prime Minister Narendra Modi held a phone conversation with Nepal&#x27;s Prime Minister Balendra Shah to review bilateral cooperation. Both leaders reaffirmed their commitment to taking bilateral ties to new heights, discussing regional development, cricket diplomacy, and agreement implementations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_8.mp3" data-audio-title="Story #8: ‘Had a warm conversation’: PM Modi speaks to Nepal&#x27;s Balen Shah, says both sides committed to strengthening ties | India News - Hindustan Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYTlxbVV3bmNZQWpPWE1rNXdlOTlBbEYwRzUyVlpWb2JOTzNWQzl4UElQanJIdkhaV2JvbmhLeE9qcmxDX1BDSGVQTURERE91Q2lFbG9rV1diWG0zcEpOQXFUWlpPMWttaGRyR0VPc3VXczh6bUE5U25aM0dtZWVFNHZjLWQ4dE9keXk1WHdtR0U0X1FuWFNxTDVZV2xDd094MC03VFJzMElOcXlBQU9kS19BOGZpOG1KRVFsamNGWUtCcFljLW1wVjZoWS15dWo2R3Nzcmx1S0UyUExMZmtLdU11c3lpY1FHYTJjV2VHS3htVHVIR3JRQjdqRWFHcU3SAYQCQVVfeXFMT1RSZWE1RFJCS0ttWXhLam5uM2d3R3VjRmE0NkM2ZUVmcFBUbW4tYUlINTYzczNXdWc1RWozdFJabkxSYkhfZVExN1o0TkVlbVdWZE5qVmVTdzE2d2FOWkxVbm4zWFNEdFBjeVc3Ujlmd1YxWXpDMWJaMzllY3VyT01OelFfcGRIdnFGUk5WTkh1OV8zTGp3NXNnWFp6Q3NLUFowRnJMUU9TVXRHaFotOHJFV2lGWExfZW94QVpFQjUxM3VBaWFfWnZJaXJMNElJRnZQaktSVHNoVzExOVdoeTEwa0pkc0xtUjVTdUc3dXhyelcwQ2V2UkZRNnZQRmxMSUlsVk0?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>Prime Minister Narendra Modi engaged in a warm telephone conversation with Nepal Prime Minister Balendra Shah to review key areas of bilateral cooperation. The two leaders discussed the smooth implementation of ongoing economic agreements and even touched upon cricket diplomacy. Both sides emphasized their mutual commitment to elevating bilateral ties to new heights.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="Hot Topic" data-slot="Morning" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="1.5-Hour Standoff, Then Gunfire: Why Singapore Police Shot Indian Bus Driver - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#9 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>1.5-Hour Standoff, Then Gunfire: Why Singapore Police Shot Indian Bus Driver - NDTV</h2>
+              <p>Singapore police fatally shot an Indian bus driver following an expressway rampage that left twenty-one people injured. The dramatic incident concluded after a tense one-and-a-half-hour standoff, with authorities emphasizing that public safety remained the primary operational priority.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_9.mp3" data-audio-title="Story #9: 1.5-Hour Standoff, Then Gunfire: Why Singapore Police Shot Indian Bus Driver - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPdks0RmNpRmIwc2t2LVkwMmJvS19yRGZiT2dKdE5lZUFqcTNIYjV1cnd2VHBaV05BXzY3MVVBUll4aUo3Z0gxSGlLa3JEMEdHeS05aENFQ1pDQlVQZTZwYnZUZk9KZTB4V0ZEN0k3TU10RWs2Qk9KRkYwYVBlRm1zcVJpZTVEZGZwb1djM0Q5cjRWUmFHSkJRTFpRaGplMkpJc20tdHVwOVZvRDhkS1ozb2NObWRQUdIBvgFBVV95cUxPOHZqbFlmeVBuNFQySTk1QmxkNy1Oa0JzQmNwWkEyRV9ROHBqSFV3Z0tDREpRYk10MlFfS01oWFhQcXZYaXFOT2FOaXdETjRmYnZFaHJrY05LR3NKXzRTeVJjUGtQbzZzRURUdXhWOENhUjQ3dVFKVms4cWNHR3dFY3A1ck9DTTlWUE96czhIVlRvY2tKcjgxRWZPSVhqQl96LUFWdjlIZHpKZmxHNHhmWlBXbVotamlTVm9fb0FR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>Singapore law enforcement officers fatally shot an Indian bus driver following a dramatic expressway rampage that injured twenty one people. The high-stress incident culminated after a tense one and a half hour standoff on major transit routes. Authorities defended the lethal action by stressing that public safety and neutralizing immediate threats to citizens remained their utmost priority.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="Hot Topic" data-slot="Morning" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump: Will Figure Out Cuba Plan Within A Few Weeks - NBC - Forex Factory" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#10 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Forex Factory</div>
+              <h2>Trump: Will Figure Out Cuba Plan Within A Few Weeks - NBC - Forex Factory</h2>
+              <p>US President Donald Trump announced that his administration will finalize a comprehensive policy regarding Cuba within the coming weeks. The statement follows increased military planning, regional pressure campaigns, and the deployment of marines to Guantanamo Bay for training exercises.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_10.mp3" data-audio-title="Story #10: Trump: Will Figure Out Cuba Plan Within A Few Weeks - NBC - Forex Factory" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFhseUxvTVZySkFFQ1puY29zbmtvZnAwYUw2bGNXaUJETVQ5QmVlZmRyX3p6Q0RLWk1aR3Y3ZzkybkJWWk5QU2N6Ul8wdmdycHBmdnFweDVaaDc3SGxINHh5S1Yxd290ZElBZ2h1OTZlVTdRbDF4NkxvSG5nRER4cjk1dy1WT1RzLVHSAY8BQVVfeXFMUDl1bFByZE1wZVB3NWhxRmt3UWktUl9MMFI2dHJGQ1laSEdicjdWb21RYldNWjdfamVlYVE2aFlsR2RtWDNtcGEyaTlBa3V4N2VyMzVXVUx5R3FwOHdBbm1nRlpCVWVMWkhzblZwQk5URUl5WlpuNHNYMHlwNTZEekpqUTRIaGFiWUx4WkVaNWc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>United States President Donald Trump announced that his administration will finalize a definitive strategy regarding Cuba within the coming weeks. This diplomatic and military review coincides with stepped-up US planning for potential strikes and recent deployments of marines to Guantanamo Bay for tactical training exercises. Observers note that Havana faces mounting pressure amidst shifting regional dynamics.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="Hot Topic" data-slot="Morning" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile - Gulf News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#11 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Gulf News</div>
+              <h2>Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile - Gulf News</h2>
+              <p>US President Trump issued a severe Christmas warning to Iran regarding potential military strikes if regional aggression continues. Meanwhile, air defense systems in Saudi Arabia successfully intercepted a ballistic missile launched by Houthi rebels.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_11.mp3" data-audio-title="Story #11: Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile - Gulf News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVHJXVW40TUhxUXlEWk40X1A2S1gtbkd0RVVyS2xLUXUxS2FiY0htM1pZTzJoQ05LQkkzUnQ3TEVkc3FfNElnSF9RaS1hQW8xbkZ1a0JmTGtpNHA3VXcwcWlvRm1pYUd5aWRTd3dtcXo1cVFaVS14YXBfN3N0dG03d3R6engzTXJvT19NLXVJMDhVc2thZ2YwZFVWT2VrZ3dETHR5aVItdHRJOVpUdU0xcEFITlc1bHUySkNKVzh6ZU5wZklKUXFfZ1dIWUNHRGcxZkFwOGRCdDnSAesBQVVfeXFMTWJ4RWRpNUkwUFd2LS1VcHpLcVM4SUNoNm5lTVFNeWR2Ymw5X25jdmZzd2VEbUY4bGpJZlJFVDJuZUFsZUVMd1Q0ajFzaDZPQ0s0Qk5kZHdPZmVYcnppRW1LVC1OUklrclhaV1czTGFlOVR4VGQ4N2VtdV82bHNHNTZuYmNKNVRXYWNsbnhhdkFLRmxXeEJtS2h4ODljMy1sUV9MQmVzZWdGWHZLWnZhTVIxdlNucWxPeVVySnp6bHg0cFdVdUk0MEtnMmFydzFfNHZhd0hUaTJrU3JtcFo1c2RaeldOTG9qUUlNSQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>United States President Donald Trump issued a severe holiday warning to Iran, stating that further aggression would invite devastating military strikes. The warning came as security forces across the Middle East remain on high alert following maritime attacks near Oman and the successful interception of a Houthi ballistic missile by Saudi air defenses.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Banking cyberattacks mount as BoI, CSB Bank report security breaches - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Banking cyberattacks mount as BoI, CSB Bank report security breaches - The Hindu</h2>
+              <p>Bank of India and CSB Bank reported cyber incidents and unauthorized customer transactions, prompting temporary digital banking suspensions. The security breaches highlight mounting cyber threats facing India&#x27;s financial institutions as regulatory bodies urge enhanced consumer protection campaigns.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_12.mp3" data-audio-title="Story #12: Banking cyberattacks mount as BoI, CSB Bank report security breaches - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPcllWUERWX2JvbW9XMkNPN2JFbW53a2VVaG9uQmE4S2xPR2xhQzY5ODY1b040MFdnNGs3UFVJcWZ3cUVvNlh4OGc4TklzVG9mM2g2WHVsWVE1MjRRbVR1TjE1T0ZqV1Q1VURZS09vUjFfWWVaOUwzUU03anJiWDVZY3A4c3RscHBydFhsV0w3UWRWZjVHVFkybXROSE9Od2FSSkdWQzczWnU4b3dhY2EzOHRRRG50R042LWZvblBn0gHEAUFVX3lxTE9lOGZMVFA3RlFEOEVuUlNnUERGemJxWmcxdUctTVhYcTR4S2VJQlUxeVd2UW02dlRnU1lDRHIwTkM1MGkzRi1yUXNDSkFoUmlTYjhpTGp5VTB5blppeWdLOXl1WTNha0pJM2pJeGhEVy1zZUxFRThDRURPdktBenl1aUkxMmpPdWZjLVNjRU5hWjBfaG83dmVPY2tfUUxFbFFyVld3a2hObUxuWWZZRE1GTERva05qQmtmdkgtbGhBV2tzN1I?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>India&#x27;s banking sector faced fresh cyber security challenges as both Bank of India and CSB Bank reported security breaches and unauthorized transactions. Bank of India temporarily suspended digital fund transfers and online banking services as a precautionary measure. Regulatory bodies have subsequently intensified scrutiny and urged financial institutions to ramp up consumer safety campaigns against rising digital fraud.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards - Moneycontrol.com</h2>
+              <p>The Ministry of Electronics and Information Technology released a consultation paper rejecting blanket artificial intelligence regulations in favor of fostering innovation. The proposed framework focuses on mandatory safety tests and lifecycle accountability rather than rigid statutory restrictions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_13.mp3" data-audio-title="Story #13: MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQVF3R214ZE9kMUVpajVaTUw0LXFzYUhfWGNDN1BJckV4eU56VFpFX1NlSnZROUlnQ2FTQWtWMzZjNDhuT29NT2wyTlhPZ0lpOWs0eVp1bVc1ZkI4SDloaTdKNWIyRzdhb01DTXZrRGVzbnh5Wnp6bzJiTEtacEltN2lKc0ppLUNXR2lTNWwweU44clpHNC1KVmN6OHlRdHduVEpvN1BoZ2hOUzJ1WXlNQ0dQWExHU1BXU2R5WUNfa1BULXhGVDI1bHZSSUptV2tQNEViNGlIbTh2RXgwVFZNX2FySk5BOG51SV95cGFpYmpLQdIB9wFBVV95cUxOZWM5bGtoNEJHOHlfM3NoeVdSMkQ5c25mdjFRM2N1bnMtR2pLdDg1bjNyWW53bmFjTS0xNDBuYmFDTXdlVXljSlRNd3dVaFlJdHVHbk1GTUs2U2Z0V1d4Sm5lejFjTWlTYnVZZVdRZFBYQmlLUkdtQW1ja2c4X2Vqb2ZiVnJhdHo4Um14eGozdmI3ZEVqS0xYdXF1Y29kdVByaDh0SW9raHJhN1QtX180WEdwbUVCVUtzQVJrS2pLeGZKSHNIOTZtcWZuSFYyUkxGR2FDSTE5N3ZzVFh1aklMTVR6eXF6VjlKTENQX0JuLWIxSnJTVEtN?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>The Ministry of Electronics and Information Technology released a draft framework that explicitly rejects blanket artificial intelligence regulations in India. Instead, the policy prioritizes domestic technological innovation while embedding lifecycle accountability and mandatory safety evaluations for advanced AI models before public release. Industry experts welcomed the balanced approach between encouraging growth and ensuring consumer protection.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="RBI bars exclusivity in cross-border remittances, allows UPI, cards to be linked to FASTags - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>RBI bars exclusivity in cross-border remittances, allows UPI, cards to be linked to FASTags - Moneycontrol.com</h2>
+              <p>The Reserve Bank of India prohibited exclusivity clauses in cross-border remittance partnerships to enhance market competition. Additionally, the central bank permitted users to link UPI accounts and debit cards directly to FASTag wallets for streamlined toll payments.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_14.mp3" data-audio-title="Story #14: RBI bars exclusivity in cross-border remittances, allows UPI, cards to be linked to FASTags - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZllfSDljSlJYeFB0b0xMU050TVFlVmh4V2VScW9NWXBSUmMtSFMzUTgyd1B1REtIWFJWMXlGMG1qN1pmOHpZZXZ5SE9pOGU0SWtULUlOZ0gyMzdCeWc2RFRrWE9LUFZabVFvdkFnbzdjVERURDE0cUVxSEI3YVkwWFZKZk14NUcwT3lfLWJuZG0tUm5MRTQ5Y1dCYmpmMlV2TXFPX1B6NXFKNnRZRjI0THoyRlpyNWk5NjFGQlgybHY4bzNSa3dnZEJnb1M5X1IzOFdkSHV5MjFfR3ZUclU1YkZfRmJRUGPSAewBQVVfeXFMTXNrekdwSkNkN2JWTGpicVdYdEhLOG04ZzFmQ0lZVzVCeV9Gb19xdWo5WWxmTGxMaWM1S25ZdmlVNk1ySUQ3bzFHUUlIWUdLR0xYLWgxWUZXY2FHN3Y2eG1SM0tXTHg0Mnl0dUNsbDNiRWZzZ1pvTmRublg5Q1ZoYVpsRDByUW5td1FpcTJ2TkxhdFlQZjFqdzhBZDYtY3FzcHBPWUUwU3l1OUQ5OWJhYVdPRGpRV2ZOY0tNaUxzclgtNTg2blI4Sk15azFGaGpTWDRnOE9YQ2RsM1dBdFpWRG5LTmFscWlkY192ekY?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>The Reserve Bank of India introduced major reforms by barring exclusivity arrangements in cross-border payment partnerships to encourage healthy market competition. In a separate customer-friendly move, the central bank authorized the linking of UPI handles and card instruments directly to FASTag toll wallets. These regulatory updates aim to simplify digital transactions and reduce friction for everyday consumers.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="Hot Topic" data-slot="Morning" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Pope Leo, on Christmas Eve, appeals for unity in &#x27;complicated&#x27; world - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#15 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Pope Leo, on Christmas Eve, appeals for unity in &#x27;complicated&#x27; world - Reuters</h2>
+              <p>Pope Leo XIV used his Christmas Eve address to call for international solidarity and peace amidst geopolitical conflicts. The pontiff stressed that humanity must overcome division and find wonder in compassion during troubled times.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_15.mp3" data-audio-title="Story #15: Pope Leo, on Christmas Eve, appeals for unity in &#x27;complicated&#x27; world - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>In his Christmas Eve address, Pope Leo XIV appealed directly for international unity to heal a deeply complicated world. Speaking to global followers, the pontiff emphasized that compassion and human solidarity must triumph over geopolitical divisions. The message resonated powerfully across international diplomatic circles as holiday services unfolded globally.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="Hot Topic" data-slot="Morning" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#16 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time - The Hindu</h2>
+              <p>India expressed strong support for Catherine Pollard following her appointment as interim UN chief while criticizing the Security Council&#x27;s leadership deadlock. New Delhi lambasted the diplomatic failure that prevented the timely selection of a permanent successor to outgoing Secretary-General António Guterres.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_16.mp3" data-audio-title="Story #16: India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTHhaSnpyXzF0OHo4MVN4V0JkZU5tbTlmNi1oVWZvTjlSX21jYld4bUJ6Q1loaFpBLXBqbEJ5amVjVi1CakpsVGxiV2VCVWQzaTB5ZXNldE9PS0hOUm81MGd1cWFrNEszeXVrdVRRWFNLQ1FOdGJFckU3YWgxTUJkTzA0VF9sN2xZSkhicFpIUC04Y2wtdURSZlVWc0ExNEpNdlhTdmhzVWRKQmVMOVgtME1KX0FMcUtRMXpDdGFQZWtZWnQ1ZkJBdzJ4OTF1MDNjVFkzZU1LUWZiaVBlTkpGLXdrNV9jZlMtRkpKdXg2eklxSm1BeHc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>India voiced strong diplomatic support for Catherine Pollard upon her swearing-in as interim United Nations chief. At the same time, New Delhi issued a sharp critique of the United Nations Security Council over its historic failure to select a permanent leader in time. Indian delegates emphasized that leadership deadlocks undermine multilateral efficacy during critical global crises.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="Hot Topic" data-slot="Morning" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Christmas Eve chaos in US: Flooding, power cuts and 5,000 flights disrupted - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#17 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Christmas Eve chaos in US: Flooding, power cuts and 5,000 flights disrupted - The Times of India</h2>
+              <p>A severe winter storm disrupted Christmas Eve celebrations across the United States, causing widespread flooding and cutting power to over 250,000 homes. Airlines cancelled more than 5,000 flights nationwide, stranding millions of holiday travelers ahead of the weekend.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_17.mp3" data-audio-title="Story #17: Christmas Eve chaos in US: Flooding, power cuts and 5,000 flights disrupted - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcW1pLTZJRXdnOUp5WDdNN0tuSHBZVDhickhGUl9ZemlWbW8xMzI3ZGJKNjBEM0pkT0FrdFRoZk1tNlRFLWp3Sk9RLWIxR04zN0sxSm1zUnZET29mU1JpWXBtc0dyZjZPVkpnQmJGWGtZZXVKSUdoVlRqSjJXNmM3NEEteWdkbVh6X2lMeVVOaTd1dDl5Zmc1V1JCXzFmaGRWUEVFdFNObFkxY2ZIM2ZDMXBsY3pSYURVWDRSX3B5eXJkZm1nby16LWlzYTU0V3RZallFdlBGMFZCb1BnZ3JoXw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>A violent winter storm wreaked havoc across the United States on Christmas Eve, triggering severe coastal flooding and leaving over two hundred fifty thousand homes without power. Transportation networks suffered immensely with more than five thousand flights disrupted nationwide. Millions of holiday travelers faced grueling cancellations and delays across major northeastern airports.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="Hot Topic" data-slot="Morning" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Afghanistan Says 60 Killed In Retaliatory Strikes On Pakistan - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#18 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Afghanistan Says 60 Killed In Retaliatory Strikes On Pakistan - NDTV</h2>
+              <p>Afghan authorities claimed that sixty individuals were killed during retaliatory military strikes conducted near the border with Pakistan. The cross-border violence follows earlier deadly airstrikes in Paktika, while Islamabad dismissed Afghan claims as unfounded.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_18.mp3" data-audio-title="Story #18: Afghanistan Says 60 Killed In Retaliatory Strikes On Pakistan - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFpIS2MzOWo4ODJwOVhoX1hQRm9kN0dlbFFNUFRwM2tRMTBRSDBPa2IxdDhJWF9ha1MtYXl1Q3BGYWI2bG0xQVNQT0xiZkxuUnUxVlJqczV4Z2FrU1ZYWXp3X0dhcUJOWnhHSklNQW0wbWFpWmgwbld6OFRUclJ1Y3p0ZHcxRndqdU5BUkFfSUU5SFhETTMwcG9Mb0ZsZ0l1S1ptOWNwcGFVelnSAbMBQVVfeXFMTU1SMlhHY1kxNzB1T3A1UWw1NU81TW5vWU9UM3A1OEZEeTh1Qjc3c1JZTGxwYkVxSVAxbHJocF8tR3hTTUFjNXdnQkc3anFMaG1rSFJ6akxIYWFwSmh5eDFsQzllYmJ4UFVmV1huSzk5dHQwMlZHWHpvTFRLa2dSN2p6TjVKa2FOQW1fRGdXZDhUcGdOQmtCbHh3VnRSZHhmWllyeVhfQTVZX3VCY2NWbTRmS1k?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>Afghan officials reported that sixty people were killed in retaliatory cross-border military strikes directed against Pakistan. The exchange follows a severe escalation of violence and deadly airstrikes in border provinces like Paktika. Islamabad strongly rejected the Afghan Taliban casualty claims while diplomatic tensions between the neighbouring nations continue to mount.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="Hot Topic" data-slot="Morning" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="As Hasina eyes Dec 27 return, Bangladesh’s fighter jet deal with China puts India on edge - Deccan Herald" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#19 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Deccan Herald</div>
+              <h2>As Hasina eyes Dec 27 return, Bangladesh’s fighter jet deal with China puts India on edge - Deccan Herald</h2>
+              <p>Bangladesh finalized an acquisition deal for Chinese J-10CE fighter jets just as former leader Sheikh Hasina announced plans to return on December 27. The military procurement has raised strategic concerns in New Delhi regarding regional security balances.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_19.mp3" data-audio-title="Story #19: As Hasina eyes Dec 27 return, Bangladesh’s fighter jet deal with China puts India on edge - Deccan Herald" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-19')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUt1WjFxcy1GdXZ0X20yUjNhd1hCUjRBUDFrUldzM1VQc0NMX3pvNlVzdldCRGdkbHFsOVlheVZkUEtXXzAwWUllRmNSQldBV3pKYXRqdTlaSjFLcWZVcWtheE5DNllxQ0JpLVNIYVowRm1lWGdSWi1VbmxaRUZHZ0d0Q2lfNVo1UDllYmx0NHoyZElucHZaV1dDWWdsVlJvSHF1M3pyRjU4UGhtbndFSExSUHN5NnVBSnBBdmFQQWFWeXZ4RXBsbzU2Q0M1TEM2?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden>Bangladesh signed a major defense acquisition deal with China to purchase twenty J-10CE fighter jets, raising strategic concerns in New Delhi. The military procurement coincides with reports that former Prime Minister Sheikh Hasina is eyeing a political return by December twenty seventh. Analysts suggest the development signals shifting geopolitical alignments across South Asia.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-20" data-category="Hot Topic" data-slot="Morning" data-story-id="20">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="El Nino fueled mudslides kill dozens in Peru trigger national emergencies across eastern South America - DW.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#20 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">DW.com</div>
+              <h2>El Nino fueled mudslides kill dozens in Peru trigger national emergencies across eastern South America - DW.com</h2>
+              <p>El Nino-induced torrential rains triggered catastrophic mudslides in Peru, claiming over sixty lives and leaving dozens missing. The extreme weather events prompted governments across eastern South America to declare widespread national emergencies.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_20.mp3" data-audio-title="Story #20: El Nino fueled mudslides kill dozens in Peru trigger national emergencies across eastern South America - DW.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-20')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVF0bUxfbnMzQ2R3Mjk0bkp6a0hfVk1WWGZ5eHRlOVBTUDBJNGFhZ1MzN1hRTDJVQll6dHJJcUM0dUF2T3VMLWJaNHhtakROV0k2LWlwNXdPaENhMGhRRG1BMVU5eXFCYld6M0xrZU05Q3lOQVY2ZHhJdVBvR2xia1VQRdIBgwFBVV95cUxOODc1TkxDejV2SkdZZjhvczhob2djOXdSNkE1UVNXb3V2Q0NZenUtcFB1RWw3eTUxRDF3UTJYQ000TWYwbWtBdy16VUNtTWxFeFoxNUsxc3kxZjFfVWd1NHlESW5kSmxQZWpqTXgwRWRGeHhMdkZLOWdfV3NWdVdtSUpaTQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-20" hidden>Severe El Nino fueled torrential rains triggered massive mudslides across Peru, pushing the death toll past sixty victims with dozens still missing. Emergency rescue teams continue scouring debris-choked ravines in southern provinces as extreme weather conditions batter the region. Consequently, governments across eastern South America have declared national emergencies to manage the unfolding humanitarian crisis.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-21" data-category="World" data-slot="Morning" data-story-id="21">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Bessent: IRGC is lying when it claims tankers are hitting mines in Hormuz. The Strait is open for all except the IRGC - Forex Factory" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#21 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Forex Factory</div>
+              <h2>Bessent: IRGC is lying when it claims tankers are hitting mines in Hormuz. The Strait is open for all except the IRGC - Forex Factory</h2>
+              <p>United States officials have strongly rejected Iranian assertions that commercial tankers are striking underwater mines in the Strait of Hormuz. Authorities emphasized that the vital waterway remains fully open to all international traffic except for vessels linked to the Islamic Revolutionary Guard Corps.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_21.mp3" data-audio-title="Story #21: Bessent: IRGC is lying when it claims tankers are hitting mines in Hormuz. The Strait is open for all except the IRGC - Forex Factory" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-21')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNSTZRRjk5cjRxSHZnMWtsNjV0TjUtOE9XczRNQ3NFaHN0RG9ZOG1JODBXUXpVSkw3Q2ktcUhDbGtCS3BJOHhrZjBhLVhJNlVobnVKb0MwdmhyQmgxT1hvLVZ0SmsyZ2hsaTNDZFhLdDNRd2tBVzJUX3gtU0wxR2xCQzdEX05KaTFBRmFiX0VVWdIBlAFBVV95cUxNUlY3ZWFRVWFqcUdTR1FfZmZXdzgtMlVTYVNpUmxFRzQxdUVhNndaM1ZMX21zWVcwbDJ0OUF0bnkyelVYWnN4clRoVUZqM1RlM0d3MmZzSlY5UHBkbTFYVENhRUZkZnYtZmpBcms3dzlmT29uLWh0UkFWcHF2UGQxNnVYX21idjc2cy1hUGxKdDNKQUJa?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-21" hidden>Tensions in the vital shipping lanes of West Asia have escalated further as United States officials directly challenged claims made by the Islamic Revolutionary Guard Corps regarding underwater mines in the Strait of Hormuz. Washington maintains that the critical maritime corridor is completely open for normal commercial navigation, while accusing Iranian authorities of spreading misinformation. This diplomatic sparring comes against the backdrop of heightened security protocols and rising insurance premiums for global energy carriers operating in the Persian Gulf region. Industry observers note that maintaining unrestricted access to the strait is vital for global petroleum distribution, as any sustained disruption threatens international crude supplies and prompts immediate market volatility. Governments and naval coalitions continue monitoring the situation closely to ensure commercial shipping remains protected from escalating regional flashpoints.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-22" data-category="World" data-slot="Morning" data-story-id="22">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#22 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera</h2>
+              <p>Recent drone strikes targeting three oil tankers near Iraq&#x27;s Basra port have forced the government to temporarily halt petroleum exports. The attacks generated more than seven hundred million dollars in structural and operational damage, impacting global energy supply chains and putting international seafarers at risk.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_22.mp3" data-audio-title="Story #22: Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-22')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2JSX0NmMnRJbUF5T0ZPUm5haURWMVRfVTY2dGV1SFByYUlsSFJpSUJKdDI2RDlzNW5ncVBUOTg5ODVGbW9fNFkwZnJ4THBhcnMxWTR6OVJMenpLQ0V4bXNQYVJxc1B3OFZyeGhvb3dqWkdRVjY4VlZ1UDdXalY3QnF3Z0xnN0hZT2VHYlJkNGw4WERSMkppYlN1Y0Z6UXRFUXRsVGZWQlZFWmpsYlVkR0ItX3TSAboBQVVfeXFMTWVDSG1sUkZGM3ItSEZwcTZGVFo4dEdIV3ZNRmpZc0QtWVpkVWZ3RGlzcklYcVk5cWh2ejVaSmVPVVh1ZVRjTllodEVlaHA1MTVCOW1wWVZvOHBxUUZEcEVXV1NZTnFRQWZiWHBmeVdYM3ctb1JodmxlSlFzc0tyNGtBclA4eHVudzJzd1ZjT3JETF9DT0F3aDBMcUJ5TWpDSnZPbWd2bF9PVU5DVU9xU29SODd6XzRuYzJB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-22" hidden>Energy markets faced severe shocks following a series of coordinated drone strikes directed at multiple oil tankers positioned near the Iraqi port of Basra. The violent incidents have caused upwards of seven hundred million dollars in cumulative damage to port infrastructure and shipping assets, prompting Baghdad to completely suspend oil exports as a safety precaution. Several maritime vessels involving international crew members, including Indian seafarers, were impacted by flying projectiles during the assaults, though prompt emergency responses helped prevent significant loss of life. Analysts point out that this sudden halt in Iraqi exports places additional strain on Middle Eastern energy networks at a time when global demand remains robust. Authorities are conducting thorough security sweeps across regional ports before authorizing any resumption of normal shipping operations.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-23" data-category="Crime &amp; Justice" data-slot="Morning" data-story-id="23">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&quot;Nightmare Of Adult Children&quot;: Indian Man Scams Elderly Woman From Inside US Jail - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#23 · Crime &amp; Justice</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>&quot;Nightmare Of Adult Children&quot;: Indian Man Scams Elderly Woman From Inside US Jail - NDTV</h2>
+              <p>An Indian national currently serving time in a United States federal correctional facility has been convicted again for orchestrating an elder fraud scam. Using contraband communication devices inside prison, the perpetrator targeted vulnerable elderly victims and collected approximately eight hundred thousand dollars in illicit funds.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_23.mp3" data-audio-title="Story #23: &quot;Nightmare Of Adult Children&quot;: Indian Man Scams Elderly Woman From Inside US Jail - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-23')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkJfNnVOYmFndXQ1aEVxYXJ1OGxEYW8wclVxQ0JMaGZQbDV0QzVyQmRRNTJWNDZYLTcwZXQwMWQ1elpYUjIzUzI1Z1JKVi0wY1RNTGJyRkl3ZXhldHJQLTRtZ0RpSG5aZlJhY01wQXNscjBsRnFBMldYT1ZuLTM2ZEFOV3ZMUy1nS2dsOGhPV0R6b0hYYmtla0NwbGhHXzRlYXdVMTJmMmU5QWdfM3FpT2ZzV2hFZjM3OFRF0gHDAUFVX3lxTE0wdmNlZVhnbzZ2LTRKczI4VGpyc0dKUWd2aEh1U1NSLVZTZnBjdjdWeElUVkZLdHdyeElEMnFueUVqTlBSZU8tSEhTaFhXU1J6NE4weG5uVWNRTkdvNWwyODdob1Rib0hjS05pZTN1X3M1dG9ZNmt3SVEzdDJYOHpTbkZaT3hpN1ZvS2hfQmktM3Q4NERLYjAyZ1QwSkEwaTAxTHBnN0tVd0hubVJ4NXlIeHEwUEo3YjVQMmxHc1JVODVGVQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-23" hidden>Federal authorities in the United States have secured another conviction against an Indian national who operated a sophisticated financial fraud scheme targeting elderly citizens directly from inside a prison facility. Utilizing smuggled communication contraband, the perpetrator deceived vulnerable victims into surrendering funds under false pretenses, amassing roughly eight hundred thousand dollars in illicit cash proceeds. Legal experts and investigators highlighted the immense challenges posed by inmates maintaining external criminal networks despite incarceration. The court handed down a strict supplementary sentence to address the severity of the offense and deter similar contraband-enabled enterprises within correctional institutions. Support groups for families of elderly victims continue advocating for enhanced monitoring systems to protect vulnerable populations from sophisticated cross-border cyber and telephone scams.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-24" data-category="Environment" data-slot="Morning" data-story-id="24">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="South America battles deadly floods as El Niño threatens more heavy rain - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#24 · Environment</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>South America battles deadly floods as El Niño threatens more heavy rain - Reuters</h2>
+              <p>Severe weather systems and torrential downpours have triggered deadly floods and widespread landslides across multiple South American countries. Amid ongoing climate pressures driven by El Nino, emergency responders successfully rescued twenty-six miners who were trapped underground in a flooded Bolivian gold mine for two days.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-25/story_24.mp3" data-audio-title="Story #24: South America battles deadly floods as El Niño threatens more heavy rain - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-24')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdENIZ3pjdVBTMmM1N2J5VUdkcXNxZWxTYlFvX3VWV3JuX1FSbTd1TndtWFNGRFVXcHEyaXRLZlRfS3pOMTlDYllxWkpaRlhKbTZCeXNheXowa3ppT1E3UTduSTZaS01Vd2EyYnNaa2dtVjB1WS1SZEJIQko0RTlMNnowS21QTDRZS3FveEFsRnhPUnFPSDBlVjcwWnozNzEwTmZfdjFHTkNpWkFSbVFfajlUdkg3d3V2amppcjJ3U25EdDQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-24" hidden>Communities across South America are facing widespread devastation as torrential rainfall triggers severe flooding and catastrophic landslides throughout the region. Climate scientists attribute the intensified weather anomalies to ongoing El Nino conditions, which continue to threaten vulnerable populations with prolonged heavy precipitation and swollen river basins. In Bolivia, emergency rescue teams achieved a major breakthrough by successfully extracting twenty-six miners who remained trapped underground for forty-eight hours following a sudden mine inundation. Local disaster management agencies remain on high alert as saturated soils increase the risk of further structural collapses and community displacement. International relief organizations are coordinating efforts to deliver clean water, medical supplies, and temporary shelter to families affected by the unfolding climate emergency.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Morning", "category": "Hot Topic", "headline": "Pope Hopes \"Peace Of Christmas\" Will Spread Around The World - NDTV", "newsletter_summary": "Pope Leo XIV delivered a powerful Christmas Eve address appealing for global unity in an increasingly complicated world. Speaking from the Vatican, the pontiff urged believers to embrace the spirit of peace and goodwill. The message resonated widely across international communities celebrating the holiday season.", "deep_dive_audio_script": "Pope Leo XIV delivered a powerful message of unity on Christmas Eve, appealing for peace in an increasingly complicated world. Speaking during traditional holiday observances, the pontiff urged global communities to look past divisions and embrace the true spirit of the season. Observers noted the strong emphasis on brotherhood and compassion as St. Peters Square radiated holiday spirit.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1JjdlNuazdVRTEyeEF0bDZpLTdreXYtWTRqTklnMkFHcHdXZC1uOUV4U3ZtMmdFYl9DTGpvNldadVBOSHduYUNOdVRkX1FOMk82TnM2V3NaUWhCc05FSWlEMWJYd25qTTZ1SHItbzBNejA3ZkVrLVpmTzVrSGxTMlJWdnBHRDNaeUltb2MzaFU3M0M4TkEyUEpvZHVocnQ30gGoAUFVX3lxTE1wc3FPc1pqTzdSUVBsU3dKS25vbE51a0VLMURGclVzd3h1OGdvZF9nU0R3LXNUdDZPd3F6WjQ5NlpKTlNJdjhfc0FMV3pJQUo0T2E0Vl96VmdPemlnTGxzaXNmUXROZ3VETGpRYmw5YW9xSkdpUEVIOGJJLVNieUJ2NXFfYWJ6enVGYkN5aXpfX1llaFlfZTl6dDhsbVlfdVJucDdiVWtvTw?oc=5", "image_url": null}, {"id": 2, "slot": "Morning", "category": "Tech & AI", "headline": "WhatsApp-Arattai interoperability should be mandatory for Made-in-India platforms: Vaishnaw - Moneycontrol.com", "newsletter_summary": "Union Minister Ashwini Vaishnaw stated that messaging interoperability between platforms like WhatsApp and Made-in-India applications should be mandatory. The remarks followed the release of a massive government consultation paper focusing on digital safety, algorithm transparency, and user verification safeguards.", "deep_dive_audio_script": "Union Minister Ashwini Vaishnaw has called for mandatory interoperability between global messaging services like WhatsApp and homegrown Indian platforms like Arattai. This push comes as part of a sweeping two thousand page online safety consultation paper released by the Centre. The proposed regulatory framework emphasizes enhanced safeguards, user verification measures, and mandatory disclosure of algorithm changes by major technology companies.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOGZrS0ZORjFXSmRVa3VGUFhUS2JVbm1oTkd0ZVg4T3NFZ1M2amNRZnE2V25VQzc1UjFYZDZlb0lwak9pYVhTSExYbTZmdTlyNWZJQUEwaGdWZGVFLTY1ZUUtcktxbnZkZjBRMHVIWTliVHlKYzlKdU5yZmdJYUZSR2F5cXdqalBnTGFGeGxmQVR3b29JTm8zNlR1bXNxeXJOMlVaNlB0aENfWXpIc3lUdHNVd1lxbVFWdlphcFViT0RRRnpmZHVZU0tkcGVTRFpTZXZsQ2t6Ukh5R09iNXN6MDhxYzlMX1hja3ZzMmFsX3djX01GNUdkMzgwSjQ1VjDSAYQCQVVfeXFMUFNTVVdxY3ZUMnVjcnJfUi0tX3VPZHB4V28wY085OEsxWDVHRlZtR1QzQmdheW9aQl9ueEYzZmtHNlpSZklrX1VVTXdmTkV6VVJ5bGFaLUZ0Skc3T1c4UUsybV94VmUxZ2NDdTAxYW9POUpWVTFkY2kwdWs5aGN6VUN5aERvbDU5ZGpYTzd6WkxiRzRKVUdsdkU5RlEtOE1PSThfWkg0WUVaa3A0FmtqLXZTU0FEaDJraWp2YmEwQUVweVhDYXdEUzlVbVoxYnJyRnphVmRwMURtUjFsanJtaFozZ051MVRXalVuTFg2TXJYbGtUejdwcUVIcTJUTlJlRkF1Yy0?oc=5", "image_url": null}, {"id": 3, "slot": "Morning", "category": "Finance & Markets", "headline": "Centre raises job guarantee to 175 days in drought-hit areas of five States - The Hindu", "newsletter_summary": "The central government has increased the guaranteed rural employment duration from 100 to 175 days in severe drought-hit districts across five states. The additional fifty workdays aim to provide immediate financial relief to vulnerable households facing acute agrarian distress.", "deep_dive_audio_script": "The central government has stepped up rural support by raising the guaranteed employment duration to one hundred seventy five days in severe drought hit areas across five states. Eligible rural households will receive an additional fifty workdays under the welfare scheme to combat acute livelihood stress. State district commissioners have been instructed to fast-track implementation while parliamentary committees continue evaluating broader attendance and verification protocols.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ0NsUThEaUQzak1fWURGTWMzQ09ZX2NUQTdINkFwWmRWMnRpb1plSDd0V3NEelBTUXVmN2tkdU1BV1hXMV9Tcl9CRjVFcnQ2V0E1X1FzOVByNEo4NElXdDRQc2xjd3JHNklKZDFUSGthS1ZHazNQcjBoN2ttWE9jMVBRQ1N0SHZaNktlMHNCUnVEV3FYUDRsUHBfemlJb0ZSUnptRHY3Wm4yV3JTM214dXFvbGZDbmhFNFNoTk5ZSEdpQlRFU09nQlN1dEVSajTSAdYBQVVfeXFMTVZaQlF6X1VuVnFZa3laQko3U2JPa29BM2xrMi14YzNXRWhzWHFTdzdmVl96OExLUXZEVzBXUE9NWmhEUHItZFY0OGYzZjYzMElYdmpSZkkxLTBRTjYzWFZnbDFIQlRJOXhBRHpWaEVWdjByNnBfby00TGhuQlhxYnVfTnpSakE3V0JGRzhsVEFaNThFMnhnTUNGYzZINVh6WmljbDJaY3N5MVBkVkZKMjQwaFdTVjlUNzM2OTFYai1kOHZKWTZ4eDJzT3JqMlZ5Qk9vQkowQQ?oc=5", "image_url": null}, {"id": 4, "slot": "Morning", "category": "Hot Topic", "headline": "'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing... - Live Law", "newsletter_summary": "Outgoing Delhi High Court Justice Girish Kathpalia delivered a scathing farewell speech criticizing the collegium system for lacking transparency. Justice Kathpalia stated that appointments remain arbitrary, adding that he reached his position despite the existing institutional framework rather than because of it.", "deep_dive_audio_script": "In a remarkable judicial farewell address, outgoing Delhi High Court Justice Girish Kathpalia launched a scathing critique of the collegium system. Justice Kathpalia publicly denounced what he termed total opacity and arbitrariness in judicial appointments. His candid remarks sparked widespread debate across the legal fraternity regarding structural reforms in how judges are chosen for India superior courts.", "source_name": "Live Law", "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS19yelVFWjhENVBvRk1KRGw0VnNrdG91Z2NWRXdjbXNzZXJwNHlxdVlUb1lGcHpvWUV0T2ROUTRNNUtmY2lGc3YwQ3RyMnhZRWdmLTJ1R1BTZDU1cDlabk1pdERCN2U3alNrdGw5RVBmcy1iMEdjWHItcHl0M2d4MVpDTzRDQkNMM3JRb2ZSRE5YNVk1VDd0Uy0xcmM3VFBtS2ZmNWk0a1NIR3ZBT0ozcVFoNkxZaHBGem1LbkZCaEU0cUt4ejlwVXhwVGJ0SFQ4OTFLTFdOYTfSAd4BQVVfeXFMTi1oOXZDNnJVSFF3bzRHNFNRYWZTekpKZU5MamZZSFJDZ2dpRHFwYWhPbXRFNURFS0tXU2pPOWdMamZpQTI4TWVLYnJmQ0E3NVNSR2ZkZVFtY0JEQWNIejZ4ZV9Ba1NKdEtmbGJjMXJyOFpyVDE4ZlZNVGNOTVBsS3VuOEU5dDlKMkVnem1SNHVwdDVxbi1qbUx4MHlkd1ZyS0RROG9NTTlJQUxrNkgtY3lZWTFKOGtrUWdzS251cVRXYldDOEFiYVNhQm5ETUVMSHR0T3dlV0ItWDhIVGxR?oc=5", "image_url": null}, {"id": 5, "slot": "Morning", "category": "Hot Topic", "headline": "Two Indian crew missing after tankers struck off Oman coast - Al Jazeera", "newsletter_summary": "Two Indian seafarers are reported missing after commercial oil tankers were struck by projectiles off the coast of Oman. Maritime security agencies confirmed that multiple casualties occurred during the attacks, prompting emergency search and rescue operations in the Gulf region.", "deep_dive_audio_script": "Two Indian crew members are missing following a violent projectile strike on commercial oil tankers operating off the coast of Oman. Maritime security agencies reported multiple casualties as emergency rescue teams rushed to assist the affected vessels. The incident has raised serious security concerns for international shipping lanes across the Gulf region as authorities investigate the origin of the attack.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXZsNDlaaHZ3TEgtN2N3N2VjQXZLTFY4UlV1ekRQNFhzQlNGM2V3ZVhGanZ2anRPUlYzQThwdVhYU0hmVTd1a2VtSkZMUlV5Q1lFREdYTnhtbzJEWWxUc1NiQnRWdlFOSEtLOTJZcVducjBYX1NhMkoyWVQ1RkoxeUpwU2JZVDYybzlSNjh0OU9rbVBXalB5UEJ5MGFZWHQ2Q1RR0gGoAUFVX3lxTE9KbDZLVlNXZktyYzdRVU1YTzYwLXNvc2c3Nk5FWmN6TE9LZGRDeDVLY1FSVnQtMHFScDA5bjZYRlU0QURyUWpjemJMcDVPYTFfSkNacXZYTFpjMjNjM1N6d2NYZ3cwT2lFdTFEUDJFbUNzU2VfZ1RIeDVLYmpDS1JPNnN1OEJIUnRGaUpVejlOazF0MXp3bkxleHY1THVhV1Bjb2tvQVAxWQ?oc=5", "image_url": null}, {"id": 6, "slot": "Morning", "category": "Hot Topic", "headline": "‘No villain greater than circumstances’: Akhilesh Yadav on Rahul Gandhi’s ‘gaddar’ remark - The Indian Express", "newsletter_summary": "Samajwadi Party leader Akhilesh Yadav responded to Rahul Gandhi's recent 'gaddar' remarks by stating that circumstances dictate political actions. The comments came amid escalating war-of-words between opposition allies regarding cross-voting and ideological firmness against political opponents.", "deep_dive_audio_script": "Samajwadi Party leader Akhilesh Yadav weighed in on Rahul Gandhi controversial traitor remarks by declaring that there is no villain greater than circumstances. The exchange highlights deepening friction within opposition ranks over political loyalty and resistance strategies. Meanwhile, youth factions have intensified verbal campaigns as party leaders draw distinct lines ahead of upcoming electoral battles.", "source_name": "The Indian Express", "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdTR0Qll6QmtBdzdJZmVpWU4tSEFqWFEzNEswSXRiQi1qdGR5MXg0d3FuRUpFNmxoeFVIb1BMa2VXa3RlcEdrZ3dzR2VjTzA5b0Y2aVBfYkRNQ3FXWUpYV0lWZ0FqdjZzM0tMTmtPakZfU3ZldVJLbDBlWUIxMXhMc1YycnJhWHJTVmd1MEFxQXJBRlNfdzVXOTYwOWtnazJJeUhBTnFtcEw2TjdPLW5SQXhYU0NCUm45dHVEQ2hyNWhjTzhuMjZMWXdZd9IB0gFBVV95cUxOQmRzVHloendRcFFkODA3S2RRWDg0Um5JWjFnTm41Wk9LeWl5OU40UU9rX0pSUmVwMmM3NEhkbFJOT3JVTmFINW1BVlBaeXltM1l4QVdLTWFTY2NlZENodVI4dy1BZGwzYVdZTk9GT3czR2o5NmhWeWIwRnJ2NXVMb1FsOEFTUWIxYXlCZElJS3VyVG1BVzk4dTJMZzg1cTNITFgxQm1kVHBPUkdSN2lVNTFXZmptaTV2aFFTZTByZHNNX3hjeG9XZm9WalJQRVNIV3c?oc=5", "image_url": null}, {"id": 7, "slot": "Morning", "category": "Hot Topic", "headline": "Magnitude 4.8 quake jolts Himachal's Kangra, tremors felt in Chamba and Chandigarh - India Today", "newsletter_summary": "An earthquake measuring 4.8 on the Richter scale struck Himachal Pradesh's Kangra district, triggering widespread panic among residents. Strong tremors were felt across Chamba, Dharamshala, and as far south as Chandigarh, though no immediate damage or casualties were reported.", "deep_dive_audio_script": "A moderate earthquake measuring four point eight on the Richter scale jolted Himachal Pradesh's Kangra district, sending panicked residents out into the streets. Tremors were felt strongly across Dharamshala and Chamba, extending all the way down to Chandigarh in neighbouring Punjab. Local disaster management teams initiated surveys to assess potential damages, though no casualties have been reported so far.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZnl1U2t6TXNMZVVxYkFBQUc0MG9aMnhsNXlJY1B4aE0wclYtTUp2TDhpOUNidEp3UlFsbnFnRkdPdGdoVmxJYURZSVBpLUJESnVLY0dTY2hPUHFrYl9OVzlGbFlBNW84ZWtaWWRhSUlFcU5YeUtZY3hMN254TF8wLXZmSDF1R08wM3JjSlFJbkhMRjhUUWlIMXdLWWlfbXgwcnQ4bVFsTTRrZWx5b1QzendpSTJzVzVyUGl1OHp6bkF0clFXZVRaeE1NZjFrdW9XbXRWbWVJa25QQzNiZFBTQ2hrbzMyZ9IB6wFBVV95cUxNd0pHQU5jYno3UE9LVU90LU1pQi1jekt0TlZRWG03SzFPaDZEaXFxeEZFV2ZFcmdISUd0T3k2YW5sc0FkdzEtNk5RbG50VWhVaEtLd1FDZUZMQVVhQ2JKbmR3MFFHbS1IRUpYbHZjdmhFa3ltbzN5OVZibVM5ckhKSTd5NXd3anh2eXZ0VW9wdkpvNXlsSFUtVXN1d1Fzc3pQQkJTUEFCMW9faldUNkxWMTF1MXI3TnI0TnZPYlRvcVFLSl9veVNnUVdpN25ET0NsOERncFhKcncwaGw1M3RWVDBXdG44QXlxNlRZ?oc=5", "image_url": null}, {"id": 8, "slot": "Morning", "category": "Hot Topic", "headline": "‘Had a warm conversation’: PM Modi speaks to Nepal's Balen Shah, says both sides committed to strengthening ties | India News - Hindustan Times", "newsletter_summary": "Prime Minister Narendra Modi held a phone conversation with Nepal's Prime Minister Balendra Shah to review bilateral cooperation. Both leaders reaffirmed their commitment to taking bilateral ties to new heights, discussing regional development, cricket diplomacy, and agreement implementations.", "deep_dive_audio_script": "Prime Minister Narendra Modi engaged in a warm telephone conversation with Nepal Prime Minister Balendra Shah to review key areas of bilateral cooperation. The two leaders discussed the smooth implementation of ongoing economic agreements and even touched upon cricket diplomacy. Both sides emphasized their mutual commitment to elevating bilateral ties to new heights.", "source_name": "Hindustan Times", "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYTlxbVV3bmNZQWpPWE1rNXdlOTlBbEYwRzUyVlpWb2JOTzNWQzl4UElQanJIdkhaV2JvbmhLeE9qcmxDX1BDSGVQTURERE91Q2lFbG9rV1diWG0zcEpOQXFUWlpPMWttaGRyR0VPc3VXczh6bUE5U25aM0dtZWVFNHZjLWQ4dE9keXk1WHdtR0U0X1FuWFNxTDVZV2xDd094MC03VFJzMElOcXlBQU9kS19BOGZpOG1KRVFsamNGWUtCcFljLW1wVjZoWS15dWo2R3Nzcmx1S0UyUExMZmtLdU11c3lpY1FHYTJjV2VHS3htVHVIR3JRQjdqRWFHcU3SAYQCQVVfeXFMT1RSZWE1RFJCS0ttWXhLam5uM2d3R3VjRmE0NkM2ZUVmcFBUbW4tYUlINTYzczNXdWc1RWozdFJabkxSYkhfZVExN1o0TkVlbVdWZE5qVmVTdzE2d2FOWkxVbm4zWFNEdFBjeVc3Ujlmd1YxWXpDMWJaMzllY3VyT01OelFfcGRIdnFGUk5WTkh1OV8zTGp3NXNnWFp6Q3NLUFowRnJMUU9TVXRHaFotOHJFV2lGWExfZW94QVpFQjUxM3VBaWFfWnZJaXJMNElJRnZQaktSVHNoVzExOVdoeTEwa0pkc0xtUjVTdUc3dXhyelcwQ2V2UkZRNnZQRmxMSUlsVk0?oc=5", "image_url": null}, {"id": 9, "slot": "Morning", "category": "Hot Topic", "headline": "1.5-Hour Standoff, Then Gunfire: Why Singapore Police Shot Indian Bus Driver - NDTV", "newsletter_summary": "Singapore police fatally shot an Indian bus driver following an expressway rampage that left twenty-one people injured. The dramatic incident concluded after a tense one-and-a-half-hour standoff, with authorities emphasizing that public safety remained the primary operational priority.", "deep_dive_audio_script": "Singapore law enforcement officers fatally shot an Indian bus driver following a dramatic expressway rampage that injured twenty one people. The high-stress incident culminated after a tense one and a half hour standoff on major transit routes. Authorities defended the lethal action by stressing that public safety and neutralizing immediate threats to citizens remained their utmost priority.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdks0RmNpRmIwc2t2LVkwMmJvS19yRGZiT2dKdE5lZUFqcTNIYjV1cnd2VHBaV05BXzY3MVVBUll4aUo3Z0gxSGlLa3JEMEdHeS05aENFQ1pDQlVQZTZwYnZUZk9KZTB4V0ZEN0k3TU10RWs2Qk9KRkYwYVBlRm1zcVJpZTVEZGZwb1djM0Q5cjRWUmFHSkJRTFpRaGplMkpJc20tdHVwOVZvRDhkS1ozb2NObWRQUdIBvgFBVV95cUxPOHZqbFlmeVBuNFQySTk1QmxkNy1Oa0JzQmNwWkEyRV9ROHBqSFV3Z0tDREpRYk10MlFfS01oWFhQcXZYaXFOT2FOaXdETjRmYnZFaHJrY05LR3NKXzRTeVJjUGtQbzZzRURUdXhWOENhUjQ3dVFKVms4cWNHR3dFY3A1ck9DTTlWUE96czhIVlRvY2tKcjgxRWZPSVhqQl96LUFWdjlIZHpKZmxHNHhmWlBXbVotamlTVm9fb0FR?oc=5", "image_url": null}, {"id": 10, "slot": "Morning", "category": "Hot Topic", "headline": "Trump: Will Figure Out Cuba Plan Within A Few Weeks - NBC - Forex Factory", "newsletter_summary": "US President Donald Trump announced that his administration will finalize a comprehensive policy regarding Cuba within the coming weeks. The statement follows increased military planning, regional pressure campaigns, and the deployment of marines to Guantanamo Bay for training exercises.", "deep_dive_audio_script": "United States President Donald Trump announced that his administration will finalize a definitive strategy regarding Cuba within the coming weeks. This diplomatic and military review coincides with stepped-up US planning for potential strikes and recent deployments of marines to Guantanamo Bay for tactical training exercises. Observers note that Havana faces mounting pressure amidst shifting regional dynamics.", "source_name": "Forex Factory", "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFhseUxvTVZySkFFQ1puY29zbmtvZnAwYUw2bGNXaUJETVQ5QmVlZmRyX3p6Q0RLWk1aR3Y3ZzkybkJWWk5QU2N6Ul8wdmdycHBmdnFweDVaaDc3SGxINHh5S1Yxd290ZElBZ2h1OTZlVTdRbDF4NkxvSG5nRER4cjk1dy1WT1RzLVHSAY8BQVVfeXFMUDl1bFByZE1wZVB3NWhxRmt3UWktUl9MMFI2dHJGQ1laSEdicjdWb21RYldNWjdfamVlYVE2aFlsR2RtWDNtcGEyaTlBa3V4N2VyMzVXVUx5R3FwOHdBbm1nRlpCVWVMWkhzblZwQk5URUl5WlpuNHNYMHlwNTZEekpqUTRIaGFiWUx4WkVaNWc?oc=5", "image_url": null}, {"id": 11, "slot": "Morning", "category": "Hot Topic", "headline": "Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile - Gulf News", "newsletter_summary": "US President Trump issued a severe Christmas warning to Iran regarding potential military strikes if regional aggression continues. Meanwhile, air defense systems in Saudi Arabia successfully intercepted a ballistic missile launched by Houthi rebels.", "deep_dive_audio_script": "United States President Donald Trump issued a severe holiday warning to Iran, stating that further aggression would invite devastating military strikes. The warning came as security forces across the Middle East remain on high alert following maritime attacks near Oman and the successful interception of a Houthi ballistic missile by Saudi air defenses.", "source_name": "Gulf News", "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVHJXVW40TUhxUXlEWk40X1A2S1gtbkd0RVVyS2xLUXUxS2FiY0htM1pZTzJoQ05LQkkzUnQ3TEVkc3FfNElnSF9RaS1hQW8xbkZ1a0JmTGtpNHA3VXcwcWlvRm1pYUd5aWRTd3dtcXo1cVFaVS14YXBfN3N0dG03d3R6engzTXJvT19NLXVJMDhVc2thZ2YwZFVWT2VrZ3dETHR5aVItdHRJOVpUdU0xcEFITlc1bHUySkNKVzh6ZU5wZklKUXFfZ1dIWUNHRGcxZkFwOGRCdDnSAesBQVVfeXFMTWJ4RWRpNUkwUFd2LS1VcHpLcVM4SUNoNm5lTVFNeWR2Ymw5X25jdmZzd2VEbUY4bGpJZlJFVDJuZUFsZUVMd1Q0ajFzaDZPQ0s0Qk5kZHdPZmVYcnppRW1LVC1OUklrclhaV1czTGFlOVR4VGQ4N2VtdV82bHNHNTZuYmNKNVRXYWNsbnhhdkFLRmxXeEJtS2h4ODljMy1sUV9MQmVzZWdGWHZLWnZhTVIxdlNucWxPeVVySnp6bHg0cFdVdUk0MEtnMmFydzFfNHZhd0hUaTJrU3JtcFo1c2RaeldOTG9qUUlNSQ?oc=5", "image_url": null}, {"id": 12, "slot": "Morning", "category": "Finance & Markets", "headline": "Banking cyberattacks mount as BoI, CSB Bank report security breaches - The Hindu", "newsletter_summary": "Bank of India and CSB Bank reported cyber incidents and unauthorized customer transactions, prompting temporary digital banking suspensions. The security breaches highlight mounting cyber threats facing India's financial institutions as regulatory bodies urge enhanced consumer protection campaigns.", "deep_dive_audio_script": "India's banking sector faced fresh cyber security challenges as both Bank of India and CSB Bank reported security breaches and unauthorized transactions. Bank of India temporarily suspended digital fund transfers and online banking services as a precautionary measure. Regulatory bodies have subsequently intensified scrutiny and urged financial institutions to ramp up consumer safety campaigns against rising digital fraud.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcllWUERWX2JvbW9XMkNPN2JFbW53a2VVaG9uQmE4S2xPR2xhQzY5ODY1b040MFdnNGs3UFVJcWZ3cUVvNlh4OGc4TklzVG9mM2g2WHVsWVE1MjRRbVR1TjE1T0ZqV1Q1VURZS09vUjFfWWVaOUwzUU03anJiWDVZY3A4c3RscHBydFhsV0w3UWRWZjVHVFkybXROSE9Od2FSSkdWQzczWnU4b3dhY2EzOHRRRG50R042LWZvblBn0gHEAUFVX3lxTE9lOGZMVFA3RlFEOEVuUlNnUERGemJxWmcxdUctTVhYcTR4S2VJQlUxeVd2UW02dlRnU1lDRHIwTkM1MGkzRi1yUXNDSkFoUmlTYjhpTGp5VTB5blppeWdLOXl1WTNha0pJM2pJeGhEVy1zZUxFRThDRURPdktBenl1aUkxMmpPdWZjLVNjRU5hWjBfaG83dmVPY2tfUUxFbFFyVld3a2hObUxuWWZZRE1GTERva05qQmtmdkgtbGhBV2tzN1I?oc=5", "image_url": null}, {"id": 13, "slot": "Morning", "category": "Tech & AI", "headline": "MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards - Moneycontrol.com", "newsletter_summary": "The Ministry of Electronics and Information Technology released a consultation paper rejecting blanket artificial intelligence regulations in favor of fostering innovation. The proposed framework focuses on mandatory safety tests and lifecycle accountability rather than rigid statutory restrictions.", "deep_dive_audio_script": "The Ministry of Electronics and Information Technology released a draft framework that explicitly rejects blanket artificial intelligence regulations in India. Instead, the policy prioritizes domestic technological innovation while embedding lifecycle accountability and mandatory safety evaluations for advanced AI models before public release. Industry experts welcomed the balanced approach between encouraging growth and ensuring consumer protection.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQVF3R214ZE9kMUVpajVaTUw0LXFzYUhfWGNDN1BJckV4eU56VFpFX1NlSnZROUlnQ2FTQWtWMzZjNDhuT29NT2wyTlhPZ0lpOWs0eVp1bVc1ZkI4SDloaTdKNWIyRzdhb01DTXZrRGVzbnh5Wnp6bzJiTEtacEltN2lKc0ppLUNXR2lTNWwweU44clpHNC1KVmN6OHlRdHduVEpvN1BoZ2hOUzJ1WXlNQ0dQWExHU1BXU2R5WUNfa1BULXhGVDI1bHZSSUptV2tQNEViNGlIbTh2RXgwVFZNX2FySk5BOG51SV95cGFpYmpLQdIB9wFBVV95cUxOZWM5bGtoNEJHOHlfM3NoeVdSMkQ5c25mdjFRM2N1bnMtR2pLdDg1bjNyWW53bmFjTS0xNDBuYmFDTXdlVXljSlRNd3dVaFlJdHVHbk1GTUs2U2Z0V1d4Sm5lejFjTWlTYnVZZVdRZFBYQmlLUkdtQW1ja2c4X2Vqb2ZiVnJhdHo4Um14eGozdmI3ZEVqS0xYdXF1Y29kdVByaDh0SW9raHJhN1QtX180WEdwbUVCVUtzQVJrS2pLeGZKSHNIOTZtcWZuSFYyUkxGR2FDSTE5N3ZzVFh1aklMTVR6eXF6VjlKTENQX0JuLWIxSnJTVEtN?oc=5", "image_url": null}, {"id": 14, "slot": "Morning", "category": "Finance & Markets", "headline": "RBI bars exclusivity in cross-border remittances, allows UPI, cards to be linked to FASTags - Moneycontrol.com", "newsletter_summary": "The Reserve Bank of India prohibited exclusivity clauses in cross-border remittance partnerships to enhance market competition. Additionally, the central bank permitted users to link UPI accounts and debit cards directly to FASTag wallets for streamlined toll payments.", "deep_dive_audio_script": "The Reserve Bank of India introduced major reforms by barring exclusivity arrangements in cross-border payment partnerships to encourage healthy market competition. In a separate customer-friendly move, the central bank authorized the linking of UPI handles and card instruments directly to FASTag toll wallets. These regulatory updates aim to simplify digital transactions and reduce friction for everyday consumers.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZllfSDljSlJYeFB0b0xMU050TVFlVmh4V2VScW9NWXBSUmMtSFMzUTgyd1B1REtIWFJWMXlGMG1qN1pmOHpZZXZ5SE9pOGU0SWtULUlOZ0gyMzdCeWc2RFRrWE9LUFZabVFvdkFnbzdjVERURDE0cUVxSEI3YVkwWFZKZk14NUcwT3lfLWJuZG0tUm5MRTQ5Y1dCYmpmMlV2TXFPX1B6NXFKNnRZRjI0THoyRlpyNWk5NjFGQlgybHY4bzNSa3dnZEJnb1M5X1IzOFdkSHV5MjFfR3ZUclU1YkZfRmJRUGPSAewBQVVfeXFMTXNrekdwSkNkN2JWTGpicVdYdEhLOG04ZzFmQ0lZVzVCeV9Gb19xdWo5WWxmTGxMaWM1S25ZdmlVNk1ySUQ3bzFHUUlIWUdLR0xYLWgxWUZXY2FHN3Y2eG1SM0tXTHg0Mnl0dUNsbDNiRWZzZ1pvTmRublg5Q1ZoYVpsRDByUW5td1FpcTJ2TkxhdFlQZjFqdzhBZDYtY3FzcHBPWUUwU3l1OUQ5OWJhYVdPRGpRV2ZOY0tNaUxzclgtNTg2blI4Sk15azFGaGpTWDRnOE9YQ2RsM1dBdFpWRG5LTmFscWlkY192ekY?oc=5", "image_url": null}, {"id": 15, "slot": "Morning", "category": "Hot Topic", "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters", "newsletter_summary": "Pope Leo XIV used his Christmas Eve address to call for international solidarity and peace amidst geopolitical conflicts. The pontiff stressed that humanity must overcome division and find wonder in compassion during troubled times.", "deep_dive_audio_script": "In his Christmas Eve address, Pope Leo XIV appealed directly for international unity to heal a deeply complicated world. Speaking to global followers, the pontiff emphasized that compassion and human solidarity must triumph over geopolitical divisions. The message resonated powerfully across international diplomatic circles as holiday services unfolded globally.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5", "image_url": null}, {"id": 16, "slot": "Morning", "category": "Hot Topic", "headline": "India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time - The Hindu", "newsletter_summary": "India expressed strong support for Catherine Pollard following her appointment as interim UN chief while criticizing the Security Council's leadership deadlock. New Delhi lambasted the diplomatic failure that prevented the timely selection of a permanent successor to outgoing Secretary-General António Guterres.", "deep_dive_audio_script": "India voiced strong diplomatic support for Catherine Pollard upon her swearing-in as interim United Nations chief. At the same time, New Delhi issued a sharp critique of the United Nations Security Council over its historic failure to select a permanent leader in time. Indian delegates emphasized that leadership deadlocks undermine multilateral efficacy during critical global crises.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTHhaSnpyXzF0OHo4MVN4V0JkZU5tbTlmNi1oVWZvTjlSX21jYld4bUJ6Q1loaFpBLXBqbEJ5amVjVi1CakpsVGxiV2VCVWQzaTB5ZXNldE9PS0hOUm81MGd1cWFrNEszeXVrdVRRWFNLQ1FOdGJFckU3YWgxTUJkTzA0VF9sN2xZSkhicFpIUC04Y2wtdURSZlVWc0ExNEpNdlhTdmhzVWRKQmVMOVgtME1KX0FMcUtRMXpDdGFQZWtZWnQ1ZkJBdzJ4OTF1MDNjVFkzZU1LUWZiaVBlTkpGLXdrNV9jZlMtRkpKdXg2eklxSm1BeHc?oc=5", "image_url": null}, {"id": 17, "slot": "Morning", "category": "Hot Topic", "headline": "Christmas Eve chaos in US: Flooding, power cuts and 5,000 flights disrupted - The Times of India", "newsletter_summary": "A severe winter storm disrupted Christmas Eve celebrations across the United States, causing widespread flooding and cutting power to over 250,000 homes. Airlines cancelled more than 5,000 flights nationwide, stranding millions of holiday travelers ahead of the weekend.", "deep_dive_audio_script": "A violent winter storm wreaked havoc across the United States on Christmas Eve, triggering severe coastal flooding and leaving over two hundred fifty thousand homes without power. Transportation networks suffered immensely with more than five thousand flights disrupted nationwide. Millions of holiday travelers faced grueling cancellations and delays across major northeastern airports.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcW1pLTZJRXdnOUp5WDdNN0tuSHBZVDhickhGUl9ZemlWbW8xMzI3ZGJKNjBEM0pkT0FrdFRoZk1tNlRFLWp3Sk9RLWIxR04zN0sxSm1zUnZET29mU1JpWXBtc0dyZjZPVkpnQmJGWGtZZXVKSUdoVlRqSjJXNmM3NEEteWdkbVh6X2lMeVVOaTd1dDl5Zmc1V1JCXzFmaGRWUEVFdFNObFkxY2ZIM2ZDMXBsY3pSYURVWDRSX3B5eXJkZm1nby16LWlzYTU0V3RZallFdlBGMFZCb1BnZ3JoXw?oc=5", "image_url": null}, {"id": 18, "slot": "Morning", "category": "Hot Topic", "headline": "Afghanistan Says 60 Killed In Retaliatory Strikes On Pakistan - NDTV", "newsletter_summary": "Afghan authorities claimed that sixty individuals were killed during retaliatory military strikes conducted near the border with Pakistan. The cross-border violence follows earlier deadly airstrikes in Paktika, while Islamabad dismissed Afghan claims as unfounded.", "deep_dive_audio_script": "Afghan officials reported that sixty people were killed in retaliatory cross-border military strikes directed against Pakistan. The exchange follows a severe escalation of violence and deadly airstrikes in border provinces like Paktika. Islamabad strongly rejected the Afghan Taliban casualty claims while diplomatic tensions between the neighbouring nations continue to mount.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFpIS2MzOWo4ODJwOVhoX1hQRm9kN0dlbFFNUFRwM2tRMTBRSDBPa2IxdDhJWF9ha1MtYXl1Q3BGYWI2bG0xQVNQT0xiZkxuUnUxVlJqczV4Z2FrU1ZYWXp3X0dhcUJOWnhHSklNQW0wbWFpWmgwbld6OFRUclJ1Y3p0ZHcxRndqdU5BUkFfSUU5SFhETTMwcG9Mb0ZsZ0l1S1ptOWNwcGFVelnSAbMBQVVfeXFMTU1SMlhHY1kxNzB1T3A1UWw1NU81TW5vWU9UM3A1OEZEeTh1Qjc3c1JZTGxwYkVxSVAxbHJocF8tR3hTTUFjNXdnQkc3anFMaG1rSFJ6akxIYWFwSmh5eDFsQzllYmJ4UFVmV1huSzk5dHQwMlZHWHpvTFRLa2dSN2p6TjVKa2FOQW1fRGdXZDhUcGdOQmtCbHh3VnRSZHhmWllyeVhfQTVZX3VCY2NWbTRmS1k?oc=5", "image_url": null}, {"id": 19, "slot": "Morning", "category": "Hot Topic", "headline": "As Hasina eyes Dec 27 return, Bangladesh’s fighter jet deal with China puts India on edge - Deccan Herald", "newsletter_summary": "Bangladesh finalized an acquisition deal for Chinese J-10CE fighter jets just as former leader Sheikh Hasina announced plans to return on December 27. The military procurement has raised strategic concerns in New Delhi regarding regional security balances.", "deep_dive_audio_script": "Bangladesh signed a major defense acquisition deal with China to purchase twenty J-10CE fighter jets, raising strategic concerns in New Delhi. The military procurement coincides with reports that former Prime Minister Sheikh Hasina is eyeing a political return by December twenty seventh. Analysts suggest the development signals shifting geopolitical alignments across South Asia.", "source_name": "Deccan Herald", "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUt1WjFxcy1GdXZ0X20yUjNhd1hCUjRBUDFrUldzM1VQc0NMX3pvNlVzdldCRGdkbHFsOVlheVZkUEtXXzAwWUllRmNSQldBV3pKYXRqdTlaSjFLcWZVcWtheE5DNllxQ0JpLVNIYVowRm1lWGdSWi1VbmxaRUZHZ0d0Q2lfNVo1UDllYmx0NHoyZElucHZaV1dDWWdsVlJvSHF1M3pyRjU4UGhtbndFSExSUHN5NnVBSnBBdmFQQWFWeXZ4RXBsbzU2Q0M1TEM2?oc=5", "image_url": null}, {"id": 20, "slot": "Morning", "category": "Hot Topic", "headline": "El Nino fueled mudslides kill dozens in Peru trigger national emergencies across eastern South America - DW.com", "newsletter_summary": "El Nino-induced torrential rains triggered catastrophic mudslides in Peru, claiming over sixty lives and leaving dozens missing. The extreme weather events prompted governments across eastern South America to declare widespread national emergencies.", "deep_dive_audio_script": "Severe El Nino fueled torrential rains triggered massive mudslides across Peru, pushing the death toll past sixty victims with dozens still missing. Emergency rescue teams continue scouring debris-choked ravines in southern provinces as extreme weather conditions batter the region. Consequently, governments across eastern South America have declared national emergencies to manage the unfolding humanitarian crisis.", "source_name": "DW.com", "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVF0bUxfbnMzQ2R3Mjk0bkp6a0hfVk1WWGZ5eHRlOVBTUDBJNGFhZ1MzN1hRTDJVQll6dHJJcUM0dUF2T3VMLWJaNHhtakROV0k2LWlwNXdPaENhMGhRRG1BMVU5eXFCYld6M0xrZU05Q3lOQVY2ZHhJdVBvR2xia1VQRdIBgwFBVV95cUxOODc1TkxDejV2SkdZZjhvczhob2djOXdSNkE1UVNXb3V2Q0NZenUtcFB1RWw3eTUxRDF3UTJYQ000TWYwbWtBdy16VUNtTWxFeFoxNUsxc3kxZjFfVWd1NHlESW5kSmxQZWpqTXgwRWRGeHhMdkZLOWdfV3NWdVdtSUpaTQ?oc=5", "image_url": null}, {"id": 21, "slot": "Morning", "category": "World", "headline": "Bessent: IRGC is lying when it claims tankers are hitting mines in Hormuz. The Strait is open for all except the IRGC - Forex Factory", "newsletter_summary": "United States officials have strongly rejected Iranian assertions that commercial tankers are striking underwater mines in the Strait of Hormuz. Authorities emphasized that the vital waterway remains fully open to all international traffic except for vessels linked to the Islamic Revolutionary Guard Corps.", "deep_dive_audio_script": "Tensions in the vital shipping lanes of West Asia have escalated further as United States officials directly challenged claims made by the Islamic Revolutionary Guard Corps regarding underwater mines in the Strait of Hormuz. Washington maintains that the critical maritime corridor is completely open for normal commercial navigation, while accusing Iranian authorities of spreading misinformation. This diplomatic sparring comes against the backdrop of heightened security protocols and rising insurance premiums for global energy carriers operating in the Persian Gulf region. Industry observers note that maintaining unrestricted access to the strait is vital for global petroleum distribution, as any sustained disruption threatens international crude supplies and prompts immediate market volatility. Governments and naval coalitions continue monitoring the situation closely to ensure commercial shipping remains protected from escalating regional flashpoints.", "source_name": "Forex Factory", "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSTZRRjk5cjRxSHZnMWtsNjV0TjUtOE9XczRNQ3NFaHN0RG9ZOG1JODBXUXpVSkw3Q2ktcUhDbGtCS3BJOHhrZjBhLVhJNlVobnVKb0MwdmhyQmgxT1hvLVZ0SmsyZ2hsaTNDZFhLdDNRd2tBVzJUX3gtU0wxR2xCQzdEX05KaTFBRmFiX0VVWdIBlAFBVV95cUxNUlY3ZWFRVWFqcUdTR1FfZmZXdzgtMlVTYVNpUmxFRzQxdUVhNndaM1ZMX21zWVcwbDJ0OUF0bnkyelVYWnN4clRoVUZqM1RlM0d3MmZzSlY5UHBkbTFYVENhRUZkZnYtZmpBcms3dzlmT29uLWh0UkFWcHF2UGQxNnVYX21idjc2cy1hUGxKdDNKQUJa?oc=5", "image_url": null}, {"id": 22, "slot": "Morning", "category": "World", "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports - Al Jazeera", "newsletter_summary": "Recent drone strikes targeting three oil tankers near Iraq's Basra port have forced the government to temporarily halt petroleum exports. The attacks generated more than seven hundred million dollars in structural and operational damage, impacting global energy supply chains and putting international seafarers at risk.", "deep_dive_audio_script": "Energy markets faced severe shocks following a series of coordinated drone strikes directed at multiple oil tankers positioned near the Iraqi port of Basra. The violent incidents have caused upwards of seven hundred million dollars in cumulative damage to port infrastructure and shipping assets, prompting Baghdad to completely suspend oil exports as a safety precaution. Several maritime vessels involving international crew members, including Indian seafarers, were impacted by flying projectiles during the assaults, though prompt emergency responses helped prevent significant loss of life. Analysts point out that this sudden halt in Iraqi exports places additional strain on Middle Eastern energy networks at a time when global demand remains robust. Authorities are conducting thorough security sweeps across regional ports before authorizing any resumption of normal shipping operations.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2JSX0NmMnRJbUF5T0ZPUm5haURWMVRfVTY2dGV1SFByYUlsSFJpSUJKdDI2RDlzNW5ncVBUOTg5ODVGbW9fNFkwZnJ4THBhcnMxWTR6OVJMenpLQ0V4bXNQYVJxc1B3OFZyeGhvb3dqWkdRVjY4VlZ1UDdXalY3QnF3Z0xnN0hZT2VHYlJkNGw4WERSMkppYlN1Y0Z6UXRFUXRsVGZWQlZFWmpsYlVkR0ItX3TSAboBQVVfeXFMTWVDSG1sUkZGM3ItSEZwcTZGVFo4dEdIV3ZNRmpZc0QtWVpkVWZ3RGlzcklYcVk5cWh2ejVaSmVPVVh1ZVRjTllodEVlaHA1MTVCOW1wWVZvOHBxUUZEcEVXV1NZTnFRQWZiWHBmeVdYM3ctb1JodmxlSlFzc0tyNGtBclA4eHVudzJzd1ZjT3JETF9DT0F3aDBMcUJ5TWpDSnZPbWd2bF9PVU5DVU9xU29SODd6XzRuYzJB?oc=5", "image_url": null}, {"id": 23, "slot": "Morning", "category": "Crime & Justice", "headline": "\"Nightmare Of Adult Children\": Indian Man Scams Elderly Woman From Inside US Jail - NDTV", "newsletter_summary": "An Indian national currently serving time in a United States federal correctional facility has been convicted again for orchestrating an elder fraud scam. Using contraband communication devices inside prison, the perpetrator targeted vulnerable elderly victims and collected approximately eight hundred thousand dollars in illicit funds.", "deep_dive_audio_script": "Federal authorities in the United States have secured another conviction against an Indian national who operated a sophisticated financial fraud scheme targeting elderly citizens directly from inside a prison facility. Utilizing smuggled communication contraband, the perpetrator deceived vulnerable victims into surrendering funds under false pretenses, amassing roughly eight hundred thousand dollars in illicit cash proceeds. Legal experts and investigators highlighted the immense challenges posed by inmates maintaining external criminal networks despite incarceration. The court handed down a strict supplementary sentence to address the severity of the offense and deter similar contraband-enabled enterprises within correctional institutions. Support groups for families of elderly victims continue advocating for enhanced monitoring systems to protect vulnerable populations from sophisticated cross-border cyber and telephone scams.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkJfNnVOYmFndXQ1aEVxYXJ1OGxEYW8wclVxQ0JMaGZQbDV0QzVyQmRRNTJWNDZYLTcwZXQwMWQ1elpYUjIzUzI1Z1JKVi0wY1RNTGJyRkl3ZXhldHJQLTRtZ0RpSG5aZlJhY01wQXNscjBsRnFBMldYT1ZuLTM2ZEFOV3ZMUy1nS2dsOGhPV0R6b0hYYmtla0NwbGhHXzRlYXdVMTJmMmU5QWdfM3FpT2ZzV2hFZjM3OFRF0gHDAUFVX3lxTE0wdmNlZVhnbzZ2LTRKczI4VGpyc0dKUWd2aEh1U1NSLVZTZnBjdjdWeElUVkZLdHdyeElEMnFueUVqTlBSZU8tSEhTaFhXU1J6NE4weG5uVWNRTkdvNWwyODdob1Rib0hjS05pZTN1X3M1dG9ZNmt3SVEzdDJYOHpTbkZaT3hpN1ZvS2hfQmktM3Q4NERLYjAyZ1QwSkEwaTAxTHBnN0tVd0hubVJ4NXlIeHEwUEo3YjVQMmxHc1JVODVGVQ?oc=5", "image_url": null}, {"id": 24, "slot": "Morning", "category": "Environment", "headline": "South America battles deadly floods as El Niño threatens more heavy rain - Reuters", "newsletter_summary": "Severe weather systems and torrential downpours have triggered deadly floods and widespread landslides across multiple South American countries. Amid ongoing climate pressures driven by El Nino, emergency responders successfully rescued twenty-six miners who were trapped underground in a flooded Bolivian gold mine for two days.", "deep_dive_audio_script": "Communities across South America are facing widespread devastation as torrential rainfall triggers severe flooding and catastrophic landslides throughout the region. Climate scientists attribute the intensified weather anomalies to ongoing El Nino conditions, which continue to threaten vulnerable populations with prolonged heavy precipitation and swollen river basins. In Bolivia, emergency rescue teams achieved a major breakthrough by successfully extracting twenty-six miners who remained trapped underground for forty-eight hours following a sudden mine inundation. Local disaster management agencies remain on high alert as saturated soils increase the risk of further structural collapses and community displacement. International relief organizations are coordinating efforts to deliver clean water, medical supplies, and temporary shelter to families affected by the unfolding climate emergency.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdENIZ3pjdVBTMmM1N2J5VUdkcXNxZWxTYlFvX3VWV3JuX1FSbTd1TndtWFNGRFVXcHEyaXRLZlRfS3pOMTlDYllxWkpaRlhKbTZCeXNheXowa3ppT1E3UTduSTZaS01Vd2EyYnNaa2dtVjB1WS1SZEJIQko0RTlMNnowS21QTDRZS3FveEFsRnhPUnFPSDBlVjcwWnozNzEwTmZfdjFHTkNpWkFSbVFfajlUdkg3d3V2amppcjJ3U25EdDQ?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
