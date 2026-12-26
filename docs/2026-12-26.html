@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 26, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>Sheikh Hasina to return to Bangladesh on December 28: Awami League - The Hindu</span> <span>•</span> <span>Rahul Gandhi repeats ‘traitor’ remark against opposition leaders who backed BJP - The News Minute</span> <span>•</span> <span>Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News</span> <span>•</span> <span>India Plans New Rules For WhatsApp, VPNs And AI: Here&#x27;s What May Change - NDTV</span> <span>•</span> <span>Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau - Al Jazeera</span> <span>•</span> <span>Punjab polls: Congress announces first list of 51 candidates, names Sukhpal Khaira, Anil Joshi - The Times of India</span> <span>•</span> <span>‘Testament to peace’: Amit Shah says no CRPF jawan killed in 2026, first in nearly 40 years - The Times of India</span> <span>•</span> <span>UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder - NDTV</span> <span>•</span> <span>Bachao, bachao: On cam, Bhopal man dragged for 4 km by car after spilled tea dispute - India Today</span> <span>•</span> <span>US Slams Maldives Over Christmas Ban, Warns American Tourists - NDTV</span> <span>•</span> <span>US-Iran War: 2 more oil tankers catch fire after hitting mines near Hormuz, says IRGC - The Indian Express</span> <span>•</span> <span>&quot;Such reckless actions are completely unacceptable&quot;: EU Commission Chief Ursula von der Leyen condemns Finnish airspace violation - ANI News</span> <span>•</span> <span>Japan&#x27;s record budget rides tax windfall, but long-term fiscal risks loom - Reuters</span> <span>•</span> <span>Sheikh Hasina to return to Bangladesh on December 28: Awami League - The Hindu</span> <span>•</span> <span>Rahul Gandhi repeats ‘traitor’ remark against opposition leaders who backed BJP - The News Minute</span> <span>•</span> <span>Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News</span> <span>•</span> <span>India Plans New Rules For WhatsApp, VPNs And AI: Here&#x27;s What May Change - NDTV</span> <span>•</span> <span>Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau - Al Jazeera</span> <span>•</span> <span>Punjab polls: Congress announces first list of 51 candidates, names Sukhpal Khaira, Anil Joshi - The Times of India</span> <span>•</span> <span>‘Testament to peace’: Amit Shah says no CRPF jawan killed in 2026, first in nearly 40 years - The Times of India</span> <span>•</span> <span>UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder - NDTV</span> <span>•</span> <span>Bachao, bachao: On cam, Bhopal man dragged for 4 km by car after spilled tea dispute - India Today</span> <span>•</span> <span>US Slams Maldives Over Christmas Ban, Warns American Tourists - NDTV</span> <span>•</span> <span>US-Iran War: 2 more oil tankers catch fire after hitting mines near Hormuz, says IRGC - The Indian Express</span> <span>•</span> <span>&quot;Such reckless actions are completely unacceptable&quot;: EU Commission Chief Ursula von der Leyen condemns Finnish airspace violation - ANI News</span> <span>•</span> <span>Japan&#x27;s record budget rides tax windfall, but long-term fiscal risks loom - Reuters</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 26, 2026 · Morning Desk · 13 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-26.html" selected>2026-12-26</option>
+<option value="2026-12-25.html" >2026-12-25</option>
+<option value="2026-12-24.html" >2026-12-24</option>
+<option value="2026-12-23.html" >2026-12-23</option>
+<option value="2026-12-22.html" >2026-12-22</option>
+<option value="2026-12-21.html" >2026-12-21</option>
+<option value="2026-12-20.html" >2026-12-20</option>
+<option value="2026-12-19.html" >2026-12-19</option>
+<option value="2026-12-18.html" >2026-12-18</option>
+<option value="2026-12-17.html" >2026-12-17</option>
+<option value="2026-12-16.html" >2026-12-16</option>
+<option value="2026-12-15.html" >2026-12-15</option>
+<option value="2026-12-14.html" >2026-12-14</option>
+<option value="2026-12-13.html" >2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Morning briefing covering global conflicts, political rows, digital regulations, and economic updates for December 26, 2026.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-26/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good morning, and welcome to your morning news briefing for December twenty-sixth, two thousand twenty-six. Starting with regional politics, the Awami League announces that ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on December twenty-eighth, drawing sharp condemnation from Dhaka. In Indian national politics, Congress leader Rahul Gandhi has repeated his contentious traitor remark targeting opposition leaders who backed the Bharatiya Janata Party. On the international front, Russia and Ukraine traded heavy accusations of violating a Christmas ceasefire as strikes resumed across the region. In technology policy, India is planning rigorous new rules for messaging platforms like WhatsApp, virtual private networks, and artificial intelligence to curb digital crime and deepfakes. Meanwhile, Al Jazeera has strongly condemned Pakistan&#x27;s move to shut down its Islamabad bureau following coverage of a mine attack in Balochistan. In state electoral news, the Congress party released its first list of fifty-one candidates for upcoming Punjab polls, featuring prominent names like Sukhpal Khaira and Anil Joshi. Union Minister Amit Shah declared that no Central Reserve Police Force personnel were killed in operations throughout two thousand twenty-six, marking a major milestone. In Uttar Pradesh, a man has been arrested for allegedly killing his wife and young son over suspicion of an affair, while in Bhopal, a horrifying incident caught on camera involved a parking worker being dragged four kilometers after a tea dispute. Internationally, the United States slammed the Maldives over a nationwide Christmas ban and warned American tourists. In the Strait of Hormuz, two more oil tankers caught fire following mine strikes, escalating tensions. European Commission Chief Ursula von der Leyen strongly condemned a Finnish airspace violation, and finally, Japan approved a record defense budget driven by tax windfalls amidst lingering fiscal risks.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 13 of 13 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Morning" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Sheikh Hasina to return to Bangladesh on December 28: Awami League - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Sheikh Hasina to return to Bangladesh on December 28: Awami League - The Hindu</h2>
+              <p>The Awami League announced that ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on December twenty-eighth. Dhaka has branded the planned homecoming as deception amid simmering bilateral tensions between New Delhi and the current administration. Hasina faces serious legal charges and a death sentence back home.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_1.mp3" data-audio-title="Story #1: Sheikh Hasina to return to Bangladesh on December 28: Awami League - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTNzWWw0cUtYUnpxX1ZNa0g2UzdETGdVc2QyeWlFOXRla0Y3eVJqbnNpekIzODEwUHBLS1VRdTdPTGRDRWRIVUlsMUwtdjFmN3dBVmdDWmJHdGVNVVpZQ2VHcjU4NWV3TUIzdjlLUWgtMU40Znd3UndnMXdhajlaSGMtSXBfTDRDSlgzMHZ0Mm9sNWhvLVA1VEh2cUs2dEtsZXBZLXhybk1raF9xanJKbmtEMNIBugFBVV95cUxPR2dvYWt0VWk1dUwtelRGdUNBd3JURmI4bE9aWTRSTzl3eW45RlNLWnVIV3I2Yk9DeHE2ZXk1QS1Lbm84V2p5RWJUTndwemdLem51RHjYFRiZUd6bGpJMHZoRkE4VVVPUzZjd2RvQndLaVZDMFFKUlg2dS1zSlg0QkJDYnJ6c1ZkbE1rd01qRjVhVDVlNEx1dGszMy1FVEZGVG5VTkdfZ0ZHQWRMeXRlWEdxcmFrZFVodEE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>The Awami League has officially announced that ousted Bangladeshi Prime Minister Sheikh Hasina intends to return to her home country on December twenty-eighth. This announcement has triggered sharp reactions from Dhaka, which has branded the planned homecoming as an act of deception. Bilateral tensions between India and Bangladesh continue to simmer as Hasina prepares for her journey, despite facing severe legal challenges and a pending death sentence in Dhaka. Political analysts are closely watching how authorities will respond to her arrival, which could dramatically alter the domestic political landscape in Bangladesh just as key transitional reforms are being debated across the nation.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="Hot Topic" data-slot="Morning" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Rahul Gandhi repeats ‘traitor’ remark against opposition leaders who backed BJP - The News Minute" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#2 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The News Minute</div>
+              <h2>Rahul Gandhi repeats ‘traitor’ remark against opposition leaders who backed BJP - The News Minute</h2>
+              <p>Congress leader Rahul Gandhi reiterated his controversial traitor remark directed at opposition figures who chose to support the Bharatiya Janata Party. The statement has sparked intense political debates across party lines, drawing sharp criticism from rivals and mixed reactions from regional allies.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_2.mp3" data-audio-title="Story #2: Rahul Gandhi repeats ‘traitor’ remark against opposition leaders who backed BJP - The News Minute" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNc2t6RVlFTnJyNlVfZlZzZEtUbk9iRzJFdWFFa1VjRDBpd19PYjRjV0toQ3FicEF1dmktV2E2a3JTSnVEamZTOFJlTWh3NzNteFY4RFZxeWtsRkZwSUZrcmJpUHhjaE5WZERLYWJudVdIVGtyOVBHV004bW51Ym5nd1ZfRTRRaXpjWm9sTTNReGZoazNkcnBwYlVPNDExNktJN1hQaW5Mc2Zoako1QU1sSDFR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Congress leader Rahul Gandhi has once again used the contentious term traitor to describe opposition figures who extended support to the ruling Bharatiya Janata Party. The remarks have intensified political friction within opposition circles, prompting defensive responses and counter-arguments from various regional leaders. Critics argue that such harsh rhetoric shrinks the ideological base of the opposition and damages broader coalition-building efforts, while supporters maintain that political accountability remains essential. The ongoing row underscores deepening divisions within the opposition alliance as key state elections draw closer.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="World" data-slot="Morning" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">AP News</div>
+              <h2>Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News</h2>
+              <p>Russia and Ukraine traded mutual accusations of violating a temporary forty-eight-hour Christmas ceasefire as hostilities swiftly resumed. Kyiv reported renewed missile bombardments across major cities, while Moscow insisted its military operations remain on track following the expiration of the truce.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_3.mp3" data-audio-title="Story #3: Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>The fragile forty-eight-hour Christmas ceasefire between Russia and Ukraine has officially come to an end, with both sides trading sharp accusations of truce violations. Moscow and Kyiv blamed each other for launching fresh attacks before and immediately after the holiday window expired. Ukrainian officials reported missile strikes hitting civilian infrastructure, while Russian leadership asserted that military objectives are being successfully met. The breakdown of this seasonal pause dims immediate prospects for substantive peace negotiations, leaving civilians in frontline areas to endure ongoing bombardment.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="India Plans New Rules For WhatsApp, VPNs And AI: Here&#x27;s What May Change - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#4 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>India Plans New Rules For WhatsApp, VPNs And AI: Here&#x27;s What May Change - NDTV</h2>
+              <p>The Indian government has proposed stringent new regulations targeting messaging applications like WhatsApp, virtual private networks, and artificial intelligence technologies. The framework aims to bolster citizen safeguards against deepfakes and digital arrests, while introducing industry-backed compliance funds.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_4.mp3" data-audio-title="Story #4: India Plans New Rules For WhatsApp, VPNs And AI: Here&#x27;s What May Change - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPWC1NWFY4RGJVcHB5YTB5Z2NYaVphd3VGWW9CMEtZSXhBWmpOVDRpcEFsWmo4dFNQQU90dFhQSDFVaDB1RmdzZld5SldNNUdpeUprZDhHSlFac1hvcDR6RW0tTzdDbnhzdm9RTWVvR3VReHZGTDA1N29XZ2tVYVNWN0VSVENXWGtkMXFKb042OUtFbm5wWWtWVXpkOFZFRzJRckhOWVBqYzFCZ2hEckVCRkxR0gG6AUFVX3lxTE5NMUdkUVgxcEtSQmlXRjhmVVFXOVNfTzBFNEtvUE95U2MxQmRJSGZDV215ZjZ4RS0tUG96Sk5FakUxVmQ3SF81ODZESkJfbUdia19HWGhlY1ZHaWYtVlZFRWhLOFMwQnZBV3hGeTdRMi1GbFNqUklrOXAxMndNZkkwNHQtSlFTNzJvYmJ3alU0bnBPTGFXaHV4Nk0tdFpzS0V0YWdzdmRWMnhvOE4xOVcwQ0xBZm5ieFZyQQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>The Indian government has unveiled comprehensive new regulatory proposals aimed at tightening oversight on messaging applications such as WhatsApp, virtual private networks, and artificial intelligence systems. Designed to combat surging cybercrime, digital arrests, and sophisticated deepfakes, the draft rules seek stronger safeguards and platform accountability. Officials have invited public feedback on the framework, which may include industry-backed funds supported by platform levies. Industry stakeholders are reviewing the potential compliance burdens as India moves aggressively to secure its rapidly expanding digital ecosystem.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="Hot Topic" data-slot="Morning" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#5 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau - Al Jazeera</h2>
+              <p>Al Jazeera issued a strong condemnation after Pakistani authorities revoked operating permits and closed its Islamabad bureau. The action followed the network&#x27;s extensive reporting on a major mine attack in Balochistan, which officials cited as regulatory non-compliance.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_5.mp3" data-audio-title="Story #5: Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDQ4VDNBTkw3WGNVU2UzRVpaVHBEbWp6QzNLVVB4M3FZQXNTYk41V0pwT3dNdjRfTHJFV0NXMm9YWVlUNVZsdndiTldjRy1uQnVrZmgzR21Qems1NlU3T0sxcVozZUkyTkM1RVlCMzgyMF9hZTVWdk1iOTdET1d1T2ZlOFkxR3BIZHVST00xRml2QVdNX1dHT2FhQzZsRjRzdTBEcDlWaFAzMjFWQnfSAbMBQVVfeXFMUHZTNmMwcDBDcVJlb3k5LWktNFhhZV9LLVhYeG1melBsbVVSRVRxenFQSDVmV1BRaDhud3hVYUxnS2NYYjJFX0JraXVCb2Y0TU9COGFIdTJWTFFQR2FMZ1ZfZThhbTZLSW94VjVLVl8zVVE0RFhJeFh3V0todHphTE5HRGNHendadHB1X1hjNjNwYnBocGZ6MEdiVVhMMGxWREg3Yy0yaFJURUJlQkhqTF9pb3M?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>Global news network Al Jazeera has issued a strong condemnation following the decision by Pakistani authorities to revoke its operating permits and shut down its Islamabad bureau. The closure came directly on the heels of the network&#x27;s coverage of a deadly mine attack in the restive Balochistan region. Pakistani officials defended the move by citing regulatory non-compliance, but press freedom advocates and media organizations have criticized the action as an attempt to suppress independent reporting on sensitive security issues.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="India" data-slot="Morning" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Punjab polls: Congress announces first list of 51 candidates, names Sukhpal Khaira, Anil Joshi - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Punjab polls: Congress announces first list of 51 candidates, names Sukhpal Khaira, Anil Joshi - The Times of India</h2>
+              <p>The Congress party released its first candidate list featuring fifty-one names for the upcoming Punjab Assembly elections. The selection places strong emphasis on veteran politicians and sitting legislators, including prominent figures like Sukhpal Khaira and Anil Joshi.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_6.mp3" data-audio-title="Story #6: Punjab polls: Congress announces first list of 51 candidates, names Sukhpal Khaira, Anil Joshi - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEZNRGg4aFItQURlUElNVW5NX1BKajBUMmVrbjR1TWt1ZjVodGd1MzViVkZWcm4tTFhCaTBwaGxuU2RfY2pKSW9BVjJVbFFxU2ZKbl9tUGhPYmRLV0lFY3A3YnRCWFNFQ2NoTnVEd05jWEhJU0wwVXQ5WjBMS2VaVkp6WGFYVHB1UGZSVFp0bTI5M0xJY19MNlBLWTJJSFFMU3ZGOHVDb240V205a0xRSHMwd0JpSEZNcFRzSlBwVHgxX3NR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>The Congress party has officially released its inaugural list of fifty-one candidates for the upcoming Punjab Assembly elections, placing significant trust in sitting legislators and seasoned party veterans. Notable names featuring on the ticket include Sukhpal Khaira and Anil Joshi, signaling the party&#x27;s strategic intent to secure key constituencies across the state. With political campaigning gaining momentum, party leaders are finalizing alliance strategies and grassroots outreach programs to counter rival factions in the keenly contested border state.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="India" data-slot="Morning" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘Testament to peace’: Amit Shah says no CRPF jawan killed in 2026, first in nearly 40 years - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>‘Testament to peace’: Amit Shah says no CRPF jawan killed in 2026, first in nearly 40 years - The Times of India</h2>
+              <p>Union Home Minister Amit Shah announced that no CRPF personnel were killed in operational duties throughout two thousand twenty-six. Hailing the milestone as a historic testament to improving internal security, Shah noted it is the first such year in nearly four decades.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_7.mp3" data-audio-title="Story #7: ‘Testament to peace’: Amit Shah says no CRPF jawan killed in 2026, first in nearly 40 years - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUE1tS1A3Sk5DT0k3VEFCcGoyT0xNQWdqMGdTdWRobUxXOGNjUXVyMDE3Z3drNF9Yem5TeUN0R3RJbGhYRFBTSTVkR0k1ZTNGT0hiR0NSRDJJY05aek1xYW9aV0VHcV9OMFdrMC1NUldzYTNDWEMyZFE3enAwcXdZTUJoVXI2a3pRbFo4aEp0T0V4VTNaeHJ5c1RRek9XejFmMDFIdEI5X01XSjUzNTZVR3E5UFY5TWNpUlRxQUdCQm9valg1YWdpWk56TERTVXJnc2NUTm9hejlHUEwwaU5aMURQMFozVnFCcmhv?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>Union Home Minister Amit Shah has announced a historic security milestone, stating that not a single Central Reserve Police Force personnel was killed in operational duties throughout two thousand twenty-six. Describing the achievement as a profound testament to peace and improving internal security, Shah noted this marks the first time in nearly forty years that operational casualties reached zero. While opposition voices pointed to lingering concerns over suicide rates within security forces, government officials highlighted successful counter-insurgency operations and infrastructure development in Maoist-affected regions as primary drivers of the improved safety record.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="Hot Topic" data-slot="Morning" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#8 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder - NDTV</h2>
+              <p>A Uttar Pradesh man allegedly murdered his wife over suspicions of an extra-marital affair in Kaushambi district. He then killed his six-year-old son who had witnessed the brutal crime, before fleeing the scene.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_8.mp3" data-audio-title="Story #8: UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3Bob1paWGxtY3NJMG9xanVLZTg1d0NmZV9HOXpkb3llT01jb2JSclRseHFROXY1bjZaQWVDcmY5dGtpVEFYOHpkeWV3VlgxZGlsektLWUdxekZqcGxCWUNsQU9sNFdTTngyb2sxVVhTM3ZfeGF5allxT2tnYjU2c0w4ZkxCNFFaZWZzemFuNDlXbzByN3dlTERjaHc0cGJGVHlyZzlJa19vUmxUYzBndy0xaklGN0nSAb8BQVVfeXFMUHdHVkp2VjI0cjNJeXQzbVpfZkhuV0RXdzJtOHlhU2lObWFILW9kOXdJOFRtV2xoRndUdkxGVnRoZEZwdmlwa29EazE4YUxIazI2RTFkUEVfQVRmeF9CM0hkQWNfaUdNUUVrTWNYNVJXOWtjc2FlTndWMVpqUU5iUjh1QVhuWV9BaW50NFVkVmt0OHVxcnRlTmF6ZmNCZzlPVVhYamFHSzlET1FBVFBTQllyajV2LWhvMGpYLVZZcDg?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>Police in Uttar Pradesh&#x27;s Kaushambi district have launched a manhunt after a man allegedly murdered his wife and young son in cold blood. According to investigators, the accused suspected his wife of having an extra-marital affair and attacked her following a violent argument. When their six-year-old son witnessed the horrific crime, the father turned on the child and killed him as well before fleeing the village. Local authorities have recovered the bodies for post-mortem examinations as grief and shock grip the local community.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="Hot Topic" data-slot="Morning" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Bachao, bachao: On cam, Bhopal man dragged for 4 km by car after spilled tea dispute - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#9 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>Bachao, bachao: On cam, Bhopal man dragged for 4 km by car after spilled tea dispute - India Today</h2>
+              <p>A twenty-two-year-old parking worker in Bhopal was beaten and dragged nearly four kilometers by a car following a dispute over spilled tea. Chilling video footage captured the victim trapped in the vehicle window while bystanders raised alarms.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_9.mp3" data-audio-title="Story #9: Bachao, bachao: On cam, Bhopal man dragged for 4 km by car after spilled tea dispute - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaHRqb055X2FfbGpPVHBlbWZ2a0xQUzd1UmFNN0dNOF9vWE45VVVvU1FfRWFrcXVaeVdwQmszMnBtb1NSb3RnaU1nQVBUZkxESDE0YVhtTnQ4YVZCNFVKNkIwaXB5VUdtUC05cWU5N1MtVElUZUJQRGNDVFVsaFZoemxZY3pJaXJKOGwwVjc3eWJQUVFrQVJaSXJiSnFSWF90YWRpcmJBcjE0WVkyd3M3Q3lkUkRYUGhmNFJ6Zllyc0JDc1FfazVCbGhESmptS1VEdm5CVG9Hc3FSQ3VVVXBpOGd1S2bSAeoBQVVfeXFMTjBZTFkyRzZaR0FoeEFqQmdVd3h2bnJVVXkyemczYUwtVkxTRjdoZ05ET3ZxajZIcmFHZ3RwWEtJNmg2WjRaQm5Vb0hETXJaMjk3c3ZDU2o3dG4xQmp0Z0J6TnRJZk5FaVhEa0s1NFh6RlZZd19DVkxwSXB6NlE4NTJwaWg4VzJSOFlvcVVlSXZzUzRsQVVRdGY3Z3NQTldHd1Z1MmdxQUFoS0VsZ2pfUGl2ZXRKemhfM3c5TFdvbjg3OXFOUUZXUVB3NndWWjZVVWFGZ09HMWZNbUVKanZlQ2tEY3B5cU1KamNR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>A horrifying incident in Bhopal has gone viral after a twenty-two-year-old parking worker was dragged for nearly four kilometers clinging to a moving car. The horrific sequence began following a minor dispute over spilled tea that escalated into a violent physical clash. The victim became trapped in the car window as the panicked driver sped away, ignoring frantic pleas from bystanders who captured the terrifying moments on camera. Police have apprehended the accused individuals and registered cases of attempted murder and assault as public outrage mounts over urban violence.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="World" data-slot="Morning" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US Slams Maldives Over Christmas Ban, Warns American Tourists - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>US Slams Maldives Over Christmas Ban, Warns American Tourists - NDTV</h2>
+              <p>The United States strongly criticized the Maldives following a nationwide government ban on public Christmas celebrations citing religious laws. Washington issued formal travel advisories warning American tourists about potential restrictions on religious expression during holiday travel.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_10.mp3" data-audio-title="Story #10: US Slams Maldives Over Christmas Ban, Warns American Tourists - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOMm9GNDFvb2o0TmdUWlZUbnY5WXNQZ0pUSWktVWxBYXRUN1NvWmtNcUc2ZGdpZWVqZVVtRnkyRW9KSTJXejlOcHA0VUlZaHF2WHMzLXZsMjdBNE9IaENjb2MxWE9tbHdpekQ1UjBVMlBmY0tYUGlmSTJJV1RRWU04SU05a1p6WmE3RDhodmc4NktKUWdnYTN1TGhRTFcxZURXMmNz?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>The United States government has issued sharp criticism and travel warnings directed at the Maldives following a controversial nationwide ban on Christmas celebrations. The Islamic Affairs ministry in Malé issued circulars prohibiting public holiday displays, trees, and Santa costumes, arguing that such festivities conflict with local religious beliefs. Washington slammed the sweeping restrictions and advised American tourists to exercise caution regarding public religious observances. The move has sparked international debate over tourism policies in the island nation and religious freedoms for visiting expatriates.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="World" data-slot="Morning" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US-Iran War: 2 more oil tankers catch fire after hitting mines near Hormuz, says IRGC - The Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Indian Express</div>
+              <h2>US-Iran War: 2 more oil tankers catch fire after hitting mines near Hormuz, says IRGC - The Indian Express</h2>
+              <p>Two additional oil tankers caught fire after striking maritime mines near the Strait of Hormuz, according to the Iranian Revolutionary Guard Corps. US treasury officials dismissed Tehran&#x27;s claims as fabricated falsehoods while energy markets reeled from escalating regional conflict.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_11.mp3" data-audio-title="Story #11: US-Iran War: 2 more oil tankers catch fire after hitting mines near Hormuz, says IRGC - The Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbmdFT2k4UldvTUFoeFN5UkVVcXRMMWhGbk5pcVVtMi1QX2RXZnVvS2xRNHNxWUxYeEs3ZDdYTlM2STU5Y183cFRjWE5TVHI3M3VBaGpCbTJIenliUXBQdm9mbk01c2YzbDh3UUY2SkRsdHV6aGFEWlVfWnFTSl93NTJZRHdURUxzektNREpPMENBNW4wYkJ5Yi03REY4N09zcFhKQzJzcUJLVkthbWhfQlNDcWR0UHJBcXJmTnBaYVBoYkh3bFU0c2FvaHZsb3B2RmpYWjFVVEgxbzJGcEs4blZuYi1tckdCWFR3NHUxYXN2MWfSAfoBQVVfeXFMT1pBZ2ZlS3I4WVBKS1NaSm1jY3J0b1NjMjhPdTRTcUpwSkQxSUNjYjc0ekVLSGZLTEcxWUh3TzV2VmltSjBISGR3akladHVKMGhBNEJtdnR2NENKUnVYMXNKR2tMS1dkTGRfeGtYU2xaT2lsSWd4cWlJUmkxVHM2TG90blZpbFVjSG9IMGg2TzRzREp5Y0hDSG5lQm93RkN5NUJlNkdHdHl4U3BYNzdfb0VkeXozTUg1MzlWWDk1cGlUM1VOUlNXYXpqQTBCNXBVNzdWcTlidmlBZTlsM0ZUUnIwaVkzNzVBOTk4UjNzMDloYjM0YXNDRjVYZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>Tensions in the Middle East escalated sharply as two more oil tankers caught fire following explosions near the strategic Strait of Hormuz. The Iranian Revolutionary Guard Corps claimed the vessels struck maritime mines, threatening vital energy supply lines for neighboring countries. However, United States Treasury Secretary Bessent strongly rejected Tehran&#x27;s narrative, accusing the crumbling IRGC leadership of spreading falsehoods. Global energy markets reacted with renewed volatility as shipping lanes through the Persian Gulf face heightened military risks and persistent threats.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="World" data-slot="Morning" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&quot;Such reckless actions are completely unacceptable&quot;: EU Commission Chief Ursula von der Leyen condemns Finnish airspace violation - ANI News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">ANI News</div>
+              <h2>&quot;Such reckless actions are completely unacceptable&quot;: EU Commission Chief Ursula von der Leyen condemns Finnish airspace violation - ANI News</h2>
+              <p>European Commission President Ursula von der Leyen strongly condemned a suspected Russian airspace violation over Finland. NATO allies have responded by vowing to bolster regional defense measures following a series of cross-border provocations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_12.mp3" data-audio-title="Story #12: &quot;Such reckless actions are completely unacceptable&quot;: EU Commission Chief Ursula von der Leyen condemns Finnish airspace violation - ANI News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMijwJBVV95cUxNQ1UxY1pldlZXVkZXQXhkT09pYWxuR3ZQa3c2V0xoOElsX1BiUUlqVW1wbXozeGQzRWRqc2E4bGpEaF81c05SbVVPYnRiUUZuTHNhaEM1UklCVmI2X1NzbTBGRnhGd3N1QllSVkJNWjJESEZySFJMXzBwTUttSXhSMUthMnpESGtDSzBiSW9wMG14alpRc2xVaWNQWGhYYkxQTXJpNDdaREFJOUlzeHFJeXJyQnN4RkpqcWNMS2ljV3R5S0hDVEpRSkJCRGI2NlJBNThycXRLckhyaUx2V3RyYnJUb2ZIWEZ2OUNvZjNWb1dNdFBmaTFLbVV2b2ZxLWNjODdfUWZybFFlNXFER0g4?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>European Commission President Ursula von der Leyen has issued a stern condemnation regarding a suspected Russian airspace violation over Finland, calling such reckless actions completely unacceptable. The incident follows recent reports of Finnish defense forces intercepting and downing an armed Russian cruise missile near the border. NATO leadership has announced plans to urgently bolster northern European air defenses in response to the escalating pattern of cross-border incursions. Diplomatic channels remain strained as European capitals press Moscow for accountability and warn of enhanced deterrence measures.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Japan&#x27;s record budget rides tax windfall, but long-term fiscal risks loom - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Japan&#x27;s record budget rides tax windfall, but long-term fiscal risks loom - Reuters</h2>
+              <p>Japan approved a record defense budget exceeding eighty-two billion dollars, fueled by a temporary corporate tax windfall. Economists warn that despite near-term funding successes, long-term structural debt and demographic pressures continue to pose significant fiscal risks.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-26/story_13.mp3" data-audio-title="Story #13: Japan&#x27;s record budget rides tax windfall, but long-term fiscal risks loom - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>Japan has officially approved a record defense budget of over eighty-two billion dollars, heavily supported by an unexpected corporate tax windfall. The massive spending package ramps up investments in advanced military drones and stealth strike capabilities as part of a revised national security blueprint. However, financial analysts and economists caution that long-term fiscal risks loom large due to Japan&#x27;s high debt-to-GDP ratio and aging demographic profile. While current revenues cover the immediate shortfall, policymakers face difficult choices regarding future debt sustainability and taxation reforms.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Morning", "category": "Hot Topic", "headline": "Sheikh Hasina to return to Bangladesh on December 28: Awami League - The Hindu", "newsletter_summary": "The Awami League announced that ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on December twenty-eighth. Dhaka has branded the planned homecoming as deception amid simmering bilateral tensions between New Delhi and the current administration. Hasina faces serious legal charges and a death sentence back home.", "deep_dive_audio_script": "The Awami League has officially announced that ousted Bangladeshi Prime Minister Sheikh Hasina intends to return to her home country on December twenty-eighth. This announcement has triggered sharp reactions from Dhaka, which has branded the planned homecoming as an act of deception. Bilateral tensions between India and Bangladesh continue to simmer as Hasina prepares for her journey, despite facing severe legal challenges and a pending death sentence in Dhaka. Political analysts are closely watching how authorities will respond to her arrival, which could dramatically alter the domestic political landscape in Bangladesh just as key transitional reforms are being debated across the nation.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTNzWWw0cUtYUnpxX1ZNa0g2UzdETGdVc2QyeWlFOXRla0Y3eVJqbnNpekIzODEwUHBLS1VRdTdPTGRDRWRIVUlsMUwtdjFmN3dBVmdDWmJHdGVNVVpZQ2VHcjU4NWV3TUIzdjlLUWgtMU40Znd3UndnMXdhajlaSGMtSXBfTDRDSlgzMHZ0Mm9sNWhvLVA1VEh2cUs2dEtsZXBZLXhybk1raF9xanJKbmtEMNIBugFBVV95cUxPR2dvYWt0VWk1dUwtelRGdUNBd3JURmI4bE9aWTRSTzl3eW45RlNLWnVIV3I2Yk9DeHE2ZXk1QS1Lbm84V2p5RWJUTndwemdLem51RHjYFRiZUd6bGpJMHZoRkE4VVVPUzZjd2RvQndLaVZDMFFKUlg2dS1zSlg0QkJDYnJ6c1ZkbE1rd01qRjVhVDVlNEx1dGszMy1FVEZGVG5VTkdfZ0ZHQWRMeXRlWEdxcmFrZFVodEE?oc=5", "image_url": null}, {"id": 2, "slot": "Morning", "category": "Hot Topic", "headline": "Rahul Gandhi repeats ‘traitor’ remark against opposition leaders who backed BJP - The News Minute", "newsletter_summary": "Congress leader Rahul Gandhi reiterated his controversial traitor remark directed at opposition figures who chose to support the Bharatiya Janata Party. The statement has sparked intense political debates across party lines, drawing sharp criticism from rivals and mixed reactions from regional allies.", "deep_dive_audio_script": "Congress leader Rahul Gandhi has once again used the contentious term traitor to describe opposition figures who extended support to the ruling Bharatiya Janata Party. The remarks have intensified political friction within opposition circles, prompting defensive responses and counter-arguments from various regional leaders. Critics argue that such harsh rhetoric shrinks the ideological base of the opposition and damages broader coalition-building efforts, while supporters maintain that political accountability remains essential. The ongoing row underscores deepening divisions within the opposition alliance as key state elections draw closer.", "source_name": "The News Minute", "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc2t6RVlFTnJyNlVfZlZzZEtUbk9iRzJFdWFFa1VjRDBpd19PYjRjV0toQ3FicEF1dmktV2E2a3JTSnVEamZTOFJlTWh3NzNteFY4RFZxeWtsRkZwSUZrcmJpUHhjaE5WZERLYWJudVdIVGtyOVBHV004bW51Ym5nd1ZfRTRRaXpjWm9sTTNReGZoazNkcnBwYlVPNDExNktJN1hQaW5Mc2Zoako1QU1sSDFR?oc=5", "image_url": null}, {"id": 3, "slot": "Morning", "category": "World", "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News", "newsletter_summary": "Russia and Ukraine traded mutual accusations of violating a temporary forty-eight-hour Christmas ceasefire as hostilities swiftly resumed. Kyiv reported renewed missile bombardments across major cities, while Moscow insisted its military operations remain on track following the expiration of the truce.", "deep_dive_audio_script": "The fragile forty-eight-hour Christmas ceasefire between Russia and Ukraine has officially come to an end, with both sides trading sharp accusations of truce violations. Moscow and Kyiv blamed each other for launching fresh attacks before and immediately after the holiday window expired. Ukrainian officials reported missile strikes hitting civilian infrastructure, while Russian leadership asserted that military objectives are being successfully met. The breakdown of this seasonal pause dims immediate prospects for substantive peace negotiations, leaving civilians in frontline areas to endure ongoing bombardment.", "source_name": "AP News", "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5", "image_url": null}, {"id": 4, "slot": "Morning", "category": "Tech & AI", "headline": "India Plans New Rules For WhatsApp, VPNs And AI: Here's What May Change - NDTV", "newsletter_summary": "The Indian government has proposed stringent new regulations targeting messaging applications like WhatsApp, virtual private networks, and artificial intelligence technologies. The framework aims to bolster citizen safeguards against deepfakes and digital arrests, while introducing industry-backed compliance funds.", "deep_dive_audio_script": "The Indian government has unveiled comprehensive new regulatory proposals aimed at tightening oversight on messaging applications such as WhatsApp, virtual private networks, and artificial intelligence systems. Designed to combat surging cybercrime, digital arrests, and sophisticated deepfakes, the draft rules seek stronger safeguards and platform accountability. Officials have invited public feedback on the framework, which may include industry-backed funds supported by platform levies. Industry stakeholders are reviewing the potential compliance burdens as India moves aggressively to secure its rapidly expanding digital ecosystem.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWC1NWFY4RGJVcHB5YTB5Z2NYaVphd3VGWW9CMEtZSXhBWmpOVDRpcEFsWmo4dFNQQU90dFhQSDFVaDB1RmdzZld5SldNNUdpeUprZDhHSlFac1hvcDR6RW0tTzdDbnhzdm9RTWVvR3VReHZGTDA1N29XZ2tVYVNWN0VSVENXWGtkMXFKb042OUtFbm5wWWtWVXpkOFZFRzJRckhOWVBqYzFCZ2hEckVCRkxR0gG6AUFVX3lxTE5NMUdkUVgxcEtSQmlXRjhmVVFXOVNfTzBFNEtvUE95U2MxQmRJSGZDV215ZjZ4RS0tUG96Sk5FakUxVmQ3SF81ODZESkJfbUdia19HWGhlY1ZHaWYtVlZFRWhLOFMwQnZBV3hGeTdRMi1GbFNqUklrOXAxMndNZkkwNHQtSlFTNzJvYmJ3alU0bnBPTGFXaHV4Nk0tdFpzS0V0YWdzdmRWMnhvOE4xOVcwQ0xBZm5ieFZyQQ?oc=5", "image_url": null}, {"id": 5, "slot": "Morning", "category": "Hot Topic", "headline": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau - Al Jazeera", "newsletter_summary": "Al Jazeera issued a strong condemnation after Pakistani authorities revoked operating permits and closed its Islamabad bureau. The action followed the network's extensive reporting on a major mine attack in Balochistan, which officials cited as regulatory non-compliance.", "deep_dive_audio_script": "Global news network Al Jazeera has issued a strong condemnation following the decision by Pakistani authorities to revoke its operating permits and shut down its Islamabad bureau. The closure came directly on the heels of the network's coverage of a deadly mine attack in the restive Balochistan region. Pakistani officials defended the move by citing regulatory non-compliance, but press freedom advocates and media organizations have criticized the action as an attempt to suppress independent reporting on sensitive security issues.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDQ4VDNBTkw3WGNVU2UzRVpaVHBEbWp6QzNLVVB4M3FZQXNTYk41V0pwT3dNdjRfTHJFV0NXMm9YWVlUNVZsdndiTldjRy1uQnVrZmgzR21Qems1NlU3T0sxcVozZUkyTkM1RVlCMzgyMF9hZTVWdk1iOTdET1d1T2ZlOFkxR3BIZHVST00xRml2QVdNX1dHT2FhQzZsRjRzdTBEcDlWaFAzMjFWQnfSAbMBQVVfeXFMUHZTNmMwcDBDcVJlb3k5LWktNFhhZV9LLVhYeG1melBsbVVSRVRxenFQSDVmV1BRaDhud3hVYUxnS2NYYjJFX0JraXVCb2Y0TU9COGFIdTJWTFFQR2FMZ1ZfZThhbTZLSW94VjVLVl8zVVE0RFhJeFh3V0todHphTE5HRGNHendadHB1X1hjNjNwYnBocGZ6MEdiVVhMMGxWREg3Yy0yaFJURUJlQkhqTF9pb3M?oc=5", "image_url": null}, {"id": 6, "slot": "Morning", "category": "India", "headline": "Punjab polls: Congress announces first list of 51 candidates, names Sukhpal Khaira, Anil Joshi - The Times of India", "newsletter_summary": "The Congress party released its first candidate list featuring fifty-one names for the upcoming Punjab Assembly elections. The selection places strong emphasis on veteran politicians and sitting legislators, including prominent figures like Sukhpal Khaira and Anil Joshi.", "deep_dive_audio_script": "The Congress party has officially released its inaugural list of fifty-one candidates for the upcoming Punjab Assembly elections, placing significant trust in sitting legislators and seasoned party veterans. Notable names featuring on the ticket include Sukhpal Khaira and Anil Joshi, signaling the party's strategic intent to secure key constituencies across the state. With political campaigning gaining momentum, party leaders are finalizing alliance strategies and grassroots outreach programs to counter rival factions in the keenly contested border state.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEZNRGg4aFItQURlUElNVW5NX1BKajBUMmVrbjR1TWt1ZjVodGd1MzViVkZWcm4tTFhCaTBwaGxuU2RfY2pKSW9BVjJVbFFxU2ZKbl9tUGhPYmRLV0lFY3A3YnRCWFNFQ2NoTnVEd05jWEhJU0wwVXQ5WjBMS2VaVkp6WGFYVHB1UGZSVFp0bTI5M0xJY19MNlBLWTJJSFFMU3ZGOHVDb240V205a0xRSHMwd0JpSEZNcFRzSlBwVHgxX3NR?oc=5", "image_url": null}, {"id": 7, "slot": "Morning", "category": "India", "headline": "‘Testament to peace’: Amit Shah says no CRPF jawan killed in 2026, first in nearly 40 years - The Times of India", "newsletter_summary": "Union Home Minister Amit Shah announced that no CRPF personnel were killed in operational duties throughout two thousand twenty-six. Hailing the milestone as a historic testament to improving internal security, Shah noted it is the first such year in nearly four decades.", "deep_dive_audio_script": "Union Home Minister Amit Shah has announced a historic security milestone, stating that not a single Central Reserve Police Force personnel was killed in operational duties throughout two thousand twenty-six. Describing the achievement as a profound testament to peace and improving internal security, Shah noted this marks the first time in nearly forty years that operational casualties reached zero. While opposition voices pointed to lingering concerns over suicide rates within security forces, government officials highlighted successful counter-insurgency operations and infrastructure development in Maoist-affected regions as primary drivers of the improved safety record.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUE1tS1A3Sk5DT0k3VEFCcGoyT0xNQWdqMGdTdWRobUxXOGNjUXVyMDE3Z3drNF9Yem5TeUN0R3RJbGhYRFBTSTVkR0k1ZTNGT0hiR0NSRDJJY05aek1xYW9aV0VHcV9OMFdrMC1NUldzYTNDWEMyZFE3enAwcXdZTUJoVXI2a3pRbFo4aEp0T0V4VTNaeHJ5c1RRek9XejFmMDFIdEI5X01XSjUzNTZVR3E5UFY5TWNpUlRxQUdCQm9valg1YWdpWk56TERTVXJnc2NUTm9hejlHUEwwaU5aMURQMFozVnFCcmhv?oc=5", "image_url": null}, {"id": 8, "slot": "Morning", "category": "Hot Topic", "headline": "UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder - NDTV", "newsletter_summary": "A Uttar Pradesh man allegedly murdered his wife over suspicions of an extra-marital affair in Kaushambi district. He then killed his six-year-old son who had witnessed the brutal crime, before fleeing the scene.", "deep_dive_audio_script": "Police in Uttar Pradesh's Kaushambi district have launched a manhunt after a man allegedly murdered his wife and young son in cold blood. According to investigators, the accused suspected his wife of having an extra-marital affair and attacked her following a violent argument. When their six-year-old son witnessed the horrific crime, the father turned on the child and killed him as well before fleeing the village. Local authorities have recovered the bodies for post-mortem examinations as grief and shock grip the local community.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3Bob1paWGxtY3NJMG9xanVLZTg1d0NmZV9HOXpkb3llT01jb2JSclRseHFROXY1bjZaQWVDcmY5dGtpVEFYOHpkeWV3VlgxZGlsektLWUdxekZqcGxCWUNsQU9sNFdTTngyb2sxVVhTM3ZfeGF5allxT2tnYjU2c0w4ZkxCNFFaZWZzemFuNDlXbzByN3dlTERjaHc0cGJGVHlyZzlJa19vUmxUYzBndy0xaklGN0nSAb8BQVVfeXFMUHdHVkp2VjI0cjNJeXQzbVpfZkhuV0RXdzJtOHlhU2lObWFILW9kOXdJOFRtV2xoRndUdkxGVnRoZEZwdmlwa29EazE4YUxIazI2RTFkUEVfQVRmeF9CM0hkQWNfaUdNUUVrTWNYNVJXOWtjc2FlTndWMVpqUU5iUjh1QVhuWV9BaW50NFVkVmt0OHVxcnRlTmF6ZmNCZzlPVVhYamFHSzlET1FBVFBTQllyajV2LWhvMGpYLVZZcDg?oc=5", "image_url": null}, {"id": 9, "slot": "Morning", "category": "Hot Topic", "headline": "Bachao, bachao: On cam, Bhopal man dragged for 4 km by car after spilled tea dispute - India Today", "newsletter_summary": "A twenty-two-year-old parking worker in Bhopal was beaten and dragged nearly four kilometers by a car following a dispute over spilled tea. Chilling video footage captured the victim trapped in the vehicle window while bystanders raised alarms.", "deep_dive_audio_script": "A horrifying incident in Bhopal has gone viral after a twenty-two-year-old parking worker was dragged for nearly four kilometers clinging to a moving car. The horrific sequence began following a minor dispute over spilled tea that escalated into a violent physical clash. The victim became trapped in the car window as the panicked driver sped away, ignoring frantic pleas from bystanders who captured the terrifying moments on camera. Police have apprehended the accused individuals and registered cases of attempted murder and assault as public outrage mounts over urban violence.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaHRqb055X2FfbGpPVHBlbWZ2a0xQUzd1UmFNN0dNOF9vWE45VVVvU1FfRWFrcXVaeVdwQmszMnBtb1NSb3RnaU1nQVBUZkxESDE0YVhtTnQ4YVZCNFVKNkIwaXB5VUdtUC05cWU5N1MtVElUZUJQRGNDVFVsaFZoemxZY3pJaXJKOGwwVjc3eWJQUVFrQVJaSXJiSnFSWF90YWRpcmJBcjE0WVkyd3M3Q3lkUkRYUGhmNFJ6Zllyc0JDc1FfazVCbGhESmptS1VEdm5CVG9Hc3FSQ3VVVXBpOGd1S2bSAeoBQVVfeXFMTjBZTFkyRzZaR0FoeEFqQmdVd3h2bnJVVXkyemczYUwtVkxTRjdoZ05ET3ZxajZIcmFHZ3RwWEtJNmg2WjRaQm5Vb0hETXJaMjk3c3ZDU2o3dG4xQmp0Z0J6TnRJZk5FaVhEa0s1NFh6RlZZd19DVkxwSXB6NlE4NTJwaWg4VzJSOFlvcVVlSXZzUzRsQVVRdGY3Z3NQTldHd1Z1MmdxQUFoS0VsZ2pfUGl2ZXRKemhfM3c5TFdvbjg3OXFOUUZXUVB3NndWWjZVVWFGZ09HMWZNbUVKanZlQ2tEY3B5cU1KamNR?oc=5", "image_url": null}, {"id": 10, "slot": "Morning", "category": "World", "headline": "US Slams Maldives Over Christmas Ban, Warns American Tourists - NDTV", "newsletter_summary": "The United States strongly criticized the Maldives following a nationwide government ban on public Christmas celebrations citing religious laws. Washington issued formal travel advisories warning American tourists about potential restrictions on religious expression during holiday travel.", "deep_dive_audio_script": "The United States government has issued sharp criticism and travel warnings directed at the Maldives following a controversial nationwide ban on Christmas celebrations. The Islamic Affairs ministry in Malé issued circulars prohibiting public holiday displays, trees, and Santa costumes, arguing that such festivities conflict with local religious beliefs. Washington slammed the sweeping restrictions and advised American tourists to exercise caution regarding public religious observances. The move has sparked international debate over tourism policies in the island nation and religious freedoms for visiting expatriates.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMm9GNDFvb2o0TmdUWlZUbnY5WXNQZ0pUSWktVWxBYXRUN1NvWmtNcUc2ZGdpZWVqZVVtRnkyRW9KSTJXejlOcHA0VUlZaHF2WHMzLXZsMjdBNE9IaENjb2MxWE9tbHdpekQ1UjBVMlBmY0tYUGlmSTJJV1RRWU04SU05a1p6WmE3RDhodmc4NktKUWdnYTN1TGhRTFcxZURXMmNz?oc=5", "image_url": null}, {"id": 11, "slot": "Morning", "category": "World", "headline": "US-Iran War: 2 more oil tankers catch fire after hitting mines near Hormuz, says IRGC - The Indian Express", "newsletter_summary": "Two additional oil tankers caught fire after striking maritime mines near the Strait of Hormuz, according to the Iranian Revolutionary Guard Corps. US treasury officials dismissed Tehran's claims as fabricated falsehoods while energy markets reeled from escalating regional conflict.", "deep_dive_audio_script": "Tensions in the Middle East escalated sharply as two more oil tankers caught fire following explosions near the strategic Strait of Hormuz. The Iranian Revolutionary Guard Corps claimed the vessels struck maritime mines, threatening vital energy supply lines for neighboring countries. However, United States Treasury Secretary Bessent strongly rejected Tehran's narrative, accusing the crumbling IRGC leadership of spreading falsehoods. Global energy markets reacted with renewed volatility as shipping lanes through the Persian Gulf face heightened military risks and persistent threats.", "source_name": "The Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbmdFT2k4UldvTUFoeFN5UkVVcXRMMWhGbk5pcVVtMi1QX2RXZnVvS2xRNHNxWUxYeEs3ZDdYTlM2STU5Y183cFRjWE5TVHI3M3VBaGpCbTJIenliUXBQdm9mbk01c2YzbDh3UUY2SkRsdHV6aGFEWlVfWnFTSl93NTJZRHdURUxzektNREpPMENBNW4wYkJ5Yi03REY4N09zcFhKQzJzcUJLVkthbWhfQlNDcWR0UHJBcXJmTnBaYVBoYkh3bFU0c2FvaHZsb3B2RmpYWjFVVEgxbzJGcEs4blZuYi1tckdCWFR3NHUxYXN2MWfSAfoBQVVfeXFMT1pBZ2ZlS3I4WVBKS1NaSm1jY3J0b1NjMjhPdTRTcUpwSkQxSUNjYjc0ekVLSGZLTEcxWUh3TzV2VmltSjBISGR3akladHVKMGhBNEJtdnR2NENKUnVYMXNKR2tMS1dkTGRfeGtYU2xaT2lsSWd4cWlJUmkxVHM2TG90blZpbFVjSG9IMGg2TzRzREp5Y0hDSG5lQm93RkN5NUJlNkdHdHl4U3BYNzdfb0VkeXozTUg1MzlWWDk1cGlUM1VOUlNXYXpqQTBCNXBVNzdWcTlidmlBZTlsM0ZUUnIwaVkzNzVBOTk4UjNzMDloYjM0YXNDRjVYZw?oc=5", "image_url": null}, {"id": 12, "slot": "Morning", "category": "World", "headline": "\"Such reckless actions are completely unacceptable\": EU Commission Chief Ursula von der Leyen condemns Finnish airspace violation - ANI News", "newsletter_summary": "European Commission President Ursula von der Leyen strongly condemned a suspected Russian airspace violation over Finland. NATO allies have responded by vowing to bolster regional defense measures following a series of cross-border provocations.", "deep_dive_audio_script": "European Commission President Ursula von der Leyen has issued a stern condemnation regarding a suspected Russian airspace violation over Finland, calling such reckless actions completely unacceptable. The incident follows recent reports of Finnish defense forces intercepting and downing an armed Russian cruise missile near the border. NATO leadership has announced plans to urgently bolster northern European air defenses in response to the escalating pattern of cross-border incursions. Diplomatic channels remain strained as European capitals press Moscow for accountability and warn of enhanced deterrence measures.", "source_name": "ANI News", "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQ1UxY1pldlZXVkZXQXhkT09pYWxuR3ZQa3c2V0xoOElsX1BiUUlqVW1wbXozeGQzRWRqc2E4bGpEaF81c05SbVVPYnRiUUZuTHNhaEM1UklCVmI2X1NzbTBGRnhGd3N1QllSVkJNWjJESEZySFJMXzBwTUttSXhSMUthMnpESGtDSzBiSW9wMG14alpRc2xVaWNQWGhYYkxQTXJpNDdaREFJOUlzeHFJeXJyQnN4RkpqcWNMS2ljV3R5S0hDVEpRSkJCRGI2NlJBNThycXRLckhyaUx2V3RyYnJUb2ZIWEZ2OUNvZjNWb1dNdFBmaTFLbVV2b2ZxLWNjODdfUWZybFFlNXFER0g4?oc=5", "image_url": null}, {"id": 13, "slot": "Morning", "category": "Finance & Markets", "headline": "Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters", "newsletter_summary": "Japan approved a record defense budget exceeding eighty-two billion dollars, fueled by a temporary corporate tax windfall. Economists warn that despite near-term funding successes, long-term structural debt and demographic pressures continue to pose significant fiscal risks.", "deep_dive_audio_script": "Japan has officially approved a record defense budget of over eighty-two billion dollars, heavily supported by an unexpected corporate tax windfall. The massive spending package ramps up investments in advanced military drones and stealth strike capabilities as part of a revised national security blueprint. However, financial analysts and economists caution that long-term fiscal risks loom large due to Japan's high debt-to-GDP ratio and aging demographic profile. While current revenues cover the immediate shortfall, policymakers face difficult choices regarding future debt sustainability and taxation reforms.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+{
+  "date_iso": "2026-12-26",
+  "date_label": "December 26, 2026",
+  "edition_tagline": "Morning briefing covering global conflicts, political rows, digital regulations, and economic updates for December 26, 2026.",
+  "master_briefing_script": "Good morning, and welcome to your morning news briefing for December twenty-sixth, two thousand twenty-six. Starting with regional politics, the Awami League announces that ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on December twenty-eighth, drawing sharp condemnation from Dhaka. In Indian national politics, Congress leader Rahul Gandhi has repeated his contentious traitor remark targeting opposition leaders who backed the Bharatiya Janata Party. On the international front, Russia and Ukraine traded heavy accusations of violating a Christmas ceasefire as strikes resumed across the region. In technology policy, India is planning rigorous new rules for messaging platforms like WhatsApp, virtual private networks, and artificial intelligence to curb digital crime and deepfakes. Meanwhile, Al Jazeera has strongly condemned Pakistan's move to shut down its Islamabad bureau following coverage of a mine attack in Balochistan. In state electoral news, the Congress party released its first list of fifty-one candidates for upcoming Punjab polls, featuring prominent names like Sukhpal Khaira and Anil Joshi. Union Minister Amit Shah declared that no Central Reserve Police Force personnel were killed in operations throughout two thousand twenty-six, marking a major milestone. In Uttar Pradesh, a man has been arrested for allegedly killing his wife and young son over suspicion of an affair, while in Bhopal, a horrifying incident caught on camera involved a parking worker being dragged four kilometers after a tea dispute. Internationally, the United States slammed the Maldives over a nationwide Christmas ban and warned American tourists. In the Strait of Hormuz, two more oil tankers caught fire following mine strikes, escalating tensions. European Commission Chief Ursula von der Leyen strongly condemned a Finnish airspace violation, and finally, Japan approved a record defense budget driven by tax windfalls amidst lingering fiscal risks.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Sheikh Hasina to return to Bangladesh on December 28: Awami League - The Hindu",
+      "newsletter_summary": "The Awami League announced that ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on December twenty-eighth. Dhaka has branded the planned homecoming as deception amid simmering bilateral tensions between New Delhi and the current administration. Hasina faces serious legal charges and a death sentence back home.",
+      "deep_dive_audio_script": "The Awami League has officially announced that ousted Bangladeshi Prime Minister Sheikh Hasina intends to return to her home country on December twenty-eighth. This announcement has triggered sharp reactions from Dhaka, which has branded the planned homecoming as an act of deception. Bilateral tensions between India and Bangladesh continue to simmer as Hasina prepares for her journey, despite facing severe legal challenges and a pending death sentence in Dhaka. Political analysts are closely watching how authorities will respond to her arrival, which could dramatically alter the domestic political landscape in Bangladesh just as key transitional reforms are being debated across the nation.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTNzWWw0cUtYUnpxX1ZNa0g2UzdETGdVc2QyeWlFOXRla0Y3eVJqbnNpekIzODEwUHBLS1VRdTdPTGRDRWRIVUlsMUwtdjFmN3dBVmdDWmJHdGVNVVpZQ2VHcjU4NWV3TUIzdjlLUWgtMU40Znd3UndnMXdhajlaSGMtSXBfTDRDSlgzMHZ0Mm9sNWhvLVA1VEh2cUs2dEtsZXBZLXhybk1raF9xanJKbmtEMNIBugFBVV95cUxPR2dvYWt0VWk1dUwtelRGdUNBd3JURmI4bE9aWTRSTzl3eW45RlNLWnVIV3I2Yk9DeHE2ZXk1QS1Lbm84V2p5RWJUTndwemdLem51RHjYFRiZUd6bGpJMHZoRkE4VVVPUzZjd2RvQndLaVZDMFFKUlg2dS1zSlg0QkJDYnJ6c1ZkbE1rd01qRjVhVDVlNEx1dGszMy1FVEZGVG5VTkdfZ0ZHQWRMeXRlWEdxcmFrZFVodEE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Rahul Gandhi repeats ‘traitor’ remark against opposition leaders who backed BJP - The News Minute",
+      "newsletter_summary": "Congress leader Rahul Gandhi reiterated his controversial traitor remark directed at opposition figures who chose to support the Bharatiya Janata Party. The statement has sparked intense political debates across party lines, drawing sharp criticism from rivals and mixed reactions from regional allies.",
+      "deep_dive_audio_script": "Congress leader Rahul Gandhi has once again used the contentious term traitor to describe opposition figures who extended support to the ruling Bharatiya Janata Party. The remarks have intensified political friction within opposition circles, prompting defensive responses and counter-arguments from various regional leaders. Critics argue that such harsh rhetoric shrinks the ideological base of the opposition and damages broader coalition-building efforts, while supporters maintain that political accountability remains essential. The ongoing row underscores deepening divisions within the opposition alliance as key state elections draw closer.",
+      "source_name": "The News Minute",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc2t6RVlFTnJyNlVfZlZzZEtUbk9iRzJFdWFFa1VjRDBpd19PYjRjV0toQ3FicEF1dmktV2E2a3JTSnVEamZTOFJlTWh3NzNteFY4RFZxeWtsRkZwSUZrcmJpUHhjaE5WZERLYWJudVdIVGtyOVBHV004bW51Ym5nd1ZfRTRRaXpjWm9sTTNReGZoazNkcnBwYlVPNDExNktJN1hQaW5Mc2Zoako1QU1sSDFR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News",
+      "newsletter_summary": "Russia and Ukraine traded mutual accusations of violating a temporary forty-eight-hour Christmas ceasefire as hostilities swiftly resumed. Kyiv reported renewed missile bombardments across major cities, while Moscow insisted its military operations remain on track following the expiration of the truce.",
+      "deep_dive_audio_script": "The fragile forty-eight-hour Christmas ceasefire between Russia and Ukraine has officially come to an end, with both sides trading sharp accusations of truce violations. Moscow and Kyiv blamed each other for launching fresh attacks before and immediately after the holiday window expired. Ukrainian officials reported missile strikes hitting civilian infrastructure, while Russian leadership asserted that military objectives are being successfully met. The breakdown of this seasonal pause dims immediate prospects for substantive peace negotiations, leaving civilians in frontline areas to endure ongoing bombardment.",
+      "source_name": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "India Plans New Rules For WhatsApp, VPNs And AI: Here's What May Change - NDTV",
+      "newsletter_summary": "The Indian government has proposed stringent new regulations targeting messaging applications like WhatsApp, virtual private networks, and artificial intelligence technologies. The framework aims to bolster citizen safeguards against deepfakes and digital arrests, while introducing industry-backed compliance funds.",
+      "deep_dive_audio_script": "The Indian government has unveiled comprehensive new regulatory proposals aimed at tightening oversight on messaging applications such as WhatsApp, virtual private networks, and artificial intelligence systems. Designed to combat surging cybercrime, digital arrests, and sophisticated deepfakes, the draft rules seek stronger safeguards and platform accountability. Officials have invited public feedback on the framework, which may include industry-backed funds supported by platform levies. Industry stakeholders are reviewing the potential compliance burdens as India moves aggressively to secure its rapidly expanding digital ecosystem.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWC1NWFY4RGJVcHB5YTB5Z2NYaVphd3VGWW9CMEtZSXhBWmpOVDRpcEFsWmo4dFNQQU90dFhQSDFVaDB1RmdzZld5SldNNUdpeUprZDhHSlFac1hvcDR6RW0tTzdDbnhzdm9RTWVvR3VReHZGTDA1N29XZ2tVYVNWN0VSVENXWGtkMXFKb042OUtFbm5wWWtWVXpkOFZFRzJRckhOWVBqYzFCZ2hEckVCRkxR0gG6AUFVX3lxTE5NMUdkUVgxcEtSQmlXRjhmVVFXOVNfTzBFNEtvUE95U2MxQmRJSGZDV215ZjZ4RS0tUG96Sk5FakUxVmQ3SF81ODZESkJfbUdia19HWGhlY1ZHaWYtVlZFRWhLOFMwQnZBV3hGeTdRMi1GbFNqUklrOXAxMndNZkkwNHQtSlFTNzJvYmJ3alU0bnBPTGFXaHV4Nk0tdFpzS0V0YWdzdmRWMnhvOE4xOVcwQ0xBZm5ieFZyQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau - Al Jazeera",
+      "newsletter_summary": "Al Jazeera issued a strong condemnation after Pakistani authorities revoked operating permits and closed its Islamabad bureau. The action followed the network's extensive reporting on a major mine attack in Balochistan, which officials cited as regulatory non-compliance.",
+      "deep_dive_audio_script": "Global news network Al Jazeera has issued a strong condemnation following the decision by Pakistani authorities to revoke its operating permits and shut down its Islamabad bureau. The closure came directly on the heels of the network's coverage of a deadly mine attack in the restive Balochistan region. Pakistani officials defended the move by citing regulatory non-compliance, but press freedom advocates and media organizations have criticized the action as an attempt to suppress independent reporting on sensitive security issues.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDQ4VDNBTkw3WGNVU2UzRVpaVHBEbWp6QzNLVVB4M3FZQXNTYk41V0pwT3dNdjRfTHJFV0NXMm9YWVlUNVZsdndiTldjRy1uQnVrZmgzR21Qems1NlU3T0sxcVozZUkyTkM1RVlCMzgyMF9hZTVWdk1iOTdET1d1T2ZlOFkxR3BIZHVST00xRml2QVdNX1dHT2FhQzZsRjRzdTBEcDlWaFAzMjFWQnfSAbMBQVVfeXFMUHZTNmMwcDBDcVJlb3k5LWktNFhhZV9LLVhYeG1melBsbVVSRVRxenFQSDVmV1BRaDhud3hVYUxnS2NYYjJFX0JraXVCb2Y0TU9COGFIdTJWTFFQR2FMZ1ZfZThhbTZLSW94VjVLVl8zVVE0RFhJeFh3V0todHphTE5HRGNHendadHB1X1hjNjNwYnBocGZ6MEdiVVhMMGxWREg3Yy0yaFJURUJlQkhqTF9pb3M?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Punjab polls: Congress announces first list of 51 candidates, names Sukhpal Khaira, Anil Joshi - The Times of India",
+      "newsletter_summary": "The Congress party released its first candidate list featuring fifty-one names for the upcoming Punjab Assembly elections. The selection places strong emphasis on veteran politicians and sitting legislators, including prominent figures like Sukhpal Khaira and Anil Joshi.",
+      "deep_dive_audio_script": "The Congress party has officially released its inaugural list of fifty-one candidates for the upcoming Punjab Assembly elections, placing significant trust in sitting legislators and seasoned party veterans. Notable names featuring on the ticket include Sukhpal Khaira and Anil Joshi, signaling the party's strategic intent to secure key constituencies across the state. With political campaigning gaining momentum, party leaders are finalizing alliance strategies and grassroots outreach programs to counter rival factions in the keenly contested border state.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEZNRGg4aFItQURlUElNVW5NX1BKajBUMmVrbjR1TWt1ZjVodGd1MzViVkZWcm4tTFhCaTBwaGxuU2RfY2pKSW9BVjJVbFFxU2ZKbl9tUGhPYmRLV0lFY3A3YnRCWFNFQ2NoTnVEd05jWEhJU0wwVXQ5WjBMS2VaVkp6WGFYVHB1UGZSVFp0bTI5M0xJY19MNlBLWTJJSFFMU3ZGOHVDb240V205a0xRSHMwd0JpSEZNcFRzSlBwVHgxX3NR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "‘Testament to peace’: Amit Shah says no CRPF jawan killed in 2026, first in nearly 40 years - The Times of India",
+      "newsletter_summary": "Union Home Minister Amit Shah announced that no CRPF personnel were killed in operational duties throughout two thousand twenty-six. Hailing the milestone as a historic testament to improving internal security, Shah noted it is the first such year in nearly four decades.",
+      "deep_dive_audio_script": "Union Home Minister Amit Shah has announced a historic security milestone, stating that not a single Central Reserve Police Force personnel was killed in operational duties throughout two thousand twenty-six. Describing the achievement as a profound testament to peace and improving internal security, Shah noted this marks the first time in nearly forty years that operational casualties reached zero. While opposition voices pointed to lingering concerns over suicide rates within security forces, government officials highlighted successful counter-insurgency operations and infrastructure development in Maoist-affected regions as primary drivers of the improved safety record.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUE1tS1A3Sk5DT0k3VEFCcGoyT0xNQWdqMGdTdWRobUxXOGNjUXVyMDE3Z3drNF9Yem5TeUN0R3RJbGhYRFBTSTVkR0k1ZTNGT0hiR0NSRDJJY05aek1xYW9aV0VHcV9OMFdrMC1NUldzYTNDWEMyZFE3enAwcXdZTUJoVXI2a3pRbFo4aEp0T0V4VTNaeHJ5c1RRek9XejFmMDFIdEI5X01XSjUzNTZVR3E5UFY5TWNpUlRxQUdCQm9valg1YWdpWk56TERTVXJnc2NUTm9hejlHUEwwaU5aMURQMFozVnFCcmhv?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder - NDTV",
+      "newsletter_summary": "A Uttar Pradesh man allegedly murdered his wife over suspicions of an extra-marital affair in Kaushambi district. He then killed his six-year-old son who had witnessed the brutal crime, before fleeing the scene.",
+      "deep_dive_audio_script": "Police in Uttar Pradesh's Kaushambi district have launched a manhunt after a man allegedly murdered his wife and young son in cold blood. According to investigators, the accused suspected his wife of having an extra-marital affair and attacked her following a violent argument. When their six-year-old son witnessed the horrific crime, the father turned on the child and killed him as well before fleeing the village. Local authorities have recovered the bodies for post-mortem examinations as grief and shock grip the local community.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3Bob1paWGxtY3NJMG9xanVLZTg1d0NmZV9HOXpkb3llT01jb2JSclRseHFROXY1bjZaQWVDcmY5dGtpVEFYOHpkeWV3VlgxZGlsektLWUdxekZqcGxCWUNsQU9sNFdTTngyb2sxVVhTM3ZfeGF5allxT2tnYjU2c0w4ZkxCNFFaZWZzemFuNDlXbzByN3dlTERjaHc0cGJGVHlyZzlJa19vUmxUYzBndy0xaklGN0nSAb8BQVVfeXFMUHdHVkp2VjI0cjNJeXQzbVpfZkhuV0RXdzJtOHlhU2lObWFILW9kOXdJOFRtV2xoRndUdkxGVnRoZEZwdmlwa29EazE4YUxIazI2RTFkUEVfQVRmeF9CM0hkQWNfaUdNUUVrTWNYNVJXOWtjc2FlTndWMVpqUU5iUjh1QVhuWV9BaW50NFVkVmt0OHVxcnRlTmF6ZmNCZzlPVVhYamFHSzlET1FBVFBTQllyajV2LWhvMGpYLVZZcDg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Bachao, bachao: On cam, Bhopal man dragged for 4 km by car after spilled tea dispute - India Today",
+      "newsletter_summary": "A twenty-two-year-old parking worker in Bhopal was beaten and dragged nearly four kilometers by a car following a dispute over spilled tea. Chilling video footage captured the victim trapped in the vehicle window while bystanders raised alarms.",
+      "deep_dive_audio_script": "A horrifying incident in Bhopal has gone viral after a twenty-two-year-old parking worker was dragged for nearly four kilometers clinging to a moving car. The horrific sequence began following a minor dispute over spilled tea that escalated into a violent physical clash. The victim became trapped in the car window as the panicked driver sped away, ignoring frantic pleas from bystanders who captured the terrifying moments on camera. Police have apprehended the accused individuals and registered cases of attempted murder and assault as public outrage mounts over urban violence.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaHRqb055X2FfbGpPVHBlbWZ2a0xQUzd1UmFNN0dNOF9vWE45VVVvU1FfRWFrcXVaeVdwQmszMnBtb1NSb3RnaU1nQVBUZkxESDE0YVhtTnQ4YVZCNFVKNkIwaXB5VUdtUC05cWU5N1MtVElUZUJQRGNDVFVsaFZoemxZY3pJaXJKOGwwVjc3eWJQUVFrQVJaSXJiSnFSWF90YWRpcmJBcjE0WVkyd3M3Q3lkUkRYUGhmNFJ6Zllyc0JDc1FfazVCbGhESmptS1VEdm5CVG9Hc3FSQ3VVVXBpOGd1S2bSAeoBQVVfeXFMTjBZTFkyRzZaR0FoeEFqQmdVd3h2bnJVVXkyemczYUwtVkxTRjdoZ05ET3ZxajZIcmFHZ3RwWEtJNmg2WjRaQm5Vb0hETXJaMjk3c3ZDU2o3dG4xQmp0Z0J6TnRJZk5FaVhEa0s1NFh6RlZZd19DVkxwSXB6NlE4NTJwaWg4VzJSOFlvcVVlSXZzUzRsQVVRdGY3Z3NQTldHd1Z1MmdxQUFoS0VsZ2pfUGl2ZXRKemhfM3c5TFdvbjg3OXFOUUZXUVB3NndWWjZVVWFGZ09HMWZNbUVKanZlQ2tEY3B5cU1KamNR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US Slams Maldives Over Christmas Ban, Warns American Tourists - NDTV",
+      "newsletter_summary": "The United States strongly criticized the Maldives following a nationwide government ban on public Christmas celebrations citing religious laws. Washington issued formal travel advisories warning American tourists about potential restrictions on religious expression during holiday travel.",
+      "deep_dive_audio_script": "The United States government has issued sharp criticism and travel warnings directed at the Maldives following a controversial nationwide ban on Christmas celebrations. The Islamic Affairs ministry in Malé issued circulars prohibiting public holiday displays, trees, and Santa costumes, arguing that such festivities conflict with local religious beliefs. Washington slammed the sweeping restrictions and advised American tourists to exercise caution regarding public religious observances. The move has sparked international debate over tourism policies in the island nation and religious freedoms for visiting expatriates.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMm9GNDFvb2o0TmdUWlZUbnY5WXNQZ0pUSWktVWxBYXRUN1NvWmtNcUc2ZGdpZWVqZVVtRnkyRW9KSTJXejlOcHA0VUlZaHF2WHMzLXZsMjdBNE9IaENjb2MxWE9tbHdpekQ1UjBVMlBmY0tYUGlmSTJJV1RRWU04SU05a1p6WmE3RDhodmc4NktKUWdnYTN1TGhRTFcxZURXMmNz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US-Iran War: 2 more oil tankers catch fire after hitting mines near Hormuz, says IRGC - The Indian Express",
+      "newsletter_summary": "Two additional oil tankers caught fire after striking maritime mines near the Strait of Hormuz, according to the Iranian Revolutionary Guard Corps. US treasury officials dismissed Tehran's claims as fabricated falsehoods while energy markets reeled from escalating regional conflict.",
+      "deep_dive_audio_script": "Tensions in the Middle East escalated sharply as two more oil tankers caught fire following explosions near the strategic Strait of Hormuz. The Iranian Revolutionary Guard Corps claimed the vessels struck maritime mines, threatening vital energy supply lines for neighboring countries. However, United States Treasury Secretary Bessent strongly rejected Tehran's narrative, accusing the crumbling IRGC leadership of spreading falsehoods. Global energy markets reacted with renewed volatility as shipping lanes through the Persian Gulf face heightened military risks and persistent threats.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbmdFT2k4UldvTUFoeFN5UkVVcXRMMWhGbk5pcVVtMi1QX2RXZnVvS2xRNHNxWUxYeEs3ZDdYTlM2STU5Y183cFRjWE5TVHI3M3VBaGpCbTJIenliUXBQdm9mbk01c2YzbDh3UUY2SkRsdHV6aGFEWlVfWnFTSl93NTJZRHdURUxzektNREpPMENBNW4wYkJ5Yi03REY4N09zcFhKQzJzcUJLVkthbWhfQlNDcWR0UHJBcXJmTnBaYVBoYkh3bFU0c2FvaHZsb3B2RmpYWjFVVEgxbzJGcEs4blZuYi1tckdCWFR3NHUxYXN2MWfSAfoBQVVfeXFMT1pBZ2ZlS3I4WVBKS1NaSm1jY3J0b1NjMjhPdTRTcUpwSkQxSUNjYjc0ekVLSGZLTEcxWUh3TzV2VmltSjBISGR3akladHVKMGhBNEJtdnR2NENKUnVYMXNKR2tMS1dkTGRfeGtYU2xaT2lsSWd4cWlJUmkxVHM2TG90blZpbFVjSG9IMGg2TzRzREp5Y0hDSG5lQm93RkN5NUJlNkdHdHl4U3BYNzdfb0VkeXozTUg1MzlWWDk1cGlUM1VOUlNXYXpqQTBCNXBVNzdWcTlidmlBZTlsM0ZUUnIwaVkzNzVBOTk4UjNzMDloYjM0YXNDRjVYZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "\"Such reckless actions are completely unacceptable\": EU Commission Chief Ursula von der Leyen condemns Finnish airspace violation - ANI News",
+      "newsletter_summary": "European Commission President Ursula von der Leyen strongly condemned a suspected Russian airspace violation over Finland. NATO allies have responded by vowing to bolster regional defense measures following a series of cross-border provocations.",
+      "deep_dive_audio_script": "European Commission President Ursula von der Leyen has issued a stern condemnation regarding a suspected Russian airspace violation over Finland, calling such reckless actions completely unacceptable. The incident follows recent reports of Finnish defense forces intercepting and downing an armed Russian cruise missile near the border. NATO leadership has announced plans to urgently bolster northern European air defenses in response to the escalating pattern of cross-border incursions. Diplomatic channels remain strained as European capitals press Moscow for accountability and warn of enhanced deterrence measures.",
+      "source_name": "ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQ1UxY1pldlZXVkZXQXhkT09pYWxuR3ZQa3c2V0xoOElsX1BiUUlqVW1wbXozeGQzRWRqc2E4bGpEaF81c05SbVVPYnRiUUZuTHNhaEM1UklCVmI2X1NzbTBGRnhGd3N1QllSVkJNWjJESEZySFJMXzBwTUttSXhSMUthMnpESGtDSzBiSW9wMG14alpRc2xVaWNQWGhYYkxQTXJpNDdaREFJOUlzeHFJeXJyQnN4RkpqcWNMS2ljV3R5S0hDVEpRSkJCRGI2NlJBNThycXRLckhyaUx2V3RyYnJUb2ZIWEZ2OUNvZjNWb1dNdFBmaTFLbVV2b2ZxLWNjODdfUWZybFFlNXFER0g4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters",
+      "newsletter_summary": "Japan approved a record defense budget exceeding eighty-two billion dollars, fueled by a temporary corporate tax windfall. Economists warn that despite near-term funding successes, long-term structural debt and demographic pressures continue to pose significant fiscal risks.",
+      "deep_dive_audio_script": "Japan has officially approved a record defense budget of over eighty-two billion dollars, heavily supported by an unexpected corporate tax windfall. The massive spending package ramps up investments in advanced military drones and stealth strike capabilities as part of a revised national security blueprint. However, financial analysts and economists caution that long-term fiscal risks loom large due to Japan's high debt-to-GDP ratio and aging demographic profile. While current revenues cover the immediate shortfall, policymakers face difficult choices regarding future debt sustainability and taxation reforms.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 13
+}
