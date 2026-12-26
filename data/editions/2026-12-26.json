@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-26",
   "date_label": "December 26, 2026",
-  "edition_tagline": "Morning briefing covering global conflicts, political rows, digital regulations, and economic updates for December 26, 2026.",
-  "master_briefing_script": "Good morning, and welcome to your morning news briefing for December twenty-sixth, two thousand twenty-six. Starting with regional politics, the Awami League announces that ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on December twenty-eighth, drawing sharp condemnation from Dhaka. In Indian national politics, Congress leader Rahul Gandhi has repeated his contentious traitor remark targeting opposition leaders who backed the Bharatiya Janata Party. On the international front, Russia and Ukraine traded heavy accusations of violating a Christmas ceasefire as strikes resumed across the region. In technology policy, India is planning rigorous new rules for messaging platforms like WhatsApp, virtual private networks, and artificial intelligence to curb digital crime and deepfakes. Meanwhile, Al Jazeera has strongly condemned Pakistan's move to shut down its Islamabad bureau following coverage of a mine attack in Balochistan. In state electoral news, the Congress party released its first list of fifty-one candidates for upcoming Punjab polls, featuring prominent names like Sukhpal Khaira and Anil Joshi. Union Minister Amit Shah declared that no Central Reserve Police Force personnel were killed in operations throughout two thousand twenty-six, marking a major milestone. In Uttar Pradesh, a man has been arrested for allegedly killing his wife and young son over suspicion of an affair, while in Bhopal, a horrifying incident caught on camera involved a parking worker being dragged four kilometers after a tea dispute. Internationally, the United States slammed the Maldives over a nationwide Christmas ban and warned American tourists. In the Strait of Hormuz, two more oil tankers caught fire following mine strikes, escalating tensions. European Commission Chief Ursula von der Leyen strongly condemned a Finnish airspace violation, and finally, Japan approved a record defense budget driven by tax windfalls amidst lingering fiscal risks.",
+  "edition_tagline": "Morning briefing covering global security developments, domestic accidents, political shifts, and economic updates.",
+  "master_briefing_script": "Good morning, and welcome to your news briefing for December twenty-sixth, twenty twenty-six. Starting with world news, a United States warship carrying helicopters has been spotted off the coast of Cuba, heightening fears of potential military action as President Trump notes Cuba is in a weakened state. In Jammu and Kashmir, an unfortunate avalanche has left three people dead and a seven-year-old girl missing in a local village. In international travel updates, the United States has strongly criticized the Maldives over newly implemented Christmas restriction policies. In Bangladesh, fresh political violence has erupted, resulting in the death of a BNP activist following announcements surrounding Sheikh Hasina's planned return. Turning to the Russia-Ukraine conflict, Kyiv's mayor reported fresh missile strikes hitting the capital city immediately after a brief Christmas ceasefire ended. In Meghalaya, an explosion at an illegal rat-hole coal mine has claimed the lives of eight workers from Assam, prompting widespread condemnation. In domestic politics, counting for the Chandigarh Municipal Corporation elections shows the BJP leading with seven wards won against four for the Congress. In Uttarakhand, police successfully busted an illegal arms manufacturing unit in a forest area and arrested a notorious criminal. Within the military, the Armed Forces Tribunal denied bail to an Indian Air Force officer accused of feigning a headache to avoid duty during Operation Sindoor. In international crime, an Indian-origin woman in Kansas has been charged after a shooting during a domestic dispute that tragically killed her brother. In US political commentary, President Trump issued a Christmas message featuring sharp critiques of illegal immigration and crime in major cities. In the Middle East, Israeli security cabinet briefings suggest active discussions regarding potential strike plans against Iran. In Nigeria, a tragic crowd crush at a charity event resulted in nineteen deaths following false rumors regarding Christmas rice distribution. In corporate developments, Dr Reddy's Laboratories announced that Chief Executive Officer Erez Israeli will step down effective March thirty-first, twenty twenty-seven. In banking fraud news, Pune police are examining nearly sixty thousand accounts and questioning thirty individuals in connection with a ninety-two crore rupee Bank of Maharashtra cyber fraud. Finally, in technology policy, President Trump plans to sign a bill restricting China's access to advanced artificial intelligence chips, risking fresh trade tensions.",
   "stories": [
     {
       "id": 1,
@@ -146,8 +146,184 @@
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5",
       "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US Warship With Helicopters On It Seen Near Cuba Amid Military Attack Fears - NDTV",
+      "newsletter_summary": "A United States warship equipped with helicopters has been spotted off the coast of Cuba amid growing military tensions. President Trump has stated that Cuba is in a very weakened state while Washington weighs whether military action is necessary.",
+      "deep_dive_audio_script": "Good morning. International tensions have risen sharply near the Caribbean as a United States warship carrying helicopters was spotted off the coast of Cuba. Defense analysts and regional observers note that the deployment comes amid mounting fears of a potential military strike. President Donald Trump publicly remarked that Cuba is currently in a very weakened state, fueling reports that the White House is actively weighing whether military intervention or targeted action might be necessary. Governments across the region are closely monitoring these naval movements for any signs of escalation. The situation remains fluid as diplomatic channels work behind the scenes to address the mounting friction between Washington and Havana.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbkt4NEFiLWJxLW5SVTdGVEZLdkgyUUt1RGM3LTUzS1MybXNMN0RudjBSeXBlTEtmX1BFMHA2ZVFpSndIbmF3UWZvVnoySDBNRzl4YjNzSzFSUkNXeU45cTJodl9WMzVoZkNCcC1VdFJDMWJnSUNhTEc1UFg3NHozSG5CbzNBZnB6Q1lyZnQxUG92QkliUjVCd3NOZW81UzhQT1l6QUhDVjVUMkxyelBNZlFrcUJrZ9IBvgFBVV95cUxOM1d3bTBHaDZtLXlJUkpsOFNBT2VGQUVweEJNeFJfdlVPcnY1NmxDd2hIRGlWVFlKcENmYXNRUnRZZ2FHamd4U09MZ1lCYm1CaWhaWGJzSEFPbTBmSVRZRmZHMDVqcHdwWHZIRTNYaUpCd2YydmthZDhpNlIyYUZkbmN1enFyMHgzTU5Ed2FDUnRoSHkySUhwLWN3WXNrelVTSmtuakw2VVd6UEJjdkNnd2ctNWhUd01oZEJnQTln?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Three killed, 7-year-old girl missing as avalanche hits village in J&K - The New Indian Express",
+      "newsletter_summary": "An avalanche struck a remote village in Jammu and Kashmir, resulting in three fatalities including a woman and her young son. Search and rescue operations are currently underway for a seven-year-old girl who remains missing following the disaster.",
+      "deep_dive_audio_script": "Tragedy has struck the northern union territory of Jammu and Kashmir after a massive avalanche hit a mountain village. Local authorities confirmed that at least three people, including a woman and her five-year-old son, lost their lives in the disaster. Meanwhile, rescue teams are frantically searching for a seven-year-old girl who remains missing under the snow. Emergency personnel, alongside local volunteers, are battling harsh weather conditions to comb through the debris and snowpacks. This incident adds to a grim week of weather-related tragedies in the region, following a separate highway accident that claimed the lives of several tourists.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUlBWWVfdXlXQ1Uwakh3dUFPY3FDeFJkSU5Tbk5jRGh3bXB3SFhhdVZQZ3Q0WDlOQ1JKNW9ySk5tRUlDYWlVLUdxX3JvTEtDbExEVFZ0eHNFcmpMZXJaM2pPak5FdWdtaGZkT1EydWlzakNZUlpFa3NsZGFMZEtlY0tkaklLa2hhVUFWdlNic3NDZEZORzBxSlFEUC15NzNlelNmNjV2TnA5aHZObkp0N2o1eXZHMlJKOVBr0gHIAUFVX3lxTE91Mk1rLWgyUXZESk1lZHBBN1BYQ0t6S1NOOHdBX0xtaHhwYk9lTVJPVFBfeUVlVGI3Vkx0N3ptNVFybGNBWWdJMF9DckJ4ZXBsNlk4ZFV4aXdQYm5NQXZuOGpjdW5CcVN1OWswcTJvSkVkeU9PMXdrR3Rqd3NkTXZqRThzN0FyTXpGUk55YWEzNjFWd0xVSkUzVlFkRS1VM05HZzlXZnlBMXBuZ1pRU0V4SXNMV2h6Rm9Bcmg0SVRVOXlSamptTHRY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "'Tourists deserve to know': US blasts Maldives over Christmas restrictions - The Times of India",
+      "newsletter_summary": "The United States has strongly criticized the Maldives over new government directives restricting Christmas celebrations for tourists. Following global backlash, Maladiven officials claimed the controversial circular bypassed standard internal approval procedures.",
+      "deep_dive_audio_script": "The United States government has issued a sharp rebuke against the Maldives over newly introduced restrictions on Christmas celebrations in the island nation. American officials stated that international tourists deserve full transparency regarding local cultural and religious mandates before traveling. The controversial circular, issued by the Maldives Islamic Affairs ministry, had placed bans on festive displays such as Christmas trees and Santa costumes. Rattled by intense global backlash, the Maldivian government later walked back the stance somewhat, claiming the circular had bypassed proper administrative approval processes. The diplomatic flare-up highlights ongoing tensions between local governance and international tourism expectations in the luxury holiday destination.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaTBrZnRXbm1HbldpMm1yQTRTZTF0VzJXY3pmTkM1MklmWXFIVjJIVjVRSHQ4WVZiZ2VWcl9BTG5xdGkwN0RtaTI0M2poQ3VYaVpfczcweDRIRVJ4OURxUHlPU2hYSllDY1NDOUVaZ0JSanZ2R094cmNBUFdDRzdmdXR3R2xLRUdYX1R0TkJwbVNIU3FkMVZhTzh3R2xBMkwyc1dEV3NTMUZzeTZJaGtYSkVPMEl4TGdhTUhvai1nbmlFazZmMzUzcnE5SmNMUGRhc0s2Z3RlNHFrZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Fresh violence over Sheikh Hasina’s planned return leaves BNP activist dead in Bangladesh - The New Indian Express",
+      "newsletter_summary": "Fresh political violence in Bangladesh has resulted in the death of a BNP activist due to a crude bomb blast. The unrest erupted after the banned Awami League announced former Prime Minister Sheikh Hasina's planned return to the country.",
+      "deep_dive_audio_script": "Political turmoil in Bangladesh has intensified further, resulting in fresh street violence and the death of a Bangladesh Nationalist Party activist. The latest clashes broke out after supporters of the banned Awami League initiated a countdown toward former Prime Minister Sheikh Hasina's planned return on December twenty-eighth. Authorities reported that a crude bomb blast during the unrest claimed a life, prompting widespread security clampdowns, including halted bus services to Dhaka and localized lockdown measures. Security forces remain on high alert across major urban centers as political polarization reaches a boiling point ahead of the anticipated homecoming.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbk41ekhTckMzbWNqanpuSEhCdzdaU2RXQXdsNndLNTVGTFlMWi16TzRsM20zZ2ZCNjdRVjR4UGtVQ1pWcW8wV29iZE80N3dxZm5qYTluM09XZ3p0ZElCX0JaSzdGY2MzbTdnTFRENjBtdFYyRkFHMk43dkY2SkNqS3ZQbFFpTHlQMVRDa3lWY3BlNWdpYklLNllwSkRiSXFYenVXeV9oNXNqNUJFQV8tREN5aDBFbDhOVFdEMFRVWGdUcjFyY1dRSVBROXRwWFN3T1BJd0t30gHjAUFVX3lxTE5fSVRCMmZiemdjU1NVS3Ytano3WC11VXlOS0RSMTdOcHZhNzN4bGtYaC1CMW1aLUhxeE14LVNNdW8xT2hYMEdUY1FaNHpWV0dCbUFES1NBOC1KOWJucnc5aHZnMnFZX2ZTcVZ1a0Y2d2FQWDJuUFNXanNfQUxSQnRtX3I5WkV4N3h6RGxLQWNiNTgyWktWZ0lYRVg5bmtfdENMcUo3d3R0dGIwVkYxT2Nhd3ROUEl0ZkNLckl0anFCQUJqcVd5WUR1eUtRSGpkN1FQcy1XOFJPMVRiR3ZLOGNLWV8w?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Kyiv mayor says city hit by missiles after Christmas ceasefire - Reuters",
+      "newsletter_summary": "The mayor of Kyiv reported that the Ukrainian capital was struck by Russian missiles shortly after a Christmas ceasefire ended. The renewed bombardment left major parts of the city without water as both sides traded accusations of truce violations.",
+      "deep_dive_audio_script": "The fragile peace of the holiday season shattered in Ukraine as Kyiv's mayor announced that the capital city was struck by Russian missiles. The bombardment began shortly after a temporary Christmas ceasefire officially came to an end. The renewed airstrikes targeted critical infrastructure, leaving large portions of Kyiv without access to running water. Moscow and Kyiv immediately traded accusations regarding multiple truce violations during and after the holiday window. Emergency repair crews have been deployed across the city to assess structural damage and restore vital municipal services as freezing winter conditions persist.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine - The Hindu",
+      "newsletter_summary": "An explosion at an illegal rat-hole coal mine in Meghalaya has killed eight workers who hailed from Assam. State Disaster Response Force personnel have been deployed to search for several other miners feared trapped underground.",
+      "deep_dive_audio_script": "A fatal industrial accident in Meghalaya has claimed the lives of eight workers from Assam following an explosion at an illegal rat-hole coal mine. The disaster has once again brought the dangerous practice of illegal coal extraction under intense national scrutiny. State Disaster Response Force units have rushed to the site to begin search and rescue operations for several other workers feared trapped deep underground. Senior political figures have expressed anguish over the tragedy, questioning how many more lives must be lost before stricter safety enforcement and regulatory measures are effectively implemented across mining regions.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbEo4Nmo0X0JEQnBJZnVqbjdRRGxsZG1jUXhoREc5ODdrR3dyUVpqZDVMajJZU1F3dXRXM1Q4SlY2M1FYYmJicGg2OFFBWUgtZ1dkQnJSY2UwMWZHWU9sMWtDZVBIWUt3bEJYTDBSU0FGWTAxcXlMTVRzN2tRU3MtMkJFMXRRZldjcllVOGxjd1NFY1BOMzAzVk8xckVodTJhVjg4eDFPNUJoamg2Y0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls - The Indian Express",
+      "newsletter_summary": "Counting is underway for the Chandigarh Municipal Corporation elections across thirty-five wards. Early trends show the BJP securing seven wards while the Congress has bagged four seats in the high-stakes municipal contest.",
+      "deep_dive_audio_script": "Civic polls in Chandigarh have generated intense political interest as counting gets underway for the thirty-five municipal wards. Early election results indicate a strong showing for the Bharatiya Janata Party, which has secured seven wards so far. Meanwhile, the Congress party has bagged four seats, posing a notable challenge in the urban local body. The election is being viewed as a key bellwether ahead of wider regional political battles in neighboring Punjab. Election officials are maintaining tight security at counting centers as final tallies for the remaining wards are tabulated throughout the day.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWDJSNWdubU1sZzh4UHh5bGJ3UUZPSUw1YWtVQTdaQU95a1ZScU5QUExIMFE3QlRxbTRMeGxwV0VXQmM5aUlYUzJWMFluY0YzYS1EWlEtel9OTG5NRVpGcEFielFua3h3ZmZwUXd6THl6S1JNYWkzVFRxamQ0dDhqV28tUTNiX2dJR3NELXBYamFFdEhtbHQ3NHJ3T00wWTRaRWVEU3MtcFdvMWNBY3drdkhUREtyRTJrdFdVQWdXT3NaZWNmbWtKSzB0NFJCa3ZkZ0hTOW1XVDBsT2dTRjFWUFVadFMyai10QzNsWlp5MnQ4bnc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Illegal Arms Unit Busted In Uttarakhand, Notorious Criminal Arrested: Cops - NDTV",
+      "newsletter_summary": "Police in Uttarakhand successfully busted an illegal arms manufacturing unit hidden inside a forest area. A notorious criminal was arrested during the operation, adding to a recent series of security crackdowns across northern India.",
+      "deep_dive_audio_script": "Law enforcement agencies in Uttarakhand have scored a major breakthrough by successfully busting an illegal arms manufacturing unit operating out of a dense forest hideout. Police teams launched a targeted raid that led to the arrest of a notorious criminal connected to regional weapons trafficking networks. Officers recovered a cache of unfinished firearms, manufacturing tools, and ammunition from the makeshift workshop. Investigators are now probing the broader supply chain to identify potential buyers and criminal syndicates linked to the illegal operation. The bust highlights ongoing vigilance by state police forces against underground criminal enterprises.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNEhOdzF6TTR4c1A4dlNWb2Izd1JUbGFmejl4TUNRVTJOaTBSVzdfUWRSSUhLWU1WUGx4R3JnUlV5bEp4Qk1rYjd5b1d3SkpySXdyRzFSYno0UGU1ZkdqS2lRUDJWdXl0YW43SkU5eVR2LWpIWHh0b2RqTWF5QWdoR3hQRERxYndzSUc4cElNM29HLWRIVVlydUZyS056ZV83Y0FvZWZoLXlRWFZSY1FnRFA3ONIBuwFBVV95cUxPUmdSekxQbVBzZzN4eFdhcVoxNkY2eS1Sb1IxRHVLZHdwRURlLTA4aFhyaEI4VlE3blF5bW1PZHc3WlpHTUtiNzFuNEY0VzliSEdqRmRHN1daYno4cXluUkptSlgxZWNqLTNPRU1Fc0pYR2x0b0lTTG0zMFVwbDlmYlBaNm5OdGVEcWZxWkIweWoxN0l1cG1qMWNHSWllUlJuY0xCdnVJY0YtUDc4NWRHeG1VUXpHc2Ztd2h3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "AFT denies bail to IAF officer accused of feigning headache, disobeying orders during Operation Sindoor - The Hindu",
+      "newsletter_summary": "The Armed Forces Tribunal has denied bail to an Indian Air Force officer accused of feigning a headache to avoid duty. The officer allegedly disobeyed orders during Operation Sindoor, leaving a key radar unit unmanned at its previous site.",
+      "deep_dive_audio_script": "The Armed Forces Tribunal has formally denied bail to an Indian Air Force officer facing serious charges of insubordination and dereliction of duty. According to service prosecutors, the accused squadron leader allegedly faked a severe headache to skip crucial operational responsibilities during Operation Sindoor. Investigators revealed that the officer's disobedience resulted in a vital radar unit remaining stranded and inactive at an old squadron site when it was needed most. The tribunal's decision underscores the strict disciplinary standards upheld within India's defense forces as court-martial proceedings move forward.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVjBqT0pvd2pzRmlfeS1xSGdZa09JR2Ruc0l4cVhvTTdUWGVULWxjQnBCMDlSWThuN3diOXFiYUE5aFJoejc5cUc2TW5DYTFXemRDVmJaVnZIcmxid1V3SGZyYjl0bEZhY2JyUTdIMmFOUDVnTTViTm5tVnZEdnpGeWN6UzM0Mzh6OHpZdDA5azlhaTkwcFRBbDBiQmdNd29vQ1VRUW5Rc0djRWJMV0NzMGpmeUs3Qk5EcVJqSDE2cDROUm9Yck50V3ZpTndObWZmU1hYV3gwYjJvVXdpZ3pUN2s5eFVVVmFobTBKT01fanhOXzjSAfoBQVVfeXFMUDUxaC1hSFlyQUltcDNYVTdiWmpVYjNuMFJHNXNyX05pOV9NX2dmVWw2WEIwaUc0R0NtaWRvbm5EQlRGZnMxTk4xa3FUVmgtMjRCN0tzZGdEVDhRb29ya2gybE56SGYzT2Z5MG1hdHJQQ1R0X3ZhdXRUY0E2S25GcVlDck1oYTBlSGZFQ3R6VWJydUNIODZzTnlNU3pkYnpfc1k3R01kWFFtZGRYQ0tMUXZEOXhoQnRJSl8wQ3cwcEZvUU9IaUEyYTlCQWRpbGxVY0N2UnItaG1taUh1R0J2VWtSd25YeTgxT3g2QUlPbjkzekNIRWkyWjFudw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Indian-Origin Woman Shoots Father, Siblings At US Home. Brother Dies - NDTV",
+      "newsletter_summary": "A twenty-one-year-old Indian-origin woman has been charged with murder following a shooting at a family home in Kansas. The domestic dispute resulted in the tragic death of her brother and left her father and sister injured.",
+      "deep_dive_audio_script": "A family dispute in the United States has turned into a tragedy after an Indian-origin woman allegedly opened fire on her relatives in a Kansas apartment. Twenty-one-year-old Neha Thakur faces murder and assault charges following the shooting, which tragically claimed the life of her brother. Her father and sister sustained injuries during the altercation and were rushed to a nearby hospital for emergency medical treatment. Local law enforcement officers took the suspect into custody at the scene as homicide detectives launch a full-scale investigation into the underlying motives behind the violent domestic confrontation.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZEJZV1pfMlQ1WEFNbFNaNDMzOHJ0R243ZE10SDhkcjZ5ejBxekhSRFYwcFptZHVUc3ZlamppTXJqcWtOUFpvWVNuSGN5ODRIbFprRWRKQ1FlMXY3aTB4ZnFEZ0R6SmJxMGwzak5MQ3hCbkNNQXVrNmtmZ20wRDJZT0FocDZDRm8yQk8tY1ZJLUVVMS0zTm56WU5RbVgyTzZEWG5UWkFMN3hPSFlIVmpTV21ia3J2QWxDRzVBZHU4UzV0VWE4WmdJOW1jWkF5Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "'Sickos': Trump Targets 'Illegal Immigrants' In Christmas Message - NDTV",
+      "newsletter_summary": "US President Donald Trump released a controversial Christmas message offering holiday greetings while fiercely criticizing illegal immigration. The remarks also focused heavily on crime rates in major American cities and domestic political challenges.",
+      "deep_dive_audio_script": "United States President Donald Trump used his official holiday address to deliver a sharp political message rather than traditional seasonal pleasantries. In a social media post wishing a Merry Christmas to the public, the president explicitly excluded what he termed sickos and barbarians. His message launched into heavy criticism regarding illegal immigration, border security, and crime rates plaguing major American cities. The remarks immediately drew intense reaction across the political spectrum, sparking debate among commentators and lawmakers regarding the appropriate tone for presidential holiday communications.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3F1M091amxJWERMbkZnVmtkaGZLOXlQT1o1eVNaQ1VNOHByWVN6Y3RiU0s5MWVPRTczeWp6SW4zN2x0T1dtOXpxRXRZeDJ1MFZrMWIxcWV5cnRqampZOHVmVFpiWW9rRG9VRXhGWXhWdGx0R0ZuOEFvWEZrVVB3RC11TXE1NEVBc0hLY2hWaldmT3hENmNDa1lNS1JaMjI1MWs40gGrAUFVX3lxTE1RM2xJa205M3JxWmxXclROSmkwMzN2SGE3a3JrdldKb0xLS0xPQlcyMWRlenVGS0xWZ0d5UlpYYVh5aGEyYS1hUWtBUGdXOEdLNXlMdHlKcUpNYXQzZ0lxT3RoYTRGdDlBSk9NbUJKYjNkaUxqeXZVX0NwbXJ1aDlKb2paUEdLUl9mUEFhTzNKYTEycThxWU1fZFBtTWNjcVB5RWlfR3dicU54cw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans - The Times of Israel",
+      "newsletter_summary": "Israeli security officials have briefed the security cabinet regarding discussions with the Trump administration over regional defense strategy. Reports indicate that Jerusalem is actively advancing strategic plans concerning potential military strikes against Iran.",
+      "deep_dive_audio_script": "High-level defense discussions are reportedly underway in Israel as senior officials brief the security cabinet on recent diplomatic talks with Washington. According to reports, strategic planners are actively advancing preparations and potential operational concepts regarding possible strikes against Iran's nuclear and military infrastructure. The security briefings coincide with heightened intelligence sharing and coordination between Israeli defense leaders and American counterparts. While government officials have maintained strategic ambiguity regarding exact timelines, regional analysts suggest that military readiness has reached an elevated state of preparedness across the Middle East.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGszaDRQemd6YjNVQlRUSXVGM1lKZExhMkx1UnU0Ulczam1xb1RLRTBtNEVONHhiSmZYMmFyME1LQVV2ZnI0X0FUZHB1ZlE3WUtaV283WkdXMVVabXBoanZIRG4yZVZGc0FqejdxQTM1ZFVrUWdIdDZTRGxydWd2TlhDMkZVdGcydjBBaW9RNW1iNFNLVUtWR3h0UllUcjdHTjR2ZVpTbFRucFBHaUJERXVn0gG3AUFVX3lxTE5TUHVIOFNVdFlVMkExNEstZVlPb09iemZRYlBLaHFmSTNlWTlsRDFucnE0ODJORF9XQmtjc0Y2ZnFRU1ZEck5BdllwN2R3RU1QenRNeWswMk5VY2ltV0xoRDFDTEd4NHl1emZmNXVNWGludDBodUVjSC1NV2t0TFNWUkV4RWo5NExWTDVYQlJkR1h0T0Rtc2pmTGVDTkVEQU55ZFlfbWVORGFMcEc1YnlYYjMtRk44WQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information - The Times of India",
+      "newsletter_summary": "A devastating crowd crush at a charity event in Nigeria left nineteen people dead and twelve others injured. The stampede erupted after large crowds gathered following false rumors regarding a free Christmas food distribution.",
+      "deep_dive_audio_script": "A holiday charity event in Nigeria ended in tragedy after a massive stampede erupted, leaving nineteen people dead and twelve others hospitalized with serious injuries. Hundreds of desperate residents had converged on the venue following false social media rumors and information regarding a free Christmas rice distribution. As the crowds surged forward, security barriers gave way, causing a catastrophic crush in the enclosed space. Emergency rescue workers rushed to the scene to pull victims from the press, while local authorities launched an immediate investigation into the organization of the charity handout and the origin of the false reports.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSXAyNjhKUndJSFBmUFRrT2xtRXRyQUsxMWx0QXF2T05vV0dnYUhJVkdJVUtBdTFEeHpNM2NQeFF4MGJJaGF1bGVES01BNkRMV01rbmpkLUhqYm92TFdDeEZQbmt3TDFxTVpDY2RsMUVieU1TNHB4UFZSeFd1TmkzTjdraUZsOXZaeVhRU2R2ZW5RdzhyT0R5TFBnRm5mWDlFdnBtSk5wQ2tKU3dSMHVFZGRMaFdCNWVoTUl4RDM2TVo3RDBuNXJoajNZUGctSkRYbzhUeURYQzB3SWJzYnpEeUEwWkpQbjRWUURQT3Jtc0dtMUlvZ25QOVIyWDhTUVdqUW1PZkJMONIBjAJBVV95cUxQT2J3NEtNSnV4NnVaNHlzbDMwZ1NyejZmNGhRSzFHdDNQUjVlai1xS05ucXBiODh3Mklnb1JOOTVXQWJ6d1REOG9MdTdIOUdmTHB4LU04Si0waXlZd2FidmNUMmJWQXpRQ25mZDlIRXFrbzg3RTBDaUstRUVxMS1oWW16a0dIRjBUa0QyZHk3Sy05Q25HU0RDSWhMMS1wOU5CWEhLeFRabzNKamVoZ2ViM2xfUzRfdVVyQUxHVWFNNEJ2VXdNNzZSYTdNX2JqZ1AyRkEwM3Z4aEFNZVVWbnJzQm9SakM4NzJ1WlNSbFFxUWpiT0pXa2VWNXZlTmJzOHdWYWpBY01VamhYdy1E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Dr Reddy’s CEO Erez Israeli steps down - ETPharma",
+      "newsletter_summary": "Dr Reddy's Laboratories announced that Chief Executive Officer Erez Israeli is stepping down from his role. His resignation will officially take effect on March thirty-first, twenty twenty-seven, giving the pharmaceutical giant ample time for leadership transition.",
+      "deep_dive_audio_script": "Major leadership changes are underway in the Indian pharmaceutical sector as Dr Reddy's Laboratories announced that Chief Executive Officer Erez Israeli has decided to step down. Company officials confirmed that Israeli will officially vacate his position on March thirty-first, twenty twenty-seven, ensuring an extended transition period for the corporate leadership team. Under his tenure, the drugmaker expanded its global footprint and navigated complex regulatory landscapes across international markets. The board of directors has initiated succession planning to identify a successor who will guide the multinational corporation through its next phase of growth and strategic development.",
+      "source_name": "ETPharma",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTgwd0J2YlVnbFVWMThQS3gzRVNCRVVFTnE3TUlFN3FEMW1Yend5MUhHdXlJZUljM0RUU0FsZTRYWlByZENVcEVMZ20zb0ZzVUVBQUN5ZHd3TUpGLTFQQTNJNVRaSVVQd2MyQUd0OUdqQ19sbFJFYVUxUGNyNUxnTmlOTm45UFg5YTE1ZGtFYUxFdUlnS3NfRG1tTjZrdlQ3NVp4dTdwWHR3MENrWnVkX0Zn0gG3AUFVX3lxTE1TOXpfZFpXT0FQMEV1dVdLb2c4UlBiMlV3VTB2N2hqRk9McWtlU2h5TzU2NTNOU3owVkN5T0RFdU1sNElvZGZuekZUbmR3YVhvNVh1WjZlNWFaWnJKaDRNazUwQkxoa2x6YzhOcHJjNERUdHhuWEpPREZVbzVvVFRzazBKeUhfNUZ3anFnWmNnSUUzNVlxS3NPRWgzVGV5NFB6VWtvZ2RUNUFueTJZWEZBZjJXQ2Jhaw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Rs 92-cr Bank Of Maharashtra fraud: Police examine nearly 60k accounts; question 30 - Rediff.com",
+      "newsletter_summary": "Pune police are investigating a ninety-two crore rupee cyber fraud involving the Bank of Maharashtra. Investigators have examined nearly sixty thousand bank accounts and questioned thirty individuals to trace how stolen funds were siphoned.",
+      "deep_dive_audio_script": "Law enforcement authorities in Pune are making headway in their investigation into a massive ninety-two crore rupee cyber fraud targeting the Bank of Maharashtra. Police teams have scrutinized nearly sixty thousand bank accounts and interrogated thirty individuals, including local citizens whose accounts were allegedly misused to move siphoned money. Investigators discovered that funds were rapidly transferred between December fourteenth and seventeenth using sophisticated digital channels. Cybercrime units have also flagged suspicious Internet Protocol addresses connected to the network breach as forensic audits continue to track the final destination of the stolen capital.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGk4RXJaSjh3bHZvSEd1dllEZ1IxR3N0Rk4wU3ZlV2RNQ25VUTJ2d0FOUjFKcXFHdHRCT29yN3UzVFVxZHV1Z2tCZGFTUWYzQnM1LWl1Y1I1SlktNFcxZlBfTkdqODN6bG5nX1c2bmJybnd5ZlNGVFY5X3hLZXVRMlZNbWp3RUxoN1REeUpTTTc5SmhWeFNtanNKV3BacnVkRVZZZ9IBqgFBVV95cUxQZExYelB6dXFDbXNZNFpVZGxPcWtUU255anBkdk9CWnI5OUs5UkRaUFFWM1JCOEFQbU9XeVM3eVhSVlNLbmljNnZhLTBNaE0wVXgwYUFUQU56SThGUzZLWFFrOFlOVFlOT0IzZnNVVnBuS1hubzZVcjZ3bGdqcUFZZzNVbkZPREtHRm5HcWxjeTRMVm1zRGZKZ2g0ZjBpRVQtMGJxRkNwU1N6UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Trump plans to sign bill restricting China's access to AI chips, risking fresh trade tensions - Moneycontrol.com",
+      "newsletter_summary": "US President Donald Trump plans to sign legislation restricting China's access to advanced artificial intelligence semiconductors. The move threatens to ignite fresh trade tensions, with Beijing warning of potential countermeasures and global economic disruption.",
+      "deep_dive_audio_script": "Global technology markets are bracing for renewed trade friction as United States President Donald Trump prepares to sign a consequential bill restricting China's access to advanced artificial intelligence chips. The legislative move is designed to curb Beijing's technological capabilities in next-generation computing and semiconductor manufacturing. In response, Chinese officials warned of potential global economic instability and pledged resolute countermeasures, which could include broader export curbs on critical rare earth minerals. Industry analysts note that the escalation marks a dramatic new chapter in international technology governance, impacting supply chains for hardware manufacturers worldwide.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOLWh6dURTMlNzTk9lNUVsaENkcmdLb19YbnF4UTV0eDgtZ0dGZkpnTDFkNG1GMDVOd09JVkwxbGtIQXcxNlM3RTdTX2E3bzQ4eGhJNFlwbmk5MkJnZ0NwLVVmRWFvV2t0YVMzWkVlQzZucDFYWkNKOFh4NE9SZHF1cVhjTFZQeDc1RzZVd01nOFVYQS00clpWZFBERm0zREpFaHRtZzBCbHJBVEE2T1J1QlVLUllINHZFTE54ZFpJdE93VlhKd0ZZbkZicG9xcFl0OGdrTVJ2cU5LOEJRQlNRdkRoY9IB6AFBVV95cUxOSHZkTGxHVFpvUnY0Q0MtYnZnbWpaUFJmbklVWTdhbk1NcTFZbzYwZkVYZWN4STgzRnBLd3lkU05mWUtxSEJPcXU1bkpTZUVzamQ0Ul91OElzU3Juc245UWlKZVBGMjJnRjB2RGtONVhSRWFYOXZ3Q0JxN0pNTEZSME0xdkNLNHFlS0MtZHczRGRaRDIyUDRLZUtjdUtSbWVXTkdnbjdsdjhWclZRQ2MzWjVKaE45WGo4OWlZUkw5b3Q1bkhsa1A2ZXNibVlJRGhxdWlzV0x1OUN4TDY1b2IzRmxoWEdMdTlp?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 13
+  "new_stories_count": 16
 }
