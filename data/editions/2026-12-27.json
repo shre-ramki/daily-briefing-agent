@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-27",
   "date_label": "December 27, 2026",
-  "edition_tagline": "Morning intelligence briefing covering global geopolitics, national security, weather anomalies, and financial markets.",
-  "master_briefing_script": "Good morning and welcome to your daily news briefing for December twenty seventh, twenty twenty-six. We begin in Nepal, where all four people on board were killed after a helicopter carrying heavy construction equipment crashed following a collision with a zipline near a hydropower project in the Dolakha district. Moving to international diplomacy, ousted Bangladeshi Prime Minister Sheikh Hasina is set to arrive in Kolkata, while authorities in Dhaka have warned of her immediate arrest upon any return. In regional weather, Srinagar has recorded nearly thirty centimeters of snow in a single day, marking the highest snowfall in over ten years and severely disrupting local transport. In the national capital, a tragic road rage incident in south Delhi left one man dead after a group in an SUV chased and rammed his car for five kilometers following a roadside drinking dispute. Meanwhile, an American couple has been detained in Jaipur for allegedly shooting and circulating sexually explicit videos of children. Delhi air quality remains very poor with an Air Quality Index of three hundred twelve, alongside dense fog reducing visibility at the airport. In parliamentary news, Amritpal Singh has been granted a three-day parole to attend the Winter Session of Parliament. In Karnataka, at least nine pilgrims returning from Tirupati were killed in a horrific crash on the Bengaluru-Mysuru Expressway when their car slammed into a divider. Heavy snowfall across Indian Kashmir has also triggered avalanches, contributing to multiple fatalities. In the Middle East, a targeted Israeli strike near Beirut killed Hezbollah chief of staff, while violent anti-government protests erupted in Tel Aviv and Hezbollah supporters staged prolonged sit-ins disrupting Beirut airport operations. In corporate and economic news, SpiceJet has strongly denied fund diversion allegations, stating that promoter Ajay Singh infused five hundred crore rupees for revival. Furthermore, major Indian IT firms Infosys and Tata Consultancy Services witnessed over a ninety percent drop in H-1B visa registrations following steep US fee hikes, even as approvals rose in fiscal year twenty twenty-six. Gold prices face downside risks heading into twenty twenty-seven after a volatile year, and Dalal Street braces for final-week consolidation. Finally, two women were killed by debris from an intercepted Houthi missile in Riyadh, Saudi Arabia, with several Indians among the injured, and police in the United States are probing an Indian-origin teen suicide linked to an inappropriate teacher relationship.\n\nUkrainian President Volodymyr Zelenskyy has warned that Russia may launch massive missile strikes ahead of upcoming ceasefires, following recent attacks that left large parts of Kyiv without water and power. Meanwhile, rising uncertainty and artificial intelligence doomsday fears are prompting American citizens to stockpile firearms, food, and emergency supplies. In geopolitical developments, President Donald Trump has voiced deep frustration over the United States lagging far behind Russia in icebreaker vessels, noting Russia operates around forty-five ships while the US has only one.",
+  "edition_tagline": "Morning briefing covering political updates, financial markets, major international developments, and crime reports.",
+  "master_briefing_script": "Good morning, welcome to your comprehensive news briefing for December twenty-seventh, twenty-six. Starting with regional politics, former Bangladesh Prime Minister Sheikh Hasina is set to arrive in Kolkata today, just ahead of her planned return to Dhaka. Prime Minister Narendra Modi delivered his final Mann Ki Baat address of the year, highlighting robust economic growth and tourism gains in Uttarakhand. Tragedy struck South Delhi in a road rage incident where a man was killed after drunk men in an SUV chased and rammed his car. In Jaipur, police detained a Texas couple running an international child sexual abuse material ring, rescuing three minors. Internationally, a US warship was spotted off Cuba's northern coast as Washington weighs potential military action, while in Riyadh, missile debris killed two women and injured twenty-four people, including Indian nationals. On the domestic front, nine pilgrims returning from Tirupati tragically lost their lives on the Bengaluru-Mysuru Expressway when their SUV crashed into a divider. Cricket star Mohammed Shami has joined the Rashtriya Lok Dal ahead of upcoming Uttar Pradesh elections, and US politician Vivek Ramaswamy visited Kashi to attend the Ganga Aarti. In Kashmir, a tourist from Uttar Pradesh died in Sonamarg after collapsing, while Pune police arrested a couple in connection with a massive ninety-two point five four crore rupee cyber fraud targeting the Bank of Maharashtra. Indian markets enter their final trading week of the year following sharp losses, and in Singapore, police explained the fatal shooting of an Indian bus driver after a dramatic one point five-hour expressway chase. Finally, in New York City, an Indian-origin teen's tragic death by suicide has shed light on an inappropriate relationship with a teacher, and a stadium crowd crush in Cameroon claimed the lives of nine women before a scheduled concert.",
   "stories": [
     {
       "id": 1,
@@ -520,8 +520,173 @@
       "source_name": "The Times of India",
       "source_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeDVSSFZ1b3BTWmEzUFhOMVhraHlkdkZ3OXNiLURTY1doaWdOdnVid3kyNXREdWQ1bGxKQ1pFXzdqOWdVNm1BdXpRdi11NWhqYmlPTlNjUVpVaEtNSHRNRGppa2J0bHNOX2JkS3JiakVMcVlzaFdRVkNhWDRSX3VzTjVDLWlhbWUzeWdGNG82NUFObzN3MzY1ZVRlc1FrOUdnWEpKZWlQMEd2VlhUem1ZSnFySHB6cktCVzd4WEEtdnp5enhEYlkzVXZSS3VlRkd0dHJld1BWTVltOVlLTWVZOWF2YlVyY212ZVNLZWhQWVpCb0R5anN5UDQ0TDh3MWsxX29zQTlPYzNXenFSX3I5c0Fn0gGXAkFVX3lxTE5naGVkQ19rbGtlY05ZbTRSU3ZnbldKQWVrVjRJLVNReEd5YXZNTHFyWUFEcXBVeXJ5c1FhZUVCWGtBdWxqTVkzSDVhTG53TEJkc291X2hXbDVEaDhIdThRdTF5S2ZSZVRYZVFtWG44OG5XaGd5YlBWQ0NNVkVmaV9PTVFQRDYwQ2VXd3R1LVJfWG5OT0pTRnpxSzYxZ0s0M1N4eUhkbXdEa1hCVkszRFl2QnRwWFJoankzR2wwQndfQnc2UFlKRHQzaXJmcnJQeGEyNEZjb052dldyWlVPdFNnYzEtZTBlTGhfUGdOOFVjcjBJWElRQ091R0pDVDRsMWRWX2hPaUctbXdXU2o5UC11ek50c1h0Yw?oc=5",
       "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh - The Hindu",
+      "newsletter_summary": "Former Bangladesh Prime Minister Sheikh Hasina is scheduled to arrive in Kolkata on December 27, ahead of her planned return to Bangladesh. Local leaders have confirmed security arrangements up to the Zero Point border crossing, while Awami League supporters prepare for her arrival amid heightened military deployments in Dhaka.",
+      "deep_dive_audio_script": "Former Bangladesh Prime Minister Sheikh Hasina is scheduled to arrive in Kolkata today, marking a significant development ahead of her planned return to Bangladesh. West Bengal political figures have indicated that local security apparatus will provide protection up to the border at Zero Point if she proceeds across. Meanwhile, cross border trade has experienced temporary halts, and security forces in Dhaka have deployed heavily as supporters prepare to welcome her back. This movement follows months of political exile and intense diplomatic scrutiny surrounding her leadership status. Authorities on both sides of the border are maintaining high vigilance to ensure smooth transit and manage massive crowds expected at the border checkpoints.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOG03WVZjT0JaWDR6OV9vQlBWbHNSa0s2cFpOa2FzQ1FPZ2JWQm5ncEJrNzBBNUE1cjhoY2xRMUpuajJEbmp2OG1vejNRSmxLc3Jsek1WSDRTS0FnSWV4cWVKXzRaVVRmTG1BODRhdlAzVmNSeG9MQ1g0dTlGVkVXVW1Ycjg4T0ctMmFyM3JwZzA1M3k0c3JnRmtORUxRMjVoRUxHalNHbjJkUFhUdDhqZjZ5cElsZlNWRFR3RjdoNDFQSHNFY09F0gHOAUFVX3lxTE9rcXZ6WXQ5cnNaUm1zSEpwODhjakh5bElPUWFPOURYMGZ6XzhGU2w0MGJhc3VPNkZtbU5EQ0U3FjZNeTdGSHRPSG9kbWF1ZUc5UTBVNVd6VFAzZWRnT19pV3YweXRHTkV0VXZXSEtxeWVxbndXV2dTNk9RRGExTHg1enpjSXJTemo5c2VzTGV4SUJ1VmREcWlRMGVXYnZRWnlGV1JWS2FRYnhxMzBibDk1UmNvcWZNR0Jxd05JRFRFVkpLTExqc2E3ZEZQeHVR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "'Economy has performed exceedingly well': Top quotes from PM Modi's last 'Mann Ki Baat' of 2026 - The Times of India",
+      "newsletter_summary": "Prime Minister Narendra Modi delivered his final Mann Ki Baat address of 2026, emphasizing that the Indian economy has performed exceedingly well throughout the year. He also highlighted surging winter tourism in Uttarakhand and the revitalization of remote villages that were previously abandoned after the 1962 war.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi addressed the nation in his final Mann Ki Baat broadcast of twenty twenty-six, offering an optimistic assessment of national progress. He highlighted that the Indian economy has performed exceedingly well, driven by robust domestic output and structural reforms. Beyond financial milestones, the Prime Minister drew attention to the unexpected boom in winter tourism across Uttarakhand. He noted with satisfaction that life is successfully returning to remote Himalayan villages that had been abandoned following the nineteen sixty-two war. Analysts praised the address for underscoring grassroots development alongside macroeconomic stability, setting an upbeat tone as the country prepares to transition into the new calendar year.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQlZWNHN0ZDBwVEtvLURDSTJGNTZtN0I2TWJfY2NnVjBxWVVkMUFkWWI3WlhmMVRkcTgxTEM5ckF3V2QxbTBreTRkWjJiQmZPeHI0eUczQmVYZXF5S0hESGYyMElsY2k3NXRxMnRtdldhSS0yOGp0ejRNR0VJS0hXNjFHSUhZWEpBM2x3aVlrdzFjOTZ5S1N3cDBPQTNZYnUxbm9YZ2c2VkVXamxUbzAtS05TU3FRYk5pazZtbG1ndVQtLUJEUnBpNEZWMEI1YmtYLXdCOHNSMHNHQWZDRDBSeU0tYVpfUTdjMGpiZU53?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Drunk Men In Scorpio Refuse To Move, Chase Delhi Man, Ram His Car. He Dies - NDTV",
+      "newsletter_summary": "A road-rage incident in south Delhi resulted in the death of a motorist after a group of intoxicated men in a Scorpio refused to move their vehicle. Following an altercation, the suspects chased the victim at high speed, repeatedly ramming his car into a wall.",
+      "deep_dive_audio_script": "A brutal road-rage incident in south Delhi has claimed the life of a motorist and left another injured after a confrontation escalated into a fatal chase. According to police reports, a group of individuals were drinking on a public road inside a Scorpio SUV and refused to clear the path when asked. When the victim urged them to move, the situation turned violent. The suspects pursued the victim's vehicle across multiple streets at dangerous speeds, eventually ramming the car repeatedly until it crashed into a wall. Delhi Police have apprehended two primary suspects involved in the attack, while CCTV footage has helped investigators piece together the sequence of vehicles engaged in the high-speed pursuit.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUFRBWE9ZcjhxVWJxN2xfdFkydFgtRjVwcmRvT0VfR3VOTmhISTNSZ2ZrUlBCMTBuM0NXM3JrWENIODNpb0hZd19McmN3dWdJUFh5Xy1FaFpQUlRHcGh5TURubjZCby1oX1pkdmM3U05lX3BrcHFiUU5zZGpuV0NsOS0zN2k1Q3YtaWpMRVpZMF85ODNtUkFHcDViUExmeFJ2Y1Vqem5FUDhhdEExMEcwNGpuZWpwNkx3cGU2ZU81YWx5dFBWdVZOQXB3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "India news: Texas couple held over child sexual abuse - DW.com",
+      "newsletter_summary": "Law enforcement agencies in Jaipur detained an American couple from Texas on charges of producing child sexual abuse material and operating a child pornography ring. Investigators seized explicit digital videos from their residence and successfully rescued three minor victims who had been lured with money and chocolates.",
+      "deep_dive_audio_script": "Rajasthan Police in Jaipur have arrested an American couple hailing from Texas on severe allegations involving child sexual abuse material and exploitation. Authorities stated that the accused had established a network to groom vulnerable minors, luring them with money and chocolates to produce explicit videos inside their residence. Following a coordinated raid, police seized multiple digital devices containing incriminating video evidence and successfully rescued three minor victims. The couple is currently facing rigorous interrogation under stringent provisions of Indian law, with diplomatic channels being notified regarding the ongoing investigation.",
+      "source_name": "DW.com",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1J0dFBEQzlXYWpUU3RfTGprckM2NE4wMWdKRF9pbGVHSXk0aFBOY1p6Qi0wWm03aFRIS3FRQTNfSHF6dTltMElZb2VJYUM0ZXQ2SXR3TG9QT3I5aTVtRHIxQVh6eER3MTgxWDFPZTRrRzRtZ053cDJlb3hBeTFfNk8ySFdseGtObFJqekp2N2dIUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US warship spotted off Cuba’s northern coast as Trump weighs military action against island - The New Indian Express",
+      "newsletter_summary": "A United States Navy warship was sighted off Cuba's northern coast as the Trump administration weighs potential military actions against the island nation. Regional diplomats have described the Cuban government as increasingly vulnerable, prompting strong denunciations from local organizations against external threats.",
+      "deep_dive_audio_script": "Geopolitical tensions in the Caribbean have escalated sharply after a United States Navy warship was spotted operating just off Cuba's northern coast. The deployment comes as the administration in Washington actively weighs potential military and economic pressure against the island nation. US diplomatic representatives have publicly characterized the Cuban government as politically shaky, heightening concerns of a looming confrontation. In response, various Cuban civil organizations and regional allies have strongly condemned the military posturing and threats of intervention. International security analysts are closely monitoring naval movements in the region as fears of a potential strike continue to mount.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWVNra2FIbG9UQlEyU1VhdWhPUmpYV2Z2a3p1cnVySEkyUnBURmNvb0l0N0NGeXRNQ0NYb0xtNGl5Y2hsc3B1djEtNmgwMVBjNnN1aVBod2M0bGRMRnJCTGtZTlJzVlpaOUhkNXFSYXNrazU2VTB4Nl9LcVJPVldjR3EyUy1sZ3l3Ujc1OHhTbXRDNUFIdkxJM2RrRUVGTGk5dUVIaDRCMDBDVGQzZlZVc0RiOC1Oc1lycl9PZkFNbk9IalNKSUNrNHFJd2dOSE5ocjREYktadVTSAeYBQVVfeXFMTXhWZ2JTUzdiVVcycFpVQVZMWnozWFNoT0dUTWVUOUVqbXZucnl4dVZjUnJZQU5HR1BCRGt4VlctWHBrY0hFNzZCdzU0N05ibHVyd2huWUVHM19fajZ5N3JBZElUVDBzTHdBdHlGN0p2O3BktEtYYUZ3dzZwY0EtbEtnWjJuY0ZtUG4yTVNBM19hUDFDM3ozNi1xaGx6aVRvdm9nS0V4S1RFMHRYSC1XQTFIQjV4bVhFLWdsUkRvVi1icFVMWFVTMDVFRldwdVRPR25qUF9EQ2w0aU9iWVQ4am5KamZYSEE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Children among 9 killed after car hits divider on Bengaluru-Mysuru Expressway - India Today",
+      "newsletter_summary": "A tragic accident on the Bengaluru-Mysuru Expressway left nine people dead, including children, after their SUV collided with a highway divider. The victims were members of three families returning from a pilgrimage to Tirupati when the vehicle lost control.",
+      "deep_dive_audio_script": "A devastating road accident on the high-speed Bengaluru-Mysuru Expressway has claimed the lives of nine pilgrims, including two children, returning from Tirupati. According to local police, the victims were traveling in an SUV when the vehicle violently crashed into the concrete highway divider. The impact was so severe that emergency responders had to extract multiple passengers from the mangled wreckage. Preliminary investigations indicate that driver fatigue or sudden loss of control may have caused the vehicle to veer off course. State transport authorities have renewed calls for enhanced safety measures and stricter speed monitoring along the heavily traveled corridor.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMjNxa0hTYkNqUkxubFVoUmEtUk05WkpDWndRT2IzSzNza2JDZnVVcWRsOGlkVF9EdDBGcDVVamFTVFpNaDAzei1MSURrRE8yV09jN2czcF9ZaGVLMm1OYXBGM3N4S0R5SUQzbVZ6cHgzbHlaZHpPRVQxTkJyVVNfMzdEck5TU2xqUG9ubTdHa3BXRFcyYWN0bWhlZ1hMZEw4SDZDSWpMd19fMG9fV3ltRkJGNXNYVkhYUWZpMTV6cmV2R0Zja1pFV2FraXp1bkZUOVVKYkRCYjBqQ0xwY1JOdlRTZmNSaVNYV0HSAe8BQVVfeXFMUFNUOERsWVNUbVJpZk9UU0JmU0ZOV0lSd19ISzl1bXNYRnNNbVBBUGZ1Y0JJb3BtS1MwNDhYRUgxZUJVekc2Qlkycm1HeVBhZmhqLTUyQU15T0pTakd4YnlCOHhEMUR1bEZ5N1NuUmR1TzQyUno5UUFmTjNzWFZ6Nms0U1V5SHJ0eUNxNlFhdXd3WnNfYVhfNDdBbE0tcnVQVG1rSmg1UFBua0xGQ0F0S0NYbjVvQlZWR3dwMDRPS1hlR2lQRU1FY2Z1NDJ4enNHczZZYnVVaE5uN2I0WmJXd0ZTOWYtOEdBckNIR3lXNGc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "'Mohammed Shami's In Our Team, Will Tell If He's In XI': RLD's Jayant Chaudhary - NDTV",
+      "newsletter_summary": "Indian cricketer Mohammed Shami has officially joined the Rashtriya Lok Dal in the presence of party leader Jayant Chaudhary in Uttar Pradesh. While confirming Shami's entry into the political fold ahead of upcoming state polls, Chaudhary kept cards close regarding potential electoral candidacy.",
+      "deep_dive_audio_script": "Indian pace bowler Mohammed Shami has made headlines by officially joining the Rashtriya Lok Dal ahead of the upcoming Uttar Pradesh assembly elections. Shami shared a public stage with RLD chief Jayant Chaudhary at his native village in Amroha district, signaling a major foray into state politics. When questioned by reporters about whether the cricketer would secure an electoral ticket or contest a specific constituency, Chaudhary responded with characteristic sports metaphors, noting that Shami is firmly in their team and announcements about candidate lists will follow in due course. Political analysts are watching closely to see how sports celebrity endorsement translates into voter engagement in western Uttar Pradesh.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWXlKSVVtYTZzYUlfUjlXWjI3LWZyVEFtTFZwWXNHbUFXMGd1NmhWWmV0V2NNby1ZdXg5dnoyWkVXMHpBLVljS2RnT090RU1lX3U4SXBYM1dYRzdrSUF5dHlqTXR4UHNiWkNtcmxZTDBMRHl2R0NSdERMSWNvS2M3WmI4V0pCVGhxOUl1QzlZM2ZyRzJaYXBNQXVTeWJaNTA3NVRnM2tXanNTdmU1VFJhVUJnMEdvY0pBTTZZTGRwbVA0dzZwajBkS1paSVBjUnlsRzJmQUs5TU9pWlo1bE1DWDZPdm1uVnNONnNET2hjdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Vivek Ramaswamy returns to Kashi after a decade, attends Ganga Aarti with wife, signs off with ‘Hari... - Moneycontrol.com",
+      "newsletter_summary": "US politician Vivek Ramaswamy returned to Kashi after a decade to participate in the traditional Ganga Aarti alongside his wife. Expressing deep emotional connection, he remarked that the ancient holy city feels like family before signing off with traditional greetings.",
+      "deep_dive_audio_script": "Prominent US political figure Vivek Ramaswamy visited the spiritual city of Kashi for the first time in a decade, participating in the grand Ganga Aarti alongside his spouse. Dressed in traditional attire, Ramaswamy observed the evening rituals on the ghats of the Ganges and expressed profound admiration for the cultural heritage of the city. He remarked to reporters that visiting Kashi evokes a deep sense of family and belonging. The visit concluded with spiritual salutations, as he signed off with traditional chants, drawing significant attention from both local devotees and national media outlets covering his cultural tour across India.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSHpxZFNqUGswUy1TMFVhQ2FBZF9nVFZLc3pBT2RrSHF1bmNVQmRGdWp6SzJaNjRrWnJaSWYxM1U5dER6N1U5bW00UVlCTWVXSXRwNVJCbFdOaE5QUmFQTmdYNmkxZmdsWk9yOUp1WHBvdnVIdEhUWVZ5TmpGeFVVbGVQamp3cC1QcUd5SWZQRnh4c204eFIyUlN2d3FEbGtEblExMDZkaDdxU09jbENDWXF4LXhnMEU3WVR0dDctUEFXLWNseWlyUzZOckt0SEtpWnRRanBuNEdYSVZMY0szbVAwcmNrYnUtUWfSAe8BQVVfeXFMUE1fdloyeWFnN01MZ3RDNU9hazVwdm1KWHJlTFRfeDh0OEp1elBhQmdHZVpHMkxvRUdnRWVtYUpTbXktQkVuWlVyeS0xSnBhdy1Odlp1dGR1WVBjUUQtaFp2N1BsMkZZd2pkTzdqRVoxYVE2alNGWlJOcHQyeTJURURnRU5NS1MtR0dUdGxZQng4ZjZMWUE5TnR1ajF3RWUxcHp1a1Nrbms2YTJOdlVqeUJFR0tSZ29VVV9KVjZvZHQ1VjdRZHhEaTFlX0dmMFFMWlhDWE9LbnlIeTIya2RCWlMwREduT3ZQb2dFZnRDTDA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Tourist from Uttar Pradesh dies after falling unconscious in Sonamarg - Greater Kashmir",
+      "newsletter_summary": "A businessman from Uttar Pradesh tragically died in Sonamarg after collapsing due to medical complications amid harsh winter weather. Reports indicated that the tourist had been attempting to charge his mobile phone using a car blower while staying in an unheated hotel room.",
+      "deep_dive_audio_script": "A holiday trip to Kashmir turned fatal for a businessman from Uttar Pradesh who collapsed and passed away in the Sonamarg region. Initial reports suggest that the victim suffered acute medical distress amid severe cold weather conditions while staying at a hotel experiencing power outages. Local accounts noted that guests had been resorting to unconventional methods to keep devices functional, including charging phones inside vehicles using heaters and blowers. Emergency services pronounced the tourist dead upon arrival at a local medical facility, highlighting the extreme vulnerability of travelers facing harsh winter weather without adequate infrastructure.",
+      "source_name": "Greater Kashmir",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGhFRXNxS0UtVENlOHV1UjFiNTJINldWT1FvUzgtUVBFbE0tRGh5cDUyMk96c1FKX3owVmZ4ZDgxU3liTzlGVHA3Mzl5cVJ4VEplbU55SDRCSkFjaUpZa1BWdGo5bGVLWFRadEFwcXZpb0NSU2tPQW1rZlhDS3ZKMkdhUzNTWWVMZUVXeDRpSHM0UTl1cmRqREtzSFVCeHp6bVRhaXp6YTQ0cWpvNXdYLVJwcEh5eHNs0gG-AUFVX3lxTFA5ZER2bnJjMGRDUW5DRHI2QTNJbWJ0UHpRMm1SeFRvVTdSQUNta3pkcGRaTEpSME54cjRYUV8wRXBXWWgxQ05lR3pZcG1hWTZ2TTRJTHo1Xzl3RVRzdEwxclNqc3pHaERrcHZYVVUwTk1fU3NHUDAwam85V1BUZDBSdl80NUZPWkxfeURxdUItOEUxMXRQM2VXaUJVVmh6QmFYaGVFWFlaUmdfdDg0M3BpNVN1UDlxS1ZranA2Rnc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Pune police arrest couple in Bank of Maharashtra's Rs 92.54-crore fraud case - The New Indian Express",
+      "newsletter_summary": "Pune police arrested a local couple in connection with a massive cyber fraud involving the Bank of Maharashtra totaling over 92 crore rupees. The breach compromised approximately 65,000 bank accounts, prompting swift cyber cell investigations into flagged IP addresses.",
+      "deep_dive_audio_script": "Pune city police have made their first major breakthrough in the Bank of Maharashtra cyber attack, arresting a local couple linked to a staggering ninety-two point five four crore rupee fraud. Investigators revealed that the sophisticated breach compromised over sixty-five thousand individual bank accounts through unauthorized digital manipulations. Cyber cell units had previously flagged suspicious Internet Protocol addresses connected to the assault nearly a month prior to the arrests. Law enforcement officials are currently interrogating the suspects to trace the wider financial trail and identify other domestic and international syndicates involved in the multi-crore cyber heist.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWYyaS0wRVQta0lYcG9Qc3g5Wk5NYTVLY3Bfb3FNRTB2Ulo5WmMyYkZ1MEtkSm81T2hvQ3VpdVFadzY3RTU1bXlIZkx1VHRlbXRadEp4M1U2cDVUMTV0cEJhTjhWSEhEeGVYcXJSQ0tTQkc1S2hJbXZmd0h3bktyWUM1dmVPZFFsMzJfOEtaVFBjZDFTNWl3UVdnVG5JUzNtS3R1WVJGbDBSY2lPeWwyZzlmNlZXMzVHWTJtblA0NTJ6TTJIb19naDhsdHVCTEhnRTRHZdIB4gFBVV95cUxQanZRTndWX1poZVB6aF9VQ3RrSVlRUUFmbDZuN0JJMGYtalBjMU5vN0tXeFdPTXJaeUNVb2NfaUYycEdTcEpjTEpsNDhlQzhNWW9xN3Y0aVVGTUpGOEZIdklVaU5KU1R2Qm9jWk5Mcl9MVi02Q2JNbklZTE9hN3RTOGJ2cExoTWtYTjd0Q1RMN1ZBc2Y3UnBBOElzSXpLcVYzMVpDc0t4T2x4MDNmSHZFVlRlemdneUdqZE1MMllRZDBZMDk1MWpYOGh3MFU2STJTV1pjWFZ3bllfdmJkMk5QWElR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Sensex, Nifty enter final trading week of 2026 after sharp losses: 7 key triggers to watch - Moneycontrol.com",
+      "newsletter_summary": "Indian benchmark indices Sensex and Nifty are heading into the final trading week of 2026 following substantial recent market corrections. Investors are closely monitoring seven key triggers, including crude oil price movements, foreign institutional investor capital flows, and upcoming macroeconomic data.",
+      "deep_dive_audio_script": "Indian equity markets represented by the Sensex and Nifty are entering the final trading week of twenty twenty-six following a series of sharp sessions marked by considerable losses. Market participants are keeping a close eye on seven critical triggers that could dictate market direction before the year concludes. Key economic indicators on the radar include crude oil price fluctuations, monthly automobile sales figures, US Federal Reserve meeting minutes, and foreign institutional investor capital flows. Analysts suggest that while volatility is likely to persist during the holiday-shortened week, bargain hunting in select sectors could help indices stabilize before the new year trading session begins.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb1UxcmpKX0w5VUhsdTRUenQ1ZXNvXzh5anRNZEc1NVYxbHd5LWlSUF9NbDFweWtKWUJQVTAteTFGZktEU2M4N2hLbGFQMjhtRURNWG5XQWhxWVlxQVFvbVdMV3BOOS0ySEw1VUJYTzA0WmpSWl84Y2J2YUJzamFJRWd5T3ZWVU5xdERXTkJnNzZxX3I1SXVMbW84VzhGdUFzSHRubTFDaFV0c1hjUGVqMXYwLXBSQ3JYa3JrYmU0V0gwWmZUTG9kZkpicjV3MDladmhqMWJ1cUVSTmgwQ3N6dzZHS2wwbVZo0gHuAUFVX3lxTE9CSTV6ZzJZMEFBaVpmLXROelhCcDJqYVBsVEptQmZ0MzFoTjMyei1QTGFCRk9YT1hhT1NUNWRZMkhkVFlQNUV4Rmg5Wks1VU1PaDlPdllta0M1LTNBSEVBakd3MXZ1eUNUYkR4bExuOENUN0U2T19PNlE4ZlNtcUhVTTBSckdQaDRDMjRyZnpWNE9NMWQ1ajJIc0pGbmFqNW56ZDNXdFVkM2xpVEVwX0ttd1d1dGdRUUhYNXdWdmpIZWc2SEVTYUxwRGJ3cWQ3ZUZOZGlwQnpCR09FbVFZVTZnSndlb1pJU19ta1RGeWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "1.5-Hour Chase, Vehicles Rammed, Then Gunfire: Singapore Police Explain Why Indian Bus Driver Was Shot Dead - News18",
+      "newsletter_summary": "Singapore police detailed the circumstances surrounding the fatal shooting of an Indian bus driver following a dramatic one-and-a-half-hour expressway chase. The driver allegedly rammed multiple vehicles during a highway rampage, prompting officers to use lethal force as a last resort.",
+      "deep_dive_audio_script": "Singapore law enforcement authorities have released a comprehensive timeline explaining the fatal shooting of an Indian bus driver after a chaotic one-and-a-half-hour expressway pursuit. According to police statements, the driver engaged in a dangerous rampage, ramming several civilian and official vehicles along major thoroughfares despite repeated attempts to stop him. When negotiations failed and the vehicle posed an immediate threat to public safety, officers discharged their firearms. The Indian High Commission has been actively assisting the grieving family of the Tamil Nadu native, while transit security experts continue to evaluate the incident to improve responses to unconventional transport threats.",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONi1jNjQ5OUNRM2RncC02QjNmY1VZdUF3RzlUSDZvZTgzZnQyNnp1YUJfbDBBWThWTllDT05uTUhXNXZoX2JfWVBZY2sxOWo2dDhWSlhZbkdZcS00UXBHbTd5cm94bndnbUNtbXkwZGZuM1J0d2xxMnU2WEpxU1pPU0h3YVJwdlFpazZSUXBJNk1OMHBqdFpzVmtDMnhqVGlic3BvS1BBTGprellKU3ZuU1RHWXRrV3l6TkpaRTkyRXRJWmI3MG1iWmJ6VVFNUzRwN3RCbTh2Ry1Rc2J3cnBJdEFn0gHnAUFVX3lxTE1Bc2hGSGlQQnYtUldyNXFpYWctcnBnNF9ZakwwbUV6RGJHVW5Va0k1MENlTXBHRkF4eGFvME5MNmEwOGdXMGZ4UHMzcUdqRW9NdHZGUmNfa2dmUWtodkpMRUhhVjFoMnU2UTF5OHhlakhoOFBCZ3c2eGpJbzBoY2llSjNBb1RqZURiRVY0NkpIY0ZaSGx2ZWw5QkdhOW5JSEVMNWJOMW45U3JNZnFHUnJBQnNTNk1ocmFVN1c2aUFrU2JFRnBoSkUxRTdZamhmUDdSRXVRcVdVa2tRdjhxa2t1dG5HQV9UTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "2 killed, 24 injured including Indians as missile debris hits residential properties in Riyadh - The Times of India",
+      "newsletter_summary": "Debris from an intercepted Houthi missile struck residential properties in Riyadh, Saudi Arabia, resulting in the deaths of two women and injuring 24 people. Several Indian nationals were among the injured individuals receiving medical treatment following the cross-border attack.",
+      "deep_dive_audio_script": "A hostile cross-border attack over Saudi Arabia resulted in tragedy when debris from an intercepted Houthi missile rained down on residential neighborhoods in Riyadh. The impact killed two women instantly and left twenty-four individuals wounded, including several Indian expatriates residing in the area. Local emergency services rushed the injured to nearby hospitals for immediate trauma care. Diplomatic missions in Riyadh have confirmed that injured Indian nationals are receiving necessary medical support, while international condemnation mounts against escalating missile strikes targeting civilian population centers in the region.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdk1DTmxYMk5CSlg1OG5MeXVuRjNBUlNDYUlqRGNXLVJlWU5WUW5fTi14TzVDdzVqZDNUUU15SGo1WjZMSlhtWWhLclkydXlkSEVsZTRpd0RtZ29McnJCRFdtcW9MOUtTWHBfVXBnWkNGSTFOX0NadkN2Mmk1TGZrVFBOZTI3S0YwVTB2TmtRTUZXcWtYMlRFTENyVy1hcFhaTkFNVnlXSGNiVVhId1FLalA4elhIaDQzZnljbTZiVmkyelFPb2UxNF9ibmVEN215Rm11UEd4SFlyMEFyQzJwemZmZlE1V0pJeURZekRHQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Indian-origin teen dies by suicide in NYC after relationship with teacher emerges - India Today",
+      "newsletter_summary": "An Indian-origin teenager died by suicide in New York City following revelations about an inappropriate relationship with a school teacher in Queens. The tragic incident, which occurred after the victim went missing, has prompted intensive investigations by local child protection and law enforcement authorities.",
+      "deep_dive_audio_script": "Authorities in New York City are investigating the tragic death by suicide of an Indian-origin teenager in Queens after an inappropriate relationship with a school educator came to light. The seventeen-year-old Hindu priest trainee was found dead following a brief period when he was reported missing. Subsequent police inquiries uncovered evidence detailing an improper relationship involving a local teacher. Child advocacy groups and community leaders in New York have expressed profound grief over the incident, calling for stricter accountability and robust mental health support systems within educational institutions.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV0RmYkpsbXZocTJFTGxXUlFpYmJRRnpoUnhVWUtOU1pYT25ZeER2YUpMb3BIRHljdDVzcGpvUTBKdHQybzBHRzdENmtWUFRyTEdEZm1kaEp5akhoUlJtTXNkTVFmalY1VW9aeUhtVktUeHFHOHB5R2dpRkhpc1BhV0l2eWZUWTkxYXJVd0dYOVZkdmdnV2RUck9LX0E5OFRNemdsQzBUckxyTlN0VENmVHFxaERYbEZqdlp3eTBoYnBjcngwNTZvZXQzUzRWRHZnTGVxOE9na0sxT00?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "9 Women Killed In Crowd Crush Before French Rapper's Show In Cameroon - NDTV",
+      "newsletter_summary": "A fatal crowd crush outside a stadium in Cameroon's capital city resulted in the deaths of nine women prior to a concert by French rapper Tiakola. Emergency services deployed heavy resources to manage the panicked crowds and transport injured attendees to local hospitals.",
+      "deep_dive_audio_script": "A festive concert event in Cameroon turned into a disaster when a massive crowd crush outside a Yaounde stadium claimed the lives of nine women. The deadly surge occurred as thousands of eager fans attempted to enter the venue ahead of a performance by popular French rapper Tiakola. Security barriers collapsed under the immense pressure of the crowd, causing panic and stampede conditions. Medical personnel rushed to the scene to treat dozens of injured attendees and transport critical cases to nearby hospitals. Local authorities have suspended subsequent events at the venue pending a full safety audit of crowd management protocols.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXFuTHNDN1l0SXczMkl0SHJManVrM0QydkktTGhqQW9tTndDaHFsN3lqSDNrM1VHRnJ5c2ZCWVc2Z2VDZnQ0Rm9wWjYwb3h2RkFlM1FTWjd5MDNjQ1o1QXNOeEdYUmpUeVpsUlhYbG51Q3RVWDRaa0lHRHBYR0I0U2RpeUtKSGJ6SVowNlZwV0dZclVtYkhzREdXVkxlenhRUTVSTWwzUW84Q2dQLUFOcUpZbGtNVnpsaDFGS1NmZnpiazl5d1lwRdIB0AFBVV95cUxPbWc4bWNIZlB2VzVrZm9WQWh0dm8tX1RsX25NS045aDFGU0xNRk5CM0JoWEJEQU1OSzdrOFBMZEl0YlVIa3gyZU5JeFRKUGdPVDAzeXIxRkgxNEdteTRCNl9MS0kxU2hyZjhLaVdPUUxhcmMxX2szVm9QWkNrVUJVa3JTUWUyT0g3ZkhfZ09rN1Q0dy1wWVFiS1JnYjVxb012RkRGWE9KWUlvbDVHSlZ3bHpTblFyanFnMGU2ZzRNdGNDbDhQNjBqbGJOdXRKM0xU?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 23
+  "new_stories_count": 15
 }
