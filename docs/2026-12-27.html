@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 27, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina - The Hindu</span> <span>•</span> <span>Fresh Avalanche Hits J&amp;K&#x27;s Gurez, Several Feared Trapped - NDTV</span> <span>•</span> <span>US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida - The Times of India</span> <span>•</span> <span>36-hour white alert: Heavy to very heavy snow, rain to lash J&amp;K: MeT - Greater Kashmir</span> <span>•</span> <span>US couple detained in Jaipur over alleged child pornography, sexual abuse; three minors rescued - The New Indian Express</span> <span>•</span> <span>President Murmu confers Rashtriya Bal Puraskar on 22 children for their outstanding achievements in diverse fields - News On AIR</span> <span>•</span> <span>Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi - The Hindu</span> <span>•</span> <span>Congress offered SP 70-seat list, but pushed for 100 | India News - Hindustan Times</span> <span>•</span> <span>Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera</span> <span>•</span> <span>Indian-Origin Teen Found Dead In New York After &quot;Relationship&quot; With Teacher Emerges - NDTV</span> <span>•</span> <span>Israeli strike in Lebanon targets Hezbollah&#x27;s chief of staff for posing an &#x27;imminent threat’ | World News - Hindustan Times</span> <span>•</span> <span>Ukraine: Zelenskyy warns of large Russian strikes before New Year - DW.com</span> <span>•</span> <span>Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings - NDTV Profit</span> <span>•</span> <span>Beyond Hormuz: Energy beneath our seas and above our fields - The Economic Times</span> <span>•</span> <span>BSE Revises Price Bands For 38 Stocks From Monday; Shalimar Paints, SJ Corporation On The List - NDTV Profit</span> <span>•</span> <span>Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know - Al Jazeera</span> <span>•</span> <span>Maldives govt backtracks on Christmas ban after massive outrage, says resort festivities to go on - ANI News</span> <span>•</span> <span>‘Killed my family’: Florida man&#x27;s chilling confession after stabbing woman, 3 children - The Times of India</span> <span>•</span> <span>Two killed, 24 injured, including Indian, in Riyadh missile incident - The Siasat Daily</span> <span>•</span> <span>2 more tankers catch fire after hitting naval mines: IRGC - Rediff.com</span> <span>•</span> <span>Sudan: Rival armies clash near Ethiopian border, both claim victory - DW.com</span> <span>•</span> <span>Iran threatens to hit US AI infrastructure in Middle East - Gulf News</span> <span>•</span> <span>Russian President Vladimir Putin signs decree to conscript 286,000 Russians for military service in 2027 - News On AIR</span> <span>•</span> <span>Pakistan shuts Al Jazeera’s Islamabad bureau after row over Balochistan attack coverage -ThePrint</span> <span>•</span> <span>‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina - The Hindu</span> <span>•</span> <span>Fresh Avalanche Hits J&amp;K&#x27;s Gurez, Several Feared Trapped - NDTV</span> <span>•</span> <span>US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida - The Times of India</span> <span>•</span> <span>36-hour white alert: Heavy to very heavy snow, rain to lash J&amp;K: MeT - Greater Kashmir</span> <span>•</span> <span>US couple detained in Jaipur over alleged child pornography, sexual abuse; three minors rescued - The New Indian Express</span> <span>•</span> <span>President Murmu confers Rashtriya Bal Puraskar on 22 children for their outstanding achievements in diverse fields - News On AIR</span> <span>•</span> <span>Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi - The Hindu</span> <span>•</span> <span>Congress offered SP 70-seat list, but pushed for 100 | India News - Hindustan Times</span> <span>•</span> <span>Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera</span> <span>•</span> <span>Indian-Origin Teen Found Dead In New York After &quot;Relationship&quot; With Teacher Emerges - NDTV</span> <span>•</span> <span>Israeli strike in Lebanon targets Hezbollah&#x27;s chief of staff for posing an &#x27;imminent threat’ | World News - Hindustan Times</span> <span>•</span> <span>Ukraine: Zelenskyy warns of large Russian strikes before New Year - DW.com</span> <span>•</span> <span>Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings - NDTV Profit</span> <span>•</span> <span>Beyond Hormuz: Energy beneath our seas and above our fields - The Economic Times</span> <span>•</span> <span>BSE Revises Price Bands For 38 Stocks From Monday; Shalimar Paints, SJ Corporation On The List - NDTV Profit</span> <span>•</span> <span>Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know - Al Jazeera</span> <span>•</span> <span>Maldives govt backtracks on Christmas ban after massive outrage, says resort festivities to go on - ANI News</span> <span>•</span> <span>‘Killed my family’: Florida man&#x27;s chilling confession after stabbing woman, 3 children - The Times of India</span> <span>•</span> <span>Two killed, 24 injured, including Indian, in Riyadh missile incident - The Siasat Daily</span> <span>•</span> <span>2 more tankers catch fire after hitting naval mines: IRGC - Rediff.com</span> <span>•</span> <span>Sudan: Rival armies clash near Ethiopian border, both claim victory - DW.com</span> <span>•</span> <span>Iran threatens to hit US AI infrastructure in Middle East - Gulf News</span> <span>•</span> <span>Russian President Vladimir Putin signs decree to conscript 286,000 Russians for military service in 2027 - News On AIR</span> <span>•</span> <span>Pakistan shuts Al Jazeera’s Islamabad bureau after row over Balochistan attack coverage -ThePrint</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 27, 2026 · Morning Desk · 24 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-27.html" selected>2026-12-27</option>
+<option value="2026-12-26.html" >2026-12-26</option>
+<option value="2026-12-25.html" >2026-12-25</option>
+<option value="2026-12-24.html" >2026-12-24</option>
+<option value="2026-12-23.html" >2026-12-23</option>
+<option value="2026-12-22.html" >2026-12-22</option>
+<option value="2026-12-21.html" >2026-12-21</option>
+<option value="2026-12-20.html" >2026-12-20</option>
+<option value="2026-12-19.html" >2026-12-19</option>
+<option value="2026-12-18.html" >2026-12-18</option>
+<option value="2026-12-17.html" >2026-12-17</option>
+<option value="2026-12-16.html" >2026-12-16</option>
+<option value="2026-12-15.html" >2026-12-15</option>
+<option value="2026-12-14.html" >2026-12-14</option>
+<option value="2026-12-13.html" >2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Global tensions surge around Cuba and West Asia while heavy winter alerts grip Jammu and Kashmir</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-27/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good morning and welcome to your morning news briefing for December 27, 2026. We begin with Sheikh Hasina declaring she has no fear of death amid escalating political turmoil in Bangladesh and increased border vigilance. In Jammu and Kashmir, a fresh avalanche in Gurez and a thirty-six hour white alert have prompted severe travel disruptions and rescue operations. Internationally, tensions mount as a US warship is spotted off Cuba while nineteen tankers head toward Florida, and Israeli strikes target Hezbollah leadership in Lebanon. In domestic updates, President Murmu conferred the Rashtriya Bal Puraskar on twenty-two children, while Rahul Gandhi questioned authorities following a deadly rat-hole mine blast in Meghalaya that killed eight workers. In Uttar Pradesh, seat-sharing talks face a stalemate as the Congress pushes the Samajwadi Party for one hundred seats. In financial news, the BSE revised price bands for thirty-eight stocks, and investors look toward Budget 2027 for clarity on small savings schemes. Finally, global developments include renewed protests in Tel Aviv and the Maldives backtracking on its resort Christmas ban following intense public outrage.
+
+Good morning and welcome to your news briefing for December twenty-seventh, twenty twenty-six. We begin in Sudan, where rival armies have clashed near the Ethiopian border, with both sides claiming victory while Khartoum accuses Ethiopia of direct aggression and supporting the Rapid Support Forces. Next, Iran has issued a stern warning, threatening to destroy United States artificial intelligence infrastructure in the Middle East and suspend Gulf oil exports if hostilities resume. In Russia, President Vladimir Putin has signed a presidential decree to conscript two hundred and eighty-six thousand citizens for military service throughout twenty twenty-seven, raising draft targets by nearly ten percent. Finally, Pakistan has shut down Al Jazeera’s Islamabad bureau following a bitter regulatory row over the network’s coverage of recent militant attacks in Balochistan, drawing strong international condemnation.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 24 of 24 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Morning" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina - The Hindu</h2>
+              <p>Former Bangladesh Prime Minister Sheikh Hasina stated that she has no fear of death as political turmoil deepens and regional border vigilance increases. Security forces have tightened their vigil along the West Bengal border ahead of her anticipated movements.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_1.mp3" data-audio-title="Story #1: ‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU0R4anp2aVM3WFF3aWtWaGJtLTEyU1V6Q0hGRVJJZ2o1c0VtdzJBdy1ub0tSdmFQUjhlRldkQTdvcmhRZS0wZXoycWJTN1JwT3EySjljUGhYOXBaRnNvc1Byc3Y0aGpqV1VCcVBzeHF1TFZvZThHTld2Q25UeVNuQ1FTcS0tODdWTFV2ZnBCazVsSXByaGJadkpRcUxib0stRGp2dVo5MmRYbGt1MWJkSHc0bDd6ME9nTUpYeC1UUzk5N0VmWEZKTloxb0pESXNiNUhNeUsyckwwTkhi0gHjAUFVX3lxTE5Ed2tDZFpoVjRSTS1FTG9nNG9lNnBUQlpCTFR6alhTbUVTelI5U0xWZWQ3SzR0dHVvZ0pnT1ZVSlpOel95TkROTllwa1VIaDhsaUZIWVBTRDZPczNiNkFQUVlCLXl5a3VVX25VZmFFWDJlTHNESE85Ynd2VG9jTHJfWC1vZl95NXl5clVkbDR1LTJQY2stN1V5YjZLeWVlN1A5Y3NQOWZvM3ZxQnhWdDQzb2tEOVJuY0FLMGljUGZra2E1VW1GTlRVRFFoZU9CRnhfbUFEZWRYLWZBQ0VISDJvN1VJ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>Former Bangladesh Prime Minister Sheikh Hasina has made headlines by declaring that even if safeguarding her country costs her life, she holds no fear. Speaking amid volatile political developments, Hasina expressed gratitude toward India while security agencies intensified border vigil across West Bengal. Authorities remain on high alert as demonstrations and political uncertainty continue to grip the neighboring nation, raising concerns about regional stability and cross-border security measures.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="Hot Topic" data-slot="Morning" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Fresh Avalanche Hits J&amp;K&#x27;s Gurez, Several Feared Trapped - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#2 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Fresh Avalanche Hits J&amp;K&#x27;s Gurez, Several Feared Trapped - NDTV</h2>
+              <p>A fresh avalanche struck Gurez in Jammu and Kashmir, leaving several individuals feared trapped as rescue operations commence. Incidents of avalanches and boulder strikes across Jammu and Kashmir and Ladakh have resulted in multiple fatalities and prompted high-danger warnings.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_2.mp3" data-audio-title="Story #2: Fresh Avalanche Hits J&amp;K&#x27;s Gurez, Several Feared Trapped - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY1ZSS3JtWnpVZTlodmpFeWx1YTNUM2l0X3NEN3ZpSjV0QTU1a2tFMzEzRTNRMmpORzIyRHpjbXBsajAwcFF6ZmptXzBfSXA1UEJYSFRiQWpyWUJQeWZMV0dwVVJvMHgxZzNDYWcxd203VVhDcDRQcktZNlAzTF84TzB6LVN4UmFhVWEtSTlpeHB0QzVWcjBYU095ZjZGUG8xVEV5MDB0dVR2cjNQNldrTS1pVmswTG1TQjhRbERob1JPVzBzcUxoaDExRE5pNm9J0gHYAUFVX3lxTE5maWFDUFA2d3FWMnF2Vmk0SkF3akpIbmsxY0xTTXZjQ0l0cGJ3OGp2UlVHQndxY19FQ29oOHJoaWpjVnlvWTVsaDV4U00wT2s0ZDBOb2NEV0ZvS2ZMaEdWS0w2NmFPUW5Gd3VlaTVtR1hHVTZxTmhoSEhmT2NXSEo5X1RLeVY0Tzd3ckEyYjVPMmswc1gwT2tOMTlCekZacDJlYWZZZ0VTRkJPUHJqdlJNRkl2SkNReXpQWER4N2QxdS1ibjdHNGJsang0d3hfamR3X21UMEROTw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>A fresh avalanche has struck the Gurez sector in Jammu and Kashmir, leaving several people feared trapped beneath heavy snow and debris. Rescue teams have been rushed to the site as authorities grapple with a series of weather-related disasters across Jammu and Kashmir and Ladakh. Officials have issued high-danger avalanche warnings across seven districts, urging residents to exercise extreme caution as continuous snowfall severely restricts rescue operations and everyday movement.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="World" data-slot="Morning" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida - The Times of India</h2>
+              <p>A US warship has been spotted off the coast of Cuba as nineteen tankers shift movement toward Florida, escalating regional tensions. Cuban leadership has asserted that the nation will not surrender in the face of ongoing foreign aggression.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_3.mp3" data-audio-title="Story #3: US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSUphbkkxZ0doeFlvZVROT3ZIaExjSkEyT0RIbGJTNXZHUXJZZWgwbjBLRjJSSzFTbENMSkdNX1NVelhQWWZDcmhNUFJpUU5fd09KVGVVSk1DcEFnWHRNX0FXSGtkRDRiamdOdmt5YXRnVTRpOEVrTlc3cXY2eXlGblFqWjdzSldFNXN0eW9BVvNudXFQdW9kR0pIVmRSRW5QZlhjcE1XaW9CNUswYjAwaldjcFJSMWRpV3Z1WHRUS3BreDhGV0ZBSHFDLWh2bGZTNEhsLUZQVHBQdlM3Ni1uZXp0Q3Z0UdIB6wFBVV95cUxOSDVJVkUyRF9hRUJ6V0dsUXBidXUzM1YwT2NveDhDbEVIR0dtUGJtaFVZaTBFcG9fUWJnMkNiU0pWTHFHSE4wS0lZbS1ESWxUUGZsV2FieVVuRUNZQzM1M1dsSFFCMFFDRjgzaWtMajg0d1FDOENPQ196LVg4ZktHSmhVbnRfLTlJNm9PNkNpWERYOXcyM01pVENQNHZjcUF1OEJtREN6ei1mV1AtRllybGh0OWdlQmphSFBYOUhENkZaeVBhVFotRUpVZU41MS0weHl0RUVtams5Mm53YnFERW5YSzhQQ1pJMVdJ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>Geopolitical tensions in the Caribbean have intensified sharply as a US warship was spotted off the coast of Cuba, coinciding with nineteen tankers moving toward Florida. While American officials monitor the shifting situation, Cuban President Miguel Diaz-Canel stated that the island nation will refuse to surrender in the face of mounting external pressure and military activity. Analysts note that these developments mark a significant escalation in diplomatic and maritime friction between Washington and Havana.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="India" data-slot="Morning" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="36-hour white alert: Heavy to very heavy snow, rain to lash J&amp;K: MeT - Greater Kashmir" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#4 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Greater Kashmir</div>
+              <h2>36-hour white alert: Heavy to very heavy snow, rain to lash J&amp;K: MeT - Greater Kashmir</h2>
+              <p>The Meteorological Department has issued a thirty-six-hour white alert warning of heavy to very heavy snowfall and rain across Jammu and Kashmir. Srinagar airport flight operations have been severely hit for a second consecutive day, with dozens of flights and trains canceled.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_4.mp3" data-audio-title="Story #4: 36-hour white alert: Heavy to very heavy snow, rain to lash J&amp;K: MeT - Greater Kashmir" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlFrYi1OWkdJVDNnVU1Yc3RHWnZJWFhCLWtEaDNQY3c4OUdnX1RXU055RWo0RjBBWnNSRW1XWldMeGN4THhNWnQ1QkpCYk4yMURJLXZpS2dhUXN5OUlyQXRBa3FZMXRBZHdURGM0N1hkOTAwR05Hb0U2WVRMMHh2Z0s3aGtjS0xpaEktWEtLWTdMRHRQVmhVMjQ5cnVLbURkNWgtR3lneDdxbXVnWG1pV1N30gG3AUFVX3lxTFB0LUdQbUdtUEVyYjRwYUR1MUxiOWNKVFRSdFRhRlNrdHBieU5UOWlkRWYzcUcxUUItd2VXUnNjOFBKVThtWG8tWjYybG9GZF9SRVplc1BqME9XRlZNMFljLUpDNWtpMGhnNWozX1JZUzNSTkVrV3dmWWg1TkxyVk1vS2NrQm1XM1JwMm1zLUtYdVJtTm9LLWRsbjA4Sk90NUoyMTkyVEI5bDBieFBPWDhtRFUzQzlCYw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>The Meteorological Department has issued a thirty-six-hour white alert across Jammu and Kashmir, predicting heavy to very heavy spells of snow and rain. The severe weather has severely impacted transportation, forcing the cancellation of numerous flights at Srinagar airport for the second consecutive day alongside dozens of train services. Chief Minister Omar Abdullah has urged residents to avoid unnecessary travel as local administration and police teams work around the clock to assist stranded citizens.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="Hot Topic" data-slot="Morning" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="US couple detained in Jaipur over alleged child pornography, sexual abuse; three minors rescued - The New Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#5 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The New Indian Express</div>
+              <h2>US couple detained in Jaipur over alleged child pornography, sexual abuse; three minors rescued - The New Indian Express</h2>
+              <p>An American couple has been detained in Jaipur by local law enforcement authorities over allegations of child pornography and sexual abuse. Three minors were successfully rescued during the operation, and explicit video evidence has been seized from their residence.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_5.mp3" data-audio-title="Story #5: US couple detained in Jaipur over alleged child pornography, sexual abuse; three minors rescued - The New Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxObS1vOEkxSDdsTVNoRTJhVE4xQnFwWEY3OFRpODVsTG5JVEFEb1Nod2RRQTVNVGlULWlHbV9OMV9IZWZzRV9nb3BMVThQRzItcFZQd1F4NS01ZlU3TUV5T0FFbkU2R0ZZMW9NSlI4c3lucGlPNTJfUURMN3ZETXJDZ3piTThCaFdRWVdOS2N1cUxVSGx2UHdoY0E3elh3QTZ5ZV94Y0NpNG5DUnVIRGZ6ck1YaFdBX3dCem9GNnJUeEVqM01STVUwazlFRTVkYXY2YjBLend3UU5zOU9OX0Q3cWY0b2tFX01kQWVz0gH4AUFVX3lxTE5fV1JDbFYxcFhncVVTRDBxSXZtZVRpYUN0VkxZUjNyWnpZLVg4NmtlcHNPV3haMmpjc0dMQ3VLTlJzOXJQYVBpWE1KMkdEeWFQZHlfZU1Vd1ZJcU5sT1dlVDlvRkhXMmIzWEMybEtEZTBNUlNSV0Z1Y05pelJnVDZDZFo4UkFMM01vWEM3UlZGSy1VYVdqRjM4cy1QTVJGR2xvZU0wUURROXdNYnppYVl3X21hbFZxamNJWmk0R09lZEM3aDZRQmVXekRzS3NHbjNwWlg5ZW02X1FBWFNDRmcxdFdJZGRvOXhPMzFKZUVzMTgwMDR6dzg1?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>Police in Jaipur have detained an American couple following grave allegations of running a child pornography racket and committing sexual abuse. Law enforcement officers rescued three minors from the premises and seized electronic devices containing sexually explicit videos of children. The suspects allegedly lured vulnerable victims using money and chocolates before recording and circulating the material online, prompting widespread condemnation and swift legal action from investigative agencies.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="India" data-slot="Morning" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="President Murmu confers Rashtriya Bal Puraskar on 22 children for their outstanding achievements in diverse fields - News On AIR" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">News On AIR</div>
+              <h2>President Murmu confers Rashtriya Bal Puraskar on 22 children for their outstanding achievements in diverse fields - News On AIR</h2>
+              <p>President Droupadi Murmu conferred the prestigious Rashtriya Bal Puraskar upon twenty-two exceptional children for their achievements across diverse fields. The award ceremony highlighted extraordinary acts of bravery, artistic talent, and innovation among the younger generation.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_6.mp3" data-audio-title="Story #6: President Murmu confers Rashtriya Bal Puraskar on 22 children for their outstanding achievements in diverse fields - News On AIR" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaVhrY0xLQmJKcGRvbll0UTJvWk0wOFExbzhCWFZsclFQUjR1STFFMHQ1N2s0OE5MNDVEcVlwTVFYcHpPQUpiei02WVZsLXVWS0JxRjFOYnQ3dDgzRzY2eUZqWHgyMUFqYl9rS0hqZC1FS2hDd1ZJSERSY09ZcXpPTVNWdkFkYkZaMEZvUkZZREN2aE0yN3NzSEtrdHpYYlFKSEpMb3phNjFhQ0gzal9KeUcwQURVSld6MFBmQkZTYzYxLTBJVnNaS0JjV0dlZ0xNeGtLTk5iOHVreG54QXhidE5uZXhRa09fMzlTSWxXWkZwTE5mOHkzT0xB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>President Droupadi Murmu has honored twenty-two exceptional children with the prestigious Rashtriya Bal Puraskar for their outstanding achievements across diverse fields such as bravery, sports, art, and innovation. During the ceremony, the President encouraged parents to nurture the hidden talents of their children and support their aspirations. Awardees included young national athletes, bravehearts who rescued toddlers from drowning, and prodigious youngsters making a mark nationally.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="India" data-slot="Morning" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi - The Hindu</h2>
+              <p>Senior Congress leader Rahul Gandhi sharply criticized the government following an illegal rat-hole coal mine blast in Meghalaya that claimed eight lives. The tragic incident has reignited intense political debate concerning enforcement failures and illegal mining safety standards in the state.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_7.mp3" data-audio-title="Story #7: Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMnNFU3dGUXhPRWpYWGEwWTVjTDhpY3Myb1pGZHRNaUhaSi1QTkZsLVRJNkIwX3BjRFRZNldHc3l3VlgydHNfdnVSOTBoU1RDelpvY1cxZFYyb2NQWllhSUtmRXNoUFZnMF9QYU5ZazhmendmUlZXMzZTNHBLaWdrNTBJUEJlRGYtbUZzQUk0NDBvN2N1Q3lObWpTZ1h1WHk3NHZDZnZ5NVVCRnJNbFJid1JVaXZsRVNpdlRDV1lieFFqX0JMNl9RalNsc1R3VjhQSTk5dWlHZC1ma0hfQkItenEzckTSAesBQVVfeXFMUDRoWnRGcG5GbFFnWnE4aFY0SUIyakZmVWlYVE1BOGRtV2VKOTBxdm5rUmZGN3FpdE1GaHZqdVNkM19EVHVGMGtiSmRVbjJxNzE0WkU1Vktkb2R0Q0NEWEg2Q0FxMzdWZW14SmdaRzRjdmJ1aGtoZWdTR2NYTzAyMEExTG53N1Z2OWJFZTZDcjVtVzN0TlJXTlo3ZnBSUk5iVm1MU2JSVG1xSXU2V3Vobm10dXdmUUc2LWs4R0dtaXc0OGNFREM4N1dZd0N5dFJwR0EyeU4yTlplRWdQNXdzQUUxMTZ5TXA4QmNFMA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>Senior Congress leader Rahul Gandhi has strongly condemned the tragic coal mine blast in Meghalaya that claimed the lives of eight workers, asking how many more tragedies must occur before authorities take decisive action. The blast, occurring in an illegal rat-hole mine, has brought national attention back to lax safety enforcement and illegal extraction practices in the region. Post-mortem examinations for the victims have been scheduled as local authorities face mounting pressure over regulatory oversight.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="India" data-slot="Morning" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Congress offered SP 70-seat list, but pushed for 100 | India News - Hindustan Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Hindustan Times</div>
+              <h2>Congress offered SP 70-seat list, but pushed for 100 | India News - Hindustan Times</h2>
+              <p>Seat-sharing negotiations between the Congress and the Samajwadi Party for upcoming Uttar Pradesh elections have hit a stalemate. While the Samajwadi Party proposed a list of seventy seats, Congress leadership has actively pushed for a share of one hundred seats.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_8.mp3" data-audio-title="Story #8: Congress offered SP 70-seat list, but pushed for 100 | India News - Hindustan Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUTJKZHhVUGR0X1pMOU9WM1NZRHU3c2dBdGE2YzZwRzN3bUdMLTRlUDBrYzI0dkZKMWtZQk1jRVB0cXFzeEU3emhNSUJfbDNPTHUwcmJPeGk4QTctZ2JaMnQ5Vl9MOXNKS3FUdGU0cDZNbUpYb3RSbjFIYUZDMVBBaGV2c1VPamtmRUFrUlhBWS1ESVhMM09XNDc2ZnJqM1BCcU9wTFdmY0RwdjBVT1daTVE2QkNvRHF6QmF5MkZ5OVVySlVELXlIVFFabnAxWDFLWDlsblc2N3RVdmNoQmI4dzFaSkgyMzhObWdodk5TVUFnaVFPdFptVFpTTTI?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>Seat-sharing talks between the Congress and the Samajwadi Party for the Uttar Pradesh assembly elections have encountered a major stalemate. Although the Samajwadi Party reportedly offered a list restricted to seventy seats, Congress negotiators have insisted on securing one hundred constituencies. Party insiders note that coalition tensions have been further complicated by recent political friction, though state leadership maintains that discussions remain ongoing.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="World" data-slot="Morning" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera</h2>
+              <p>Former Israeli Prime Minister Benjamin Netanyahu rallied thousands of demonstrators in Tel Aviv in protest against the country&#x27;s new government. The massive demonstrations witnessed severe clashes between right-wing groups, protesters, and police forces on major highways.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_9.mp3" data-audio-title="Story #9: Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>Former Israeli Prime Minister Benjamin Netanyahu led massive demonstrations in Tel Aviv, rallying thousands of citizens in opposition to the newly formed government. The protests escalated into severe violence as demonstrators and counter-protesters clashed with police forces, blocked major highways, and chanted slogans. Security personnel deployed crowd control measures as political polarization inside the country reached intense new levels.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="World" data-slot="Morning" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Indian-Origin Teen Found Dead In New York After &quot;Relationship&quot; With Teacher Emerges - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Indian-Origin Teen Found Dead In New York After &quot;Relationship&quot; With Teacher Emerges - NDTV</h2>
+              <p>An Indian-origin seventeen-year-old student was found dead in New York following disclosures regarding an inappropriate relationship with a teacher. Local authorities and investigative reports confirmed that the teenager died by suicide shortly after going missing.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_10.mp3" data-audio-title="Story #10: Indian-Origin Teen Found Dead In New York After &quot;Relationship&quot; With Teacher Emerges - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcUYzTnVJcEtfUVhkRm5fcHFCYVZSRVVZN2QxdHEtUWRraC1qSDk3bFRCMHVCdWNTVlBWWklaTkVKT0p0NXZzbDdWWTRhS0tTbHVOQ0cxbDJUOXZZdXJTcHZ6MUNCQUZnU3hhLXl0c1BWQjFkUUhpdERMakdBUllwRE5HZW5kQTdJVVdTRUljMFBLajlpUmszTU9hR0paVjN3T29rWmN0Uk4yU2NMNkt1S1RvRzU5cHh4aW05bGNQWTc2TEVRNXRmbG1vZHRCQ2lKNXJ2aDJucw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>Investigations in New York have revealed that an Indian-origin seventeen-year-old student died by suicide after an inappropriate relationship involving a school teacher came to light. The teenager, who also trained as a Hindu priest, was found dead following a brief disappearance. Police and educational authorities are reviewing the circumstances surrounding the case to determine administrative accountability and provide support to the grieving family.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="World" data-slot="Morning" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Israeli strike in Lebanon targets Hezbollah&#x27;s chief of staff for posing an &#x27;imminent threat’ | World News - Hindustan Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Hindustan Times</div>
+              <h2>Israeli strike in Lebanon targets Hezbollah&#x27;s chief of staff for posing an &#x27;imminent threat’ | World News - Hindustan Times</h2>
+              <p>The Israeli military conducted an airstrike in Lebanon targeting Hezbollah&#x27;s chief of staff, citing an imminent security threat. Regional security forces across West Asia have heightened their alert levels in anticipation of potential retaliatory escalations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_11.mp3" data-audio-title="Story #11: Israeli strike in Lebanon targets Hezbollah&#x27;s chief of staff for posing an &#x27;imminent threat’ | World News - Hindustan Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcWx6dFJTX0Z2Z0FTMHRac0hPRlgxZUJzOGVHMmtVVkZSODhOUUFfSTU1a05xdU1adVQwaXRtYnR6ZnQ1d3BhUmN3a1NOb1ZJWVZrZUE5bjM1ZU9TeWhsX3NhMVJSd0k3RkMxc0FURWJhUnhKNWg1eDZCUnlnREIzdFpOMFhKZUtxNWUxbkQzOHZkNnpVOHdady15d1dLU2JhRjJrRXBKZjNJZXBoc3JwT2NBZkFERUhEaHctOEhQSWdORm56MThXbFFULUI4TThZMF9NSDNyQkhxYmRXcGfSAeMBQVVfeXFMTmhlbk85djJPY2Z3a2lteHBRVnNHSDRyYW5LVlFJck5CS3hMamtuLVNiV3pneExWSVNKNUFTbDBXbUxxWWNtZjVOM0dsYnluWjI2azk4YkpsLS1aTWN4WWh4SkczQm5NMnJ2aFBpY3JFMjhSQmR4UjBxNEZyckxVOVZZbk5ael9tRGdmd1VJNG02bzFqTGIxQkZ2QTlZYjhFaTFFWlU5STBhbUxmLWN4dDlTTlFtd2tHODFxZTgydlpmQXBCNGlZYTVNd2lyQkhBV3JSOTNmQm9waDFpSDYwbDZZSFk?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>The Israeli military has carried out a precise airstrike in Lebanon aimed at Hezbollah&#x27;s chief of staff, whom authorities accused of posing an imminent security threat to Israel. The targeted strike has triggered heightened alert levels across Iraq and neighboring regions as Iran-backed militias warn of possible retaliation. International diplomats are working urgently to prevent the cross-border exchange of fire from spiraling into a broader regional conflict.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="World" data-slot="Morning" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Ukraine: Zelenskyy warns of large Russian strikes before New Year - DW.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">DW.com</div>
+              <h2>Ukraine: Zelenskyy warns of large Russian strikes before New Year - DW.com</h2>
+              <p>Ukrainian President Volodymyr Zelenskyy has issued a public warning regarding potential massive Russian missile strikes ahead of the New Year. Recent attacks have already caused extensive damage to energy infrastructure, leaving major areas struggling with water and power supplies.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_12.mp3" data-audio-title="Story #12: Ukraine: Zelenskyy warns of large Russian strikes before New Year - DW.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQendvR3hWT2oxN056RjlxM01IZFZqQTNjSjhvSm9PSGl6YVhaRUNpdzhEMkdxSUFUcGgtLWY5aGRZZEJFcDVaRVFYRjdmMFJ2dnhtWU53S3JMOXhab3VNZ2ZqREZYT0Q4S1Z1amhKeFhXYkVVMDJMVHJPR0ZiblRmT2VXLTFtRERULWZvak5mSmotb2VjdVJvOXJTelhhWG1KR0E?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>Ukrainian President Volodymyr Zelenskyy has warned citizens to prepare for potential massive Russian missile strikes ahead of the New Year celebrations. The warning follows a wave of heavy bombardments that severely damaged energy grids in Kyiv and other regions, leaving large swaths of the population temporarily without water and electricity. Ukrainian officials have accused Moscow of deploying advanced weaponry against civilian infrastructure while international allies coordinate emergency aid.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings - NDTV Profit" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV Profit</div>
+              <h2>Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings - NDTV Profit</h2>
+              <p>Ahead of Budget 2027, middle-class parents and taxpayers are advocating for revised tax benefits and higher investment limits on small savings schemes. Key areas of focus include the Sukanya Samriddhi Yojana, Public Provident Fund, and other long-term family savings instruments.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_13.mp3" data-audio-title="Story #13: Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings - NDTV Profit" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME9LVmRsWjh6OXhZSEdUSzBvbXdwdTAyR2ZnMFl5bkV0Q1NhT1d6bkJjdGJ1X3BZTlVOcW0xSHM2dFJuWTNhakJYQjlvUjVlUlo1TnMzSTRyQXVaZG1SS3BUSVR0TnQtOUcyRjgyNkdISzZtRWxzS1RQbFRvckNZQXV0VlJhcjc2Ujk3dTk1dG5qdXVfTVUtZ2xycVB4NzFQcURtZlBYQ2dadmpCM2R1a3g0WHUxYWNH0gHAAUFVX3lxTE9KcGtFOHZIUTYzQ1N5YmRxYjliX3I1VVNJU2tYaElwVEFBd19ZLWtwQ01wVEZfeVZxSGpQT1BnODFnUVJieWZzbTF5dFhwRS1NVXFIejM1TXlTQ0FrQVlfcW03YmVWT0hvakd3V2NiYTRXTE45X1RLck9IUHdiS3ZuOV80cTJMbk9IbmJJS3RaMVhDQjlsLWFFdWhXbzI5Smc3R0Z1ekdES1BKYkc2RDZvMXBkODBLSmlFTHVOejJmZQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>As preparations for Union Budget 2027 gather momentum, middle-class families and financial planners are voicing expectations for enhanced tax benefits on small savings schemes. Popular instruments like the Sukanya Samriddhi Yojana for girl child welfare and the Public Provident Fund are at the center of demands for higher contribution caps and relaxed taxation rules. Savers hope the upcoming fiscal policy will provide greater relief against inflation through attractive interest structures.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="Business &amp; Trends" data-slot="Morning" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Beyond Hormuz: Energy beneath our seas and above our fields - The Economic Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · Business &amp; Trends</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Economic Times</div>
+              <h2>Beyond Hormuz: Energy beneath our seas and above our fields - The Economic Times</h2>
+              <p>India&#x27;s petroleum sector is actively diversifying crude oil imports and expanding domestic exploration to fortify national energy security. These strategic adjustments come in response to ongoing West Asian conflicts and petroleum supply chain vulnerabilities.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_14.mp3" data-audio-title="Story #14: Beyond Hormuz: Energy beneath our seas and above our fields - The Economic Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT2R6b2YzOTdXQUxDallvVXVkV1NZSW9lQzJmcGs5RVpOMWhKTkozWVdmQ01ycVFicmwwZUk3VVZTQzVXUW1xM2x5OG14dUNWZGhhRHBPWVNBcEh4bk9jUm5FWFlpMGFpcXozWDhCazY4c1JtaEtic3FoMGlZZnlPTE0tQ3h1Z1lUSHFQSW43S0ZxdHFyaGQyTjhLUGE4b2N6M1J4NG81dzRjd2p0NndqaTVBcHp4UWlNREpGUHVia281ajlESFBpSTk3UnBsN3VydFhfODJ3Y3ZBVGRGdDVwS2c3QkprNHBsNDZJS1RLbnZtcVZYNW54TmFENXJVOFnSAYQCQVVfeXFMUDFYaktJQmp0WDFJZmFTWnVQY0ZGYkFEOEJzWXI1cWQ1bDVnRThFY1h6MXVnd3JGT3RaVlhUOFBUQmpkUVFqa3NWUVlTYXVXbFpwSWRycEVWc3VVLW5tVm9FS2Z5QXlCTkluT3ZEaFNPSzg0SWNGVVF1cTRCcGs5X2dBLVJwTGZ4cWxJVUpaLUI1LUUxamctbmYzd3VKcktpdlh0WEJsM3RFczQ2YWFkYmJTTlk2dnF1MWdsd1JSSEpDeDE1ajRDV3hOUjQxeXQ4eENtblJuYTNWWnF0Zmd6bkJ6a1BnajhFQXljQXR5OUFWbFM5VTJNeUh2TEY2azRLVXJRSnE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>India is accelerating efforts to secure its energy future by diversifying crude oil import sources and scaling up domestic exploration beneath its seas and across agricultural fields. Driven by supply vulnerabilities stemming from West Asian conflicts and geopolitical tensions around key shipping lanes like Hormuz, the Ministry of Petroleum and Natural Gas has emphasized domestic resilience. Officials note that these strategic pivots are crucial for stabilizing domestic fuel prices and accelerating the clean energy transition.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="BSE Revises Price Bands For 38 Stocks From Monday; Shalimar Paints, SJ Corporation On The List - NDTV Profit" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV Profit</div>
+              <h2>BSE Revises Price Bands For 38 Stocks From Monday; Shalimar Paints, SJ Corporation On The List - NDTV Profit</h2>
+              <p>The Bombay Stock Exchange has announced revised price bands for thirty-eight stocks effective Monday. Companies featured on the adjustment list include Shalimar Paints and SJ Corporation.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_15.mp3" data-audio-title="Story #15: BSE Revises Price Bands For 38 Stocks From Monday; Shalimar Paints, SJ Corporation On The List - NDTV Profit" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMGppcGFLbzZocWxBckwyS3NQR21maEViZ0FVU1NKOFZqWS1WV05oamtnLU1KYVFZWUJSZUhEeTFDNlZYa3hGVGViUlFYa2ctdFk1TEpxRk80UVNoNWhud3dITHVkeTR3UGpuQ3ZJWXAwN1JSamRtZ290M25DNnlvR3F1ZktjeW9ZYnlveUdDQU82dUlSRG1pdlY0cnJEaDViS1ZnWDdNUkZLSkJ1X19kN3otdFZVWkY0ajc0bzl1VHE5elRMR1J5LTg3dmUtTDc2Y3fSAdoBQVVfeXFMTjJyNjA1OWgwMzFvcTBwanJGZ3ViYjJodFVxejNPWUN3amdwdm45Q2swQUhKZmhQX3MzLXVQbzBZbmZXY3JYYl9xMTA0d3lUbHkwVmZleVhqTy0wbzk2SlBCSkxkMW92LTE5bHg3dlpsckxuNnZlNzA1UUQ1ZTRRaWU4UXhYRHB3WndBeXQtVmxZUVkzSDhEMndPWEVKdzNxanMtbzlUTUduNzUyNTdYWGhkVGVSc3E3QVFyT0kzM1R2bWUwcngzWkZLSEZQRERSX3NmR01kY3ZITWc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>The Bombay Stock Exchange has officially revised the price bands for thirty-eight stocks, taking effect starting Monday to curb excessive volatility. Notable companies appearing on the regulatory list include Shalimar Paints and SJ Corporation. These adjustments restrict intraday price movements for the designated equities, providing a protective mechanism for retail investors participating in market trading sessions.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="World" data-slot="Morning" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#16 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know - Al Jazeera</h2>
+              <p>Iraqi security forces have deployed on high alert following threats issued by the armed group Kataib Hezbollah regarding the US embassy in Baghdad. Regional authorities are closely monitoring security protocols as militant warnings and commander arrests escalate tensions.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_16.mp3" data-audio-title="Story #16: Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOcWtxdXhNSFYzTE1LMm9mQVVDZENEb2JOVXJsZWw5STQ3aGx2S2J5RDE0V0p3TnBnZGk3a2ZJNDdxYUhqbjRPZHdaSmpoZFBybGlRbUJ5UEFCalhSRUJiSXFBT05nVkprYnF5aHVCckM5aUVoN0pSNXVtRmJVZmZpTXNpcFNraWdMUDRVaUpLVVJLbTJaeWN0SWRVOVdEbS1RMm1lRnlnOEpaUE91YjQxcmV3X1ktUdIBuwFBVV95cUxOaXlXQ3RqRC1FS1FldGhpT21BQzhHM0hzOGV0dV9lWlVxUGpQd25BR3NqdWR1NzBaSTAwdnpwNFQ4YWxXS0RqcG5iWVNTNHZGVGs3VUd3VU1HN0FWd0hPTFFJZXR2azFMR1ZxNy1LZ1ZNY2cxQ1RwajFvOEFzdDIyRnRxSFhsc1NaanZ3NFktLWdLRHZYd09TSGFGa1FmXzVheU01ZnAxd3RQVzJPYTRpanl3NEdURmhuMkM0?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>Iraqi authorities have deployed security forces on maximum alert following threats directed at the United States embassy in Baghdad by the Iran-backed militia group Kataib Hezbollah. The security escalation follows recent commander arrests and heightened regional frictions connected to ongoing West Asian conflicts. Officials are enforcing strict perimeter controls around diplomatic zones to forestall potential security breaches and ensure regional stability.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="World" data-slot="Morning" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Maldives govt backtracks on Christmas ban after massive outrage, says resort festivities to go on - ANI News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#17 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">ANI News</div>
+              <h2>Maldives govt backtracks on Christmas ban after massive outrage, says resort festivities to go on - ANI News</h2>
+              <p>The Maldives government reversed its controversial decision to ban Christmas celebrations following intense global backlash and public outrage. Officials clarified that resort festivities will proceed as planned, stating the initial circular was issued without proper approval.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_17.mp3" data-audio-title="Story #17: Maldives govt backtracks on Christmas ban after massive outrage, says resort festivities to go on - ANI News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxORWhmVndGQVp3VWo3ZTZwUlUwRFRJZndZbTRBNmdjYzNPLUV0TGlwY0NSU3h5dG9XV01UcmxzMzNtMzBwQ0VoNUlibnE3WE1tQ2NVaDZmMjRxV0hWT0luRElMUTFWWUhZQlp3MmI3b1ZCYTE0bkFEM3BOODVOeXpwalFkZmhmVDhFWC1naUVRc3ppWk5qeTRyazdERXZseFNrS2xfVTJoajlqN0JVOWdVd0lNR3R0SXRjekFlQnlwcFVxS1pYOGQ5SEZFb3gwcmMtS014N1QxQ2dGTmdzbkhiMkc4eEU?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>The government of the Maldives has performed a sharp U-turn, revoking a previously announced ban on Christmas and New Year celebrations following widespread international backlash. Officials clarified that holiday festivities at tourist resorts will proceed without hindrance, admitting that the initial restrictive circular was issued without official government approval. The swift reversal comes as the island nation seeks to protect its vital tourism sector from negative publicity.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="World" data-slot="Morning" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘Killed my family’: Florida man&#x27;s chilling confession after stabbing woman, 3 children - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#18 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>‘Killed my family’: Florida man&#x27;s chilling confession after stabbing woman, 3 children - The Times of India</h2>
+              <p>A Florida man made a chilling confession to police after carrying out a brutal mass stabbing at an apartment complex that left a woman and three children dead. Law enforcement officers arrested the suspect at the scene while two other children sustained injuries.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_18.mp3" data-audio-title="Story #18: ‘Killed my family’: Florida man&#x27;s chilling confession after stabbing woman, 3 children - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQWdGd1k0T0pNTjdBRjNhSW9ZRlRwcE5oZVEwQTFMU1lmOWZLS2RoMm50ck55T29uS2VnM0c5UUdiSEpXeHBaZTFtdlJ1OUc0SXJpb2txVEVnQ2tUNzc3WlRlU2liR0gxZDdaTjdlbGFVOHYyeWhUSVJWak9mTjBhRUstblUwU0NCMENIS3FfbVNKTzFiSnBucW54LWNRbHFfZWJ0Q2hMQXk0SXdvWW45bjZnT3VnbU9NRG5IWUU5cXZ5VGU3MFJHNzctcmM2a3NqVk5mSk9RTWlQdEFKUHBadkppVW5seGM?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>A Florida man was taken into custody following a horrific mass stabbing at an apartment complex in St Petersburg that resulted in the deaths of one woman and three young children. Responding police officers discovered the grim scene after the suspect made a chilling verbal confession to having killed his family. Two additional children sustained serious stab wounds and were rushed to a local hospital for emergency medical treatment as detectives investigate the tragedy.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="World" data-slot="Morning" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Two killed, 24 injured, including Indian, in Riyadh missile incident - The Siasat Daily" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#19 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Siasat Daily</div>
+              <h2>Two killed, 24 injured, including Indian, in Riyadh missile incident - The Siasat Daily</h2>
+              <p>Two women were killed and twenty-four people, including an Indian national, were injured by shrapnel from an intercepted missile in Riyadh. The incident occurred as regional fighting and aerial interceptions intensified across Saudi Arabia.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_19.mp3" data-audio-title="Story #19: Two killed, 24 injured, including Indian, in Riyadh missile incident - The Siasat Daily" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-19')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMingFBVV95cUxQZlNtUk5YcXBOOU9iR1VKeGlKaGVxT0hDZk93TkcwbWJKVk9Hc0hkbmU2c25CS2JVNFlHWm1QOC0tUFh5bHZ1OE5EMG11ZENwQXpvaHJBVmU2cUE0RTB4YktiNlZ5cWY5elhtTFNkZEFtVDctZkVSRUZaREM1d0RYVXFTUFZJUUszOVlseHk1YVB5OUE3N2tJYXMtdFFpQQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden>Two women lost their lives and twenty-four individuals sustained injuries—including an Indian national—when debris from an intercepted missile fell in the Saudi capital of Riyadh. Air defense systems successfully intercepted the incoming projectile, but falling shrapnel caused casualties and property damage amid escalating regional skirmishes. Local hospitals are providing care to the injured as authorities assess the structural impact of the aerial incident.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-20" data-category="World" data-slot="Morning" data-story-id="20">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="2 more tankers catch fire after hitting naval mines: IRGC - Rediff.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#20 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Rediff.com</div>
+              <h2>2 more tankers catch fire after hitting naval mines: IRGC - Rediff.com</h2>
+              <p>The Iranian Revolutionary Guard Corps reported that two additional oil tankers caught fire after striking naval mines near the strategic Strait of Hormuz. This incident adds to mounting maritime hazards and disruptions affecting commercial shipping lanes in the region.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_20.mp3" data-audio-title="Story #20: 2 more tankers catch fire after hitting naval mines: IRGC - Rediff.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-20')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxONHNJSzNzX1ZMLTZtUGZrcndSQ1QxYlVvM0g3ZkRXNDB4OVhUX295Q3JEZGk1NEFRdmdENWw0UUdzTzBSM0xWeDVFdUdMcHUyMV9CX21HS0lTM2o2R3FvN3ZSWENFMDhVU2dvaVV2RFFNaHFPYlhLNTRJcGtyeDlwV2IxZ2ZuU0NMUk5HTFA1OUlJWXptN2pGcDNlUFRJbTgzVTg0dGdZN3YxN25LRFk3ODZWQWV6OFgtZGwtNXpLeHFPazY2NGo4NmlGZHAwbXZEd2poTw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-20" hidden>The Iranian Revolutionary Guard Corps reported that two more oil tankers caught fire after striking naval mines near the vital Strait of Hormuz. The explosions heighten safety hazards for international commercial shipping traversing the crucial waterway amid ongoing regional military engagements. Maritime authorities have issued navigation warnings as rescue teams monitor environmental conditions and vessel security in the affected waters.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-21" data-category="Hot Topic" data-slot="Morning" data-story-id="21">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Sudan: Rival armies clash near Ethiopian border, both claim victory - DW.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#21 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">DW.com</div>
+              <h2>Sudan: Rival armies clash near Ethiopian border, both claim victory - DW.com</h2>
+              <p>Sudan and Ethiopia are locked in a tense diplomatic standoff after fierce military clashes erupted near their shared border. The Sudanese army accused Ethiopia of direct aggression and backing the Rapid Support Forces following drone strikes that killed three people in Gedaref, while Ethiopia strongly rejected the accusations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_21.mp3" data-audio-title="Story #21: Sudan: Rival armies clash near Ethiopian border, both claim victory - DW.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-21')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPY0lvMnhLamZFdUpudTdxNkEwRVRtc1lZNHR4RG5adXJPcEg5MFBJUVFIbHdvM1d0M3Y5TFdwT25IMHcyblhsNW9TZ1o1a2dqU0hPOU91RzdtZWRvelpOT3I4VnMtRHFwcjhmeGhRb0RRR1QyVEE3a05qSUhUY1lLYUxIVDg0NUc3TlNSbVVhUXBWZmNYb244MDVHZUFWWknSAZ8BQVVfeXFMTjRrRzBzX1JsODVxNnIzOS1aS0JGYkVDTHhXREV0eGw1aElUUjhkd2hpUnVNNWZkZ0VDWUxiVjFZQU8yVndRXzBaQkZyLUZBTi04OGxSU1A1MGFRZ0JHUU1oUm1GU1h2czY4RlJCUTV5V2ZYb3BqRnpiVTdwdHBXMWlrMFNaaElhUmNvclBGRFRHXzc1X2FXdmVoUjcteHdB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-21" hidden>Tensions have escalated sharply along the Sudan-Ethiopia border as rival armies engage in heavy combat, with both sides claiming victory on the battlefield. The Sudanese military has openly accused Ethiopia of orchestrating aggression through the Rapid Support Forces, labeling the recent drone strikes in Gedaref that killed three people as a declaration of war. Meanwhile, Addis Ababa has firmly rejected these accusations, denying any involvement or support for paramilitary operations. Analysts warn that this diplomatic and military flashpoint could destabilize the wider Horn of Africa region if bilateral talks fail to de-escalate the situation in the coming days.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-22" data-category="Hot Topic" data-slot="Morning" data-story-id="22">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iran threatens to hit US AI infrastructure in Middle East - Gulf News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#22 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Gulf News</div>
+              <h2>Iran threatens to hit US AI infrastructure in Middle East - Gulf News</h2>
+              <p>Iran’s Islamic Revolutionary Guard Corps has threatened to target United States artificial intelligence infrastructure across the Middle East if military hostilities resume. Tehran also warned that it could suspend Gulf oil exports, raising fresh security concerns for regional energy markets and critical technology hubs.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_22.mp3" data-audio-title="Story #22: Iran threatens to hit US AI infrastructure in Middle East - Gulf News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-22')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPWUxRTFdUTG1WSTEyV2ZqZWlsRE5kWVoteDNqTmpqRDJqaVJUY20xOGlxM3VNMy1vQmR1R3BtSmZBNEViZ3FHUFJXakJQYlhEZldCZGRobjRGTE16WjZTa3ZnMzRDUGVIcV9EUjFDcDJZYnVJRjFYMUdCMThHVVRET0xjTzVzZ0dtdHBjYkNTNkwzeTRMZUtFZzdmMzZxcHVnTWtZ0gG2AUFVX3lxTE9yUWVvOS0xSTVMNGdxdGpwVXZxRzNUc2Zvdi01SE1qM2RnbUwxbG94OUZvVjhPOHBqaWwxdEFPMWNKakl0Z3VvRzZCZjBOLUpjQnhwampDbmx0WnY4WEF6dGp4S0dtbjZBQi1ob1Q4Vk1BQ2lYcU1IN1VPZU5JMXpzMzZROENTdkpVSWNLLU9CVHJDaVVWZ3UwaFVINmV6YlViSjRPY2FaaGVUcU1LMjh1LXc2NXNB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-22" hidden>Geopolitical friction in the Persian Gulf has intensified as Iran’s Islamic Revolutionary Guard Corps issued a direct warning against United States interests in the region. Tehran stated that it would systematically target and destroy American artificial intelligence infrastructure and data hubs if Washington initiates any new military hostilities. In addition to targeting emerging tech assets, Iranian officials cautioned that Gulf oil exports could face total suspension. Security experts note that this rhetoric highlights how critical technological infrastructure has transformed into strategic geopolitical leverage, leaving foreign investors and energy markets on high alert.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-23" data-category="Hot Topic" data-slot="Morning" data-story-id="23">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Russian President Vladimir Putin signs decree to conscript 286,000 Russians for military service in 2027 - News On AIR" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#23 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">News On AIR</div>
+              <h2>Russian President Vladimir Putin signs decree to conscript 286,000 Russians for military service in 2027 - News On AIR</h2>
+              <p>Russian President Vladimir Putin has signed a presidential decree mandating the conscription of two hundred and eighty-six thousand citizens for military service throughout twenty twenty-seven. This new directive raises Russia&#x27;s military draft target by nearly ten percent, targeting men aged eighteen to thirty.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_23.mp3" data-audio-title="Story #23: Russian President Vladimir Putin signs decree to conscript 286,000 Russians for military service in 2027 - News On AIR" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-23')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNejlyLXh5R0JWUzdsVG5NSnltLTE4RTByanZPMmdYYmVybHNwQ2phbGRheWlSQkNzRGkxd0lzQXN0c1M0OGQ4NE1uZVVxdkQ3Vy1KMGlqaXZkNnBIaXloLUU4ZFZJQy1YRldKTWFfdjNOMXd5d0pTZmZydkpJTmctZ1QxVkNJcl8yaHhJUllndEk2UFZsNkxGM0FEcmFUWFhMckFBUG41LTBoNU1LejR4RE1FWFRNTUNmVXVheS1DUVVuVXlYcFlzMQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-23" hidden>Russian President Vladimir Putin has formalized a massive military recruitment drive by signing a decree to conscript two hundred and eighty-six thousand individuals for service in twenty twenty-seven. This latest presidential directive increases the country&#x27;s overall draft target by nearly ten percent compared to previous cycles, affecting men between the ages of eighteen and thirty. Released during the holiday season, the decree underlines Moscow&#x27;s sustained focus on maintaining high troop levels for its ongoing military campaigns. International observers and defense analysts are closely monitoring the enforcement of this draft as the Kremlin continues to bolster its active military personnel.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-24" data-category="Hot Topic" data-slot="Morning" data-story-id="24">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Pakistan shuts Al Jazeera’s Islamabad bureau after row over Balochistan attack coverage -ThePrint" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#24 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">ThePrint</div>
+              <h2>Pakistan shuts Al Jazeera’s Islamabad bureau after row over Balochistan attack coverage -ThePrint</h2>
+              <p>Pakistan has ordered the closure of Al Jazeera’s Islamabad bureau following a bitter dispute over the network’s reporting on recent militant attacks in Balochistan. The move prompted strong condemnation from the international media organization, which criticized the suspension as an assault on press freedom.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-27/story_24.mp3" data-audio-title="Story #24: Pakistan shuts Al Jazeera’s Islamabad bureau after row over Balochistan attack coverage -ThePrint" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-24')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxORE5rSkxtZUx6Z2syUzJEaDRHWTc2WURkV2hqUWc1QkFsajFiMFhsQkFYcUU0MDdDOFF0X0pWbUVXX2NPZ0x0Rjl1XzBGZThWcDZEN2dIYUhwTFY5a0hQSkFPVW5OVjh0cmROYWxnTzhKODlrTDRJT05lR1NfaTBuMjA0Y3lXcEpMLVNtNkRQWndVSzFrT3pzLTNyZWphR2c2NUxuby1pWDNHXzdRUms1ckpzbFdGdnB2QWJBd3lB0gHDAUFVX3lxTE1aakdodExBRGtPaUdwTDNiNDRiQjB1UVNSamdfaTM2REJjVkxwN2tfLW84S0tDZ3N3WmJkbno1MXVZcnBLdWV6SUxmeFplbFlFVWpBYTQ2dGZkY1ZYLTM3V3VROVpSZ0ZkanlQWnVMN2owMHpvSDhTREJaZGU2T3BsOE9YdUhTenJWNUJZV0lTVlZJcktnZHI5d0RQNGZmVlpOOUNhRlY5VXZ1bnc5eEI1Rmo0d2s5cW42M0U5djhfY3Zlbw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-24" hidden>Authorities in Pakistan have shut down Al Jazeera’s bureau in Islamabad amid a escalating row regarding the network&#x27;s editorial coverage of recent security incidents and mine attacks in Balochistan. Pakistani regulatory bodies moved quickly to halt operations, citing regulatory infractions linked to their news reports. In response, Al Jazeera issued a strong statement condemning the closure as an unacceptable restriction on independent journalism and free speech. Media watchdogs are expressing deep concern over the crackdown, warning that silencing international news bureaus sets a dangerous precedent for press accreditation and transparency in the region.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Morning", "category": "Hot Topic", "headline": "‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina - The Hindu", "newsletter_summary": "Former Bangladesh Prime Minister Sheikh Hasina stated that she has no fear of death as political turmoil deepens and regional border vigilance increases. Security forces have tightened their vigil along the West Bengal border ahead of her anticipated movements.", "deep_dive_audio_script": "Former Bangladesh Prime Minister Sheikh Hasina has made headlines by declaring that even if safeguarding her country costs her life, she holds no fear. Speaking amid volatile political developments, Hasina expressed gratitude toward India while security agencies intensified border vigil across West Bengal. Authorities remain on high alert as demonstrations and political uncertainty continue to grip the neighboring nation, raising concerns about regional stability and cross-border security measures.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU0R4anp2aVM3WFF3aWtWaGJtLTEyU1V6Q0hGRVJJZ2o1c0VtdzJBdy1ub0tSdmFQUjhlRldkQTdvcmhRZS0wZXoycWJTN1JwT3EySjljUGhYOXBaRnNvc1Byc3Y0aGpqV1VCcVBzeHF1TFZvZThHTld2Q25UeVNuQ1FTcS0tODdWTFV2ZnBCazVsSXByaGJadkpRcUxib0stRGp2dVo5MmRYbGt1MWJkSHc0bDd6ME9nTUpYeC1UUzk5N0VmWEZKTloxb0pESXNiNUhNeUsyckwwTkhi0gHjAUFVX3lxTE5Ed2tDZFpoVjRSTS1FTG9nNG9lNnBUQlpCTFR6alhTbUVTelI5U0xWZWQ3SzR0dHVvZ0pnT1ZVSlpOel95TkROTllwa1VIaDhsaUZIWVBTRDZPczNiNkFQUVlCLXl5a3VVX25VZmFFWDJlTHNESE85Ynd2VG9jTHJfWC1vZl95NXl5clVkbDR1LTJQY2stN1V5YjZLeWVlN1A5Y3NQOWZvM3ZxQnhWdDQzb2tEOVJuY0FLMGljUGZra2E1VW1GTlRVRFFoZU9CRnhfbUFEZWRYLWZBQ0VISDJvN1VJ?oc=5", "image_url": null}, {"id": 2, "slot": "Morning", "category": "Hot Topic", "headline": "Fresh Avalanche Hits J&K's Gurez, Several Feared Trapped - NDTV", "newsletter_summary": "A fresh avalanche struck Gurez in Jammu and Kashmir, leaving several individuals feared trapped as rescue operations commence. Incidents of avalanches and boulder strikes across Jammu and Kashmir and Ladakh have resulted in multiple fatalities and prompted high-danger warnings.", "deep_dive_audio_script": "A fresh avalanche has struck the Gurez sector in Jammu and Kashmir, leaving several people feared trapped beneath heavy snow and debris. Rescue teams have been rushed to the site as authorities grapple with a series of weather-related disasters across Jammu and Kashmir and Ladakh. Officials have issued high-danger avalanche warnings across seven districts, urging residents to exercise extreme caution as continuous snowfall severely restricts rescue operations and everyday movement.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY1ZSS3JtWnpVZTlodmpFeWx1YTNUM2l0X3NEN3ZpSjV0QTU1a2tFMzEzRTNRMmpORzIyRHpjbXBsajAwcFF6ZmptXzBfSXA1UEJYSFRiQWpyWUJQeWZMV0dwVVJvMHgxZzNDYWcxd203VVhDcDRQcktZNlAzTF84TzB6LVN4UmFhVWEtSTlpeHB0QzVWcjBYU095ZjZGUG8xVEV5MDB0dVR2cjNQNldrTS1pVmswTG1TQjhRbERob1JPVzBzcUxoaDExRE5pNm9J0gHYAUFVX3lxTE5maWFDUFA2d3FWMnF2Vmk0SkF3akpIbmsxY0xTTXZjQ0l0cGJ3OGp2UlVHQndxY19FQ29oOHJoaWpjVnlvWTVsaDV4U00wT2s0ZDBOb2NEV0ZvS2ZMaEdWS0w2NmFPUW5Gd3VlaTVtR1hHVTZxTmhoSEhmT2NXSEo5X1RLeVY0Tzd3ckEyYjVPMmswc1gwT2tOMTlCekZacDJlYWZZZ0VTRkJPUHJqdlJNRkl2SkNReXpQWER4N2QxdS1ibjdHNGJsang0d3hfamR3X21UMEROTw?oc=5", "image_url": null}, {"id": 3, "slot": "Morning", "category": "World", "headline": "US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida - The Times of India", "newsletter_summary": "A US warship has been spotted off the coast of Cuba as nineteen tankers shift movement toward Florida, escalating regional tensions. Cuban leadership has asserted that the nation will not surrender in the face of ongoing foreign aggression.", "deep_dive_audio_script": "Geopolitical tensions in the Caribbean have intensified sharply as a US warship was spotted off the coast of Cuba, coinciding with nineteen tankers moving toward Florida. While American officials monitor the shifting situation, Cuban President Miguel Diaz-Canel stated that the island nation will refuse to surrender in the face of mounting external pressure and military activity. Analysts note that these developments mark a significant escalation in diplomatic and maritime friction between Washington and Havana.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSUphbkkxZ0doeFlvZVROT3ZIaExjSkEyT0RIbGJTNXZHUXJZZWgwbjBLRjJSSzFTbENMSkdNX1NVelhQWWZDcmhNUFJpUU5fd09KVGVVSk1DcEFnWHRNX0FXSGtkRDRiamdOdmt5YXRnVTRpOEVrTlc3cXY2eXlGblFqWjdzSldFNXN0eW9BVvNudXFQdW9kR0pIVmRSRW5QZlhjcE1XaW9CNUswYjAwaldjcFJSMWRpV3Z1WHRUS3BreDhGV0ZBSHFDLWh2bGZTNEhsLUZQVHBQdlM3Ni1uZXp0Q3Z0UdIB6wFBVV95cUxOSDVJVkUyRF9hRUJ6V0dsUXBidXUzM1YwT2NveDhDbEVIR0dtUGJtaFVZaTBFcG9fUWJnMkNiU0pWTHFHSE4wS0lZbS1ESWxUUGZsV2FieVVuRUNZQzM1M1dsSFFCMFFDRjgzaWtMajg0d1FDOENPQ196LVg4ZktHSmhVbnRfLTlJNm9PNkNpWERYOXcyM01pVENQNHZjcUF1OEJtREN6ei1mV1AtRllybGh0OWdlQmphSFBYOUhENkZaeVBhVFotRUpVZU41MS0weHl0RUVtams5Mm53YnFERW5YSzhQQ1pJMVdJ?oc=5", "image_url": null}, {"id": 4, "slot": "Morning", "category": "India", "headline": "36-hour white alert: Heavy to very heavy snow, rain to lash J&K: MeT - Greater Kashmir", "newsletter_summary": "The Meteorological Department has issued a thirty-six-hour white alert warning of heavy to very heavy snowfall and rain across Jammu and Kashmir. Srinagar airport flight operations have been severely hit for a second consecutive day, with dozens of flights and trains canceled.", "deep_dive_audio_script": "The Meteorological Department has issued a thirty-six-hour white alert across Jammu and Kashmir, predicting heavy to very heavy spells of snow and rain. The severe weather has severely impacted transportation, forcing the cancellation of numerous flights at Srinagar airport for the second consecutive day alongside dozens of train services. Chief Minister Omar Abdullah has urged residents to avoid unnecessary travel as local administration and police teams work around the clock to assist stranded citizens.", "source_name": "Greater Kashmir", "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlFrYi1OWkdJVDNnVU1Yc3RHWnZJWFhCLWtEaDNQY3c4OUdnX1RXU055RWo0RjBBWnNSRW1XWldMeGN4THhNWnQ1QkpCYk4yMURJLXZpS2dhUXN5OUlyQXRBa3FZMXRBZHdURGM0N1hkOTAwR05Hb0U2WVRMMHh2Z0s3aGtjS0xpaEktWEtLWTdMRHRQVmhVMjQ5cnVLbURkNWgtR3lneDdxbXVnWG1pV1N30gG3AUFVX3lxTFB0LUdQbUdtUEVyYjRwYUR1MUxiOWNKVFRSdFRhRlNrdHBieU5UOWlkRWYzcUcxUUItd2VXUnNjOFBKVThtWG8tWjYybG9GZF9SRVplc1BqME9XRlZNMFljLUpDNWtpMGhnNWozX1JZUzNSTkVrV3dmWWg1TkxyVk1vS2NrQm1XM1JwMm1zLUtYdVJtTm9LLWRsbjA4Sk90NUoyMTkyVEI5bDBieFBPWDhtRFUzQzlCYw?oc=5", "image_url": null}, {"id": 5, "slot": "Morning", "category": "Hot Topic", "headline": "US couple detained in Jaipur over alleged child pornography, sexual abuse; three minors rescued - The New Indian Express", "newsletter_summary": "An American couple has been detained in Jaipur by local law enforcement authorities over allegations of child pornography and sexual abuse. Three minors were successfully rescued during the operation, and explicit video evidence has been seized from their residence.", "deep_dive_audio_script": "Police in Jaipur have detained an American couple following grave allegations of running a child pornography racket and committing sexual abuse. Law enforcement officers rescued three minors from the premises and seized electronic devices containing sexually explicit videos of children. The suspects allegedly lured vulnerable victims using money and chocolates before recording and circulating the material online, prompting widespread condemnation and swift legal action from investigative agencies.", "source_name": "The New Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObS1vOEkxSDdsTVNoRTJhVE4xQnFwWEY3OFRpODVsTG5JVEFEb1Nod2RRQTVNVGlULWlHbV9OMV9IZWZzRV9nb3BMVThQRzItcFZQd1F4NS01ZlU3TUV5T0FFbkU2R0ZZMW9NSlI4c3lucGlPNTJfUURMN3ZETXJDZ3piTThCaFdRWVdOS2N1cUxVSGx2UHdoY0E3elh3QTZ5ZV94Y0NpNG5DUnVIRGZ6ck1YaFdBX3dCem9GNnJUeEVqM01STVUwazlFRTVkYXY2YjBLend3UU5zOU9OX0Q3cWY0b2tFX01kQWVz0gH4AUFVX3lxTE5fV1JDbFYxcFhncVVTRDBxSXZtZVRpYUN0VkxZUjNyWnpZLVg4NmtlcHNPV3haMmpjc0dMQ3VLTlJzOXJQYVBpWE1KMkdEeWFQZHlfZU1Vd1ZJcU5sT1dlVDlvRkhXMmIzWEMybEtEZTBNUlNSV0Z1Y05pelJnVDZDZFo4UkFMM01vWEM3UlZGSy1VYVdqRjM4cy1QTVJGR2xvZU0wUURROXdNYnppYVl3X21hbFZxamNJWmk0R09lZEM3aDZRQmVXekRzS3NHbjNwWlg5ZW02X1FBWFNDRmcxdFdJZGRvOXhPMzFKZUVzMTgwMDR6dzg1?oc=5", "image_url": null}, {"id": 6, "slot": "Morning", "category": "India", "headline": "President Murmu confers Rashtriya Bal Puraskar on 22 children for their outstanding achievements in diverse fields - News On AIR", "newsletter_summary": "President Droupadi Murmu conferred the prestigious Rashtriya Bal Puraskar upon twenty-two exceptional children for their achievements across diverse fields. The award ceremony highlighted extraordinary acts of bravery, artistic talent, and innovation among the younger generation.", "deep_dive_audio_script": "President Droupadi Murmu has honored twenty-two exceptional children with the prestigious Rashtriya Bal Puraskar for their outstanding achievements across diverse fields such as bravery, sports, art, and innovation. During the ceremony, the President encouraged parents to nurture the hidden talents of their children and support their aspirations. Awardees included young national athletes, bravehearts who rescued toddlers from drowning, and prodigious youngsters making a mark nationally.", "source_name": "News On AIR", "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaVhrY0xLQmJKcGRvbll0UTJvWk0wOFExbzhCWFZsclFQUjR1STFFMHQ1N2s0OE5MNDVEcVlwTVFYcHpPQUpiei02WVZsLXVWS0JxRjFOYnQ3dDgzRzY2eUZqWHgyMUFqYl9rS0hqZC1FS2hDd1ZJSERSY09ZcXpPTVNWdkFkYkZaMEZvUkZZREN2aE0yN3NzSEtrdHpYYlFKSEpMb3phNjFhQ0gzal9KeUcwQURVSld6MFBmQkZTYzYxLTBJVnNaS0JjV0dlZ0xNeGtLTk5iOHVreG54QXhidE5uZXhRa09fMzlTSWxXWkZwTE5mOHkzT0xB?oc=5", "image_url": null}, {"id": 7, "slot": "Morning", "category": "India", "headline": "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi - The Hindu", "newsletter_summary": "Senior Congress leader Rahul Gandhi sharply criticized the government following an illegal rat-hole coal mine blast in Meghalaya that claimed eight lives. The tragic incident has reignited intense political debate concerning enforcement failures and illegal mining safety standards in the state.", "deep_dive_audio_script": "Senior Congress leader Rahul Gandhi has strongly condemned the tragic coal mine blast in Meghalaya that claimed the lives of eight workers, asking how many more tragedies must occur before authorities take decisive action. The blast, occurring in an illegal rat-hole mine, has brought national attention back to lax safety enforcement and illegal extraction practices in the region. Post-mortem examinations for the victims have been scheduled as local authorities face mounting pressure over regulatory oversight.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMnNFU3dGUXhPRWpYWGEwWTVjTDhpY3Myb1pGZHRNaUhaSi1QTkZsLVRJNkIwX3BjRFRZNldHc3l3VlgydHNfdnVSOTBoU1RDelpvY1cxZFYyb2NQWllhSUtmRXNoUFZnMF9QYU5ZazhmendmUlZXMzZTNHBLaWdrNTBJUEJlRGYtbUZzQUk0NDBvN2N1Q3lObWpTZ1h1WHk3NHZDZnZ5NVVCRnJNbFJid1JVaXZsRVNpdlRDV1lieFFqX0JMNl9RalNsc1R3VjhQSTk5dWlHZC1ma0hfQkItenEzckTSAesBQVVfeXFMUDRoWnRGcG5GbFFnWnE4aFY0SUIyakZmVWlYVE1BOGRtV2VKOTBxdm5rUmZGN3FpdE1GaHZqdVNkM19EVHVGMGtiSmRVbjJxNzE0WkU1Vktkb2R0Q0NEWEg2Q0FxMzdWZW14SmdaRzRjdmJ1aGtoZWdTR2NYTzAyMEExTG53N1Z2OWJFZTZDcjVtVzN0TlJXTlo3ZnBSUk5iVm1MU2JSVG1xSXU2V3Vobm10dXdmUUc2LWs4R0dtaXc0OGNFREM4N1dZd0N5dFJwR0EyeU4yTlplRWdQNXdzQUUxMTZ5TXA4QmNFMA?oc=5", "image_url": null}, {"id": 8, "slot": "Morning", "category": "India", "headline": "Congress offered SP 70-seat list, but pushed for 100 | India News - Hindustan Times", "newsletter_summary": "Seat-sharing negotiations between the Congress and the Samajwadi Party for upcoming Uttar Pradesh elections have hit a stalemate. While the Samajwadi Party proposed a list of seventy seats, Congress leadership has actively pushed for a share of one hundred seats.", "deep_dive_audio_script": "Seat-sharing talks between the Congress and the Samajwadi Party for the Uttar Pradesh assembly elections have encountered a major stalemate. Although the Samajwadi Party reportedly offered a list restricted to seventy seats, Congress negotiators have insisted on securing one hundred constituencies. Party insiders note that coalition tensions have been further complicated by recent political friction, though state leadership maintains that discussions remain ongoing.", "source_name": "Hindustan Times", "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUTJKZHhVUGR0X1pMOU9WM1NZRHU3c2dBdGE2YzZwRzN3bUdMLTRlUDBrYzI0dkZKMWtZQk1jRVB0cXFzeEU3emhNSUJfbDNPTHUwcmJPeGk4QTctZ2JaMnQ5Vl9MOXNKS3FUdGU0cDZNbUpYb3RSbjFIYUZDMVBBaGV2c1VPamtmRUFrUlhBWS1ESVhMM09XNDc2ZnJqM1BCcU9wTFdmY0RwdjBVT1daTVE2QkNvRHF6QmF5MkZ5OVVySlVELXlIVFFabnAxWDFLWDlsblc2N3RVdmNoQmI4dzFaSkgyMzhObWdodk5TVUFnaVFPdFptVFpTTTI?oc=5", "image_url": null}, {"id": 9, "slot": "Morning", "category": "World", "headline": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera", "newsletter_summary": "Former Israeli Prime Minister Benjamin Netanyahu rallied thousands of demonstrators in Tel Aviv in protest against the country's new government. The massive demonstrations witnessed severe clashes between right-wing groups, protesters, and police forces on major highways.", "deep_dive_audio_script": "Former Israeli Prime Minister Benjamin Netanyahu led massive demonstrations in Tel Aviv, rallying thousands of citizens in opposition to the newly formed government. The protests escalated into severe violence as demonstrators and counter-protesters clashed with police forces, blocked major highways, and chanted slogans. Security personnel deployed crowd control measures as political polarization inside the country reached intense new levels.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTVQWC1COGdnN1dWV1hNVFpfWWdTUDBrM04xV2k5QVB4Y0p2VWV5bkVGUS1tRjlSR0t3MTlITElFVm1RWkkyb0tDa1FvbFVVN3ktNjdMeUFPREJOTEN5d1NjYzNfTmJ0SVhXbXJxUG5ZYk5nR0dXTlZtdGRtaGNja3N6S3ZfWTRVMHdjRTk1dE53ZnpRUXdGZGl1MnNxZ0o0UW56bVpYNDhQd18xNWozaVh30gG3AUFVX3lxTE5HclM4YUZIdmFYdjlBdzM3X25Mbmc0Z0VVeGNZUE45QlItVVdsZmRuT0l3UlNCbEM3VlY5ak9JZGk1VmhHcGtMSTlRdlJOdjhlY0ZkbTd3dDBjcEV5QmFBNjNVQUg2aDBkVERLLXRkVVR6NHVuY05KdkRRNjVaSXliTEkxeGtLdHVyYnN0Zm1FVmpNb1FDdXJWOU5BVzFvWlFhV3BueF9OMFVXZTVzSU1uZXhWQk9wRQ?oc=5", "image_url": null}, {"id": 10, "slot": "Morning", "category": "World", "headline": "Indian-Origin Teen Found Dead In New York After \"Relationship\" With Teacher Emerges - NDTV", "newsletter_summary": "An Indian-origin seventeen-year-old student was found dead in New York following disclosures regarding an inappropriate relationship with a teacher. Local authorities and investigative reports confirmed that the teenager died by suicide shortly after going missing.", "deep_dive_audio_script": "Investigations in New York have revealed that an Indian-origin seventeen-year-old student died by suicide after an inappropriate relationship involving a school teacher came to light. The teenager, who also trained as a Hindu priest, was found dead following a brief disappearance. Police and educational authorities are reviewing the circumstances surrounding the case to determine administrative accountability and provide support to the grieving family.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcUYzTnVJcEtfUVhkRm5fcHFCYVZSRVVZN2QxdHEtUWRraC1qSDk3bFRCMHVCdWNTVlBWWklaTkVKT0p0NXZzbDdWWTRhS0tTbHVOQ0cxbDJUOXZZdXJTcHZ6MUNCQUZnU3hhLXl0c1BWQjFkUUhpdERMakdBUllwRE5HZW5kQTdJVVdTRUljMFBLajlpUmszTU9hR0paVjN3T29rWmN0Uk4yU2NMNkt1S1RvRzU5cHh4aW05bGNQWTc2TEVRNXRmbG1vZHRCQ2lKNXJ2aDJucw?oc=5", "image_url": null}, {"id": 11, "slot": "Morning", "category": "World", "headline": "Israeli strike in Lebanon targets Hezbollah's chief of staff for posing an 'imminent threat’ | World News - Hindustan Times", "newsletter_summary": "The Israeli military conducted an airstrike in Lebanon targeting Hezbollah's chief of staff, citing an imminent security threat. Regional security forces across West Asia have heightened their alert levels in anticipation of potential retaliatory escalations.", "deep_dive_audio_script": "The Israeli military has carried out a precise airstrike in Lebanon aimed at Hezbollah's chief of staff, whom authorities accused of posing an imminent security threat to Israel. The targeted strike has triggered heightened alert levels across Iraq and neighboring regions as Iran-backed militias warn of possible retaliation. International diplomats are working urgently to prevent the cross-border exchange of fire from spiraling into a broader regional conflict.", "source_name": "Hindustan Times", "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcWx6dFJTX0Z2Z0FTMHRac0hPRlgxZUJzOGVHMmtVVkZSODhOUUFfSTU1a05xdU1adVQwaXRtYnR6ZnQ1d3BhUmN3a1NOb1ZJWVZrZUE5bjM1ZU9TeWhsX3NhMVJSd0k3RkMxc0FURWJhUnhKNWg1eDZCUnlnREIzdFpOMFhKZUtxNWUxbkQzOHZkNnpVOHdady15d1dLU2JhRjJrRXBKZjNJZXBoc3JwT2NBZkFERUhEaHctOEhQSWdORm56MThXbFFULUI4TThZMF9NSDNyQkhxYmRXcGfSAeMBQVVfeXFMTmhlbk85djJPY2Z3a2lteHBRVnNHSDRyYW5LVlFJck5CS3hMamtuLVNiV3pneExWSVNKNUFTbDBXbUxxWWNtZjVOM0dsYnluWjI2azk4YkpsLS1aTWN4WWh4SkczQm5NMnJ2aFBpY3JFMjhSQmR4UjBxNEZyckxVOVZZbk5ael9tRGdmd1VJNG02bzFqTGIxQkZ2QTlZYjhFaTFFWlU5STBhbUxmLWN4dDlTTlFtd2tHODFxZTgydlpmQXBCNGlZYTVNd2lyQkhBV3JSOTNmQm9waDFpSDYwbDZZSFk?oc=5", "image_url": null}, {"id": 12, "slot": "Morning", "category": "World", "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year - DW.com", "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy has issued a public warning regarding potential massive Russian missile strikes ahead of the New Year. Recent attacks have already caused extensive damage to energy infrastructure, leaving major areas struggling with water and power supplies.", "deep_dive_audio_script": "Ukrainian President Volodymyr Zelenskyy has warned citizens to prepare for potential massive Russian missile strikes ahead of the New Year celebrations. The warning follows a wave of heavy bombardments that severely damaged energy grids in Kyiv and other regions, leaving large swaths of the population temporarily without water and electricity. Ukrainian officials have accused Moscow of deploying advanced weaponry against civilian infrastructure while international allies coordinate emergency aid.", "source_name": "DW.com", "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQendvR3hWT2oxN056RjlxM01IZFZqQTNjSjhvSm9PSGl6YVhaRUNpdzhEMkdxSUFUcGgtLWY5aGRZZEJFcDVaRVFYRjdmMFJ2dnhtWU53S3JMOXhab3VNZ2ZqREZYT0Q4S1Z1amhKeFhXYkVVMDJMVHJPR0ZiblRmT2VXLTFtRERULWZvak5mSmotb2VjdVJvOXJTelhhWG1KR0E?oc=5", "image_url": null}, {"id": 13, "slot": "Morning", "category": "Finance & Markets", "headline": "Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings - NDTV Profit", "newsletter_summary": "Ahead of Budget 2027, middle-class parents and taxpayers are advocating for revised tax benefits and higher investment limits on small savings schemes. Key areas of focus include the Sukanya Samriddhi Yojana, Public Provident Fund, and other long-term family savings instruments.", "deep_dive_audio_script": "As preparations for Union Budget 2027 gather momentum, middle-class families and financial planners are voicing expectations for enhanced tax benefits on small savings schemes. Popular instruments like the Sukanya Samriddhi Yojana for girl child welfare and the Public Provident Fund are at the center of demands for higher contribution caps and relaxed taxation rules. Savers hope the upcoming fiscal policy will provide greater relief against inflation through attractive interest structures.", "source_name": "NDTV Profit", "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME9LVmRsWjh6OXhZSEdUSzBvbXdwdTAyR2ZnMFl5bkV0Q1NhT1d6bkJjdGJ1X3BZTlVOcW0xSHM2dFJuWTNhakJYQjlvUjVlUlo1TnMzSTRyQXVaZG1SS3BUSVR0TnQtOUcyRjgyNkdISzZtRWxzS1RQbFRvckNZQXV0VlJhcjc2Ujk3dTk1dG5qdXVfTVUtZ2xycVB4NzFQcURtZlBYQ2dadmpCM2R1a3g0WHUxYWNH0gHAAUFVX3lxTE9KcGtFOHZIUTYzQ1N5YmRxYjliX3I1VVNJU2tYaElwVEFBd19ZLWtwQ01wVEZfeVZxSGpQT1BnODFnUVJieWZzbTF5dFhwRS1NVXFIejM1TXlTQ0FrQVlfcW03YmVWT0hvakd3V2NiYTRXTE45X1RLck9IUHdiS3ZuOV80cTJMbk9IbmJJS3RaMVhDQjlsLWFFdWhXbzI5Smc3R0Z1ekdES1BKYkc2RDZvMXBkODBLSmlFTHVOejJmZQ?oc=5", "image_url": null}, {"id": 14, "slot": "Morning", "category": "Business & Trends", "headline": "Beyond Hormuz: Energy beneath our seas and above our fields - The Economic Times", "newsletter_summary": "India's petroleum sector is actively diversifying crude oil imports and expanding domestic exploration to fortify national energy security. These strategic adjustments come in response to ongoing West Asian conflicts and petroleum supply chain vulnerabilities.", "deep_dive_audio_script": "India is accelerating efforts to secure its energy future by diversifying crude oil import sources and scaling up domestic exploration beneath its seas and across agricultural fields. Driven by supply vulnerabilities stemming from West Asian conflicts and geopolitical tensions around key shipping lanes like Hormuz, the Ministry of Petroleum and Natural Gas has emphasized domestic resilience. Officials note that these strategic pivots are crucial for stabilizing domestic fuel prices and accelerating the clean energy transition.", "source_name": "The Economic Times", "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT2R6b2YzOTdXQUxDallvVXVkV1NZSW9lQzJmcGs5RVpOMWhKTkozWVdmQ01ycVFicmwwZUk3VVZTQzVXUW1xM2x5OG14dUNWZGhhRHBPWVNBcEh4bk9jUm5FWFlpMGFpcXozWDhCazY4c1JtaEtic3FoMGlZZnlPTE0tQ3h1Z1lUSHFQSW43S0ZxdHFyaGQyTjhLUGE4b2N6M1J4NG81dzRjd2p0NndqaTVBcHp4UWlNREpGUHVia281ajlESFBpSTk3UnBsN3VydFhfODJ3Y3ZBVGRGdDVwS2c3QkprNHBsNDZJS1RLbnZtcVZYNW54TmFENXJVOFnSAYQCQVVfeXFMUDFYaktJQmp0WDFJZmFTWnVQY0ZGYkFEOEJzWXI1cWQ1bDVnRThFY1h6MXVnd3JGT3RaVlhUOFBUQmpkUVFqa3NWUVlTYXVXbFpwSWRycEVWc3VVLW5tVm9FS2Z5QXlCTkluT3ZEaFNPSzg0SWNGVVF1cTRCcGs5X2dBLVJwTGZ4cWxJVUpaLUI1LUUxamctbmYzd3VKcktpdlh0WEJsM3RFczQ2YWFkYmJTTlk2dnF1MWdsd1JSSEpDeDE1ajRDV3hOUjQxeXQ4eENtblJuYTNWWnF0Zmd6bkJ6a1BnajhFQXljQXR5OUFWbFM5VTJNeUh2TEY2azRLVXJRSnE?oc=5", "image_url": null}, {"id": 15, "slot": "Morning", "category": "Finance & Markets", "headline": "BSE Revises Price Bands For 38 Stocks From Monday; Shalimar Paints, SJ Corporation On The List - NDTV Profit", "newsletter_summary": "The Bombay Stock Exchange has announced revised price bands for thirty-eight stocks effective Monday. Companies featured on the adjustment list include Shalimar Paints and SJ Corporation.", "deep_dive_audio_script": "The Bombay Stock Exchange has officially revised the price bands for thirty-eight stocks, taking effect starting Monday to curb excessive volatility. Notable companies appearing on the regulatory list include Shalimar Paints and SJ Corporation. These adjustments restrict intraday price movements for the designated equities, providing a protective mechanism for retail investors participating in market trading sessions.", "source_name": "NDTV Profit", "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMGppcGFLbzZocWxBckwyS3NQR21maEViZ0FVU1NKOFZqWS1WV05oamtnLU1KYVFZWUJSZUhEeTFDNlZYa3hGVGViUlFYa2ctdFk1TEpxRk80UVNoNWhud3dITHVkeTR3UGpuQ3ZJWXAwN1JSamRtZ290M25DNnlvR3F1ZktjeW9ZYnlveUdDQU82dUlSRG1pdlY0cnJEaDViS1ZnWDdNUkZLSkJ1X19kN3otdFZVWkY0ajc0bzl1VHE5elRMR1J5LTg3dmUtTDc2Y3fSAdoBQVVfeXFMTjJyNjA1OWgwMzFvcTBwanJGZ3ViYjJodFVxejNPWUN3amdwdm45Q2swQUhKZmhQX3MzLXVQbzBZbmZXY3JYYl9xMTA0d3lUbHkwVmZleVhqTy0wbzk2SlBCSkxkMW92LTE5bHg3dlpsckxuNnZlNzA1UUQ1ZTRRaWU4UXhYRHB3WndBeXQtVmxZUVkzSDhEMndPWEVKdzNxanMtbzlUTUduNzUyNTdYWGhkVGVSc3E3QVFyT0kzM1R2bWUwcngzWkZLSEZQRERSX3NmR01kY3ZITWc?oc=5", "image_url": null}, {"id": 16, "slot": "Morning", "category": "World", "headline": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know - Al Jazeera", "newsletter_summary": "Iraqi security forces have deployed on high alert following threats issued by the armed group Kataib Hezbollah regarding the US embassy in Baghdad. Regional authorities are closely monitoring security protocols as militant warnings and commander arrests escalate tensions.", "deep_dive_audio_script": "Iraqi authorities have deployed security forces on maximum alert following threats directed at the United States embassy in Baghdad by the Iran-backed militia group Kataib Hezbollah. The security escalation follows recent commander arrests and heightened regional frictions connected to ongoing West Asian conflicts. Officials are enforcing strict perimeter controls around diplomatic zones to forestall potential security breaches and ensure regional stability.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcWtxdXhNSFYzTE1LMm9mQVVDZENEb2JOVXJsZWw5STQ3aGx2S2J5RDE0V0p3TnBnZGk3a2ZJNDdxYUhqbjRPZHdaSmpoZFBybGlRbUJ5UEFCalhSRUJiSXFBT05nVkprYnF5aHVCckM5aUVoN0pSNXVtRmJVZmZpTXNpcFNraWdMUDRVaUpLVVJLbTJaeWN0SWRVOVdEbS1RMm1lRnlnOEpaUE91YjQxcmV3X1ktUdIBuwFBVV95cUxOaXlXQ3RqRC1FS1FldGhpT21BQzhHM0hzOGV0dV9lWlVxUGpQd25BR3NqdWR1NzBaSTAwdnpwNFQ4YWxXS0RqcG5iWVNTNHZGVGs3VUd3VU1HN0FWd0hPTFFJZXR2azFMR1ZxNy1LZ1ZNY2cxQ1RwajFvOEFzdDIyRnRxSFhsc1NaanZ3NFktLWdLRHZYd09TSGFGa1FmXzVheU01ZnAxd3RQVzJPYTRpanl3NEdURmhuMkM0?oc=5", "image_url": null}, {"id": 17, "slot": "Morning", "category": "World", "headline": "Maldives govt backtracks on Christmas ban after massive outrage, says resort festivities to go on - ANI News", "newsletter_summary": "The Maldives government reversed its controversial decision to ban Christmas celebrations following intense global backlash and public outrage. Officials clarified that resort festivities will proceed as planned, stating the initial circular was issued without proper approval.", "deep_dive_audio_script": "The government of the Maldives has performed a sharp U-turn, revoking a previously announced ban on Christmas and New Year celebrations following widespread international backlash. Officials clarified that holiday festivities at tourist resorts will proceed without hindrance, admitting that the initial restrictive circular was issued without official government approval. The swift reversal comes as the island nation seeks to protect its vital tourism sector from negative publicity.", "source_name": "ANI News", "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORWhmVndGQVp3VWo3ZTZwUlUwRFRJZndZbTRBNmdjYzNPLUV0TGlwY0NSU3h5dG9XV01UcmxzMzNtMzBwQ0VoNUlibnE3WE1tQ2NVaDZmMjRxV0hWT0luRElMUTFWWUhZQlp3MmI3b1ZCYTE0bkFEM3BOODVOeXpwalFkZmhmVDhFWC1naUVRc3ppWk5qeTRyazdERXZseFNrS2xfVTJoajlqN0JVOWdVd0lNR3R0SXRjekFlQnlwcFVxS1pYOGQ5SEZFb3gwcmMtS014N1QxQ2dGTmdzbkhiMkc4eEU?oc=5", "image_url": null}, {"id": 18, "slot": "Morning", "category": "World", "headline": "‘Killed my family’: Florida man's chilling confession after stabbing woman, 3 children - The Times of India", "newsletter_summary": "A Florida man made a chilling confession to police after carrying out a brutal mass stabbing at an apartment complex that left a woman and three children dead. Law enforcement officers arrested the suspect at the scene while two other children sustained injuries.", "deep_dive_audio_script": "A Florida man was taken into custody following a horrific mass stabbing at an apartment complex in St Petersburg that resulted in the deaths of one woman and three young children. Responding police officers discovered the grim scene after the suspect made a chilling verbal confession to having killed his family. Two additional children sustained serious stab wounds and were rushed to a local hospital for emergency medical treatment as detectives investigate the tragedy.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQWdGd1k0T0pNTjdBRjNhSW9ZRlRwcE5oZVEwQTFMU1lmOWZLS2RoMm50ck55T29uS2VnM0c5UUdiSEpXeHBaZTFtdlJ1OUc0SXJpb2txVEVnQ2tUNzc3WlRlU2liR0gxZDdaTjdlbGFVOHYyeWhUSVJWak9mTjBhRUstblUwU0NCMENIS3FfbVNKTzFiSnBucW54LWNRbHFfZWJ0Q2hMQXk0SXdvWW45bjZnT3VnbU9NRG5IWUU5cXZ5VGU3MFJHNzctcmM2a3NqVk5mSk9RTWlQdEFKUHBadkppVW5seGM?oc=5", "image_url": null}, {"id": 19, "slot": "Morning", "category": "World", "headline": "Two killed, 24 injured, including Indian, in Riyadh missile incident - The Siasat Daily", "newsletter_summary": "Two women were killed and twenty-four people, including an Indian national, were injured by shrapnel from an intercepted missile in Riyadh. The incident occurred as regional fighting and aerial interceptions intensified across Saudi Arabia.", "deep_dive_audio_script": "Two women lost their lives and twenty-four individuals sustained injuries—including an Indian national—when debris from an intercepted missile fell in the Saudi capital of Riyadh. Air defense systems successfully intercepted the incoming projectile, but falling shrapnel caused casualties and property damage amid escalating regional skirmishes. Local hospitals are providing care to the injured as authorities assess the structural impact of the aerial incident.", "source_name": "The Siasat Daily", "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlNtUk5YcXBOOU9iR1VKeGlKaGVxT0hDZk93TkcwbWJKVk9Hc0hkbmU2c25CS2JVNFlHWm1QOC0tUFh5bHZ1OE5EMG11ZENwQXpvaHJBVmU2cUE0RTB4YktiNlZ5cWY5elhtTFNkZEFtVDctZkVSRUZaREM1d0RYVXFTUFZJUUszOVlseHk1YVB5OUE3N2tJYXMtdFFpQQ?oc=5", "image_url": null}, {"id": 20, "slot": "Morning", "category": "World", "headline": "2 more tankers catch fire after hitting naval mines: IRGC - Rediff.com", "newsletter_summary": "The Iranian Revolutionary Guard Corps reported that two additional oil tankers caught fire after striking naval mines near the strategic Strait of Hormuz. This incident adds to mounting maritime hazards and disruptions affecting commercial shipping lanes in the region.", "deep_dive_audio_script": "The Iranian Revolutionary Guard Corps reported that two more oil tankers caught fire after striking naval mines near the vital Strait of Hormuz. The explosions heighten safety hazards for international commercial shipping traversing the crucial waterway amid ongoing regional military engagements. Maritime authorities have issued navigation warnings as rescue teams monitor environmental conditions and vessel security in the affected waters.", "source_name": "Rediff.com", "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONHNJSzNzX1ZMLTZtUGZrcndSQ1QxYlVvM0g3ZkRXNDB4OVhUX295Q3JEZGk1NEFRdmdENWw0UUdzTzBSM0xWeDVFdUdMcHUyMV9CX21HS0lTM2o2R3FvN3ZSWENFMDhVU2dvaVV2RFFNaHFPYlhLNTRJcGtyeDlwV2IxZ2ZuU0NMUk5HTFA1OUlJWXptN2pGcDNlUFRJbTgzVTg0dGdZN3YxN25LRFk3ODZWQWV6OFgtZGwtNXpLeHFPazY2NGo4NmlGZHAwbXZEd2poTw?oc=5", "image_url": null}, {"id": 21, "slot": "Morning", "category": "Hot Topic", "headline": "Sudan: Rival armies clash near Ethiopian border, both claim victory - DW.com", "newsletter_summary": "Sudan and Ethiopia are locked in a tense diplomatic standoff after fierce military clashes erupted near their shared border. The Sudanese army accused Ethiopia of direct aggression and backing the Rapid Support Forces following drone strikes that killed three people in Gedaref, while Ethiopia strongly rejected the accusations.", "deep_dive_audio_script": "Tensions have escalated sharply along the Sudan-Ethiopia border as rival armies engage in heavy combat, with both sides claiming victory on the battlefield. The Sudanese military has openly accused Ethiopia of orchestrating aggression through the Rapid Support Forces, labeling the recent drone strikes in Gedaref that killed three people as a declaration of war. Meanwhile, Addis Ababa has firmly rejected these accusations, denying any involvement or support for paramilitary operations. Analysts warn that this diplomatic and military flashpoint could destabilize the wider Horn of Africa region if bilateral talks fail to de-escalate the situation in the coming days.", "source_name": "DW.com", "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY0lvMnhLamZFdUpudTdxNkEwRVRtc1lZNHR4RG5adXJPcEg5MFBJUVFIbHdvM1d0M3Y5TFdwT25IMHcyblhsNW9TZ1o1a2dqU0hPOU91RzdtZWRvelpOT3I4VnMtRHFwcjhmeGhRb0RRR1QyVEE3a05qSUhUY1lLYUxIVDg0NUc3TlNSbVVhUXBWZmNYb244MDVHZUFWWknSAZ8BQVVfeXFMTjRrRzBzX1JsODVxNnIzOS1aS0JGYkVDTHhXREV0eGw1aElUUjhkd2hpUnVNNWZkZ0VDWUxiVjFZQU8yVndRXzBaQkZyLUZBTi04OGxSU1A1MGFRZ0JHUU1oUm1GU1h2czY4RlJCUTV5V2ZYb3BqRnpiVTdwdHBXMWlrMFNaaElhUmNvclBGRFRHXzc1X2FXdmVoUjcteHdB?oc=5", "image_url": null}, {"id": 22, "slot": "Morning", "category": "Hot Topic", "headline": "Iran threatens to hit US AI infrastructure in Middle East - Gulf News", "newsletter_summary": "Iran’s Islamic Revolutionary Guard Corps has threatened to target United States artificial intelligence infrastructure across the Middle East if military hostilities resume. Tehran also warned that it could suspend Gulf oil exports, raising fresh security concerns for regional energy markets and critical technology hubs.", "deep_dive_audio_script": "Geopolitical friction in the Persian Gulf has intensified as Iran’s Islamic Revolutionary Guard Corps issued a direct warning against United States interests in the region. Tehran stated that it would systematically target and destroy American artificial intelligence infrastructure and data hubs if Washington initiates any new military hostilities. In addition to targeting emerging tech assets, Iranian officials cautioned that Gulf oil exports could face total suspension. Security experts note that this rhetoric highlights how critical technological infrastructure has transformed into strategic geopolitical leverage, leaving foreign investors and energy markets on high alert.", "source_name": "Gulf News", "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWUxRTFdUTG1WSTEyV2ZqZWlsRE5kWVoteDNqTmpqRDJqaVJUY20xOGlxM3VNMy1vQmR1R3BtSmZBNEViZ3FHUFJXakJQYlhEZldCZGRobjRGTE16WjZTa3ZnMzRDUGVIcV9EUjFDcDJZYnVJRjFYMUdCMThHVVRET0xjTzVzZ0dtdHBjYkNTNkwzeTRMZUtFZzdmMzZxcHVnTWtZ0gG2AUFVX3lxTE9yUWVvOS0xSTVMNGdxdGpwVXZxRzNUc2Zvdi01SE1qM2RnbUwxbG94OUZvVjhPOHBqaWwxdEFPMWNKakl0Z3VvRzZCZjBOLUpjQnhwampDbmx0WnY4WEF6dGp4S0dtbjZBQi1ob1Q4Vk1BQ2lYcU1IN1VPZU5JMXpzMzZROENTdkpVSWNLLU9CVHJDaVVWZ3UwaFVINmV6YlViSjRPY2FaaGVUcU1LMjh1LXc2NXNB?oc=5", "image_url": null}, {"id": 23, "slot": "Morning", "category": "Hot Topic", "headline": "Russian President Vladimir Putin signs decree to conscript 286,000 Russians for military service in 2027 - News On AIR", "newsletter_summary": "Russian President Vladimir Putin has signed a presidential decree mandating the conscription of two hundred and eighty-six thousand citizens for military service throughout twenty twenty-seven. This new directive raises Russia's military draft target by nearly ten percent, targeting men aged eighteen to thirty.", "deep_dive_audio_script": "Russian President Vladimir Putin has formalized a massive military recruitment drive by signing a decree to conscript two hundred and eighty-six thousand individuals for service in twenty twenty-seven. This latest presidential directive increases the country's overall draft target by nearly ten percent compared to previous cycles, affecting men between the ages of eighteen and thirty. Released during the holiday season, the decree underlines Moscow's sustained focus on maintaining high troop levels for its ongoing military campaigns. International observers and defense analysts are closely monitoring the enforcement of this draft as the Kremlin continues to bolster its active military personnel.", "source_name": "News On AIR", "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNejlyLXh5R0JWUzdsVG5NSnltLTE4RTByanZPMmdYYmVybHNwQ2phbGRheWlSQkNzRGkxd0lzQXN0c1M0OGQ4NE1uZVVxdkQ3Vy1KMGlqaXZkNnBIaXloLUU4ZFZJQy1YRldKTWFfdjNOMXd5d0pTZmZydkpJTmctZ1QxVkNJcl8yaHhJUllndEk2UFZsNkxGM0FEcmFUWFhMckFBUG41LTBoNU1LejR4RE1FWFRNTUNmVXVheS1DUVVuVXlYcFlzMQ?oc=5", "image_url": null}, {"id": 24, "slot": "Morning", "category": "Hot Topic", "headline": "Pakistan shuts Al Jazeera’s Islamabad bureau after row over Balochistan attack coverage -ThePrint", "newsletter_summary": "Pakistan has ordered the closure of Al Jazeera’s Islamabad bureau following a bitter dispute over the network’s reporting on recent militant attacks in Balochistan. The move prompted strong condemnation from the international media organization, which criticized the suspension as an assault on press freedom.", "deep_dive_audio_script": "Authorities in Pakistan have shut down Al Jazeera’s bureau in Islamabad amid a escalating row regarding the network's editorial coverage of recent security incidents and mine attacks in Balochistan. Pakistani regulatory bodies moved quickly to halt operations, citing regulatory infractions linked to their news reports. In response, Al Jazeera issued a strong statement condemning the closure as an unacceptable restriction on independent journalism and free speech. Media watchdogs are expressing deep concern over the crackdown, warning that silencing international news bureaus sets a dangerous precedent for press accreditation and transparency in the region.", "source_name": "ThePrint", "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORE5rSkxtZUx6Z2syUzJEaDRHWTc2WURkV2hqUWc1QkFsajFiMFhsQkFYcUU0MDdDOFF0X0pWbUVXX2NPZ0x0Rjl1XzBGZThWcDZEN2dIYUhwTFY5a0hQSkFPVW5OVjh0cmROYWxnTzhKODlrTDRJT05lR1NfaTBuMjA0Y3lXcEpMLVNtNkRQWndVSzFrT3pzLTNyZWphR2c2NUxuby1pWDNHXzdRUms1ckpzbFdGdnB2QWJBd3lB0gHDAUFVX3lxTE1aakdodExBRGtPaUdwTDNiNDRiQjB1UVNSamdfaTM2REJjVkxwN2tfLW84S0tDZ3N3WmJkbno1MXVZcnBLdWV6SUxmeFplbFlFVWpBYTQ2dGZkY1ZYLTM3V3VROVpSZ0ZkanlQWnVMN2owMHpvSDhTREJaZGU2T3BsOE9YdUhTenJWNUJZV0lTVlZJcktnZHI5d0RQNGZmVlpOOUNhRlY5VXZ1bnc5eEI1Rmo0d2s5cW42M0U5djhfY3Zlbw?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
