@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-27",
   "date_label": "December 27, 2026",
-  "edition_tagline": "Global tensions surge around Cuba and West Asia while heavy winter alerts grip Jammu and Kashmir",
-  "master_briefing_script": "Good morning and welcome to your morning news briefing for December 27, 2026. We begin with Sheikh Hasina declaring she has no fear of death amid escalating political turmoil in Bangladesh and increased border vigilance. In Jammu and Kashmir, a fresh avalanche in Gurez and a thirty-six hour white alert have prompted severe travel disruptions and rescue operations. Internationally, tensions mount as a US warship is spotted off Cuba while nineteen tankers head toward Florida, and Israeli strikes target Hezbollah leadership in Lebanon. In domestic updates, President Murmu conferred the Rashtriya Bal Puraskar on twenty-two children, while Rahul Gandhi questioned authorities following a deadly rat-hole mine blast in Meghalaya that killed eight workers. In Uttar Pradesh, seat-sharing talks face a stalemate as the Congress pushes the Samajwadi Party for one hundred seats. In financial news, the BSE revised price bands for thirty-eight stocks, and investors look toward Budget 2027 for clarity on small savings schemes. Finally, global developments include renewed protests in Tel Aviv and the Maldives backtracking on its resort Christmas ban following intense public outrage.\n\nGood morning and welcome to your news briefing for December twenty-seventh, twenty twenty-six. We begin in Sudan, where rival armies have clashed near the Ethiopian border, with both sides claiming victory while Khartoum accuses Ethiopia of direct aggression and supporting the Rapid Support Forces. Next, Iran has issued a stern warning, threatening to destroy United States artificial intelligence infrastructure in the Middle East and suspend Gulf oil exports if hostilities resume. In Russia, President Vladimir Putin has signed a presidential decree to conscript two hundred and eighty-six thousand citizens for military service throughout twenty twenty-seven, raising draft targets by nearly ten percent. Finally, Pakistan has shut down Al Jazeera’s Islamabad bureau following a bitter regulatory row over the network’s coverage of recent militant attacks in Balochistan, drawing strong international condemnation.",
+  "edition_tagline": "Morning intelligence briefing covering global geopolitics, national security, weather anomalies, and financial markets.",
+  "master_briefing_script": "Good morning and welcome to your daily news briefing for December twenty seventh, twenty twenty-six. We begin in Nepal, where all four people on board were killed after a helicopter carrying heavy construction equipment crashed following a collision with a zipline near a hydropower project in the Dolakha district. Moving to international diplomacy, ousted Bangladeshi Prime Minister Sheikh Hasina is set to arrive in Kolkata, while authorities in Dhaka have warned of her immediate arrest upon any return. In regional weather, Srinagar has recorded nearly thirty centimeters of snow in a single day, marking the highest snowfall in over ten years and severely disrupting local transport. In the national capital, a tragic road rage incident in south Delhi left one man dead after a group in an SUV chased and rammed his car for five kilometers following a roadside drinking dispute. Meanwhile, an American couple has been detained in Jaipur for allegedly shooting and circulating sexually explicit videos of children. Delhi air quality remains very poor with an Air Quality Index of three hundred twelve, alongside dense fog reducing visibility at the airport. In parliamentary news, Amritpal Singh has been granted a three-day parole to attend the Winter Session of Parliament. In Karnataka, at least nine pilgrims returning from Tirupati were killed in a horrific crash on the Bengaluru-Mysuru Expressway when their car slammed into a divider. Heavy snowfall across Indian Kashmir has also triggered avalanches, contributing to multiple fatalities. In the Middle East, a targeted Israeli strike near Beirut killed Hezbollah chief of staff, while violent anti-government protests erupted in Tel Aviv and Hezbollah supporters staged prolonged sit-ins disrupting Beirut airport operations. In corporate and economic news, SpiceJet has strongly denied fund diversion allegations, stating that promoter Ajay Singh infused five hundred crore rupees for revival. Furthermore, major Indian IT firms Infosys and Tata Consultancy Services witnessed over a ninety percent drop in H-1B visa registrations following steep US fee hikes, even as approvals rose in fiscal year twenty twenty-six. Gold prices face downside risks heading into twenty twenty-seven after a volatile year, and Dalal Street braces for final-week consolidation. Finally, two women were killed by debris from an intercepted Houthi missile in Riyadh, Saudi Arabia, with several Indians among the injured, and police in the United States are probing an Indian-origin teen suicide linked to an inappropriate teacher relationship.\n\nUkrainian President Volodymyr Zelenskyy has warned that Russia may launch massive missile strikes ahead of upcoming ceasefires, following recent attacks that left large parts of Kyiv without water and power. Meanwhile, rising uncertainty and artificial intelligence doomsday fears are prompting American citizens to stockpile firearms, food, and emergency supplies. In geopolitical developments, President Donald Trump has voiced deep frustration over the United States lagging far behind Russia in icebreaker vessels, noting Russia operates around forty-five ships while the US has only one.",
   "stories": [
     {
       "id": 1,
@@ -267,8 +267,261 @@
       "source_name": "ThePrint",
       "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORE5rSkxtZUx6Z2syUzJEaDRHWTc2WURkV2hqUWc1QkFsajFiMFhsQkFYcUU0MDdDOFF0X0pWbUVXX2NPZ0x0Rjl1XzBGZThWcDZEN2dIYUhwTFY5a0hQSkFPVW5OVjh0cmROYWxnTzhKODlrTDRJT05lR1NfaTBuMjA0Y3lXcEpMLVNtNkRQWndVSzFrT3pzLTNyZWphR2c2NUxuby1pWDNHXzdRUms1ckpzbFdGdnB2QWJBd3lB0gHDAUFVX3lxTE1aakdodExBRGtPaUdwTDNiNDRiQjB1UVNSamdfaTM2REJjVkxwN2tfLW84S0tDZ3N3WmJkbno1MXVZcnBLdWV6SUxmeFplbFlFVWpBYTQ2dGZkY1ZYLTM3V3VROVpSZ0ZkanlQWnVMN2owMHpvSDhTREJaZGU2T3BsOE9YdUhTenJWNUJZV0lTVlZJcktnZHI5d0RQNGZmVlpOOUNhRlY5VXZ1bnc5eEI1Rmo0d2s5cW42M0U5djhfY3Zlbw?oc=5",
       "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "All 4 On Board Killed After Nepal Chopper Carrying Heavy Equipment Crashes - NDTV",
+      "newsletter_summary": "All four people on board were killed when a helicopter carrying heavy construction equipment crashed in Nepal's Dolakha district. The aircraft went down after hitting a zipline near a local hydropower project. Emergency responders confirmed no survivors at the remote crash site.",
+      "deep_dive_audio_script": "Turning to a tragic aviation accident in Nepal, all four individuals on board a helicopter lost their lives when the aircraft crashed in the Himalayan nation's Dolakha district. Preliminary reports indicate that the chopper, which was transporting heavy construction equipment, struck a zipline near an active hydropower project before losing control and plunging to the ground. Local authorities and rescue teams rushed to the remote mountainous site, but tragically confirmed that there were no survivors among the passengers and crew. This incident highlights ongoing concerns regarding aviation safety and low-altitude flight hazards in Nepal's rugged terrain, prompting aviation regulators to launch a formal inquiry into the operational clearance and flight path of the cargo helicopter.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVEtwX0dsTFJwQzBlXzlXRkZkQllNUU1XV0lYTk1xNGZ4ZHBHeFB1M1FxQVVibEdSVkFVeHFObEhPQnFTckVNMERHOV93QzAxZTlGZERJanNTWGpWNWhraFZsazlvNlhpN2hkYVB4NURXZVZkeUZMZHRGU2RDY0dFaVp3dDd5YmpIN01UYjM0SDBWRlJqVmVjYnN1UWd1MjRBOEZ1WVlUMUFfRU9SeXJhUFo1V211SUxBMUlQV0l3RkgtOE1BM3ZFMG1ISUZQai0zNGMwekx2VDNuWEVkc1NTdkFkaENqdTI1?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Sheikh Hasina to arrive in Kolkata; Dhaka warns of 'immediate arrest' if she returns to Bangladesh - The Times of India",
+      "newsletter_summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina is scheduled to arrive in Kolkata amidst heightened security. Meanwhile, prosecutors in Dhaka have issued a stern warning of immediate arrest if she attempts to return to Bangladesh. The diplomatic situation remains tense as border security is heavily reinforced.",
+      "deep_dive_audio_script": "In major geopolitical developments concerning South Asia, former Bangladeshi Prime Minister Sheikh Hasina is scheduled to arrive in Kolkata. This move comes as authorities in Dhaka have issued a strict warning of immediate arrest should she attempt to return to Bangladesh, where she faces severe legal challenges following her ouster. Bangladeshi prosecutors reiterated that the state would seek extradition through formal diplomatic channels if necessary, while border security has been significantly tightened along the international boundary. Political analysts are closely monitoring the situation as New Delhi navigates the delicate diplomatic fallout of hosting the ousted leader amidst escalating tensions between the two neighbouring nations.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZWZhZG5aZWxiMmdtNFFuc2NBSmJKRVIzY1pOZ2RMS3lkNEFLamtpZE9XZ2lOWW9pYmttVVZxLVI2SlhydXlyWlBIOUF2TlZpOVZuaE41RXA4ZzZhTVRQbkpJendxd1JPSThmVWVLUVh3TXZiRjRvd05UZWZ1czRZa3NsdGhob0ROS2RoVDNsY2F6SFRzYzRIVGs3b2R2dkFfeHp2akVwdT0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "Srinagar receives nearly 30 cm of snow in a single day, highest in over 10 years - The Hindu",
+      "newsletter_summary": "Srinagar experienced nearly thirty centimeters of snowfall in a single day, marking the highest accumulation in over a decade. The heavy blizzard disrupted normal life, grounded flights at Srinagar Airport, and turned local law enforcement into emergency first responders.",
+      "deep_dive_audio_script": "Shifting to weather updates across the country, Srinagar recorded nearly thirty centimeters of snowfall in a single day, representing the highest single-day accumulation in over ten years. The intense winter storm caused severe traffic gridlocks across Kashmir, forcing local police and municipal authorities to step in as emergency first responders for stranded commuters. Furthermore, the heavy snowfall led to the complete cancellation of all incoming and outgoing flights at Srinagar Airport, while weather departments issued ongoing alerts for heavy rain and snow across adjacent high-altitude regions.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMW5mS3o1Z1I4TXVhSEN6XzdERHEzYk0wOWQxeGFURVBNdXM1Qk12eXZiaDlmbDJWNnFoZlhueFVoTnJRM0xVbWdDcFV1TEY1Z29KQ1U1VGotVi11b19RVjFPZVlQTUd6SlVESTc3ZUtHbzlGSjF4dlRzQmZEdkhqTElzTlQxUzMwNmtMRWI3Q2FMZmVTVVNjcDV5TjhITVNoclZ3enNwOEJPV21ETldfMFFIQ1JhTFFFMHkwUkRBRFRsSThZN0h5T1VCZTFtRnktdkx0OWg2VdIB3gFBVV95cUxQMzlYbDhKQWZZUzRPM2JUd0xNQkZpZ2h0VVJmTzRoMzZ4WWFEeDhhUDhZU0t4T3BBUllueF85SzRKZ3VzdE1BUTFwSkY1UU0xazBHaVJoWUlrckxhVnhSRndaY0RMbl94WlR2ZjN1bG4tTmFlUDB5RGJwSFY0LVpldVN2Q3o3aThuZk5ZTS1xQVFzbEUycXUtSjlESUR6a2k0ZHY3VEdpR0JOeTVEXzQ1eGhHbDBEVVpkUWl2bHBSV2hSdFpzMTZQYV8yT0xtVVBaS3E3N2sxVTZRVU92M2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Delhi man killed after SUV chases, rams car 5 km over roadside drinking row - India Today",
+      "newsletter_summary": "A Delhi man was killed and another injured in a brutal road rage incident in south Delhi. A group of men drinking on the road chased the victim's car for five kilometers in a Scorpio SUV, repeatedly ramming the vehicle after being asked to move.",
+      "deep_dive_audio_script": "In crime news from the capital, a Delhi man lost his life and another sustained injuries following a horrific road rage incident in south Delhi. According to police investigations, the confrontation began when the victim asked a group of men consuming alcohol on a public road to move their Scorpio SUV. In retaliation, the accused chased the victim's car for five kilometers, repeatedly ramming their heavy vehicle into the smaller car until it crashed. Law enforcement officials have apprehended two primary suspects and launched a manhunt for the remaining individuals involved in the fatal attack.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYlpyNjFsUTJfRTNQS3pBODNGaVBNRkphdERpczJUMFBmZk45eWF1Qk42QUFiQVBkM3VGREZWZzVqcDNvVGs1UkxKUGc4RjllSGdoOFdhSGxLb3ZuOUw1enh3bHJuc1pic0xxaXBKbkp5UVlPYnJidV9ZTGIyVzBqTUVPdm4tX0ZTcEp2dmFSZ0JYT00tc2NiRzJZX0ZlSm8yZzFyd0Q5QjZhWmFkSDNKeG9DcHFyZzVjV3BCU29KWktZZXR6c0hMWkxXckl1NWVG0gHWAUFVX3lxTFBDM3VsYURjRkJ4WWtPMENEUjI3eEF4TmM3QXNfUlpfbXVVUk5FeXhodTY5SkhsM3pneWRtUlQtTGdRQXktWXZxUzhYREUxX2ZudVYzblI3dWxWdUpYUWk2Q3JDZXdGT2ctTWhrdnU0Wk44QUdaOTQwMlY4OTVLSHhwZzF2NGNKRXhoYnU5X0Rjc1dHbG9hN1hYTllTWDlObnAzLXFHZmM3ZURvb2dsTU1Jc09jMEllbkpQdXpkc0xrQ3VxeGg2VFpEa29SMEZoVlY0bE43bGc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "American couple held in Jaipur for shooting ‘sexually-explicit’ videos of children, ‘circulating’ those online - The Hindu",
+      "newsletter_summary": "An American couple was detained in Jaipur for allegedly producing and circulating child sexual abuse material online. Police rescued three minor victims from the premises and seized electronic devices containing explicit video evidence linked to an international racket.",
+      "deep_dive_audio_script": "Turning to a deeply disturbing law enforcement case in Rajasthan, an American couple has been arrested in Jaipur on charges of recording and circulating sexually explicit videos of children online. Local police, acting on actionable intelligence, raided the suspects' residence, successfully rescuing three minor victims and seizing multiple digital devices containing vast amounts of abusive material. Investigators revealed that the accused allegedly lured vulnerable minors using money and gifts to produce the illicit content. The American embassy has been notified of the detention as cybercrime units expand their probe into potential international distribution networks.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbHpqU3BDNmZma3YyTVI4V2t0U1h2WXNERGZITVB5QzNVSm9NdGJwalliRTJkeXc5VVZDM2EtdjRoRXlUY3lmWmdzbnRMVmxKZ2JlZURSd1JkdE9LaVpqUDA2OFVtRVptN1hac0VlM2xucm0yV2taeXhZWk9hY2pwc25UYThTbUJZUFJkVHJ6Ny1XRHdJRVBEVkViRFYtcVIzS28yZHpCNUhIemRxQ2lmMHEzQmc3aUJMOC1fckdlTjhEMzVOWTlRZDNrNjBBcHNBMVFjUUFrWjFZRTdsQUNwRERuVmVHNDRreGtYQ0R6Z0QwQTlVci1Z?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Delhi AQI at 312, fog cuts visibility at IGI Airport to 400-500 metres; IMD issues red alert for 6 UP... - Moneycontrol.com",
+      "newsletter_summary": "Delhi's air quality remained in the very poor category with an AQI reading of three hundred twelve. Dense morning fog dropped visibility at the IGI Airport to between four hundred and five hundred meters, while the India Meteorological Department issued red alerts for parts of Uttar Pradesh.",
+      "deep_dive_audio_script": "Back in the national capital, air pollution levels remained in the very poor category as Delhi recorded an Air Quality Index of three hundred twelve. Thick morning fog descended across the city, reducing horizontal visibility at the Indira Gandhi International Airport to between four hundred and five hundred meters, though flight operations managed to continue under low-visibility procedures. Meanwhile, the India Meteorological Department issued red alerts across several districts in neighbouring Uttar Pradesh due to severe cold wave conditions and dense fog, while forecasting potential weekend rainfall for Delhi to help clear the stagnant smog.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcjhfbUc1allIZ0ZNZUczZG1MOFYzUTNTUFpnUk15aktFdmEyR2xGMHJiakl4MWM2SDNQdnNHQ196Q1Uzc3NkTy1VTnlDVkMwSHgyV2g2N05Wb196YVVrd2YyMnZoeW9kQUdiNmtMblMyeDdsSGFjMFRJWG9XYzlTZ2hjU015MUZTVUZ4YkEyc0R3ZzFmbm4zRXlEemQzLXJvUHk4UDBFbDlSOUNYYzRPanNTaERYU0k4QTVuWWRsd3dZQ2szRm1IaTctb0pGeHZTcDdhZUZPQ1NFTEYwRjdkX1BGak4tMFFyVER5Y3M1eThYdW5UX3fSAfsBQVVfeXFMTjl2LXZxaktMUTgwdUpybWdacnRsTExWaEExMG1OTGJ5U3Q1eGxUZlZqdWlURDNRZXBvSUNwTC1XeE0xaXJOYm9pZkxsV3lucFdjN2Y5YjJ2M1NwVk5qTTZhRGtNdkljVGpCb2xLbVpPS0VZSnlQbXVFRGtkWWd3ZVUxbjNSNFRLcms1MDdXM0hxVDZqWlo0U25HN2hRSWFzYlpQdXMxRTZkT2d3cnkzOWhEY2E1YjVncXNFbnQ2a3dBVEdMVDVsdGRIOVdJUmZDVlV2MlgyZFdUbVRFZkJYeG41MHFqQjRQaWJqQm9VNlhRUE10TkJaaFF4ZTg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Amritpal Singh gets 3-day parole to attend Winter Session of Parliament - India Today",
+      "newsletter_summary": "Radical Sikh preacher and parliamentarian Amritpal Singh has been granted a three-day parole by authorities. The temporary release allows him to attend the ongoing Winter Session of Parliament in New Delhi under strict security arrangements.",
+      "deep_dive_audio_script": "In political developments from New Delhi, incarcerated radical leader and Lok Sabha MP Amritpal Singh has been granted a three-day parole by competent authorities. The temporary release enables him to attend the ongoing Winter Session of Parliament, marking a notable parliamentary appearance under heavy security escort. Prison officials and Delhi Police have established rigorous protocols to monitor his movement during the brief parole period, ensuring compliance with all legal and security stipulations set by the administration.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNN2MzUF90VGMySWMwSlFJWmQ3SmMwYlllUHp0UjltZXE5NFlqdURuT0hvcGZ4VTZLSl9YcWFIYVFlYVJrYXpqMkhkS0pDT2E2TkdkbFI4WjNjU2I0NzhNSHVSLUt0YUF5OHloajB2a1JsN2d0emJJZWs5RVlWcjVaYlhCczBVX01tMmZMOEw0T1BLenlBNHh4dU55Q1gzc3pBVnRoS3FCYkNDYlQzOE5kbU9sb0lEY0ZYLTBmdHY0SGcxQ2xNempxSWhNYUl5eXkwMEZKdTA5Y3kzNVNpdGZVUk1xVXl2SS1IMmJBMUYyVWZJMm53SF9UWDhtWdIBgAJBVV95cUxQd3EyTkR0aG5DVkhIT2E2VTZSUGpOYVFrMlItcU81WDdKWHJidmV0RndaYXE3VER6N0Q5c1J5UkRKZnozWGhiU21sSFQxMnh3WWJraERhcWJlWmFaNGxDcFVDY1A0WUZMbjZud2Rxc3JsX1ZsZTctS2YzaDd1aThibDRQZW5VZkZkQXN1RWs5N1lQZGZ1UGdibEY3UlIzeDk4ZHJyOFRzcWF3U0duME5iaWhXVvloZk9odUYtY3FJTmZnaENWUTZ5SDNCSHY1Q2F6OHgydU5JMURuZHlJRVI1bmg3YkU0VVRaczVRTWpPSXJLaE9rSl9rOWo3dURpV0lF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "Chennai & Bengaluru",
+      "headline": "At least 9 killed as car crashes into divider on Bengaluru-Mysuru Expressway - The Times of India",
+      "newsletter_summary": "At least nine people belonging to two families were killed in a tragic road accident on the Bengaluru-Mysuru Expressway. The victims were returning from a pilgrimage to Tirupati when their car lost control and smashed into a road divider.",
+      "deep_dive_audio_script": "Turning to a fatal highway accident in Karnataka, at least nine people belonging to two separate families were killed on the high-speed Bengaluru-Mysuru Expressway. Initial police reports indicate that the victims were returning from a religious pilgrimage to Tirupati when their speeding vehicle lost control and crashed violently into a concrete road divider. Prime Minister Narendra Modi and state leaders expressed profound grief over the tragedy, while highway authorities reiterated calls for stricter speed monitoring and enhanced safety barriers along the expressway corridor.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcnM0eDlMU25aanIzTnQ5V28tVWtMSVp1aTJ3NGVjY2ZWRm9PUWZFamw3YWVqUkRzV3d0bnZzNWw2RXJmVm41Vzc2QVZGR3M2Z3NMak44Nkp2VWVIZEwtTXZaZGhnZzR6UVpGX29QQmlFYTItSFA3U2ZFVXVWNldwN1VZWnhfTkZ0Ylhia3FuaXJ5QTFYVmZxUEpmQ0V0LVlkQ2R6OXVodWRFU2FnakNucnpISmhjNGJacUFHVzBicDl0RDVOSzZOQUtldXUtaVQ4TWxodUFVTmJKLTBPTndJeHlfR19NUzVYQ2pXdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Seven killed in heavy snowfall in Indian Kashmir - CNN",
+      "newsletter_summary": "Severe winter weather and heavy snowfall across Indian Kashmir resulted in at least seven fatalities. Fresh avalanches and boulder strikes triggered by the inclement weather hampered rescue operations, prompting local administrations to issue high-level warnings.",
+      "deep_dive_audio_script": "Adverse weather conditions in Indian Kashmir have turned deadly, with at least seven people losing their lives amid heavy snowfall and subsequent avalanches. Continuous blizzards triggered sudden snowslides and rockfalls across vulnerable mountain passes, trapping multiple travelers and damaging infrastructure. Chief Minister and regional leaders expressed deep condolences as disaster response forces deployed heavy machinery to clear blocked highways and rescue survivors trapped beneath deep snowdrifts in Sonamarg and surrounding districts.",
+      "source_name": "CNN",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03U2lOM1ZVVmFYcjNEZDcxX0E1QkJKMjhHMnI5Z1NBaVN0WXdLaTB6S1lLckc4VldiRGRhbG1GTDB5dTVrYU1TSHpOM182QmxSckRfLXlxRi1jQWRCZWJKRGs3VERSZnQ5a04zc0VyREdtcEpm?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut - Al Jazeera",
+      "newsletter_summary": "A targeted Israeli airstrike near Beirut successfully eliminated Hezbollah's chief of staff. The high-profile killing has intensified regional security fears, with military officials confirming the death as cross-border hostilities escalate significantly.",
+      "deep_dive_audio_script": "In Middle Eastern geopolitics, an intense Israeli airstrike targeted and killed Hezbollah's chief of staff in a suburb near Beirut. The Israel Defense Forces confirmed the targeted operation, which drew praise from Israeli political leaders while sharply elevating regional threat levels. Iranian-backed factions and security forces across neighbouring states have been placed on high alert following the assassination, as international diplomats scramble to prevent a broader military conflagration across the Levant.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnJ6ZG1RUUhJMUxSU0RqZ2FHanFDV2ZlUGsycUNraUxKR3RvVk5VQWNlRVFiYTZxcl9MYnhuT1BUWV9PbTcyMFFibGtWajJkMDhFQm5tTmlLd2dLc25seUM5ZjFiQ3ExeXpsUVlwQ0FGc1Mwc0dCR1NMWmJJV1FSc0Npdkw2R0hNc29TeFo0cmpyaWpBdjNhRUpaenhkck5SMkRpckRhV0FDd0JodEtB0gG0AUFVX3lxTE9fRlRXaVNhLVJ5WW5wRXlMZDB1VjhMUFVaU0ZKQ04tNHhVY1BBQWtxbnY0ODJLbHo4dFZzZnhONmF2Mlc5MHUwY3EzVTFfSTdfdDJ5MUx2dWtKX1VBLU1LYnp2dTdvdEpXZkdPTVdITTlibVhzaHl3QkdQY2d5RUhsRGpWMXBoTUE2NUI3R045Y1d0dzhad29oZGRkYWRtcGtQYUxkd2hQeUZSaWZ6Y1UwUWctTg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Israel’s latest anti-government protest turns violent as new leader warns against incitement - The Hindu",
+      "newsletter_summary": "Anti-government protests in Tel Aviv turned severely violent, prompting police to deploy water cannons and make arrests. The unrest erupted amid political polarization, with the country's new leadership issuing stern warnings against public incitement.",
+      "deep_dive_audio_script": "Protests in Israel took a turbulent turn as demonstrations against the newly formed government descended into severe violence in Tel Aviv. Riot police deployed water cannons, stun grenades, and mounted patrols to disperse crowds after demonstrators attempted to block major thoroughfares and set fires in the streets. The country's new leadership strongly condemned the escalation, warning against political incitement while thousands of counter-protesters rallied in separate demonstrations across the city.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOWRDbEpycS1pajY1M3VNdmcxYl9vd21ZY1JROXdKOTdMUEhhbUE4Q21ZWlkzUWcxb1hiWk5ndlcyNjhSempTa09hOTF4VlFtTXo2X0J0Q2wzOXBlOXJraV9HbzJoZ3dRWlRfdGdHNjhXWFlCbmRuVjJPOTZqbEFFd3NFem5MbjEwTUI5LTE0VEMyNjMwM19mT0JlTTk2ME1pT2J5QUcweFhSMEU3WGVvc2ExSGp1a05mcTQ1cVdfVV91TjBvdXJkcXh4bjFGQWlVUGdKcS1QRmUydk5TZEo3THlRZWZMaE9veGh30gHyAUFVX3lxTE9ydXAzLWwtZXZYUjYwYkJ4MVh4SVY2dGQ1SWxONkhtZlo5M1F0ZllrcnRoVUJpRGVDTGpRRUFPZERoRVVnWlNCZjNlbHlKbEtUY2NiZWZPSnlRaVdVRGZVSEdYdVJaRVpQcUdfYmhIMTRGNGdzbmNTM1ZPT2s0WWNrdF9hOWducE1hTm1PeXk0V3JBQ21RLUl2YVd5V2NMcFZOS1ZRODlQOW9Nc1Bfc0loS1Atenh2cTRqbEdTZ0lhWlJDc0xONjVEOWd3QzZmN2lKZVlsdHVEOG9mY0hhQXV4VWlFRWtGMHRZeVo5cm5nMVVB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet - Al Jazeera",
+      "newsletter_summary": "Beirut-Rafic Hariri International Airport announced the suspension of flights as Hezbollah supporters staged their longest sit-in protest near access roads. The blockade disrupted passenger transit and added to Lebanon's mounting civil unrest.",
+      "deep_dive_audio_script": "Civil disruption in Lebanon escalated further as Beirut's international airport announced the suspension of all incoming and outgoing flights. The closure came after Hezbollah supporters maintained a prolonged sit-in blocking key access highways leading to the airport terminal in protest against government policies. Travelers faced extreme disruptions as security forces attempted to clear barricades erected during the holiday pause, leaving the nation's transport infrastructure severely constrained amid an intensifying political crisis.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFJuN05tc2hZeldHU09SVEc2Ylc1RGJZSlViN2pYUnBrR09wZjVkWmJfU0E0RWpiYW0wN3ZmbEVRU1BRMjMtLXpwMWE1ekJmeGNCTEx3MzlxcUJnbEZmQzhZRDVxOUk4TzRjUmJYVXFPc084eng5UlNSTWZUQmpHRUdFb25oeGVCaEZnWXVCS3NxNEdCbEhCZDFiMU1OaEZTOTVjeGV4WGVZZU53THpZRS0zU07SAboBQVVfeXFMT0NDcExWOUFEQzJmUkRDN0VZS25oaWp0TE93dmIzd3BWc2ZFN1NoSXFITk94SVRxZDdXUTZQRkhqQ0VXTjJQQmZIMXVBMEhCRlpFcHpoSzJEeGJnMGRJSW1EV3YzQTBCTFBFWWQ5cl9TMHpPWnZzcGtNLVV3Vzg1UWs1dWtMclhYa3NjT0xVSUJiSGkwcENiQ2FMSk9rYTYtMnJMcUpuWjBmWnd1ODI1MzBYOHRFQ2JXb2F3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "SpiceJet denies fund diversion allegations, says Ajay Singh pumped in ₹500 crore for revival - Fortune India",
+      "newsletter_summary": "Budget carrier SpiceJet firmly rejected allegations of fund diversion leveled against promoter Ajay Singh. The airline stated that Singh injected five hundred crore rupees in fresh capital to support its financial revival and clear outstanding dues.",
+      "deep_dive_audio_script": "In aviation business news, low-cost carrier SpiceJet has strongly denied recent allegations of fund diversion against its promoter, Ajay Singh. The airline issued a formal statement clarifying that Singh has successfully pumped in five hundred crore rupees of personal capital to fund operational revival efforts and settle mounting airport and employee dues. Despite facing recent regulatory scrutiny and requests to vacate office space at select airports, management remains optimistic about restructuring debts and stabilizing airline operations entering the new year.",
+      "source_name": "Fortune India",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbHU0T0UxWXB2bkU1dGdmRjV1aG9xY0FCcHN1SHhHenFTeEcyTUxXSE9FbVdScUdhczFrYnZ5ZG9xYTZuMTV3SWRfWHlfTkw0bXBGdU1TdWdfS0dqYU9ERTJtSmNaVUZUV2FiQmJoekZnc3N2NkhGMTdLVTNkZkRFMWVXRE12UWpXbW04Z1NOMFZTSHZaNXhvQzlReEMwQ0ZCb2VITXRnbjVCU3hKWUNIT1NBVEc3WlJRNnBVcGxuMGRxeEc1VmZidE9zbFlqMGxrN2p3TnF2a9IB5AFBVV95cUxQZG9mRGRfcFU2VE5VU08tWDVTVnFlRmF6bkZId0xzSVdfWnh6S25FakJHRDRWWFM2NTAxYWlJTFF1V0lnbUR0QnE5a3NWOG9BeDl3bHVOM01ZZENhZDF4R2VyMThiR0NMeDd2Z19wNGFWWklLemZseTNIdEszTFJlZThUVHA2b25EUHNhNHFNYWZidjBvYXpRSkhORUdZdk9jZU5NVkUzU0FLeFlyVWNpR3MzWDBtTFBYNVQ4bjNGUndVX3A4b2Q3TkpveGNVQ24zTnRhQl9hbnFzQVVLSzhHUE1qYWM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Over 90% Dip In H-1B Registrations By Infosys, TCS Amid US Visa Curbs - NDTV",
+      "newsletter_summary": "Major Indian IT giants Infosys and Tata Consultancy Services witnessed a greater than ninety percent decline in H-1B visa registrations. The sharp drop follows stringent new visa curbs and steep fee hikes imposed by United States authorities.",
+      "deep_dive_audio_script": "Turning to the technology sector, leading Indian IT services giants Infosys and Tata Consultancy Services have reported a staggering drop of over ninety percent in H-1B visa registrations. Analysts attribute this dramatic plunge to stringent new visa regulations and steep filing fee hikes implemented by United States authorities. However, industry reports indicate that while initial registrations plummeted, actual visa approvals for established tech firms saw a rebound during the twenty twenty-six fiscal year, reflecting a shift toward higher-skilled, lower-volume applications.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFBRWjhKcTlTVUhkMmt0Vmo0ODY0UFU4RnFhNjhxYXF5UXlvM29HbndGRkNPSjUzc3lVV2hGam52VmtzNUxkN2hVdTNNVERHcjFlMVhmNnpoSkJjNUhKeTJyaHhrTUhCUzNrNk9xYktrZzRRMXByYnZHZEkyd2F4Vl90eU1yQTRLT2EyWEs2ZHE4RkppQlVtbVkzV01SVEsxTVFPdUZpQlplRVhK0gG0AUFVX3lxTFBDVzVLOHFpOFBwU0dvWGREQ05VajQ4Y3l1SlRBYUd4MmV4d2JsVGFVZ2hsd2lRVnJKV3poWFA3STZrb1dZVmN2VkZ1NTBQU0xtR0dFempmZ0lxaVJTbHhBVlpfcHRaRHhDUmZKTjFuTVY4NFlQZDhtbl9vbzJ6aE5iYl9oMGN2OU9HMmtLVkR6aU9BeUtXbHZjc2ZKYmNCalU2VEhLTUZKeGtpSE10Z0NRTG80Vw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally - FXEmpire",
+      "newsletter_summary": "Gold prices face continued downside risks heading into twenty twenty-seven following a year of record-breaking rallies and sharp corrections. Market analysts suggest macroeconomic factors and government debt levels will drive yellow metal trends rather than US Federal Reserve rate cuts alone.",
+      "deep_dive_audio_script": "In commodities market forecasts, precious metals analysts predict further downside risks for gold prices heading into twenty twenty-seven following a volatile year marked by historic highs and sharp corrections. While gold experienced a record-breaking rally earlier in twenty twenty-six, experts note that escalating global government debt levels and shifting macroeconomic fundamentals will likely replace United States Federal Reserve rate cuts as the primary price drivers for the yellow metal in the coming months.",
+      "source_name": "FXEmpire",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times",
+      "newsletter_summary": "Indian equities enter the final week of twenty twenty-six bracing for consolidation amid mixed global and domestic cues. Market participants will closely monitor crude oil prices, foreign institutional investor trading flows, and early union budget expectations.",
+      "deep_dive_audio_script": "As Indian financial markets approach the final trading week of twenty twenty-six, investors on Dalal Street are watching closely to see if bullish momentum can regain control. Equities are expected to experience consolidation amid a backdrop of mixed global cues, fluctuating crude oil prices, and shifting foreign institutional investor activity. Market participants are also beginning to factor in early expectations surrounding the upcoming Union Budget and macroeconomic triggers for the new year.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdFZHUl9BbUh6aDBUR1FXbTNqLXZGZjFOaXYxWFVSYkRfU1ZIN0lvdFZKcGR3eWpsN3BlZUlRQ1NfSXVNSVBmbEdCMUZBdFgyVVZaV181bmp2U0FDM2dQX25fTXhMdUpidDFxZXJNZWhiMFRvTGJVSGpad2dSRS10WFMtRE5NcUZRQS03SWxVNjV3R0ZWTTBqTzRrT3hTQkI1ZERFUFZkdVo1TFJjdFJsejQtR1NaVUJ0eFhiR0dwQjhYdEI2Wjc0V0pFWkt0d1VwdV9Hc000MXJGS2NM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Sports",
+      "headline": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
+      "newsletter_summary": "International cricket action highlights tense battles in ongoing Test matches, featuring resilient lower-order fightbacks and balanced opening sessions. Teams continue to trade momentum across rain-affected pitches in Australia and New Zealand fixtures.",
+      "deep_dive_audio_script": "In international cricket updates, test matches across the Southern Hemisphere have delivered riveting action, with recent days marked by resilient batting fightbacks and tight bowling spells. Teams continue to battle for dominance on rain-affected pitches, leaving match honors evenly poised heading into the middle sessions. Sports analysts are closely tracking player statistics and strategic bowling changes as series outcomes hang in the balance.",
+      "source_name": "Cricbuzz",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdC0tcnE1TnYxUTdTaXpMSDB1aS1EUFZPRXdWSWlXdlpGVXpHaVVIeGhkNDdRa3F3MXlhSUZTeDRyOFZVOEIwRE05dDlDQ0tzdVJiZEZWSUFjVTAxWC1mMUVPa08xQmw2b2YwOTF6aXBrMHhqY2xDMk1WMWNtTGhaVzUtN1BjOVJXNTdRN0hzQ21hUk1kQ05TMlBJVQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "2 Women Killed, Indians Among 24 Injured In Houthi Missile Attack On Saudi Arabia - NDTV",
+      "newsletter_summary": "Debris from an intercepted Houthi missile fell in Riyadh, Saudi Arabia, killing two women and injuring twenty-four people. Indian nationals were among those hurt in the regional escalation as cross-border missile attacks intensified.",
+      "deep_dive_audio_script": "In regional security updates from the Middle East, falling debris from an intercepted Houthi missile struck the Saudi capital of Riyadh, resulting in the deaths of two women and injuring twenty-four others. Local reports confirmed that Indian nationals were among the injured individuals receiving medical treatment at area hospitals. The incident underscores the growing spillover effects of the ongoing conflict in Yemen, prompting heightened air defense readiness across the Arabian Peninsula.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWFVvaHp4U3h6X3FWekU5U05yVjQyQmY3UUJqRXJPME1SUzFjQTZJLVhOY0pWVzVmRS1XeWNhY0ZHd3hOeVowNnZuLVp0YmFzcWppOGN0N3Z5Q3ZOZER2Ui01c3B0a3g5U0l1eWEyZHk2RlBzRU1jSXhxQS1rQzg3MzhHcjhPUXdOOUs3SFJpc0N6SHRWVmlfUkxoWnUzSEJrbjJSM2VrYjF1eWwtRXfSAbYBQVVfeXFMTWxKR2N4aElUWUpoVWtzeFhLdmdhT2t0RDBrNjdxOE1mS2JQTlJPWkxJUU56b1FJR092MDVvU1VndWlQc3gwT2sxTnBZX21LWkd5SjYzWlF6X3lxRURkbnhRZFR5V0RxMWQ0eXZHdlc1VjUyTXlyRzM1cWcxUk9Ub3hVZW5hR29PbE5rbXNvMjFZbG9IUFB1b1lRQ2dkZl9mWFN5WFd6LWN6elpVSmVLdkRJUHhCd0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Indian-origin teen dies by suicide in US; probe reveals 'inappropriate relationship' with teacher - The Times of India",
+      "newsletter_summary": "An Indian-origin teenager died by suicide in the United States, prompting a police investigation. Authorities revealed that the inquiry uncovered an inappropriate relationship between the student and a New York teacher.",
+      "deep_dive_audio_script": "In tragic overseas news, law enforcement agencies in the United States are investigating the suicide of an Indian-origin teenager following disturbing revelations of an inappropriate relationship. Police inquiry reports indicate that a New York school teacher is currently under intense scrutiny over alleged misconduct involving the student. Community leaders and local authorities have expressed shock over the incident, as child protection advocates demand a thorough and transparent institutional review.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRHdXZGFpVWRNQnRxQjN3QVFBejhTY2dSRUJxNDVzanVGQ19ZVHFiS3ZEdW9HWlJETU9GTmZpUjlMakxvVXpKU3BORUtieUhpUTZVbVBpSUdqNnBUQl9DQ3BjVlNDOXR2MWd0NDNfMk9PNV8yY2lVZ1RCbndHWjN5QUxubUYyb2U5ODdjaVdXc2h5N1FJdXJrYlVnXzNJM1dFX3BldW45QzQ5TlR0MlZ5eWctTUY2ZDE3dUFRTFowMjBXS0Fxb2l6Z3RBelA0dmpqelBpUFZCakdBNkNEazlJSFctWm1BZ2RWaXh1Um1iUFlONVNoeXprOEU5NEJEZEJyVE9uZ1pB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Could Sudan’s eastern front trigger a wider regional conflict? - Al Jazeera",
+      "newsletter_summary": "Clashes between Sudan's military and the rival Rapid Support Forces near the Ethiopian border have escalated tensions. Sudan accused Ethiopia of backing the RSF following deadly drone strikes in Gedaref, raising fears of a wider regional conflict.",
+      "deep_dive_audio_script": "In international security affairs, fighting along Sudan's eastern front near the Ethiopian border has intensified dramatically, raising international concerns over a potential wider regional conflict. The Sudanese military recently accused neighboring Ethiopia of backing rival Rapid Support Forces following deadly drone strikes in Gedaref that left multiple casualties. While Ethiopian officials have firmly rejected the accusations, diplomatic missions are urging immediate restraint to prevent destabilization across the Horn of Africa.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzZSeFRlTnVKdXUtQVpPbFNDOFNhbXR1OVFrblJVdDBUNXcwNnM2eFNiMGc0a3loOVk3aTEwN0p4NDBIMVdKY0Jlam8zU0xCa0t3ckJyUlFzcGtPcjVVVjNNS3d6Wm9scU9IWFducV85dWpLck9jb3dMSERiLUhicVQ2c1p6RmI4bUFTTmV0VG1vNEZmMlpUVVZxSG80OFZhS3BMedIBqgFBVV95cUxPQ01tZ2V3ZE9IR09iYjNxN0JnRlJSX0RFODdxMTU3M1NhaHp2MUhJQUlBMnJOTE5zb0xXVXMzXzlWbm1YMWdYMkFyNTZnNXpZVkhZNFdMeUxFUHhaN0hadVpTbTFLWmpZR1A4dHAtVUFzc3FlNVZSVzliRFVFX0lybFJTZ2tPRTZtR1F1QXc1MmFyOWJ3NUJFVUJZQ1p6QmhTTHFfVUktRDZQQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Zelensky Warns Of Possible \"Massive\" Russian Strikes Before New Year - NDTV",
+      "newsletter_summary": "Ukrainian President Volodymyr Zelenskyy has warned that Russia is planning massive missile attacks ahead of the next planned ceasefire. The alert follows severe recent bombardments in Kyiv that crippled critical infrastructure and left large residential areas without water and power.",
+      "deep_dive_audio_script": "Ukrainian President Volodymyr Zelenskyy has issued a serious warning that Russia might launch massive missile strikes before the New Year holidays and upcoming ceasefires. This alert comes directly on the heels of devastating attacks targeting Kyiv, which left large swaths of the capital city entirely without water and electricity. Officials have also accused Moscow of deploying advanced weaponry during these strikes, compounding security concerns. International monitors and defense analysts are closely watching the situation as winter conditions intensify across the region, putting immense pressure on civilian infrastructure and local emergency services.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHBGeTFpU2FsZlJJT1hDLXg4ZjR4VDAwMGdWXzZoU0JIZkMyYkk4SHNRaXA2VXRaZUMwaEVaNUgxcTg2Vy1XOTRUZkdGMXU3ZkNycmM3TzlGdVFFakptUUNVSTZsNDUtN01rV1k5NGVCQkRod1J6SjlzR09aaDduYUk3N2ZDWVdhN3NUbkNTSkFESnpkUkdaeTc2UmhxV3dJaUJFaGFFTS13N0nSAbMBQVVfeXFMT1NPOUtScHpLWm5WZUx2ZWZmMTdhMUdmTDB4RXpyelNmRHVOYXNqTlRoem4tSENTU1Zlbm9lblZhbGdzbEZ2YWViYVZ5U3RyekY2MEwwRmZPb3Z0NkpIaWg3bExaR2t6d3lVcHdiLWktOEx1QTZGdFcxQlFqNlpHYy12RFhwOWtIRUhlX3NhME84VUFuTkhPZVJ3SmN3Wnd5ZUVTQUV1TG44R042RTd3QzlYdkE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "AI doomsday fears? Americans stock up on guns, food and water amid growing uncertainty - Moneycontrol.com",
+      "newsletter_summary": "A surge in artificial intelligence doomsday fears and economic uncertainty is driving many Americans to stockpile emergency supplies. Retailers report increased purchases of firearms, long-term food rations, and water storage units as households prepare for potential disruptions.",
+      "deep_dive_audio_script": "Growing uncertainty driven by rapid advancements in artificial intelligence and economic shifts has triggered a distinct consumer trend across the United States. Reports indicate that ordinary citizens are increasingly arming themselves and stockpiling essential survival gear, including guns, nonperishable food, and emergency water supplies. Retail analysts note that this behavior reflects a broader anxiety about future technological disruptions and societal stability heading into twenty twenty-seven. Experts suggest that public perception of technological risks is reshaping domestic buying habits on a scale not seen in recent years.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYTMzV2VULUt1Q1g5aG00T1g1RmJSdHQtUTAyVzZiQlBYUjF4d3pqQmJqUWx4aTZQN1R2dzNzSUxPb19lVDJRdEdlRFJoMTQ5NGJKblk0RFdpUWxUWE45eHhnTXliZXdYZy1lN0FtSGhfSldJcW81U1hJZUkwUnc0c1JsU2ZXM1Q0a0U0c1R3emJYdm0xSDdtNUxfeEFqRmZLd3N2OWFKdVNkU3ViVWt2bEtwRENnbGVuV0pLR2d2TTNyOF9kSkh1U0VQZUsya3NEcm50VFJPc2LSAd4BQVVfeXFMT1Iya0p4dG5BYXhwRXdpN3BJVzdwZS1wYnoyNmlJanBpV1VJbzlnRVJJbDBzZ0U0ai1XTlNJTmRRS0MtdWJXQXE4cXdYeHBTcXA4YXlLOU1yNEw5bFRFbkxFRGFycW5XNUJhb0VTclY5dkVOTmRUUXpsVHVFTk5UZDFBRmNLaWszNGNQdmRWSGcxVHNRRG04VXFKU1ZUQ0RaUW5FWlVfOU5SX0M1RE9nWFVuNVl3NnYyc3dOWWRGRVNGempMamVwaEh2Tk45SmhlY3hRV2hXcFN4elpzeUN3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "'Russia has about 45 and we have one': Trump voices frustration over US icebreaker fleet; why it matters - The Times of India",
+      "newsletter_summary": "President Donald Trump has expressed public frustration regarding the United States icebreaker fleet. Highlighting a massive strategic gap, Trump noted that Russia operates approximately forty-five icebreakers while the United States maintains only one operational vessel.",
+      "deep_dive_audio_script": "President Donald Trump has voiced sharp frustration over the state of the United States icebreaker fleet, pointing to a severe maritime disadvantage against Russia in the Arctic. Trump emphasized that while Russia boasts a formidable fleet of approximately forty-five icebreakers, including large nuclear-powered vessels, the United States currently has just one operational heavy icebreaker. Defense experts warn that this disparity hampers American operational capabilities in polar regions, where shipping lanes and natural resources are increasingly contested. Lawmakers are now facing renewed pressure to accelerate shipbuilding programs to ensure strategic parity.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeDVSSFZ1b3BTWmEzUFhOMVhraHlkdkZ3OXNiLURTY1doaWdOdnVid3kyNXREdWQ1bGxKQ1pFXzdqOWdVNm1BdXpRdi11NWhqYmlPTlNjUVpVaEtNSHRNRGppa2J0bHNOX2JkS3JiakVMcVlzaFdRVkNhWDRSX3VzTjVDLWlhbWUzeWdGNG82NUFObzN3MzY1ZVRlc1FrOUdnWEpKZWlQMEd2VlhUem1ZSnFySHB6cktCVzd4WEEtdnp5enhEYlkzVXZSS3VlRkd0dHJld1BWTVltOVlLTWVZOWF2YlVyY212ZVNLZWhQWVpCb0R5anN5UDQ0TDh3MWsxX29zQTlPYzNXenFSX3I5c0Fn0gGXAkFVX3lxTE5naGVkQ19rbGtlY05ZbTRSU3ZnbldKQWVrVjRJLVNReEd5YXZNTHFyWUFEcXBVeXJ5c1FhZUVCWGtBdWxqTVkzSDVhTG53TEJkc291X2hXbDVEaDhIdThRdTF5S2ZSZVRYZVFtWG44OG5XaGd5YlBWQ0NNVkVmaV9PTVFQRDYwQ2VXd3R1LVJfWG5OT0pTRnpxSzYxZ0s0M1N4eUhkbXdEa1hCVkszRFl2QnRwWFJoankzR2wwQndfQnc2UFlKRHQzaXJmcnJQeGEyNEZjb052dldyWlVPdFNnYzEtZTBlTGhfUGdOOFVjcjBJWElRQ091R0pDVDRsMWRWX2hPaUctbXdXU2o5UC11ek50c1h0Yw?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 24
+  "new_stories_count": 23
 }
