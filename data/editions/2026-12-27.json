@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-27",
   "date_label": "December 27, 2026",
-  "edition_tagline": "Morning briefing covering political updates, financial markets, major international developments, and crime reports.",
-  "master_briefing_script": "Good morning, welcome to your comprehensive news briefing for December twenty-seventh, twenty-six. Starting with regional politics, former Bangladesh Prime Minister Sheikh Hasina is set to arrive in Kolkata today, just ahead of her planned return to Dhaka. Prime Minister Narendra Modi delivered his final Mann Ki Baat address of the year, highlighting robust economic growth and tourism gains in Uttarakhand. Tragedy struck South Delhi in a road rage incident where a man was killed after drunk men in an SUV chased and rammed his car. In Jaipur, police detained a Texas couple running an international child sexual abuse material ring, rescuing three minors. Internationally, a US warship was spotted off Cuba's northern coast as Washington weighs potential military action, while in Riyadh, missile debris killed two women and injured twenty-four people, including Indian nationals. On the domestic front, nine pilgrims returning from Tirupati tragically lost their lives on the Bengaluru-Mysuru Expressway when their SUV crashed into a divider. Cricket star Mohammed Shami has joined the Rashtriya Lok Dal ahead of upcoming Uttar Pradesh elections, and US politician Vivek Ramaswamy visited Kashi to attend the Ganga Aarti. In Kashmir, a tourist from Uttar Pradesh died in Sonamarg after collapsing, while Pune police arrested a couple in connection with a massive ninety-two point five four crore rupee cyber fraud targeting the Bank of Maharashtra. Indian markets enter their final trading week of the year following sharp losses, and in Singapore, police explained the fatal shooting of an Indian bus driver after a dramatic one point five-hour expressway chase. Finally, in New York City, an Indian-origin teen's tragic death by suicide has shed light on an inappropriate relationship with a teacher, and a stadium crowd crush in Cameroon claimed the lives of nine women before a scheduled concert.",
+  "edition_tagline": "Midday briefing covering international security developments, regional escalations, and geopolitical updates across the globe.",
+  "master_briefing_script": "Welcome to your Midday news briefing for December twenty-seventh, twenty-twenty-six. We begin in the Middle East, where Israel has launched a fresh wave of airstrikes on eastern Lebanon following the targeted killing of a senior Hezbollah military commander. Moving to the Americas, heightened US military activity near Cuba is sparking regional concerns as President Trump weighs intervention, drawing stern warnings from Beijing. In South Asia, the US embassy in Bangladesh has issued an urgent security advisory warning of IED threats ahead of former Prime Minister Sheikh Hasina's planned return. In Saudi Arabia, tragic news from Riyadh as falling debris from an intercepted Houthi missile kills two women and injures twenty-four others, including Indian nationals. Meanwhile, trade tensions persist as China concludes its anti-subsidy probes into US trade barriers but withholds its findings for now. In Nepal, a Simrik Air helicopter carrying heavy construction equipment tragically crashed after striking a zipline near a hydropower project in Dolakha, claiming four lives. In East Africa, fierce fighting between the Sudanese army and the Rapid Support Forces near the Ethiopian border has forced thousands to flee Gallabat. Finally, security reports allege that two Pakistanis based in Iran and linked to the Quds Force directed plots targeting Jewish sites in India.",
   "stories": [
     {
       "id": 1,
@@ -685,8 +685,107 @@
       "source_name": "NDTV",
       "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXFuTHNDN1l0SXczMkl0SHJManVrM0QydkktTGhqQW9tTndDaHFsN3lqSDNrM1VHRnJ5c2ZCWVc2Z2VDZnQ0Rm9wWjYwb3h2RkFlM1FTWjd5MDNjQ1o1QXNOeEdYUmpUeVpsUlhYbG51Q3RVWDRaa0lHRHBYR0I0U2RpeUtKSGJ6SVowNlZwV0dZclVtYkhzREdXVkxlenhRUTVSTWwzUW84Q2dQLUFOcUpZbGtNVnpsaDFGS1NmZnpiazl5d1lwRdIB0AFBVV95cUxPbWc4bWNIZlB2VzVrZm9WQWh0dm8tX1RsX25NS045aDFGU0xNRk5CM0JoWEJEQU1OSzdrOFBMZEl0YlVIa3gyZU5JeFRKUGdPVDAzeXIxRkgxNEdteTRCNl9MS0kxU2hyZjhLaVdPUUxhcmMxX2szVm9QWkNrVUJVa3JTUWUyT0g3ZkhfZ09rN1Q0dy1wWVFiS1JnYjVxb012RkRGWE9KWUlvbDVHSlZ3bHpTblFyanFnMGU2ZzRNdGNDbDhQNjBqbGJOdXRKM0xU?oc=5",
       "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+      "newsletter_summary": "Israel launched a heavy wave of airstrikes targeting Hezbollah positions in eastern Lebanon following the targeted killing of a senior Hezbollah military commander. The high-profile assassination has plunged Lebanon into a fresh cycle of uncertainty, with local officials condemning the military escalation as a dangerous provocation.",
+      "deep_dive_audio_script": "Good day, listeners. We begin our midday update with escalating tensions in the Middle East. Israel has initiated a sweeping wave of airstrikes across eastern Lebanon. This military action comes immediately after the targeted killing of a senior Hezbollah military commander. The targeted assassination has thrust Lebanon into a fresh round of deep uncertainty. The Israel Defense Forces confirmed that the airstrikes specifically targeted Hezbollah infrastructure. Lebanese authorities have strongly condemned what they term a dangerous escalation of Israeli attacks on recognized strongholds. Analysts warn that these developments could trigger wider regional retaliation as diplomatic channels struggle to contain the mounting hostilities.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "US military build-up near Cuba raises fears of possible attack as Trump weighs intervention - The New Indian Express",
+      "newsletter_summary": "A significant US military build-up near Cuba has sparked international concern as President Trump weighs potential intervention. The positioning of Marines for training exercises at Guantanamo Bay coincides with warnings from lawmakers and accusations from Havana that the administration is ramping up pressure.",
+      "deep_dive_audio_script": "Turning to the Americas, a notable US military build-up near Cuba is raising serious fears of a potential intervention. Reports indicate that Marines are being sent to Guantanamo Bay for training exercises amid an intensifying pressure campaign from Washington. US lawmakers have voiced concerns regarding the strategy, while ambassadors note that Cuba's current regime appears increasingly shaky. In response, Cuban leadership has firmly stated they will not surrender in the face of mounting US aggression. International observers are closely monitoring the situation as diplomatic friction between the two nations reaches a tense new peak.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZjBabFZlNWNjalJORzNBU3l2cC03VjI3dmZQbVhaNE5EeGxad3BlQXNKSWJlb3A1RTRNanNDM1dpclJuZk52RzMyUDNyNjdIeEtZRy1OWThMUko3UHdYQXk4cEZfLTQ5eXdTeGZ1bFRLdDVrOXNYNjl4X1lrR0FRZHRXdWk4ZExZN1dkeklKSG5QM0tCR0lFd2JMZUJQcThiWkRRYnZzZm1wLVBCYUtTcVFJRl9BYkZySHk3c01hcTVYRzZJWVhsZEtJQV9xMTRDUjhuYVVYaE5PUdIB5wFBVV95cUxOZlNMWnZBQUVtY1pQb3c1WkNuejItQU5ONlItZmpJb2VrTDhObGpReDJia09QdFNpOW5LOVhSM0ZkdGlTRmVpbVJCU0hkUmVyVTBycURqZ1JVVm82UklFbldkTmppRm5LUnFHMk12ZE9wd01jYmdqaDV4RHZZdnYxVWdQOHBTS3dBM3QwSDkyd2hnVUJLYWNKelVlUGJEbkQtUkc0VUhDVVU5MTF0TmgzVVNVYTRaZTg0dXNsekd3b2tCWGZyNS1pRndjb1BvMVVtVzIwQmR6MlVoR1VDOGV0UG1hMncxNms?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "US warns citizens in Bangladesh of IED use, urges caution ahead of Hasina’s planned return | World News - Hindustan Times",
+      "newsletter_summary": "The United States embassy has issued a security advisory warning American citizens in Bangladesh about the risk of improvised explosive devices. The heightened alert comes ahead of former Prime Minister Sheikh Hasina's planned return to the country, prompting calls for increased personal vigilance.",
+      "deep_dive_audio_script": "In South Asia, the United States embassy in Bangladesh has issued a security advisory urging citizens to exercise extreme caution. The warning highlights a specific risk of improvised explosive devices, commonly known as IEDs. This advisory arrives directly ahead of former Prime Minister Sheikh Hasina's planned return to domestic politics. Security agencies are on high alert as political tensions remain elevated across the country. American nationals have been advised to avoid large gatherings, monitor local media updates closely, and maintain a low profile until the political situation stabilizes.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMFlCdGRSRTR2MlpsalNUTWltcWpPd01ZNFdYRHo1TEZEanN2UmZHRFE0eVpTQ2s5U0JsTEVXdlZNZVhtNVNXM1FpR2ZkS1JqN1VXTU9jaThrZFB5c1NUWDdaUWgtZy15TUtib2tNMjJBR0FTZ3FfazcyZE1YN0dXSm9fcjVOZVlVTzhIR0IyRVZkY3I5SXZycEpvVndzQmpvYXh2b1hQVWFISmNKbzM5TGtxNGdhT3BIdUQwd1BJbTRsUGVJWEdMUmFTdFUzbExGTTNpTUluSWhqUHZBMUlHT0YtZDFyY2NuZHfSAe8BQVVfeXFMTjNzbWhpdWczelBMZmFZb1dzRzlWbU5DT184ZXRuMXp2WVlZRk1KTDlEbW82eXhlbndzSjY3RkRwV2VheXlPZVk0UU91a0hqTjFubTZfTFJIUWZFd0JYTm1iejV6RHV5Y3owWWUzS2ZQUmRxV1l1dHJyZkpNcTBzMnMtZHllUzlXeDFnU2JodGFRRGdOb1ExMWRnVWx4bkI0VTk2UWFZOWRCTEkwSnZsN003b09xcjZlbzFsTmJubEpjNE5BQmZtZFdKUHVLUW83X2JGbHc2UUNTOGMwZHdFN0NZZTlwajRuS3kwTFlhQm8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Missile debris kills two women in Riyadh as Yemen fighting intensifies - Al Jazeera",
+      "newsletter_summary": "Debris from an intercepted Houthi missile struck the Saudi capital of Riyadh, resulting in the deaths of two women. The attack also left twenty-four individuals injured, including Indian nationals, as regional fighting tied to the conflict in Yemen continues to spill over borders.",
+      "deep_dive_audio_script": "Tragic news from the Saudi capital, where falling debris from an intercepted missile has claimed two lives in Riyadh. Officials confirmed that the debris originated from a projectile launched amid intensifying fighting in Yemen. Alongside the two fatalities, twenty-four other people sustained injuries. Reports confirm that Indian nationals were among those injured by the falling shrapnel. This incident underscores the ongoing cross-border security risks posed by regional missile exchanges, prompting calls for immediate de-escalation and enhanced aerial defense protocols across the Gulf region.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "China completes US trade barrier probes, holds back findings - Reuters",
+      "newsletter_summary": "China has officially completed its comprehensive trade barrier investigations focusing on the United States. However, Beijing has chosen to withhold its specific findings and conclusions for the time being, leaving international trade analysts guessing about potential upcoming tariff actions.",
+      "deep_dive_audio_script": "Switching to global trade and economics, Beijing has officially concluded its detailed trade barrier probes targeting the United States. Despite wrapping up the investigation, Chinese authorities have opted to hold back their final findings. The decision to delay publication has kept global markets guessing about potential retaliatory measures or upcoming regulatory hurdles for American corporations operating abroad. Trade economists note that this calculated ambiguity gives Beijing strategic leverage as bilateral economic negotiations continue behind closed doors.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 68,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Nepal: Chopper carrying heavy construction equipment crashes after hitting zipline near hydropower projec - The Times of India",
+      "newsletter_summary": "A Simrik Air helicopter transporting heavy construction materials crashed in Nepal’s Dolakha district after striking a zipline near a local hydropower project. The tragic accident resulted in four fatalities, prompting aviation authorities to launch an immediate safety investigation.",
+      "deep_dive_audio_script": "In aviation news from South Asia, a tragic helicopter crash in Nepal has left four people dead. A Simrik Air chopper, which was carrying heavy construction equipment, collided with a zipline situated near a hydropower project in the Dolakha district. All four individuals on board lost their lives in the impact. Local rescue teams were swiftly dispatched to the rugged mountain terrain. Civil aviation authorities have launched a formal inquiry into the operational circumstances surrounding the low-altitude flight path near utility lines.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQYlJ1RF9rMUJoSkZxVHpuVlljVFFaSU5sa0xSeVdIX1NiTkNtZk5ZN0F0MWFsOXBEbnVrZ3EzVS1TM0RlVTdYWHo3anJROEdwUG83U2d3V3JGc2g4eXliY0lzZWZpWFoycW00emhCUUswcXh3Um9WdlM0UEVCMG10cE1yd3A5OU9OS09HZHhXd2FpYXQ3SWZ1TFhRUURaUzFZVzVxaVp5SlB5VGZHWnI2NWtkeldvRVBFbGdtMWlQb1V3MTd3WU90c1R2UTZCNml1d3ZuVFRoci11eVRObjJTODBGM2pYMkZRU3p1WFFWN2t3djRiM21sMml5THhBVVRPbm1rMjlXdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "China’s blunt warning to US on Cuba a geopolitical necessity, says Shaun Rein - Open Magazine",
+      "newsletter_summary": "Foreign policy analysts argue that Beijing's recent blunt warnings to Washington regarding potential intervention in Cuba represent a calculated geopolitical necessity. The official statements align with broader international calls to respect national sovereignty and oppose regional blockades.",
+      "deep_dive_audio_script": "Analyzing the geopolitical landscape, experts note that China's recent blunt warnings to the United States regarding Cuba serve as a strategic necessity. Analyst Shaun Rein points out that Beijing views its public stance as essential for maintaining international norms against unilateral intervention. Meanwhile, various global organizations, including peasant unions and regional councils, have rallied behind Havana, condemning renewed military threats. This converging diplomatic pressure highlights how Caribbean stability remains a key flashpoint in broader superpower competition.",
+      "source_name": "Open Magazine",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaXF4bGVHalJud2JPcENnbUZ1Y3hnTDdIT3F1VGlVd0lmN2VQaVJpQXJkOWNWZEM2MWZIZVJfNlNzQTl1ZzdkT19YT0JENTZoMkFWb1ZyWU1oZTE1WXlMNzR4RjVNWjZGd2lQV3RwZEd4RDB0NEpDeGxJQ041Y0pRUVIxN19HVVJVQXNtODR6WUpNTzRSX3VZTF9XckEyZHA3WkJhYV9yMGxYSXhsRWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 70,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border - Al Jazeera",
+      "newsletter_summary": "Intense armed clashes between the Sudanese army and the Rapid Support Forces near the Ethiopian border town of Gallabat have forced thousands of residents to flee. The fighting has also stoked cross-border diplomatic friction following disputed accusations regarding regional proxy support.",
+      "deep_dive_audio_script": "In East Africa, a severe escalation of violence along the Sudan-Ethiopia border has forced thousands of civilians to flee the town of Gallabat. Heavy fighting between the Sudanese army and the Rapid Support Forces has turned the border region into an active combat zone. The humanitarian crisis has deepened as displaced families cross into safer areas. Concurrently, political tensions have spiked after Khartoum accused neighboring Ethiopia of backing RSF operations, an allegation that Addis Ababa has strongly denied as alarming and baseless.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjNkeWJDSGtBZmplSXdjLVk2el9VOXFna0YxTXExNE5NR2ZRbjJST2hyYWIzTEZwN3hzYi1sVjlJY3JMZzVkZkRfYk5TSTM4NnhrRE1Cb2RNb0NwQV9MTEVYbnRERElyUmdROVFFUHF2VFdrQS1GLUhKeXpXTHpCVGVJc0tTTVFLdWNZMzdROEQ2WUZYQi1ISzI0X1YwZzFWUW1YZzdWemVXV1hMZEg4TUJn0gG3AUFVX3lxTE5Qa2pGaV95MXZyNjJWR043SlVsV1RuQ2UxR1FMZXc2ckl1T0FWdmxaMHBXaUpjRWI4ZFdHem1DOGMtaWNFREFhUkt1QUVTUlRMaGxLUUhMczBvNXZIZzZkMnZMeDNpejZoZ2ZRNGNFdzhuNnBPSWp1VklLUEVfMjhHSVhGU3VLYmFWVng0MWQ2MnVVRXBlTnRiVkF3Y19udDF2Yy1NdENHRTJXaVBVaHN0dFhrOTg3QQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 71,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Two Pakistanis based in Iran linked to Quds Force attacks on Jewish sites in India - Iran International",
+      "newsletter_summary": "Intelligence reports allege that two Pakistani nationals residing in Iran and linked to the Quds Force directed security plots targeting Jewish sites in India. The revelations shed light on transnational threat networks operating across South Asia and the Middle East.",
+      "deep_dive_audio_script": "In security developments, international intelligence reports have linked two Pakistanis based in Iran to coordinated plots targeting Jewish sites in India. According to the findings, the individuals were operating under the direction of Iran's Quds Force to plan attacks against specific cultural and religious installations. Indian security agencies have been coordinating with international partners to analyze the threat matrix. These disclosures bring renewed attention to transnational militant networks utilizing safe havens across borders to orchestrate hostile operations in the region.",
+      "source_name": "Iran International",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3bE9LTDNFRHZwNmZQZzdxenpObUVheE40bmUxMXM4R3BOT3hXc3JhY2doX29qYnhWblBkMW15VUw4ekR5M1NRcnlIeS02dlcwLWc?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 15
+  "current_slot": "Midday",
+  "new_stories_count": 9
 }
