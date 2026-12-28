@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-28",
   "date_label": "December 28, 2026",
-  "edition_tagline": "Morning briefing covering global security developments, parliamentary proceedings, financial markets, and geopolitical updates.",
-  "master_briefing_script": "Good morning and welcome to your December 28 morning briefing. We begin with major diplomatic news as former Bangladesh Prime Minister Sheikh Hasina was denied entry at the border and is returning to New Delhi, while West Bengal police arrested three suspects in an alleged assassination plot. In California, six people were injured in a targeted shooting at a San Joaquin County gurdwara. In New Delhi, the winter session of Parliament entered its fifth day with a dedicated Lok Sabha debate on tribal issues. Meanwhile, Kashmir is experiencing its heaviest snowfall in decades, severely disrupting transit and flight operations at Srinagar airport. In international policy, Donald Trump announced he will let the China AI chip export bill become law without his signature, warning of Taiwan tensions. In domestic politics, the Congress party has written to the Chief Justice of India flagging controversial reservation remarks made by a Madras High Court judge. In Kerala, police arrested Farman Khan, the husband of a viral Maha Kumbh Mela star, though a local magistrate denied a transit warrant. In Delhi, a tragic fire at a three-storey guesthouse in Shahdara left two people dead and seven injured. In Singapore, prosecutors have charged Megaspeed in connection with an illegal Nvidia chip smuggling case. In West Asia, three explosions rocked Beirut suburbs amid escalating regional strikes, while anti-government protests in Israel turned violent. On the trade front, China has completed its US trade barrier probes but withheld its findings. In the markets, Indian indices opened lower as the Sensex declined 194.69 points and the Nifty dropped 73.45 points, dragged down by foreign fund outflows and a weakening rupee hitting a one-month low of 93.10 against the US dollar. Axis Bank also reported detecting a cybersecurity incident with no operational impact, while bankers predict another robust year for IPOs in 2027 following a record 2026. Finally, Iraq has appointed new military commanders amid rising militia tensions, a senior Iranian official confirmed the US asked for direct talks to ease West Asia tensions, and Donald Trump referred to Taiwan as part of China in a recent social media post.\n\nWelcome back to your morning news briefing. Starting with major developments in South Asia, Bangladesh has permitted the use of maximum force to stop the Awami League, leaving the Benapol border deserted. Authorities have ordered an all-out operation to curb violence and sabotage, preventing any push-in attempts across the border. Meanwhile, in Japan, the education minister has officially resigned over a damaging fundraising scandal, marking the second cabinet exit for the current administration amid mounting public criticism. Finally, regional tensions in Bangladesh have further intensified as reports surface regarding the ousted prime minister arriving near the border, coinciding with violent clashes in Chattogram where police officers were injured and local political offices set ablaze.",
+  "edition_tagline": "Global markets stabilize following US strikes on Cuba, Indian indices edge higher, and key regional developments unfold.",
+  "master_briefing_script": "Welcome to your midday news briefing for December 28, 2026. Oil futures have stabilized following an initial spike driven by a US military strike on Cuba, which has drawn swift international reactions and airspace closures. In domestic developments, Andhra Pradesh leader Nara Lokesh has expressed deep anguish over a tragic Kurnool road accident that claimed the lives of six young cricketers. Meanwhile, activists and groups in Meghalaya are demanding a thorough probe into a recent coal mine blast. In Karnataka, Chief Minister D K Shivakumar assured that Tamil Nadu will receive its rightful water share without harming local interests, amid ongoing regional disputes over the Mekedatu project. The central government has also proposed sweeping changes under the Motor Vehicles Amendment Bill, introducing strict licence points and doubled fines for severe speeding. Weather contrasts continue across Himachal Pradesh, where temperatures range from a warm 25.6 degrees Celsius in Neri to a freezing -1.8 degrees Celsius in Kukumseri, alongside heavy rain and snow forecasts. In New Delhi, a tragic guest house fire in Kabir Nagar has left two people dead and seven injured following an e-rickshaw short circuit. Politically, the Congress party is exploring a Plan-B ahead of Uttar Pradesh polls amid ongoing seat-sharing strains with the Samajwadi Party. Internationally, airspace over Cuba has been restricted by the US and European nations following the Havana strikes, while a powerful bomb cyclone threatens the US East Coast with heavy rain, snow, and severe flooding. On the economic front, Indian shares edged higher in choppy year-end trade as the Sensex recovered 340 points, even as industrial growth fell to a 2026 low of 2.8 percent in November due to contracting consumer goods output. Gold prices remain in focus across major Indian cities, and geopolitical tensions persist as Iran rules out talks with the United States unless sanctions are lifted and naval blockades end. Russian attacks have killed at least 13 people across Ukraine, and former US President Donald Trump made headlines by declaring Taiwan part of China in a social media post. Finally, a tragic stadium stampede in Cameroon killed 21 people ahead of a concert by French rapper Tiakola, while India continues to witness robust export growth momentum heading into 2027.",
   "stories": [
     {
       "id": 1,
@@ -355,8 +355,228 @@
       "source_name": "The Daily Star",
       "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzdfQWJLel9VVHZkMDJJb1dINUNpV1A0S0lCQXA5NktvcTJTal9lUHRFOGp6Wm56VnpvcFhYbEUtOHZYUVlncFdPZUpVN0NVTkR5RlQ2blgwdnlLakFSTjE1cmw2QUlIdHpmbFk1MmdGN21sb0IxajJCTXJ1dTN2cWZKcklYekpXdmJiZDlnYlhtLU4yWkFlWWdqWklRb0U?oc=5",
       "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Oil futures stabilise after spike from US strike on Cuba - Reuters",
+      "newsletter_summary": "Oil futures have stabilised after experiencing a sharp spike following a US military strike on Cuba. The attack drew widespread international condemnation and led to airspace closures over the island nation by the United States and European authorities.",
+      "deep_dive_audio_script": "Oil futures have managed to stabilise after a sharp initial price spike triggered by a US military strike on Cuba. World leaders and international bodies have reacted strongly to the attack on Havana, prompting both the United States and European nations to implement sudden bans on flights over the island nation. Aviation regulators cited severe safety risks stemming from ongoing military activities in the region, while the Cuban government strongly condemned the strike as a violation of international law and national sovereignty.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Kurnool Road Accident: Nara Lokesh Mourns Death of Six Young Cricketers - Deccan Chronicle",
+      "newsletter_summary": "Andhra Pradesh Minister Nara Lokesh has expressed deep grief over a tragic road accident in Kurnool district that claimed the lives of six young cricketers. Chief Minister N Chandrababu Naidu also offered condolences, assuring full government support to the grieving families.",
+      "deep_dive_audio_script": "A tragic road accident in the Kurnool district of Andhra Pradesh has claimed the lives of six young cricketers, leaving the local community in deep shock. State Minister Nara Lokesh expressed profound anguish over the tragedy and assured complete government support and assistance to the victims' families. Chief Minister N Chandrababu Naidu also shared his grief, calling the loss of these young lives an irreparable blow to their loved ones.",
+      "source_name": "Deccan Chronicle",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ1lVMTV6RnZRZVJ2RnBqN0VMWVlUMFdwNnJhT1RkVGFYWjM1U3VSQ21CMk5DSFowOXNOOWhuNUF6WWM2TklpcXBHaTdGT1RCQ2RyM2hBZDhaMjBJREZ1c1poZmFGUnBuakpERG5OTVJCcnZfVUdUODEyVnFOVkdLbmFkODItU3RiQVdfYkdVcUJBYVpYeVFyNTR4ZDFtbG1abHh3cWg2dmxHTzlJUkRrTWtTVi1ZSDRLdXhNaWxCYk9KVXZrNjN1clJLZkRpWG5sQ2drQXRUNHnSAd4BQVVfeXFMUERWLU9jZkx0QXhWQV9KNlJnQmRBaHpPRTJCOWdqSmZSeEZnNXZybzJuT1ROcjNqWVlyZ0R0dWh4WExyZVlOVTFtdUhqV3JyRG54bWU4Y291ajYyb0J1czRnbEdtRVZTanY0NzZ6Nlc5QWZWRHI1TWV2THJEM2dfdnRHdFdnT2pSOEc2aUZBWGd4ajJacmtadWtfMDEyQUNVdFlBZFdtR1hQWEZnUG5CSXZXVDlSRURxa29NNTlZbkRISHltTHd1MGI5WjZLMGVvX0laa1FlREhrRURpSkJ3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Groups, activist demand probe into mine blast - The Shillong Times",
+      "newsletter_summary": "Civil society groups and activists in Meghalaya are demanding an independent judicial probe into a recent coal mine explosion in the East Jaintia Hills. Police have already arrested three individuals in connection with the fatal incident as rescue operations continue.",
+      "deep_dive_audio_script": "Civil society groups and local activists in Meghalaya are mounting pressure for a comprehensive judicial probe into a fatal coal mine blast in the East Jaintia Hills. Police have arrested three individuals in connection with the disaster, while investigators work to verify social media claims regarding the identities of victims from neighbouring Assam. Search and rescue operations at the Thlangmoui accident site remain active as authorities piece together safety violations.",
+      "source_name": "The Shillong Times",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRzJCbVZoUjNxUEtWYTZQaWp5cWtfRVVyRXVFZG5FVVJIamVLMUF1YndtRnROMXFOMThDRFlpaVlqZkN6OEt4VlZGZlZZYl9Da2E2anBVUnFEXzZFS2dKWjVHMEVNYkpwdnV1d1QtR0owYVY1YWxRbkpGOHBoVTJzeXJ1SVZCbUZfNnN2Q19R?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Midday",
+      "category": "Chennai & Bengaluru",
+      "headline": "Will ensure Tamil Nadu gets its share of water without affecting Karnataka: CM DK Shivakumar - The New Indian Express",
+      "newsletter_summary": "Karnataka Deputy Chief Minister D K Shivakumar stated that the state will provide Tamil Nadu its rightful water share without compromising local interests. The remarks come as political parties in Tamil Nadu step up opposition against the proposed Mekedatu dam project.",
+      "deep_dive_audio_script": "Karnataka Deputy Chief Minister D K Shivakumar has reassured stakeholders that the state will ensure Tamil Nadu receives its designated share of river water without negatively impacting local interests in Karnataka. This commitment comes amidst heightened political tensions, following an all-party meeting in Tamil Nadu where leaders strongly opposed the Mekedatu dam project and announced plans for a delegation to meet the Prime Minister.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUm8xcHRRanJObTJleXc1akFHWHV4ZHhWVUF4WDJqd3VKWm9DSEptZTl3cklXRGpDcWtLZ01NNE02SFR6R3N1Z3doNS11Sk5rTVQxRER4b0ctTzJSMWtmMDZpLTlwR2tqXzRpVl9nc3cxMmFuVllQQ0Y3R19MZ3hnZThmRWpDOEd4UUJFa21mdmVldnEzNHhPZ3RYSVNNRUh5U082eXdRd3QyZmdDelE2ZFB0S09CdVY5Zl91VzUwTGhmQ1czd0EtYkI1djg2R0I1dXZ2YmNnYUctVmdid3ZVTk1SbWJsMjF60gH2AUFVX3lxTE9CVnUzejZrWHVnMjJMU0YwY0VjdVNDQXdaRHJBcFEwVV9ieWtHWEt2Wk4zQ3phN2lCa2dEeUpBUnpSeTJMWjZ1ZDc5YmFoMDNubU84WWlxajV3Z0ZnRFE3elN0OHBCMnhNTFozN3Y0eVVxMHlsaW1XNWNobFQxeGM4VXk0dkwzQ2dNMm5ZVDFlUVZoYWVRUXJLUU1nZ0hZNW5xOTItZkpzOVJSVzJxWWNZcl9tbEFRTFJtZWh5V1ZVUHRGUXI4SlU1UXFBV2xpc1U1RE50dmJ6Wm1hLVBlQUVOa1hId3NjYkpwNExwcE5Rbk9OSzd5dw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "Motor Vehicles Amendment Bill 2026: What could change for drivers and vehicle owners - The Times of India",
+      "newsletter_summary": "The central government has introduced the Motor Vehicles Amendment Bill in Lok Sabha, proposing a comprehensive overhaul of road transport laws. Key changes include a demerit point system for driving licences and doubled fines for severe speeding violations.",
+      "deep_dive_audio_script": "The central government has introduced the Motor Vehicles Amendment Bill in Lok Sabha, aiming for a major overhaul of national road transport laws. Proposed changes feature a graded demerit point system for driving licences, doubled financial penalties for severe speeding, and potential three-year licence cancellations for repeat traffic offenders. A parliamentary panel is currently slated to study the legislation before further legislative progress.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcDdTejdTUjlMbWpUS0laU2RHZmc5a29IMjUtallqYkU4a1NkdHZxWHBnOXE0TW1yQ3hLV2F0STZlOGY2TjgxNFFUX1c1blNIc3JwWW0xVGt1RmZUSEt0NG4zVmdSUTRsQkxCQUoySEZsRWI2b1FoeEdySmcza1dGeHVTZkZFQTZST2FFbjZxQnM0eC1SVmo0UW0xbEhUb3doUDZrQVRBRHlTZXdkYTREalpibElqN3RQSTBlYjZJN2NNTk9DVnJGREZTUml3R192MkE4a0puSU05azlTY1owM0FoaUI0dw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Himachal records temperature contrast as Neri touches 25.6°C, Kukumseri shivers at -1.8°C; heavy rain, snow forecast - ANI News",
+      "newsletter_summary": "Himachal Pradesh is experiencing extreme temperature contrasts, with Neri reaching 25.6 degrees Celsius while Kukumseri plummeted to minus 1.8 degrees Celsius. The Meteorological Department has forecasted heavy rain and snowfall, leaving over two hundred roads blocked across the state.",
+      "deep_dive_audio_script": "Himachal Pradesh is currently witnessing a dramatic temperature contrast, with Neri recording a warm twenty-five point six degrees Celsius while Kukumseri shivers at minus one point eight degrees Celsius. Fresh snowfall has blanketed popular tourist areas including Dalhousie, causing disruptions with more than two hundred and fifty roads blocked across the state. Authorities have stepped up rescue operations for stranded travellers as the weather department forecasts continued heavy rain and snow.",
+      "source_name": "ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdDltakRfSElBQkpDTUQwdUF6Q1NEWmNjeVlKeGtNNDZEb0c5WXl5UXVwYU56cU1fYWlBYVBTVXNKdXZPSm5QWG1EQ05ObndvZDQ4M1o4TzV5YlBBaThUOWp5N3Z2a19lWTZXZE9fZy1FdUNfb25SajJQcUhra2hGWTBwazBGb2dRUkdUV1JCWVQ2clNSVDI1LURCMjFBaEUwc0hVdmVPQm05V09pZHJ6Z2dRZDloTDIzelBRWXlKUEI5VFNKajNfX1I4cjNlMG1yazJ6eWlyYV9FUEhYV040bjJUck9KYl80ZzduTzEzVVk4Szl1NlJQX0s2LXNKc2xMS1VpYmlIb29FUUU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Two dead, seven injured as fire rips through guest house in North east Delhi - The Hindu",
+      "newsletter_summary": "A devastating fire broke out at a guest house in Northeast Delhi's Kabir Nagar, resulting in two deaths and seven injuries. Preliminary investigations indicate the blaze was triggered by an e-rickshaw short circuit.",
+      "deep_dive_audio_script": "A major fire broke out at a guest house in Northeast Delhi's Kabir Nagar neighbourhood, claiming two lives and leaving seven others injured. Fire department officials confirmed that the blaze started after an e-rickshaw short-circuited near the property. Emergency responders successfully evacuated several guests, and injured individuals are currently receiving medical treatment at nearby hospitals.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTV83b1hRRUdoWk9Sc015REFVSW03RUdWenpfazNGN2RucGJlNEFXdThsV3hvbVotNFZfSE5WUy05LW94dGRqTnFoT3VYbWxyS2hhRjRyWVd5SEctalBjVmE2c3ItcDJOWXRVTzd5emJORUltR3RTUl9OMzd5dVdOVkJnOG1KNi1WaGF1eWxidll1eWJVUDdVWGx2anA1Qk5jUE5udmdQQzl0VnfSAbIBQVVfeXFMUFZrLUNjU25IclppRlMwcGZJMjVIM0JldHlKQlJzTGxhenJySkZURDdOZ3JWX0pYMEZ3TU9HaTFzT2JOOS1xMVVRWnBQS2s2cjVGSW1PQUhGZlRfdENkMmlyTGhySkpPNkYybHhtYnFNQzVVMC1CUFUyODgwWEloYzBLclE5UnM4RXREREdFbHltY0FYTXMtbWlvdHVGeTNDSlRjSTdTY0RSWW1pZlhfcWM0QQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Congress explores Plan-B ahead of UP polls amid strains with SP: Sources - The New Indian Express",
+      "newsletter_summary": "The Congress party is reportedly exploring alternative strategies ahead of the Uttar Pradesh assembly elections due to ongoing seat-sharing disagreements with the Samajwadi Party. Tensions rose further as the Samajwadi Party urged Congress to finalise its candidate list swiftly.",
+      "deep_dive_audio_script": "The Congress party is actively exploring a secondary strategy for the upcoming Uttar Pradesh assembly elections following persistent strains in seat-sharing negotiations with the Samajwadi Party. Tensions intensified after Samajwadi Party leaders urged Congress to submit its final candidate list without further delay. Senior party figures continue dialogue, but leadership is preparing alternative electoral plans should the alliance talks stall completely.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT2xGdFQwbHJpOU1VT0lfSTk2bl9NZzRsbllCMEpfT3RRZDlaSTF4MGk1VjFNSVVMRHFqa29FajhpNWpTOXVaWWxlNjhjSHJuaHlqRGRWdWkxR0daS1dxZ1kwRjJzLTVVRVdpR3d2SjBaeEdISldKeW01NExOLU55OGZ4RF9rQ0lJeEtEeHZhWXc0b214MnlTamNnYWJfMHRiY2dLOXRXaUNRWXlXU0QweVBFSjkzUnZzZzl3UUxBTXpUQTVoQWN6eHpKNTg2WGlxWGJ30gHgAUFVX3lxTE91ZFduLXRuVmwxZ1pzNWZreG5vTmlCWkdRWHUxelZOblRaOFdEZ0lUNnFJZEtoN3dlSzYyX050MW4wY2c2Z013RVR2eFEyeUFhZXUxcnRLNzd6aVhzeXU0TXdPTE1jbGg4Ynd6SndoVnpTYlI3cFZGb3IxSEdTS2FyYzZSQnpRT21ZcHBFeHFOUlJhcTN5YXBXQzRJWWFPelZIVTRzdGd0cElva0FiX19IaDlzZExyeXNrc2QzTC00NEJucVdMM3h5dHlrVlpNUGpmQzhqZjlSWTVHaXRJV1Zz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "US strikes Cuba LIVE: United States, Europe ban flights over island nation as world leaders condemn Havana strikes | Hindustan Times - Hindustan Times",
+      "newsletter_summary": "Aviation authorities in the US and Europe have barred airlines from entering Cuban airspace following military strikes authorized by Washington. International leaders have condemned the attacks, while Cuban officials denounced the military action as a severe violation of international law.",
+      "deep_dive_audio_script": "In the wake of US military strikes on Cuba, aviation authorities across the United States and Europe have issued strict bans preventing airlines from flying over the island nation. The Federal Aviation Administration cited immediate safety risks arising from ongoing military engagements in the region. Global leaders have expressed deep concern over the escalation, while Cuban officials firmly condemned the attack on Havana port as an unacceptable violation of sovereignty.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVVVlY01hOTREM1djdGp2QUx5YXpXVFA3NjkyeV9ZazhNTEYyQ284RUFwdTM4MFMwQmtwLUdTWklYSlVtVVR0bF9udC05M2N2U1JTQ1ViMndnNE9vVWhiM0o2bVJoclFoTko5N2dTVmRfZnlOQUNkYzNyNHh1X3ZudV9qcEJfZENjWGlaVTFPNkNuMTRPX3JpOFNOQU1pQmFPdVpmbG03UW96c3hyLXFSbFlJck5KQVByZ3hiLUY3aDFEZWV6b2tGcVBCMENldzNrNDFNU2U5V09LSGFvOG9sLThtQlFBTXVwLUdNaFJxLVdPS2VZVTNJSElUTHl5TXlCR0FQYjdVZ3d0RkNuemF30gGUAkFVX3lxTFB3dFdZSlBKXzR4S1VJSENoU19Jc0RHQVVyak9jeFgyRXpCWmxyLURHU3RvTkxMMkpzNmQ2NHJONkpxcWtDVUZSRU9WZnFvZDduUV9aTmFlSGlaRmZ0VEU3UmxIRy1tOXZJSTN4c0hOY3BQb09yT1RxNzRkMG5SR2JpaDB6MVpEZmJGS3lJZlVGRkVRWWgtaHp0R0o3THVQekczRklkU1lCUmNkUGlUdThhZFRZS1BZSk83STVobVhKeG1UdzlTOEd2YWxUb21RYnBLYWNDRW1ZR21VMUFGOVZYOGFjNXM0ZWxyNnQwbGNQX09ieG1iQnVKcEpJU1lJeXZ4Mkl3emxJQmhhZ3FvbXg1S1JGVw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Bomb cyclone threatens US East Coast with heavy rain, snow and flooding - The Times of India",
+      "newsletter_summary": "A powerful bomb cyclone is threatening the United States East Coast with severe winds, heavy rainfall, and coastal flooding. The winter storm is expected to intensify rapidly, disrupting holiday travel peaks across the northeast region.",
+      "deep_dive_audio_script": "A massive winter storm classified as a bomb cyclone is rapidly strengthening off the United States East Coast, bringing severe threats of heavy rain, snow, and coastal flooding. Meteorologists warn that hurricane-force wind gusts and rising tides will disrupt transportation networks just as holiday travel reaches its final peak. Emergency services across several northeast states have issued high-alert warnings for residents in low-lying coastal zones.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRHFCUUM4WUpGQTJBSVBKUXlQRF9COXUwZWY2bFhza0ZuQnM2aUlkSFY2bk5oelBkZVZGRnE1YjdjaXlFa0pOODNWVG1fdGhlUTJLbllMb0puX2Foa1ZSSW1RUXJpaUt6X3NLa0tmc2JLYVFtZ2lwbk40bm9BQ3QxR3FTejJUdXVPbHVfU0gyMjlXRHdwTndLODNxR2hwVkhLWVI3aklfVjFJZjFoSnNjWmpPME9ILTUxcE9EN2xRMV9zVXI0UFM5N0d0dk5NeG5RV0VqQkQybnHSAd4BQVVfeXFMTllTT3l0MDdWbWVfNm5NeVd3aHFNN1hMOGFZaXFta0RPam5ZVUZrOUVONjRhYmN0VDVramNtNXgzUTE0WWhQaWNjbDJEZ3hpUnNHbzg4Z2pzWXBRZUNHbHNSUUVKc3liMXpsTkE5akU4b3Npc2VmMnpiMHFUVnRXOXpWck1tZ0pOWVVKRGJtVWRMTUYzYjZqRWt2UUhjWG9UeFYtb2pGRTQ3dGlqR1dkWi1XRkR6bzZRTFRyd2w0MTFUNk1aSVVmUUM0Z2N5NVBjYnVUbVN5dTdFYlQ0d1Fn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Indian shares edge higher in choppy year-end trade; AI-chip curbs weigh on Asia - Reuters",
+      "newsletter_summary": "Indian equity benchmarks edged higher in volatile year-end trading sessions, aided by selective value buying. While the Sensex recovered from intraday losses to gain 340 points, broader Asian markets faced headwinds due to new semiconductor export restrictions.",
+      "deep_dive_audio_script": "Indian equity markets managed to close higher in choppy year-end trade, supported by late value-buying in heavyweight stocks. The BSE Sensex recovered from intraday losses to climb three hundred and forty points, while the Nifty advanced towards the twenty-five thousand four hundred mark. However, broader Asian markets faced downward pressure following fresh regulatory curbs on advanced artificial intelligence chip exports to the region.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Industrial growth falls to 2026 low of 2.8% in November as consumer goods output contracts - Moneycontrol.com",
+      "newsletter_summary": "India's industrial production growth slowed to a 2026 low of 2.8 percent in November, weighed down by a contraction in consumer goods output. Economists point to festive season shifts and cooling manufacturing momentum as primary factors behind the deceleration.",
+      "deep_dive_audio_script": "India's industrial production growth slowed significantly to a two thousand twenty-six low of two point eight percent in November, according to official government data released this week. The deceleration was primarily driven by a contraction in consumer goods output and cooling momentum across the manufacturing and mining sectors. Analysts attribute part of the pullback to shifting festive season timelines that altered production schedules compared to previous months.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORTMzcktiWGNoTmFGeFdTYi1xZ1RnX3EtRTdFSXFtVjAyRzJtWUxPdU9wN3RMRGlUU2ZHWURCQjhUSm51NFFKQUFoU09tdHRfZzRmUzJBamtSR3hkbEZGR2pjRUhSajhnY0g1cW5iWXltZUF5czJ6bXdPcGZ0R0ZGVmxrM2tjcVk5cnlHdGlQeWJuYlhQZFlpUjFkZU1qaEFMaHJMN1pXdEM3SFRwUS1lT2poMEllZXMtbEUzbk11V0tOVm1rMVlXdmM4b0JIamFJZnNLMWwzTzYzdjRKSlJjZ0ZGb0tzTEJid2fSAe8BQVVfeXFMTl9PdTZtN3NrenhPVTJpWVZQcUR5R2d0VUgwLTE3STkweTFmMGhFYkRxUEJWekk4di0tY3FSU1N5Nzh4UnYtVFdxT2M3RUlkaE9wdFprMWhDcG5ZcW9hYW83ejY0YlMzX0ljWGxVeVVxNVlCYzRNcVVWWHJBUnAxN3N6ZDF0aWdLM0VPNjI0TXo0UzVWQ211R2t3d0w1U3hROU1QMWYyTWtRX2ZlcTJwNFQ0VjlITE5jWjk4WnBOT1dHWE5ZZDgwZDRxOXo1Z3VzZEpCRzBycDkwX3E4dUdjOVFTSUNxZmUyMVNhZElLNGc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Gold Rate Today December 28: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
+      "newsletter_summary": "Retail gold prices remained steady across major Indian cities on December 28. Spot gold prices experienced minor fluctuations internationally as investors evaluated year-end macroeconomic indicators and currency trends.",
+      "deep_dive_audio_script": "Gold prices remained steady across major Indian metropolitan and tier-two cities, including Mumbai, Chennai, Bengaluru, and Jaipur. Retail buyers continue to monitor rates for 24-carat and 22-carat gold as global spot prices navigate minor corrections. Market analysts note that precious metal demand remains supported by ongoing wedding season requirements and safe-haven buying amidst fluctuating currency valuations.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSGg0Y0hlZ29MX2JsTTdzcURtZUkzQVpZa3pHVnVscGhLUDhyUE5HbUxET0huWlVMUHpwUHctaGdZNm03M1ZJWF9Ob181d21icXk5d2wyQzUzUXF4Rm9HZXdnVENJNmtnM0ZqMllDeHdkaXRZdDJPTGM1bnBoZWVzcnhKMVlidmxUem1XSTNTelBrc2NVNjhQVDJ3U0I1LVN1RzZueE5WRE5CMm4tdUxNMk92NDhjVFhSdE1IZlRGOUE4S0x2aTdfRTJ1enJNNWQtZUJGanJyWVBTZHozdXNVLVNZdFFJMU8xeFIyOVNYZFFLTm1DY2ZacW5wWWpCMllLaGItNFJQenFlNF9FQnRJUTNhdldjVGZySm1kdVpiaFBGMmfSAaoCQVVfeXFMTU1pUkZnZUd0aERjcjBOcC0wS0xLaGR4d2tSNWs0Y3c0a3dQbFBBQThXWUdOMnNUcmNOOWUxQkZlSk9WT19tRWdoazNRZ0RBQk8zX2xLQkJXTUVyQU1IdFRuSm4tOEdqTTdqTU0wOHVMNWVnRG9Td0FVLUJfckdqZnNvcVp6ZkdTRXY4cXFGVGVZQmdReFRnX3FtLUR2bG0tS1RIOTZ6amZxTC1pMmxlSmpTWXJHXzl4VVpNNTJNUEdkSHg1TVZRdC1WZ1NZMXhiQnJVMi1rT0duTnEwZWQydU44ckF2X3lRSzdCRy1UcTlEUTRrNXd5V0ZwRWF4YndwVVEzQXBqa2pIdkplYjZOcEJYUC1BR3Z1SENROHFoN1J2X0NGODZwb0NSUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "U.S. hit military targets in Cuba, says Trump - The Hindu",
+      "newsletter_summary": "Former US President Donald Trump confirmed that American forces launched targeted military strikes against installations in Cuba. The unexpected offensive has triggered intense diplomatic fallout and sharp condemnations from Latin American governments.",
+      "deep_dive_audio_script": "Former United States President Donald Trump publicly confirmed that American military forces carried out targeted strikes against strategic installations in Cuba. The military action has sent shockwaves through international diplomatic circles, with regional governments and international organizations expressing deep alarm. Cuban state authorities labeled the offensive an act of blatant aggression that flagrantly violates international law and national sovereignty.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYndka0YyU21sWjRIZ01DLXhUVm9IVzFUMU1ZTjhVRVQyVEFEVEhTYThFY3VueUJNYVFEQUlTNXhjYzlHTGZPTFhmc1RKUU12a1pOM2xfM3pVRjZQUXl1YmM2TldHZ05ZOFludUxCZ1UtNGdaOXBGU1R4TDdLVVlUNFBPZUFCcmFlNm9zVXhpQmFoN2VXcHhHWS1nRFlHcUhqQW1tMU1zay1LUGtVaWZULW9rMi00NU5reWpodGJDNNIBxgFBVV95cUxPclN0TTVORGdMR1RuWHdaOTdCM3UzMm9MRXdlTVZlMlVBUEdRZURpUHZ1WDZDcHVRZ2F6UzQyQTd1cVI1NDZua0NzZG1oeU5jLUxRNXVXUTRHSE5CdkRPMEY3Q0xtVTNCRThmQWlZREpnZ0pvc1poTF8xejBsYUhIOTY2NTBHV1JQYW1kVHJrTU9iX0VPb0JIaFo2elRpUElFbUV4U2lldDNaYmNhUVBwejF2YmlHX080OWRQWU5lM2QySXBSdkE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "newsletter_summary": "Tehran has ruled out direct negotiations with the United States unless Washington lifts economic sanctions and terminates its ongoing naval blockade. Iranian officials dismissed recent US diplomatic overtures as political posturing.",
+      "deep_dive_audio_script": "Iranian authorities have declared that Tehran will refuse any direct talks with the United States unless Washington completely lifts economic sanctions and dismantles its naval blockade. Iranian officials dismissed recent diplomatic messages from US representatives as propaganda designed to prepare the ground for potential military escalations. The firm stance keeps regional tensions elevated despite backchannel communications.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Russian attacks kill at least 13 across Ukraine - Al Jazeera",
+      "newsletter_summary": "A fresh barrage of Russian missile and drone strikes across multiple Ukrainian regions has resulted in at least 13 deaths and widespread infrastructure damage. The attacks follow a temporary holiday truce that the Kremlin has resisted extending.",
+      "deep_dive_audio_script": "A renewed wave of Russian missile and drone attacks across multiple Ukrainian regions has resulted in the deaths of at least thirteen civilians. The strikes caused severe damage to electrical grids, plunging parts of Kyiv and surrounding areas into emergency blackouts. While a brief holiday truce had temporarily quieted frontlines, the Kremlin has resisted international calls to extend the ceasefire.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekF1NlFTeGNuaGJnWi1wU0VoOWRMMWRUZEhQakJXVThZa2VMU1lHTEpTRFBQczczNDdxUHNYMjR5cVdIWHRTWWc3bmNRRUpjLThzbGtsWUM4TnRGZDBabVVvblhZYWloZkN5RXA1dVVIbWxTZldwZ2ZJcmdPLTBUSHotYkhEZ2JoTXhlOVpqRUtKMTTSAZgBQVVfeXFMUFlRdGFhd2xlbGgzemZVMzZqVkM3TWNGMDBvenFDd1d0Zk9XbVJpZm5nb1drbHN5ZFg2UmFVeGoxNjdfVV9nS3FqMjJ6NDVBakxEeXRUemZjX1BWQjNjWXdwUjFGUlhEbFB5Y1ZNMnc1OW1DU1BXaW02YzdkYWNTTDBWYWhfeDlZeWVJVmpxeExUTFBmVUhzZmw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Trump declares Taiwan part of China in Truth Social post - The Independent",
+      "newsletter_summary": "Former US President Donald Trump stated in a social media post that Taiwan is part of China while criticizing a congressional bill aimed at restricting AI chip sales to Beijing. Taipei swiftly rejected the remarks, maintaining its stance on sovereignty.",
+      "deep_dive_audio_script": "Former US President Donald Trump sparked diplomatic debate by declaring Taiwan to be part of China in a social media post on Truth Social. In the same commentary, Trump voiced strong opposition to a congressional bill designed to restrict advanced artificial intelligence chip sales to Beijing. Taiwanese authorities swiftly rejected the remarks, reiterating their sovereign status and pushing back against suggestions of an inevitable invasion.",
+      "source_name": "The Independent",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU1dHaWxjN0NZTnFKTzlDQng1aU1VeWFOaExaZnlDQ0UyVUIzdzY3UDdIZGRJLXNDQllGLWJmZURPNGRtRk1aTnZ1b3Fmamd1bUNPMlQxVkE5em1zcEJoYVRYS0xmdmZBaTR3b0dqMmRmaHRTUGd1VDFTS01TbGk5bzFZSFVHN0M4a3FsMkRHdFF1MDZRSmh3TXVJNW9RbC1RUkZYXw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "21 killed in stampede at Cameroon stadium ahead of French rapper Tiakola's concert - The Times of India",
+      "newsletter_summary": "A tragic stadium stampede in Cameroon has left 21 people dead and numerous others injured ahead of a concert by French rapper Tiakola. Local authorities have detained event organizers as investigations into crowd control failures get underway.",
+      "deep_dive_audio_script": "A catastrophic stampede at a stadium in Cameroon has resulted in twenty-one deaths and numerous injuries ahead of a scheduled concert by French rapper Tiakola. Security forces reported that a massive crowd surge at entry gates triggered panic and crushing inside the venue. Local police have detained key event organizers as investigators examine potential negligence and severe overcrowding violations.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOaFdjT3pibVg1SDNKYlB4WF9MM0VIOVJMMlVHOWU4MmdUc0kxS2t3dTZkVDBqck9zQVhlRl9QSWY2T1JIRV9XcllSM002dDRJS2J2bGpXMkhiUEZEV3cwSlJEYmJFUWtQNGdLejY4dzE0V0xON0h5SWRZVWZZMDNHeTRqbkJ5ZDEwRnItMEtQNnhYcWs5WTc0dS1lV1AzcVlWQ202aVVYVEpoaW5nRDh3a2MwN0MzYXhPMk5aUzR4QWRtRG01clRacnZTWHpWMTlCT3RxMExIT3RGY3otczB6YzU2bWZKVkZ0OGNsM3lIRFZ4MmJxU0pnWHFWOUVTN3oyaUdCVHJNUHVWOGZnb2RiSlZQRQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "India’s Export Journey 2026 - Press Information Bureau",
+      "newsletter_summary": "A government review highlights India's export performance throughout 2026, driven by strong growth in electronics and engineering goods. Officials expressed optimism that expanded trade agreements will sustain export momentum into fiscal year 2027.",
+      "deep_dive_audio_script": "A comprehensive government review detailing India's export journey highlights resilient performance across key sectors throughout two thousand twenty-six. Robust gains in electronics and engineering shipments helped cushion trade balances despite global economic headwinds. Policymakers remain optimistic that newly expanded trade agreements and enhanced market access will sustain this growth momentum into the coming fiscal year.",
+      "source_name": "Press Information Bureau",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DcmtOalItUHJpdXZVNHo0SGp0U0E0MTlEX204X0NKQ2hnSFBydDI5eE5qZ0FGb1VWY2xxZVp0UUdsQ24tWnFoS3BPLVNLTWdJbHhDMVZjQkZlNDF6RWdkbklFRlVDclB1UUc4cHF5cUVabDJGRzdOSmxsVGdNUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Trump says he asked Eisenkot to normalize ties with Syria during meeting last week - The Times of Israel",
+      "newsletter_summary": "Former US President Donald Trump stated that he urged former Israeli military chief Gadi Eisenkot to pursue normalized diplomatic relations with Syria during a recent meeting. The discussion underscores shifting strategic calculations in Middle Eastern diplomacy.",
+      "deep_dive_audio_script": "Former US President Donald Trump revealed that he formally asked former Israeli military chief Gadi Eisenkot to explore normalizing diplomatic ties with Syria during a meeting last week. The discussion highlights evolving strategic discussions regarding regional security architecture and diplomatic outreach. Meanwhile, broader security dynamics involving Iran and ongoing military assistance remain central topics in US-Israel relations.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM29RNWhXSWxEblhVajFVeHNzYkxuNGJBUXZjZy1wcUN3b05TV2ttSWMtaVp0SG5SbkJxejB1RDVEU1J4cjhpSUJ1U0xsRGRqak5ZTFNmbjJPa2JTMllqR1dmNE1Ham1uUl9kNHRhamRneXlVbnUwY1dMWU81blZrRTB6Zmw0c3J6R0RuSmdXX2RNZXEzSU40UzVEbm5YMjhkMHE3MzdLWjAyTXVLMEYtRjJlb9IBuAFBVV95cUxQWkhtU0RQZ0RQN3dwNW52RkxhMzNERHBwcGNycnIxc1VFdjYzRTVJMXpEU2pqaGphR21UeEhkeHJieWlyX05xbVY4Z3FhVHlhSlNnaS1SWjFNamI3aGtiOWh3RUFCNGRQMjFEbHIwX0o2SjhUanlNOG5lM2MwMzk4N1dIUFRLRFRjOGpBTWNTdWVCOTdiU3NiLUxTb1lFY0xReHoyLTdOSWs2QXBKbWVzazhBUXdrcVpS?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 23
+  "current_slot": "Midday",
+  "new_stories_count": 20
 }
