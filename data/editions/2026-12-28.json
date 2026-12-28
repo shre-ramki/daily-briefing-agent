@@ -1,0 +1,109 @@
+{
+  "date_iso": "2026-12-28",
+  "date_label": "December 28, 2026",
+  "edition_tagline": "Morning briefing covering global security developments, regional conflicts, international investigations, and tragic accidents",
+  "master_briefing_script": "Good morning and welcome to your December twenty eighth news briefing. We begin with Cuba ramping up air-raid drills and deploying rocket launchers amid a wave of United States military aircraft positioning near the island, drawing concern from lawmakers. Moving to the Middle East, Israel has launched fresh airstrikes across Lebanon following the killing of a senior Hezbollah military commander, while a separate Gaza strike killed eleven people, including top Hamas official Shakeeb Owewi. In Riyadh, falling debris from an intercepted Houthi missile injured a Hyderabad man and his toddler daughter, compounding casualties after two women were killed in the same attack. Meanwhile, a secret United States report reveals that Washington vastly underestimated its recent Iran war campaign, citing major preparation and munitions failures. In Africa, over twenty people have died in a tragic stampede during a concert in Cameroon, as crowd surge videos circulate widely. Reviewing the broader geopolitical landscape, international analysts reflect on twenty twenty six as a tumultuous year marked by war, faltering truces, and the erosion of international law. In Nepal, all four people on board lost their lives when a Simrik Air helicopter carrying heavy construction equipment crashed in Dolakha after hitting a zipline near a hydropower project. Finally, investigative reports into the Kochi synagogue arson indicate a security trail leading back to Iran, with allegations pointing to operatives directing plots against Jewish sites in India.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Air-Raid Drills, Rocket Launchers: How Cuba Is Preparing For Invasion By US - NDTV",
+      "newsletter_summary": "Cuba has initiated air-raid drills and deployed rocket launchers as United States military aircraft position near the island. AFP analysis highlights a notable wave of US planes, prompting warnings from Democrats and some Republicans against potential military action.",
+      "deep_dive_audio_script": "Good morning everyone. Cuba is sharply escalating its defensive posture by conducting emergency air-raid drills and deploying rocket launchers across the island. This comes as an Independent French Press analysis highlights a significant wave of United States military aircraft positioning near Cuban territory. While administration officials describe the regime as increasingly shaky, domestic political figures including U.S. Democrats and select Republicans have publicly warned against pursuing direct military intervention. Air Force tankers have also been spotted landing in Florida as regional tensions mount.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGd3R3l6Y3I5UkNBeWczWlVwQ2FsakdOVnplQkdXVFhZdTZHVmQzaHFLNVJSM0t2T2VZTjViSE1DX2hqMEk2cVBEeXhuY2tveVNGYWg1ZmhPUW5zY3hvZXh4bjZyUFd2dTFIMVJmVEdiWEZXYnRXRnpoTHp3UTNvM1NhVlZYV1RhVFQzaDBrMDdxUHdXQk1JQTU4aUJWV3lGN0xBT1prMExwU2s2aVRsWNIBuAFBVV95cUxPZVRSZUl1bUd0WFRfUXpLMG1kdFJZYWRnWXBGOTNYQk84YmphTFRiU2tOWWxraFZQX082UVRXbjdqREl2bTJjYWNpazBPSnB5LVJIZEl0em84ZUhqOU9xa0lvcHppTjZBNTVfb0J1VDdMVm9lUER5cGVnX3oyZHdTMU9QY21JOHpZYUNLb2hXZjNucVFzOEpWci1zLWZMUHRLem45eTdSXzMtTFQwM3RQOWZJX2Q3YmFO?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Israel launches fresh strikes on Lebanon after killing Hezbollah military commander - The Times of India",
+      "newsletter_summary": "Israel has launched a wave of fresh strikes across Lebanon following the targeted killing of a Hezbollah military commander. The escalation has drawn strong condemnation from Lebanese authorities over the dangerous rise in hostilities in the region.",
+      "deep_dive_audio_script": "Turning to the Middle East, Israel has unleashed a fresh wave of military strikes across eastern Lebanon following the targeted elimination of a key Hezbollah military commander. Lebanese officials have strongly condemned what they term a dangerous escalation across traditional strongholds. Meanwhile, local authorities in Beirut investigated separate explosions, which Hezbollah attributed to a localized fire inside a shoe factory rather than direct kinetic strikes.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNb2ZtY0Mzd1dQbUE1ejZKXzN1YkN3czgtTGFqbmxsZnozSnFWQXBhQTRWQ2prUTNRVnpmdUsxR1E5ZE1rcU9OMDlqSWhjeEtJbzE0d2ZKaEcyNDg1NElDWndlazA0RlNvYzVTZGItSm1ueU5sNTA2YmlMZElhbUY0YkV1cGtWcndCVFpNUHlLLUxuMWVmcVB0MklVWHM5b2RjeWl6eUQ4NVlrUVJidTNyT1BnQ251b2FkUmJCRVRzOGRJaFpWa3hmYVFKZ1dDTU8waG5HbTNqZTBmZWtzS0h5SURwb2VwT0dNU056cUFobUFVM1FHTWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Hyderabad man, toddler daughter injured by falling debris in Riyadh - The Siasat Daily",
+      "newsletter_summary": "An Indian man from Hyderabad and his toddler daughter sustained injuries from falling debris during a missile interception in Riyadh. The incident occurred amid intensifying regional fighting that also claimed the lives of two women in the Saudi capital.",
+      "deep_dive_audio_script": "A family from Hyderabad has been caught in cross-border violence in Saudi Arabia. A man and his toddler daughter sustained injuries after being struck by falling debris from an intercepted Houthi missile in Riyadh. Authorities confirmed that the ongoing escalation in Yemen-related hostilities has turned deadly in the Saudi capital, resulting in the tragic deaths of two women alongside multiple infrastructure impacts.",
+      "source_name": "The Siasat Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDBVaGUwVzRjcjNJUnZaNEN4c290d2w3azAyMmh3RGcxanp0MmxUUEFERWZsLTFzUG5BNU1DOGlXNEsySTY1OHJxWUNxb09Hbk1hcmhjbEJzcE9zZmY0dHVjZ2pfY3JtczdjVjJrMkRnQ1lYNzFTMkhqQkpVdXpxdFBjMjRsVnpoeDE5RHdBczhrVVd2ZTlhWFJKLU5ZM2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Panic, yells, ambulances: Over 20 dead in stampede at Cameroon concert; videos show crowd surge - The Times of India",
+      "newsletter_summary": "More than twenty people were killed in a deadly stampede during a crowded musical concert in Cameroon. Disturbing videos circulating online show frantic crowd surges, prompting emergency rescue operations and widespread grief.",
+      "deep_dive_audio_script": "Turning to tragic news from Africa, more than twenty people have lost their lives in a catastrophic stampede during a crowded music concert in Cameroon. Witnesses and disturbing video footage circulating online depict scenes of panic, frantic shouting, and massive crowd surges that overwhelmed venue exits. Emergency services rushed dozens of ambulances to the site as authorities launched an investigation into crowd management and safety protocol failures.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOM0pIa1lmbDdIUTlpVzNtb254YTdWWFRLMUdSbmw3UWNFcUduQUxXZTNhUG1IUjFpajBCbGZYLWg1ZGZ6aFNXcFVma2FLUmt6TzV6RHlreWtHd1ZGeUp1ZkpsR0tmdW9FdTBGd3ZMeTBOTHJDTk82WkF6U19RQVdMejc5dzkzRDZjN2dDV3RmbDdJeWJ1VEJnUFlzU2FyR2drTVZzTUVrTUxMdU1xNk9CU2J3eGN5cTVXOUtjVDZWdVhQR0M0MWtyc0VuOUZ3dWRfakk0Qi1Dcm5JUFRJSUJ1NmVrbFF2akhtMjcxaURxRndmVFV2anZud1ZYZzIyR0NaOHdz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "US 'vastly underestimated' Iran war campaign, secret report flags major failures - The Times of India",
+      "newsletter_summary": "A confidential government report reveals that the United States severely underestimated its recent military campaign against Iran. The document highlights critical planning failures, unvetted intelligence, and munitions consumption rates running at double initial estimates.",
+      "deep_dive_audio_script": "A classified government report has brought to light severe internal failures within recent United States military operations against Iran. According to the document, Washington vastly underestimated the scale of the conflict, with munitions utilization reaching double initial projections. The investigation also notes that key military commanders were kept in the dark, and the Air Force failed to properly prepare for the logistical realities of the campaign.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXAzTlJXaFhEWkY2RjV4VnhQSjd2RlJQNXp6Ylc1SDFNV0FrTlNGVlJOV243d2NYM2t1cm9jYzhhd0VmMUM4MHE2ay1TOWsyZ3pTcjdva1ZnejB6VTVyNlozcmlHOWpGazhRLTF3SUtPNjQzbEVQQkFVWDZoR0JmVlVGcTFlYzR4YUUxNGlkR2NzNzliZXRjMzFWYkE5NmpsTkdDX0tURlR1RFNQRllvZEEtbGliVVI5MDRDdi1xNHZfMjhmUGlMajhRa2xIRXhqakc1eERsTHlwQXpmQ05GSDJMMkVtVFo4cXpMaDJ3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Top Hamas official in charge of West Bank terror among 11 said killed in Gaza strikes - The Times of India",
+      "newsletter_summary": "Israeli airstrikes in Gaza have killed eleven people, including senior Hamas leader Shakeeb Owewi, who directed West Bank terror operations. The targeted elimination comes alongside ongoing parallel military operations in the region.",
+      "deep_dive_audio_script": "In ongoing military operations, Israeli airstrikes in Gaza have resulted in eleven deaths, most notably eliminating senior Hamas official Shakeeb Owewi. Military spokespersons confirmed that Owewi served as the head of Hamas Judea and Samaria operations, orchestrating terror plots directed against the West Bank. This targeted killing coincides with intensified security sweeps and parallel military actions across multiple regional fronts.",
+      "source_name": "The Times of Israel",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzY5OXlaZlN2SFRhcjFxaHlTNmhKSmZKU3h0OTlEQ1pvMUkwdTRPVHQ0ZG1PalNPZlU4UkRBRzBxYUVnYWpOUWZJcjF3b2l3M0tvOTJ5V0M1cDZwd0ZURXlXOFNWVWZ0RHR3VWxlNjNkZldJU1dValIzNFYtMjFxVlduazdFZVlTX1BGVEpxUnJJYUpicHUwQTRTNFYtd2o1SENOYUw1NTJScTR5Qmk1cGJjc1hRMUJ2NXVVYtIBwgFBVV95cUxPTG0zbVUxMXliV0prZ0FrazZtbjJwUV9naDNLSXFkVVdhQ2tNVHkzTlFhdU85UDZPNGVXWE5nWXBHeXJhYmxqYkdLcXFGbUNmeUROLUVkYlZQMkEtNTVpclpLcGlIVm1BUjdDQzE3WWdHUDI3YTBnZFZrblV4MDRoOS1nQkNHRFVXUFFFX1lQN2N2VXpCU21ERGJSaG1TTUhlVlRNak41Y0p5NjliT3lZMXJ0ZUFWSUVqU3FDSkIwQ1d0UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "World in 2026: A year of fire, fury, fall and freeze - The Hindu",
+      "newsletter_summary": "International analysts and legal experts have characterized twenty twenty six as a tumultuous year defined by escalating conflicts, broken truces, and the steady erosion of the rules-based international order. From Ukraine to Iran, global diplomacy faced unprecedented gridlock.",
+      "deep_dive_audio_script": "Looking back at the macro picture, international relations experts are characterizing twenty twenty six as a tumultuous year of fire, fury, fall, and freeze. Global reviews point out that international law faced unprecedented strain, marked by diplomatic deadlock, denial of war crimes, and the fraying of traditional alliances. From the prolonged conflict in Ukraine to volatile escalations in the Middle East, the rules-based international order suffered continuous blows throughout the year.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzRCU3BUU0UyS0xqR2dUVVhqQko3SlA2WnFyWlNDWGltb3FYZTZrTmVVNFliNTZ1cVIwMmswYjlyY2lyUnZ2Zk5iM19IbzRXV01iVE5VME1yT2Q0Yy1wWjd0OXRIaUVFMUgyT1R0N2k0ZlhEdW04RVpWRHhSNU1BMVU1MWVVWUtlQXRHN2FJZFlncUhPc1JBZ21wczc3dGJLZDllQy1ubGhHUDdZZDdySkotb9IBugFBVV95cUxOb1loaTJ1cEdTR3JucWk5Tm83LVc1eUVrbU5QRTNHekpVdUYxLXVrbjZvOU9EZmNZazJwTFU5LVdmMnVFaE0tWTdoSXZaMHk4MFo1ZWJIeVdjdGpkQXZQQjlWb2NfbmN6VW93OVZlaEdaQWxRVk5aMjlLZS0zYmkxM1JqNDBLbjE0ek5nLTdEdmdweW5GN1Ruc2NfYkl6SmQ1RF9tcWVBNHFzaGkzdDRZVHd1ZUxVV2tNWUE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Chopper crash kills all four on board in Nepal - The New Indian Express",
+      "newsletter_summary": "A Simrik Air helicopter carrying heavy construction equipment crashed in Nepal’s Dolakha district after striking a zipline near a local hydropower project. All four people on board were killed in the tragic accident.",
+      "deep_dive_audio_script": "In aviation news from Nepal, a Simrik Air helicopter has crashed in the Dolakha district, resulting in the deaths of all four people on board. Officials confirmed that the chopper was transporting heavy construction equipment when it accidentally struck a zipline near an ongoing hydropower project site, causing it to plummet and catch fire. Nepali security personnel quickly cordoned off the wreckage area for rescue and recovery operations.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdjJxcGJuUHFnMl9PLTdsMzI2V0J4YXN1Z3R2WjA0OWVzajNpdmVTS0s1UHZlRmRiYW9DX3ZqS2tndjZ3a08wc2hXWUxnZ213aU1ZZTdfVk42ZzJQdU90RjBHcHZBQ1oyZG00Y3lVUHpfUWplZGRBRGs0X1NXdFNVVVB5Z3IzbWxNQ09IeU95V1ZEWGp5UE1WNGFwYW02UQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Kochi synagogue arson trail leads to Iran - The Times of India",
+      "newsletter_summary": "Intelligence reports regarding the Kochi synagogue arson investigation point toward a security trail connected to Iran. Findings suggest that Pakistani nationals operating within Iran under the Quds Force planned and directed attacks against Jewish sites in India.",
+      "deep_dive_audio_script": "Concluding our morning briefing, intelligence investigations into the recent Kochi synagogue arson attack have revealed a security trail pointing directly toward Iran. According to leaked security reports, two Pakistani nationals based in Iran allegedly directed operations on behalf of external forces to target Jewish and Israeli cultural sites across India. Counter-terror agencies are currently reviewing security protocols at sensitive religious installations nationwide.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVWRYR0c3S2k3X1dHN1MwM29QOUV6OVRZRzdHTWV5Y2VLYWRjblpQWWtyczhOdW1PVmpzNDZjV0t3X2dMSkVXUnltbTZBeWpjSTYwaWxEcXJEZEdtY2xkZUlZRU03cWlkXzEwb213N2dYRHc3Z1RGRVlid3cyRXpPeVlPZmdIUUpKN3M3bmh3V1Budm1OclhDTzFtNGdCWlVzcnFON2dQVXBRdWJScmc?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 9
+}
