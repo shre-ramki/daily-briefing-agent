@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 29, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>Sheikh Hasina cleared Indian immigration on her own passport - The Hindu</span> <span>•</span> <span>U.S. strikes Cuba LIVE updates: Cuban President says island &#x27;will never attack the U.S.&#x27; - The Hindu</span> <span>•</span> <span>Snowfall brings life to a halt in Indian-controlled Kashmir - AP News</span> <span>•</span> <span>Tamil Nadu all-party meet unanimously opposes Mekedatu dam, to seek PM Modi’s intervention - The New Indian Express</span> <span>•</span> <span>Sheikh Hasina Bangladesh Return News Live: At least 10 killed in Bangladesh unrest as Hasina’s return attempt fails - The Indian Express</span> <span>•</span> <span>Manipur: Several feared dead in reported ambush in Kamjong - EastMojo</span> <span>•</span> <span>‘Blessing in disguise’: Opposition finds brief common cause in ‘anti-quota remarks’ - The Indian Express</span> <span>•</span> <span>SP-Congress seat-sharing delays as both parties blame each other - The New Indian Express</span> <span>•</span> <span>Six cricketers returning home with trophy die in Andhra road accident - The News Minute</span> <span>•</span> <span>Putin admits Russian missile entered Finland&#x27;s airspace, blames technical fault in call with Stubb - The Times of India</span> <span>•</span> <span>Death toll in Israel’s genocidal war on Gaza rises to 75,000 - Al Jazeera</span> <span>•</span> <span>Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion - The Hindu</span> <span>•</span> <span>End power struggle by January 15 or face action: Ultimatum to Tata Trusts - The Indian Express</span> <span>•</span> <span>Wall Street ends lower as Cuba attack dampens risk appetite By Reuters - Investing.com</span> <span>•</span> <span>Axis Bank detects cyber attack, becomes 11th financial institution hit in recent days - Telegraph India</span> <span>•</span> <span>Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC</span> <span>•</span> <span>Focus on French Revolution: Trump hits back at Macron for opposing Cuba strikes - India Today</span> <span>•</span> <span>Afghan foreign minister says Pakistan’s demands ‘unacceptable’ - Al Jazeera</span> <span>•</span> <span>Maduro’s capture, Iran strikes, Cuba attack: 8 countries where Trump ordered US military strikes this... - Moneycontrol.com</span> <span>•</span> <span>Sheikh Hasina cleared Indian immigration on her own passport - The Hindu</span> <span>•</span> <span>U.S. strikes Cuba LIVE updates: Cuban President says island &#x27;will never attack the U.S.&#x27; - The Hindu</span> <span>•</span> <span>Snowfall brings life to a halt in Indian-controlled Kashmir - AP News</span> <span>•</span> <span>Tamil Nadu all-party meet unanimously opposes Mekedatu dam, to seek PM Modi’s intervention - The New Indian Express</span> <span>•</span> <span>Sheikh Hasina Bangladesh Return News Live: At least 10 killed in Bangladesh unrest as Hasina’s return attempt fails - The Indian Express</span> <span>•</span> <span>Manipur: Several feared dead in reported ambush in Kamjong - EastMojo</span> <span>•</span> <span>‘Blessing in disguise’: Opposition finds brief common cause in ‘anti-quota remarks’ - The Indian Express</span> <span>•</span> <span>SP-Congress seat-sharing delays as both parties blame each other - The New Indian Express</span> <span>•</span> <span>Six cricketers returning home with trophy die in Andhra road accident - The News Minute</span> <span>•</span> <span>Putin admits Russian missile entered Finland&#x27;s airspace, blames technical fault in call with Stubb - The Times of India</span> <span>•</span> <span>Death toll in Israel’s genocidal war on Gaza rises to 75,000 - Al Jazeera</span> <span>•</span> <span>Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion - The Hindu</span> <span>•</span> <span>End power struggle by January 15 or face action: Ultimatum to Tata Trusts - The Indian Express</span> <span>•</span> <span>Wall Street ends lower as Cuba attack dampens risk appetite By Reuters - Investing.com</span> <span>•</span> <span>Axis Bank detects cyber attack, becomes 11th financial institution hit in recent days - Telegraph India</span> <span>•</span> <span>Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC</span> <span>•</span> <span>Focus on French Revolution: Trump hits back at Macron for opposing Cuba strikes - India Today</span> <span>•</span> <span>Afghan foreign minister says Pakistan’s demands ‘unacceptable’ - Al Jazeera</span> <span>•</span> <span>Maduro’s capture, Iran strikes, Cuba attack: 8 countries where Trump ordered US military strikes this... - Moneycontrol.com</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 29, 2026 · Morning Desk · 19 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-29.html" selected>2026-12-29</option>
+<option value="2026-12-28.html" >2026-12-28</option>
+<option value="2026-12-27.html" >2026-12-27</option>
+<option value="2026-12-26.html" >2026-12-26</option>
+<option value="2026-12-25.html" >2026-12-25</option>
+<option value="2026-12-24.html" >2026-12-24</option>
+<option value="2026-12-23.html" >2026-12-23</option>
+<option value="2026-12-22.html" >2026-12-22</option>
+<option value="2026-12-21.html" >2026-12-21</option>
+<option value="2026-12-20.html" >2026-12-20</option>
+<option value="2026-12-19.html" >2026-12-19</option>
+<option value="2026-12-18.html" >2026-12-18</option>
+<option value="2026-12-17.html" >2026-12-17</option>
+<option value="2026-12-16.html" >2026-12-16</option>
+<option value="2026-12-15.html" >2026-12-15</option>
+<option value="2026-12-14.html" >2026-12-14</option>
+<option value="2026-12-13.html" >2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Morning briefing on global conflicts, diplomatic standoffs, political turmoil, cyber threats, and regional developments.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-29/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good morning. Let us dive straight into today&#x27;s top stories. Former Bangladeshi Prime Minister Sheikh Hasina successfully cleared Indian immigration in Calcutta using her own passport, following a failed return attempt that triggered unrest and at least ten deaths in Dhaka. Meanwhile, the United States launched airstrikes against Cuba, prompting Cuban President Miguel Diaz-Canel to declare that the island will never attack the United States, even as President Trump labeled Cuba a direct threat. In Jammu and Kashmir, severe snowfall brought life to a complete halt, cutting off parts of the Valley and trapping tourists as avalanches in Gurez claimed eleven lives. In regional politics, a Tamil Nadu all-party meeting unanimously opposed the Mekedatu dam and resolved to seek Prime Minister Narendra Modi&#x27;s intervention. In India&#x27;s northeast, a suspected militant ambush in Manipur&#x27;s Kamjong district left seven Nagas dead. Uttar Pradesh politics witnessed friction as opposition parties found common cause over controversial anti-quota remarks, while the Samajwadi Party and Congress blamed each other for ongoing seat-sharing delays ahead of upcoming elections. Tragedy struck Andhra Pradesh when six young cricket players returning home with a tournament trophy died after their jeep rammed into a parked lorry in Kurnool. In international diplomacy, Russian President Vladimir Putin admitted in a phone call with Finnish President Alexander Stubb that a Russian missile entered Finnish airspace due to a technical fault. The Palestinian death toll in Gaza reached 75,000 amid ongoing Israeli military operations. Taiwan firmly rejected reported remarks by Donald Trump suggesting an inevitable Chinese invasion. Domestically, Tata Trusts faced a strict ultimatum from the charity commissioner, demanding an end to their internal power struggle by January 15 or face formal action. Financial markets reacted nervously as Wall Street ended lower following the Cuba airstrikes. In corporate cybersecurity, Axis Bank became the eleventh financial institution hit by a cyber attack in recent days. Russia and Ukraine observed a fragile Christmas truce, though the Kremlin resisted calls to extend it. French President Emmanuel Macron criticized the US strikes on Cuba as a violation of international law, drawing a sharp rebuke from Donald Trump. Finally, Afghanistan&#x27;s foreign minister dismissed Pakistan&#x27;s counter-terrorism demands as unacceptable, further straining cross-border relations.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 19 of 19 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Morning" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Sheikh Hasina cleared Indian immigration on her own passport - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Sheikh Hasina cleared Indian immigration on her own passport - The Hindu</h2>
+              <p>Former Bangladeshi Prime Minister Sheikh Hasina cleared Indian immigration in Calcutta using her own passport after her bid to return to Bangladesh failed. The attempted return sparked fresh unrest in Dhaka, resulting in at least ten deaths and mounting fears of deeper turmoil among Bangladeshi nationals residing in West Bengal.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_1.mp3" data-audio-title="Story #1: Sheikh Hasina cleared Indian immigration on her own passport - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1AxeU9mNDVsUjNTVEppMEk0Mnc4MHc2Q05OMldDSEo4WlhFZ2F4TV9LY1VrbmZ0ZDhYZjcyaURENUlScTFEMTFzVHNnLWY2ckQ5MEl0ZUI4cGUzUmQ4X204aUdwRmJTeDlvdTViOXVhRUhlSDJ0T2pWTU5hWVJRaWdJUi1Ccmxrd2lNakM3TFZGZlBHNThrODdzQ2tGQnNhQTBtamV4S1hBdEJZTFRhV2hCYlFlc3YxWC1v0gHCAUFVX3lxTE43SWYzV01FRHVnUUJsN2EyUkZfRUcyOEVVay1Fa29rbVlCd3M2cUFNR3padmNYa2x0dnJzdmpVVEJ0dXhUcGJTbnBBaUpWRTZhSlIwM2NWU0pDUzVBUEtHbkRBZDR1WmFseUtVVHUwSEtwTUF0bWlLa0c5TEpkekp6eFNsbWtoV2hCNlhsM1Vrbnl0VDBzX00xVHIzN1lyQWhsRkJ6M2hzbm1wVkpmYm5BNmE5TEp0c2xVSnVQVHk1M2ZB?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>Former Bangladeshi Prime Minister Sheikh Hasina successfully cleared Indian immigration in Calcutta using her personal passport following her failed attempt to return to Bangladesh. Her aborted homecoming attempt triggered violent protests and unrest in Dhaka, leaving at least ten people dead and causing deep anxiety among Bangladeshi nationals living in West Bengal. Local authorities and security forces remain on high alert as regional leaders monitor the evolving diplomatic and humanitarian situation closely.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="World" data-slot="Morning" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="U.S. strikes Cuba LIVE updates: Cuban President says island &#x27;will never attack the U.S.&#x27; - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#2 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>U.S. strikes Cuba LIVE updates: Cuban President says island &#x27;will never attack the U.S.&#x27; - The Hindu</h2>
+              <p>Following United States airstrikes, Cuban President Miguel Diaz-Canel stated that the island nation will never attack the U.S. President Trump defended the military action by asserting that Cuba poses a direct threat due to its military assets, drawing international scrutiny and protests in Havana.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_2.mp3" data-audio-title="Story #2: U.S. strikes Cuba LIVE updates: Cuban President says island &#x27;will never attack the U.S.&#x27; - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNRV9aalJxNmY5MjFEQjI2c2dqNlVIYW1NZ0xuZ2xxNkYxSzRGX2ExR1pjdUVfSEF5V2F4bnVCRExGN0E3Si1RNllUZWRTZk50ZTVOdnVMMER4a0J1U19VZDF5Q0VRanY1MWtrUVRTRlZtMUQ4UEZmZWQ1Q2VwM05wZl9RNlpFSVRSbkJ0TGNSV1VWMmZqSHptdW5OQlNMRWw1WXhad2JaSVhVOXU0djB4c1RwVklYcGV4aG5uVmdXUQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Following sudden United States airstrikes, Cuban President Miguel Diaz-Canel firmly declared that his island nation will never attack the United States. President Donald Trump defended the military intervention by claiming that Cuba&#x27;s weapons and drone capabilities constitute a direct threat to American security. The airstrikes have sparked thousands of protests in Havana and triggered widespread diplomatic reactions across Latin America and Europe.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="India" data-slot="Morning" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Snowfall brings life to a halt in Indian-controlled Kashmir - AP News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">AP News</div>
+              <h2>Snowfall brings life to a halt in Indian-controlled Kashmir - AP News</h2>
+              <p>Heavy snowfall paralyzed daily life across Indian-controlled Kashmir, cutting off numerous remote parts of the Valley and stranding tourists. Local residents opened their homes and mosques to help affected travelers, while devastating avalanches in Gurez resulted in eleven deaths and seven missing persons.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_3.mp3" data-audio-title="Story #3: Snowfall brings life to a halt in Indian-controlled Kashmir - AP News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>Unprecedented heavy snowfall brought daily life to a complete halt across Indian-controlled Kashmir, cutting off vital transit routes and stranding numerous tourists in Srinagar and surrounding areas. In a heartwarming display of community solidarity, local residents and mosques opened their doors to shelter stranded visitors. However, tragic avalanches struck the Gurez sector, claiming eleven lives and leaving seven people missing as rescue teams struggled against harsh weather.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="Chennai &amp; Bengaluru" data-slot="Morning" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Tamil Nadu all-party meet unanimously opposes Mekedatu dam, to seek PM Modi’s intervention - The New Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#4 · Chennai &amp; Bengaluru</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The New Indian Express</div>
+              <h2>Tamil Nadu all-party meet unanimously opposes Mekedatu dam, to seek PM Modi’s intervention - The New Indian Express</h2>
+              <p>An all-party meeting convened in Tamil Nadu unanimously adopted a resolution opposing the construction of the Mekedatu balancing reservoir by Karnataka. Political leaders resolved to send a delegation to New Delhi to seek Prime Minister Narendra Modi&#x27;s urgent intervention in protecting the state&#x27;s water rights.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_4.mp3" data-audio-title="Story #4: Tamil Nadu all-party meet unanimously opposes Mekedatu dam, to seek PM Modi’s intervention - The New Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxNamJLbm8wSHg3TzFsRzRLRjlVNC00RXpFd0cxaUZ3a3V1dVNWcFdINmlGczVHUjJKdWhvNUp3Q2hXVFMwZDlPT2VNTnpVZ2htSldUMXlzdlJod3ZRcmEwRWNXRFFVZTBuakNNWF9ET01DUG5HSjhJN20yZ01BU0xNQ1hjSDJkdU5MTFd5aXhQd2VXNUkxZGhZVEhSc3RjdFQ0ZWplN3ZvcDNKVDV0RG8wbXplSWRERUNjWUNpZVl6LXVTaXU0cjJ0dUhzM0VUakdreUxKOHRsZnBHR2lyTHIyb18wOFB6VV9aSm5r0gH4AUFVX3lxTE1IYzJBVjMwc3o4bnY5Nks3VGV4SEprcWt2SXFoTFdWWXduLXdBSGFJZzZ4aFlsbUdWb0dISDAzaVlsM3BXX1FmQlJ5anlwcnJDVjY3dXN3aUNDSzEyUmw2V2Q3OVQ0ZmdvakZBOExOTFV0UFpOWHVFMDVwQ0NKbkxselBUSWUtZ1Fjc216VGI4ZWZ5U3BTaVc4dkJMMmlqM1NSNEhFcGVXSWl3cmJSQW1ub3Y0dk1xblNSNnM1SmY5Sy1FZTROVE55ZUdIdmNpUXg2dUkzeE0yUmRrdWR4dE1XSFlWRDlyd3ZBay11U09pdFpWd3lSbGJy?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>A crucial all-party meeting convened in Tamil Nadu resulted in a unanimous resolution strongly opposing Karnataka&#x27;s proposed Mekedatu dam project across the Cauvery River. Leaders across political lines argued that the reservoir would severely compromise Tamil Nadu&#x27;s agricultural water supply. The participants agreed to dispatch a high-level all-party delegation to New Delhi to petition Prime Minister Narendra Modi for his direct intervention.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="India" data-slot="Morning" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Sheikh Hasina Bangladesh Return News Live: At least 10 killed in Bangladesh unrest as Hasina’s return attempt fails - The Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Indian Express</div>
+              <h2>Sheikh Hasina Bangladesh Return News Live: At least 10 killed in Bangladesh unrest as Hasina’s return attempt fails - The Indian Express</h2>
+              <p>Unrest escalated across Bangladesh following the failed return attempt of former Prime Minister Sheikh Hasina. At least ten people were reported killed in clashes between security forces and protesters, prompting neighboring India to advise its citizens in Bangladesh to restrict their movement and avoid protest sites.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_5.mp3" data-audio-title="Story #5: Sheikh Hasina Bangladesh Return News Live: At least 10 killed in Bangladesh unrest as Hasina’s return attempt fails - The Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOZzhlb1dScEhaOUdzNThoMXJaVVJ2aTdXSm9uOWltVXBUQlR5czI3eWpiaHZ3TE9HS0d0VG05RW9lWjFJajRuRlpNbzNzTDFodTN0ckU3UFlDNnA2T1NfU1FweGlkTFRpWjhzWnFkWnNJdHExNzlhZlJUcGtuN284WlVMcklOZ0ZIUWR1clBjem0zbmFTNW10U0tkYzVPV3RzX3MwaVRodVFuVFlsSnAybWloMGU5M2tGcG5rdWRn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>Violent clashes erupted across several cities in Bangladesh after former Prime Minister Sheikh Hasina&#x27;s attempt to re-enter the country failed. Official reports confirmed that at least ten people have lost their lives in the ensuing political unrest and street protests. In response to the worsening security situation, authorities in New Delhi advised Indian nationals currently residing in Bangladesh to strictly limit their movement and stay away from demonstration hotspots.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="India" data-slot="Morning" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Manipur: Several feared dead in reported ambush in Kamjong - EastMojo" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">EastMojo</div>
+              <h2>Manipur: Several feared dead in reported ambush in Kamjong - EastMojo</h2>
+              <p>Seven Nagas were gunned down in a suspected militant ambush targeting vehicles in Manipur&#x27;s Kamjong district. Police forces and state officials rushed to the remote area to launch a manhunt and restore order following the deadly attack.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_6.mp3" data-audio-title="Story #6: Manipur: Several feared dead in reported ambush in Kamjong - EastMojo" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3ZzRnVJY05Ea094cnZNWHd0eF9oQXJ2UVYzLVpzSGhvZDRtTV9vSHdKSUV0S24xN1VJb3RVckJQOVhpdEJKczNwR0VDdmstT1BObFpud0VDcDMtY1dxcG55UnM1VFRUYW1oekpOcVY0WFRwN2k5dzlLUDRyR0FvM1Y2Q3hESnhTeFFnODZqR1RUdk1xNDVzd0I1ZmpqalE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>Seven members of the Naga community were tragically killed in a suspected militant ambush targeting civilian vehicles in Manipur&#x27;s remote Kamjong district. State police officials confirmed the fatalities and reported that at least one other individual sustained serious injuries. Security forces have cordoned off the forested area to hunt down the perpetrators, while regional leaders condemned the brutal violence.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="India" data-slot="Morning" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘Blessing in disguise’: Opposition finds brief common cause in ‘anti-quota remarks’ - The Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Indian Express</div>
+              <h2>‘Blessing in disguise’: Opposition finds brief common cause in ‘anti-quota remarks’ - The Indian Express</h2>
+              <p>Opposition parties in Uttar Pradesh found rare common ground following controversial remarks made by a former MLA regarding the potential scrapping of constitutional reservations. The debate sparked intense political posturing ahead of the upcoming assembly elections as parties vied to protect social welfare protections.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_7.mp3" data-audio-title="Story #7: ‘Blessing in disguise’: Opposition finds brief common cause in ‘anti-quota remarks’ - The Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVVJWMGZqYXphdTNabE15UXEybjh5blN4Rm9VMy1LVTZDdVNsclBXRXowZHpudHBvZThaay04VnZhMVgxUzZQOTBNTWdjc0JQcjVQU1BnRUdlTzJIdTNSZzNuTG1tcTl2N29wcmZtbU9UYlBpbWVqVjd2a0gzNDBvOThXMHJBazM4UndNRTk5RUV4eXV0dmpqZUhiamF2cl9kaGQ1STFLNXB0NmoyanFpMFNLZWtwbXBxOEtmRnl5RWlVQXFXSXQ4ZDR3WmZtb0E5UHdObjBoSzdaTmdKcjZSUXlLZG9DSDRxenlwQVJuc9IB9gFBVV95cUxOendtck5LNlFvZFd4UlJGWHpETjc1QVRqSV92Tjd3ak5WeW1vbXhYaUZkWHN4QjludDVJUDBjUGh5cTFiYlVJZHRZcWJSQ09WUE1PRHhBUmdDR2FRZmotNmFjVGJWNEI2VW1rSGxrdDJJUC10QjNtT3hQbkJMcUJmcnE2d0xDTWhOMm1rSHJfeXRraTdSenhkWFFVai1VQ2lrVHJqOTlRZnpqR3lURUh3VXN6dlN0eHo3b1I2dE9nZUhXYl90NUQzX3Nic0pVX3VFOUpfOW9OeTV4WEJZLXVIMElZRVpjT3ZFb21GR2tQMGxQTUVMN1E?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>Opposition parties in Uttar Pradesh found unexpected common cause following controversial remarks made by a former legislator concerning the potential elimination of reservation quotas. Major political factions labeled the remarks a dangerous threat to constitutional safeguards, using the debate to rally supporters ahead of the upcoming two thousand twenty-seven state assembly elections. The issue has amplified political polarization across the state.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="India" data-slot="Morning" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="SP-Congress seat-sharing delays as both parties blame each other - The New Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The New Indian Express</div>
+              <h2>SP-Congress seat-sharing delays as both parties blame each other - The New Indian Express</h2>
+              <p>Seat-sharing negotiations between the Samajwadi Party and the Congress in Uttar Pradesh hit roadblocks as both parties traded blame over procedural delays and candidate list discrepancies. Samajwadi Party leaders urged Congress to submit a finalized list to resolve the impasse.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_8.mp3" data-audio-title="Story #8: SP-Congress seat-sharing delays as both parties blame each other - The New Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVJCY2xPZ1hwWkVDcVU2c3d5MmZpcmEwbVlVcWY1ZGNhU21McmF3TkpXblktWEF2WU12TXNJOGhIa2pGU25PaU9pTmhXcnlEWlhnOGZSVUJKNFNHQXY2SU1xcDY2UlJBaUtCeG9HaTJPY0RpZ0psOEl3MUNWTVlrdDd0WTZoa3hRVHNQZzM3andGMGwzUHNoRzVjWHBqdmF2V180MGNIT1VfYUZ5VVJlVFE3VW1raVRBYTE3bGQzQ3U0QkF5dFgwVjln0gHXAUFVX3lxTFA3VFhBMXNVTWhha0Q4S0hvMU1fcVdpTVlmYzJiaUp2YUJpcjEySDZRbGJhQ2IzOFFkeGY2VF9JVUZvcHBYcWJYTjBfR0FFaS1GX052VFVzUGJiTHVpZW9ZSkIxbnkwdGlWNXd2RFh6SXl3cXVaaXhKYlAyWUh5d0lQeWc4bk1XazlxOUN6aVpmRkpFWnh2YkhhakNUTHFOajFtblZMM3hVdVZ6WDdqLWswWXRMbDhQOW9vdWJnOS1fY1F1ZHdTY3VfajlBbk1CakZteS1iVmo0?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>Seat-sharing negotiations between the Samajwadi Party and the Congress for the Uttar Pradesh elections hit major hurdles as both camps traded accusations over delays and communication lapses. While the Samajwadi Party urged Congress to promptly submit its finalized candidate list, party leaders also addressed past friction. Both organizations face mounting pressure to finalize their electoral alliance before official nomination filing deadlines approach.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="Sports" data-slot="Morning" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Six cricketers returning home with trophy die in Andhra road accident - The News Minute" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · Sports</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The News Minute</div>
+              <h2>Six cricketers returning home with trophy die in Andhra road accident - The News Minute</h2>
+              <p>Six young cricketers from Karnataka who were returning home after winning a tournament met with a fatal road accident in Andhra Pradesh&#x27;s Kurnool district. Their vehicle collided with a parked lorry, plunging the winning village into deep mourning.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_9.mp3" data-audio-title="Story #9: Six cricketers returning home with trophy die in Andhra road accident - The News Minute" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUk1eGJPLUM0ek92Ykx0Tm54LTVnS3g4OFpoSlFETF9Db254Uk5USmtMTVU2WUdybWRlZkZoUlFIM09fV3lzdk9RNTFsSEZDQll5VXNrYzZxR2hWZjd4NHJ4ZmpsQ3d1dEZscFYwOVpoTUtDODh3QndfeGZFYUp2TjQ0WUxYY0ZxRkxTdENzODNVdTdUU1Z2dTcyb1FqVnlOd0VvYkFhdDVYb0t5WWF6Y1dnaWs?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>Tragedy struck an amateur cricket team when six young players from Karnataka returning home with a tournament victory trophy died in a horrific road accident in Andhra Pradesh&#x27;s Kurnool district. Their jeep rammed violently into a parked lorry on the highway. The local village, which had gathered to welcome the victorious team home, was plunged into profound shock and mourning following the devastating loss.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="World" data-slot="Morning" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Putin admits Russian missile entered Finland&#x27;s airspace, blames technical fault in call with Stubb - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Putin admits Russian missile entered Finland&#x27;s airspace, blames technical fault in call with Stubb - The Times of India</h2>
+              <p>Russian President Vladimir Putin acknowledged during a telephone conversation with Finnish President Alexander Stubb that a Russian cruise missile crossed into Finnish airspace. Putin attributed the intrusion to an unintentional technical fault, issuing a rare explanation to Helsinki.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_10.mp3" data-audio-title="Story #10: Putin admits Russian missile entered Finland&#x27;s airspace, blames technical fault in call with Stubb - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMigAJBVV95cUxQUkJNNG1MLU9MaUlCekl3R1pRZk52N1QzSno4UWxwSHl6dmJrUFBIZGZFWk9QbU5GZ044OHlBWGpITzFUdUdfVG1yOE50dWw1TlgxS0dSbkdaeEhGWnRzeUdMQVVXVV9YZWFIaXg3SDNTWkV2ZmFFQ0dNc0laeGkyRGlYN0RtU2Q2T0k2czNwRDVwZjFGQ09sOVZ1a2NSeEdadENWWnNOZGtrUDFraThRMjBzaFg2Tm9YTTR5NDZOaFlTUURXNHNncWI0OEpoRXFDR0p2OHVSOFZmX1pZMU9zRWJfd1lrZjUwMGQzU3RUZlVEZTV5VzV2UVAyWnlUYm540gGGAkFVX3lxTE0wdmtQTjd4aC01YmpjNXVIS2c3Zm1VemtCUTQ3S2p4bkZaeVRxTzhpUWUtMXNPNzJSdE5qUzUzVzVHYkNrQWtEZmhjek04aU5kdm1mN2dxQ3VtUWc0WktwblNZZ1N6M2UyM3NYcjVFcjU1N3hPaWR6c3RYTk12eFFBNTBmRGo2M3JncmNObEF4cWg1dW8tVGczZVZDSS0tWUQzZnJBdUxfaFVGTnZwQjdoUnVGd1JZWnJYYlEyVW4yOEowdUFjTGcwbGRZNk1Uc3ZFLW5wV01aYUhwYnB5M18wd3J2aENHSllaQjFFcE9SSEl4WkVXQ3NqUXo1VWs0aVF3SVFsX2c?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>Russian President Vladimir Putin admitted during a telephone call with Finnish President Alexander Stubb that a Russian cruise missile recently crossed into Finnish airspace. Putin characterized the cross-border breach as an unintentional incident caused by a technical fault, offering a rare direct explanation to Helsinki. Finnish officials acknowledged the conversation as regional security remains under heightened observation.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="World" data-slot="Morning" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Death toll in Israel’s genocidal war on Gaza rises to 75,000 - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Death toll in Israel’s genocidal war on Gaza rises to 75,000 - Al Jazeera</h2>
+              <p>The Palestinian death toll resulting from ongoing Israeli military operations in Gaza reached 75,000, according to data from Gaza&#x27;s Health Ministry. Continuous airstrikes and ground skirmishes continue to claim civilian lives across the enclave.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_11.mp3" data-audio-title="Story #11: Death toll in Israel’s genocidal war on Gaza rises to 75,000 - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGRkTEc1a0V1bk5peEZkWG5oY1hmWkFfOHBfM1Y3cG5ZTThMak9BWExaNEotdmdOcFFFV2JVQl9HRGhoazZKdmJlMEdSNGtybFZqUUVSeVp2MEYwWTJVRTZzRDlpNFI1RzVGcG50YlZmcXdkQjJaS0RMaTAyNjNmM0VIWVV5TE5JWVVyRXhZSlFnZzJfdTRVWkM5VUJzeTIteTV3QVlzejg2cFdOMEHSAbMBQVVfeXFMUDUzT1VibVY0YVgyNGFzM29LUk1fUlVFbzZHZDd5RkR0T0NURmw4aE1UNVRMVTdyTWtkQ1gzZXF6WDNvSWNHX0dZd2dsb0dTb2ZQS3FhVlZxTElUamRFdFh1YnlEVmQyTkd6Nk9ORjFsNDl5NXJJNzhUbWhvMmVWWU1vWGg2TjAwMHp1YTZfQ0M0aTJTZkpoWDEtUVdMQWktWFhlYzdiXzFibVZDNW1vWnp6TEk?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>The cumulative Palestinian death toll from the ongoing Israel-Hamas war in Gaza reached 75,000, according to official figures released by Gaza&#x27;s Health Ministry. Ongoing military strikes and localized ground clashes continue to claim civilian lives, including children, compounding an already severe humanitarian crisis across the besieged strip as international organizations call for an enduring ceasefire.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="World" data-slot="Morning" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion - The Hindu</h2>
+              <p>Taiwan&#x27;s government formally rejected reported remarks by U.S. President Donald Trump characterizing a Chinese military invasion as inevitable. Taipei emphasized its ongoing commitment to self-defense and democratic sovereignty in the face of persistent regional threats.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_12.mp3" data-audio-title="Story #12: Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWlBcEJSQ29IZUhBdHlFVFhrcEF3R3BKem5Id0VJQ1JoN1pZb0s3SExNUTBYdjF1QWtRTXlUckJ2ZHJJRkVQbTJTSFllNGNjYXhfZ2Y5elQtMzZ3RFV3UlR2S0pxR3Zfc1hRZkozM0EwRmlEMnVrU25BajRjQ0RScVdnMk9DdHNva0I3el92WHNxZW9Yd1dWN2dfejNHRDltckhMT1VKbVdxVkpMOEpjMUtvWjY3Q2ZyNDdlUXFrNkNJTDk3SE1DY2FhY1HSAdMBQVVfeXFMT255VFNFdGRRTzNURzN6ZG0xRDN6dkl2UHI0Y3pxd3R5eFJDZGhmWG93NnVSU0tBQm1VcGo2VS04Z2NyN3ZfTHlGOHltbUtCakluczNIVFBOS2t3by1hQVBXczdOaTE2VDBmTEFRbGk1WVFwdUttSjBZV2lscnlONS1QSDZacndFeTVQbUR6UzdaUmtXdnhPYXpGbUVESE5uei1vVWVnbFY0WF92ZWE5ZnduaHhlVlRtNXdXV0MyVno0TWdMTW40eXdYbmdySFBTYnprTQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>Taiwan&#x27;s government strongly rejected recent media reports quoting U.S. President Donald Trump as saying that a Chinese military invasion of the island is inevitable. Taipei officials reiterated their steadfast determination to maintain self-defense capabilities and democratic autonomy. The debate comes as Washington navigates delicate legislative battles regarding advanced semiconductor chip exports and broader security commitments in the Indo-Pacific region.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Business &amp; Trends" data-slot="Morning" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="End power struggle by January 15 or face action: Ultimatum to Tata Trusts - The Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · Business &amp; Trends</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Indian Express</div>
+              <h2>End power struggle by January 15 or face action: Ultimatum to Tata Trusts - The Indian Express</h2>
+              <p>The charity commissioner issued a strict ultimatum to Tata Trusts, demanding that trustees resolve their ongoing internal governance power struggle by January 15 or face regulatory intervention. The public dispute has raised concerns regarding the institutional legacy of the philanthropic organization.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_13.mp3" data-audio-title="Story #13: End power struggle by January 15 or face action: Ultimatum to Tata Trusts - The Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZjhra1VPVlZhSnhtbm1qNVZtRmQxZmxMcFhoSGxMeXNyNE4xMUh5eUdLVGJRSkJaYXVDX3hzUHRiUjdCaHNMYWc5dl9kYms3LVd1QUZabmI0bEo3TG9aUXlNaFJEV2toaHNTOFhzZDRydHpvb2hzdzVVYXJzZ1NWZWd0dV9KZFhtVkhCdDJsY1lnT0xtanZkNktLZmVlaVdfUkZscUxlclNkTDRUSnh4LUo4VDhlUk44RTZlQmltLVZOdHpvOHhLUjE1eVV0V05mVk01bWx3?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>The charity commissioner issued a definitive ultimatum to the leadership of Tata Trusts, directing them to resolve their internal power struggle and governance crisis by January 15 or face formal legal action. The ongoing friction within the philanthropic institution has sparked widespread concern among financial analysts and stakeholders regarding the future direction and stability of the iconic conglomerate&#x27;s charitable entities.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Wall Street ends lower as Cuba attack dampens risk appetite By Reuters - Investing.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Investing.com</div>
+              <h2>Wall Street ends lower as Cuba attack dampens risk appetite By Reuters - Investing.com</h2>
+              <p>Wall Street indices closed lower as sudden U.S. military strikes against Cuba dampened investor risk appetite and fueled geopolitical uncertainty. Asian markets experienced mixed sessions as traders assessed the potential fallout on global trade and commodity prices.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_14.mp3" data-audio-title="Story #14: Wall Street ends lower as Cuba attack dampens risk appetite By Reuters - Investing.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQLVl0VDRSNkwwUjlOaERxaG1TUkR1OEZTb0ZyS0FiYkZidlViMEtZMm9BS242SkFNOFhSUmZtLVBUY19mZmhQekUtVDl5SUo3VkpTQUx3TWZBNWZZcl9nUlpjN3c4bHF5S1BfWVM0djJKanVWalFaZ1FsVDVUWjF1TTBnWDBicHUxQzNHb08zOWpKaG9TYzAtT3cwaHE4a2M4bGlLYWlSQUtzT2RDZ0VPTE5nbUQ3b0drUkphWkFZWjEtR0pJ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>Wall Street indexes ended lower as unexpected U.S. military strikes against Cuba dampened investor risk appetite and heightened global geopolitical anxieties. While American equities retreated, Asian markets experienced cautious trading as investors evaluated potential economic spillover effects, fluctuating oil prices, and pending semiconductor curbs involving China.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Axis Bank detects cyber attack, becomes 11th financial institution hit in recent days - Telegraph India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Telegraph India</div>
+              <h2>Axis Bank detects cyber attack, becomes 11th financial institution hit in recent days - Telegraph India</h2>
+              <p>Axis Bank detected a cyber attack on its infrastructure, making it the eleventh financial institution in India to be targeted by malicious actors in recent days. Cybersecurity agencies and banking regulators are currently investigating the breaches to secure customer data.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_15.mp3" data-audio-title="Story #15: Axis Bank detects cyber attack, becomes 11th financial institution hit in recent days - Telegraph India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWkRza1NsV0NzMVlIekNqRm5lZjJxZFM1X2paempJclF2a1Vrd2F6UFBnQlNNX2RYWWVxUzJwVFlRZWxGRFoxTVAybHU3N0FvTHNETXhGZzVkZnJRcEdvZWFkRWxtQk9kczFySUtuSUgwalI0QWNOcm16bEs0c3dxUUR4cndXQ2RpcWRieGdBVjN0Zkd2bDFLMzY3OUhTekVabmV4MGZkbDAxYlRFNFF5OXBqWlhXbWkzRE13UW9tbDJEbWF4MThIZUFIMU04NEhwU1E?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>Axis Bank detected a sophisticated cyber attack on its digital infrastructure, becoming the eleventh Indian financial institution to be targeted by malicious actors in recent weeks. The persistent wave of cyber intrusions has prompted the Telangana Cyber Security Bureau and federal IT authorities to issue urgent security advisories to banks across the country, urging immediate system audits and stronger data safeguards.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="World" data-slot="Morning" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#16 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">BBC</div>
+              <h2>Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC</h2>
+              <p>A temporary Christmas truce between Russian and Ukrainian forces largely held along the frontline, though the Kremlin firmly resisted international calls to extend the ceasefire. Meanwhile, separate strikes in Kyiv and other regions caused localized blackouts.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_16.mp3" data-audio-title="Story #16: Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>A temporary Christmas truce agreed upon by Russian and Ukrainian military forces largely held across active frontlines, offering brief respite to soldiers and civilians alike. However, the Kremlin resisted mounting international pressure to extend the ceasefire duration. Concurrently, separate military strikes and infrastructure attacks in and around Kyiv caused renewed localized power blackouts.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="World" data-slot="Morning" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Focus on French Revolution: Trump hits back at Macron for opposing Cuba strikes - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#17 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>Focus on French Revolution: Trump hits back at Macron for opposing Cuba strikes - India Today</h2>
+              <p>U.S. President Donald Trump lashed out at French President Emmanuel Macron after Paris condemned the recent American military strikes on Cuba as a violation of international law. Trump retorted by telling Macron to focus on domestic issues tied to French history.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_17.mp3" data-audio-title="Story #17: Focus on French Revolution: Trump hits back at Macron for opposing Cuba strikes - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxORWZQaWxkNnJRUEJseUVFYTZUODR2N2FfVDEzazNPNkQ4MXhMV2V0U3YxR0RNSGF2WURxU2dtVDdKSGVHV2Q2OFVPV194YWtON0pFbkl5eWZ0bEdXemU5NTEzT3lKNllxSFB1VFU3VjFPVEY3am44WTl2Z1dMdEJJOE11bE4xREhFYWx4bmtUc2xfLVo0R21rMlk2a3NVeDJyMjVVU3hlZV9tRmtIdnFyWHZDWTFyRWVsVjIxUE5NVjZRTHFXX0FyY3BaNkNpWmFBbzA2b1RHeU9sdFMzTm5JcDVEXzZoeFh0TGdtekgtU3dNd3dj0gH6AUFVX3lxTFBnTEhnSXlTU3ZqREFRVDJFUnU2VkNHS2FSVVZOX1JJTkNhVVFkMlM4M1dmc2Y1VzJWeUJOMlAtZzVBSnB4enhtVFR6aE1HZWtpWW9jMmZRVy1YdDd1akhOZXhWYkdIWEM2dmRmS0Z4YmhXSG1RZWpMM0tKOVBfYUczRjMzbmtpRWVsQ3c2bDdHYzFrSkdwY1hDdlowWVllRC1ZTXRZOXJNUlZRaURNNWsySEZxMDNDUnV6R205V2pkUl9sRUo3RG9zNzcxWHZrNnNHMFpORGZDQ0JSYnE1OXlOZ3F6R1ZtN2FaUXNoVHI4WGxIREtzQ3B5OUE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>U.S. President Donald Trump sharply retorted to French President Emmanuel Macron after Paris officially criticized American airstrikes on Cuba as a direct violation of international law. Trump dismissed the French condemnation and told Macron to concentrate on domestic challenges reminiscent of the French Revolution. The diplomatic spat underscored deep policy divisions between Washington and European allies.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="World" data-slot="Morning" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Afghan foreign minister says Pakistan’s demands ‘unacceptable’ - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#18 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Afghan foreign minister says Pakistan’s demands ‘unacceptable’ - Al Jazeera</h2>
+              <p>Afghanistan&#x27;s foreign minister dismissed counter-terrorism demands from Pakistan as entirely unacceptable, complicating ongoing bilateral talks. Islamabad maintains that future diplomatic progress depends entirely on Kabul taking concrete action against militant groups operating near the border.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_18.mp3" data-audio-title="Story #18: Afghan foreign minister says Pakistan’s demands ‘unacceptable’ - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVJwbWVUX2JiMVlEN0hDUTJOWFhYSHE3SWRlbEthblhZRnlyLVprNGI3QUdPNi04MXZtTGlSRWhrUFU2OUJ0OTkycFFTY2pBR2VMcTFFUjJYS0hTLXdOaXNVN1pLeUVoYjdxTU1jUXNaVld4MTJsS09CQlZUM19odGk4MFYyUmloRFNsT2tEOUhSYUpHWm93NG5GM0dPcGZIbjQ00gGoAUFVX3lxTE8yY0lmZU9ZbU9yM0lTSGVBSmU0MDFCTmExbFFQNmJnQVM3TS1jN001VHBaeXBiNVFwVkJRck80RTY0NTctUWpxb3ljWTZ1LVAyaHlrbUE5VG9BUzFLejFzOUt5RWpURHRaRXhZSGpFTnFrdXVMMEM5REt3QzBwcDM3LWcyOTJka2xmdWFFSlQ2anFOVVNURnlEdVNRVUFPQTVHVVJWTkdIMQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>Afghanistan&#x27;s foreign minister publicly dismissed counter-terrorism demands issued by Pakistan as completely unacceptable, further straining fragile cross-border relations. Islamabad insists that any future bilateral negotiations depend entirely on Kabul taking aggressive and verifiable steps against militant networks operating within Afghan territory. The diplomatic standoff leaves regional stability in a delicate balance.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="World" data-slot="Morning" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Maduro’s capture, Iran strikes, Cuba attack: 8 countries where Trump ordered US military strikes this... - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#19 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>Maduro’s capture, Iran strikes, Cuba attack: 8 countries where Trump ordered US military strikes this... - Moneycontrol.com</h2>
+              <p>Recent military strikes authorized by U.S. President Donald Trump against Cuba have added to an expanding list of foreign interventions. Analysts noted that military actions and operations have now spanned across eight different countries globally during his current political tenure.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-29/story_19.mp3" data-audio-title="Story #19: Maduro’s capture, Iran strikes, Cuba attack: 8 countries where Trump ordered US military strikes this... - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-19')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMjJqMFViMGxQRVJJUkFpRDV0aERJU0R5d1FvMEFVekZKQzMzRXlyOWE4UzVVMnhyVGlYb2g4UFp1SDY3NDdjbXRlc1dRUFV1T19Jb3lpT2xMY0lEd1JCX3RmSG1iRFBQb2t2eF9fZDFXSHZudGctU2RXZ1VYbmtZbUdUOHRqMlRYUHNUWDM2YmtNVkdycTE4N3V0emVBSGNacS02MFNDQjY5VnZFckktdzJtcEJSc2RVdXkzYkx2U2RFdF8wOUkwZWJZRUlmSzlQRzh5Q2p0X0N0RlljSkdGOWZzclVUUEtfYmc1ZHRvdEt5Z9IB9wFBVV95cUxPQ0dycDlvNGMtYjF6LU1XNi1xV2JsbXlXa0FoRXg0cVNuMl9nU09WNVVybnVzdWFrVFQ2SXREUk9VeDdfVE0wWWlPUUlMZ3JnOW1pbTNaVlJpTWxweEdrVkw1VmJJTEVaU3lRMW1Iclg0Tk1DdWdtV3VROENqSlAtV05XYW9FSGZ1ZC12RVJYbk5sV1c0dDhvVnpYdkIxOW1rNTYwMTk2R2U5d1dxN0FicjJQYUp3S2VpX0c2OXItY2tpSmRXTnM2V3NxYUVMM2NOOHNIY2x1Zm1WSXJId1V4b3kyU3BGZXBHWFloWjZFZjRlamZhN0VV?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden>Following recent military strikes authorized by U.S. President Donald Trump against Cuba, foreign policy analysts have compiled a sweeping overview of active American military interventions. Over the course of his administration, targeted operations and strikes have been executed across eight different countries, ranging from Latin America to the Middle East, sparking intense global debates regarding sovereignty and international law.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Morning", "category": "Hot Topic", "headline": "Sheikh Hasina cleared Indian immigration on her own passport - The Hindu", "newsletter_summary": "Former Bangladeshi Prime Minister Sheikh Hasina cleared Indian immigration in Calcutta using her own passport after her bid to return to Bangladesh failed. The attempted return sparked fresh unrest in Dhaka, resulting in at least ten deaths and mounting fears of deeper turmoil among Bangladeshi nationals residing in West Bengal.", "deep_dive_audio_script": "Former Bangladeshi Prime Minister Sheikh Hasina successfully cleared Indian immigration in Calcutta using her personal passport following her failed attempt to return to Bangladesh. Her aborted homecoming attempt triggered violent protests and unrest in Dhaka, leaving at least ten people dead and causing deep anxiety among Bangladeshi nationals living in West Bengal. Local authorities and security forces remain on high alert as regional leaders monitor the evolving diplomatic and humanitarian situation closely.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1AxeU9mNDVsUjNTVEppMEk0Mnc4MHc2Q05OMldDSEo4WlhFZ2F4TV9LY1VrbmZ0ZDhYZjcyaURENUlScTFEMTFzVHNnLWY2ckQ5MEl0ZUI4cGUzUmQ4X204aUdwRmJTeDlvdTViOXVhRUhlSDJ0T2pWTU5hWVJRaWdJUi1Ccmxrd2lNakM3TFZGZlBHNThrODdzQ2tGQnNhQTBtamV4S1hBdEJZTFRhV2hCYlFlc3YxWC1v0gHCAUFVX3lxTE43SWYzV01FRHVnUUJsN2EyUkZfRUcyOEVVay1Fa29rbVlCd3M2cUFNR3padmNYa2x0dnJzdmpVVEJ0dXhUcGJTbnBBaUpWRTZhSlIwM2NWU0pDUzVBUEtHbkRBZDR1WmFseUtVVHUwSEtwTUF0bWlLa0c5TEpkekp6eFNsbWtoV2hCNlhsM1Vrbnl0VDBzX00xVHIzN1lyQWhsRkJ6M2hzbm1wVkpmYm5BNmE5TEp0c2xVSnVQVHk1M2ZB?oc=5", "image_url": null}, {"id": 2, "slot": "Morning", "category": "World", "headline": "U.S. strikes Cuba LIVE updates: Cuban President says island 'will never attack the U.S.' - The Hindu", "newsletter_summary": "Following United States airstrikes, Cuban President Miguel Diaz-Canel stated that the island nation will never attack the U.S. President Trump defended the military action by asserting that Cuba poses a direct threat due to its military assets, drawing international scrutiny and protests in Havana.", "deep_dive_audio_script": "Following sudden United States airstrikes, Cuban President Miguel Diaz-Canel firmly declared that his island nation will never attack the United States. President Donald Trump defended the military intervention by claiming that Cuba's weapons and drone capabilities constitute a direct threat to American security. The airstrikes have sparked thousands of protests in Havana and triggered widespread diplomatic reactions across Latin America and Europe.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRV9aalJxNmY5MjFEQjI2c2dqNlVIYW1NZ0xuZ2xxNkYxSzRGX2ExR1pjdUVfSEF5V2F4bnVCRExGN0E3Si1RNllUZWRTZk50ZTVOdnVMMER4a0J1U19VZDF5Q0VRanY1MWtrUVRTRlZtMUQ4UEZmZWQ1Q2VwM05wZl9RNlpFSVRSbkJ0TGNSV1VWMmZqSHptdW5OQlNMRWw1WXhad2JaSVhVOXU0djB4c1RwVklYcGV4aG5uVmdXUQ?oc=5", "image_url": null}, {"id": 3, "slot": "Morning", "category": "India", "headline": "Snowfall brings life to a halt in Indian-controlled Kashmir - AP News", "newsletter_summary": "Heavy snowfall paralyzed daily life across Indian-controlled Kashmir, cutting off numerous remote parts of the Valley and stranding tourists. Local residents opened their homes and mosques to help affected travelers, while devastating avalanches in Gurez resulted in eleven deaths and seven missing persons.", "deep_dive_audio_script": "Unprecedented heavy snowfall brought daily life to a complete halt across Indian-controlled Kashmir, cutting off vital transit routes and stranding numerous tourists in Srinagar and surrounding areas. In a heartwarming display of community solidarity, local residents and mosques opened their doors to shelter stranded visitors. However, tragic avalanches struck the Gurez sector, claiming eleven lives and leaving seven people missing as rescue teams struggled against harsh weather.", "source_name": "AP News", "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5", "image_url": null}, {"id": 4, "slot": "Morning", "category": "Chennai & Bengaluru", "headline": "Tamil Nadu all-party meet unanimously opposes Mekedatu dam, to seek PM Modi’s intervention - The New Indian Express", "newsletter_summary": "An all-party meeting convened in Tamil Nadu unanimously adopted a resolution opposing the construction of the Mekedatu balancing reservoir by Karnataka. Political leaders resolved to send a delegation to New Delhi to seek Prime Minister Narendra Modi's urgent intervention in protecting the state's water rights.", "deep_dive_audio_script": "A crucial all-party meeting convened in Tamil Nadu resulted in a unanimous resolution strongly opposing Karnataka's proposed Mekedatu dam project across the Cauvery River. Leaders across political lines argued that the reservoir would severely compromise Tamil Nadu's agricultural water supply. The participants agreed to dispatch a high-level all-party delegation to New Delhi to petition Prime Minister Narendra Modi for his direct intervention.", "source_name": "The New Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNamJLbm8wSHg3TzFsRzRLRjlVNC00RXpFd0cxaUZ3a3V1dVNWcFdINmlGczVHUjJKdWhvNUp3Q2hXVFMwZDlPT2VNTnpVZ2htSldUMXlzdlJod3ZRcmEwRWNXRFFVZTBuakNNWF9ET01DUG5HSjhJN20yZ01BU0xNQ1hjSDJkdU5MTFd5aXhQd2VXNUkxZGhZVEhSc3RjdFQ0ZWplN3ZvcDNKVDV0RG8wbXplSWRERUNjWUNpZVl6LXVTaXU0cjJ0dUhzM0VUakdreUxKOHRsZnBHR2lyTHIyb18wOFB6VV9aSm5r0gH4AUFVX3lxTE1IYzJBVjMwc3o4bnY5Nks3VGV4SEprcWt2SXFoTFdWWXduLXdBSGFJZzZ4aFlsbUdWb0dISDAzaVlsM3BXX1FmQlJ5anlwcnJDVjY3dXN3aUNDSzEyUmw2V2Q3OVQ0ZmdvakZBOExOTFV0UFpOWHVFMDVwQ0NKbkxselBUSWUtZ1Fjc216VGI4ZWZ5U3BTaVc4dkJMMmlqM1NSNEhFcGVXSWl3cmJSQW1ub3Y0dk1xblNSNnM1SmY5Sy1FZTROVE55ZUdIdmNpUXg2dUkzeE0yUmRrdWR4dE1XSFlWRDlyd3ZBay11U09pdFpWd3lSbGJy?oc=5", "image_url": null}, {"id": 5, "slot": "Morning", "category": "India", "headline": "Sheikh Hasina Bangladesh Return News Live: At least 10 killed in Bangladesh unrest as Hasina’s return attempt fails - The Indian Express", "newsletter_summary": "Unrest escalated across Bangladesh following the failed return attempt of former Prime Minister Sheikh Hasina. At least ten people were reported killed in clashes between security forces and protesters, prompting neighboring India to advise its citizens in Bangladesh to restrict their movement and avoid protest sites.", "deep_dive_audio_script": "Violent clashes erupted across several cities in Bangladesh after former Prime Minister Sheikh Hasina's attempt to re-enter the country failed. Official reports confirmed that at least ten people have lost their lives in the ensuing political unrest and street protests. In response to the worsening security situation, authorities in New Delhi advised Indian nationals currently residing in Bangladesh to strictly limit their movement and stay away from demonstration hotspots.", "source_name": "The Indian Express", "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZzhlb1dScEhaOUdzNThoMXJaVVJ2aTdXSm9uOWltVXBUQlR5czI3eWpiaHZ3TE9HS0d0VG05RW9lWjFJajRuRlpNbzNzTDFodTN0ckU3UFlDNnA2T1NfU1FweGlkTFRpWjhzWnFkWnNJdHExNzlhZlJUcGtuN284WlVMcklOZ0ZIUWR1clBjem0zbmFTNW10U0tkYzVPV3RzX3MwaVRodVFuVFlsSnAybWloMGU5M2tGcG5rdWRn?oc=5", "image_url": null}, {"id": 6, "slot": "Morning", "category": "India", "headline": "Manipur: Several feared dead in reported ambush in Kamjong - EastMojo", "newsletter_summary": "Seven Nagas were gunned down in a suspected militant ambush targeting vehicles in Manipur's Kamjong district. Police forces and state officials rushed to the remote area to launch a manhunt and restore order following the deadly attack.", "deep_dive_audio_script": "Seven members of the Naga community were tragically killed in a suspected militant ambush targeting civilian vehicles in Manipur's remote Kamjong district. State police officials confirmed the fatalities and reported that at least one other individual sustained serious injuries. Security forces have cordoned off the forested area to hunt down the perpetrators, while regional leaders condemned the brutal violence.", "source_name": "EastMojo", "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3ZzRnVJY05Ea094cnZNWHd0eF9oQXJ2UVYzLVpzSGhvZDRtTV9vSHdKSUV0S24xN1VJb3RVckJQOVhpdEJKczNwR0VDdmstT1BObFpud0VDcDMtY1dxcG55UnM1VFRUYW1oekpOcVY0WFRwN2k5dzlLUDRyR0FvM1Y2Q3hESnhTeFFnODZqR1RUdk1xNDVzd0I1ZmpqalE?oc=5", "image_url": null}, {"id": 7, "slot": "Morning", "category": "India", "headline": "‘Blessing in disguise’: Opposition finds brief common cause in ‘anti-quota remarks’ - The Indian Express", "newsletter_summary": "Opposition parties in Uttar Pradesh found rare common ground following controversial remarks made by a former MLA regarding the potential scrapping of constitutional reservations. The debate sparked intense political posturing ahead of the upcoming assembly elections as parties vied to protect social welfare protections.", "deep_dive_audio_script": "Opposition parties in Uttar Pradesh found unexpected common cause following controversial remarks made by a former legislator concerning the potential elimination of reservation quotas. Major political factions labeled the remarks a dangerous threat to constitutional safeguards, using the debate to rally supporters ahead of the upcoming two thousand twenty-seven state assembly elections. The issue has amplified political polarization across the state.", "source_name": "The Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVVJWMGZqYXphdTNabE15UXEybjh5blN4Rm9VMy1LVTZDdVNsclBXRXowZHpudHBvZThaay04VnZhMVgxUzZQOTBNTWdjc0JQcjVQU1BnRUdlTzJIdTNSZzNuTG1tcTl2N29wcmZtbU9UYlBpbWVqVjd2a0gzNDBvOThXMHJBazM4UndNRTk5RUV4eXV0dmpqZUhiamF2cl9kaGQ1STFLNXB0NmoyanFpMFNLZWtwbXBxOEtmRnl5RWlVQXFXSXQ4ZDR3WmZtb0E5UHdObjBoSzdaTmdKcjZSUXlLZG9DSDRxenlwQVJuc9IB9gFBVV95cUxOendtck5LNlFvZFd4UlJGWHpETjc1QVRqSV92Tjd3ak5WeW1vbXhYaUZkWHN4QjludDVJUDBjUGh5cTFiYlVJZHRZcWJSQ09WUE1PRHhBUmdDR2FRZmotNmFjVGJWNEI2VW1rSGxrdDJJUC10QjNtT3hQbkJMcUJmcnE2d0xDTWhOMm1rSHJfeXRraTdSenhkWFFVai1VQ2lrVHJqOTlRZnpqR3lURUh3VXN6dlN0eHo3b1I2dE9nZUhXYl90NUQzX3Nic0pVX3VFOUpfOW9OeTV4WEJZLXVIMElZRVpjT3ZFb21GR2tQMGxQTUVMN1E?oc=5", "image_url": null}, {"id": 8, "slot": "Morning", "category": "India", "headline": "SP-Congress seat-sharing delays as both parties blame each other - The New Indian Express", "newsletter_summary": "Seat-sharing negotiations between the Samajwadi Party and the Congress in Uttar Pradesh hit roadblocks as both parties traded blame over procedural delays and candidate list discrepancies. Samajwadi Party leaders urged Congress to submit a finalized list to resolve the impasse.", "deep_dive_audio_script": "Seat-sharing negotiations between the Samajwadi Party and the Congress for the Uttar Pradesh elections hit major hurdles as both camps traded accusations over delays and communication lapses. While the Samajwadi Party urged Congress to promptly submit its finalized candidate list, party leaders also addressed past friction. Both organizations face mounting pressure to finalize their electoral alliance before official nomination filing deadlines approach.", "source_name": "The New Indian Express", "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVJCY2xPZ1hwWkVDcVU2c3d5MmZpcmEwbVlVcWY1ZGNhU21McmF3TkpXblktWEF2WU12TXNJOGhIa2pGU25PaU9pTmhXcnlEWlhnOGZSVUJKNFNHQXY2SU1xcDY2UlJBaUtCeG9HaTJPY0RpZ0psOEl3MUNWTVlrdDd0WTZoa3hRVHNQZzM3andGMGwzUHNoRzVjWHBqdmF2V180MGNIT1VfYUZ5VVJlVFE3VW1raVRBYTE3bGQzQ3U0QkF5dFgwVjln0gHXAUFVX3lxTFA3VFhBMXNVTWhha0Q4S0hvMU1fcVdpTVlmYzJiaUp2YUJpcjEySDZRbGJhQ2IzOFFkeGY2VF9JVUZvcHBYcWJYTjBfR0FFaS1GX052VFVzUGJiTHVpZW9ZSkIxbnkwdGlWNXd2RFh6SXl3cXVaaXhKYlAyWUh5d0lQeWc4bk1XazlxOUN6aVpmRkpFWnh2YkhhakNUTHFOajFtblZMM3hVdVZ6WDdqLWswWXRMbDhQOW9vdWJnOS1fY1F1ZHdTY3VfajlBbk1CakZteS1iVmo0?oc=5", "image_url": null}, {"id": 9, "slot": "Morning", "category": "Sports", "headline": "Six cricketers returning home with trophy die in Andhra road accident - The News Minute", "newsletter_summary": "Six young cricketers from Karnataka who were returning home after winning a tournament met with a fatal road accident in Andhra Pradesh's Kurnool district. Their vehicle collided with a parked lorry, plunging the winning village into deep mourning.", "deep_dive_audio_script": "Tragedy struck an amateur cricket team when six young players from Karnataka returning home with a tournament victory trophy died in a horrific road accident in Andhra Pradesh's Kurnool district. Their jeep rammed violently into a parked lorry on the highway. The local village, which had gathered to welcome the victorious team home, was plunged into profound shock and mourning following the devastating loss.", "source_name": "The News Minute", "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUk1eGJPLUM0ek92Ykx0Tm54LTVnS3g4OFpoSlFETF9Db254Uk5USmtMTVU2WUdybWRlZkZoUlFIM09fV3lzdk9RNTFsSEZDQll5VXNrYzZxR2hWZjd4NHJ4ZmpsQ3d1dEZscFYwOVpoTUtDODh3QndfeGZFYUp2TjQ0WUxYY0ZxRkxTdENzODNVdTdUU1Z2dTcyb1FqVnlOd0VvYkFhdDVYb0t5WWF6Y1dnaWs?oc=5", "image_url": null}, {"id": 10, "slot": "Morning", "category": "World", "headline": "Putin admits Russian missile entered Finland's airspace, blames technical fault in call with Stubb - The Times of India", "newsletter_summary": "Russian President Vladimir Putin acknowledged during a telephone conversation with Finnish President Alexander Stubb that a Russian cruise missile crossed into Finnish airspace. Putin attributed the intrusion to an unintentional technical fault, issuing a rare explanation to Helsinki.", "deep_dive_audio_script": "Russian President Vladimir Putin admitted during a telephone call with Finnish President Alexander Stubb that a Russian cruise missile recently crossed into Finnish airspace. Putin characterized the cross-border breach as an unintentional incident caused by a technical fault, offering a rare direct explanation to Helsinki. Finnish officials acknowledged the conversation as regional security remains under heightened observation.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUkJNNG1MLU9MaUlCekl3R1pRZk52N1QzSno4UWxwSHl6dmJrUFBIZGZFWk9QbU5GZ044OHlBWGpITzFUdUdfVG1yOE50dWw1TlgxS0dSbkdaeEhGWnRzeUdMQVVXVV9YZWFIaXg3SDNTWkV2ZmFFQ0dNc0laeGkyRGlYN0RtU2Q2T0k2czNwRDVwZjFGQ09sOVZ1a2NSeEdadENWWnNOZGtrUDFraThRMjBzaFg2Tm9YTTR5NDZOaFlTUURXNHNncWI0OEpoRXFDR0p2OHVSOFZmX1pZMU9zRWJfd1lrZjUwMGQzU3RUZlVEZTV5VzV2UVAyWnlUYm540gGGAkFVX3lxTE0wdmtQTjd4aC01YmpjNXVIS2c3Zm1VemtCUTQ3S2p4bkZaeVRxTzhpUWUtMXNPNzJSdE5qUzUzVzVHYkNrQWtEZmhjek04aU5kdm1mN2dxQ3VtUWc0WktwblNZZ1N6M2UyM3NYcjVFcjU1N3hPaWR6c3RYTk12eFFBNTBmRGo2M3JncmNObEF4cWg1dW8tVGczZVZDSS0tWUQzZnJBdUxfaFVGTnZwQjdoUnVGd1JZWnJYYlEyVW4yOEowdUFjTGcwbGRZNk1Uc3ZFLW5wV01aYUhwYnB5M18wd3J2aENHSllaQjFFcE9SSEl4WkVXQ3NqUXo1VWs0aVF3SVFsX2c?oc=5", "image_url": null}, {"id": 11, "slot": "Morning", "category": "World", "headline": "Death toll in Israel’s genocidal war on Gaza rises to 75,000 - Al Jazeera", "newsletter_summary": "The Palestinian death toll resulting from ongoing Israeli military operations in Gaza reached 75,000, according to data from Gaza's Health Ministry. Continuous airstrikes and ground skirmishes continue to claim civilian lives across the enclave.", "deep_dive_audio_script": "The cumulative Palestinian death toll from the ongoing Israel-Hamas war in Gaza reached 75,000, according to official figures released by Gaza's Health Ministry. Ongoing military strikes and localized ground clashes continue to claim civilian lives, including children, compounding an already severe humanitarian crisis across the besieged strip as international organizations call for an enduring ceasefire.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGRkTEc1a0V1bk5peEZkWG5oY1hmWkFfOHBfM1Y3cG5ZTThMak9BWExaNEotdmdOcFFFV2JVQl9HRGhoazZKdmJlMEdSNGtybFZqUUVSeVp2MEYwWTJVRTZzRDlpNFI1RzVGcG50YlZmcXdkQjJaS0RMaTAyNjNmM0VIWVV5TE5JWVVyRXhZSlFnZzJfdTRVWkM5VUJzeTIteTV3QVlzejg2cFdOMEHSAbMBQVVfeXFMUDUzT1VibVY0YVgyNGFzM29LUk1fUlVFbzZHZDd5RkR0T0NURmw4aE1UNVRMVTdyTWtkQ1gzZXF6WDNvSWNHX0dZd2dsb0dTb2ZQS3FhVlZxTElUamRFdFh1YnlEVmQyTkd6Nk9ORjFsNDl5NXJJNzhUbWhvMmVWWU1vWGg2TjAwMHp1YTZfQ0M0aTJTZkpoWDEtUVdMQWktWFhlYzdiXzFibVZDNW1vWnp6TEk?oc=5", "image_url": null}, {"id": 12, "slot": "Morning", "category": "World", "headline": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion - The Hindu", "newsletter_summary": "Taiwan's government formally rejected reported remarks by U.S. President Donald Trump characterizing a Chinese military invasion as inevitable. Taipei emphasized its ongoing commitment to self-defense and democratic sovereignty in the face of persistent regional threats.", "deep_dive_audio_script": "Taiwan's government strongly rejected recent media reports quoting U.S. President Donald Trump as saying that a Chinese military invasion of the island is inevitable. Taipei officials reiterated their steadfast determination to maintain self-defense capabilities and democratic autonomy. The debate comes as Washington navigates delicate legislative battles regarding advanced semiconductor chip exports and broader security commitments in the Indo-Pacific region.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWlBcEJSQ29IZUhBdHlFVFhrcEF3R3BKem5Id0VJQ1JoN1pZb0s3SExNUTBYdjF1QWtRTXlUckJ2ZHJJRkVQbTJTSFllNGNjYXhfZ2Y5elQtMzZ3RFV3UlR2S0pxR3Zfc1hRZkozM0EwRmlEMnVrU25BajRjQ0RScVdnMk9DdHNva0I3el92WHNxZW9Yd1dWN2dfejNHRDltckhMT1VKbVdxVkpMOEpjMUtvWjY3Q2ZyNDdlUXFrNkNJTDk3SE1DY2FhY1HSAdMBQVVfeXFMT255VFNFdGRRTzNURzN6ZG0xRDN6dkl2UHI0Y3pxd3R5eFJDZGhmWG93NnVSU0tBQm1VcGo2VS04Z2NyN3ZfTHlGOHltbUtCakluczNIVFBOS2t3by1hQVBXczdOaTE2VDBmTEFRbGk1WVFwdUttSjBZV2lscnlONS1QSDZacndFeTVQbUR6UzdaUmtXdnhPYXpGbUVESE5uei1vVWVnbFY0WF92ZWE5ZnduaHhlVlRtNXdXV0MyVno0TWdMTW40eXdYbmdySFBTYnprTQ?oc=5", "image_url": null}, {"id": 13, "slot": "Morning", "category": "Business & Trends", "headline": "End power struggle by January 15 or face action: Ultimatum to Tata Trusts - The Indian Express", "newsletter_summary": "The charity commissioner issued a strict ultimatum to Tata Trusts, demanding that trustees resolve their ongoing internal governance power struggle by January 15 or face regulatory intervention. The public dispute has raised concerns regarding the institutional legacy of the philanthropic organization.", "deep_dive_audio_script": "The charity commissioner issued a definitive ultimatum to the leadership of Tata Trusts, directing them to resolve their internal power struggle and governance crisis by January 15 or face formal legal action. The ongoing friction within the philanthropic institution has sparked widespread concern among financial analysts and stakeholders regarding the future direction and stability of the iconic conglomerate's charitable entities.", "source_name": "The Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZjhra1VPVlZhSnhtbm1qNVZtRmQxZmxMcFhoSGxMeXNyNE4xMUh5eUdLVGJRSkJaYXVDX3hzUHRiUjdCaHNMYWc5dl9kYms3LVd1QUZabmI0bEo3TG9aUXlNaFJEV2toaHNTOFhzZDRydHpvb2hzdzVVYXJzZ1NWZWd0dV9KZFhtVkhCdDJsY1lnT0xtanZkNktLZmVlaVdfUkZscUxlclNkTDRUSnh4LUo4VDhlUk44RTZlQmltLVZOdHpvOHhLUjE1eVV0V05mVk01bWx3?oc=5", "image_url": null}, {"id": 14, "slot": "Morning", "category": "Finance & Markets", "headline": "Wall Street ends lower as Cuba attack dampens risk appetite By Reuters - Investing.com", "newsletter_summary": "Wall Street indices closed lower as sudden U.S. military strikes against Cuba dampened investor risk appetite and fueled geopolitical uncertainty. Asian markets experienced mixed sessions as traders assessed the potential fallout on global trade and commodity prices.", "deep_dive_audio_script": "Wall Street indexes ended lower as unexpected U.S. military strikes against Cuba dampened investor risk appetite and heightened global geopolitical anxieties. While American equities retreated, Asian markets experienced cautious trading as investors evaluated potential economic spillover effects, fluctuating oil prices, and pending semiconductor curbs involving China.", "source_name": "Investing.com", "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLVl0VDRSNkwwUjlOaERxaG1TUkR1OEZTb0ZyS0FiYkZidlViMEtZMm9BS242SkFNOFhSUmZtLVBUY19mZmhQekUtVDl5SUo3VkpTQUx3TWZBNWZZcl9nUlpjN3c4bHF5S1BfWVM0djJKanVWalFaZ1FsVDVUWjF1TTBnWDBicHUxQzNHb08zOWpKaG9TYzAtT3cwaHE4a2M4bGlLYWlSQUtzT2RDZ0VPTE5nbUQ3b0drUkphWkFZWjEtR0pJ?oc=5", "image_url": null}, {"id": 15, "slot": "Morning", "category": "Tech & AI", "headline": "Axis Bank detects cyber attack, becomes 11th financial institution hit in recent days - Telegraph India", "newsletter_summary": "Axis Bank detected a cyber attack on its infrastructure, making it the eleventh financial institution in India to be targeted by malicious actors in recent days. Cybersecurity agencies and banking regulators are currently investigating the breaches to secure customer data.", "deep_dive_audio_script": "Axis Bank detected a sophisticated cyber attack on its digital infrastructure, becoming the eleventh Indian financial institution to be targeted by malicious actors in recent weeks. The persistent wave of cyber intrusions has prompted the Telangana Cyber Security Bureau and federal IT authorities to issue urgent security advisories to banks across the country, urging immediate system audits and stronger data safeguards.", "source_name": "Telegraph India", "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWkRza1NsV0NzMVlIekNqRm5lZjJxZFM1X2paempJclF2a1Vrd2F6UFBnQlNNX2RYWWVxUzJwVFlRZWxGRFoxTVAybHU3N0FvTHNETXhGZzVkZnJRcEdvZWFkRWxtQk9kczFySUtuSUgwalI0QWNOcm16bEs0c3dxUUR4cndXQ2RpcWRieGdBVjN0Zkd2bDFLMzY3OUhTekVabmV4MGZkbDAxYlRFNFF5OXBqWlhXbWkzRE13UW9tbDJEbWF4MThIZUFIMU04NEhwU1E?oc=5", "image_url": null}, {"id": 16, "slot": "Morning", "category": "World", "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it - BBC", "newsletter_summary": "A temporary Christmas truce between Russian and Ukrainian forces largely held along the frontline, though the Kremlin firmly resisted international calls to extend the ceasefire. Meanwhile, separate strikes in Kyiv and other regions caused localized blackouts.", "deep_dive_audio_script": "A temporary Christmas truce agreed upon by Russian and Ukrainian military forces largely held across active frontlines, offering brief respite to soldiers and civilians alike. However, the Kremlin resisted mounting international pressure to extend the ceasefire duration. Concurrently, separate military strikes and infrastructure attacks in and around Kyiv caused renewed localized power blackouts.", "source_name": "BBC", "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5", "image_url": null}, {"id": 17, "slot": "Morning", "category": "World", "headline": "Focus on French Revolution: Trump hits back at Macron for opposing Cuba strikes - India Today", "newsletter_summary": "U.S. President Donald Trump lashed out at French President Emmanuel Macron after Paris condemned the recent American military strikes on Cuba as a violation of international law. Trump retorted by telling Macron to focus on domestic issues tied to French history.", "deep_dive_audio_script": "U.S. President Donald Trump sharply retorted to French President Emmanuel Macron after Paris officially criticized American airstrikes on Cuba as a direct violation of international law. Trump dismissed the French condemnation and told Macron to concentrate on domestic challenges reminiscent of the French Revolution. The diplomatic spat underscored deep policy divisions between Washington and European allies.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORWZQaWxkNnJRUEJseUVFYTZUODR2N2FfVDEzazNPNkQ4MXhMV2V0U3YxR0RNSGF2WURxU2dtVDdKSGVHV2Q2OFVPV194YWtON0pFbkl5eWZ0bEdXemU5NTEzT3lKNllxSFB1VFU3VjFPVEY3am44WTl2Z1dMdEJJOE11bE4xREhFYWx4bmtUc2xfLVo0R21rMlk2a3NVeDJyMjVVU3hlZV9tRmtIdnFyWHZDWTFyRWVsVjIxUE5NVjZRTHFXX0FyY3BaNkNpWmFBbzA2b1RHeU9sdFMzTm5JcDVEXzZoeFh0TGdtekgtU3dNd3dj0gH6AUFVX3lxTFBnTEhnSXlTU3ZqREFRVDJFUnU2VkNHS2FSVVZOX1JJTkNhVVFkMlM4M1dmc2Y1VzJWeUJOMlAtZzVBSnB4enhtVFR6aE1HZWtpWW9jMmZRVy1YdDd1akhOZXhWYkdIWEM2dmRmS0Z4YmhXSG1RZWpMM0tKOVBfYUczRjMzbmtpRWVsQ3c2bDdHYzFrSkdwY1hDdlowWVllRC1ZTXRZOXJNUlZRaURNNWsySEZxMDNDUnV6R205V2pkUl9sRUo3RG9zNzcxWHZrNnNHMFpORGZDQ0JSYnE1OXlOZ3F6R1ZtN2FaUXNoVHI4WGxIREtzQ3B5OUE?oc=5", "image_url": null}, {"id": 18, "slot": "Morning", "category": "World", "headline": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’ - Al Jazeera", "newsletter_summary": "Afghanistan's foreign minister dismissed counter-terrorism demands from Pakistan as entirely unacceptable, complicating ongoing bilateral talks. Islamabad maintains that future diplomatic progress depends entirely on Kabul taking concrete action against militant groups operating near the border.", "deep_dive_audio_script": "Afghanistan's foreign minister publicly dismissed counter-terrorism demands issued by Pakistan as completely unacceptable, further straining fragile cross-border relations. Islamabad insists that any future bilateral negotiations depend entirely on Kabul taking aggressive and verifiable steps against militant networks operating within Afghan territory. The diplomatic standoff leaves regional stability in a delicate balance.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVJwbWVUX2JiMVlEN0hDUTJOWFhYSHE3SWRlbEthblhZRnlyLVprNGI3QUdPNi04MXZtTGlSRWhrUFU2OUJ0OTkycFFTY2pBR2VMcTFFUjJYS0hTLXdOaXNVN1pLeUVoYjdxTU1jUXNaVld4MTJsS09CQlZUM19odGk4MFYyUmloRFNsT2tEOUhSYUpHWm93NG5GM0dPcGZIbjQ00gGoAUFVX3lxTE8yY0lmZU9ZbU9yM0lTSGVBSmU0MDFCTmExbFFQNmJnQVM3TS1jN001VHBaeXBiNVFwVkJRck80RTY0NTctUWpxb3ljWTZ1LVAyaHlrbUE5VG9BUzFLejFzOUt5RWpURHRaRXhZSGpFTnFrdXVMMEM5REt3QzBwcDM3LWcyOTJka2xmdWFFSlQ2anFOVVNURnlEdVNRVUFPQTVHVVJWTkdIMQ?oc=5", "image_url": null}, {"id": 19, "slot": "Morning", "category": "World", "headline": "Maduro’s capture, Iran strikes, Cuba attack: 8 countries where Trump ordered US military strikes this... - Moneycontrol.com", "newsletter_summary": "Recent military strikes authorized by U.S. President Donald Trump against Cuba have added to an expanding list of foreign interventions. Analysts noted that military actions and operations have now spanned across eight different countries globally during his current political tenure.", "deep_dive_audio_script": "Following recent military strikes authorized by U.S. President Donald Trump against Cuba, foreign policy analysts have compiled a sweeping overview of active American military interventions. Over the course of his administration, targeted operations and strikes have been executed across eight different countries, ranging from Latin America to the Middle East, sparking intense global debates regarding sovereignty and international law.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMjJqMFViMGxQRVJJUkFpRDV0aERJU0R5d1FvMEFVekZKQzMzRXlyOWE4UzVVMnhyVGlYb2g4UFp1SDY3NDdjbXRlc1dRUFV1T19Jb3lpT2xMY0lEd1JCX3RmSG1iRFBQb2t2eF9fZDFXSHZudGctU2RXZ1VYbmtZbUdUOHRqMlRYUHNUWDM2YmtNVkdycTE4N3V0emVBSGNacS02MFNDQjY5VnZFckktdzJtcEJSc2RVdXkzYkx2U2RFdF8wOUkwZWJZRUlmSzlQRzh5Q2p0X0N0RlljSkdGOWZzclVUUEtfYmc1ZHRvdEt5Z9IB9wFBVV95cUxPQ0dycDlvNGMtYjF6LU1XNi1xV2JsbXlXa0FoRXg0cVNuMl9nU09WNVVybnVzdWFrVFQ2SXREUk9VeDdfVE0wWWlPUUlMZ3JnOW1pbTNaVlJpTWxweEdrVkw1VmJJTEVaU3lRMW1Iclg0Tk1DdWdtV3VROENqSlAtV05XYW9FSGZ1ZC12RVJYbk5sV1c0dDhvVnpYdkIxOW1rNTYwMTk2R2U5d1dxN0FicjJQYUp3S2VpX0c2OXItY2tpSmRXTnM2V3NxYUVMM2NOOHNIY2x1Zm1WSXJId1V4b3kyU3BGZXBHWFloWjZFZjRlamZhN0VV?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
