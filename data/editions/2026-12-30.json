@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-30",
   "date_label": "December 30, 2026",
-  "edition_tagline": "Morning briefing on international flashpoints, diplomatic friction, and winter disruptions across India.",
-  "master_briefing_script": "Good morning, and welcome to your December thirtieth briefing. We begin with escalating diplomatic friction as Bangladesh summons the Indian High Commissioner over Sheikh Hasina's failed homecoming bid, while New Delhi robustly defends her voluntary return as an obvious course. In Thailand, a top U.S. official claims hundreds of IRGC members are stranded at Phuket airport following Washington's intervention on Iran-linked flights. Meanwhile, aviation drama unfolded at Tucson International Airport where two U.S. F-16 fighter jets collided and caught fire on the runway. In Jammu and Kashmir, winter fury intensifies as avalanches claim the lives of four soldiers, pushing the overall death toll to twenty-three while hundreds of tourists remain stranded in snowbound Sonamarg. Capital air quality made headlines in Delhi where officials conducted cloud seeding alongside favoring winds to bring cleaner air, though experts credit natural weather systems. Internationally, geopolitical tensions spike as China condemns the U.S. strike on Cuba while maintaining steady Washington ties, and President Trump warns that American patience with the Cuban dictatorship is not unlimited. On the domestic economic front, Tata Trusts prepare for a crucial January fourth meeting dominated by the Charity Commissioner's governance ultimatum, and a parliamentary panel urges a comprehensive review of the thirty percent crypto tax and one percent T-D-S. Finally, Google confirms a major data breach in which a hacker used compromised employee credentials to steal code from two Gemini A-I models.\n\nStarting our morning briefing with global markets, President Trump has addressed upcoming semiconductor export controls alongside looming personal consumption expenditures data. Investors are closely monitoring regulatory shifts around artificial intelligence hardware and supply chains ahead of the new year. Turning to foreign policy, Secretary of State nominee Marco Rubio is stepping into the spotlight as his long-held stance on Cuba gains traction following targeted US port strikes in Havana. Observers are evaluating the geopolitical fallout, economic levers, and potential regime change risks associated with Washington's aggressive posture in the region. In environmental news, shifting climate patterns driven by El Niño are fundamentally altering ocean ecosystems, causing anchovy catches to plunge by eighty percent and threatening to change the very taste of seafood on global plates. Meanwhile, the conflict in Eastern Europe has intensified after Russian strikes killed eight people in Ukraine, while President Putin acknowledged that a cruise missile entered Finnish airspace, prompting Helsinki to invest eighty five million dollars in new anti drone radar systems.",
+  "edition_tagline": "Global tensions peak over US strikes on Cuba, Pentagon reports on China-Pakistan dynamics, and major developing world news.",
+  "master_briefing_script": "Good morning, and welcome to your daily news briefing for December thirtieth, twenty twenty-six. We begin with US President Donald Trump defending recent military strikes on Cuba, stating that the nation will never seek permission to defend itself. Meanwhile, the UN Security Council has condemned the attack, and international law experts label the strike unlawful. Next, a new Pentagon report highlights that Beijing's efforts to mend ties with India were severely undermined by Pakistan's backing following the Pahalgam incident. In aviation updates, the US has eased some airspace restrictions over Cuba, though significant flight disruptions persist globally, compounding the chaos that stranded vacationing Iranian Revolutionary Guard Corps members at Phuket airport. In sports, persistent rain forced a dramatic draw on day five of the third Test between Australia and New Zealand in Melbourne, just as Steve Smith fell for eighty-four runs. In Israeli politics, former Prime Minister Benjamin Netanyahu has reportedly refused to vacate the official residence, leaving new Prime Minister Gadi Eisenkot stuck in a hotel. Back in international conflict tracking, data reveals that Pakistan experienced its deadliest year of violence since twenty twelve, recording thirty-eight hundred and one deaths. Domestically in US politics, questions surround Vice President JD Vance's conspicuous absence during the thirty-two-minute Cuba strike decision. In tragic developments, a horrific road crash in northern Nigeria left at least forty-one people dead and seventy-one injured after a passenger truck overturned. In global trade, China has vowed retaliation against new US chip laws, with a crucial rare earth test looming on January tenth. Finally, two F-16 fighter jets collided and caught fire on the tarmac during training exercises at an airport in Arizona.",
   "stories": [
     {
       "id": 1,
@@ -278,8 +278,140 @@
       "source_name": "Al Jazeera",
       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGFsVm82MjBvaThrQzhfYjloSThFbWg2blJXd0ZpOHlXRUkzUDdiT2owdi1rMDBPcUloQXk4YjBRR2JvU3JlZjNuR2ZRTnBoX2xZcVFlbWdfYXRIRkVsSHZlZEtMRkgtMkZHQVBHcjNCSWdVWVNYdTIxc0RsLWpON18zZUVXVzVLeng0ZjFGYkFjNUY1YUxnX0hmVlBFMlNZdE9RbXk5dldSWGhuTmx5LXhRR1hKWjFr0gG-AUFVX3lxTE1FMmtXVFlVclpVTEFKeVlQYVdrbzl1cFhQQU41OTl1bUg1UV9nYnJ1VXRSMm5zNE5DdmppVVVjYmxJV1A4V1NLY3VpMnpkeVlDX3lNY285cGgycUJ2WDNkTURDeHFZdl9qa1ZoWi1jYVEyNkZjbUVlbHdfbmp4b3pIekhNRDZnQTFOWHZSUk9sVG41c01qRnZmRjdzTjhwLVRDNUZwZWt1d2hQQWpzXzZtWWo3TTBKNjREMFRTTHc?oc=5",
       "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "‘US will never seek permission to defend itself, never apologise for using force’: Trump on Cuba strikes - The Times of India",
+      "newsletter_summary": "US President Donald Trump defended military strikes on Cuba, stating that the country will never seek permission to defend itself or apologize for using force. The action drew severe international criticism, with UN Security Council members condemning the attack and over one hundred legal experts calling the military action unlawful.",
+      "deep_dive_audio_script": "United States President Donald Trump has strongly defended recent military strikes against Cuba, declaring that America will never seek permission to defend itself or apologize for utilizing force. Speaking amidst mounting global fallout, Trump warned that patience with the Cuban dictatorship is not unlimited. However, the diplomatic backlash has been swift and severe. Members of the United Nations Security Council strongly condemned the intervention, while more than one hundred international law experts have formally characterized the US military action as manifestly unlawful. The strikes have triggered intense debates regarding sovereignty, proportionality, and international law, leaving Washington increasingly isolated on the global stage as foreign ministers evaluate potential retaliatory diplomatic measures.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZXVXeFk5ZHJkOC1qdlhuOTFrVW9ja1o3R0paMHh0Y2EzaDlKMGxkckNLWFpKSm5UcjZwSEMwM2c1NlVJOGQxSTRKc09QNjNXTDNRbjJwMm9YdkVkNW5sZENSeThaNFp6dWdLYXhvSmk0X2dycUFabm1HaVpLcWk0SFd0R0lUVGNQQ0Rzd3kwdi00RlZqM0dLRFlDWi1ybTZCSndMRi1waW1VWW41dXpKM3BRbTlyRHE2bDItY2hCZkI4cjNlVXMwbWdjb3B1bmUyX3hvTkxIZnN6T2NhRzFaSUg2T19PYy1sblgzTGZXVFJmaTI2a245V0VWbVlFNGg10gGGAkFVX3lxTFB5dnB6SWJ3UHlIcE42bDJiLVBNX1VYN3Vob3Z5aTF6MHJDQ3MtaFFEdG1TcmNCQ25XWDVLN1NLTmRSeEc2dlFtYVJkTWc0TmxvU0NsWnlJMXZtNW5PVEZ3MGVRSUVPekNtb3Rfa3N6dTlvazUwLXZVVFBfT0JXNHN6aTBRLVBva2x3cjRGSDR0VnBsQlR0eXlZeHBxbTBoQ0w1Wk11RzkwYW9PaExlTkE2S1FoVnRkdXlPQTNjOUREUk5tdHIwQTN0WHM4ZklFWmU5YTN1Y2lRV3ZEUnFTVVJBM2VrTTZKOFE3eFN6QV9Icjc2Wnp0aDlJQmZBTjBUcXVzcXpCZ2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "China sought to mend India ties, but post-Pahalgam Pakistan backing hurt efforts: Pentagon report | India News - Hindustan Times",
+      "newsletter_summary": "A new Pentagon report reveals that China's diplomatic outreach to India was significantly undermined by Beijing's continued military and political backing of Pakistan following the Pahalgam incident. The assessment highlights persistent geopolitical friction points across South Asia and underscores complex trilateral strategic dynamics.",
+      "deep_dive_audio_script": "According to a newly released Pentagon report, China made notable diplomatic overtures aimed at mending its strained relationship with India. However, these efforts ultimately floundered due to Beijing's persistent backing of Pakistan in the wake of the Pahalgam attack. The assessment highlights that Beijing's regional strategy remains heavily entangled with its alliance with Islamabad, undercutting its attempts to establish stable bilateral rapport with New Delhi. Defense analysts note that these findings validate longstanding Indian concerns regarding China's two-front military posture and diplomatic duplicity. As regional tensions continue to simmer, the Pentagon document serves as an official confirmation of how cross-border terrorism and external state patronage directly dictate broader Asian geopolitical alignments.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTk5BUUpKYXVVNm5vRFRUakR6UERORVhWYU9sZjdUWFI1WFlUU0xDSC14aEFzNTF0cWtTWlN0NEdiUGxCSDlVQTh4ZVJqVWhYLVVhRFJaVjdiLXZFbEhENm1uMjRiV2tOMEdpaDV1Wm9ZYmtEZmtsZWxaRVVpY3AwQnlVR25wMFFOaUs4NHROVlppMFJZckNQSHpHajM0U09Vd0VZUTZSckM2anhpUkRUdmxDNzM3aTF6YTBzT2hZSEx1eDB2d0hLaHhZaDk5WTN2amc5eGRDRU9jS0ZmaGRWcQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist - The Hindu",
+      "newsletter_summary": "The United States Federal Aviation Administration has lifted certain airspace restrictions over Cuba following recent military strikes. Despite this partial easing, widespread international flight cancellations and logistical disruptions continue to impact major carriers operating across the Americas.",
+      "deep_dive_audio_script": "The United States has moved to ease specific airspace restrictions over Cuba following the recent military intervention, yet severe flight disruptions continue to ripple across the entire region. Major international carriers have been forced to adjust or completely suspend routes linking North and South America, creating widespread scheduling chaos for travelers. Aviation authorities report that while some transit corridors are reopening, airlines remain cautious due to ongoing security assessments and rapidly shifting geopolitical directives. Passengers are being strongly advised to check directly with their respective airlines before heading to airports, as schedule normalization is expected to take several days amid lingering operational bottlenecks.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON1Y4TmljeG9TdjdDVlpLdTI3UHFacWxMQ1FhTjdPNFRRS25FUWFrRVIzVmtEYmRfZGdVZVpSc0JTZ2hwc1Bzb2VNSzNSemdlRjJVaTR1cXJrTkctbVd4UGpsZXBwWmgwOF9IZFlNbW5HRDZ3U2tud3ptOGg1T21yVE15cC1na1BfNGlKMDJkX2Y5UVRLcTdkWlVfVmUwT0ZvdnNra2Z2REgxR0RYVkpDLTNERjhGWU9sSmlkaERWNGw3eHNfVGJvMEY0ZHdVemJBMTJjZ1otZ2FLQdIB4AFBVV95cUxOM1VLenFSUi1lUHo5MWdQd1hMU1VkaEtqMUtQSFhpQU9WS3Ztb0l5WW41WEFYampSV2xpX1NPb2gxeGFSa2djemV2N19TUHNBNURyXzBtblRWTG5KSHF2WU5pamNTOUZoQlFwMkZ2NmZQUnc4N1NTZHlsUUdGUGhrRF9ieTlrbFF6ZG5lOFpROHQtWm9uVXdvWElLSVEwbFlacmVESVRJS2FfWWRHS2l6SFdLYmdON2dRd1pWdDJjcjJGa1lnRnFTcnBuQ2NWQ0RWMlJPOWxwWjJSa0t0R3hleg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "Sports",
+      "headline": "AUS vs NZ 3rd Test, Day 5: Rain halts New Zealand's victory push after Steve Smith falls for 84 - Rediff.com",
+      "newsletter_summary": "Persistent rain on day five of the third Test in Melbourne forced a draw, halting New Zealand's aggressive victory push. Australian batter Steve Smith fell earlier in the day for eighty-four runs, leaving New Zealand's World Test Championship aspirations curtailed.",
+      "deep_dive_audio_script": "The third Test match between Australia and New Zealand at the Melbourne Cricket Ground ended in a frustrating draw after persistent rain washed out the final sessions of day five. New Zealand had been mounting an aggressive victory push, sensing a historic win, but the weather ultimately had the final say. Earlier in the day, veteran Australian batter Steve Smith played a crucial knock of eighty-four runs before being dismissed by Nathan Smith, who finished the innings with an impressive six-wicket haul. The weather interruption deals a significant blow to New Zealand's campaign in the ongoing ICC World Test Championship cycle, denying both sides a definitive result in a hard-fought series finale.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcnFRWGh1UFZfYThWamp5LW8tZWlqQ0dwTVo2SGdpc0RILVhzaHVwd092N1V3UlBlMUNoT3Z0S3M3TWFBc3VpOWpTeGZaTTd4QTdPZXoxTnIwN3hEaERQcW9memhuc0JqSFNuWC1odm8yZjBNSXBoNHZjWXVVTERQMExENnloRmcxT1lCSG9JQ3FXMkpib2lWT2dLbDZlRVFJbmNXNldhcU54Q0VkSHZUb3FpdDJzSWJBSEJtTF9iU2NlbjZDdmhuM2lFU3g3UWd6bGctMnBZcw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Benjamin Netanyahu Refuses To Vacate Official Residence, New Israel PM Gadi Eisenkot Stuck In Hotel: Report - NDTV",
+      "newsletter_summary": "Former Israeli Prime Minister Benjamin Netanyahu has reportedly refused to vacate the official prime ministerial residence in Jerusalem. This delay has left newly appointed Prime Minister Gadi Eisenkot temporarily accommodated in a local hotel.",
+      "deep_dive_audio_script": "A dramatic political standoff is unfolding in Jerusalem as former Israeli Prime Minister Benjamin Netanyahu reportedly refuses to vacate the official prime ministerial residence. The unexpected delay has left newly appointed Prime Minister Gadi Eisenkot stranded and forced to temporarily stay out of a local hotel while transition protocols stall. Sources indicate that the refusal centers on administrative disputes and security arrangements demanded by the former leader's camp. Political commentators have expressed astonishment at the unprecedented situation, which is casting a shadow over the new administration's early days in office and creating logistical headaches for government security details managing the Prime Minister's official office.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc3VUT0pzbnhwcXFVdlpZdkpCVHlRSDkxWDBKY3JTaENIT2RQWVRmbzFOVm80blkzUy14UlVHdTlObkV5bzZQNG01ZlBPV2V1STk1c1VXMGZJcVlqV0U3ajkzdG5PZ0s2TUdfZWRlNWhRZXpGZF9BdjdrRUY4c0lmczU1bFpKYlgwREk2MWJPN3RrTWgzNFh0MTVlb1E1X1lvaThveWNhXzJLSUtpM2dCNnc1bFVrRzhTb0d5TjRMdHRwWUdjRXh3ejVVQllVQk1OVjgxUkZOTFV0cS1GbVJF0gHnAUFVX3lxTE5ySkxoQjU3dUdnVTZPMHJQdmxmRUFwNDRQdlltYWlVX3Etbjhmc3JuSHlMLTNwb2ZCNlBaU0JsNVVNU2hMbmpIN0JaTndSd1cxYWF0M25lNzJHdkZNSW1RWUVsVGhWZGdrRkRTcjAtcFJNbk1Ed1MyenRadVRWWXA4bkdNXzJkazhJWVBUZmRBSUVyOWU2bFZoYW5NbWJsNmRUb3R5Y1hwQkJkbGlPUlVUZ2hPUXh5dnphMHVEd3ZTcm1OQVdPUG9YeXlLMFF0bWRJMVprT0xEZ2xFLXRHUEh1cFNLT3M3aw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Israeli intel behind US strikes on Cuba? Iran drone claims put Mar-a-Lago on radar - The Times of India",
+      "newsletter_summary": "Following US military strikes on Cuba, President Trump pointed to potential Iranian weapons supplies to Havana. The remarks follow swirling claims regarding intelligence sharing, while heightened security measures have drawn focus toward Mar-a-Lago.",
+      "deep_dive_audio_script": "Speculation and security concerns have escalated following US military strikes on Cuba, with President Trump suggesting that Iran may have supplied advanced weaponry to the Cuban government. The allegations arrive amid unconfirmed reports of foreign intelligence collaboration prompting the military action. Furthermore, Iranian drone claims have intensified security paranoia, placing Mar-a-Lago on high alert as federal agencies review potential retaliatory threats. International observers are closely monitoring how these cross-continental intelligence allegations will impact diplomatic channels between Washington and Tehran, especially as the White House maintains a posture of absolute strategic deterrence.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNENodE45V0tIUkU3ci0zalhWS296dWpSY1VvS2xRNTUxVGtfZWV0SWdLdm9kMWZmNkZIZmxsRkNHNmZMUlFKNXY2YmtKREtpRFllRFhFdlpraTh5MV9GLXQwZUp2bGZYaWJVMEtrVXVvY3ZtNDhLMDJTa1hPM3BPN0xlbFh3ZXIxV2lCeGlIODNjUDZhNy1tSVZESEhwMnMwdFE4Nzl3NzRHckJueDZiYVR1NkFvXzY1c19BZ2k0NUlXcXlDOTR4aGl3LVdiLVZ4cWJiRUJoZTRGcW5QS0t3ZWUySWZmdEU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Pakistan Sees Deadliest Year of Violence Since 2012, Data Show - Bloomberg.com",
+      "newsletter_summary": "New data reveals that Pakistan recorded thirty-eight hundred and one deaths from terror-related violence in twenty twenty-six. This marks the country's deadliest year since twenty twelve, driven by a sharp surge in militant attacks and increased drone usage.",
+      "deep_dive_audio_script": "Comprehensive data released shows that Pakistan has suffered its deadliest year of violence since twenty twelve, recording a staggering thirty-eight hundred and one deaths in terror-related incidents throughout twenty twenty-six. The figures reflect an alarming surge in militant assaults, insurgent activity, and cross-border security challenges. Analysts note that an increase in drone deployments and targeted operations contributed heavily to the casualties. The escalating violence highlights deep-seated domestic security vulnerabilities, putting intense pressure on the government and military leadership to reevaluate counter-terrorism strategies as instability continues to plague various regions.",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzE5aXdNbGJ6TU5uOFViWGRPeHBjZ2V1bjd4MExBSDdIR2RSVG5kaHpweWFNaDY2emFsaVhLWUJqVDFqOUk0ZFpfWFhyWmtMRUF0S0tLY2I1WGc5ME9SdUxPS0lzX2tZYW9qMjBVanJnU3pldjdNNHB1ejVkT1NfTm1UNGx5b0Q5RUdOSDNRN1RTNzQyd2dDUjBTUk01dGhnUnBUbGtrWVUyWE5KZVQwQWRR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "US strikes Cuba: Trump, Marco Rubio and curious case of JD Vance’s absence - The Indian Express",
+      "newsletter_summary": "Vice President JD Vance's notable absence during the swift thirty-two-minute US military strike on Cuba has sparked intense speculation. While Secretary of State Marco Rubio took a leading role in communicating terms, the administration has declined to comment on Vance's stance.",
+      "deep_dive_audio_script": "The rapid thirty-two-minute US military operation against Cuba has brought intense political scrutiny not just to the strikes themselves, but to the conspicuous absence of Vice President JD Vance. While Secretary of State Marco Rubio took center stage in delivering Washington's terms and defending the intervention, Vance remained noticeably quiet, triggering widespread speculation within political circles. Conservative commentators have warned that Vance could face political blowback from anti-war factions within the MAGA movement who believe the administration has crossed a line. President Trump has thus far declined to discuss Vance's specific position on the strikes, leaving observers to wonder about potential internal divisions regarding foreign military intervention.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdEtLbW43dVYyeW9OTFlNM2VzUzI3dzBKMUxRNmtDb3B1VFMyalNVT1B3RVJrZnR5QUdWVzJNcXk3REFNNXcxNHZrSEYzMk5qeGFoT3BGcVFGSHdPOHBNdm5felIyY3dzSUZTZ1BmZldYZE1lSE9ZMjZITXBTaDR5Qnl6QkZQQkRFdmhROUY4Q2twQXdBLUpnVVhjdnM3Q1N2ZTQyaC1kTGxxSHk1TWRPSjd6aVZTQdIBvAFBVV95cUxPdGZqVVlZdVJwRV83NWM0TXpuQUNhODVVbkZKc1V1SnFNbHlHOXZWWk4wTDBVSVBWN0otcVduWklzS1UxMkZhb0RZQ1F6N3JCejlRZ29ZUWZOa2M2Z2paUndjRVRRa3E3T0tXbUtidGlaYnFRVnhBV1lvdEhJbHVWLU95b3lJZHVOYUV3YXp6RzFiS3hGVXZtN05sRjRIMWpHbXFUVDg2SmZHXzVkUVJRS0g5MkJBZzRHUjBZVQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "A road crash in northern Nigeria leaves at least 41 people dead and 71 injured - The New Indian Express",
+      "newsletter_summary": "A devastating road accident in northern Nigeria killed at least forty-one people and injured seventy-one others after a passenger truck overturned. Local emergency responders rushed survivors to nearby medical facilities as rescue operations concluded.",
+      "deep_dive_audio_script": "At least forty-one people have been killed and seventy-one others injured following a catastrophic road accident in northern Nigeria. According to local authorities, the tragedy occurred when a heavily loaded passenger truck lost control and overturned on a major highway. Emergency services and rescue personnel rushed to the scene to pull survivors from the wreckage and transport the injured to nearby hospitals. Fatal road crashes of this scale are a persistent concern in the region, often attributed to overloaded vehicles, poorly maintained infrastructure, and reckless driving. National leaders have expressed their condolences as communities mourn the immense loss of life.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV3VlRHhvaDNocTRYOG5YYzZXY0lSS0dfZkFiUlh3dTY4U3YxUG1GMjlhNWlweHpuT2t3SVBOSUdPV3pVS3NQN1Q4SG9oYXZ4Y0dMQ19XZG9XaXUydHhfaWRKWWl2Q1VPelBHeHBtRTNQaUtFaWw5NU9ja2dMcUd6ZDBGaDl5b3RzZ3VJUEYwLVlWNGdNYTIzajVVZGRwc2lRYldIa0l1b2ZLU2Z4SjFkV3dTamdZSzBBWXprdDFnUjlib2xCd3lMR0RJd9IB2AFBVV95cUxOTGtLMzJfRjhPR0thZ1FXWHlZazZkajhwSnlBQUxPRXR5MVNXUnJfek9sLUYyMEZYZXVyWUtUbEV2UDh5MzZDUmZ4UnVZZ0hIajZqXy1NQUdTaGxDd3pRVDlnc0tQTGsxQ0ZTT0xJaUx4VUkyZ3V2VU16elZlYjdUREJfU01QOVBxbGd5alNZQUNDejVCZDI1ZXgyLV9PSmxTYU5NYXNMNWRDYlpOSVBYZm9qeDBPWnBVRXhhRldiRUptZzNyd1BLb2Q4WXA1c05CbS1ob0FPdHU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "China vows chip-law retaliation, but January 10 is the first real rare earth test - Forex Factory",
+      "newsletter_summary": "Beijing has vowed strong retaliation against new United States semiconductor export controls. The brewing trade conflict faces its first major stress test on January tenth, when critical rare earth mineral export restrictions take effect.",
+      "deep_dive_audio_script": "Trade tensions between Washington and Beijing have escalated sharply as China vows robust retaliation against newly enacted American semiconductor chip laws. While rhetoric from Beijing has been fierce, global markets are eyeing January tenth as the ultimate stress test for this technological cold war. On that date, stringent Chinese controls and licensing requirements on critical rare earth minerals are scheduled to take full effect. These minerals are vital inputs for global electronics, defense systems, and electric vehicle manufacturing. Supply chain analysts warn that any severe export curbs could send shockwaves through international markets, forcing Western tech firms to rapidly diversify their sourcing channels before stockpiles deplete.",
+      "source_name": "Forex Factory",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ3hMOXdmT0N1djRIR0ZtOF93ZkdEZkx3TWJsZ2tnbGJCR2lDNFJLbVJmblNiclpxZElnQXRoZ1pKckZNMy12SmRYNEtocC1OTTdJUU1ybF9YX3ZpZ0NCSnhmMkhrU2RmVEMyTWdBTWNWRjdPOXYxVmh3Zmpkc29zYWkyb2Izb05uVG5SUWtOdDlDU3JhYmfSAZsBQVVfeXFMT0JROW9zZFE4cGNyeVBrTVpEdFhiNi1mWHdKakM4bVd2Qk5zN09YcGpIUUJUTVp5azg0Yy1yY3ExNDlpNEF1QTlvX0RuY0xncU1FUGluNGQtTzFsUlBBWkMxRHZnTmxKRXAxUmlNM2thSjdHc0x5SEs4YXJvN3Vpamk5ZFVYOWJ6cXRWVVVXLTZnQmN0MXdWNVYxeXc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Video: Iran Guards' Phuket Vacation Turns Into Nightmare As US Blocks Flights - NDTV",
+      "newsletter_summary": "A vacation for members of Iran's Islamic Revolutionary Guard Corps in Phuket turned into a nightmare after US flight restrictions stranded them. Treasury Secretary Scott Bessent confirmed the intervention, which left hundreds grounded at the Thai airport.",
+      "deep_dive_audio_script": "A group vacation for members of Iran's Islamic Revolutionary Guard Corps turned into a logistical nightmare in Thailand after sudden United States flight restrictions stranded them at Phuket International Airport. US Treasury Secretary Scott Bessent confirmed that American intervention and targeted aviation blocks successfully disrupted the travel plans of the military personnel. Video footage captured chaotic scenes inside the terminal as hundreds of passengers faced sudden cancellations and unexpected groundings. Thai airport authorities and international carriers scrambled to manage the congestion, while security agencies monitored the situation closely to ensure regional stability amidst the unfolding diplomatic fallout.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVHBHU2xwSGNIcGtIcldfLXN5c2dUal9FRExQLUstS1A5ZzhoOTZIX08zcEQ2RUd0cmpoN0wxOUViQ0lXSmtoMGZhYzVWeHpySEdldDlUX001UFFtX2l1dkNrc3cta2liUFRqWGVPT19OUWgtMkEwMVNwTGhNcHBuWlhRSGhid0pzdkhMOWItRjMzNGw2NlFYVlk2d0E5S0RlbjFYTmxPdE50dEJ1bEJSRXYwS0h3blk1X0RzNWZHQ0pma05tckp3UFNjODhJLTBDTHBMc3FnQjNqZS04SUVJdVYwbzZzbEFSRDlLQ203cDdyMVluOXhRNm1mZTUyZUlhaFFSMlJjamFPeG1lRFF3bUFmMTAxdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Two F-16 fighter jets collide on tarmac at US airport in Arizona - Al Jazeera",
+      "newsletter_summary": "Two F-16 fighter jets collided while taxiing on the tarmac at an airport in Arizona, sparking a fire. Emergency crews responded immediately to the incident, which occurred during military training exercises.",
+      "deep_dive_audio_script": "Two F-16 fighter jets collided on the tarmac during routine ground operations and training exercises at an airport in Arizona, triggering a sudden fire. Emergency response teams rushed to the scene at Tucson International Airport to contain the blaze and secure the area. Initial reports confirm that the mishap occurred while the aircraft were taxiing, causing significant structural damage to both jets. Military aviation safety investigators have launched an immediate inquiry to determine the exact sequence of events that led to the ground collision, while base officials confirmed that emergency protocols were executed swiftly to ensure personnel safety.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1JkU3BWUVpnS0ZOMnhIcHh6N2NjRzhIWWRhdXBqeU1sZEp3SzJTamhVMXNScHNjdTludGt4dkRnYmQ4OWJlMERfcjZaMEFEZW16TUhhNmVKN2VqVThvRHMzaU1KWU5Vd1lmR2R1eEl3Zzl2eHUtWHNTYlNOX1VFNmNrRWhYcnItbmRzTmV2VW85LXVvLXVqVGJaRnBKV2lPSUxBMUp4V2hDUdIBrwFBVV95cUxOZlJRYlBkeDZ0WVNmNzVHeXNRUjQyclF4aHdYSTlLSWFCQnpJRXhENXk5LTMtbENudTNTZ09FT09IeGY3dm4tNFNNTXgyTFREQV9rYWJwWWlTbWh5QngydC10OTdfc0xxM1Q4RnBETjZoQ1g4S1htRVdEdFR1bXFPU0NhVlBmZGlVYm0xRTExMDVMZXhJOE5qMlZzbjlCYzd4bnJFdUlmMU1aek1Tandv?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 25
+  "new_stories_count": 12
 }
