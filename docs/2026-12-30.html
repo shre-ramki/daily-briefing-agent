@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · December 30, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>Bangladesh ‘summons’ Indian High Commissioner over Hasina’s failed homecoming bid, priors MEA pushes back - The Hindu</span> <span>•</span> <span>IRGC members &#x27;stranded&#x27; at Phuket airport after intervention, claims top US official; video captures chao - The Times of India</span> <span>•</span> <span>Video: Two US F-16 Fighter Jets Collide, Catch Fire On Runway - NDTV</span> <span>•</span> <span>Hundreds of tourists stranded in Sonamarg hotels with snow covering two floors, many post SOSes online - The Hindu</span> <span>•</span> <span>Delhi conducts cloud seeding: Artificial rain backed by wind cleans air - India Today</span> <span>•</span> <span>China condemns US strike on Cuba but hails steady ties with Washington - Reuters</span> <span>•</span> <span>Cold Wave Alert: Delhi May Shiver At 5 Degrees Today, Rain Likely On Weekend - NDTV</span> <span>•</span> <span>Avalanche kills four soldiers in Indian-administered Kashmir - Al Jazeera</span> <span>•</span> <span>Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings - Live Law</span> <span>•</span> <span>Trump on Cuba: US patience with Cuban &#x27;dictatorship&#x27; is not unlimited - Forex Factory</span> <span>•</span> <span>&#x27;Will not be lectured&#x27;: US defends Cuba strike at UN meet, warns of &#x27;Houthis of Caribbean&#x27; - The Times of India</span> <span>•</span> <span>Democrats vow to restrain Trump on Cuba, plan war-powers vote - Rediff.com</span> <span>•</span> <span>Oil Futures Extend Decline With Market Focus on Middle East - WSJ</span> <span>•</span> <span>Tata Trusts to meet on January 4; Charity Commissioner’s ultimatum likely to dominate discussions - Moneycontrol.com</span> <span>•</span> <span>Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation - Moneycontrol.com</span> <span>•</span> <span>Google Says Gemini AI Models&#x27; Code Stolen. Hacker Used Employee Credential - NDTV</span> <span>•</span> <span>Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint</span> <span>•</span> <span>Trump defends strikes on Cuba as &#x27;necessary&#x27;; world leaders demand respect for sovereignty - The New Indian Express</span> <span>•</span> <span>Trump Still Weighing Combat Ops In Iran In Next Few Weeks: Axios - Forex Factory</span> <span>•</span> <span>&#x27;We&#x27;re not fighting&#x27;: Trump claims US has &#x27;total control&#x27; over Hormuz, war in &#x27;final period&#x27; - The Times of India</span> <span>•</span> <span>Trump on chip-export controls; PCE data ahead - what’s moving markets - Investing.com</span> <span>•</span> <span>Meet Trump’s ‘Cuba whisperer’: Rubio’s boyhood dream gets its moment - The Economic Times</span> <span>•</span> <span>The fish on your plate could soon taste different. Here&#x27;s why - Moneycontrol.com</span> <span>•</span> <span>Regime change, economic control &amp; more: 7 things US could gain from attacking Cuba - The Times of India</span> <span>•</span> <span>Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland - Al Jazeera</span> <span>•</span> <span>Bangladesh ‘summons’ Indian High Commissioner over Hasina’s failed homecoming bid, priors MEA pushes back - The Hindu</span> <span>•</span> <span>IRGC members &#x27;stranded&#x27; at Phuket airport after intervention, claims top US official; video captures chao - The Times of India</span> <span>•</span> <span>Video: Two US F-16 Fighter Jets Collide, Catch Fire On Runway - NDTV</span> <span>•</span> <span>Hundreds of tourists stranded in Sonamarg hotels with snow covering two floors, many post SOSes online - The Hindu</span> <span>•</span> <span>Delhi conducts cloud seeding: Artificial rain backed by wind cleans air - India Today</span> <span>•</span> <span>China condemns US strike on Cuba but hails steady ties with Washington - Reuters</span> <span>•</span> <span>Cold Wave Alert: Delhi May Shiver At 5 Degrees Today, Rain Likely On Weekend - NDTV</span> <span>•</span> <span>Avalanche kills four soldiers in Indian-administered Kashmir - Al Jazeera</span> <span>•</span> <span>Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings - Live Law</span> <span>•</span> <span>Trump on Cuba: US patience with Cuban &#x27;dictatorship&#x27; is not unlimited - Forex Factory</span> <span>•</span> <span>&#x27;Will not be lectured&#x27;: US defends Cuba strike at UN meet, warns of &#x27;Houthis of Caribbean&#x27; - The Times of India</span> <span>•</span> <span>Democrats vow to restrain Trump on Cuba, plan war-powers vote - Rediff.com</span> <span>•</span> <span>Oil Futures Extend Decline With Market Focus on Middle East - WSJ</span> <span>•</span> <span>Tata Trusts to meet on January 4; Charity Commissioner’s ultimatum likely to dominate discussions - Moneycontrol.com</span> <span>•</span> <span>Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation - Moneycontrol.com</span> <span>•</span> <span>Google Says Gemini AI Models&#x27; Code Stolen. Hacker Used Employee Credential - NDTV</span> <span>•</span> <span>Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint</span> <span>•</span> <span>Trump defends strikes on Cuba as &#x27;necessary&#x27;; world leaders demand respect for sovereignty - The New Indian Express</span> <span>•</span> <span>Trump Still Weighing Combat Ops In Iran In Next Few Weeks: Axios - Forex Factory</span> <span>•</span> <span>&#x27;We&#x27;re not fighting&#x27;: Trump claims US has &#x27;total control&#x27; over Hormuz, war in &#x27;final period&#x27; - The Times of India</span> <span>•</span> <span>Trump on chip-export controls; PCE data ahead - what’s moving markets - Investing.com</span> <span>•</span> <span>Meet Trump’s ‘Cuba whisperer’: Rubio’s boyhood dream gets its moment - The Economic Times</span> <span>•</span> <span>The fish on your plate could soon taste different. Here&#x27;s why - Moneycontrol.com</span> <span>•</span> <span>Regime change, economic control &amp; more: 7 things US could gain from attacking Cuba - The Times of India</span> <span>•</span> <span>Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland - Al Jazeera</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">December 30, 2026 · Morning Desk · 25 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2026-12-30.html" selected>2026-12-30</option>
+<option value="2026-12-29.html" >2026-12-29</option>
+<option value="2026-12-28.html" >2026-12-28</option>
+<option value="2026-12-27.html" >2026-12-27</option>
+<option value="2026-12-26.html" >2026-12-26</option>
+<option value="2026-12-25.html" >2026-12-25</option>
+<option value="2026-12-24.html" >2026-12-24</option>
+<option value="2026-12-23.html" >2026-12-23</option>
+<option value="2026-12-22.html" >2026-12-22</option>
+<option value="2026-12-21.html" >2026-12-21</option>
+<option value="2026-12-20.html" >2026-12-20</option>
+<option value="2026-12-19.html" >2026-12-19</option>
+<option value="2026-12-18.html" >2026-12-18</option>
+<option value="2026-12-17.html" >2026-12-17</option>
+<option value="2026-12-16.html" >2026-12-16</option>
+<option value="2026-12-15.html" >2026-12-15</option>
+<option value="2026-12-14.html" >2026-12-14</option>
+<option value="2026-12-13.html" >2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Morning briefing on international flashpoints, diplomatic friction, and winter disruptions across India.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2026-12-30/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Good morning, and welcome to your December thirtieth briefing. We begin with escalating diplomatic friction as Bangladesh summons the Indian High Commissioner over Sheikh Hasina&#x27;s failed homecoming bid, while New Delhi robustly defends her voluntary return as an obvious course. In Thailand, a top U.S. official claims hundreds of IRGC members are stranded at Phuket airport following Washington&#x27;s intervention on Iran-linked flights. Meanwhile, aviation drama unfolded at Tucson International Airport where two U.S. F-16 fighter jets collided and caught fire on the runway. In Jammu and Kashmir, winter fury intensifies as avalanches claim the lives of four soldiers, pushing the overall death toll to twenty-three while hundreds of tourists remain stranded in snowbound Sonamarg. Capital air quality made headlines in Delhi where officials conducted cloud seeding alongside favoring winds to bring cleaner air, though experts credit natural weather systems. Internationally, geopolitical tensions spike as China condemns the U.S. strike on Cuba while maintaining steady Washington ties, and President Trump warns that American patience with the Cuban dictatorship is not unlimited. On the domestic economic front, Tata Trusts prepare for a crucial January fourth meeting dominated by the Charity Commissioner&#x27;s governance ultimatum, and a parliamentary panel urges a comprehensive review of the thirty percent crypto tax and one percent T-D-S. Finally, Google confirms a major data breach in which a hacker used compromised employee credentials to steal code from two Gemini A-I models.
+
+Starting our morning briefing with global markets, President Trump has addressed upcoming semiconductor export controls alongside looming personal consumption expenditures data. Investors are closely monitoring regulatory shifts around artificial intelligence hardware and supply chains ahead of the new year. Turning to foreign policy, Secretary of State nominee Marco Rubio is stepping into the spotlight as his long-held stance on Cuba gains traction following targeted US port strikes in Havana. Observers are evaluating the geopolitical fallout, economic levers, and potential regime change risks associated with Washington&#x27;s aggressive posture in the region. In environmental news, shifting climate patterns driven by El Niño are fundamentally altering ocean ecosystems, causing anchovy catches to plunge by eighty percent and threatening to change the very taste of seafood on global plates. Meanwhile, the conflict in Eastern Europe has intensified after Russian strikes killed eight people in Ukraine, while President Putin acknowledged that a cruise missile entered Finnish airspace, prompting Helsinki to invest eighty five million dollars in new anti drone radar systems.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 25 of 25 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Morning" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Bangladesh ‘summons’ Indian High Commissioner over Hasina’s failed homecoming bid, priors MEA pushes back - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Bangladesh ‘summons’ Indian High Commissioner over Hasina’s failed homecoming bid, priors MEA pushes back - The Hindu</h2>
+              <p>Bangladesh has formally summoned the Indian High Commissioner following former Prime Minister Sheikh Hasina&#x27;s failed attempt to return home. The Ministry of External Affairs in New Delhi has pushed back firmly against Dhaka&#x27;s protests, maintaining that Hasina&#x27;s return represented a voluntary and entirely obvious course of action.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_1.mp3" data-audio-title="Story #1: Bangladesh ‘summons’ Indian High Commissioner over Hasina’s failed homecoming bid, priors MEA pushes back - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOEMtWmhkMjRSNUQxc2RrX1d1THJBVC1ZMkpQSWlTUGZrYlZuZDNyMTB0TWlfQ3lGanJ0MlUwWWZFZEpJZ2o1MkFyTk9GMndCblZOZThpWjZQMDVKYjJQRk5GdDRJLTYxYktxUURpVUlOMEcyS2xySGdfSHRKTk1CcWNMdVk4Nkg2Tkx3T2g0X3Fhand5Q0ljWTBMZElqOEZwR0xQbW1CaUxRNjN1YS0wZXJLZ3hSYl9JX2pUamF4TXFxbVlVQWhjTnQzVHk1WlFYdm4xazVR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>Diplomatic tensions between New Delhi and Dhaka have flared up significantly after Bangladesh summoned the Indian High Commissioner. The diplomatic friction stems from Sheikh Hasina&#x27;s failed bid to stage a homecoming. While Dhaka reacted with intense anger, India&#x27;s Ministry of External Affairs has strongly pushed back against the criticism. New Delhi maintains that Hasina&#x27;s attempt to return was completely voluntary, describing it as an obvious course of action. Observers note this dispute could cast a long shadow over bilateral relations as both nations navigate the complex political fallout from her departure.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="Hot Topic" data-slot="Morning" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="IRGC members &#x27;stranded&#x27; at Phuket airport after intervention, claims top US official; video captures chao - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#2 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>IRGC members &#x27;stranded&#x27; at Phuket airport after intervention, claims top US official; video captures chao - The Times of India</h2>
+              <p>Hundreds of Iranians, including top military personnel from the Islamic Revolutionary Guard Corps, have been left stranded at Phuket airport in Thailand. A top United States official confirmed the disruption followed aggressive U.S. intervention to block Iran-linked flights, creating chaotic scenes captured widely on video.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_2.mp3" data-audio-title="Story #2: IRGC members &#x27;stranded&#x27; at Phuket airport after intervention, claims top US official; video captures chao - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxOektvZmJkVVlUTHNHVHVtdWRIUjduWHdhTHl0VjdFQk5sUVZacnJUYVgxbUVfSlEtdnJPbE5ITWVtbDVUc29TTm5sNHRwb01qdXZkbEs1UWJyWnR0UFJUbFpHbVN2aG1JWG9LSlpwSFpxZHVST0FzNlVSckJ4SmRDUWt3VlhBYUhKY2RtWTNDVVRSZm1Mam8zbDBKOFRTa3pJWmV4aUdWZUt3cXdkLTN2SFlZenp3X0dCc2xIU1k2dGxhNHB6MFJQVFNSMHB2RDVXZEFjOW1XbW1PQmh2c0QyeW9WVzhSdS1KU2lVRVMtQ19YQlpG?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Chaos erupted at Thailand&#x27;s Phuket airport after hundreds of Iranian nationals, including high-ranking members of the Islamic Revolutionary Guard Corps, found themselves completely stranded. According to a top United States official, the sudden travel paralysis was triggered by a direct American intervention blocking Iran-linked flights. Viral videos from the terminal capture the mounting frustration and confusion among the travelers. The incident highlights the far-reaching scope of Washington&#x27;s ongoing measures against Iranian military networks across international transit hubs.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="Hot Topic" data-slot="Morning" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Video: Two US F-16 Fighter Jets Collide, Catch Fire On Runway - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#3 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Video: Two US F-16 Fighter Jets Collide, Catch Fire On Runway - NDTV</h2>
+              <p>Two United States F-16 fighter jets collided on the tarmac at Tucson International Airport, erupting into a massive fireball. The Federal Aviation Administration reported the ground crash occurred after an air traffic controller instructed the lead plane to stop, prompting immediate emergency response efforts.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_3.mp3" data-audio-title="Story #3: Video: Two US F-16 Fighter Jets Collide, Catch Fire On Runway - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQaGxnR2kxZWc0WWlsNzNBb2N0MXBYMmMzMUU5cDFHNEx2R1NLdC11THZZR3Nmcm5PVUhvWW93Smdrd2hnam5zbHN1Vkg4MERTNzhMVmRIOGFuVTN0ckFBV3J5VmZILV9TamZmT2hldWw3a0xXRXZUR2l0OHZFUU13ZEhTZzdkdFl2Zm9LbmFKVnYzSzAxdTdaNEhYa29XY2pmOE55LS1jOGxhRl9WaDVUS3NTTTZ4QQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>Dramatic footage has emerged from Tucson International Airport in Arizona following a collision between two United States F-16 fighter jets on the active runway. The violent impact sent a massive fireball into the air as both military aircraft quickly caught fire. According to initial findings from the Federal Aviation Administration, the accident occurred shortly after an air traffic controller instructed the lead plane to come to a halt. Emergency crews rushed to the scene immediately, though details regarding pilot injuries and the extent of the damage are still emerging.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="India" data-slot="Morning" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Hundreds of tourists stranded in Sonamarg hotels with snow covering two floors, many post SOSes online - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#4 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Hundreds of tourists stranded in Sonamarg hotels with snow covering two floors, many post SOSes online - The Hindu</h2>
+              <p>Severe winter weather in Jammu and Kashmir has trapped hundreds of tourists inside Sonamarg hotels, with snow piling up to cover two full building floors. Affected visitors have turned to social media to post urgent SOS messages as rescue operations struggle against freezing temperatures and blocked mountain roads.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_4.mp3" data-audio-title="Story #4: Hundreds of tourists stranded in Sonamarg hotels with snow covering two floors, many post SOSes online - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiigJBVV95cUxOeFBESTRnRDdXdjVTdDJpSWlrdjA2c19zZUN0a0tfZWh3VnBERjN2UWV1MWtHWkRPaVlUZHhCVWZuODIzQnlfN01HYVVVcXpIQlYzc1R6N2ZGVGFaUTB4bnc2d25lanFKMmJqZEc4UEItU0U1U2szLVdweHE0bk9QMWd3cDNqZmZfRlp2b3NfMlZFejIwTjJLN1FfeGZXNExnVUNjcjFSZEExbFV1UU9xRjRYTGE1Z0t6c1JZaTZkQmtQTGg5djRMQk4yS2pQMVVCZXhtcEQ0UURwYVp6T1VYQUd3X1g5WlZZRkU2MzVTVF9RZ0QwblFoWnI4aTRmT2UwYjc3dU11UmxUQdIBkAJBVV95cUxOYlJrS21oMTVWVVFLdUVHVmNob09tcUJuUWpLeHJNR1JJa3dkajk1WGhOdDFHZTE2aEVrTUFuRk5ZVGhPckpndThKS3JvRFA0cVRWRTlXdW9DNEIxNjVBaVRpeHNNdVVVbDExTmwzSU5mWnFRdmxybUZkOGFKeGxhSl90U3RSemUzbTZ4Ukh2V2lOQ2ljUGJETUdqRWFVa0h1bWhHdFpRcUR4eGJwVzBfOV9NYjJGTnhaN25oT2s1eG9KcDRqR0NrcnVFcE1MSGhmaVcwb2R3SzJ4QWl4NERzT2ozTUw1UXdDYWd2RzZqM3NHR19HYTNwWUdDS3gxbUJQbmNTMFlHTFcyTXg2SF9iMQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>Severe winter fury across Jammu and Kashmir has left hundreds of tourists effectively trapped inside hotels in Sonamarg, where towering snowdrifts have accumulated up to two floors high. Desperate visitors have taken to social media platforms to post urgent SOS messages as continuous heavy snowfall paralyzes the region. While rescue teams have managed to evacuate nearly five hundred stranded travelers elsewhere in the valley, treacherous black ice and waterlogging continue to hamper travel toward Srinagar airport. Authorities have issued health advisories as the death toll from recent avalanches mounts.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="India" data-slot="Morning" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Delhi conducts cloud seeding: Artificial rain backed by wind cleans air - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>Delhi conducts cloud seeding: Artificial rain backed by wind cleans air - India Today</h2>
+              <p>Delhi authorities carried out cloud seeding operations aimed at inducing artificial rain to combat severe air pollution. While officials credited the resulting precipitation and favorable winds for successfully clearing the city&#x27;s air, weather experts and independent analysts argue that natural meteorological systems drove the pollution drop.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_5.mp3" data-audio-title="Story #5: Delhi conducts cloud seeding: Artificial rain backed by wind cleans air - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGgwdjNEVkh1SFRlTC1wSTFhZ1liSG4yV3RvazRqSVZLU3FNczVuZ0xETkdRcjNQWk5BNkV2eEtXRmpxSGk0SFdPWTNOTmxfLWFtQ01aU3lvRmNXdHQtMWtIR29PdDI1bjVvbnhxQ1U2Nk1SeVR3VWRYNjZJdFlWNDJoOEc2aGhKdkVNTGpodFZyWVpDODlOLXhPX1BOS2Z6RGpzcERkcmRvQkZuUGZvb21vU1k0NE9WM1Bv0gHAAUFVX3lxTE9HU2t1SElYdWVDOWFmN3EwcmRHcllsLXJ1emo5QnlYSmx1SnNvcllicDB5QXhtNTZiQkU3M2c3V21EdTMwc2NfYjI3Sl9DaTBUV0ZQR29vR19yaU1yRFE1aHRHRlBBWVNXelR3WFVJeFdLUVJEcGVBRzE2Z01OTFVrOTFFMnRxa3V1eGJuWldKUXgzXzRPdVpTVGFvWWN0N3BxRjMzakt5T1VXcjNjV3VHeHVoZ0FIbWRiSTJqcktmYQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>In a fresh attempt to combat toxic smog, Delhi authorities initiated a cloud seeding operation to induce artificial rainfall across the capital. Government officials reported that the combined effect of the artificial showers and supportive wind patterns significantly cleaned the city&#x27;s air. However, the claims have sparked considerable debate among meteorologists. Independent experts and weather analysts argue that the temporary drop in pollution was primarily driven by prevailing natural weather systems rather than the cloud seeding exercise, which has faced scrutiny over documented efficacy.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="World" data-slot="Morning" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="China condemns US strike on Cuba but hails steady ties with Washington - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>China condemns US strike on Cuba but hails steady ties with Washington - Reuters</h2>
+              <p>Beijing has strongly condemned the recent United States military strike against Cuba, labeling the action a violation of national sovereignty. At the same time, Chinese diplomatic officials emphasized their desire to maintain steady and stable diplomatic ties with Washington moving forward.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_6.mp3" data-audio-title="Story #6: China condemns US strike on Cuba but hails steady ties with Washington - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>Beijing has issued a stern condemnation of the recent United States military strike targeting Cuba, joining a chorus of international critics denouncing the violation of sovereignty. Despite the sharp rebuke, Chinese officials simultaneously struck a conciliatory tone regarding bilateral relations, hailing steady ties with Washington. Analysts suggest Beijing is attempting to balance its opposition to unilateral American military actions with a pragmatic desire to keep channels of communication open with the White House as global tensions remain elevated.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="India" data-slot="Morning" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Cold Wave Alert: Delhi May Shiver At 5 Degrees Today, Rain Likely On Weekend - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Cold Wave Alert: Delhi May Shiver At 5 Degrees Today, Rain Likely On Weekend - NDTV</h2>
+              <p>The India Meteorological Department issued a cold wave alert as Delhi temperatures are expected to plunge to around five degrees Celsius. Dense fog continues to disrupt transport across northern India, while forecasters predict potential rainfall over the upcoming weekend.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_7.mp3" data-audio-title="Story #7: Cold Wave Alert: Delhi May Shiver At 5 Degrees Today, Rain Likely On Weekend - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdzg5TWx4a1A2NG1ydVJYbnpjUUNWbENaOWJ6S3RNeldtaWxOaUh3ekkxZ2VINE5VMWpzWV9NOUFTdjJ6NV9iODBTYy1KZU5hNTFETlFwOFQ1SS1vTU5yVlhtdHlKTU9fM1VTZmxLVmREU2FWVXJSZ2EtT2laSzFnMldOTUJXdlg3dzJvV1FhZXBvTXBIM2lzbGlSTmNiUk5semdYbVJaeEVLTDZxSHJYTU9mUkJXdlJqaHE0U0Fqak5LQzFKNDNqMXA1bTJJel9QRGlOYWJ6M3BYWGQ4WVHSAeYBQVVfeXFMTlUtV1U3elk5WVI3UHc2TFJpY3VpZUw0ZGFNQUxHS3M1dkM5SURPamp5ZHI0ampSVW1sZ0RLeWl0cFNWM2dsWXBnejNTcFBzZUY3S3B1RkxTV1pPcU5IOGVUWXdsVlVEdG56Smc2aFgtZ080NWjSGh1TFI0eWwzN1hHTTBSdm51UEtYYmw2bmVWSUFUMnU0ZGQwU2tqUVVjdWJTT1NmWUsyMmdMWHJzOHFadmNDcURueEZ5UW45Z2l1cE9fRHZMNC1BMXdTNlNvallBSWx2WnNIR1NySmMtMjlMWlN4SFE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>North India is firmly in the grip of an intense cold wave, with Delhi temperatures forecasted to touch a freezing five degrees Celsius. The India Meteorological Department has issued red alerts for very dense fog across the capital, Uttar Pradesh, Punjab, and Haryana, severely restricting visibility and delaying flights. Meanwhile, Kashmir is enduring its heaviest December precipitation in thirty-five years, compounding winter disruptions. Meteorologists warn that residents should brace for continued shivering conditions, with rain expected to hit the region over the weekend.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="India" data-slot="Morning" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Avalanche kills four soldiers in Indian-administered Kashmir - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Avalanche kills four soldiers in Indian-administered Kashmir - Al Jazeera</h2>
+              <p>Four Indian soldiers lost their lives after being struck by a fresh avalanche in the Kupwara sector of Kashmir. This latest tragedy brings the total death toll from weather-related avalanches across Jammu and Kashmir up to twenty-three amid ongoing emergency rescue operations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_8.mp3" data-audio-title="Story #8: Avalanche kills four soldiers in Indian-administered Kashmir - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXotZllMX0gwcmNrdENSVDZzdFRNa2k0LXJvdndnd3BPb015MzlCQWdibmdNdDdYRWdYdnZOZlFKVHpYS2Z6ZmRoczRTLVNld0lPTXBQdDU1c0llQVl1TWtFWnp1M21fclJCTEc3ODdHbjRGSk1fS21BczVUb2w2VnRQNkZLUElPdzJNT1lXZmgwMDlKV0UtMU4wLVpQNTVMdFF5MdIBqgFBVV95cUxQTVhNVlJEOXRuU1o5c0dWcWJjRldvRTdpNU5VWW12NHpwMmFVb2pHUzBlamYySmVlaHhEbnY4NnVRdks2OTVMbkFZdXZwZzBleGYxOXlrRHlzcFFja1BUcHZESmg1eHFBOVhhMjJOSVE3Y253eWpTY1F5R2NZazUydEFwQ1FxUDBUdU5HaGoxZ1ExcHh3VnJ6NzVyRnU3Z0NsSEhSOHJ4Q2d3dw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>Tragedy has struck security forces in Indian-administered Kashmir, where a fresh avalanche in the Kupwara sector claimed the lives of four soldiers. Heavy snowfall across the mountainous terrain has severely hampered access to remote villages and escalated risks for army personnel on patrol. This latest incident drives the total death toll from avalanches across Jammu and Kashmir to twenty-three this season. Rescue teams remain on high alert as they struggle to reach vulnerable outposts and clear blocked transport routes.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="India" data-slot="Morning" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings - Live Law" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Live Law</div>
+              <h2>Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings - Live Law</h2>
+              <p>A public interest litigation filed in the Supreme Court seeks a court-monitored investigation into recent encounter killings in West Bengal. The legal challenge follows widespread protests and transport strikes sparked by the custodial death of a truck driver.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_9.mp3" data-audio-title="Story #9: Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings - Live Law" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxONDY4YUhUTHAxS2J2cGE4c3ItdXVTalJkR2Y4aEVtbVpJSjVHejM4S0FocDdhcjRGSFJTbkllYldrOFFqVTg0WVNyRWZPaE1qMGliYmtTWlV6bE5aaXAxcDNsS3kwbG1XOW56dEpIUXBlUVQ0YXNQMl9fUHUyNG5lQzAzTVNyM2JqWUs4U1Fwc2dleU9zRXVtYkRzTHlBY0xydXZzNTZucTFKbnBXdUM3b9IBtgFBVV95cUxNb3FGUWdXR2pLcDViQlhKQ25SaHJhT0NzMHdpdFJEY3dOeEc2ZS1kTUxady1qUjItb2dhaVpOTUJqNkhrdjhaQ0dHX0dtaV9oYWVsdktaRl9nOGhveTdSaU5YLTdzNXd2al9oX2VjTVhOUEJ1RTg0dHdXVFNsVGNaMjUxYjIyTE1leW1OMlVaYXZvcjFtWnBRMU9lX2JzNUtGSEkyaFlqZlpfODlINVBTcDFoaXlsZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>A fresh legal battle has reached the Supreme Court of India through a public interest litigation demanding an independent probe into recent encounter killings in West Bengal. The petition comes in the wake of intense political friction and left-wing transport strikes protesting the alleged custodial death of a local truck driver named Rubel Sheikh. While the Supreme Court has previously emphasized that private defense is a legal right but revenge is not, petitioners are now pushing for a Central Bureau of Investigation probe and judicial inquiry into police actions across the state.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="World" data-slot="Morning" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump on Cuba: US patience with Cuban &#x27;dictatorship&#x27; is not unlimited - Forex Factory" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Forex Factory</div>
+              <h2>Trump on Cuba: US patience with Cuban &#x27;dictatorship&#x27; is not unlimited - Forex Factory</h2>
+              <p>United States President Trump issued a stern warning regarding Cuba, stating that American patience with the island nation&#x27;s government is not unlimited. The remarks follow recent U.S. military strikes on Havana that have drawn intense international scrutiny and condemnation.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_10.mp3" data-audio-title="Story #10: Trump on Cuba: US patience with Cuban &#x27;dictatorship&#x27; is not unlimited - Forex Factory" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkROZldVd2p0YTFoUHJ1eE85NjNwQUR4dFlxOUVIY2RaOEhQMXYxWnVveDBrdmJaZ2N4ck9vZk5VeHBGdUY2MkpIYmFrSURaOXAyT3FHYWhSd2E5aGR6TDFyOHNRcGVFTF96YW10VHB5Q0JkOEVuYnp4VWt1eDdnN1E0RjZCNmRoYVBQSnlQTmxQbmdzN2fSAZsBQVVfeXFMT0dLbDBhQzFHems3bDVxUmhoQlloRmY5TldjNlRkdVlXNmdXeVotb2dMdXBPOUNrOGYyOGh2SlRLWFllUVc0VzJUcTdNNjZ1ai1WQzBCZjJIeklZZTRBaE45ZDlRam1RMmVjRmVRQW5iaE12YzB2lFFwUUowU0F6QjJqOGViVC1zV0d4MW8xMTJDelNqU1dmdzF5U0E?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>United States President Trump has ramped up rhetoric against Havana, declaring that American patience with the Cuban dictatorship is not unlimited. The sharp warning follows a controversial U.S. military strike on the Cuban capital that has drawn widespread condemnation from global leaders at the United Nations. While administration officials defend the use of force as a necessary measure against human rights abuses, international diplomats have warned against further escalation, setting the stage for a bitter geopolitical showdown in the coming weeks.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="World" data-slot="Morning" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;Will not be lectured&#x27;: US defends Cuba strike at UN meet, warns of &#x27;Houthis of Caribbean&#x27; - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>&#x27;Will not be lectured&#x27;: US defends Cuba strike at UN meet, warns of &#x27;Houthis of Caribbean&#x27; - The Times of India</h2>
+              <p>During a tense United Nations Security Council meeting, U.S. diplomats forcefully defended military strikes against Cuba and rejected international lectures. Washington officials doubled down by comparing the Cuban government to maritime threat groups, labeling them the Houthis of the Caribbean.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_11.mp3" data-audio-title="Story #11: &#x27;Will not be lectured&#x27;: US defends Cuba strike at UN meet, warns of &#x27;Houthis of Caribbean&#x27; - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYVRpcXBlVkc1bEttV3pMWFd3X0JaU1ItQkNCcjdwQzEzTWJUSU1pZktjZm4xalZnNnpvT3pkek5YZmEyYnhYcHlCNTV2ZnFtY3dPLTd6UXVNZUVjbUlCMmVlV1NFLTZBTkNYNkVmMDNQTW54UnVCY2RNUlQ3Y1pPeURKMXc4RmZpN2xKWDBWbkxrQkhKdHAtci1NWmJPV1M5YzRvT2RsMm1lUjhkU0hqWDRBTUYwUXF1aWhMWUE3emtRcERKLVZVR1hUbDBRbk1idTY3Q1lrcUdNUEh2bDdYZ1RLOTYtUmZqckdN?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>Washington mounted a fierce defense of its military actions during a tense United Nations Security Council session called to address the strikes on Cuba. U.S. representatives made it clear that they would not be lectured by international critics, comparing the Cuban leadership to regional threat actors by labeling them the Houthis of the Caribbean. The sharp exchange highlighted deep divisions at the U.N., where global leaders roundly condemned the intervention while American and Cuban diplomats traded bitter accusations over human rights and sovereignty.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="World" data-slot="Morning" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Democrats vow to restrain Trump on Cuba, plan war-powers vote - Rediff.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Rediff.com</div>
+              <h2>Democrats vow to restrain Trump on Cuba, plan war-powers vote - Rediff.com</h2>
+              <p>Congressional Democrats are preparing a swift legislative push to restrain President Trump&#x27;s military actions regarding Cuba. Lawmakers have scheduled a war-powers vote for the upcoming week in an effort to halt unauthorized military operations once they take power in the new U.S. Congress.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_12.mp3" data-audio-title="Story #12: Democrats vow to restrain Trump on Cuba, plan war-powers vote - Rediff.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN2FGSlR5ODVRNVcyMmJVZlFVcXRfRU5VM1NCZWNSSjM4ZnNoM0lLRVMxZWlmbm5mZTk0a1IyQXItcTBNSUVNRzFUZFVUVlEzV25EbDVRN3hYdm41MDhWMDBVaVdaWDI4eVVLYzVBYkN2b2xxWlBFMU1Lb2JFVDNCU3BqVUlxdDFTNjRPdHBEa1doTzlZNXNyMVl1QWZ1YnFkRUw1bGwwZVNRWHhpa3d0UlRncmVLWVZJZGpFZHlhRDhSMXEzSXZBOEdtVFltbzctQ2U2SXRBMGc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>Democratic lawmakers in the United States Congress are moving quickly to challenge the White House following the military strikes on Havana. Vowing to rein in President Trump&#x27;s executive authority, congressional leaders have scheduled a war-powers vote for next week aimed at halting further military engagement in Cuba. The upcoming legislative battle underscores intense domestic political friction as opposition lawmakers seek to assert congressional oversight over foreign interventions and prevent further escalation.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Oil Futures Extend Decline With Market Focus on Middle East - WSJ" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">WSJ</div>
+              <h2>Oil Futures Extend Decline With Market Focus on Middle East - WSJ</h2>
+              <p>Global oil futures extended their downward trend as traders closely monitored shifting developments across the Middle East. Despite ongoing tensions and tanker disruptions near vital shipping lanes, broader market sentiment pointed toward easing supply fears heading into the year-end.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_13.mp3" data-audio-title="Story #13: Oil Futures Extend Decline With Market Focus on Middle East - WSJ" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOUWhjRTF5YmZkc0hUWC1SUWNEU3hqb0NsVzIzT1RGZzhYcFlrcmJYZHVrOEI1Z3JsSjU0alRhS29pYkVZVmNIVlpOMWhueEEyRDBRVkc3cDY5QWJFdUxSTEdfMFhQckN4dWdjUUZia1l4aXhWV3JBUjFOOGlYQU1wVG12UkpiVVlxUWhqbkQtRWY1Sy15RDg4TV9VaGZDbVFKU3Z6UnZhYTFCWE5aRXl0cTE2Q2ppNXV5TWVKeGFxY3pMbmli?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>Crude oil futures extended their recent market decline as global investors closely monitored unfolding geopolitical developments across the Middle East. Even though persistent security threats and tanker attacks in strategic waters have kept traders on edge throughout the quarter, prices drifted lower as broader supply concerns stabilized. Analysts note that while Brent crude has managed to hold elevated levels near the year-end, markets remain highly reactive to any sudden shifts in regional hostilities.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="Business &amp; Trends" data-slot="Morning" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Tata Trusts to meet on January 4; Charity Commissioner’s ultimatum likely to dominate discussions - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · Business &amp; Trends</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>Tata Trusts to meet on January 4; Charity Commissioner’s ultimatum likely to dominate discussions - Moneycontrol.com</h2>
+              <p>Tata Trusts have scheduled a critical board meeting for January fourth to address pressing administrative matters. The discussions are widely expected to be dominated by the Charity Commissioner&#x27;s strict governance ultimatum requiring structural changes among perpetual trustees.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_14.mp3" data-audio-title="Story #14: Tata Trusts to meet on January 4; Charity Commissioner’s ultimatum likely to dominate discussions - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVlhTZkZmNWJ1UFhEU1BIMGJVSDY1dm1RWXNDUkhZUXc3WUxqX0NGc2F6ckFNTzA4WWo1WS1OdnVIdE5SdmV6SUFJenR3STdlUzM0emNILW1nalhPbFItUXV0aVlPVjJxR3BIMTc1enlmTUQ1U1BxeWVaX2dQdm00NzF0cFJ5c1lTQjBlWUhLUnhhQkMzQ0JEc3E2NElZczRCV0JIRC10cnZIWk9zd1RONE0zN2Q3ZTVpZ0RCX05IUERUNEpjRi0wZXNmNVVydDdNVm0yQnVzdkFmUERXUFQ5aWtlbW5RdVpqa3J6MGs1YVZvSnZPNHfSAfsBQVVfeXFMTjhXQjZiM1p2REM2b1o2UGw2TlJxbW5McVhQMGloUVV2TXpHSG0wd0pBX0tpRzZaS1BFRTlBWmh3U1dsMkF0T1hHWUFFZ1dXYkVQUGwycWM4MlhTZVpTZm9ZUEY0RDllZlZSMTd6dnZvdHN2WnFockNnODhEN05yY1NkMlROQjA4NDJRRXY3bG52M01vazdCQ0FYVHZablVnZWEzS3ExbDBFejNYYWhkSlI1aFZKYlpkS2x4eXF0X0dLLUhGY09taVdxS01YcWFPRVhJcHRXeWF1SEs0aG9oSmpEMEppcDktX0NzUWNTb051M1BFZ0h2UW1FNG8?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>Tata Trusts have formally convened a crucial board meeting scheduled for January fourth, where internal governance issues will take center stage. Discussions are expected to be completely dominated by the recent ultimatum issued by the Charity Commissioner, which directs trustees to resolve ongoing disputes and restructure perpetual trustee positions. With regulatory pressure mounting and a mid-January compliance deadline looming, the outcome of this high-stakes meeting will be closely watched by corporate observers and legal experts alike.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation - Moneycontrol.com</h2>
+              <p>A parliamentary standing committee has recommended a comprehensive review of India&#x27;s thirty percent cryptocurrency tax and one percent tax deducted at source. The panel concluded that the country is not yet prepared for broad, overarching crypto regulations given ongoing risks of fraud and cyberattacks.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_15.mp3" data-audio-title="Story #15: Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi-wFBVV95cUxONGVFaWczaWxfRmQxZEtHajFqT1hPQ0NmV0pubXdFalpuM0dxX2JLUXBCVnJyR045NGNvM1lBRGZVWkJQMEpQZlo2SWJfeUpHaElYMkxnVDNjQzRuLXNQbGdPRkVmUmJxbi1uQ1FkWC1LTE9MWFlrT2RXRzJsb2I2OFowRGtqOHdveXRZZWdRTVcybU5WcHBjZC1OSGl5TjZ3aXNVWkxlelA1Vl9QODVJekZidmQ3MW1mcFJaOVM4N0M4cGFIZWg1SXRmblFmYjY4R0tYc1AtbnVGM2d2Y0N0Y0YyTl90bWVOWDREQXVza050djNBX2hTcGt3TQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>A parliamentary standing committee has released findings suggesting that India is currently not prepared for comprehensive regulation of cryptocurrencies. Highlighting ongoing concerns regarding cyberattacks and financial fraud, the panel urged the government to review the existing punitive tax structure, specifically pointing to the thirty percent levy on crypto gains and the one percent tax deducted at source. The committee noted a significant gap between estimated tax evasion demands and actual recoveries, prompting calls for a more balanced regulatory framework to protect retail investors.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="Tech &amp; AI" data-slot="Morning" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Google Says Gemini AI Models&#x27; Code Stolen. Hacker Used Employee Credential - NDTV" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#16 · Tech &amp; AI</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">NDTV</div>
+              <h2>Google Says Gemini AI Models&#x27; Code Stolen. Hacker Used Employee Credential - NDTV</h2>
+              <p>Google has confirmed a severe cybersecurity breach involving the theft of source code for two of its advanced Gemini AI models. The attacker successfully bypassed perimeter security by exploiting compromised employee credentials within a cloud testing environment.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_16.mp3" data-audio-title="Story #16: Google Says Gemini AI Models&#x27; Code Stolen. Hacker Used Employee Credential - NDTV" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaGR2aGYwd3RXWlJJS1RFd1BOMlhjU2VJRVlYQ3FWckdCSWFRNXhMOVhoVW1GbjkzSGFuUGJ5SlFHTUprTDRFMl9xdE9kTjFHcFBaZmY0R3VIdTVXYjhRUFpHQkRXZ0pwRGpKTWJVRVhPMjAxSlM4eXZEMDhjb0tKbjBHSlppeXZMN0NvNUNYZkJqTkZGbzJBMnlvZEZBdE1ORWduUHd0UFFPSXl3bUpmOUt1dUprSDFIc2ZtZjQxblpKUkE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>Technology giant Google has confirmed a major data breach after hackers managed to steal proprietary source code belonging to two of its flagship Gemini artificial intelligence models. According to company disclosures, the unauthorized actor gained access by compromising valid employee credentials within a cloud testing environment. While Google has moved quickly to secure its infrastructure and investigate the extent of the leak, the incident highlights persistent security vulnerabilities facing major artificial intelligence developers amid intense global competition.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#17 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Livemint</div>
+              <h2>Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint</h2>
+              <p>Indian stock markets opened on a flat to cautious note as investors weighed mixed international cues from Wall Street and Asian indices. Persistent geopolitical tensions in the Middle East and fluctuating crude oil prices continued to influence market sentiment.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_17.mp3" data-audio-title="Story #17: Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMihAJBVV95cUxQS0pPM3RGNk1VVU91NkdMT0FmSWNIaVRXVEF4RDFZUExzV1RTQjV6QkxjNWlzM2poeUNoQmx3MnNMemdMem9pT2FhOHBSck9XRFpXZ05HellvbjNHMzVtc2p2Y0lWeGo0UFp2c0daZ1c0aU51Ulg0QndVMUxUdHVuUmhvSDdvM25GZlY5NDl3WVZDZmtfcjlOY3ZJZTJpMDJQQnU2Y0VnRDA2NGY2QlJNUUdkZnhCdnRRQnh4c1h3LUFLdzNMVXlmemFrdURGWEJJc1lFN3JiRFoyLTkwanFpSkYwTUhvYTh1MHprVzlES1pZamZScU9ndFQwRW5sU0dXREZ2RQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>Indian benchmark indices opened on a cautious note as investors digested a mixed bag of global cues from Wall Street and major Asian markets. While foreign institutional investor buying provided some underlying support, sentiment remained subdued due to ongoing geopolitical flare-ups and rising oil prices. Market participants are closely tracking GIFT Nifty trends alongside macroeconomic updates to gauge near-term direction as the trading week draws to a close.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="World" data-slot="Morning" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump defends strikes on Cuba as &#x27;necessary&#x27;; world leaders demand respect for sovereignty - The New Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#18 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The New Indian Express</div>
+              <h2>Trump defends strikes on Cuba as &#x27;necessary&#x27;; world leaders demand respect for sovereignty - The New Indian Express</h2>
+              <p>U.S. President Trump defended recent military strikes against Cuba as a necessary security measure against an oppressive regime. Concurrently, world leaders united in demanding strict adherence to international law and respect for national sovereignty.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_18.mp3" data-audio-title="Story #18: Trump defends strikes on Cuba as &#x27;necessary&#x27;; world leaders demand respect for sovereignty - The New Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTWg1c0FPUkthQTNudGRuSFg2c0JKVlN4TzlPS1Y4R3hSaVJTeFRXb1VoSDBCWVltYi1Qc0tlaTBGaTY2VTM1TjJBbzByeUJHZnBEc05lS2JlZHRxZTI4ZlVVYVdEdm02THJhUlFKRUczbWNUVUd4SV9ydWxvd25pbmhGMDllbElCM0IyMmlDN01ZWWtiU0hpRGZGdnFxNEs0OVNscXBIaVRESDZqQklWWnFBbXM0WXZkRGNJc3hoMDdxSmVlVnN4cGxQTkVBRUFvUU5SQg?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>United States President Trump has vigorously defended recent military strikes against Cuba, asserting that the use of force was entirely necessary to counter regional threats. The justification has done little to appease the international community, however, as world leaders continue to issue strong statements demanding absolute respect for national sovereignty and international law. The diplomatic rift highlights an escalating global confrontation over Washington&#x27;s willingness to execute unilateral military operations in the Western Hemisphere.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="World" data-slot="Morning" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump Still Weighing Combat Ops In Iran In Next Few Weeks: Axios - Forex Factory" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#19 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Forex Factory</div>
+              <h2>Trump Still Weighing Combat Ops In Iran In Next Few Weeks: Axios - Forex Factory</h2>
+              <p>Reports indicate that U.S. President Trump is actively weighing potential combat operations against Iran over the coming weeks. High-level national security discussions and diplomatic meetings with regional allies are reportedly underway to determine the next strategic moves.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_19.mp3" data-audio-title="Story #19: Trump Still Weighing Combat Ops In Iran In Next Few Weeks: Axios - Forex Factory" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-19')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzFCUHZ4VFhlSnpHbU5zSk9uZGNEWHgwR1ZGcU53UTZWRXRhcEIzeEdpOGpUNFE0S0NqX1p2RGs2SUZpTEhtWGdZMkItaVM1UjVnSm5LRm13dUFGTC1DMlVucjNpeGZJWGtYRG84NlJicnhlNEE5U0puYU9meThacTZCRTdDWnVqeUowadIBkgFBVV95cUxOazQ1RXhyVjRBYkQ4dnZ2VnRqbXNRZDZVLTNJNE1jODJfWTEyN1BodkJtaHZYQUEyREh0UndqVW85bUp1NVZjTllIaTJJdTJONy15SlpIUlFsaUsxdUZPZzRDcUpXN1dReUZZbW1sYWxuYlVxODN4aGt3b2VZb3RaWnRMWG5kWlRCQTJ4WTUydHVmZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden>According to recent media reports citing high-level administration sources, United States President Trump is actively evaluating potential combat operations against Iran in the coming weeks. National security officials have been holding intensive consultations with regional allies and top advisors to review military options. While diplomatic channels remain officially open, the prospect of fresh military action has kept global energy markets and foreign policy analysts on high alert as tensions in the Middle East persist.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-20" data-category="World" data-slot="Morning" data-story-id="20">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;We&#x27;re not fighting&#x27;: Trump claims US has &#x27;total control&#x27; over Hormuz, war in &#x27;final period&#x27; - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#20 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>&#x27;We&#x27;re not fighting&#x27;: Trump claims US has &#x27;total control&#x27; over Hormuz, war in &#x27;final period&#x27; - The Times of India</h2>
+              <p>U.S. President Trump asserted that the United States maintains total control over the strategic Strait of Hormuz, declaring that current military engagements are in their final period. Despite the reassuring rhetoric, regional actors continue to question Washington&#x27;s long-term diplomatic commitments.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_20.mp3" data-audio-title="Story #20: &#x27;We&#x27;re not fighting&#x27;: Trump claims US has &#x27;total control&#x27; over Hormuz, war in &#x27;final period&#x27; - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-20')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUFdNQUdIazQxVW5SS082NTQyVmdCUzhSUmdHVmJMV2ZaUnRJN0w0Tmp0cnhoN2NtSklOUXhWNmhJaE9RRi1pa0RlSWxRSU83bkU0WUFHTlpRbXNZdDcyc1hSd3FoWmZHVEtWTXBOMVM0aXdVNjRoaHpoNWprMjFaS0xPblh2VkdmNGR4OG04VVBXZ2hTakJtVHUwWXFOVW1sTUwyU2M2RHg4NXdpaHdsVU1KVkl3dDBNVkVQdm5QalZDNk5mRnNQTnVCUGozM2xDVmZMa0U4NkRNSUhSc0hwRzlhQlFSNFI2a1HSAe8BQVVfeXFMTWFPM3pVamxuaWlMRUVsdjljVlhtb3dZcm9HYU1yRGVHbXp1emp5UlFubmw4elE3NGhRaDR6Y0NvS3d0OFowZ2RRVFdGVXNMOFptZmJMVGFtUl9mUnZDc3NuX1ZMdDVybXZ6N3lQdEU0S2o3TmhmWk5rUzVPMnlsRUxIdU1aUm40UndwUGJ2c0U0Rkc3ZmVROXZBbjNjYkZCMmhtWVFUbDM4NERidm12Yy1FQUMyczI2QXVRUjE0Y0NHY2NsVjFNWlhIZV9Jbm5zdGs4bF9iMnZfUkpBT3JST3ozWTlKVDMtdFNNalhwdUk?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-20" hidden>In a series of bold assertions regarding ongoing Middle East operations, United States President Trump claimed that Washington maintains total control over the vital Strait of Hormuz. Stressing that American forces are not engaged in an open-ended war, he described the current military phase as being in its final period and suggested Tehran is growing desperate for a diplomatic deal. However, regional authorities have expressed skepticism regarding Washington&#x27;s assertions, leaving the long-term stability of vital shipping lanes subject to intense international debate.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-21" data-category="Hot Topic" data-slot="Morning" data-story-id="21">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump on chip-export controls; PCE data ahead - what’s moving markets - Investing.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#21 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Investing.com</div>
+              <h2>Trump on chip-export controls; PCE data ahead - what’s moving markets - Investing.com</h2>
+              <p>President Trump has commented on upcoming semiconductor export controls and artificial intelligence hardware limits as markets brace for crucial personal consumption expenditures data. Investors are closely tracking policy shifts and supply chain regulations ahead of January first. Analysts expect heightened volatility across major tech stocks as regulatory clarity unfolds.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_21.mp3" data-audio-title="Story #21: Trump on chip-export controls; PCE data ahead - what’s moving markets - Investing.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-21')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSzhDczBRZTJiWmw5dkp3cHVGQWtYTEQ5SVVOcDZPVWY5Y3QwX3ZyRkNkNXBacG4xRzQ0LXdxdmRZYzNrdW9QMXBteXVjQmhhMExVZ2FQR01fSkdYS3czemxibk51bnNyZEgycmpMLXBOeWVaMDgySFU5bWl4eXUxc011RUVRV3dJbGtoV0xURkZwb05scmJoRTRPaTQxZTZWYVBaTXpjRlcyclc4T21vcVZQbFFGTkVi?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-21" hidden>Good morning. Financial markets are reacting to fresh commentary from President Trump regarding semiconductor export controls and strict limits on artificial intelligence hardware shipments. Investors are also preparing for upcoming personal consumption expenditures data releases that will shape Federal Reserve rate expectations moving forward. With key dates approaching on the economic calendar, technology giants like Nvidia remain at the center of investor focus as regulatory frameworks face potential overhauls in the coming days. Market participants are carefully evaluating how these trade restrictions might impact global supply chains and corporate valuations across the technology sector.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-22" data-category="Hot Topic" data-slot="Morning" data-story-id="22">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Meet Trump’s ‘Cuba whisperer’: Rubio’s boyhood dream gets its moment - The Economic Times" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#22 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Economic Times</div>
+              <h2>Meet Trump’s ‘Cuba whisperer’: Rubio’s boyhood dream gets its moment - The Economic Times</h2>
+              <p>Marco Rubio is driving foreign policy discussions following targeted American strikes on the Havana port. Supporters and critics alike are examining the long-term strategic goals behind the administration&#x27;s aggressive actions against the Cuban government. Congressional leaders have begun receiving briefings from the State Department regarding the operation.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_22.mp3" data-audio-title="Story #22: Meet Trump’s ‘Cuba whisperer’: Rubio’s boyhood dream gets its moment - The Economic Times" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-22')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOWjZQUjJtOEcyNURWemttYjV2UEk5SkFqRUpLOHl5U1pPRkVJWC0xcVQ2SURJelZ6SV9EeXJROVNMVEFtS0l4WFdEaHFPSXRDT3N2VHI1Z3RBLXJ5azd6YmprWDJtTnM5WEotNUxaOVRucldnUW9JNzdhbG52U3QxSm5jQW5KbGUzamZHVkQ1UG5jbEw5TTNtcWx1ZWtVQmw0X0RsSGEtcmd1dHBVb0ZVWElPczA5SFlDcC0zUTZxdWFRZGNSVWhZQ1Zn0gHPAUFVX3lxTFBGUTJqdDAyamVFUVUwQjk3YnNxYXJhejZILURQdGlSaThmemcyWHpHRVktcHUwdHZSODJnazR2NlFEbVk2ek5DZm11THhWbHFldERvazFSTGtfUVV3dGhROHZYYTFqR25iYVcwVWF5d19OT2hscHVWY3Z0aHNERVlLR2xpX1g1N1l6a2xqb05VZlM1MTV0bFZBNzhFbXM3VUdYSWduUkZPWGhzNVZKOG5NMzgtOVk0QlpCdWNudEJNd2xhb1JqRkg0US00VjJlZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-22" hidden>Turning to international diplomacy, Marco Rubio is stepping into a defining moment as his long-standing vision for United States policy toward Cuba takes center stage. Recent targeted strikes on the Havana port have intensified global scrutiny, with officials defending the military action as a precise intervention against a failing system. Analysts and lawmakers are debating the broader geopolitical ramifications of this assertive stance, exploring how it fits into the broader Latin America strategy of the administration. As diplomatic channels buzz with activity, the State Department continues to brief key congressional stakeholders on the unfolding situation.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-23" data-category="Business &amp; Trends" data-slot="Morning" data-story-id="23">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="The fish on your plate could soon taste different. Here&#x27;s why - Moneycontrol.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#23 · Business &amp; Trends</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Moneycontrol.com</div>
+              <h2>The fish on your plate could soon taste different. Here&#x27;s why - Moneycontrol.com</h2>
+              <p>Shifting marine ecosystems driven by El Niño conditions are significantly impacting global fisheries and aquaculture production. Anchovy catches have plummeted by eighty percent, rattling supply chains across the seafood industry. Scientists warn that these sustained temperature anomalies will continue to alter the composition and flavor profile of marine life.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_23.mp3" data-audio-title="Story #23: The fish on your plate could soon taste different. Here&#x27;s why - Moneycontrol.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-23')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY1ExMXNnblcxc3hieWU5TmFaYlVhTkU2ODNid3JkRTBPOFk5MFBVYmFTUUJjMHNqX2NoVTFwX1phdGx1U0k3bF9OeE1DbFhrVWxPa0FQZ29WN29EUjUyZDU0ZmJWWDdULXZvblJoTHBGYUhsb01QU1R0UVE3VGpfTm9RSWNOSW4wZ3kxblJUU3pmNmZuR0I5NWdqUldFMVRxS19XeFBlRWw5UDM4VmUwNm1sN20zV2k5?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-23" hidden>In environmental and lifestyle news, consumers may soon notice a distinct change in the taste and availability of seafood due to severe disruptions in global marine ecosystems. Driven by powerful El Niño weather patterns, ocean temperatures have shifted dramatically, causing anchovy catches to plummet by eighty percent in key regions. This sudden drop is rattling global fish farming and commercial supply chains, forcing producers to adapt to altered marine environments. Researchers warn that unless ocean temperatures stabilize, the long-term health and dietary profile of marine life will face permanent transformations.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-24" data-category="World" data-slot="Morning" data-story-id="24">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Regime change, economic control &amp; more: 7 things US could gain from attacking Cuba - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#24 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>Regime change, economic control &amp; more: 7 things US could gain from attacking Cuba - The Times of India</h2>
+              <p>Foreign policy experts are analyzing the multifaceted strategic gains the United States might pursue through military intervention in Cuba. Discussions center around potential political transitions, economic restructuring, and regional security realignments. However, international analysts caution that forced regime change carries severe financial and diplomatic risks.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_24.mp3" data-audio-title="Story #24: Regime change, economic control &amp; more: 7 things US could gain from attacking Cuba - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-24')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEZXbm4xMWkxX21PTU5FNXJwSGF5ZGpCR0V5S2ZONHNWVnIyMnNlX1dBNXYydnpwZWVTX1FJeWhoRldpbGpQMUMxb3BiNUVfZ2dGR2tySjdNZWh0T0F2QVBuVlRYN3JLUVRBWWhJaDV0WUxxUk9aSE1rMmxLZzdOalNidHhSbTVDUDNSV2ZfSkxzd0l0NzlrdW9fUWFtMUhqbm01ZWtjTGpXMWJFVGR6VzBrQW5pXzVyM0d3OEZqQy1fUExmRXJGSks1cVlUMTBRSUliRy0tWGdydTJBbGxQSEFoOA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-24" hidden>Analyzing the broader geopolitical strategy, foreign policy experts are outlining the potential objectives behind American intervention in Cuba, ranging from regime change to long-term economic control. While proponents argue that strategic strikes could dismantle a failing governance structure and reshape Caribbean alliances, seasoned diplomats warn of immense financial and humanitarian fallout. Unlike previous military engagements in the region, dealing with Havana presents unique structural hurdles that could easily backfire on Washington. International observers continue to monitor how these escalating tensions might redefine US foreign policy doctrines for years to come.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-25" data-category="World" data-slot="Morning" data-story-id="25">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#25 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland - Al Jazeera</h2>
+              <p>Recent Russian bombardments have killed eight people across Ukraine while President Putin acknowledged that a cruise missile crossed into Finnish airspace. In response to the growing security threat, Finland has announced the purchase of an eighty-five million dollar anti-drone radar system. Defense analysts remain deeply concerned about escalating border violations in Northern Europe.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2026-12-30/story_25.mp3" data-audio-title="Story #25: Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-25')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGFsVm82MjBvaThrQzhfYjloSThFbWg2blJXd0ZpOHlXRUkzUDdiT2owdi1rMDBPcUloQXk4YjBRR2JvU3JlZjNuR2ZRTnBoX2xZcVFlbWdfYXRIRkVsSHZlZEtMRkgtMkZHQVBHcjNCSWdVWVNYdTIxc0RsLWpON18zZUVXVzVLeng0ZjFGYkFjNUY1YUxnX0hmVlBFMlNZdE9RbXk5dldSWGhuTmx5LXhRR1hKWjFr0gG-AUFVX3lxTE1FMmtXVFlVclpVTEFKeVlQYVdrbzl1cFhQQU41OTl1bUg1UV9nYnJ1VXRSMm5zNE5DdmppVVVjYmxJV1A4V1NLY3VpMnpkeVlDX3lNY285cGgycUJ2WDNkTURDeHFZdl9qa1ZoWi1jYVEyNkZjbUVlbHdfbmp4b3pIekhNRDZnQTFOWHZSUk9sVG41c01qRnZmRjdzTjhwLVRDNUZwZWt1d2hQQWpzXzZtWWo3TTBKNjREMFRTTHc?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-25" hidden>In conflict updates from Eastern Europe, heavy Russian airstrikes have resulted in eight deaths across Ukraine amid ongoing military escalations. Compounding regional tensions, President Vladimir Putin confirmed that a Russian cruise missile crossed into Finnish airspace, though Moscow has characterized the incident as a navigational malfunction. Defense analysts and security officials remain skeptical of that explanation, viewing the incursion as part of a dangerous pattern in the grey zone. In direct response to these airspace violations, Finland has finalized an eighty-five million dollar purchase of advanced anti-drone radar systems to bolster national defense.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Morning", "category": "Hot Topic", "headline": "Bangladesh ‘summons’ Indian High Commissioner over Hasina’s failed homecoming bid, priors MEA pushes back - The Hindu", "newsletter_summary": "Bangladesh has formally summoned the Indian High Commissioner following former Prime Minister Sheikh Hasina's failed attempt to return home. The Ministry of External Affairs in New Delhi has pushed back firmly against Dhaka's protests, maintaining that Hasina's return represented a voluntary and entirely obvious course of action.", "deep_dive_audio_script": "Diplomatic tensions between New Delhi and Dhaka have flared up significantly after Bangladesh summoned the Indian High Commissioner. The diplomatic friction stems from Sheikh Hasina's failed bid to stage a homecoming. While Dhaka reacted with intense anger, India's Ministry of External Affairs has strongly pushed back against the criticism. New Delhi maintains that Hasina's attempt to return was completely voluntary, describing it as an obvious course of action. Observers note this dispute could cast a long shadow over bilateral relations as both nations navigate the complex political fallout from her departure.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOEMtWmhkMjRSNUQxc2RrX1d1THJBVC1ZMkpQSWlTUGZrYlZuZDNyMTB0TWlfQ3lGanJ0MlUwWWZFZEpJZ2o1MkFyTk9GMndCblZOZThpWjZQMDVKYjJQRk5GdDRJLTYxYktxUURpVUlOMEcyS2xySGdfSHRKTk1CcWNMdVk4Nkg2Tkx3T2g0X3Fhand5Q0ljWTBMZElqOEZwR0xQbW1CaUxRNjN1YS0wZXJLZ3hSYl9JX2pUamF4TXFxbVlVQWhjTnQzVHk1WlFYdm4xazVR?oc=5", "image_url": null}, {"id": 2, "slot": "Morning", "category": "Hot Topic", "headline": "IRGC members 'stranded' at Phuket airport after intervention, claims top US official; video captures chao - The Times of India", "newsletter_summary": "Hundreds of Iranians, including top military personnel from the Islamic Revolutionary Guard Corps, have been left stranded at Phuket airport in Thailand. A top United States official confirmed the disruption followed aggressive U.S. intervention to block Iran-linked flights, creating chaotic scenes captured widely on video.", "deep_dive_audio_script": "Chaos erupted at Thailand's Phuket airport after hundreds of Iranian nationals, including high-ranking members of the Islamic Revolutionary Guard Corps, found themselves completely stranded. According to a top United States official, the sudden travel paralysis was triggered by a direct American intervention blocking Iran-linked flights. Viral videos from the terminal capture the mounting frustration and confusion among the travelers. The incident highlights the far-reaching scope of Washington's ongoing measures against Iranian military networks across international transit hubs.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOektvZmJkVVlUTHNHVHVtdWRIUjduWHdhTHl0VjdFQk5sUVZacnJUYVgxbUVfSlEtdnJPbE5ITWVtbDVUc29TTm5sNHRwb01qdXZkbEs1UWJyWnR0UFJUbFpHbVN2aG1JWG9LSlpwSFpxZHVST0FzNlVSckJ4SmRDUWt3VlhBYUhKY2RtWTNDVVRSZm1Mam8zbDBKOFRTa3pJWmV4aUdWZUt3cXdkLTN2SFlZenp3X0dCc2xIU1k2dGxhNHB6MFJQVFNSMHB2RDVXZEFjOW1XbW1PQmh2c0QyeW9WVzhSdS1KU2lVRVMtQ19YQlpG?oc=5", "image_url": null}, {"id": 3, "slot": "Morning", "category": "Hot Topic", "headline": "Video: Two US F-16 Fighter Jets Collide, Catch Fire On Runway - NDTV", "newsletter_summary": "Two United States F-16 fighter jets collided on the tarmac at Tucson International Airport, erupting into a massive fireball. The Federal Aviation Administration reported the ground crash occurred after an air traffic controller instructed the lead plane to stop, prompting immediate emergency response efforts.", "deep_dive_audio_script": "Dramatic footage has emerged from Tucson International Airport in Arizona following a collision between two United States F-16 fighter jets on the active runway. The violent impact sent a massive fireball into the air as both military aircraft quickly caught fire. According to initial findings from the Federal Aviation Administration, the accident occurred shortly after an air traffic controller instructed the lead plane to come to a halt. Emergency crews rushed to the scene immediately, though details regarding pilot injuries and the extent of the damage are still emerging.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaGxnR2kxZWc0WWlsNzNBb2N0MXBYMmMzMUU5cDFHNEx2R1NLdC11THZZR3Nmcm5PVUhvWW93Smdrd2hnam5zbHN1Vkg4MERTNzhMVmRIOGFuVTN0ckFBV3J5VmZILV9TamZmT2hldWw3a0xXRXZUR2l0OHZFUU13ZEhTZzdkdFl2Zm9LbmFKVnYzSzAxdTdaNEhYa29XY2pmOE55LS1jOGxhRl9WaDVUS3NTTTZ4QQ?oc=5", "image_url": null}, {"id": 4, "slot": "Morning", "category": "India", "headline": "Hundreds of tourists stranded in Sonamarg hotels with snow covering two floors, many post SOSes online - The Hindu", "newsletter_summary": "Severe winter weather in Jammu and Kashmir has trapped hundreds of tourists inside Sonamarg hotels, with snow piling up to cover two full building floors. Affected visitors have turned to social media to post urgent SOS messages as rescue operations struggle against freezing temperatures and blocked mountain roads.", "deep_dive_audio_script": "Severe winter fury across Jammu and Kashmir has left hundreds of tourists effectively trapped inside hotels in Sonamarg, where towering snowdrifts have accumulated up to two floors high. Desperate visitors have taken to social media platforms to post urgent SOS messages as continuous heavy snowfall paralyzes the region. While rescue teams have managed to evacuate nearly five hundred stranded travelers elsewhere in the valley, treacherous black ice and waterlogging continue to hamper travel toward Srinagar airport. Authorities have issued health advisories as the death toll from recent avalanches mounts.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOeFBESTRnRDdXdjVTdDJpSWlrdjA2c19zZUN0a0tfZWh3VnBERjN2UWV1MWtHWkRPaVlUZHhCVWZuODIzQnlfN01HYVVVcXpIQlYzc1R6N2ZGVGFaUTB4bnc2d25lanFKMmJqZEc4UEItU0U1U2szLVdweHE0bk9QMWd3cDNqZmZfRlp2b3NfMlZFejIwTjJLN1FfeGZXNExnVUNjcjFSZEExbFV1UU9xRjRYTGE1Z0t6c1JZaTZkQmtQTGg5djRMQk4yS2pQMVVCZXhtcEQ0UURwYVp6T1VYQUd3X1g5WlZZRkU2MzVTVF9RZ0QwblFoWnI4aTRmT2UwYjc3dU11UmxUQdIBkAJBVV95cUxOYlJrS21oMTVWVVFLdUVHVmNob09tcUJuUWpLeHJNR1JJa3dkajk1WGhOdDFHZTE2aEVrTUFuRk5ZVGhPckpndThKS3JvRFA0cVRWRTlXdW9DNEIxNjVBaVRpeHNNdVVVbDExTmwzSU5mWnFRdmxybUZkOGFKeGxhSl90U3RSemUzbTZ4Ukh2V2lOQ2ljUGJETUdqRWFVa0h1bWhHdFpRcUR4eGJwVzBfOV9NYjJGTnhaN25oT2s1eG9KcDRqR0NrcnVFcE1MSGhmaVcwb2R3SzJ4QWl4NERzT2ozTUw1UXdDYWd2RzZqM3NHR19HYTNwWUdDS3gxbUJQbmNTMFlHTFcyTXg2SF9iMQ?oc=5", "image_url": null}, {"id": 5, "slot": "Morning", "category": "India", "headline": "Delhi conducts cloud seeding: Artificial rain backed by wind cleans air - India Today", "newsletter_summary": "Delhi authorities carried out cloud seeding operations aimed at inducing artificial rain to combat severe air pollution. While officials credited the resulting precipitation and favorable winds for successfully clearing the city's air, weather experts and independent analysts argue that natural meteorological systems drove the pollution drop.", "deep_dive_audio_script": "In a fresh attempt to combat toxic smog, Delhi authorities initiated a cloud seeding operation to induce artificial rainfall across the capital. Government officials reported that the combined effect of the artificial showers and supportive wind patterns significantly cleaned the city's air. However, the claims have sparked considerable debate among meteorologists. Independent experts and weather analysts argue that the temporary drop in pollution was primarily driven by prevailing natural weather systems rather than the cloud seeding exercise, which has faced scrutiny over documented efficacy.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGgwdjNEVkh1SFRlTC1wSTFhZ1liSG4yV3RvazRqSVZLU3FNczVuZ0xETkdRcjNQWk5BNkV2eEtXRmpxSGk0SFdPWTNOTmxfLWFtQ01aU3lvRmNXdHQtMWtIR29PdDI1bjVvbnhxQ1U2Nk1SeVR3VWRYNjZJdFlWNDJoOEc2aGhKdkVNTGpodFZyWVpDODlOLXhPX1BOS2Z6RGpzcERkcmRvQkZuUGZvb21vU1k0NE9WM1Bv0gHAAUFVX3lxTE9HU2t1SElYdWVDOWFmN3EwcmRHcllsLXJ1emo5QnlYSmx1SnNvcllicDB5QXhtNTZiQkU3M2c3V21EdTMwc2NfYjI3Sl9DaTBUV0ZQR29vR19yaU1yRFE1aHRHRlBBWVNXelR3WFVJeFdLUVJEcGVBRzE2Z01OTFVrOTFFMnRxa3V1eGJuWldKUXgzXzRPdVpTVGFvWWN0N3BxRjMzakt5T1VXcjNjV3VHeHVoZ0FIbWRiSTJqcktmYQ?oc=5", "image_url": null}, {"id": 6, "slot": "Morning", "category": "World", "headline": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters", "newsletter_summary": "Beijing has strongly condemned the recent United States military strike against Cuba, labeling the action a violation of national sovereignty. At the same time, Chinese diplomatic officials emphasized their desire to maintain steady and stable diplomatic ties with Washington moving forward.", "deep_dive_audio_script": "Beijing has issued a stern condemnation of the recent United States military strike targeting Cuba, joining a chorus of international critics denouncing the violation of sovereignty. Despite the sharp rebuke, Chinese officials simultaneously struck a conciliatory tone regarding bilateral relations, hailing steady ties with Washington. Analysts suggest Beijing is attempting to balance its opposition to unilateral American military actions with a pragmatic desire to keep channels of communication open with the White House as global tensions remain elevated.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5", "image_url": null}, {"id": 7, "slot": "Morning", "category": "India", "headline": "Cold Wave Alert: Delhi May Shiver At 5 Degrees Today, Rain Likely On Weekend - NDTV", "newsletter_summary": "The India Meteorological Department issued a cold wave alert as Delhi temperatures are expected to plunge to around five degrees Celsius. Dense fog continues to disrupt transport across northern India, while forecasters predict potential rainfall over the upcoming weekend.", "deep_dive_audio_script": "North India is firmly in the grip of an intense cold wave, with Delhi temperatures forecasted to touch a freezing five degrees Celsius. The India Meteorological Department has issued red alerts for very dense fog across the capital, Uttar Pradesh, Punjab, and Haryana, severely restricting visibility and delaying flights. Meanwhile, Kashmir is enduring its heaviest December precipitation in thirty-five years, compounding winter disruptions. Meteorologists warn that residents should brace for continued shivering conditions, with rain expected to hit the region over the weekend.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdzg5TWx4a1A2NG1ydVJYbnpjUUNWbENaOWJ6S3RNeldtaWxOaUh3ekkxZ2VINE5VMWpzWV9NOUFTdjJ6NV9iODBTYy1KZU5hNTFETlFwOFQ1SS1vTU5yVlhtdHlKTU9fM1VTZmxLVmREU2FWVXJSZ2EtT2laSzFnMldOTUJXdlg3dzJvV1FhZXBvTXBIM2lzbGlSTmNiUk5semdYbVJaeEVLTDZxSHJYTU9mUkJXdlJqaHE0U0Fqak5LQzFKNDNqMXA1bTJJel9QRGlOYWJ6M3BYWGQ4WVHSAeYBQVVfeXFMTlUtV1U3elk5WVI3UHc2TFJpY3VpZUw0ZGFNQUxHS3M1dkM5SURPamp5ZHI0ampSVW1sZ0RLeWl0cFNWM2dsWXBnejNTcFBzZUY3S3B1RkxTV1pPcU5IOGVUWXdsVlVEdG56Smc2aFgtZ080NWjSGh1TFI0eWwzN1hHTTBSdm51UEtYYmw2bmVWSUFUMnU0ZGQwU2tqUVVjdWJTT1NmWUsyMmdMWHJzOHFadmNDcURueEZ5UW45Z2l1cE9fRHZMNC1BMXdTNlNvallBSWx2WnNIR1NySmMtMjlMWlN4SFE?oc=5", "image_url": null}, {"id": 8, "slot": "Morning", "category": "India", "headline": "Avalanche kills four soldiers in Indian-administered Kashmir - Al Jazeera", "newsletter_summary": "Four Indian soldiers lost their lives after being struck by a fresh avalanche in the Kupwara sector of Kashmir. This latest tragedy brings the total death toll from weather-related avalanches across Jammu and Kashmir up to twenty-three amid ongoing emergency rescue operations.", "deep_dive_audio_script": "Tragedy has struck security forces in Indian-administered Kashmir, where a fresh avalanche in the Kupwara sector claimed the lives of four soldiers. Heavy snowfall across the mountainous terrain has severely hampered access to remote villages and escalated risks for army personnel on patrol. This latest incident drives the total death toll from avalanches across Jammu and Kashmir to twenty-three this season. Rescue teams remain on high alert as they struggle to reach vulnerable outposts and clear blocked transport routes.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXotZllMX0gwcmNrdENSVDZzdFRNa2k0LXJvdndnd3BPb015MzlCQWdibmdNdDdYRWdYdnZOZlFKVHpYS2Z6ZmRoczRTLVNld0lPTXBQdDU1c0llQVl1TWtFWnp1M21fclJCTEc3ODdHbjRGSk1fS21BczVUb2w2VnRQNkZLUElPdzJNT1lXZmgwMDlKV0UtMU4wLVpQNTVMdFF5MdIBqgFBVV95cUxQTVhNVlJEOXRuU1o5c0dWcWJjRldvRTdpNU5VWW12NHpwMmFVb2pHUzBlamYySmVlaHhEbnY4NnVRdks2OTVMbkFZdXZwZzBleGYxOXlrRHlzcFFja1BUcHZESmg1eHFBOVhhMjJOSVE3Y253eWpTY1F5R2NZazUydEFwQ1FxUDBUdU5HaGoxZ1ExcHh3VnJ6NzVyRnU3Z0NsSEhSOHJ4Q2d3dw?oc=5", "image_url": null}, {"id": 9, "slot": "Morning", "category": "India", "headline": "Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings - Live Law", "newsletter_summary": "A public interest litigation filed in the Supreme Court seeks a court-monitored investigation into recent encounter killings in West Bengal. The legal challenge follows widespread protests and transport strikes sparked by the custodial death of a truck driver.", "deep_dive_audio_script": "A fresh legal battle has reached the Supreme Court of India through a public interest litigation demanding an independent probe into recent encounter killings in West Bengal. The petition comes in the wake of intense political friction and left-wing transport strikes protesting the alleged custodial death of a local truck driver named Rubel Sheikh. While the Supreme Court has previously emphasized that private defense is a legal right but revenge is not, petitioners are now pushing for a Central Bureau of Investigation probe and judicial inquiry into police actions across the state.", "source_name": "Live Law", "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDY4YUhUTHAxS2J2cGE4c3ItdXVTalJkR2Y4aEVtbVpJSjVHejM4S0FocDdhcjRGSFJTbkllYldrOFFqVTg0WVNyRWZPaE1qMGliYmtTWlV6bE5aaXAxcDNsS3kwbG1XOW56dEpIUXBlUVQ0YXNQMl9fUHUyNG5lQzAzTVNyM2JqWUs4U1Fwc2dleU9zRXVtYkRzTHlBY0xydXZzNTZucTFKbnBXdUM3b9IBtgFBVV95cUxNb3FGUWdXR2pLcDViQlhKQ25SaHJhT0NzMHdpdFJEY3dOeEc2ZS1kTUxady1qUjItb2dhaVpOTUJqNkhrdjhaQ0dHX0dtaV9oYWVsdktaRl9nOGhveTdSaU5YLTdzNXd2al9oX2VjTVhOUEJ1RTg0dHdXVFNsVGNaMjUxYjIyTE1leW1OMlVaYXZvcjFtWnBRMU9lX2JzNUtGSEkyaFlqZlpfODlINVBTcDFoaXlsZw?oc=5", "image_url": null}, {"id": 10, "slot": "Morning", "category": "World", "headline": "Trump on Cuba: US patience with Cuban 'dictatorship' is not unlimited - Forex Factory", "newsletter_summary": "United States President Trump issued a stern warning regarding Cuba, stating that American patience with the island nation's government is not unlimited. The remarks follow recent U.S. military strikes on Havana that have drawn intense international scrutiny and condemnation.", "deep_dive_audio_script": "United States President Trump has ramped up rhetoric against Havana, declaring that American patience with the Cuban dictatorship is not unlimited. The sharp warning follows a controversial U.S. military strike on the Cuban capital that has drawn widespread condemnation from global leaders at the United Nations. While administration officials defend the use of force as a necessary measure against human rights abuses, international diplomats have warned against further escalation, setting the stage for a bitter geopolitical showdown in the coming weeks.", "source_name": "Forex Factory", "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkROZldVd2p0YTFoUHJ1eE85NjNwQUR4dFlxOUVIY2RaOEhQMXYxWnVveDBrdmJaZ2N4ck9vZk5VeHBGdUY2MkpIYmFrSURaOXAyT3FHYWhSd2E5aGR6TDFyOHNRcGVFTF96YW10VHB5Q0JkOEVuYnp4VWt1eDdnN1E0RjZCNmRoYVBQSnlQTmxQbmdzN2fSAZsBQVVfeXFMT0dLbDBhQzFHems3bDVxUmhoQlloRmY5TldjNlRkdVlXNmdXeVotb2dMdXBPOUNrOGYyOGh2SlRLWFllUVc0VzJUcTdNNjZ1ai1WQzBCZjJIeklZZTRBaE45ZDlRam1RMmVjRmVRQW5iaE12YzB2lFFwUUowU0F6QjJqOGViVC1zV0d4MW8xMTJDelNqU1dmdzF5U0E?oc=5", "image_url": null}, {"id": 11, "slot": "Morning", "category": "World", "headline": "'Will not be lectured': US defends Cuba strike at UN meet, warns of 'Houthis of Caribbean' - The Times of India", "newsletter_summary": "During a tense United Nations Security Council meeting, U.S. diplomats forcefully defended military strikes against Cuba and rejected international lectures. Washington officials doubled down by comparing the Cuban government to maritime threat groups, labeling them the Houthis of the Caribbean.", "deep_dive_audio_script": "Washington mounted a fierce defense of its military actions during a tense United Nations Security Council session called to address the strikes on Cuba. U.S. representatives made it clear that they would not be lectured by international critics, comparing the Cuban leadership to regional threat actors by labeling them the Houthis of the Caribbean. The sharp exchange highlighted deep divisions at the U.N., where global leaders roundly condemned the intervention while American and Cuban diplomats traded bitter accusations over human rights and sovereignty.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYVRpcXBlVkc1bEttV3pMWFd3X0JaU1ItQkNCcjdwQzEzTWJUSU1pZktjZm4xalZnNnpvT3pkek5YZmEyYnhYcHlCNTV2ZnFtY3dPLTd6UXVNZUVjbUlCMmVlV1NFLTZBTkNYNkVmMDNQTW54UnVCY2RNUlQ3Y1pPeURKMXc4RmZpN2xKWDBWbkxrQkhKdHAtci1NWmJPV1M5YzRvT2RsMm1lUjhkU0hqWDRBTUYwUXF1aWhMWUE3emtRcERKLVZVR1hUbDBRbk1idTY3Q1lrcUdNUEh2bDdYZ1RLOTYtUmZqckdN?oc=5", "image_url": null}, {"id": 12, "slot": "Morning", "category": "World", "headline": "Democrats vow to restrain Trump on Cuba, plan war-powers vote - Rediff.com", "newsletter_summary": "Congressional Democrats are preparing a swift legislative push to restrain President Trump's military actions regarding Cuba. Lawmakers have scheduled a war-powers vote for the upcoming week in an effort to halt unauthorized military operations once they take power in the new U.S. Congress.", "deep_dive_audio_script": "Democratic lawmakers in the United States Congress are moving quickly to challenge the White House following the military strikes on Havana. Vowing to rein in President Trump's executive authority, congressional leaders have scheduled a war-powers vote for next week aimed at halting further military engagement in Cuba. The upcoming legislative battle underscores intense domestic political friction as opposition lawmakers seek to assert congressional oversight over foreign interventions and prevent further escalation.", "source_name": "Rediff.com", "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN2FGSlR5ODVRNVcyMmJVZlFVcXRfRU5VM1NCZWNSSjM4ZnNoM0lLRVMxZWlmbm5mZTk0a1IyQXItcTBNSUVNRzFUZFVUVlEzV25EbDVRN3hYdm41MDhWMDBVaVdaWDI4eVVLYzVBYkN2b2xxWlBFMU1Lb2JFVDNCU3BqVUlxdDFTNjRPdHBEa1doTzlZNXNyMVl1QWZ1YnFkRUw1bGwwZVNRWHhpa3d0UlRncmVLWVZJZGpFZHlhRDhSMXEzSXZBOEdtVFltbzctQ2U2SXRBMGc?oc=5", "image_url": null}, {"id": 13, "slot": "Morning", "category": "Finance & Markets", "headline": "Oil Futures Extend Decline With Market Focus on Middle East - WSJ", "newsletter_summary": "Global oil futures extended their downward trend as traders closely monitored shifting developments across the Middle East. Despite ongoing tensions and tanker disruptions near vital shipping lanes, broader market sentiment pointed toward easing supply fears heading into the year-end.", "deep_dive_audio_script": "Crude oil futures extended their recent market decline as global investors closely monitored unfolding geopolitical developments across the Middle East. Even though persistent security threats and tanker attacks in strategic waters have kept traders on edge throughout the quarter, prices drifted lower as broader supply concerns stabilized. Analysts note that while Brent crude has managed to hold elevated levels near the year-end, markets remain highly reactive to any sudden shifts in regional hostilities.", "source_name": "WSJ", "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUWhjRTF5YmZkc0hUWC1SUWNEU3hqb0NsVzIzT1RGZzhYcFlrcmJYZHVrOEI1Z3JsSjU0alRhS29pYkVZVmNIVlpOMWhueEEyRDBRVkc3cDY5QWJFdUxSTEdfMFhQckN4dWdjUUZia1l4aXhWV3JBUjFOOGlYQU1wVG12UkpiVVlxUWhqbkQtRWY1Sy15RDg4TV9VaGZDbVFKU3Z6UnZhYTFCWE5aRXl0cTE2Q2ppNXV5TWVKeGFxY3pMbmli?oc=5", "image_url": null}, {"id": 14, "slot": "Morning", "category": "Business & Trends", "headline": "Tata Trusts to meet on January 4; Charity Commissioner’s ultimatum likely to dominate discussions - Moneycontrol.com", "newsletter_summary": "Tata Trusts have scheduled a critical board meeting for January fourth to address pressing administrative matters. The discussions are widely expected to be dominated by the Charity Commissioner's strict governance ultimatum requiring structural changes among perpetual trustees.", "deep_dive_audio_script": "Tata Trusts have formally convened a crucial board meeting scheduled for January fourth, where internal governance issues will take center stage. Discussions are expected to be completely dominated by the recent ultimatum issued by the Charity Commissioner, which directs trustees to resolve ongoing disputes and restructure perpetual trustee positions. With regulatory pressure mounting and a mid-January compliance deadline looming, the outcome of this high-stakes meeting will be closely watched by corporate observers and legal experts alike.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVlhTZkZmNWJ1UFhEU1BIMGJVSDY1dm1RWXNDUkhZUXc3WUxqX0NGc2F6ckFNTzA4WWo1WS1OdnVIdE5SdmV6SUFJenR3STdlUzM0emNILW1nalhPbFItUXV0aVlPVjJxR3BIMTc1enlmTUQ1U1BxeWVaX2dQdm00NzF0cFJ5c1lTQjBlWUhLUnhhQkMzQ0JEc3E2NElZczRCV0JIRC10cnZIWk9zd1RONE0zN2Q3ZTVpZ0RCX05IUERUNEpjRi0wZXNmNVVydDdNVm0yQnVzdkFmUERXUFQ5aWtlbW5RdVpqa3J6MGs1YVZvSnZPNHfSAfsBQVVfeXFMTjhXQjZiM1p2REM2b1o2UGw2TlJxbW5McVhQMGloUVV2TXpHSG0wd0pBX0tpRzZaS1BFRTlBWmh3U1dsMkF0T1hHWUFFZ1dXYkVQUGwycWM4MlhTZVpTZm9ZUEY0RDllZlZSMTd6dnZvdHN2WnFockNnODhEN05yY1NkMlROQjA4NDJRRXY3bG52M01vazdCQ0FYVHZablVnZWEzS3ExbDBFejNYYWhkSlI1aFZKYlpkS2x4eXF0X0dLLUhGY09taVdxS01YcWFPRVhJcHRXeWF1SEs0aG9oSmpEMEppcDktX0NzUWNTb051M1BFZ0h2UW1FNG8?oc=5", "image_url": null}, {"id": 15, "slot": "Morning", "category": "Finance & Markets", "headline": "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation - Moneycontrol.com", "newsletter_summary": "A parliamentary standing committee has recommended a comprehensive review of India's thirty percent cryptocurrency tax and one percent tax deducted at source. The panel concluded that the country is not yet prepared for broad, overarching crypto regulations given ongoing risks of fraud and cyberattacks.", "deep_dive_audio_script": "A parliamentary standing committee has released findings suggesting that India is currently not prepared for comprehensive regulation of cryptocurrencies. Highlighting ongoing concerns regarding cyberattacks and financial fraud, the panel urged the government to review the existing punitive tax structure, specifically pointing to the thirty percent levy on crypto gains and the one percent tax deducted at source. The committee noted a significant gap between estimated tax evasion demands and actual recoveries, prompting calls for a more balanced regulatory framework to protect retail investors.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONGVFaWczaWxfRmQxZEtHajFqT1hPQ0NmV0pubXdFalpuM0dxX2JLUXBCVnJyR045NGNvM1lBRGZVWkJQMEpQZlo2SWJfeUpHaElYMkxnVDNjQzRuLXNQbGdPRkVmUmJxbi1uQ1FkWC1LTE9MWFlrT2RXRzJsb2I2OFowRGtqOHdveXRZZWdRTVcybU5WcHBjZC1OSGl5TjZ3aXNVWkxlelA1Vl9QODVJekZidmQ3MW1mcFJaOVM4N0M4cGFIZWg1SXRmblFmYjY4R0tYc1AtbnVGM2d2Y0N0Y0YyTl90bWVOWDREQXVza050djNBX2hTcGt3TQ?oc=5", "image_url": null}, {"id": 16, "slot": "Morning", "category": "Tech & AI", "headline": "Google Says Gemini AI Models' Code Stolen. Hacker Used Employee Credential - NDTV", "newsletter_summary": "Google has confirmed a severe cybersecurity breach involving the theft of source code for two of its advanced Gemini AI models. The attacker successfully bypassed perimeter security by exploiting compromised employee credentials within a cloud testing environment.", "deep_dive_audio_script": "Technology giant Google has confirmed a major data breach after hackers managed to steal proprietary source code belonging to two of its flagship Gemini artificial intelligence models. According to company disclosures, the unauthorized actor gained access by compromising valid employee credentials within a cloud testing environment. While Google has moved quickly to secure its infrastructure and investigate the extent of the leak, the incident highlights persistent security vulnerabilities facing major artificial intelligence developers amid intense global competition.", "source_name": "NDTV", "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaGR2aGYwd3RXWlJJS1RFd1BOMlhjU2VJRVlYQ3FWckdCSWFRNXhMOVhoVW1GbjkzSGFuUGJ5SlFHTUprTDRFMl9xdE9kTjFHcFBaZmY0R3VIdTVXYjhRUFpHQkRXZ0pwRGpKTWJVRVhPMjAxSlM4eXZEMDhjb0tKbjBHSlppeXZMN0NvNUNYZkJqTkZGbzJBMnlvZEZBdE1ORWduUHd0UFFPSXl3bUpmOUt1dUprSDFIc2ZtZjQxblpKUkE?oc=5", "image_url": null}, {"id": 17, "slot": "Morning", "category": "Finance & Markets", "headline": "Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint", "newsletter_summary": "Indian stock markets opened on a flat to cautious note as investors weighed mixed international cues from Wall Street and Asian indices. Persistent geopolitical tensions in the Middle East and fluctuating crude oil prices continued to influence market sentiment.", "deep_dive_audio_script": "Indian benchmark indices opened on a cautious note as investors digested a mixed bag of global cues from Wall Street and major Asian markets. While foreign institutional investor buying provided some underlying support, sentiment remained subdued due to ongoing geopolitical flare-ups and rising oil prices. Market participants are closely tracking GIFT Nifty trends alongside macroeconomic updates to gauge near-term direction as the trading week draws to a close.", "source_name": "Livemint", "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS0pPM3RGNk1VVU91NkdMT0FmSWNIaVRXVEF4RDFZUExzV1RTQjV6QkxjNWlzM2poeUNoQmx3MnNMemdMem9pT2FhOHBSck9XRFpXZ05HellvbjNHMzVtc2p2Y0lWeGo0UFp2c0daZ1c0aU51Ulg0QndVMUxUdHVuUmhvSDdvM25GZlY5NDl3WVZDZmtfcjlOY3ZJZTJpMDJQQnU2Y0VnRDA2NGY2QlJNUUdkZnhCdnRRQnh4c1h3LUFLdzNMVXlmemFrdURGWEJJc1lFN3JiRFoyLTkwanFpSkYwTUhvYTh1MHprVzlES1pZamZScU9ndFQwRW5sU0dXREZ2RQ?oc=5", "image_url": null}, {"id": 18, "slot": "Morning", "category": "World", "headline": "Trump defends strikes on Cuba as 'necessary'; world leaders demand respect for sovereignty - The New Indian Express", "newsletter_summary": "U.S. President Trump defended recent military strikes against Cuba as a necessary security measure against an oppressive regime. Concurrently, world leaders united in demanding strict adherence to international law and respect for national sovereignty.", "deep_dive_audio_script": "United States President Trump has vigorously defended recent military strikes against Cuba, asserting that the use of force was entirely necessary to counter regional threats. The justification has done little to appease the international community, however, as world leaders continue to issue strong statements demanding absolute respect for national sovereignty and international law. The diplomatic rift highlights an escalating global confrontation over Washington's willingness to execute unilateral military operations in the Western Hemisphere.", "source_name": "The New Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTWg1c0FPUkthQTNudGRuSFg2c0JKVlN4TzlPS1Y4R3hSaVJTeFRXb1VoSDBCWVltYi1Qc0tlaTBGaTY2VTM1TjJBbzByeUJHZnBEc05lS2JlZHRxZTI4ZlVVYVdEdm02THJhUlFKRUczbWNUVUd4SV9ydWxvd25pbmhGMDllbElCM0IyMmlDN01ZWWtiU0hpRGZGdnFxNEs0OVNscXBIaVRESDZqQklWWnFBbXM0WXZkRGNJc3hoMDdxSmVlVnN4cGxQTkVBRUFvUU5SQg?oc=5", "image_url": null}, {"id": 19, "slot": "Morning", "category": "World", "headline": "Trump Still Weighing Combat Ops In Iran In Next Few Weeks: Axios - Forex Factory", "newsletter_summary": "Reports indicate that U.S. President Trump is actively weighing potential combat operations against Iran over the coming weeks. High-level national security discussions and diplomatic meetings with regional allies are reportedly underway to determine the next strategic moves.", "deep_dive_audio_script": "According to recent media reports citing high-level administration sources, United States President Trump is actively evaluating potential combat operations against Iran in the coming weeks. National security officials have been holding intensive consultations with regional allies and top advisors to review military options. While diplomatic channels remain officially open, the prospect of fresh military action has kept global energy markets and foreign policy analysts on high alert as tensions in the Middle East persist.", "source_name": "Forex Factory", "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzFCUHZ4VFhlSnpHbU5zSk9uZGNEWHgwR1ZGcU53UTZWRXRhcEIzeEdpOGpUNFE0S0NqX1p2RGs2SUZpTEhtWGdZMkItaVM1UjVnSm5LRm13dUFGTC1DMlVucjNpeGZJWGtYRG84NlJicnhlNEE5U0puYU9meThacTZCRTdDWnVqeUowadIBkgFBVV95cUxOazQ1RXhyVjRBYkQ4dnZ2VnRqbXNRZDZVLTNJNE1jODJfWTEyN1BodkJtaHZYQUEyREh0UndqVW85bUp1NVZjTllIaTJJdTJONy15SlpIUlFsaUsxdUZPZzRDcUpXN1dReUZZbW1sYWxuYlVxODN4aGt3b2VZb3RaWnRMWG5kWlRCQTJ4WTUydHVmZw?oc=5", "image_url": null}, {"id": 20, "slot": "Morning", "category": "World", "headline": "'We're not fighting': Trump claims US has 'total control' over Hormuz, war in 'final period' - The Times of India", "newsletter_summary": "U.S. President Trump asserted that the United States maintains total control over the strategic Strait of Hormuz, declaring that current military engagements are in their final period. Despite the reassuring rhetoric, regional actors continue to question Washington's long-term diplomatic commitments.", "deep_dive_audio_script": "In a series of bold assertions regarding ongoing Middle East operations, United States President Trump claimed that Washington maintains total control over the vital Strait of Hormuz. Stressing that American forces are not engaged in an open-ended war, he described the current military phase as being in its final period and suggested Tehran is growing desperate for a diplomatic deal. However, regional authorities have expressed skepticism regarding Washington's assertions, leaving the long-term stability of vital shipping lanes subject to intense international debate.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUFdNQUdIazQxVW5SS082NTQyVmdCUzhSUmdHVmJMV2ZaUnRJN0w0Tmp0cnhoN2NtSklOUXhWNmhJaE9RRi1pa0RlSWxRSU83bkU0WUFHTlpRbXNZdDcyc1hSd3FoWmZHVEtWTXBOMVM0aXdVNjRoaHpoNWprMjFaS0xPblh2VkdmNGR4OG04VVBXZ2hTakJtVHUwWXFOVW1sTUwyU2M2RHg4NXdpaHdsVU1KVkl3dDBNVkVQdm5QalZDNk5mRnNQTnVCUGozM2xDVmZMa0U4NkRNSUhSc0hwRzlhQlFSNFI2a1HSAe8BQVVfeXFMTWFPM3pVamxuaWlMRUVsdjljVlhtb3dZcm9HYU1yRGVHbXp1emp5UlFubmw4elE3NGhRaDR6Y0NvS3d0OFowZ2RRVFdGVXNMOFptZmJMVGFtUl9mUnZDc3NuX1ZMdDVybXZ6N3lQdEU0S2o3TmhmWk5rUzVPMnlsRUxIdU1aUm40UndwUGJ2c0U0Rkc3ZmVROXZBbjNjYkZCMmhtWVFUbDM4NERidm12Yy1FQUMyczI2QXVRUjE0Y0NHY2NsVjFNWlhIZV9Jbm5zdGs4bF9iMnZfUkpBT3JST3ozWTlKVDMtdFNNalhwdUk?oc=5", "image_url": null}, {"id": 21, "slot": "Morning", "category": "Hot Topic", "headline": "Trump on chip-export controls; PCE data ahead - what’s moving markets - Investing.com", "newsletter_summary": "President Trump has commented on upcoming semiconductor export controls and artificial intelligence hardware limits as markets brace for crucial personal consumption expenditures data. Investors are closely tracking policy shifts and supply chain regulations ahead of January first. Analysts expect heightened volatility across major tech stocks as regulatory clarity unfolds.", "deep_dive_audio_script": "Good morning. Financial markets are reacting to fresh commentary from President Trump regarding semiconductor export controls and strict limits on artificial intelligence hardware shipments. Investors are also preparing for upcoming personal consumption expenditures data releases that will shape Federal Reserve rate expectations moving forward. With key dates approaching on the economic calendar, technology giants like Nvidia remain at the center of investor focus as regulatory frameworks face potential overhauls in the coming days. Market participants are carefully evaluating how these trade restrictions might impact global supply chains and corporate valuations across the technology sector.", "source_name": "Investing.com", "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSzhDczBRZTJiWmw5dkp3cHVGQWtYTEQ5SVVOcDZPVWY5Y3QwX3ZyRkNkNXBacG4xRzQ0LXdxdmRZYzNrdW9QMXBteXVjQmhhMExVZ2FQR01fSkdYS3czemxibk51bnNyZEgycmpMLXBOeWVaMDgySFU5bWl4eXUxc011RUVRV3dJbGtoV0xURkZwb05scmJoRTRPaTQxZTZWYVBaTXpjRlcyclc4T21vcVZQbFFGTkVi?oc=5", "image_url": null}, {"id": 22, "slot": "Morning", "category": "Hot Topic", "headline": "Meet Trump’s ‘Cuba whisperer’: Rubio’s boyhood dream gets its moment - The Economic Times", "newsletter_summary": "Marco Rubio is driving foreign policy discussions following targeted American strikes on the Havana port. Supporters and critics alike are examining the long-term strategic goals behind the administration's aggressive actions against the Cuban government. Congressional leaders have begun receiving briefings from the State Department regarding the operation.", "deep_dive_audio_script": "Turning to international diplomacy, Marco Rubio is stepping into a defining moment as his long-standing vision for United States policy toward Cuba takes center stage. Recent targeted strikes on the Havana port have intensified global scrutiny, with officials defending the military action as a precise intervention against a failing system. Analysts and lawmakers are debating the broader geopolitical ramifications of this assertive stance, exploring how it fits into the broader Latin America strategy of the administration. As diplomatic channels buzz with activity, the State Department continues to brief key congressional stakeholders on the unfolding situation.", "source_name": "The Economic Times", "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWjZQUjJtOEcyNURWemttYjV2UEk5SkFqRUpLOHl5U1pPRkVJWC0xcVQ2SURJelZ6SV9EeXJROVNMVEFtS0l4WFdEaHFPSXRDT3N2VHI1Z3RBLXJ5azd6YmprWDJtTnM5WEotNUxaOVRucldnUW9JNzdhbG52U3QxSm5jQW5KbGUzamZHVkQ1UG5jbEw5TTNtcWx1ZWtVQmw0X0RsSGEtcmd1dHBVb0ZVWElPczA5SFlDcC0zUTZxdWFRZGNSVWhZQ1Zn0gHPAUFVX3lxTFBGUTJqdDAyamVFUVUwQjk3YnNxYXJhejZILURQdGlSaThmemcyWHpHRVktcHUwdHZSODJnazR2NlFEbVk2ek5DZm11THhWbHFldERvazFSTGtfUVV3dGhROHZYYTFqR25iYVcwVWF5d19OT2hscHVWY3Z0aHNERVlLR2xpX1g1N1l6a2xqb05VZlM1MTV0bFZBNzhFbXM3VUdYSWduUkZPWGhzNVZKOG5NMzgtOVk0QlpCdWNudEJNd2xhb1JqRkg0US00VjJlZw?oc=5", "image_url": null}, {"id": 23, "slot": "Morning", "category": "Business & Trends", "headline": "The fish on your plate could soon taste different. Here's why - Moneycontrol.com", "newsletter_summary": "Shifting marine ecosystems driven by El Niño conditions are significantly impacting global fisheries and aquaculture production. Anchovy catches have plummeted by eighty percent, rattling supply chains across the seafood industry. Scientists warn that these sustained temperature anomalies will continue to alter the composition and flavor profile of marine life.", "deep_dive_audio_script": "In environmental and lifestyle news, consumers may soon notice a distinct change in the taste and availability of seafood due to severe disruptions in global marine ecosystems. Driven by powerful El Niño weather patterns, ocean temperatures have shifted dramatically, causing anchovy catches to plummet by eighty percent in key regions. This sudden drop is rattling global fish farming and commercial supply chains, forcing producers to adapt to altered marine environments. Researchers warn that unless ocean temperatures stabilize, the long-term health and dietary profile of marine life will face permanent transformations.", "source_name": "Moneycontrol.com", "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY1ExMXNnblcxc3hieWU5TmFaYlVhTkU2ODNid3JkRTBPOFk5MFBVYmFTUUJjMHNqX2NoVTFwX1phdGx1U0k3bF9OeE1DbFhrVWxPa0FQZ29WN29EUjUyZDU0ZmJWWDdULXZvblJoTHBGYUhsb01QU1R0UVE3VGpfTm9RSWNOSW4wZ3kxblJUU3pmNmZuR0I5NWdqUldFMVRxS19XeFBlRWw5UDM4VmUwNm1sN20zV2k5?oc=5", "image_url": null}, {"id": 24, "slot": "Morning", "category": "World", "headline": "Regime change, economic control & more: 7 things US could gain from attacking Cuba - The Times of India", "newsletter_summary": "Foreign policy experts are analyzing the multifaceted strategic gains the United States might pursue through military intervention in Cuba. Discussions center around potential political transitions, economic restructuring, and regional security realignments. However, international analysts caution that forced regime change carries severe financial and diplomatic risks.", "deep_dive_audio_script": "Analyzing the broader geopolitical strategy, foreign policy experts are outlining the potential objectives behind American intervention in Cuba, ranging from regime change to long-term economic control. While proponents argue that strategic strikes could dismantle a failing governance structure and reshape Caribbean alliances, seasoned diplomats warn of immense financial and humanitarian fallout. Unlike previous military engagements in the region, dealing with Havana presents unique structural hurdles that could easily backfire on Washington. International observers continue to monitor how these escalating tensions might redefine US foreign policy doctrines for years to come.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEZXbm4xMWkxX21PTU5FNXJwSGF5ZGpCR0V5S2ZONHNWVnIyMnNlX1dBNXYydnpwZWVTX1FJeWhoRldpbGpQMUMxb3BiNUVfZ2dGR2tySjdNZWh0T0F2QVBuVlRYN3JLUVRBWWhJaDV0WUxxUk9aSE1rMmxLZzdOalNidHhSbTVDUDNSV2ZfSkxzd0l0NzlrdW9fUWFtMUhqbm01ZWtjTGpXMWJFVGR6VzBrQW5pXzVyM0d3OEZqQy1fUExmRXJGSks1cVlUMTBRSUliRy0tWGdydTJBbGxQSEFoOA?oc=5", "image_url": null}, {"id": 25, "slot": "Morning", "category": "World", "headline": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland - Al Jazeera", "newsletter_summary": "Recent Russian bombardments have killed eight people across Ukraine while President Putin acknowledged that a cruise missile crossed into Finnish airspace. In response to the growing security threat, Finland has announced the purchase of an eighty-five million dollar anti-drone radar system. Defense analysts remain deeply concerned about escalating border violations in Northern Europe.", "deep_dive_audio_script": "In conflict updates from Eastern Europe, heavy Russian airstrikes have resulted in eight deaths across Ukraine amid ongoing military escalations. Compounding regional tensions, President Vladimir Putin confirmed that a Russian cruise missile crossed into Finnish airspace, though Moscow has characterized the incident as a navigational malfunction. Defense analysts and security officials remain skeptical of that explanation, viewing the incursion as part of a dangerous pattern in the grey zone. In direct response to these airspace violations, Finland has finalized an eighty-five million dollar purchase of advanced anti-drone radar systems to bolster national defense.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGFsVm82MjBvaThrQzhfYjloSThFbWg2blJXd0ZpOHlXRUkzUDdiT2owdi1rMDBPcUloQXk4YjBRR2JvU3JlZjNuR2ZRTnBoX2xZcVFlbWdfYXRIRkVsSHZlZEtMRkgtMkZHQVBHcjNCSWdVWVNYdTIxc0RsLWpON18zZUVXVzVLeng0ZjFGYkFjNUY1YUxnX0hmVlBFMlNZdE9RbXk5dldSWGhuTmx5LXhRR1hKWjFr0gG-AUFVX3lxTE1FMmtXVFlVclpVTEFKeVlQYVdrbzl1cFhQQU41OTl1bUg1UV9nYnJ1VXRSMm5zNE5DdmppVVVjYmxJV1A4V1NLY3VpMnpkeVlDX3lNY285cGgycUJ2WDNkTURDeHFZdl9qa1ZoWi1jYVEyNkZjbUVlbHdfbmp4b3pIekhNRDZnQTFOWHZSUk9sVG41c01qRnZmRjdzTjhwLVRDNUZwZWt1d2hQQWpzXzZtWWo3TTBKNjREMFRTTHc?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
