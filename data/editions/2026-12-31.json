@@ -1,8 +1,8 @@
 {
   "date_iso": "2026-12-31",
   "date_label": "December 31, 2026",
-  "edition_tagline": "Morning briefing on global conflicts, economic revisions, corporate scandals, and market movements.",
-  "master_briefing_script": "Good morning, and welcome to your December thirty first briefing. We begin in Jammu and Kashmir, where a massive avalanche has struck the Gurez area, leaving over sixty people feared dead as rescue operations battle severe blizzards and buried roads. In Tamil Nadu, the government has announced a six thousand crore rupee drought relief package, granting farmers a twelve month moratorium on agricultural loan repayments across thirty eight districts. Across the border, Pakistan faces high political tension as President Asif Ali Zardari draws a hard line against military chief Asim Munir's reported plans to divide the provinces. In the Maldives, President Mohamed Muizzu has delivered a sharply worded veiled swipe at a neighboring nation, accusing it of seeking to control the archipelago and cause harm. Meanwhile, a major expose by Maharashtra food and drug administration official Tukaram Mundhe revealed staggering hospital markups, with a seventeen rupee paracetamol tablet sold for up to eight hundred rupees in private facilities. India's post covid GDP growth average has been officially revised upward from eight point six percent to eleven point two percent following major statistical reforms. Looking at trade, fresh tariff cuts under the India-United Kingdom trade deal take effect today, lowering import duties on premium Scotch whiskies like Johnnie Walker and Glenfiddich alongside Rolls-Royce vehicles. In the national capital, Delhi recorded a chilly minimum temperature of seven degrees Celsius with an air quality index of two hundred thirty seven. In New York, security has been drastically heightened around Times Square for New Year celebrations amid escalating global conflicts. Intelligence reports indicate Iran still retains seventy percent of its missile stockpiles despite recent US and Israeli strikes, while oil prices jumped six percent on reports of potential new American military action. US President Donald Trump announced a conversation with Russian President Vladimir Putin regarding a fragile new year ceasefire and prisoner swap between Moscow and Kyiv. Indian benchmark indices paused in the final trading session of twenty twenty six, wrapping up their first annual loss in eleven years. In US trade policy, Washington announced a fifteen percent tariff on refined copper imports effective January first, while President Trump signed legislation banning Chinese automotive imports through at least twenty forty two. Tech major Zoho reported a data breach impacting customer contact details after a social engineering attack compromised two employee accounts, though passwords remained unexposed. Finally, Snapchat agreed to a three hundred fifty million dollar settlement in the United States, introducing mandatory daily screen time limits and nighttime restrictions for teenage users, while US intelligence reports show Cuba's leadership remaining deeply entrenched despite mounting pressure.\n\nStarting with our top stories for the day, an Indian national convicted of child cruelty and sexual battery has been taken into custody by US immigration authorities following his release from a California jail. Moving to international conflict, Yemen's Houthis have issued threats against a major Riyadh commercial tower while Saudi Arabia successfully intercepts an incoming missile. In weather news, a powerful monster winter storm is slamming California, threatening communities with severe floods, avalanches, and up to twelve feet of snow in the Sierra Nevada. In aviation updates, a dramatic military plane crash at Ecuador's Cuenca Airport has resulted in at least two fatalities and sparked a massive fireball near local buildings. Meanwhile, hundreds of travelers, including members of Iran's Revolutionary Guard, remain stranded in Phuket after the United States blocked their return flights. Finally, escalating regional tensions, Iran's Foreign Minister has stated that the country is currently more prepared for war than at any previous time in its history.",
+  "edition_tagline": "Midday briefing covering major developments from global security and diplomacy to trade, politics, and extreme weather.",
+  "master_briefing_script": "Welcome to your midday news briefing for December thirty first, twenty twenty six. We begin in Indian Kashmir, where at least sixty five people have died in a devastating avalanche following decades-worst snowfall. Prime Minister Modi is closely monitoring rescue efforts in snowbound villages. In national politics, former Supreme Court judge Justice Satish Chandra Sharma has taken charge as head of the Delimitation Commission, drawing sharp opposition criticism. Globally, millions are celebrating New Year twenty twenty seven with grand fireworks, even as geopolitical tensions persist. US intelligence sources report no evidence that Cuba is developing missiles, following recent US strikes and strong defiance from President Diaz-Canel. Meanwhile, oil prices spiked over six percent after reports of potential US strikes on Iran, compounding regional transport disruptions. On the economic front, consumers are cheering new free trade agreements as duties on Scotch whisky, British cars, and Swiss chocolates drop starting January first. Political funding data reveals the BJP cornered seventy two percent of political donations last fiscal year, pulling in twenty four hundred fourteen crore rupees. In Eastern Europe, Russia and Ukraine have entered a temporary two-day New Year ceasefire alongside a major three hundred fifty prisoner swap. Digital banking faced hurdles as ICICI Bank services experienced outages amid a wider wave of cyberattacks and DDoS alerts. In the luxury sector, Kering and Gucci face ongoing fallout and millions in lost market value following a controversial leaked video and executive apology. In defense matters, China's military has issued fresh baseless claims regarding Arunachal Pradesh following a critical US Pentagon report. Finally, Turkiye expects a smooth return to the F-35 fighter program after offloading its disputed Russian S-400 missile defense systems.",
   "stories": [
     {
       "id": 1,
@@ -443,8 +443,173 @@
       "source_name": "Forex Factory",
       "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbFZVMGJQMGNHMi00Mi1iU1lYcW9ST2lVM01pQm0xbTh0QVNEcFJFUjV0M01RWGpOQTBTV29rS214MjVkdG1tRkRKdG5hdUwzSjZpRmlMNTJyeWV5a3AzWVNqOWU2Ty1GQmgxbzIwaERQenVzc2hwalFzT3NjNUxNQTBnUFpYRWxlY1dBX3NsZ0tJd9IBlwFBVV95cUxPQ05DWlZ2MUhFYTNGbDJhWndHSGtNWEpJbG9NcHRhdXJUZ0VXY0RlWFlOM3dvd2hmcDRTQzBOWVZBWFUtclZYS0cwQjZVbS1iVlltVWNycnZiOXhrSVlNYno1Y1VPZ3ZUSmRlZHd4OURwSXEwX3h3bE5BeUdEVkNZZG1qdjhjUjcxVTRxY3cxRGQ3Vi1HNzJz?oc=5",
       "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades - Reuters",
+      "newsletter_summary": "At least 65 people have died in a massive avalanche in Indian Kashmir following the region's worst snowfall in decades. Prime Minister Narendra Modi is personally monitoring rescue operations and the severe weather situation as rescue teams race to reach stranded villages in Gurez and Tulail.",
+      "deep_dive_audio_script": "Welcome to our deep dive on the tragic disaster unfolding in Indian Kashmir. At least sixty-five people have lost their lives following the worst snowfall recorded in decades, triggering catastrophic avalanches across high-altitude regions like Gurez and Tulail. Prime Minister Narendra Modi has taken stock of the unfolding humanitarian crisis, directing additional rescue teams into snowbound areas where multiple villagers remain trapped. Local authorities are battling severe weather and unstable snowpacks as they attempt to clear blocked mountain passes and restore communication lines. Experts point to unusually volatile weather patterns and heavy winter precipitation as key drivers behind the disaster, making rescue and relief operations extremely challenging for state and federal agencies.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission - The Hindu",
+      "newsletter_summary": "Former Supreme Court judge Justice Satish Chandra Sharma has formally taken charge as the head of the Delimitation Commission. The appointment has sparked sharp political debate, with opposition leaders criticizing the move while government sources defend the panel's composition as routine.",
+      "deep_dive_audio_script": "Former Supreme Court judge Justice Satish Chandra Sharma has stepped into a high-profile political role, taking charge as the head of the Delimitation Commission. The transition from the apex court to the delimitation panel has immediately drawn intense scrutiny from opposition parties, who have labeled the appointment a serious blow to democratic norms. In response, government sources have defended the move, emphasizing that having a senior jurist lead the commission is consistent with longstanding institutional practices. The commission plays a critical role in redrawing parliamentary and assembly constituencies, making its leadership and independence a matter of fierce national debate as political stakeholders prepare for upcoming electoral realignments.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWXluWnBwR3NXVDYtcUZsTlpuMHJ1WU1Ec3FSR2NFOEdDRTVFcHFydGR0dnZ1LVRHSUNnVGwtWGQ4YjN0d0pvcjNnMlhhbnV2b1FWU21vRWNBQ1BMZGlGaDJCX0N4cFNTU2IxN3lXT2kzcFBMdlJsdkc3NGZsaEFNZWdSeThWc0RwWl9ncTF2Y2p4UWdsa2JjY0Y2Ul9Dd3pSR1hqNkRiMlJjQWFyc29pVFhaZ3lxaVNlZUlHU2lZamhySzBhRDF0MTlTTGNEajBEdXBQcGMydEN0QzZvM0Eta3BwUFVPOXpLWXFB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Photos: New Year 2027 celebrations around the world - Al Jazeera",
+      "newsletter_summary": "Cities across the globe are welcoming the arrival of 2027 with massive fireworks displays and public festivities. From Auckland and Sydney to major European and Asian capitals, communities are ringing in the New Year with shared hopes for global peace.",
+      "deep_dive_audio_script": "Communities across the planet are stepping into twenty twenty seven with dazzling fireworks displays and widespread public celebrations. South Pacific islands, Australia, and New Zealand were among the first to welcome the new year, lighting up landmarks like the Sydney Harbour Bridge. Millions of revellers have gathered in major global capitals, sharing collective wishes for peace, stability, and economic recovery in the coming year. Media outlets and international broadcasters are running live coverage of festivities, capturing the vibrant atmosphere as the global clock ticks forward into twenty twenty seven.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkpmUlpINE81NUUwZVFwcEJUby1DX0Rfbm05aEoxeW5xaFRpY0pJYjBwbHZ2c2VZRmxTOWU1NE9tZHRfNFVMek1PekgyWU1kQkhuOGRMUWFTc1E2ZmlYU3BjX1JZSV9IY1hXOW9seERGamFqNmZuMnY1RzAwUWRSWjVjVXcyVUgwMTd4Yk9qSG5lUHZWeVhFLU1tUdIBoAFBVV95cUxQZUdoTWJGYnBuZ3dxUVZzWFAyRDhrWlk2aWg0ZWozYkl0T2JVd0FiX1VOVUZUTkxKNUxCcnF0bXFFVnRqbkhHOWFPZktubkcyZmVpT0FTS0dGNk1WbjNuYzhIcWZoWTd3dGY5ZHlfTUZadEs2S1ZoSmVQMEJOSURaTXlrVE96NHlIZmc0YlEwNF9CM1UxQlNMM2dNR3dCeWE3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+      "newsletter_summary": "United States intelligence agencies have found no evidence that Cuba is developing the missiles recently cited by President Trump. Cuban President Miguel Diaz-Canel has strongly condemned recent US military actions, vowing that the island nation will never surrender.",
+      "deep_dive_audio_script": "Recent statements regarding US military actions against Cuba have drawn intense scrutiny following reports from intelligence insiders. US intelligence agencies have reportedly found no concrete evidence that Cuba is developing the specific missiles cited by President Trump as justification for recent limited strikes. Cuban President Miguel Diaz-Canel has strongly condemned the attacks, declaring publicly that the island nation will not kneel before foreign pressure. Meanwhile, the US State Department has urged American citizens currently on the island to consider departing, opening a tense and uncertain diplomatic chapter with no clear long-term endgame in sight.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Oil prices spike after reports Trump considering new strikes on Iran - Al Jazeera",
+      "newsletter_summary": "Global crude oil prices surged by more than six percent following reports that Washington is considering new military strikes against Iran. The spike reflects growing geopolitical anxiety in the Middle East, compounded by recent naval mine incidents in the Strait of Hormuz.",
+      "deep_dive_audio_script": "Global energy markets experienced a sharp shock as crude oil prices jumped more than six percent following fresh reports of potential US military strikes on Iran. The sudden surge underscores mounting anxiety across international markets regarding supply stability in the Middle East. Compounding these fears, recent incidents involving oil tankers catching fire after hitting naval mines in the Strait of Hormuz have added a severe war premium to energy commodities. Analysts warn that ongoing disruptions and heightened tensions near key maritime chokepoints could sustain elevated pricing pressures across global energy sectors in the weeks ahead.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "Trade deals bring New Year cheer! Swiss chocolates, Scotch whisky, beer, British cars, wines & more to get cheaper from January 1, 2027 - check full list - The Times of India",
+      "newsletter_summary": "Indian consumers are set to benefit from reduced import duties starting January 1, 2027, under newly implemented free trade agreements. Tariffs on popular luxury goods including Scotch whisky, Swiss chocolates, wines, beer, and British automobiles will see significant cuts.",
+      "deep_dive_audio_script": "Consumers and luxury goods enthusiasts are welcoming the New Year with significant tariff reductions on a wide range of imported items starting January first, twenty twenty seven. Under the latest phase of international free trade agreements, India is slashing import duties on popular products including Scotch whisky, artisanal beers, Swiss chocolates, fine wines, and British automobiles. Market analysts note that these revisions are designed to boost bilateral commerce and offer Indian buyers greater access to global brands at competitive price points. Retailers across major cities are already preparing for increased demand as the new duty structures take formal effect.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQUDNJc3dNbHdpSXBlWVpwMzlSdEUxdjFsbjA1OHBlcTFNZFIxc1d4YjBEei1uTmhiVWdZVGpIemVHMVZRMUNobl94bnE3cDNpalE2ZnhIOTZGVTkxNld1M242aDFtSlJRM3pxV2hTOHhicVNQalZ4VDI2ekNzVjE5Wmt0UmhyTjZmZ3hRbGpkNXc2VDRCRzYwQjM3VkFHbVlOcFhPclFzSlNTVjBqNEZaUTA1aE9rekEzb3Mzdm1XRzc2QlFFN0ZVRW95VmFmbnlBUUlsRjdYa2otWTd3QzRlcEV4MlI2X252eTYteVVVQWRMaDlLRlJfbkZvaE5tMDJoNk1rT3FGTkNoYkkxU3c5UVppdVVrUXZROUVKdkdXdFQ0Z2NrRU1ZOXdGRWQwX0VMeDZkYS0zdE54TjVUOTk0cDhSREVWSGM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "BJP cornered 72% of political donations last year, even as inflows fell by 60% - Scroll.in",
+      "newsletter_summary": "Financial disclosures reveal that the Bharatiya Janata Party secured seventy-two percent of all political donations during the last fiscal year. Total political funding inflows dropped by sixty percent overall, with the BJP reporting twenty-four hundred fourteen crore rupees compared to the Congress party's one hundred thirty-one crore.",
+      "deep_dive_audio_script": "Newly released political funding disclosures show that the ruling Bharatiya Janata Party cornered seventy-two percent of all political donations during the past fiscal year. Official audit reports indicate that total political contributions across parties fell by sixty percent overall, yet the BJP managed to pull in twenty-four hundred fourteen crore rupees. In comparison, the primary opposition Congress party reported receiving one hundred thirty-one crore rupees. Top contributors to the ruling party included electoral trusts, major mining conglomerates, and prominent real estate firms, highlighting ongoing debates over corporate influence in Indian electoral funding.",
+      "source_name": "Scroll.in",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW1MM3NkOXRDcW92OV9JMzRBV1Y1Ukp0aTAxUzRNZU01S3o3ZnlSVVpveXdDNWRHd2QxNDd2UHhYRzVxd2xBSDF3R19SZFl6X3BWUjc0WUpoYTZGRE1qeGFoc2Z1YkV5ZFNsRUV2RHVKVUhFWENlWWxlRVRaZFBXMFl0S0c1VVE0bFl6WTl6Y25uc09hMEF3Qlp5SkZJV3NSRFhNYUtLRWNaeVRWQlHSAbMBQVVfeXFMTVZSSWl0OHlDX2tEcEtIdWZYaXlEQVJqV3FuckVlN2s1R3hkel9iUGFKUDlJYWhFOEJjTXZFUjY2UElpa3JmV2lVd2VuMncwbXRIZVhYSldFckJVVXlpMVFxWDBPTjV6emc1TGctMURtcjBibEIyemxoS29EUWNBQ2lheUNTQW83OWZ0eXFCVnZHd2hicXh6RG04Y2gzYkJzS3RuVlM2OFdWSzhMTVg2RHo0eGs?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners - AP News",
+      "newsletter_summary": "Russia and Ukraine have commenced a temporary two-day New Year ceasefire accompanied by a major prisoner exchange. Moscow and Kyiv successfully swapped three hundred fifty prisoners of war each in a high-profile, US-brokered diplomatic arrangement.",
+      "deep_dive_audio_script": "In a rare moment of diplomatic respite, Russia and Ukraine have entered a temporary two-day New Year ceasefire alongside a major prisoner exchange. According to official reports, Moscow and Kyiv successfully swapped three hundred fifty prisoners of war each in a delicate, US-brokered diplomatic arrangement. Families on both sides have welcomed the news, with emotional phone calls reported as soldiers connected with loved ones from home. While observers remain cautious about long-term peace prospects, the brief halt in active hostilities has provided vital relief along active frontlines.",
+      "source_name": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "ICICI Bank site, app down, users report, amid wave of cyberattacks on banks - The Indian Express",
+      "newsletter_summary": "ICICI Bank's digital banking platform and mobile application experienced unexpected outages as customers reported widespread login failures. The technical glitch coincided with a broader wave of targeted distributed denial-of-service cyberattacks hitting financial institutions.",
+      "deep_dive_audio_script": "Digital banking users faced significant disruptions as ICICI Bank's website and mobile application went offline, triggering widespread login errors across the country. Customers attempting to access online services encountered automated 'DDoS Attack Detected' error prompts. Cybersecurity specialists note that the outage coincides with an alarming broader wave of coordinated cyberattacks targeting major financial institutions. Bank officials and IT security teams have been working to stabilize digital infrastructure and restore secure access for account holders as quickly as possible.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGpqSGdrT01OUWJHNEJZWUdVTVk4c2wtX214LXBqdlY0OGI3OWZpZXRLY1Y5N2Z0bWdMa3V0ZnpBT2pSZGFZR2h2cHBuS3IxZXNWdUJZM0VBYzJXVGROWjNmOXBpOGlTcUdHcEl0UEhabWNoQVk3cE9icUp1aV9hdnJPekNKcnp3WWdvS2t4ZHl3dWFqY3JiV0JVcVJQSWNXUllvYmoxeGZlV04wdkdz0gG2AUFVX3lxTE5NS2NZcERuSERsK2tnVmhLR0haWnhhaVJoSjdYei1hUWx2Z2xqRjZueF9SaGxOMHgyRGc3QkF4cmNHZi16RS12QjBKN1M4ZnpVZ2Y5UWNyQTZzS2ZnZk43NnFMeUNhb0h2cFlQU1IxZ2ExUEllRWIyZk12M25IQ05UMU1HbWdJc1FQaDA2OHVYeFNSUUhDWU9MUktHVFU3NkstUG5FSEc3dGoxZnkxVzBBVkhuaU5R?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Midday",
+      "category": "Corporate Style",
+      "headline": "Leaked video, CEO's apology and billions in market value lost: How Gucci's 'milk them like cows' controve - The Times of India",
+      "newsletter_summary": "Luxury fashion house Gucci and its parent company Kering are battling severe public relations fallout following a leaked executive video. Kering CEO Luca de Meo issued a formal apology after controversial remarks about milking high-spending customers, contributing to billions in lost market value.",
+      "deep_dive_audio_script": "Luxury fashion conglomerate Kering and its flagship brand Gucci are navigating a severe corporate crisis following a leaked executive video and subsequent market losses. Kering CEO Luca de Meo was forced to issue a public apology after internal footage surfaced showing him remarking that top luxury spenders should be milked like cows. The controversial comment sparked widespread consumer backlash and erased billions of dollars in market capitalization. Industry analysts note the controversy has compounded existing challenges for the fashion house, which previously faced scrutiny over inventory management and sustainability practices.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNS3Joc2hUeEE3OW9FR2ROdjNPUWxKT2ZMM2lPSFlKVEpadVpIbG5PRXk0OVJmZWhOZGdJZUhqV1o4WU1DVng4aW1BV3lHRWpYZGtHbmp3LUxoSEY1cXQ5c0s5SUZMZHo0a1VtNllwZnhhaFNqZGhVM1k2Y193TDN0bkQ5NXF0UnppS3d6VlZSbEZXUnlWVnB6WXQwRU5oQ3ZFQzhOMGlIX3kxQmdPMDRpVkhMemRxX0tXZWM3X0RnU0h0bEhZNkRIV1ZTU2lnT0tPTFhqLW80OFlyc2lOclRpclBXRHBsYUhLVmhfXzYxTzN1M1A1TGdBb2NRSWZBc3loSVJxT0dUN3B1T3BaUENEWE53ZHV3blhpSmFGcHBSUmNlcTlVM2RRelprZUk2Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "New Year celebrations LIVE: World rings in 2027 - The Hindu",
+      "newsletter_summary": "Global New Year celebrations are underway with live updates capturing fireworks and festivities across time zones. International broadcasters are highlighting peaceful gatherings as millions transition into 2027.",
+      "deep_dive_audio_script": "As the world transitions into twenty twenty seven, live celebratory updates continue to stream across international news networks. Cities from Auckland to London are hosting magnificent fireworks displays and community events to welcome the new year. Security forces and municipal authorities report peaceful gatherings overall as millions of citizens take part in public countdowns. Editorial teams are maintaining round-the-clock coverage of the global festivities, reflecting a widespread desire for international harmony and renewal.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDlUeGVSa1NNTUFyZDhRMC1CbE1rY01WRHBhUmFSX20zU25lbDhNYzFpWG81M1ZrR0JZYkhYSTNrd3R2a3BBd1RHSW5TM2tRTDJVQjhDTWVwa0RrNjcyMFFKODVRQTBUU3JyYWg2dWdLejV6U0ZsX25xV2R4ME5iMGRlaEFaemRHTVk3NDBTUTJGbkZRS1dBSkdfV0UzeUZablVESkhR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "China military makes baseless Arunachal claim, a day after Pentagon report - India Today",
+      "newsletter_summary": "China's military has issued fresh, baseless territorial claims regarding Arunachal Pradesh, coming just a day after a critical US Pentagon report. The American report highlighted Beijing's continued support for Pakistan and regional dam projects as obstacles to improving Sino-Indian relations.",
+      "deep_dive_audio_script": "Beijing has renewed its baseless territorial claims over Arunachal Pradesh, doing so just a day after a comprehensive United States Pentagon report detailed regional security dynamics. The Pentagon assessment highlighted that China's continued military support for Pakistan and aggressive infrastructure projects, such as dams on the Yarlung Tsangpo, actively undermine Beijing's stated efforts to improve diplomatic ties with New Delhi. Indian defense analysts have firmly dismissed the Chinese claims as routine posturing, reaffirming India's absolute sovereignty over the northeastern state amidst evolving geopolitical friction along the Line of Actual Control.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmo0Sk5UODYwREtndEJueThWM1RnOWtFZFNfS2VfeHNKQ1NzcTA1cldvSnlSalN3Y2doS0ExMzlCemdNYVFNdXh4VEpRMFdZbzFBTmFRTERYUW9LSVZZMmJveTBPeUtoSWJSUzlybUd2TE5vZWNxRXV1NDlaRjlxLVdENXgwRFktN2hsSUlDMU1yV2tEcHlSSVpVd2hlUFBHTEJZckJKUHFmSWtrR05qOHRpamZ6QlNJcGxqODljYlkwTWhMT1dGcVZBWjgwd3VhNzU3bzdn0gHbAUFVX3lxTE92STNTVkh4WjVVUVpOaWZMbnIyQWYzSUlDcXNCa3h1aDBYbS1HcWJHeTVfeDk1TzdJbW1vTDNWaGNqOVBpYXZjR19MX1NFR003THBCYnNHelJpLXlpcEtmV0h3TGdkRXVzWWN1SFJrYldVaU9pdDkwV2MzXzZUc2tac0JzMTZLbzhnS19scmFrV0dTc21fXzVRYnRLc2VFYVdpRGFDTjJzN0lNckh0UnhqamktX3pMOHJ2d1loeTByeGZ6ZVFSME1sU052VTk5NGsyeTVoTHlKRktqcw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "From the Castros to President Diaz-Canel: Who holds power in Cuba? - Al Jazeera",
+      "newsletter_summary": "An in-depth look at Cuba's political structure highlights the transition of power from the Castro family to current President Miguel Diaz-Canel. The analysis comes amid heightened geopolitical tensions following recent US military strikes and international scrutiny.",
+      "deep_dive_audio_script": "As international attention zeroes in on Cuba following recent US military strikes, analysts are examining the intricate political structures that have governed the island for decades. The transition of leadership from the historic Castro family to current President Miguel Diaz-Canel marks a complex chapter in Cuban political history. While the ruling Communist Party maintains strict control over state apparatuses, ongoing economic pressures and external diplomatic friction have raised questions about the island's future trajectory. Observers note that understanding the balance of power between party loyalists and state administrators is vital for deciphering how Havana will navigate current geopolitical crises.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTGZBdFdvX2Z6Umc3TXBuTTV2M0x5MDBJb3JhUHJBTEd4Zkk2dnRFeUNIMUFpZXZHVV9hQl9wX0ZRMXVOTTBUWHQzN3VTSTNUci1DRnNRMUVQU3JueHVsbnNvMTREMS03NzllcUplSzNqMXV4UllrSXBjSmhVdlNuSnAteFc2X0NYb1N5Q3BpRGZmMG5BODUwckNtNG5iRlYwQ3VhY1hPb2k1ZVF5NmNj0gG0AUFVX3lxTE40b3N0Sk1VNTg5bHkydTFLZEF6cmt2UUFGSkFFZlBfZExwRmdOaHcxSF90OWRkTGZ3RXVGZ1RlYVZydG9vQjR2RDVlb2dxcUMzYXo3OTVoVWJFZ3VPMGZjaGkxZ0prY0JRYkVvc2xTX2poWTM3bHJjS21qOWRrajJUeFhpMHFTUDY3RFREbVM4alhYeVdyandPZTlaOVlPS1BicWJ4SmVEeVFnazc2dEpVVzVVbA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Flood, avalanche warnings posted as California braces for year-end storms - Reuters",
+      "newsletter_summary": "Emergency management authorities in California have issued widespread flood and avalanche warnings as severe year-end winter storms approach the state. Residents in vulnerable mountain and coastal zones are taking precautionary measures against heavy precipitation and high winds.",
+      "deep_dive_audio_script": "Emergency management officials across California have issued urgent flood and avalanche warnings as the state braces for severe year-end winter storms. Meteorological agencies forecast heavy mountain snowfalls and intense coastal rainfall, raising risks of flash flooding and treacherous travel conditions. Local authorities have urged residents in vulnerable foothill and mountain communities to prepare emergency supplies and monitor local weather advisories closely. Infrastructure crews remain on high alert to respond to potential power outages and blocked mountain passes as the powerful storm system makes landfall.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Turkiye expects return to F-35 programme after removal of S-400s - Al Jazeera",
+      "newsletter_summary": "Turkish officials have expressed optimism regarding a potential return to the F-35 fighter jet program following the successful removal of Russian-made S-400 missile systems. The relocation of the controversial air defense assets aims to ease long-standing friction with Washington.",
+      "deep_dive_audio_script": "Ankara has signaled strong expectations of rejoining the F-35 fighter aircraft program following the decisive removal of its controversial Russian-made S-400 missile defense systems. Turkish officials confirmed that shipping out the advanced missile systems is designed to ease strategic tensions with Washington and lift prior defense sanctions. While Kremlin representatives maintain that the defense hardware ultimately belongs to Turkiye, Western defense analysts view the move as a major diplomatic pivot. Restoring defense cooperation could significantly alter regional military balances and repair key bilateral alliances within NATO.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEpWdkl0MEtHSTR3YlhuMTdrUVhvQUpRdmZRZ0doaFEzY0k5U1ZTQ21QekFtUk5iTjE5MmY0ekloQVFsR2NpN1BjMVNiOUM5TGdUclJfQ084NVpOYXJaNzVMODU0Vk0ydG5lWlE3cW5Vdko2YzB5VVhFcTJEcHNPWUp3RHU2aGJsOERmbEFIb1R6Mzk4TzFSYmo3bnFXMDVpT2xoSXNvNFBld9IBrwFBVV95cUxNX254d1hKVjlKNDY0U0V4M1drLW85dmtqcnJOMmVYbGhxVHRUc2Zudi1uVGVyMG1HZ0szaGxYMk1nemwtamVySnl4b1Z4VGtQSkJOd19TVVkxelBxeVpLaUJZenh1QWtQSE5NXzUyWHdiTjR5YzVuOEVZMVcyZTFfb1VJZ3NkaTd3aHQ5WnVsSWVFamtNSjZsVVEyWXN6ODhsY3ZJMEpZckV6WGVaVUE4?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 25
+  "current_slot": "Midday",
+  "new_stories_count": 15
 }
