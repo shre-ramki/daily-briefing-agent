@@ -1,0 +1,230 @@
+{
+  "date_iso": "2027-01-01",
+  "date_label": "January 01, 2027",
+  "edition_tagline": "Global New Year celebrations ring in 2027 as rising geopolitical tensions in Cuba and the Middle East rattle markets.",
+  "master_briefing_script": "Welcome to the Morning edition of your daily briefing for January first, twenty twenty-seven. We begin globally, as cities from Sydney to London and Tokyo welcomed the new year with grand fireworks and traditional ceremonies, marking the start of twenty twenty-seven. In international politics, Cuban President Miguel Diaz-Canel has defied US President Donald Trump following recent airstrikes, claiming a pots and pans factory was hit, while critics argue a few laser-guided bombs cannot easily dismantle the government. Meanwhile, tensions have escalated sharply in the Middle East as Iran claims seven tankers caught fire after hitting naval mines near the Strait of Hormuz, and oil prices rebound sharply as President Trump reportedly mulls renewed strikes against Tehran. Back in India, political alignments face severe friction ahead of state polls, as the Samajwadi Party offers Congress forty-four seats, forty of which are staunch Bharatiya Janata Party bastions. On the economic front, newly released government data reveals that Prime Minister Modi's first term saw the lowest average growth since nineteen ninety-nine, even as markets brace for a weak opening following a rough end to twenty twenty-six. Finally, Pakistan's military reports a heavy toll with twenty-three soldiers and forty-five militants killed in recent security operations.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "World welcomes 2027 with fireworks, music and traditional ceremonies - Al Jazeera",
+      "newsletter_summary": "Cities across the globe welcomed the arrival of twenty twenty-seven with massive fireworks displays, live music, and cultural ceremonies. Celebrations stretched from Sydney and Seoul to London and Edinburgh, drawing millions of spectators to ring in the new year.",
+      "deep_dive_audio_script": "The world officially ushered in twenty twenty-seven with dazzling displays of light, music, and centuries-old traditions. From Sydney and Seoul to European capitals like London and Edinburgh, millions gathered in public squares to watch spectacular fireworks light up the night sky. Authorities in major metropolitan areas deployed heightened security measures to manage massive crowds as global celebrations marked the peaceful transition into the new year.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit - The Times of India",
+      "newsletter_summary": "Cuban President Miguel Diaz-Canel has strongly defied US President Donald Trump following recent military strikes on the island nation. Cuban authorities claimed that a domestic factory producing pots and pans was among the targets hit, drawing international scrutiny over the operation's scope.",
+      "deep_dive_audio_script": "Cuban President Miguel Diaz-Canel has issued a defiant response following United States military strikes, declaring that his administration will never surrender. Officials in Havana stated that a local factory manufacturing pots and pans was directly impacted by the bombardment. Meanwhile, international analysts and regional observers continue to question the strategic justification and long-term endgame behind the sudden escalation initiated by Washington.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlQ1U19rR1dDMXlXNTgyQktoQWVBS3dJdndNVFQyM0RjNVdlLVlxZkw3R2VnZ1pFZk1QaTg2M0pvRzl1TmZ5cHBmQjU0YW9jXy0xelpQaXRBcTNpR056azZQNWRYQmtDSFNtcjlYZVZvZUJ0R3FtaG1CaG1QT3oyaFk4eThwZ2lRbHl4ZjdsNmlwMFhkOVRYNWl1YTVFZ0RGMGlCMWw1MXpqZHV6Nm1pdE16SmxSX1Zpam1CLTdyeUVFTTlTaHFnSFRvemJPVVRBTXpfRHhyQXpyTkR3VEQ0MFRhXzgyb25qb1UwS0hqRGRacmVQUDhV0gH8AUFVX3lxTFBiN0lJeVd6MElYRkdsa2h3NGlidHFSaElTVlVjLU1XSzZKdjFWT2hvby1tTDNCbWtkVGx6QUtwQW50TG1UNXFIN3hoS3I4QTY4VDZZX1hGaUJGek52YVRGZHVvRG9sYTJmOW9GVUJYaWV6WWFNTldMMlE0QncyMjdrbEt5S1lwcDc5cTg4Q0NrUFZsMjgtdTVVOUxkd2Zad3M4NEdJRFc0V2xGcUxVRW4xX2s4UHRJNzlWS3JpVTRidUJ3ay1MYVdybm10a2RPTk92SVVvaG55M296VVJ0bDlfM3ZSakxiUjJVTWdtcU5nLXVtQkNUWnl4RVhwbg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Seat-Sharing row: 40 of 44 seats offered to Congress by SP are BJP bastions, clouding its prospects - The New Indian Express",
+      "newsletter_summary": "Seat-sharing negotiations between the Samajwadi Party and Congress have hit a major roadblock ahead of upcoming elections. Out of the forty-four seats offered to Congress, forty are considered strongholds of the Bharatiya Janata Party, leaving local leaders deeply frustrated.",
+      "deep_dive_audio_script": "The seat-sharing agreement between the Samajwadi Party and Congress has run into severe complications. Out of the forty-four assembly seats proposed for Congress, forty are firmly entrenched Bharatiya Janata Party bastions, severely limiting viable winning prospects for alliance candidates. Local party workers and regional leaders have expressed widespread dissatisfaction over the formula, casting a dark cloud over opposition unity in the crucial state.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa29GRlVxbEFXMk1zaFJtalJ4bFRsczNXYzJPS0dZbVNndXV3VDRpVWtiMlJiT1ozM2EybnduWmlGcjBiRUhTTGRIU00zMTM1YVZ1c2ZkWFdBa1NvR282eFZEYVJCWWtQNmJXYWx0blVMN1REV1BKOEhnVUNVMDNoa0I4QUN5VkJ5YURoRnBZajBhMEVTeldmNDU4SjkzZTRXSUU5eXJOQ1JPdzhSQUx1QXJwQlhhUXlMQ09FTFdLRkxNY1hSS1FnN0locFZGV28xRHUxcE5iVndsNjBFakl3NmlKUWxWcU9I?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes - The Hindu",
+      "newsletter_summary": "Global crude oil prices experienced their largest annual gain in five years following reports that Washington is weighing new military strikes against Iran. Iranian officials responded by stating Tehran is fully prepared for potential armed conflict.",
+      "deep_dive_audio_script": "International markets reacted with immediate anxiety as crude oil prices posted their biggest annual gain in five years amid reports that Washington is actively weighing a fresh round of major strikes against Iran. Iranian foreign ministry officials stated that Tehran is fully prepared for war, leaving regional tensions at a knife edge. Financial analysts warn that any military escalation in the region could severely disrupt global energy supplies and trigger further market volatility.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlNtYTE3SG9Cdk5Bd1otRUlyRTkyUWdPS3BoNzl1cm5VX0V2bzFrVVJxRVU3c1VXRUxQZTJleW9udlN3MzRQYm9BZ0tPR1dDY05JWGFlTzNaaWQ1VjNRbmxucmRzRk5UbUFZZTV1RFZrNC1BbHJyeFNfSEdsTGRNbmxIblpVaFkycWV0OU4yT2R6NUxScWw5ZkQ0bGZROUllTG9rTzJlZHVQRjRsSmMwbWFnNHp3SmJGTS1EONIBwwFBVV95cUxOeUN6LU9Yb2xabWhSU0ZvRU0wRGFSN0VtYUthbkYyY2pSa1pOSFVHT3d4UHpJZ0RpOHpER3JtSkx5TTRVM3hDemRkcVVBRlpaTDZDbHpGa05lU2EwQ3Q0SXRGdkNxVDdwdVFucUUwUDF2RjRpUEJ0VEJnazJlaFY3Ul9tZE9FWVlUeUVGVXFHbVJmZ0JJWXI3Qm5BRFoyR0J3Z0lGM0pmemFHQ1RIY3lKMUNqOXNSY0E4dEQ1a3J2bUtwcFU?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "A giant state election in India - The Economist",
+      "newsletter_summary": "India's political landscape is bracing for a high-stakes electoral showdown in its most populous state. Prime Minister Narendra Modi's party faces a monumental political test that could heavily influence national momentum for the remainder of the term.",
+      "deep_dive_audio_script": "Political analysts across the globe are turning their attention toward India, where a massive state election is set to test the political dominance of Prime Minister Narendra Modi's ruling party. As the country's most populous state prepares to vote, the electoral outcome is widely viewed as a crucial barometer of public sentiment. Observers note that the high-stakes contest will shape broader political alignments and governance priorities nationwide as the electoral cycle unfolds.",
+      "source_name": "The Economist",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc05PRmMyNEcwSUJSVkZmLThuOUtiUDNRU3dUXzZsSndUN1J6Q3lVbm1tQVZ6UU5mSEJDTFQyTHk5bG41SjY5R2IyOHlRSE1NUXMwVFN0YXlIVTFqUlphcjJFd2VFRGNpYVdvS2NmOHFraGhNdU5WY2IzRUJBQ2IyVGJqbFZxajBKc0VURml5THF5aGZ6QTBr?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "Fitness & Health",
+      "headline": "Weakest monsoon, brutal heat in 11 yrs - The New Indian Express",
+      "newsletter_summary": "India experienced its warmest year since nineteen hundred and one, driven by severe summer heatwaves and the weakest monsoon season recorded in eleven years. According to the India Meteorological Department, annual mean temperatures rose zero point six seven degrees Celsius above normal.",
+      "deep_dive_audio_script": "Climate data released by the India Meteorological Department reveals that the past year was India's hottest since records began in nineteen hundred and one, with annual mean temperatures climbing zero point six seven degrees Celsius above normal. The country endured brutal heatwaves alongside the weakest monsoon season observed in eleven years. Experts warn that shifting weather patterns and prolonged high temperatures will continue to exert immense pressure on agriculture, water resources, and public health.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOazFZbzRJR3JUbTMxX1BQT2dhV1NXaUFWZDluRlByT1pNYUhMbXBKMDVmbF8wN0xrTHhFQ1h5RmxFOGpBYlRxakxQbF84NERMSUtkbWpkUEltUEU0cmhFSXNmWnlCM3AtdVRVdlFWWFhEMEhRdlZURjIzVGU0ZTFVU0tQYVNmRTA0ZlYtY0FRTFZQUdIBnwFBVV95cUxNRk5XRWp0SXF5akNRanRzV042b1o0WnpUaElTcnl4aXNPNDZuTzc0QV94R2hhblgtMl9sbDRjM1ZTR1FmZE5XTUFSS0doVzZwRGRQZXIzNEtmbl9xd2NnWVY3UTVkNVVFeERGWEZyQ1RYTm82Y2htcGtzUjlWVlp3ZzhmdEc4dlJmRDdmVkM1MVpDNFNxaGowS2FFLXpPVW8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Trump's Proposed 50% Tariffs Threaten North America's Auto Industry - Crude Oil Prices Today | OilPrice.com",
+      "newsletter_summary": "United States trade policies have escalated tensions as tariffs on Canadian vehicles and auto parts were raised to thirty-five percent. Industry leaders warn that these aggressive duties threaten the integrated North American automotive manufacturing supply chain.",
+      "deep_dive_audio_script": "The North American automotive manufacturing sector is facing severe headwinds following Washington's decision to hike tariffs on Canadian cars and auto parts to thirty-five percent. Industry executives warn that these aggressive trade measures risk fracturing deeply integrated supply chains across the continent. Economists note that American consumers will ultimately bear the brunt of these price hikes through inflated vehicle costs and reduced market competition.",
+      "source_name": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVJkWDBMU1gwZWNZb2otOXJ1SXkyUlppaXBHUDFnbzktRTdtSDZRZWxlY3BpQmN6UkZveHVvV01kOE9yckJtM1duM3RuWUVvdGZiV3FQcThSZTM1RHNsdGN6dkRYdnRIMEQxbDZCX2JJZ2dwdE0wcFp1b05pbkVLTVJuaUg3X0g3dFhLbEtmY2NOVGZHMVI0ajZtVm9ydWZmR2ZCek01WlJTVl9ZbE1YU1dB0gG3AUFVX3lxTE51TUJqQ3JVcXdGQ29uTnZiZzdQZVVqVzZwMDdGRFdocDZJOWdKSDNFQjNncnVsWUxCd2pGMno3c3hiTGpGODZaS1ZLZTYyd1pVaXZROHlNRXVnQjVnQzRnRGwxUElwRFNaWE1mMmVULXQxeS1qRGVOcHVQNDJ0V3YwWTMyVGt1bXU3cWlKUnduS1REWUlQRVZOZVRVa01ZM3RwTUxnSE1udllkZ3VUZWttSkVhSzBucw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters",
+      "newsletter_summary": "Pakistan's military reported that twenty-three soldiers and forty-five militants were killed during fierce security operations across two provinces. The clashes underscore an ongoing surge in militant violence targeting security installations in the country.",
+      "deep_dive_audio_script": "Pakistan security forces have suffered heavy casualties in a pair of intense clashes across different provinces, leaving twenty-three soldiers and forty-five militants dead. Military authorities confirmed that operations were launched following coordinated insurgent attacks on security positions. The high casualty count highlights the worsening security climate and the persistent threat posed by militant factions operating within the region.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ",
+      "newsletter_summary": "Crude oil futures rallied strongly as markets reacted to reports that the United States is considering fresh military action against Iran. The potential for supply disruptions in the Middle East immediately drove up energy prices and government bond yields.",
+      "deep_dive_audio_script": "Energy markets experienced a sharp rebound as crude oil prices climbed following reports that Washington is contemplating a renewed wave of strikes against Iran. Investors rushed to safe-haven assets, pushing Treasury yields higher amid growing fears of a wider Middle East conflict. Commodity traders are closely monitoring naval developments in the Persian Gulf as geopolitical risk premiums return to the forefront of global finance.",
+      "source_name": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Our Favorite Foreign Policy Charts and Maps of 2026 - Council on Foreign Relations",
+      "newsletter_summary": "Foreign policy analysts released comprehensive cartographic reviews summarizing the defining geopolitical shifts of twenty twenty-six. The collection highlights major territorial conflicts, shifting trade alliances, and security realignments that reshaped international relations over the past year.",
+      "deep_dive_audio_script": "As international institutions reflect on the past year, foreign policy experts have published analytical charts and maps detailing the primary geopolitical shifts of twenty twenty-six. These visual summaries map out protracted conflicts, shifting diplomatic alliances, and emerging economic corridors across continents. The data provides scholars and policymakers with critical perspective on how global power dynamics evolved over the preceding twelve months.",
+      "source_name": "Council on Foreign Relations",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzZydHVpN1ktWXNBNW0wRUw1OUlJa19Yc1dIcnRacDhIT3M3dEtZSE9uM2ZXXzNWMlhGTUFWdnFTZ2tERTlmUndjb3NKS2UzLWlrVWVURWxfU2Z0Y0l6OVdyZ1ZaVTNVWnYtYUthWGEzd05QQXo2QTZueGZIRkxrUGJIa21mY3c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Modi’s first term saw lowest average growth since 1999, new government data show - The Hindu",
+      "newsletter_summary": "Newly published macroeconomic data from the Indian government indicate that Prime Minister Narendra Modi's first term recorded the lowest average economic growth since nineteen ninety-nine. The figures follow recent revisions to gross domestic product and consumer price index series.",
+      "deep_dive_audio_script": "Fresh macroeconomic figures released by Indian authorities reveal that Prime Minister Narendra Modi's first term registered the lowest average economic growth rate since nineteen ninety-nine. The updated data series, published following methodological rebasing by the Ministry of Statistics and Programme Implementation, offers a revised perspective on post-COVID growth trajectories. Economists are currently analyzing the updated indicators to evaluate long-term structural performance and policy effectiveness.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ2Z1XzNUT1ducHVkQ2QxMzNoQkFmUC1fU2VBWWp5MVZQMTltNWI0dWpZcU8yaUl4R3N3Q0YwZnFFYnBWQURVQl9od3pEYi1BeEZ5WHA4eEtTaVZ2S0RXMldYd2swcG51X2tOVjBBeThxSldsQjRzQ1QzUjdFaTljTVNiUzFiZU5JdTQ0VzBNeFB6ZS1KdnlGTkxuU0xOejRVUHNVaE5LbkVpTzZLQmhQZVpxTzNuTkgweDBxYWVQb2d0YXpYNUtjQWFGV0Jhc3VseGRUdzloc0rSAd8BQVVfeXFMTkJVN3hzcDVtYUR5UmFFSnlELU51cGlPTTNEbHpqb1lsOWpaTG82SmFQLU1sbThSbHppdWlLZEY1OFVoeXVzdlV5eXlQYXhDb0lnaEFiR3FTeFpabDdmZUZCaTROTjg5WHBCb05rUTFyeE93QXdBdTVJbW9FZkY5aGNpaFc2bWlLMDJKaTVMOUM2S1FVY2M0eVFtQ0wzTEc2QmZ3QXj2LURlMjR4RTJhUFdGSUhrYUVSR052UThBcDFoOWlEaVhjSU9nQlFlV3dPenhFQXJDN1pMT05kcG9OZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Market Pulse: Key triggers to watch before the January 1 trading session - CNBC TV18",
+      "newsletter_summary": "Dalal Street is preparing for a subdued opening as negative cues from GIFT Nifty weighed on market sentiment. Traders are closely monitoring global economic indicators, crude oil fluctuations, and foreign institutional flows ahead of the opening session.",
+      "deep_dive_audio_script": "Indian equity markets are bracing for a cautious start to the first trading session of the year, weighed down by negative signals from GIFT Nifty futures. Market participants are keeping a close watch on global macroeconomic triggers, volatile crude oil prices, and institutional capital flows. Technical analysts advise caution as investors assess intraday support and resistance levels across benchmark indices.",
+      "source_name": "CNBC TV18",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd1Q2Tk5tSjNSRzBZcFdvYm1NLVk5Z3ZzajdsOHVySVFRWjVGQWVyZ3JmOVRpN0JmdlpiSkkwQlRKYzlLRWVkRGVqMkhNMVFWUmJlYTlkeG1RdmtuUXEwd2FidjFEaEtyeGRGcWl1RU40ZGpyVVFQUkZmRHFXRnRhN1NGNWxXM0tRSE12Q1E0WHlycjdPdjBMaGM0bnpIRUthaXB3SXF0WDdZOWNock1pcTlhSWhHNDVXNmxXOVBIZkTSAcYBQVVfeXFMT1dwRUFUckRUUUlNVFV5SUNPT3JVZjBiRGlDSEtwWV8wenk4Zkc4R3Z5NnFXenROSmlxbTB2QmM0V1F4TWtRdWlNX2stUFJIVWx4TVBZb3lvaDBadWY3ajd1SzVkdzNIcDFWUmJYTXU3a0pZcWJ1OUdyVlU4SUxsLURXU3hpejJrMzhFeWpDVjJHbms0bFRwNzM3d0wxdkY2Nk1ETDZlUGF3a2gtd0NBOXhMdE1GWlJzMkM4VUhUeUZUYmhmczFn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Markets News, Dec. 31, 2026: Stocks Stumble to End the Year; S&P 500 Records Longest Monthly Losing Streak Since 2011 - Investopedia",
+      "newsletter_summary": "Global stock markets concluded twenty twenty-six with a four-day losing streak, capping off a volatile year for investors. The S&P five hundred recorded its longest monthly losing streak since twenty eleven, though major indices still finished the year with modest gains.",
+      "deep_dive_audio_script": "Global equity markets wrapped up twenty twenty-six on a subdued note, enduring a late-year four-day losing streak that capped off a challenging trading period. The S&P five hundred marked its longest monthly losing streak since twenty eleven, reflecting persistent investor anxiety over inflation, interest rates, and trade policies. Despite the late-year slump, major Wall Street benchmarks managed to secure single-digit gains for the full twelve-month period.",
+      "source_name": "Investopedia",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnMtaWlyYlEwRlZvbURRVEhYVm4zbFRDM2V3dmlqekV0OVNSQ01aY0RWRTJEak9aVjFNR0xRWF84NENZbkE0bDVlTzdMTElnenV3ME5mN2V2M2t1V1JUMWEtb2hGUGNwRy0xT1ZxOHdVOS1scFRJMWduRVJ6MDJkMzQ5MEs0MzZTcU5aRVdnSnZ2UU1LalBtdElR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address - Al Jazeera",
+      "newsletter_summary": "Chinese President Xi Jinping used his New Year address to urge citizens in Taiwan to support national reunification. Xi also noted that China successfully attained its major economic goals for the past year, projecting overall growth of approximately 4.6 percent.",
+      "deep_dive_audio_script": "In his annual New Year address, Chinese President Xi Jinping called upon the people of Taiwan to actively support the cause of national reunification. Addressing domestic and international audiences, Xi stated that Beijing successfully achieved its primary economic targets over the past year, maintaining an expected growth rate of around four point six percent. The speech emphasized national unity and continued economic resilience amid external trade headwinds.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFR6Y2VCOE9Zci0wUklKMjBpLUJpZkZ0ZmRPT0JFcmprWUtEMkZhM2JPa2VoUkkzdWR3akVQbTNsWlVFZUVWTnNyWXdKQ2ZzWGlWbkpYend3ZTNwYTVWTHdnYzBSTWlSTWR3ZXZ5QjVSb0hKTXhfbENjdG9fTzNJQlRHUGxaeTFHcFN0b2dNQ0Q1dmRTSmx1ajZkLVlxNlFsVVV5Znp6RTkySmw4UG44NlB30gG3AUFVX3lxTE9wcVNnMEMyczN1TExZYjRQRVFIaXQ1THc1LTZyRHpOR01ySjdFY3pIaVpWYzRSaEhCc0VRNGtsLU1nRzlfYTMzam12dmJtcGpHcUxsWFBWOFNtOFNlM1BoWFdXdTBTTml5T0lGZkEwLVVtTUNVdGJxLTVhWkdOb09nMlBrUVp6SlplOWR5LVdwZFhqNnd1TVU0TUpWUkg2dk1pRXV1bzlWZWprTjY4TWxkVmlWWTBkbw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters",
+      "newsletter_summary": "Russia and Ukraine exchanged mutual accusations of violating a temporary New Year ceasefire while executing a major prisoner swap involving seven hundred prisoners of war. The brief truce saw heavy aerial bombardments alongside ongoing diplomatic negotiations.",
+      "deep_dive_audio_script": "Moscow and Kyiv traded fresh accusations of breaching a temporary New Year ceasefire even as both nations completed a significant prisoner of war exchange involving seven hundred individuals. The short-lived truce was marred by reports of continued drone and missile strikes across contested regions. International observers continue to monitor the humanitarian exchanges while active combat operations persist along the front lines.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks | Video - News18",
+      "newsletter_summary": "Japan welcomed twenty twenty-seven with vibrant celebrations featuring a Godzilla-shaped fireworks display lighting up the Tokyo skyline. Traditional Buddhist temples also marked the transition by ringing giant bronze bells one hundred and eight times.",
+      "deep_dive_audio_script": "Japan ushered in twenty twenty-seven in spectacular fashion as the Tokyo night sky illuminated with a giant Godzilla-shaped fireworks display. Alongside modern light shows, traditional Buddhist monks across the country performed the annual ceremony of ringing temple bells one hundred and eight times to drive away earthly temptations. Millions of citizens participated in festive countdowns and shrine visits to welcome the new year.",
+      "source_name": "News18",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVEtUU1OaEliQUhsSWZmRlhyYWpSTW1kSEdGVUU1M2dNRTFfdlEyZC1ZeG1QVzkwczgyOVpTaDhKakxYdTJ4Z1l2ODNFTWtlRUlZeWh0V2xfNnRaYUIzU19XMHVjUGRxdjJ2QWF0dTducml0WEFKTTFrbW93SWl3WVdrcnBlaXprU0p3cVRmNTIybjFvSm4wVUdlMkxlaGp0Qi1Wbkl2SWg4SmVJdHNKTE54X1ZPNmtZejNlQ0V1Z3NhMkZfdXNmQ1FRejFId9IB0wFBVV95cUxQUFI4NnpOaGRadXlkNUVYSDhTMUEzdTlrd0xhQWh6SGljSTdGc0dmTDRHcXRtV0JOZ2llVmNJQ3JpZGZYdkI2enFKeG55cElvcVZNeWJ2VjJ4YW1ld0RVZFpTU3RTNzRhODVOM2ltS09HbmpIMzhOTnRjVFlGSlc5cW9mNF9YMDF5bXF3YkNPTG9HSDdDN1hZenI5RVRsVHJvdXhJazNYamswS3pfcFdqcjV5SlBYSXBnZk9fOG1iRERUVnBIMXF0bTFVZ1hPcG1MeFE0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters",
+      "newsletter_summary": "Iranian authorities reported that seven oil tankers caught fire after striking naval mines deployed near the strategic Strait of Hormuz. The incident marks a dangerous escalation in maritime security threats affecting commercial shipping in the Persian Gulf.",
+      "deep_dive_audio_script": "Maritime security in the Middle East deteriorated sharply as Iranian authorities reported that seven oil tankers caught fire after striking naval mines near the Strait of Hormuz. This brings the total number of affected vessels to over a dozen in recent days, marking the deadliest period for seafarers in the region in months. Commercial shipping companies are urgently rerouting vessels to avoid the heavily mined waterway amid escalating regional conflict.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Hello, 2027! Asia lights up with spectacular fireworks to welcome the New Year - India Today",
+      "newsletter_summary": "Major Asian financial hubs welcomed twenty twenty-seven with record-breaking fireworks displays and light shows. Hong Kong hosted its largest-ever fifteen-minute New Year countdown display, drawing massive crowds to Victoria Harbour.",
+      "deep_dive_audio_script": "Cities across Asia greeted the arrival of twenty twenty-seven with grand pyrotechnic spectacles and festive public gatherings. Hong Kong marked the occasion with its largest-ever fifteen-minute New Year fireworks display over Victoria Harbour, celebrating both the incoming year and the upcoming anniversary of the regional administration. Millions of residents and tourists filled waterfront promenades to watch the synchronized light shows.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbnJJUnJWVVhuWm5WMDY0TTJ0cFJZYklsbGtTblVRcERTVmg0Um1WbVlkeXdMRm9xQkRueF9qUEh4cEYxX1daTXFyRU15cEN0bDJwaTdkZGh2VHRWNjJZUFllVlB4MXo4YkZ2MzFWUU1jZ05xUWhCTmVHRm93NUNFTnVzbEp1TlYzMVdPTmpfdEFjNnE2Yld3MjQ2T19qcGZmM1ZHQ2JKZGJZSzNocEJ0aFZTbXRvOVhGeHZwYXBaVXRfOTJpUUJrQ2pnY1N0b002NlJUTVN0RUlBQkZKaHBZcGV30gHnAUFVX3lxTE1MSUNLTTMtc1JCVXlob1Uzcm1QajQ0djhleUZUclI4QjN1VE1kbk51N1c2aEUwdFk2MHMyc0RReEU4ak9zdzZSSDlyY1dZU1Q5bTRNcElkMWlSOXlUbUR0V1NXRkxBYWV1dFRRNTFkZG83YnRCRHhabXpITUctM0M4OWZzYl9lZ2JmYk84aFB3cU4tMGJ3MGRPYnBqOVVkUWFKZHB1YjBBVkY1aEpqdVJySE1vcnlrU1V3RWVnV2Nya0d4ZFJ0VnRaRzMyN2VTandSdUtoaVBXWUs5V1Y5VXVncXdRdmwwOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'Few laser-guided bombs not enough to dismantle Cuban govt' - Rediff.com",
+      "newsletter_summary": "Geopolitical analysts have expressed skepticism over the effectiveness of recent US airstrikes against Cuba. Experts note that limited military strikes are unlikely to destabilize the existing political structure in Havana.",
+      "deep_dive_audio_script": "International security experts have weighed in on the recent US military action against Cuba, suggesting that a handful of laser-guided bombs will be entirely insufficient to dismantle the established government in Havana. Commentators point out that the political leadership under President Diaz-Canel remains firmly entrenched despite external pressures. Observers argue that Washington's strategy lacks a clear endgame and risks consolidating domestic political support around the Cuban administration.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQy1YVTlVbVhaN21IbUhjOTREQ2dpUXpLOUJNbVdOd0l1WWZ5WmxjZTVub01Zb1piM2xfV3BhOTk0b1ZOUERsdDg1S2p4SFZhUDhqeG5fQXNWXy1mR21ZQldZbjNZUlNIS1BPRE1lOU9OSXlNYTBQeHdGUThBZmVsTmNkSWw2ajZIb2Yyc0dnUW1WOG40YzlzLTBoVWlVNnpyUUlQTzRR0gGrAUFVX3lxTE1DTE43cEd3VHEyOFBuV1lmZHJrWkttTkRWX2RCNFFia1RlMjBIUFlwVF9hLXAzR0lOOVFNTUJHZ240TjN4LTk0NmoyM0luM1I2eHJFMnVjQzg0MkFwalNSMUpLdEFlZTkxd2liempOT2Y2MFZpcFFfWHhPMHd5d055UlN0X1NuTG5aS3FZaldOUDVZclF3a2EyRVdWNUNCV2hhVFJ5RWtCZThWOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "UAE New Year 2027: Fireworks, drone shows and celebrations across all seven emirates - Gulf News",
+      "newsletter_summary": "The United Arab Emirates welcomed twenty twenty-seven with elaborate fireworks, synchronized drone shows, and festivities across all seven emirates. Major venues, including the Sheikh Zayed Festival, hosted extended celebrations and high-end dining events.",
+      "deep_dive_audio_script": "The United Arab Emirates welcomed twenty twenty-seven with a dazzling display of unity and celebration, featuring extensive fireworks and high-tech drone shows across all seven emirates. Iconic locations, including Dubai and Abu Dhabi, hosted massive public events alongside special festival programs designed to attract international tourists. Luxury venues and dining spots reported near-capacity bookings as residents and visitors celebrated the new year in style.",
+      "source_name": "Gulf News",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTJ4V3gyX3pwZjFadVpreGFxenFmNTdSVlJoTlhtNzVaaWpaeGdwSDJHdGZHNTdMeTRnQm5NbEVjUkpLbWpvcmh1RGhmX1hHRTNIX0RNWHlqbHZ1aWE0MXM3MXBIXzFTYy16SGx6UTB2azhDOFZQcXY0RjBNYVNQZ0hhb1FtXzUwS2VLUHFCU0lvVnVFbkxybUtnLWZMbWNEcUJwMDNkb0E4YlV5S29KY1VrX1MzbEnSAccBQVVfeXFMTUQ4Rng3LUg4QXhiVldNeFJHc3dlT0hTa0RPLU5jdmNmLWctemN5bUpXaFVKUUxScGhXcUNqdFJPMHd6alVoZkV2ZmRvMTExRVpqdFJaUm5Xb0Fiam8ybGtpLWkxeFAtanlpdlplLVhsUEJwcWdvUmhySU9DaDdHZ2tZM2lWaUhZVnAyeTJSNHhqTGVHeWJ0c041OWxkOGZhdEU0cXpmOVJlSzB0MVNtT3IyQjB3UFhIXzNpNmE3OWVfbkRqLVNKSQ?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 20
+}

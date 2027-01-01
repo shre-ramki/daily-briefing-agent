@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="newsroom">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Day News Desk · January 01, 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,800;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="newsroom"] {
+      --bg-base: #090c14;
+      --scrim: rgba(9, 12, 20, 0.85);
+      --glow-1: rgba(239, 68, 68, 0.24);
+      --glow-2: rgba(56, 189, 248, 0.22);
+      --glow-3: rgba(245, 158, 11, 0.16);
+      --surface: rgba(17, 23, 38, 0.84);
+      --surface-strong: rgba(24, 32, 52, 0.95);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #ef4444;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --grid-line: rgba(255, 255, 255, 0.045);
+    }
+
+    [data-theme="broadsheet"] {
+      --bg-base: #f4efe6;
+      --scrim: rgba(244, 239, 230, 0.88);
+      --glow-1: rgba(185, 28, 28, 0.12);
+      --glow-2: rgba(3, 105, 161, 0.12);
+      --glow-3: rgba(180, 83, 9, 0.12);
+      --surface: rgba(255, 252, 247, 0.9);
+      --surface-strong: #fffdf9;
+      --border: rgba(28, 25, 23, 0.16);
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #dc2626;
+      --accent-2: #0284c7;
+      --gold: #d97706;
+      --grid-line: rgba(24, 24, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-base);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding: 20px 16px 135px;
+      transition: background 0.35s ease, color 0.3s ease;
+    }
+
+    .news-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(var(--scrim), var(--scrim)),
+        repeating-linear-gradient(90deg, transparent 0, transparent 218px, var(--grid-line) 218px, var(--grid-line) 220px),
+        repeating-linear-gradient(0deg, transparent 0, transparent 62px, var(--grid-line) 62px, var(--grid-line) 63px),
+        url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70");
+      background-size: cover, auto, auto, cover;
+      background-position: center, top left, top left, center;
+      background-attachment: fixed;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(650px at 15% 15%, var(--glow-1), transparent 55%),
+        radial-gradient(750px at 85% 20%, var(--glow-2), transparent 55%),
+        radial-gradient(700px at 50% 85%, var(--glow-3), transparent 60%);
+      animation: pulseGlow 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent-2));
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    .wire-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 14px;
+      margin-bottom: 16px;
+      font-size: 0.82rem;
+    }
+
+    .wire-tag {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      box-shadow: 4px 0 12px var(--surface-strong);
+    }
+
+    .wire-track {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 18px), transparent);
+    }
+
+    .wire-scroll {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      white-space: nowrap;
+      width: max-content;
+      animation: tickerMove 70s linear infinite;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .wire-bar:hover .wire-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .masthead {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 18px;
+      animation: cardRise 0.5s ease both;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .edition-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    select {
+      background: var(--surface-strong);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-group {
+      display: flex;
+      gap: 6px;
+      background: rgba(128, 128, 128, 0.14);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .theme-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .theme-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .audio-strip {
+      background: var(--surface-strong);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .audio-strip-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .nav-panel {
+      position: sticky;
+      top: 10px;
+      z-index: 50;
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .slot-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .slot-btn.active {
+      background: var(--accent-2);
+      color: #06101d;
+      border-color: transparent;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      min-width: 240px;
+      flex: 1;
+      outline: none;
+    }
+
+    .count-badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      animation: cardRise 0.45s ease both;
+    }
+
+    .story-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-2);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .story-card.playing {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      height: 152px;
+      overflow: hidden;
+      background: rgba(15, 23, 42, 0.6);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .story-card:hover .thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(9, 12, 20, 0.84);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cat-badge.hot {
+      background: rgba(220, 38, 38, 0.92);
+      border-color: transparent;
+    }
+
+    .slot-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(9, 12, 20, 0.78);
+      color: var(--accent-2);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .source-line {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-2);
+    }
+
+    .story-card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.26;
+    }
+
+    .story-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      padding: 0 16px 16px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-listen {
+      flex: 1;
+      background: var(--accent-2);
+      color: #06101d;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-script {
+      background: rgba(128, 128, 128, 0.16);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-source {
+      background: transparent;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .script-box {
+      margin: 0 16px 14px;
+      padding: 11px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      border-left: 3px solid var(--gold);
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .dock {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 840px);
+      background: var(--surface-strong);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 90;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dock-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="news-bg"></div>
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <div class="wire-bar" aria-label="Headlines wire">
+      <span class="wire-tag">All-Day Wire</span>
+      <div class="wire-track">
+        <div class="wire-scroll">
+          <span>World welcomes 2027 with fireworks, music and traditional ceremonies - Al Jazeera</span> <span>•</span> <span>‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit - The Times of India</span> <span>•</span> <span>Seat-Sharing row: 40 of 44 seats offered to Congress by SP are BJP bastions, clouding its prospects - The New Indian Express</span> <span>•</span> <span>Iran ‘loaded, locked’ as Trump reportedly mulls new strikes - The Hindu</span> <span>•</span> <span>A giant state election in India - The Economist</span> <span>•</span> <span>Weakest monsoon, brutal heat in 11 yrs - The New Indian Express</span> <span>•</span> <span>Trump&#x27;s Proposed 50% Tariffs Threaten North America&#x27;s Auto Industry - Crude Oil Prices Today | OilPrice.com</span> <span>•</span> <span>Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters</span> <span>•</span> <span>Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ</span> <span>•</span> <span>Our Favorite Foreign Policy Charts and Maps of 2026 - Council on Foreign Relations</span> <span>•</span> <span>Modi’s first term saw lowest average growth since 1999, new government data show - The Hindu</span> <span>•</span> <span>Market Pulse: Key triggers to watch before the January 1 trading session - CNBC TV18</span> <span>•</span> <span>Markets News, Dec. 31, 2026: Stocks Stumble to End the Year; S&amp;P 500 Records Longest Monthly Losing Streak Since 2011 - Investopedia</span> <span>•</span> <span>China’s Xi urges Taiwanese to support ‘reunification’ in New Year address - Al Jazeera</span> <span>•</span> <span>Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters</span> <span>•</span> <span>Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks | Video - News18</span> <span>•</span> <span>Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters</span> <span>•</span> <span>Hello, 2027! Asia lights up with spectacular fireworks to welcome the New Year - India Today</span> <span>•</span> <span>&#x27;Few laser-guided bombs not enough to dismantle Cuban govt&#x27; - Rediff.com</span> <span>•</span> <span>UAE New Year 2027: Fireworks, drone shows and celebrations across all seven emirates - Gulf News</span> <span>•</span> <span>World welcomes 2027 with fireworks, music and traditional ceremonies - Al Jazeera</span> <span>•</span> <span>‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit - The Times of India</span> <span>•</span> <span>Seat-Sharing row: 40 of 44 seats offered to Congress by SP are BJP bastions, clouding its prospects - The New Indian Express</span> <span>•</span> <span>Iran ‘loaded, locked’ as Trump reportedly mulls new strikes - The Hindu</span> <span>•</span> <span>A giant state election in India - The Economist</span> <span>•</span> <span>Weakest monsoon, brutal heat in 11 yrs - The New Indian Express</span> <span>•</span> <span>Trump&#x27;s Proposed 50% Tariffs Threaten North America&#x27;s Auto Industry - Crude Oil Prices Today | OilPrice.com</span> <span>•</span> <span>Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters</span> <span>•</span> <span>Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ</span> <span>•</span> <span>Our Favorite Foreign Policy Charts and Maps of 2026 - Council on Foreign Relations</span> <span>•</span> <span>Modi’s first term saw lowest average growth since 1999, new government data show - The Hindu</span> <span>•</span> <span>Market Pulse: Key triggers to watch before the January 1 trading session - CNBC TV18</span> <span>•</span> <span>Markets News, Dec. 31, 2026: Stocks Stumble to End the Year; S&amp;P 500 Records Longest Monthly Losing Streak Since 2011 - Investopedia</span> <span>•</span> <span>China’s Xi urges Taiwanese to support ‘reunification’ in New Year address - Al Jazeera</span> <span>•</span> <span>Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters</span> <span>•</span> <span>Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks | Video - News18</span> <span>•</span> <span>Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters</span> <span>•</span> <span>Hello, 2027! Asia lights up with spectacular fireworks to welcome the New Year - India Today</span> <span>•</span> <span>&#x27;Few laser-guided bombs not enough to dismantle Cuban govt&#x27; - Rediff.com</span> <span>•</span> <span>UAE New Year 2027: Fireworks, drone shows and celebrations across all seven emirates - Gulf News</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="edition-kicker">January 01, 2027 · Morning Desk · 20 Stories</span>
+        <div class="masthead-right">
+          <select id="archive-select" onchange="if(this.value) window.location.href=this.value" aria-label="Edition archive">
+            <option value="2027-01-01.html" selected>2027-01-01</option>
+<option value="2026-12-31.html" >2026-12-31</option>
+<option value="2026-12-30.html" >2026-12-30</option>
+<option value="2026-12-29.html" >2026-12-29</option>
+<option value="2026-12-28.html" >2026-12-28</option>
+<option value="2026-12-27.html" >2026-12-27</option>
+<option value="2026-12-26.html" >2026-12-26</option>
+<option value="2026-12-25.html" >2026-12-25</option>
+<option value="2026-12-24.html" >2026-12-24</option>
+<option value="2026-12-23.html" >2026-12-23</option>
+<option value="2026-12-22.html" >2026-12-22</option>
+<option value="2026-12-21.html" >2026-12-21</option>
+<option value="2026-12-20.html" >2026-12-20</option>
+<option value="2026-12-19.html" >2026-12-19</option>
+<option value="2026-12-18.html" >2026-12-18</option>
+<option value="2026-12-17.html" >2026-12-17</option>
+<option value="2026-12-16.html" >2026-12-16</option>
+<option value="2026-12-15.html" >2026-12-15</option>
+<option value="2026-12-14.html" >2026-12-14</option>
+<option value="2026-12-13.html" >2026-12-13</option>
+<option value="2026-12-12.html" >2026-12-12</option>
+<option value="2026-12-11.html" >2026-12-11</option>
+<option value="2026-12-10.html" >2026-12-10</option>
+<option value="2026-12-09.html" >2026-12-09</option>
+<option value="2026-12-08.html" >2026-12-08</option>
+<option value="2026-12-07.html" >2026-12-07</option>
+          </select>
+          <div class="theme-group">
+            <button type="button" class="theme-btn active" onclick="setTheme('newsroom', this)">Midnight Desk</button>
+            <button type="button" class="theme-btn" onclick="setTheme('broadsheet', this)">Broadsheet</button>
+          </div>
+        </div>
+      </div>
+      <h1>All-Day News Desk</h1>
+      <p class="tagline">Global New Year celebrations ring in 2027 as rising geopolitical tensions in Cuba and the Middle East rattle markets.</p>
+
+      <div class="audio-strip">
+        <div class="audio-strip-top">
+          <div>
+            <strong style="font-size:0.95rem;">🎧 Latest Slot Audio Digest · Neerja (en-IN)</strong>
+            <div style="font-size:0.8rem; color:var(--muted);">Spoken summary of the latest update</div>
+          </div>
+          <button type="button" class="btn-ghost" onclick="toggleScript('master-script')">Read Digest Script</button>
+        </div>
+        <audio id="master-audio" controls preload="none" src="audio/2027-01-01/master.mp3"></audio>
+        <div class="script-box" id="master-script" style="margin:4px 0 0;" hidden>Welcome to the Morning edition of your daily briefing for January first, twenty twenty-seven. We begin globally, as cities from Sydney to London and Tokyo welcomed the new year with grand fireworks and traditional ceremonies, marking the start of twenty twenty-seven. In international politics, Cuban President Miguel Diaz-Canel has defied US President Donald Trump following recent airstrikes, claiming a pots and pans factory was hit, while critics argue a few laser-guided bombs cannot easily dismantle the government. Meanwhile, tensions have escalated sharply in the Middle East as Iran claims seven tankers caught fire after hitting naval mines near the Strait of Hormuz, and oil prices rebound sharply as President Trump reportedly mulls renewed strikes against Tehran. Back in India, political alignments face severe friction ahead of state polls, as the Samajwadi Party offers Congress forty-four seats, forty of which are staunch Bharatiya Janata Party bastions. On the economic front, newly released government data reveals that Prime Minister Modi&#x27;s first term saw the lowest average growth since nineteen ninety-nine, even as markets brace for a weak opening following a rough end to twenty twenty-six. Finally, Pakistan&#x27;s military reports a heavy toll with twenty-three soldiers and forty-five militants killed in recent security operations.</div>
+      </div>
+    </header>
+
+    <section class="nav-panel" aria-label="Topic and time-slot navigation">
+      <div class="controls-top">
+        <div class="chips" id="chips"></div>
+        <div class="slot-tabs" id="slotTabs"></div>
+      </div>
+      <div class="search-row">
+        <input type="search" class="search-input" id="searchInput" placeholder="Filter across all headlines, topics, or summaries..." />
+        <span class="count-badge" id="countBadge">Showing 20 of 20 stories</span>
+      </div>
+    </section>
+
+    <main class="grid" id="grid">
+      
+        <article class="story-card" id="story-1" data-category="Hot Topic" data-slot="Morning" data-story-id="1">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="World welcomes 2027 with fireworks, music and traditional ceremonies - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#1 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>World welcomes 2027 with fireworks, music and traditional ceremonies - Al Jazeera</h2>
+              <p>Cities across the globe welcomed the arrival of twenty twenty-seven with massive fireworks displays, live music, and cultural ceremonies. Celebrations stretched from Sydney and Seoul to London and Edinburgh, drawing millions of spectators to ring in the new year.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_1.mp3" data-audio-title="Story #1: World welcomes 2027 with fireworks, music and traditional ceremonies - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-1')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-1" hidden>The world officially ushered in twenty twenty-seven with dazzling displays of light, music, and centuries-old traditions. From Sydney and Seoul to European capitals like London and Edinburgh, millions gathered in public squares to watch spectacular fireworks light up the night sky. Authorities in major metropolitan areas deployed heightened security measures to manage massive crowds as global celebrations marked the peaceful transition into the new year.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-2" data-category="Hot Topic" data-slot="Morning" data-story-id="2">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit - The Times of India" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#2 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Times of India</div>
+              <h2>‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit - The Times of India</h2>
+              <p>Cuban President Miguel Diaz-Canel has strongly defied US President Donald Trump following recent military strikes on the island nation. Cuban authorities claimed that a domestic factory producing pots and pans was among the targets hit, drawing international scrutiny over the operation&#x27;s scope.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_2.mp3" data-audio-title="Story #2: ‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit - The Times of India" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-2')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlQ1U19rR1dDMXlXNTgyQktoQWVBS3dJdndNVFQyM0RjNVdlLVlxZkw3R2VnZ1pFZk1QaTg2M0pvRzl1TmZ5cHBmQjU0YW9jXy0xelpQaXRBcTNpR056azZQNWRYQmtDSFNtcjlYZVZvZUJ0R3FtaG1CaG1QT3oyaFk4eThwZ2lRbHl4ZjdsNmlwMFhkOVRYNWl1YTVFZ0RGMGlCMWw1MXpqZHV6Nm1pdE16SmxSX1Zpam1CLTdyeUVFTTlTaHFnSFRvemJPVVRBTXpfRHhyQXpyTkR3VEQ0MFRhXzgyb25qb1UwS0hqRGRacmVQUDhV0gH8AUFVX3lxTFBiN0lJeVd6MElYRkdsa2h3NGlidHFSaElTVlVjLU1XSzZKdjFWT2hvby1tTDNCbWtkVGx6QUtwQW50TG1UNXFIN3hoS3I4QTY4VDZZX1hGaUJGek52YVRGZHVvRG9sYTJmOW9GVUJYaWV6WWFNTldMMlE0QncyMjdrbEt5S1lwcDc5cTg4Q0NrUFZsMjgtdTVVOUxkd2Zad3M4NEdJRFc0V2xGcUxVRW4xX2s4UHRJNzlWS3JpVTRidUJ3ay1MYVdybm10a2RPTk92SVVvaG55M296VVJ0bDlfM3ZSakxiUjJVTWdtcU5nLXVtQkNUWnl4RVhwbg?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-2" hidden>Cuban President Miguel Diaz-Canel has issued a defiant response following United States military strikes, declaring that his administration will never surrender. Officials in Havana stated that a local factory manufacturing pots and pans was directly impacted by the bombardment. Meanwhile, international analysts and regional observers continue to question the strategic justification and long-term endgame behind the sudden escalation initiated by Washington.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-3" data-category="India" data-slot="Morning" data-story-id="3">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Seat-Sharing row: 40 of 44 seats offered to Congress by SP are BJP bastions, clouding its prospects - The New Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#3 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The New Indian Express</div>
+              <h2>Seat-Sharing row: 40 of 44 seats offered to Congress by SP are BJP bastions, clouding its prospects - The New Indian Express</h2>
+              <p>Seat-sharing negotiations between the Samajwadi Party and Congress have hit a major roadblock ahead of upcoming elections. Out of the forty-four seats offered to Congress, forty are considered strongholds of the Bharatiya Janata Party, leaving local leaders deeply frustrated.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_3.mp3" data-audio-title="Story #3: Seat-Sharing row: 40 of 44 seats offered to Congress by SP are BJP bastions, clouding its prospects - The New Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-3')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa29GRlVxbEFXMk1zaFJtalJ4bFRsczNXYzJPS0dZbVNndXV3VDRpVWtiMlJiT1ozM2EybnduWmlGcjBiRUhTTGRIU00zMTM1YVZ1c2ZkWFdBa1NvR282eFZEYVJCWWtQNmJXYWx0blVMN1REV1BKOEhnVUNVMDNoa0I4QUN5VkJ5YURoRnBZajBhMEVTeldmNDU4SjkzZTRXSUU5eXJOQ1JPdzhSQUx1QXJwQlhhUXlMQ09FTFdLRkxNY1hSS1FnN0locFZGV28xRHUxcE5iVndsNjBFakl3NmlKUWxWcU9I?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-3" hidden>The seat-sharing agreement between the Samajwadi Party and Congress has run into severe complications. Out of the forty-four assembly seats proposed for Congress, forty are firmly entrenched Bharatiya Janata Party bastions, severely limiting viable winning prospects for alliance candidates. Local party workers and regional leaders have expressed widespread dissatisfaction over the formula, casting a dark cloud over opposition unity in the crucial state.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-4" data-category="Hot Topic" data-slot="Morning" data-story-id="4">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iran ‘loaded, locked’ as Trump reportedly mulls new strikes - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#4 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Iran ‘loaded, locked’ as Trump reportedly mulls new strikes - The Hindu</h2>
+              <p>Global crude oil prices experienced their largest annual gain in five years following reports that Washington is weighing new military strikes against Iran. Iranian officials responded by stating Tehran is fully prepared for potential armed conflict.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_4.mp3" data-audio-title="Story #4: Iran ‘loaded, locked’ as Trump reportedly mulls new strikes - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-4')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlNtYTE3SG9Cdk5Bd1otRUlyRTkyUWdPS3BoNzl1cm5VX0V2bzFrVVJxRVU3c1VXRUxQZTJleW9udlN3MzRQYm9BZ0tPR1dDY05JWGFlTzNaaWQ1VjNRbmxucmRzRk5UbUFZZTV1RFZrNC1BbHJyeFNfSEdsTGRNbmxIblpVaFkycWV0OU4yT2R6NUxScWw5ZkQ0bGZROUllTG9rTzJlZHVQRjRsSmMwbWFnNHp3SmJGTS1EONIBwwFBVV95cUxOeUN6LU9Yb2xabWhSU0ZvRU0wRGFSN0VtYUthbkYyY2pSa1pOSFVHT3d4UHpJZ0RpOHpER3JtSkx5TTRVM3hDemRkcVVBRlpaTDZDbHpGa05lU2EwQ3Q0SXRGdkNxVDdwdVFucUUwUDF2RjRpUEJ0VEJnazJlaFY3Ul9tZE9FWVlUeUVGVXFHbVJmZ0JJWXI3Qm5BRFoyR0J3Z0lGM0pmemFHQ1RIY3lKMUNqOXNSY0E4dEQ1a3J2bUtwcFU?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-4" hidden>International markets reacted with immediate anxiety as crude oil prices posted their biggest annual gain in five years amid reports that Washington is actively weighing a fresh round of major strikes against Iran. Iranian foreign ministry officials stated that Tehran is fully prepared for war, leaving regional tensions at a knife edge. Financial analysts warn that any military escalation in the region could severely disrupt global energy supplies and trigger further market volatility.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-5" data-category="India" data-slot="Morning" data-story-id="5">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="A giant state election in India - The Economist" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#5 · India</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Economist</div>
+              <h2>A giant state election in India - The Economist</h2>
+              <p>India&#x27;s political landscape is bracing for a high-stakes electoral showdown in its most populous state. Prime Minister Narendra Modi&#x27;s party faces a monumental political test that could heavily influence national momentum for the remainder of the term.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_5.mp3" data-audio-title="Story #5: A giant state election in India - The Economist" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-5')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNc05PRmMyNEcwSUJSVkZmLThuOUtiUDNRU3dUXzZsSndUN1J6Q3lVbm1tQVZ6UU5mSEJDTFQyTHk5bG41SjY5R2IyOHlRSE1NUXMwVFN0YXlIVTFqUlphcjJFd2VFRGNpYVdvS2NmOHFraGhNdU5WY2IzRUJBQ2IyVGJqbFZxajBKc0VURml5THF5aGZ6QTBr?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-5" hidden>Political analysts across the globe are turning their attention toward India, where a massive state election is set to test the political dominance of Prime Minister Narendra Modi&#x27;s ruling party. As the country&#x27;s most populous state prepares to vote, the electoral outcome is widely viewed as a crucial barometer of public sentiment. Observers note that the high-stakes contest will shape broader political alignments and governance priorities nationwide as the electoral cycle unfolds.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-6" data-category="Fitness &amp; Health" data-slot="Morning" data-story-id="6">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Weakest monsoon, brutal heat in 11 yrs - The New Indian Express" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#6 · Fitness &amp; Health</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The New Indian Express</div>
+              <h2>Weakest monsoon, brutal heat in 11 yrs - The New Indian Express</h2>
+              <p>India experienced its warmest year since nineteen hundred and one, driven by severe summer heatwaves and the weakest monsoon season recorded in eleven years. According to the India Meteorological Department, annual mean temperatures rose zero point six seven degrees Celsius above normal.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_6.mp3" data-audio-title="Story #6: Weakest monsoon, brutal heat in 11 yrs - The New Indian Express" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-6')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOazFZbzRJR3JUbTMxX1BQT2dhV1NXaUFWZDluRlByT1pNYUhMbXBKMDVmbF8wN0xrTHhFQ1h5RmxFOGpBYlRxakxQbF84NERMSUtkbWpkUEltUEU0cmhFSXNmWnlCM3AtdVRVdlFWWFhEMEhRdlZURjIzVGU0ZTFVU0tQYVNmRTA0ZlYtY0FRTFZQUdIBnwFBVV95cUxNRk5XRWp0SXF5akNRanRzV042b1o0WnpUaElTcnl4aXNPNDZuTzc0QV94R2hhblgtMl9sbDRjM1ZTR1FmZE5XTUFSS0doVzZwRGRQZXIzNEtmbl9xd2NnWVY3UTVkNVVFeERGWEZyQ1RYTm82Y2htcGtzUjlWVlp3ZzhmdEc4dlJmRDdmVkM1MVpDNFNxaGowS2FFLXpPVW8?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-6" hidden>Climate data released by the India Meteorological Department reveals that the past year was India&#x27;s hottest since records began in nineteen hundred and one, with annual mean temperatures climbing zero point six seven degrees Celsius above normal. The country endured brutal heatwaves alongside the weakest monsoon season observed in eleven years. Experts warn that shifting weather patterns and prolonged high temperatures will continue to exert immense pressure on agriculture, water resources, and public health.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-7" data-category="Business &amp; Trends" data-slot="Morning" data-story-id="7">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Trump&#x27;s Proposed 50% Tariffs Threaten North America&#x27;s Auto Industry - Crude Oil Prices Today | OilPrice.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#7 · Business &amp; Trends</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Crude Oil Prices Today | OilPrice.com</div>
+              <h2>Trump&#x27;s Proposed 50% Tariffs Threaten North America&#x27;s Auto Industry - Crude Oil Prices Today | OilPrice.com</h2>
+              <p>United States trade policies have escalated tensions as tariffs on Canadian vehicles and auto parts were raised to thirty-five percent. Industry leaders warn that these aggressive duties threaten the integrated North American automotive manufacturing supply chain.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_7.mp3" data-audio-title="Story #7: Trump&#x27;s Proposed 50% Tariffs Threaten North America&#x27;s Auto Industry - Crude Oil Prices Today | OilPrice.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-7')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVJkWDBMU1gwZWNZb2otOXJ1SXkyUlppaXBHUDFnbzktRTdtSDZRZWxlY3BpQmN6UkZveHVvV01kOE9yckJtM1duM3RuWUVvdGZiV3FQcThSZTM1RHNsdGN6dkRYdnRIMEQxbDZCX2JJZ2dwdE0wcFp1b05pbkVLTVJuaUg3X0g3dFhLbEtmY2NOVGZHMVI0ajZtVm9ydWZmR2ZCek01WlJTVl9ZbE1YU1dB0gG3AUFVX3lxTE51TUJqQ3JVcXdGQ29uTnZiZzdQZVVqVzZwMDdGRFdocDZJOWdKSDNFQjNncnVsWUxCd2pGMno3c3hiTGpGODZaS1ZLZTYyd1pVaXZROHlNRXVnQjVnQzRnRGwxUElwRFNaWE1mMmVULXQxeS1qRGVOcHVQNDJ0V3YwWTMyVGt1bXU3cWlKUnduS1REWUlQRVZOZVRVa01ZM3RwTUxnSE1udllkZ3VUZWttSkVhSzBucw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-7" hidden>The North American automotive manufacturing sector is facing severe headwinds following Washington&#x27;s decision to hike tariffs on Canadian cars and auto parts to thirty-five percent. Industry executives warn that these aggressive trade measures risk fracturing deeply integrated supply chains across the continent. Economists note that American consumers will ultimately bear the brunt of these price hikes through inflated vehicle costs and reduced market competition.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-8" data-category="World" data-slot="Morning" data-story-id="8">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#8 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters</h2>
+              <p>Pakistan&#x27;s military reported that twenty-three soldiers and forty-five militants were killed during fierce security operations across two provinces. The clashes underscore an ongoing surge in militant violence targeting security installations in the country.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_8.mp3" data-audio-title="Story #8: Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-8')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-8" hidden>Pakistan security forces have suffered heavy casualties in a pair of intense clashes across different provinces, leaving twenty-three soldiers and forty-five militants dead. Military authorities confirmed that operations were launched following coordinated insurgent attacks on security positions. The high casualty count highlights the worsening security climate and the persistent threat posed by militant factions operating within the region.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-9" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="9">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#9 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">WSJ</div>
+              <h2>Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ</h2>
+              <p>Crude oil futures rallied strongly as markets reacted to reports that the United States is considering fresh military action against Iran. The potential for supply disruptions in the Middle East immediately drove up energy prices and government bond yields.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_9.mp3" data-audio-title="Story #9: Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-9')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-9" hidden>Energy markets experienced a sharp rebound as crude oil prices climbed following reports that Washington is contemplating a renewed wave of strikes against Iran. Investors rushed to safe-haven assets, pushing Treasury yields higher amid growing fears of a wider Middle East conflict. Commodity traders are closely monitoring naval developments in the Persian Gulf as geopolitical risk premiums return to the forefront of global finance.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-10" data-category="World" data-slot="Morning" data-story-id="10">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Our Favorite Foreign Policy Charts and Maps of 2026 - Council on Foreign Relations" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#10 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Council on Foreign Relations</div>
+              <h2>Our Favorite Foreign Policy Charts and Maps of 2026 - Council on Foreign Relations</h2>
+              <p>Foreign policy analysts released comprehensive cartographic reviews summarizing the defining geopolitical shifts of twenty twenty-six. The collection highlights major territorial conflicts, shifting trade alliances, and security realignments that reshaped international relations over the past year.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_10.mp3" data-audio-title="Story #10: Our Favorite Foreign Policy Charts and Maps of 2026 - Council on Foreign Relations" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-10')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzZydHVpN1ktWXNBNW0wRUw1OUlJa19Yc1dIcnRacDhIT3M3dEtZSE9uM2ZXXzNWMlhGTUFWdnFTZ2tERTlmUndjb3NKS2UzLWlrVWVURWxfU2Z0Y0l6OVdyZ1ZaVTNVWnYtYUthWGEzd05QQXo2QTZueGZIRkxrUGJIa21mY3c?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-10" hidden>As international institutions reflect on the past year, foreign policy experts have published analytical charts and maps detailing the primary geopolitical shifts of twenty twenty-six. These visual summaries map out protracted conflicts, shifting diplomatic alliances, and emerging economic corridors across continents. The data provides scholars and policymakers with critical perspective on how global power dynamics evolved over the preceding twelve months.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-11" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="11">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Modi’s first term saw lowest average growth since 1999, new government data show - The Hindu" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#11 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">The Hindu</div>
+              <h2>Modi’s first term saw lowest average growth since 1999, new government data show - The Hindu</h2>
+              <p>Newly published macroeconomic data from the Indian government indicate that Prime Minister Narendra Modi&#x27;s first term recorded the lowest average economic growth since nineteen ninety-nine. The figures follow recent revisions to gross domestic product and consumer price index series.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_11.mp3" data-audio-title="Story #11: Modi’s first term saw lowest average growth since 1999, new government data show - The Hindu" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-11')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ2Z1XzNUT1ducHVkQ2QxMzNoQkFmUC1fU2VBWWp5MVZQMTltNWI0dWpZcU8yaUl4R3N3Q0YwZnFFYnBWQURVQl9od3pEYi1BeEZ5WHA4eEtTaVZ2S0RXMldYd2swcG51X2tOVjBBeThxSldsQjRzQ1QzUjdFaTljTVNiUzFiZU5JdTQ0VzBNeFB6ZS1KdnlGTkxuU0xOejRVUHNVaE5LbkVpTzZLQmhQZVpxTzNuTkgweDBxYWVQb2d0YXpYNUtjQWFGV0Jhc3VseGRUdzloc0rSAd8BQVVfeXFMTkJVN3hzcDVtYUR5UmFFSnlELU51cGlPTTNEbHpqb1lsOWpaTG82SmFQLU1sbThSbHppdWlLZEY1OFVoeXVzdlV5eXlQYXhDb0lnaEFiR3FTeFpabDdmZUZCaTROTjg5WHBCb05rUTFyeE93QXdBdTVJbW9FZkY5aGNpaFc2bWlLMDJKaTVMOUM2S1FVY2M0eVFtQ0wzTEc2QmZ3QXj2LURlMjR4RTJhUFdGSUhrYUVSR052UThBcDFoOWlEaVhjSU9nQlFlV3dPenhFQXJDN1pMT05kcG9OZw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-11" hidden>Fresh macroeconomic figures released by Indian authorities reveal that Prime Minister Narendra Modi&#x27;s first term registered the lowest average economic growth rate since nineteen ninety-nine. The updated data series, published following methodological rebasing by the Ministry of Statistics and Programme Implementation, offers a revised perspective on post-COVID growth trajectories. Economists are currently analyzing the updated indicators to evaluate long-term structural performance and policy effectiveness.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-12" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="12">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Market Pulse: Key triggers to watch before the January 1 trading session - CNBC TV18" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#12 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">CNBC TV18</div>
+              <h2>Market Pulse: Key triggers to watch before the January 1 trading session - CNBC TV18</h2>
+              <p>Dalal Street is preparing for a subdued opening as negative cues from GIFT Nifty weighed on market sentiment. Traders are closely monitoring global economic indicators, crude oil fluctuations, and foreign institutional flows ahead of the opening session.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_12.mp3" data-audio-title="Story #12: Market Pulse: Key triggers to watch before the January 1 trading session - CNBC TV18" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-12')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd1Q2Tk5tSjNSRzBZcFdvYm1NLVk5Z3ZzajdsOHVySVFRWjVGQWVyZ3JmOVRpN0JmdlpiSkkwQlRKYzlLRWVkRGVqMkhNMVFWUmJlYTlkeG1RdmtuUXEwd2FidjFEaEtyeGRGcWl1RU40ZGpyVVFQUkZmRHFXRnRhN1NGNWxXM0tRSE12Q1E0WHlycjdPdjBMaGM0bnpIRUthaXB3SXF0WDdZOWNock1pcTlhSWhHNDVXNmxXOVBIZkTSAcYBQVVfeXFMT1dwRUFUckRUUUlNVFV5SUNPT3JVZjBiRGlDSEtwWV8wenk4Zkc4R3Z5NnFXenROSmlxbTB2QmM0V1F4TWtRdWlNX2stUFJIVWx4TVBZb3lvaDBadWY3ajd1SzVkdzNIcDFWUmJYTXU3a0pZcWJ1OUdyVlU4SUxsLURXU3hpejJrMzhFeWpDVjJHbms0bFRwNzM3d0wxdkY2Nk1ETDZlUGF3a2gtd0NBOXhMdE1GWlJzMkM4VUhUeUZUYmhmczFn?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-12" hidden>Indian equity markets are bracing for a cautious start to the first trading session of the year, weighed down by negative signals from GIFT Nifty futures. Market participants are keeping a close watch on global macroeconomic triggers, volatile crude oil prices, and institutional capital flows. Technical analysts advise caution as investors assess intraday support and resistance levels across benchmark indices.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-13" data-category="Finance &amp; Markets" data-slot="Morning" data-story-id="13">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Markets News, Dec. 31, 2026: Stocks Stumble to End the Year; S&amp;P 500 Records Longest Monthly Losing Streak Since 2011 - Investopedia" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#13 · Finance &amp; Markets</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Investopedia</div>
+              <h2>Markets News, Dec. 31, 2026: Stocks Stumble to End the Year; S&amp;P 500 Records Longest Monthly Losing Streak Since 2011 - Investopedia</h2>
+              <p>Global stock markets concluded twenty twenty-six with a four-day losing streak, capping off a volatile year for investors. The S&amp;P five hundred recorded its longest monthly losing streak since twenty eleven, though major indices still finished the year with modest gains.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_13.mp3" data-audio-title="Story #13: Markets News, Dec. 31, 2026: Stocks Stumble to End the Year; S&amp;P 500 Records Longest Monthly Losing Streak Since 2011 - Investopedia" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-13')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnMtaWlyYlEwRlZvbURRVEhYVm4zbFRDM2V3dmlqekV0OVNSQ01aY0RWRTJEak9aVjFNR0xRWF84NENZbkE0bDVlTzdMTElnenV3ME5mN2V2M2t1V1JUMWEtb2hGUGNwRy0xT1ZxOHdVOS1scFRJMWduRVJ6MDJkMzQ5MEs0MzZTcU5aRVdnSnZ2UU1LalBtdElR?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-13" hidden>Global equity markets wrapped up twenty twenty-six on a subdued note, enduring a late-year four-day losing streak that capped off a challenging trading period. The S&amp;P five hundred marked its longest monthly losing streak since twenty eleven, reflecting persistent investor anxiety over inflation, interest rates, and trade policies. Despite the late-year slump, major Wall Street benchmarks managed to secure single-digit gains for the full twelve-month period.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-14" data-category="World" data-slot="Morning" data-story-id="14">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="China’s Xi urges Taiwanese to support ‘reunification’ in New Year address - Al Jazeera" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#14 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Al Jazeera</div>
+              <h2>China’s Xi urges Taiwanese to support ‘reunification’ in New Year address - Al Jazeera</h2>
+              <p>Chinese President Xi Jinping used his New Year address to urge citizens in Taiwan to support national reunification. Xi also noted that China successfully attained its major economic goals for the past year, projecting overall growth of approximately 4.6 percent.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_14.mp3" data-audio-title="Story #14: China’s Xi urges Taiwanese to support ‘reunification’ in New Year address - Al Jazeera" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-14')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFR6Y2VCOE9Zci0wUklKMjBpLUJpZkZ0ZmRPT0JFcmprWUtEMkZhM2JPa2VoUkkzdWR3akVQbTNsWlVFZUVWTnNyWXdKQ2ZzWGlWbkpYend3ZTNwYTVWTHdnYzBSTWlSTWR3ZXZ5QjVSb0hKTXhfbENjdG9fTzNJQlRHUGxaeTFHcFN0b2dNQ0Q1dmRTSmx1ajZkLVlxNlFsVVV5Znp6RTkySmw4UG44NlB30gG3AUFVX3lxTE9wcVNnMEMyczN1TExZYjRQRVFIaXQ1THc1LTZyRHpOR01ySjdFY3pIaVpWYzRSaEhCc0VRNGtsLU1nRzlfYTMzam12dmJtcGpHcUxsWFBWOFNtOFNlM1BoWFdXdTBTTml5T0lGZkEwLVVtTUNVdGJxLTVhWkdOb09nMlBrUVp6SlplOWR5LVdwZFhqNnd1TVU0TUpWUkg2dk1pRXV1bzlWZWprTjY4TWxkVmlWWTBkbw?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-14" hidden>In his annual New Year address, Chinese President Xi Jinping called upon the people of Taiwan to actively support the cause of national reunification. Addressing domestic and international audiences, Xi stated that Beijing successfully achieved its primary economic targets over the past year, maintaining an expected growth rate of around four point six percent. The speech emphasized national unity and continued economic resilience amid external trade headwinds.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-15" data-category="World" data-slot="Morning" data-story-id="15">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge ">#15 · World</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters</h2>
+              <p>Russia and Ukraine exchanged mutual accusations of violating a temporary New Year ceasefire while executing a major prisoner swap involving seven hundred prisoners of war. The brief truce saw heavy aerial bombardments alongside ongoing diplomatic negotiations.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_15.mp3" data-audio-title="Story #15: Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-15')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-15" hidden>Moscow and Kyiv traded fresh accusations of breaching a temporary New Year ceasefire even as both nations completed a significant prisoner of war exchange involving seven hundred individuals. The short-lived truce was marred by reports of continued drone and missile strikes across contested regions. International observers continue to monitor the humanitarian exchanges while active combat operations persist along the front lines.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-16" data-category="Hot Topic" data-slot="Morning" data-story-id="16">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks | Video - News18" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#16 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">News18</div>
+              <h2>Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks | Video - News18</h2>
+              <p>Japan welcomed twenty twenty-seven with vibrant celebrations featuring a Godzilla-shaped fireworks display lighting up the Tokyo skyline. Traditional Buddhist temples also marked the transition by ringing giant bronze bells one hundred and eight times.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_16.mp3" data-audio-title="Story #16: Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks | Video - News18" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-16')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVEtUU1OaEliQUhsSWZmRlhyYWpSTW1kSEdGVUU1M2dNRTFfdlEyZC1ZeG1QVzkwczgyOVpTaDhKakxYdTJ4Z1l2ODNFTWtlRUlZeWh0V2xfNnRaYUIzU19XMHVjUGRxdjJ2QWF0dTducml0WEFKTTFrbW93SWl3WVdrcnBlaXprU0p3cVRmNTIybjFvSm4wVUdlMkxlaGp0Qi1Wbkl2SWg4SmVJdHNKTE54X1ZPNmtZejNlQ0V1Z3NhMkZfdXNmQ1FRejFId9IB0wFBVV95cUxQUFI4NnpOaGRadXlkNUVYSDhTMUEzdTlrd0xhQWh6SGljSTdGc0dmTDRHcXRtV0JOZ2llVmNJQ3JpZGZYdkI2enFKeG55cElvcVZNeWJ2VjJ4YW1ld0RVZFpTU3RTNzRhODVOM2ltS09HbmpIMzhOTnRjVFlGSlc5cW9mNF9YMDF5bXF3YkNPTG9HSDdDN1hZenI5RVRsVHJvdXhJazNYamswS3pfcFdqcjV5SlBYSXBnZk9fOG1iRERUVnBIMXF0bTFVZ1hPcG1MeFE0?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-16" hidden>Japan ushered in twenty twenty-seven in spectacular fashion as the Tokyo night sky illuminated with a giant Godzilla-shaped fireworks display. Alongside modern light shows, traditional Buddhist monks across the country performed the annual ceremony of ringing temple bells one hundred and eight times to drive away earthly temptations. Millions of citizens participated in festive countdowns and shrine visits to welcome the new year.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-17" data-category="Hot Topic" data-slot="Morning" data-story-id="17">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#17 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Reuters</div>
+              <h2>Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters</h2>
+              <p>Iranian authorities reported that seven oil tankers caught fire after striking naval mines deployed near the strategic Strait of Hormuz. The incident marks a dangerous escalation in maritime security threats affecting commercial shipping in the Persian Gulf.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_17.mp3" data-audio-title="Story #17: Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-17')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-17" hidden>Maritime security in the Middle East deteriorated sharply as Iranian authorities reported that seven oil tankers caught fire after striking naval mines near the Strait of Hormuz. This brings the total number of affected vessels to over a dozen in recent days, marking the deadliest period for seafarers in the region in months. Commercial shipping companies are urgently rerouting vessels to avoid the heavily mined waterway amid escalating regional conflict.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-18" data-category="Hot Topic" data-slot="Morning" data-story-id="18">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="Hello, 2027! Asia lights up with spectacular fireworks to welcome the New Year - India Today" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#18 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">India Today</div>
+              <h2>Hello, 2027! Asia lights up with spectacular fireworks to welcome the New Year - India Today</h2>
+              <p>Major Asian financial hubs welcomed twenty twenty-seven with record-breaking fireworks displays and light shows. Hong Kong hosted its largest-ever fifteen-minute New Year countdown display, drawing massive crowds to Victoria Harbour.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_18.mp3" data-audio-title="Story #18: Hello, 2027! Asia lights up with spectacular fireworks to welcome the New Year - India Today" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-18')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbnJJUnJWVVhuWm5WMDY0TTJ0cFJZYklsbGtTblVRcERTVmg0Um1WbVlkeXdMRm9xQkRueF9qUEh4cEYxX1daTXFyRU15cEN0bDJwaTdkZGh2VHRWNjJZUFllVlB4MXo4YkZ2MzFWUU1jZ05xUWhCTmVHRm93NUNFTnVzbEp1TlYzMVdPTmpfdEFjNnE2Yld3MjQ2T19qcGZmM1ZHQ2JKZGJZSzNocEJ0aFZTbXRvOVhGeHZwYXBaVXRfOTJpUUJrQ2pnY1N0b002NlJUTVN0RUlBQkZKaHBZcGV30gHnAUFVX3lxTE1MSUNLTTMtc1JCVXlob1Uzcm1QajQ0djhleUZUclI4QjN1VE1kbk51N1c2aEUwdFk2MHMyc0RReEU4ak9zdzZSSDlyY1dZU1Q5bTRNcElkMWlSOXlUbUR0V1NXRkxBYWV1dFRRNTFkZG83YnRCRHhabXpITUctM0M4OWZzYl9lZ2JmYk84aFB3cU4tMGJ3MGRPYnBqOVVkUWFKZHB1YjBBVkY1aEpqdVJySE1vcnlrU1V3RWVnV2Nya0d4ZFJ0VnRaRzMyN2VTandSdUtoaVBXWUs5V1Y5VXVncXdRdmwwOA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-18" hidden>Cities across Asia greeted the arrival of twenty twenty-seven with grand pyrotechnic spectacles and festive public gatherings. Hong Kong marked the occasion with its largest-ever fifteen-minute New Year fireworks display over Victoria Harbour, celebrating both the incoming year and the upcoming anniversary of the regional administration. Millions of residents and tourists filled waterfront promenades to watch the synchronized light shows.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-19" data-category="Hot Topic" data-slot="Morning" data-story-id="19">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="&#x27;Few laser-guided bombs not enough to dismantle Cuban govt&#x27; - Rediff.com" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#19 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Rediff.com</div>
+              <h2>&#x27;Few laser-guided bombs not enough to dismantle Cuban govt&#x27; - Rediff.com</h2>
+              <p>Geopolitical analysts have expressed skepticism over the effectiveness of recent US airstrikes against Cuba. Experts note that limited military strikes are unlikely to destabilize the existing political structure in Havana.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_19.mp3" data-audio-title="Story #19: &#x27;Few laser-guided bombs not enough to dismantle Cuban govt&#x27; - Rediff.com" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-19')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOQy1YVTlVbVhaN21IbUhjOTREQ2dpUXpLOUJNbVdOd0l1WWZ5WmxjZTVub01Zb1piM2xfV3BhOTk0b1ZOUERsdDg1S2p4SFZhUDhqeG5fQXNWXy1mR21ZQldZbjNZUlNIS1BPRE1lOU9OSXlNYTBQeHdGUThBZmVsTmNkSWw2ajZIb2Yyc0dnUW1WOG40YzlzLTBoVWlVNnpyUUlQTzRR0gGrAUFVX3lxTE1DTE43cEd3VHEyOFBuV1lmZHJrWkttTkRWX2RCNFFia1RlMjBIUFlwVF9hLXAzR0lOOVFNTUJHZ240TjN4LTk0NmoyM0luM1I2eHJFMnVjQzg0MkFwalNSMUpLdEFlZTkxd2liempOT2Y2MFZpcFFfWHhPMHd5d055UlN0X1NuTG5aS3FZaldOUDVZclF3a2EyRVdWNUNCV2hhVFJ5RWtCZThWOA?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-19" hidden>International security experts have weighed in on the recent US military action against Cuba, suggesting that a handful of laser-guided bombs will be entirely insufficient to dismantle the established government in Havana. Commentators point out that the political leadership under President Diaz-Canel remains firmly entrenched despite external pressures. Observers argue that Washington&#x27;s strategy lacks a clear endgame and risks consolidating domestic political support around the Cuban administration.</div>
+          </div>
+        </article>
+        
+        <article class="story-card" id="story-20" data-category="Hot Topic" data-slot="Morning" data-story-id="20">
+          <div>
+            <div class="thumb-wrap">
+              <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="UAE New Year 2027: Fireworks, drone shows and celebrations across all seven emirates - Gulf News" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=900&amp;q=70';" />
+              <span class="cat-badge hot">#20 · Hot Topic</span>
+              <span class="slot-badge">Morning</span>
+            </div>
+            <div class="card-body">
+              <div class="source-line">Gulf News</div>
+              <h2>UAE New Year 2027: Fireworks, drone shows and celebrations across all seven emirates - Gulf News</h2>
+              <p>The United Arab Emirates welcomed twenty twenty-seven with elaborate fireworks, synchronized drone shows, and festivities across all seven emirates. Major venues, including the Sheikh Zayed Festival, hosted extended celebrations and high-end dining events.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card-footer">
+              <button type="button" class="btn-listen" data-audio-src="audio/2027-01-01/story_20.mp3" data-audio-title="Story #20: UAE New Year 2027: Fireworks, drone shows and celebrations across all seven emirates - Gulf News" onclick="playStoryFromBtn(this)">▶ Listen</button>
+              <button type="button" class="btn-script" onclick="toggleScript('script-20')">Script</button>
+              <a class="btn-source" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTJ4V3gyX3pwZjFadVpreGFxenFmNTdSVlJoTlhtNzVaaWpaeGdwSDJHdGZHNTdMeTRnQm5NbEVjUkpLbWpvcmh1RGhmX1hHRTNIX0RNWHlqbHZ1aWE0MXM3MXBIXzFTYy16SGx6UTB2azhDOFZQcXY0RjBNYVNQZ0hhb1FtXzUwS2VLUHFCU0lvVnVFbkxybUtnLWZMbWNEcUJwMDNkb0E4YlV5S29KY1VrX1MzbEnSAccBQVVfeXFMTUQ4Rng3LUg4QXhiVldNeFJHc3dlT0hTa0RPLU5jdmNmLWctemN5bUpXaFVKUUxScGhXcUNqdFJPMHd6alVoZkV2ZmRvMTExRVpqdFJaUm5Xb0Fiam8ybGtpLWkxeFAtanlpdlplLVhsUEJwcWdvUmhySU9DaDdHZ2tZM2lWaUhZVnAyeTJSNHhqTGVHeWJ0c041OWxkOGZhdEU0cXpmOVJlSzB0MVNtT3IyQjB3UFhIXzNpNmE3OWVfbkRqLVNKSQ?oc=5" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+            <div class="script-box" id="script-20" hidden>The United Arab Emirates welcomed twenty twenty-seven with a dazzling display of unity and celebration, featuring extensive fireworks and high-tech drone shows across all seven emirates. Iconic locations, including Dubai and Abu Dhabi, hosted massive public events alongside special festival programs designed to attract international tourists. Luxury venues and dining spots reported near-capacity bookings as residents and visitors celebrated the new year in style.</div>
+          </div>
+        </article>
+        
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <div class="dock-top">
+      <div class="dock-label" id="dockLabel">Playing story...</div>
+      <button type="button" class="btn-ghost" onclick="closeDock()">Close ✕</button>
+    </div>
+    <audio id="story-audio" controls></audio>
+  </div>
+
+  <script>
+    const storiesData = [{"id": 1, "slot": "Morning", "category": "Hot Topic", "headline": "World welcomes 2027 with fireworks, music and traditional ceremonies - Al Jazeera", "newsletter_summary": "Cities across the globe welcomed the arrival of twenty twenty-seven with massive fireworks displays, live music, and cultural ceremonies. Celebrations stretched from Sydney and Seoul to London and Edinburgh, drawing millions of spectators to ring in the new year.", "deep_dive_audio_script": "The world officially ushered in twenty twenty-seven with dazzling displays of light, music, and centuries-old traditions. From Sydney and Seoul to European capitals like London and Edinburgh, millions gathered in public squares to watch spectacular fireworks light up the night sky. Authorities in major metropolitan areas deployed heightened security measures to manage massive crowds as global celebrations marked the peaceful transition into the new year.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5", "image_url": null}, {"id": 2, "slot": "Morning", "category": "Hot Topic", "headline": "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit - The Times of India", "newsletter_summary": "Cuban President Miguel Diaz-Canel has strongly defied US President Donald Trump following recent military strikes on the island nation. Cuban authorities claimed that a domestic factory producing pots and pans was among the targets hit, drawing international scrutiny over the operation's scope.", "deep_dive_audio_script": "Cuban President Miguel Diaz-Canel has issued a defiant response following United States military strikes, declaring that his administration will never surrender. Officials in Havana stated that a local factory manufacturing pots and pans was directly impacted by the bombardment. Meanwhile, international analysts and regional observers continue to question the strategic justification and long-term endgame behind the sudden escalation initiated by Washington.", "source_name": "The Times of India", "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlQ1U19rR1dDMXlXNTgyQktoQWVBS3dJdndNVFQyM0RjNVdlLVlxZkw3R2VnZ1pFZk1QaTg2M0pvRzl1TmZ5cHBmQjU0YW9jXy0xelpQaXRBcTNpR056azZQNWRYQmtDSFNtcjlYZVZvZUJ0R3FtaG1CaG1QT3oyaFk4eThwZ2lRbHl4ZjdsNmlwMFhkOVRYNWl1YTVFZ0RGMGlCMWw1MXpqZHV6Nm1pdE16SmxSX1Zpam1CLTdyeUVFTTlTaHFnSFRvemJPVVRBTXpfRHhyQXpyTkR3VEQ0MFRhXzgyb25qb1UwS0hqRGRacmVQUDhV0gH8AUFVX3lxTFBiN0lJeVd6MElYRkdsa2h3NGlidHFSaElTVlVjLU1XSzZKdjFWT2hvby1tTDNCbWtkVGx6QUtwQW50TG1UNXFIN3hoS3I4QTY4VDZZX1hGaUJGek52YVRGZHVvRG9sYTJmOW9GVUJYaWV6WWFNTldMMlE0QncyMjdrbEt5S1lwcDc5cTg4Q0NrUFZsMjgtdTVVOUxkd2Zad3M4NEdJRFc0V2xGcUxVRW4xX2s4UHRJNzlWS3JpVTRidUJ3ay1MYVdybm10a2RPTk92SVVvaG55M296VVJ0bDlfM3ZSakxiUjJVTWdtcU5nLXVtQkNUWnl4RVhwbg?oc=5", "image_url": null}, {"id": 3, "slot": "Morning", "category": "India", "headline": "Seat-Sharing row: 40 of 44 seats offered to Congress by SP are BJP bastions, clouding its prospects - The New Indian Express", "newsletter_summary": "Seat-sharing negotiations between the Samajwadi Party and Congress have hit a major roadblock ahead of upcoming elections. Out of the forty-four seats offered to Congress, forty are considered strongholds of the Bharatiya Janata Party, leaving local leaders deeply frustrated.", "deep_dive_audio_script": "The seat-sharing agreement between the Samajwadi Party and Congress has run into severe complications. Out of the forty-four assembly seats proposed for Congress, forty are firmly entrenched Bharatiya Janata Party bastions, severely limiting viable winning prospects for alliance candidates. Local party workers and regional leaders have expressed widespread dissatisfaction over the formula, casting a dark cloud over opposition unity in the crucial state.", "source_name": "The New Indian Express", "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa29GRlVxbEFXMk1zaFJtalJ4bFRsczNXYzJPS0dZbVNndXV3VDRpVWtiMlJiT1ozM2EybnduWmlGcjBiRUhTTGRIU00zMTM1YVZ1c2ZkWFdBa1NvR282eFZEYVJCWWtQNmJXYWx0blVMN1REV1BKOEhnVUNVMDNoa0I4QUN5VkJ5YURoRnBZajBhMEVTeldmNDU4SjkzZTRXSUU5eXJOQ1JPdzhSQUx1QXJwQlhhUXlMQ09FTFdLRkxNY1hSS1FnN0locFZGV28xRHUxcE5iVndsNjBFakl3NmlKUWxWcU9I?oc=5", "image_url": null}, {"id": 4, "slot": "Morning", "category": "Hot Topic", "headline": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes - The Hindu", "newsletter_summary": "Global crude oil prices experienced their largest annual gain in five years following reports that Washington is weighing new military strikes against Iran. Iranian officials responded by stating Tehran is fully prepared for potential armed conflict.", "deep_dive_audio_script": "International markets reacted with immediate anxiety as crude oil prices posted their biggest annual gain in five years amid reports that Washington is actively weighing a fresh round of major strikes against Iran. Iranian foreign ministry officials stated that Tehran is fully prepared for war, leaving regional tensions at a knife edge. Financial analysts warn that any military escalation in the region could severely disrupt global energy supplies and trigger further market volatility.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlNtYTE3SG9Cdk5Bd1otRUlyRTkyUWdPS3BoNzl1cm5VX0V2bzFrVVJxRVU3c1VXRUxQZTJleW9udlN3MzRQYm9BZ0tPR1dDY05JWGFlTzNaaWQ1VjNRbmxucmRzRk5UbUFZZTV1RFZrNC1BbHJyeFNfSEdsTGRNbmxIblpVaFkycWV0OU4yT2R6NUxScWw5ZkQ0bGZROUllTG9rTzJlZHVQRjRsSmMwbWFnNHp3SmJGTS1EONIBwwFBVV95cUxOeUN6LU9Yb2xabWhSU0ZvRU0wRGFSN0VtYUthbkYyY2pSa1pOSFVHT3d4UHpJZ0RpOHpER3JtSkx5TTRVM3hDemRkcVVBRlpaTDZDbHpGa05lU2EwQ3Q0SXRGdkNxVDdwdVFucUUwUDF2RjRpUEJ0VEJnazJlaFY3Ul9tZE9FWVlUeUVGVXFHbVJmZ0JJWXI3Qm5BRFoyR0J3Z0lGM0pmemFHQ1RIY3lKMUNqOXNSY0E4dEQ1a3J2bUtwcFU?oc=5", "image_url": null}, {"id": 5, "slot": "Morning", "category": "India", "headline": "A giant state election in India - The Economist", "newsletter_summary": "India's political landscape is bracing for a high-stakes electoral showdown in its most populous state. Prime Minister Narendra Modi's party faces a monumental political test that could heavily influence national momentum for the remainder of the term.", "deep_dive_audio_script": "Political analysts across the globe are turning their attention toward India, where a massive state election is set to test the political dominance of Prime Minister Narendra Modi's ruling party. As the country's most populous state prepares to vote, the electoral outcome is widely viewed as a crucial barometer of public sentiment. Observers note that the high-stakes contest will shape broader political alignments and governance priorities nationwide as the electoral cycle unfolds.", "source_name": "The Economist", "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc05PRmMyNEcwSUJSVkZmLThuOUtiUDNRU3dUXzZsSndUN1J6Q3lVbm1tQVZ6UU5mSEJDTFQyTHk5bG41SjY5R2IyOHlRSE1NUXMwVFN0YXlIVTFqUlphcjJFd2VFRGNpYVdvS2NmOHFraGhNdU5WY2IzRUJBQ2IyVGJqbFZxajBKc0VURml5THF5aGZ6QTBr?oc=5", "image_url": null}, {"id": 6, "slot": "Morning", "category": "Fitness & Health", "headline": "Weakest monsoon, brutal heat in 11 yrs - The New Indian Express", "newsletter_summary": "India experienced its warmest year since nineteen hundred and one, driven by severe summer heatwaves and the weakest monsoon season recorded in eleven years. According to the India Meteorological Department, annual mean temperatures rose zero point six seven degrees Celsius above normal.", "deep_dive_audio_script": "Climate data released by the India Meteorological Department reveals that the past year was India's hottest since records began in nineteen hundred and one, with annual mean temperatures climbing zero point six seven degrees Celsius above normal. The country endured brutal heatwaves alongside the weakest monsoon season observed in eleven years. Experts warn that shifting weather patterns and prolonged high temperatures will continue to exert immense pressure on agriculture, water resources, and public health.", "source_name": "The New Indian Express", "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOazFZbzRJR3JUbTMxX1BQT2dhV1NXaUFWZDluRlByT1pNYUhMbXBKMDVmbF8wN0xrTHhFQ1h5RmxFOGpBYlRxakxQbF84NERMSUtkbWpkUEltUEU0cmhFSXNmWnlCM3AtdVRVdlFWWFhEMEhRdlZURjIzVGU0ZTFVU0tQYVNmRTA0ZlYtY0FRTFZQUdIBnwFBVV95cUxNRk5XRWp0SXF5akNRanRzV042b1o0WnpUaElTcnl4aXNPNDZuTzc0QV94R2hhblgtMl9sbDRjM1ZTR1FmZE5XTUFSS0doVzZwRGRQZXIzNEtmbl9xd2NnWVY3UTVkNVVFeERGWEZyQ1RYTm82Y2htcGtzUjlWVlp3ZzhmdEc4dlJmRDdmVkM1MVpDNFNxaGowS2FFLXpPVW8?oc=5", "image_url": null}, {"id": 7, "slot": "Morning", "category": "Business & Trends", "headline": "Trump's Proposed 50% Tariffs Threaten North America's Auto Industry - Crude Oil Prices Today | OilPrice.com", "newsletter_summary": "United States trade policies have escalated tensions as tariffs on Canadian vehicles and auto parts were raised to thirty-five percent. Industry leaders warn that these aggressive duties threaten the integrated North American automotive manufacturing supply chain.", "deep_dive_audio_script": "The North American automotive manufacturing sector is facing severe headwinds following Washington's decision to hike tariffs on Canadian cars and auto parts to thirty-five percent. Industry executives warn that these aggressive trade measures risk fracturing deeply integrated supply chains across the continent. Economists note that American consumers will ultimately bear the brunt of these price hikes through inflated vehicle costs and reduced market competition.", "source_name": "Crude Oil Prices Today | OilPrice.com", "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVJkWDBMU1gwZWNZb2otOXJ1SXkyUlppaXBHUDFnbzktRTdtSDZRZWxlY3BpQmN6UkZveHVvV01kOE9yckJtM1duM3RuWUVvdGZiV3FQcThSZTM1RHNsdGN6dkRYdnRIMEQxbDZCX2JJZ2dwdE0wcFp1b05pbkVLTVJuaUg3X0g3dFhLbEtmY2NOVGZHMVI0ajZtVm9ydWZmR2ZCek01WlJTVl9ZbE1YU1dB0gG3AUFVX3lxTE51TUJqQ3JVcXdGQ29uTnZiZzdQZVVqVzZwMDdGRFdocDZJOWdKSDNFQjNncnVsWUxCd2pGMno3c3hiTGpGODZaS1ZLZTYyd1pVaXZROHlNRXVnQjVnQzRnRGwxUElwRFNaWE1mMmVULXQxeS1qRGVOcHVQNDJ0V3YwWTMyVGt1bXU3cWlKUnduS1REWUlQRVZOZVRVa01ZM3RwTUxnSE1udllkZ3VUZWttSkVhSzBucw?oc=5", "image_url": null}, {"id": 8, "slot": "Morning", "category": "World", "headline": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters", "newsletter_summary": "Pakistan's military reported that twenty-three soldiers and forty-five militants were killed during fierce security operations across two provinces. The clashes underscore an ongoing surge in militant violence targeting security installations in the country.", "deep_dive_audio_script": "Pakistan security forces have suffered heavy casualties in a pair of intense clashes across different provinces, leaving twenty-three soldiers and forty-five militants dead. Military authorities confirmed that operations were launched following coordinated insurgent attacks on security positions. The high casualty count highlights the worsening security climate and the persistent threat posed by militant factions operating within the region.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5", "image_url": null}, {"id": 9, "slot": "Morning", "category": "Finance & Markets", "headline": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes - WSJ", "newsletter_summary": "Crude oil futures rallied strongly as markets reacted to reports that the United States is considering fresh military action against Iran. The potential for supply disruptions in the Middle East immediately drove up energy prices and government bond yields.", "deep_dive_audio_script": "Energy markets experienced a sharp rebound as crude oil prices climbed following reports that Washington is contemplating a renewed wave of strikes against Iran. Investors rushed to safe-haven assets, pushing Treasury yields higher amid growing fears of a wider Middle East conflict. Commodity traders are closely monitoring naval developments in the Persian Gulf as geopolitical risk premiums return to the forefront of global finance.", "source_name": "WSJ", "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5", "image_url": null}, {"id": 10, "slot": "Morning", "category": "World", "headline": "Our Favorite Foreign Policy Charts and Maps of 2026 - Council on Foreign Relations", "newsletter_summary": "Foreign policy analysts released comprehensive cartographic reviews summarizing the defining geopolitical shifts of twenty twenty-six. The collection highlights major territorial conflicts, shifting trade alliances, and security realignments that reshaped international relations over the past year.", "deep_dive_audio_script": "As international institutions reflect on the past year, foreign policy experts have published analytical charts and maps detailing the primary geopolitical shifts of twenty twenty-six. These visual summaries map out protracted conflicts, shifting diplomatic alliances, and emerging economic corridors across continents. The data provides scholars and policymakers with critical perspective on how global power dynamics evolved over the preceding twelve months.", "source_name": "Council on Foreign Relations", "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzZydHVpN1ktWXNBNW0wRUw1OUlJa19Yc1dIcnRacDhIT3M3dEtZSE9uM2ZXXzNWMlhGTUFWdnFTZ2tERTlmUndjb3NKS2UzLWlrVWVURWxfU2Z0Y0l6OVdyZ1ZaVTNVWnYtYUthWGEzd05QQXo2QTZueGZIRkxrUGJIa21mY3c?oc=5", "image_url": null}, {"id": 11, "slot": "Morning", "category": "Finance & Markets", "headline": "Modi’s first term saw lowest average growth since 1999, new government data show - The Hindu", "newsletter_summary": "Newly published macroeconomic data from the Indian government indicate that Prime Minister Narendra Modi's first term recorded the lowest average economic growth since nineteen ninety-nine. The figures follow recent revisions to gross domestic product and consumer price index series.", "deep_dive_audio_script": "Fresh macroeconomic figures released by Indian authorities reveal that Prime Minister Narendra Modi's first term registered the lowest average economic growth rate since nineteen ninety-nine. The updated data series, published following methodological rebasing by the Ministry of Statistics and Programme Implementation, offers a revised perspective on post-COVID growth trajectories. Economists are currently analyzing the updated indicators to evaluate long-term structural performance and policy effectiveness.", "source_name": "The Hindu", "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ2Z1XzNUT1ducHVkQ2QxMzNoQkFmUC1fU2VBWWp5MVZQMTltNWI0dWpZcU8yaUl4R3N3Q0YwZnFFYnBWQURVQl9od3pEYi1BeEZ5WHA4eEtTaVZ2S0RXMldYd2swcG51X2tOVjBBeThxSldsQjRzQ1QzUjdFaTljTVNiUzFiZU5JdTQ0VzBNeFB6ZS1KdnlGTkxuU0xOejRVUHNVaE5LbkVpTzZLQmhQZVpxTzNuTkgweDBxYWVQb2d0YXpYNUtjQWFGV0Jhc3VseGRUdzloc0rSAd8BQVVfeXFMTkJVN3hzcDVtYUR5UmFFSnlELU51cGlPTTNEbHpqb1lsOWpaTG82SmFQLU1sbThSbHppdWlLZEY1OFVoeXVzdlV5eXlQYXhDb0lnaEFiR3FTeFpabDdmZUZCaTROTjg5WHBCb05rUTFyeE93QXdBdTVJbW9FZkY5aGNpaFc2bWlLMDJKaTVMOUM2S1FVY2M0eVFtQ0wzTEc2QmZ3QXj2LURlMjR4RTJhUFdGSUhrYUVSR052UThBcDFoOWlEaVhjSU9nQlFlV3dPenhFQXJDN1pMT05kcG9OZw?oc=5", "image_url": null}, {"id": 12, "slot": "Morning", "category": "Finance & Markets", "headline": "Market Pulse: Key triggers to watch before the January 1 trading session - CNBC TV18", "newsletter_summary": "Dalal Street is preparing for a subdued opening as negative cues from GIFT Nifty weighed on market sentiment. Traders are closely monitoring global economic indicators, crude oil fluctuations, and foreign institutional flows ahead of the opening session.", "deep_dive_audio_script": "Indian equity markets are bracing for a cautious start to the first trading session of the year, weighed down by negative signals from GIFT Nifty futures. Market participants are keeping a close watch on global macroeconomic triggers, volatile crude oil prices, and institutional capital flows. Technical analysts advise caution as investors assess intraday support and resistance levels across benchmark indices.", "source_name": "CNBC TV18", "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd1Q2Tk5tSjNSRzBZcFdvYm1NLVk5Z3ZzajdsOHVySVFRWjVGQWVyZ3JmOVRpN0JmdlpiSkkwQlRKYzlLRWVkRGVqMkhNMVFWUmJlYTlkeG1RdmtuUXEwd2FidjFEaEtyeGRGcWl1RU40ZGpyVVFQUkZmRHFXRnRhN1NGNWxXM0tRSE12Q1E0WHlycjdPdjBMaGM0bnpIRUthaXB3SXF0WDdZOWNock1pcTlhSWhHNDVXNmxXOVBIZkTSAcYBQVVfeXFMT1dwRUFUckRUUUlNVFV5SUNPT3JVZjBiRGlDSEtwWV8wenk4Zkc4R3Z5NnFXenROSmlxbTB2QmM0V1F4TWtRdWlNX2stUFJIVWx4TVBZb3lvaDBadWY3ajd1SzVkdzNIcDFWUmJYTXU3a0pZcWJ1OUdyVlU4SUxsLURXU3hpejJrMzhFeWpDVjJHbms0bFRwNzM3d0wxdkY2Nk1ETDZlUGF3a2gtd0NBOXhMdE1GWlJzMkM4VUhUeUZUYmhmczFn?oc=5", "image_url": null}, {"id": 13, "slot": "Morning", "category": "Finance & Markets", "headline": "Markets News, Dec. 31, 2026: Stocks Stumble to End the Year; S&P 500 Records Longest Monthly Losing Streak Since 2011 - Investopedia", "newsletter_summary": "Global stock markets concluded twenty twenty-six with a four-day losing streak, capping off a volatile year for investors. The S&P five hundred recorded its longest monthly losing streak since twenty eleven, though major indices still finished the year with modest gains.", "deep_dive_audio_script": "Global equity markets wrapped up twenty twenty-six on a subdued note, enduring a late-year four-day losing streak that capped off a challenging trading period. The S&P five hundred marked its longest monthly losing streak since twenty eleven, reflecting persistent investor anxiety over inflation, interest rates, and trade policies. Despite the late-year slump, major Wall Street benchmarks managed to secure single-digit gains for the full twelve-month period.", "source_name": "Investopedia", "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnMtaWlyYlEwRlZvbURRVEhYVm4zbFRDM2V3dmlqekV0OVNSQ01aY0RWRTJEak9aVjFNR0xRWF84NENZbkE0bDVlTzdMTElnenV3ME5mN2V2M2t1V1JUMWEtb2hGUGNwRy0xT1ZxOHdVOS1scFRJMWduRVJ6MDJkMzQ5MEs0MzZTcU5aRVdnSnZ2UU1LalBtdElR?oc=5", "image_url": null}, {"id": 14, "slot": "Morning", "category": "World", "headline": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address - Al Jazeera", "newsletter_summary": "Chinese President Xi Jinping used his New Year address to urge citizens in Taiwan to support national reunification. Xi also noted that China successfully attained its major economic goals for the past year, projecting overall growth of approximately 4.6 percent.", "deep_dive_audio_script": "In his annual New Year address, Chinese President Xi Jinping called upon the people of Taiwan to actively support the cause of national reunification. Addressing domestic and international audiences, Xi stated that Beijing successfully achieved its primary economic targets over the past year, maintaining an expected growth rate of around four point six percent. The speech emphasized national unity and continued economic resilience amid external trade headwinds.", "source_name": "Al Jazeera", "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFR6Y2VCOE9Zci0wUklKMjBpLUJpZkZ0ZmRPT0JFcmprWUtEMkZhM2JPa2VoUkkzdWR3akVQbTNsWlVFZUVWTnNyWXdKQ2ZzWGlWbkpYend3ZTNwYTVWTHdnYzBSTWlSTWR3ZXZ5QjVSb0hKTXhfbENjdG9fTzNJQlRHUGxaeTFHcFN0b2dNQ0Q1dmRTSmx1ajZkLVlxNlFsVVV5Znp6RTkySmw4UG44NlB30gG3AUFVX3lxTE9wcVNnMEMyczN1TExZYjRQRVFIaXQ1THc1LTZyRHpOR01ySjdFY3pIaVpWYzRSaEhCc0VRNGtsLU1nRzlfYTMzam12dmJtcGpHcUxsWFBWOFNtOFNlM1BoWFdXdTBTTml5T0lGZkEwLVVtTUNVdGJxLTVhWkdOb09nMlBrUVp6SlplOWR5LVdwZFhqNnd1TVU0TUpWUkg2dk1pRXV1bzlWZWprTjY4TWxkVmlWWTBkbw?oc=5", "image_url": null}, {"id": 15, "slot": "Morning", "category": "World", "headline": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters", "newsletter_summary": "Russia and Ukraine exchanged mutual accusations of violating a temporary New Year ceasefire while executing a major prisoner swap involving seven hundred prisoners of war. The brief truce saw heavy aerial bombardments alongside ongoing diplomatic negotiations.", "deep_dive_audio_script": "Moscow and Kyiv traded fresh accusations of breaching a temporary New Year ceasefire even as both nations completed a significant prisoner of war exchange involving seven hundred individuals. The short-lived truce was marred by reports of continued drone and missile strikes across contested regions. International observers continue to monitor the humanitarian exchanges while active combat operations persist along the front lines.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5", "image_url": null}, {"id": 16, "slot": "Morning", "category": "Hot Topic", "headline": "Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks | Video - News18", "newsletter_summary": "Japan welcomed twenty twenty-seven with vibrant celebrations featuring a Godzilla-shaped fireworks display lighting up the Tokyo skyline. Traditional Buddhist temples also marked the transition by ringing giant bronze bells one hundred and eight times.", "deep_dive_audio_script": "Japan ushered in twenty twenty-seven in spectacular fashion as the Tokyo night sky illuminated with a giant Godzilla-shaped fireworks display. Alongside modern light shows, traditional Buddhist monks across the country performed the annual ceremony of ringing temple bells one hundred and eight times to drive away earthly temptations. Millions of citizens participated in festive countdowns and shrine visits to welcome the new year.", "source_name": "News18", "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVEtUU1OaEliQUhsSWZmRlhyYWpSTW1kSEdGVUU1M2dNRTFfdlEyZC1ZeG1QVzkwczgyOVpTaDhKakxYdTJ4Z1l2ODNFTWtlRUlZeWh0V2xfNnRaYUIzU19XMHVjUGRxdjJ2QWF0dTducml0WEFKTTFrbW93SWl3WVdrcnBlaXprU0p3cVRmNTIybjFvSm4wVUdlMkxlaGp0Qi1Wbkl2SWg4SmVJdHNKTE54X1ZPNmtZejNlQ0V1Z3NhMkZfdXNmQ1FRejFId9IB0wFBVV95cUxQUFI4NnpOaGRadXlkNUVYSDhTMUEzdTlrd0xhQWh6SGljSTdGc0dmTDRHcXRtV0JOZ2llVmNJQ3JpZGZYdkI2enFKeG55cElvcVZNeWJ2VjJ4YW1ld0RVZFpTU3RTNzRhODVOM2ltS09HbmpIMzhOTnRjVFlGSlc5cW9mNF9YMDF5bXF3YkNPTG9HSDdDN1hZenI5RVRsVHJvdXhJazNYamswS3pfcFdqcjV5SlBYSXBnZk9fOG1iRERUVnBIMXF0bTFVZ1hPcG1MeFE0?oc=5", "image_url": null}, {"id": 17, "slot": "Morning", "category": "Hot Topic", "headline": "Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters", "newsletter_summary": "Iranian authorities reported that seven oil tankers caught fire after striking naval mines deployed near the strategic Strait of Hormuz. The incident marks a dangerous escalation in maritime security threats affecting commercial shipping in the Persian Gulf.", "deep_dive_audio_script": "Maritime security in the Middle East deteriorated sharply as Iranian authorities reported that seven oil tankers caught fire after striking naval mines near the Strait of Hormuz. This brings the total number of affected vessels to over a dozen in recent days, marking the deadliest period for seafarers in the region in months. Commercial shipping companies are urgently rerouting vessels to avoid the heavily mined waterway amid escalating regional conflict.", "source_name": "Reuters", "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5", "image_url": null}, {"id": 18, "slot": "Morning", "category": "Hot Topic", "headline": "Hello, 2027! Asia lights up with spectacular fireworks to welcome the New Year - India Today", "newsletter_summary": "Major Asian financial hubs welcomed twenty twenty-seven with record-breaking fireworks displays and light shows. Hong Kong hosted its largest-ever fifteen-minute New Year countdown display, drawing massive crowds to Victoria Harbour.", "deep_dive_audio_script": "Cities across Asia greeted the arrival of twenty twenty-seven with grand pyrotechnic spectacles and festive public gatherings. Hong Kong marked the occasion with its largest-ever fifteen-minute New Year fireworks display over Victoria Harbour, celebrating both the incoming year and the upcoming anniversary of the regional administration. Millions of residents and tourists filled waterfront promenades to watch the synchronized light shows.", "source_name": "India Today", "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbnJJUnJWVVhuWm5WMDY0TTJ0cFJZYklsbGtTblVRcERTVmg0Um1WbVlkeXdMRm9xQkRueF9qUEh4cEYxX1daTXFyRU15cEN0bDJwaTdkZGh2VHRWNjJZUFllVlB4MXo4YkZ2MzFWUU1jZ05xUWhCTmVHRm93NUNFTnVzbEp1TlYzMVdPTmpfdEFjNnE2Yld3MjQ2T19qcGZmM1ZHQ2JKZGJZSzNocEJ0aFZTbXRvOVhGeHZwYXBaVXRfOTJpUUJrQ2pnY1N0b002NlJUTVN0RUlBQkZKaHBZcGV30gHnAUFVX3lxTE1MSUNLTTMtc1JCVXlob1Uzcm1QajQ0djhleUZUclI4QjN1VE1kbk51N1c2aEUwdFk2MHMyc0RReEU4ak9zdzZSSDlyY1dZU1Q5bTRNcElkMWlSOXlUbUR0V1NXRkxBYWV1dFRRNTFkZG83YnRCRHhabXpITUctM0M4OWZzYl9lZ2JmYk84aFB3cU4tMGJ3MGRPYnBqOVVkUWFKZHB1YjBBVkY1aEpqdVJySE1vcnlrU1V3RWVnV2Nya0d4ZFJ0VnRaRzMyN2VTandSdUtoaVBXWUs5V1Y5VXVncXdRdmwwOA?oc=5", "image_url": null}, {"id": 19, "slot": "Morning", "category": "Hot Topic", "headline": "'Few laser-guided bombs not enough to dismantle Cuban govt' - Rediff.com", "newsletter_summary": "Geopolitical analysts have expressed skepticism over the effectiveness of recent US airstrikes against Cuba. Experts note that limited military strikes are unlikely to destabilize the existing political structure in Havana.", "deep_dive_audio_script": "International security experts have weighed in on the recent US military action against Cuba, suggesting that a handful of laser-guided bombs will be entirely insufficient to dismantle the established government in Havana. Commentators point out that the political leadership under President Diaz-Canel remains firmly entrenched despite external pressures. Observers argue that Washington's strategy lacks a clear endgame and risks consolidating domestic political support around the Cuban administration.", "source_name": "Rediff.com", "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQy1YVTlVbVhaN21IbUhjOTREQ2dpUXpLOUJNbVdOd0l1WWZ5WmxjZTVub01Zb1piM2xfV3BhOTk0b1ZOUERsdDg1S2p4SFZhUDhqeG5fQXNWXy1mR21ZQldZbjNZUlNIS1BPRE1lOU9OSXlNYTBQeHdGUThBZmVsTmNkSWw2ajZIb2Yyc0dnUW1WOG40YzlzLTBoVWlVNnpyUUlQTzRR0gGrAUFVX3lxTE1DTE43cEd3VHEyOFBuV1lmZHJrWkttTkRWX2RCNFFia1RlMjBIUFlwVF9hLXAzR0lOOVFNTUJHZ240TjN4LTk0NmoyM0luM1I2eHJFMnVjQzg0MkFwalNSMUpLdEFlZTkxd2liempOT2Y2MFZpcFFfWHhPMHd5d055UlN0X1NuTG5aS3FZaldOUDVZclF3a2EyRVdWNUNCV2hhVFJ5RWtCZThWOA?oc=5", "image_url": null}, {"id": 20, "slot": "Morning", "category": "Hot Topic", "headline": "UAE New Year 2027: Fireworks, drone shows and celebrations across all seven emirates - Gulf News", "newsletter_summary": "The United Arab Emirates welcomed twenty twenty-seven with elaborate fireworks, synchronized drone shows, and festivities across all seven emirates. Major venues, including the Sheikh Zayed Festival, hosted extended celebrations and high-end dining events.", "deep_dive_audio_script": "The United Arab Emirates welcomed twenty twenty-seven with a dazzling display of unity and celebration, featuring extensive fireworks and high-tech drone shows across all seven emirates. Iconic locations, including Dubai and Abu Dhabi, hosted massive public events alongside special festival programs designed to attract international tourists. Luxury venues and dining spots reported near-capacity bookings as residents and visitors celebrated the new year in style.", "source_name": "Gulf News", "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTJ4V3gyX3pwZjFadVpreGFxenFmNTdSVlJoTlhtNzVaaWpaeGdwSDJHdGZHNTdMeTRnQm5NbEVjUkpLbWpvcmh1RGhmX1hHRTNIX0RNWHlqbHZ1aWE0MXM3MXBIXzFTYy16SGx6UTB2azhDOFZQcXY0RjBNYVNQZ0hhb1FtXzUwS2VLUHFCU0lvVnVFbkxybUtnLWZMbWNEcUJwMDNkb0E4YlV5S29KY1VrX1MzbEnSAccBQVVfeXFMTUQ4Rng3LUg4QXhiVldNeFJHc3dlT0hTa0RPLU5jdmNmLWctemN5bUpXaFVKUUxScGhXcUNqdFJPMHd6alVoZkV2ZmRvMTExRVpqdFJaUm5Xb0Fiam8ybGtpLWkxeFAtanlpdlplLVhsUEJwcWdvUmhySU9DaDdHZ2tZM2lWaUhZVnAyeTJSNHhqTGVHeWJ0c041OWxkOGZhdEU0cXpmOVJlSzB0MVNtT3IyQjB3UFhIXzNpNmE3OWVfbkRqLVNKSQ?oc=5", "image_url": null}];
+    let activeCat = "All";
+    let activeSlot = "All";
+    let query = "";
+
+    function setTheme(theme, btn) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    // Category filter chips with counts
+    const catCounts = {};
+    storiesData.forEach(s => {
+      const c = (s.category || "General").trim();
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    const categories = ["All", ...Object.keys(catCounts)];
+    const chipsWrap = document.getElementById("chips");
+    categories.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (c === activeCat ? " active" : "");
+      btn.dataset.cat = c;
+      btn.textContent = c === "All" ? `All Topics (${storiesData.length})` : `${c} (${catCounts[c]})`;
+      btn.addEventListener("click", () => {
+        activeCat = c;
+        document.querySelectorAll(".chip").forEach(el => el.classList.toggle("active", el.dataset.cat === c));
+        applyFilters();
+      });
+      chipsWrap.appendChild(btn);
+    });
+
+    // Slot filter tabs
+    const slots = ["All", ...new Set(storiesData.map(s => (s.slot || "Morning").trim()))];
+    const slotTabs = document.getElementById("slotTabs");
+    slots.forEach(sl => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "slot-btn" + (sl === activeSlot ? " active" : "");
+      btn.dataset.slot = sl;
+      btn.textContent = sl === "All" ? "All Day" : sl;
+      btn.addEventListener("click", () => {
+        activeSlot = sl;
+        document.querySelectorAll(".slot-btn").forEach(el => el.classList.toggle("active", el.dataset.slot === sl));
+        applyFilters();
+      });
+      slotTabs.appendChild(btn);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    function applyFilters() {
+      let visible = 0;
+      const total = document.querySelectorAll("#grid .story-card").length;
+      document.querySelectorAll("#grid .story-card").forEach(card => {
+        const cat = card.getAttribute("data-category") || "";
+        const slot = card.getAttribute("data-slot") || "";
+        const text = card.textContent.toLowerCase();
+        const matchesCat = activeCat === "All" || cat === activeCat;
+        const matchesSlot = activeSlot === "All" || slot === activeSlot;
+        const matchesQuery = !query || text.includes(query);
+        const show = matchesCat && matchesSlot && matchesQuery;
+        card.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      document.getElementById("countBadge").textContent = `Showing ${visible} of ${total} stories`;
+    }
+
+    function clearPlaying() {
+      document.querySelectorAll("#grid .story-card").forEach(c => c.classList.remove("playing"));
+    }
+
+    const storyAudioEl = document.getElementById("story-audio");
+    const masterAudioEl = document.getElementById("master-audio");
+    const dockEl = document.getElementById("dock");
+
+    function playStoryFromBtn(btn) {
+      const src = btn.getAttribute("data-audio-src");
+      const title = btn.getAttribute("data-audio-title");
+      const card = btn.closest(".story-card");
+
+      if (masterAudioEl && !masterAudioEl.paused) {
+        masterAudioEl.pause();
+      }
+
+      clearPlaying();
+      if (card) card.classList.add("playing");
+
+      document.getElementById("dockLabel").textContent = "Now Playing · " + title;
+      dockEl.style.display = "flex";
+      storyAudioEl.src = src;
+      storyAudioEl.play();
+    }
+
+    function closeDock() {
+      storyAudioEl.pause();
+      dockEl.style.display = "none";
+      clearPlaying();
+    }
+
+    storyAudioEl.addEventListener("ended", clearPlaying);
+    masterAudioEl.addEventListener("play", () => {
+      if (!storyAudioEl.paused) storyAudioEl.pause();
+      clearPlaying();
+    });
+
+    function toggleScript(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progressBar").style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }, { passive: true });
+  </script>
+</body>
+</html>
