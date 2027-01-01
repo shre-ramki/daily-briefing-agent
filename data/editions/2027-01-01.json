@@ -1,8 +1,8 @@
 {
   "date_iso": "2027-01-01",
   "date_label": "January 01, 2027",
-  "edition_tagline": "Morning briefing covering critical security crises, political developments, and international updates for January 1, 2027.",
-  "master_briefing_script": "Good morning, and welcome to today's news briefing for January first, 2027. We begin in Jammu and Kashmir, where the Indian Army and Air Force have airlifted seventy-five people and rescued one hundred seven individuals following severe avalanches in the Gurez sector and Ladakh, where the death toll continues to rise. In national politics, Samajwadi Party leader Akhilesh Yadav has promised forty thousand rupees in financial assistance for women, jobs, and free healthcare if his party wins the upcoming Uttar Pradesh assembly elections. Meanwhile, Bollywood veteran Anupam Kher's ninety-six-year-old mother made headlines after meeting Prime Minister Narendra Modi at his New Delhi residence. In financial updates, the Reserve Bank of India is rolling out new ten and twenty rupee currency notes equipped with enhanced security features, while ICICI Bank experienced a twenty-hour digital outage affecting mobile and internet services. Internationally, tensions are mounting as Iran warns the United States against renewed military strikes while preparing to host foreign ministers for regional security talks, and oil prices have posted their biggest annual gain in five years. India has firmly rejected Pakistan's claims regarding Bangladesh, even as Bangladesh Prime Minister Tarique Rahman sent New Year gifts to regional leaders including Prime Minister Modi. In Pakistan, eighteen soldiers were killed in Balochistan after rebels stormed an army post near the Afghan border. In other world news, Ukraine reported six civilian deaths following alleged Russian ceasefire violations, the United States is invoking a seventy-two-year-old anti-communist law to target Cuba links, and the United Nations faces a deepening leadership malaise as the Security Council struggles to elect a caretaker secretary-general.",
+  "edition_tagline": "Midday briefing covering major international conflicts, diplomatic shifts, domestic policy disputes, and financial updates.",
+  "master_briefing_script": "Welcome to the Midday news briefing for January first, twenty twenty-seven. We begin with the Middle East, where Israeli attacks in Gaza have killed fifteen people, including two children. In regional diplomacy, relations between India and Bangladesh have turned tense as new leadership calls for a reset while facing scrutiny over former Prime Minister Sheikh Hasina. Pakistan's support for Bangladesh has drawn sharp rebuttals from New Delhi, dismissing claims as baseless. Domestically, political friction continues in India as Rahul Gandhi slams the Delimitation Commission as a fraud designed to help the ruling party. Meanwhile, the Reserve Bank of India announced enhanced security features for ten and twenty rupee notes, alongside protective coatings for one hundred rupee notes. In entertainment, actor Anupam Kher expressed deep gratitude after Prime Minister Narendra Modi met his mother. In health news, a horrific misdiagnosis in Gujarat led to a fourteen-year-old boy receiving unnecessary chemotherapy after a twisted ankle was mistaken for bone cancer. Internationally, a lifetime smoking ban for under-eighteen-year-olds has officially come into force across the United Kingdom. In Iran, investigators are probing potential betrayal within Supreme Leader Khamenei's inner circle following a deadly gathering. On the economic front, the Indian government has cut the windfall tax on diesel exports to zero starting January first. In corporate updates, TVS Motor reported a strong twenty-six percent year-on-year sales growth reaching five point eight two lakh units in December, while Air India appointed Sajin Mangalathu as its new Chief Digital and Technology Officer. Finally, Cuba has signaled a potential for dialogue following recent United States strikes, even as Havana maintains a heavy military presence, and Iran prepares to host a security meeting with five regional countries.",
   "stories": [
     {
       "id": 1,
@@ -575,8 +575,162 @@
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
       "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Israeli attacks in Gaza kill 15, including two children - Al Jazeera",
+      "newsletter_summary": "Israeli military strikes across the Gaza Strip have resulted in the deaths of fifteen individuals, including two children. Rescue workers and local reports confirm that the latest bombardments add to the soaring daily toll amid ongoing hostilities in the region.",
+      "deep_dive_audio_script": "Israeli military strikes across the Gaza Strip have left fifteen people dead, including two young children. Rescue workers on the ground confirmed the grim figures, highlighting the escalating human cost of the ongoing conflict. As daily tolls reach new peaks, international observers continue to monitor the humanitarian crisis closely, while local families struggle to cope with mounting devastation and limited medical access.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Relations between India and Bangladesh turn tense - The Economist",
+      "newsletter_summary": "Diplomatic ties between India and Bangladesh have become increasingly strained following leadership changes in Dhaka. Bangladesh Prime Minister Tarique Rahman has called for a strategic reset in bilateral relations, though tensions persist surrounding former Prime Minister Sheikh Hasina.",
+      "deep_dive_audio_script": "Diplomatic relations between India and Bangladesh are currently experiencing a notable strain following political transitions in Dhaka. Newly appointed leadership has called for a comprehensive reset in bilateral ties, though complexities remain regarding the status of former Prime Minister Sheikh Hasina. Despite diplomatic overtures, including symbolic gestures, both nations are navigating a delicate path to stabilize cooperation.",
+      "source_name": "The Economist",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMEtIWE56R0ZVOGNQbGZGMjVjaTduRmxxVktHMDR2WUdHOGlRQllVMlhIUGpIZlFXVklEU1BrSm1ydHhqLTVJb2dRWVVTaUNYSnJLdUtjZ2g0OUc1a2hOSDNyeWJieXk1ejFYUzAteHZZTWZwQlRtQXJpZ1d4WWtsTHJJWWV0XzVERDEwVllNbjctck1abjFV?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Midday",
+      "category": "Hot Topic",
+      "headline": "Sheikh Hasina row: Pakistan comes out in support of Bangladesh amid former PM's border bid - The Economic Times",
+      "newsletter_summary": "Pakistan has voiced public support for Bangladesh amid ongoing controversies surrounding former Prime Minister Sheikh Hasina. New Delhi strongly rejected Islamabad's remarks, terming the claims baseless and calling out external interference in bilateral matters.",
+      "deep_dive_audio_script": "Pakistan has stepped into the ongoing diplomatic friction by expressing support for Bangladesh amid controversies surrounding former Prime Minister Sheikh Hasina. New Delhi has firmly pushed back against Islamabad's statements, labeling the claims as entirely baseless. Indian authorities maintain that external commentary on internal regional matters is unwarranted, keeping diplomatic tensions elevated across the subcontinent.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTG8xcGxfYmR2ZWo5TUNlei02bjJUNHgyei0xMGx2emZ2S3YwdTdtenFMRVNFaVI5U2ZETWxnaTAwTXV5TzdrVUpSWGQzMVVPRHNOOFZpaFpyYmx5aEFtN2g1bXB5X0prZmxkRkJCQllsWVl1YmFNalhpdmhZaC1mTkdXZ19BUlZqZDluamJHMnZVa1lrRXhoNDdLNGNjajA4ZWJrcmtDclJkTDVmdlp0SWNrMHRKeEpMN0d1dWotVzV6QWJOU3l3TlRBd3NWUTRkY1JxaFFndjExRHgxeWdhV1lxLVRaTmRX?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "'Gyanesh will implement roadmap for BJP win': Rahul Gandhi terms Delimitation Commission as 'fraud' - The New Indian Express",
+      "newsletter_summary": "Senior opposition leader Rahul Gandhi has sharply criticized the Delimitation Commission, labeling the process a fraud. He alleged that the panel's roadmap is specifically designed to secure electoral advantages for the ruling Bharatiya Janata Party.",
+      "deep_dive_audio_script": "Senior opposition figure Rahul Gandhi has launched a scathing attack on the Delimitation Commission, branding the entire exercise a fraud. He asserted that the panel leadership is executing a calculated roadmap designed to guarantee electoral victories for the ruling Bharatiya Janata Party. Opposition leaders have repeatedly demanded greater transparency and public consultation regarding the ongoing boundary restructuring process.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOGhEeTg5Yi1pOTRySlFELWFRUjlXaGszRHFnWWVDTG9Cd2ZnTUoyQWo4TDhGWEF4SElhdFI2eU5qV01EWE9nNXlJYzlZZEhtVURkWWVlcGppVDFFMGxuS3FjcmFYXzBqSGtMbnRqX0tTUTdCTUdTUzNzTHBfNTcyd1liNmlGR0J0TFh2MjVPMHZfYlNFcm1pVFliTURSQTk2QVhna0NNSS1kTXhEMWRrOGJZVE5xb2hPaF9yN0xWNThMWl9YcEUwRnh3bzg0c05OcWpZMlB2UHMzSktiN0HSAesBQVVfeXFMT3BfRTRBTGlLREYxeXNyYXU3ZV9tRFdPY1habzhtWDd1RXY2LWxiOGdlVzRDODRHU25MSHk5TnYzUnJEMHFkQnFMWTM2Z0tvclR4aDBLVmllZkRDLWl6SlFlV3E4b0lpdTVLa1pabXY0Y0JmM1lpWnZLQUhhS1pkQm1HXzdIMGo5MEJ4SjNFb1lyZE0zVURQM1h0Y0g1QXlEcE53bjlYcXZRUnVDZ3dvOVVzTDBqQjQ1OW94TWlsbVk5all2bUlQdC1RNmdSZFV2RHRBZklJc0JiMnNPWGtuMzZWdFFPazNXLURuWQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "RBI to issue Rs 10, Rs 20 notes with enhanced security features; Rs 100 notes to get protective coating - Moneycontrol.com",
+      "newsletter_summary": "The Reserve Bank of India announced plans to introduce ten and twenty rupee banknotes equipped with advanced security features. Additionally, one hundred rupee notes will receive a specialized protective coating to increase their durability in circulation.",
+      "deep_dive_audio_script": "The Reserve Bank of India has announced upcoming upgrades to currency notes across multiple denominations. Ten and twenty rupee banknotes will soon feature enhanced security elements to prevent counterfeiting, while one hundred rupee notes will receive a protective coating designed to significantly extend their lifespan in everyday circulation. These measures reflect the central bank's ongoing efforts to maintain robust currency management standards.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVE5kdlFwelBWOGZnRGRCN2g2TmsxTzdDaVE0bjdIWjFWNVc2dzJENjNxN2FQaVMwaXQtYjJZM3A1NVBhYVFPVE9ZZDN3RUFCUTJ5ZXctTl9aa3k0WWtzajQyXzA2ellrWU1NT1VBaEFmYU0xVEJVUFFidEZQVHN0UVF1YUZzTFdjM3MyQ1h5ZmU4YnEzeGtRR1R2TmFlVl9HMTh4RnpkZVB6THZ0Y0R4VDBUaWVZcmpYekFRM0hhc0JzOTJtMWQ0dldZS0hNTWtxXzZyYXlDSEdoeDhrMFFJbDBlNGsxZ2M0d3p5RG04RE5xRGdFVjFj0gH8AUFVX3lxTE5ub181bk9jWGJNOG9jcWpoNTUxSlRvdFZ1MWNZUmw5a1R0VGFhQmFEbERvQ0l3NzE0MmVic0JzWl84STNHSFpKTTh1bmhFVWwyRGVjeWp4S0twQkhEc2JGOVJDSWk4NnBwVGdlVG5rLW92c1EwdGJwUDZ6ZDNsNzNWT0RfQ0l4NkNJanh0cXFHbl9DaXNSdENsRnNpTU00TkNsdGt5UVBIYzlzczlIc0tCTTJ0c0ViTV9tSlcta1pmaGdvX0R6S3VQdlZnaldWQzAzU2J2QmhJalF6c0hhdzNLclVoSkVVVnhyYmZBOVJRU0VnVFZ1bWN2MktxMg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Midday",
+      "category": "Corporate Style",
+      "headline": "You've added years to her life: Anupam Kher thanks PM Modi for meeting his mother - India Today",
+      "newsletter_summary": "Veteran actor Anupam Kher shared an emotional note of gratitude directed at Prime Minister Narendra Modi following a meeting with the actor's mother. Kher described the interaction as a deeply cherished moment that brought immense joy to his family.",
+      "deep_dive_audio_script": "Veteran Bollywood actor Anupam Kher took to social media to express heartfelt gratitude after Prime Minister Narendra Modi met his mother at his residence. Kher shared an emotional note describing the encounter as a precious New Year gift that added immense joy and longevity to his mother's life. Public figures and fans alike reacted warmly to the touching interaction shared between the actor's family and the Prime Minister.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMHl2aTVrRXY0QkxDSUpUSGxFLVNwTmxobTY1UllfYmNRVGJyOXZxR3B2a1h0UVBpVXhPZkZkVjlNUFBSMjBsM2RxNmJBSjdOd1FzcDJJNWt2dG1yeVVlcERubDFWQmJjbjQzdVZtRUs0aWhHb052Z0t5clpMMkh3YWFRWTNPOC1za1p1NXgzWjdVZ25jVGJUbTJ3UHYzbEhabDRhQVdzVVR2TzRjNE5QSW55QlVMNEdkTWxhcXl4c1NiZWdIeUlmS2lUTdIB0AFBVV95cUxNbFphSkVET3NRS3d4aXpYU0pFQ2JRU0M5c1FhdnI4NkhDY1hkdEJrMm9ERXVXbl9pSURfZzJSQlJtRGgtallKZ3YzbEV1NUtNZDVZdE1vVEd5OV9weklPTTRDZ3NBbzd2VnJPN29QeFBkLUVsTGxCRHZVR2xkLXdERldVLThVdGxGTmVSaTE0MHcySDZodmFtOEdQYVZ1Ti1Lb2V3TjlEM2tXV1NCRFJIa0VNUkFDLVRZNVVxSlBVdFlHOTBVdVpjUjU0X2VqVVFG?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Midday",
+      "category": "Fitness & Health",
+      "headline": "14-yr-old Gujarat boy was given chemo. Then his ‘bone cancer diagnosis’ turned out to be false - ThePrint",
+      "newsletter_summary": "A fourteen-year-old boy in Gujarat underwent four rounds of chemotherapy after a severe ankle sprain was misdiagnosed as bone cancer. Health authorities have ordered a formal probe into the hospital's clinical error following a second medical opinion.",
+      "deep_dive_audio_script": "A fourteen-year-old boy in Gujarat endured four rounds of intensive chemotherapy after a routine ankle sprain sustained while playing kho-kho was tragically misdiagnosed as bone cancer. Following a subsequent medical evaluation that disproved the cancer diagnosis, state health authorities ordered an urgent inquiry into the hospital's negligence. The shocking case has sparked widespread outrage over medical protocols and diagnostic accuracy across private healthcare facilities.",
+      "source_name": "ThePrint",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWE5bXh6b1hRREVlbXRCcnBTOUJBZnp4S2M3TVE3MFNHM2RERHJjeHRrZWNpSjk0UGVHcm83QktkX1NMUmtZYWJEQ1YzNFFNQ0lLSEJWM1djeHJQOXotZm9xYVlwRjBMeC1HNHdkRTdmdS1yZ2NBdHA3X3lSUEp2Q0RjZGxLOFVzczkyS3pNLXA1dGxpdUp0Y2JmWl9MTXNsWDh6bGl0LXBrTk01c2RWUkZrOExZeWZiN0M0dWZrM2JCQUtKUGfSAcsBQVVfeXFMTXlZRThIbTAwTDFtUC1rdUlydVR1dUpBNE1leVZEUnVlbmttdEZsVW5CRVRCSGs3RVhudHZobVI0T054Q1FLX08yZFpjWkFrRkpRZDdCTURGTGZZWUI3d2IwOEs5Wm9TaGoxajJtcjJycjdlUXNVRTkwUXg1bVpNY3hfcWpCdl9acmdEMkhLZlVsellOLVZJQ2tRdDN5OWxNUXdWVjhlQUZWVV9keTJsVjFidFcwRXg4SW1VcTZsVHh1Q3Y0dUpDcFppQVk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Lifetime smoking ban for under-18s comes into force across UK - Euronews.com",
+      "newsletter_summary": "A landmark law banning the sale of cigarettes and tobacco products to anyone born after 2008 has officially come into effect across the United Kingdom. The progressive legislation aims to create a smoke-free generation by permanently restricting tobacco access for underage citizens.",
+      "deep_dive_audio_script": "A groundbreaking law banning the sale of tobacco products to anyone born after two thousand and eight has officially come into force across the United Kingdom. Under the new legislation, individuals currently under eighteen will face a lifetime prohibition on purchasing cigarettes and tobacco items. Public health officials hailed the milestone as a crucial step toward establishing a smoke-free generation and reducing long-term healthcare burdens.",
+      "source_name": "Euronews.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV19SakxxN1V5SjVEUFllTVVYbk1ubW1BYTFwSjhXTndWaTBSTV9NbWlybTVkV2FLYnBKYUpZQzE3cTJ0UlNEbjhKU2sxNVp5VVdoN0xCb1JWX0xvQ0l2aThSc2hSZWRsc3MxOVdlTnBZZThuWDZOR3ZhODRuaGN5RGk0U0Z6cXdaTE5iOGpnZU42N2JkM0VISGVUUHMtS19QXy1IYlM1djdQNmFPRHZWSVpLMzFZV2dnNUh6VGtBVjNqdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Khamenei's inner circle suspected of betrayal: Iran probes deadly gathering - Report - The Times of India",
+      "newsletter_summary": "Iranian authorities have launched high-level security investigations into Supreme Leader Ayatollah Ali Khamenei's inner circle following a deadly gathering. Intelligence probes are examining whether high-ranking advisors acted as spies in the lead-up to recent strikes.",
+      "deep_dive_audio_script": "Iranian security agencies have initiated sweeping investigations into Supreme Leader Ayatollah Ali Khamenei's inner circle following a high-casualty gathering. Intelligence officials are probing whether close advisors or high-ranking officials operated as informants, potentially compromising sensitive security plans in the lead-up to recent foreign strikes. The internal crackdown underscores mounting paranoia and strategic vulnerability within Tehran's highest leadership ranks.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUjIydmxQTDRvTktTaHZHeXVMQlRTYXg5ZzR1eXNJclhIX0xsZkQ5d284R3B0RTdKUDUxNzJxemVBYTl5MVkwUUJjdTc4THZrVnJxZlVkQV9oZzBLYXVNNUE1SmFKOFM4RmRkaV96WFBpdWRWVlotWGt0VC02b0xXS0xvdkMweXhrY0UwVmtDS3lfZGpPM3oyS1hIVVFabFRsS1FwZGw1ckc4NVpEUlpIcy1aZEpkRzZ0TDZFSk5XdEoxcEt2d3BvbWNwVWFrZGtuU2cwcnVoeko0ckJpbEFwaGkzWWlwall3SFlXWXFWV21nZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "After petrol and ATF, govt cuts windfall tax on diesel exports to zero from January 1 - Moneycontrol.com",
+      "newsletter_summary": "The Indian government has reduced the windfall profit tax on diesel exports to nil effective January first. This adjustment follows earlier reductions on petrol and aviation turbine fuel, aligning export levies with shifting global energy prices.",
+      "deep_dive_audio_script": "The union government has slashed the windfall profit tax on diesel exports to zero, effective from January first. This fiscal move follows earlier reductions on petrol and aviation turbine fuel export duties, reflecting adjustments to international crude oil price trends. Energy analysts suggest the zero-rate policy will provide operational relief to domestic refiners navigating volatile global commodities markets.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQmJZRXM2d1pSMzBkdUg0ZklSZ21zZms4RXVNd3NzbVVFTFR6YmhYaU41T254a0FQY050Yzl3S2tMc2dQQm9rQjVyTFdyVURHMWN0WUw4N25KRUpYYjAteWdTemVSRDJLOTlDYWtrQndpMVFadE1IUXBUZURtQ2V1djQtY1JHMm1JNm5nUjdZbXNhaDdGaE1UVk5ZQWRZb0J3QXVwZS00M29HbnR2NjdDM1A2OHNCUUpiV0ZPQnNNR1ZIMVQ5QVVKSURKeU9nRzUwX1JweVMxUm7SAd4BQVVfeXFMUDZSZDU3UTRWX0xTYlYtWjRXZVh6ZEEwM2dwNExldUV4RmxTMHl2ZldHc1lwbTF3TklTNnpOamxHRWJ1RFVqLUNKZFlCZU1hcjNjUHM2ei1UWTNHdzNZbnVtXzlCV2xZclYySjVBVl92ZXd6eXBtclBJOVBUcVBxU3paWWRobEhnVUxZbEVoNEM5YU1ITmo5SWhsdjlDeDFZb0U2c3VCczNHbTBvQkhNZkRRcU9XVHotUEtYZDJMVXI2TnZ5VjNuQmViRXVXM1BCeV9WTmJXdUxaYzFwUzFB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "TVS December 2026 Sales: 26% YoY Growth, 5.82 Lakh Units - BikeAdvice",
+      "newsletter_summary": "TVS Motor reported a robust twenty-six percent year-on-year sales growth for December, reaching five point eight two lakh units. The strong sales performance was driven by surging consumer demand and strong adoption of electric vehicle models.",
+      "deep_dive_audio_script": "TVS Motor has posted an impressive twenty-six percent year-on-year sales growth for the month of December, dispatching five point eight two lakh units. The stellar performance beat analyst estimates, propelled by strong consumer demand across traditional motorcycle lines and a sharp surge in electric vehicle adoption. Industry experts note that the robust figures highlight continued momentum in India's two-wheeler segment.",
+      "source_name": "BikeAdvice",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3hobTdBck84eURlUkEtbDYtNjd6S1pzM1Bnb0dHaDk4bEJjSVU3Ni1XZVh5VmZOM1BDOTFOUTR1d2hkaVl0X0NZeE1XYlRBWnoyVG1NeHhhNDJ3ei1XNEprUVBvNk5ua1E5RkVRZ3NBZjFIclI2Sm0zam1XZW90VnFn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "Corporate Style",
+      "headline": "Air India appoints Sajin Mangalathu as Chief Digital and Technology Officer - The Economic Times",
+      "newsletter_summary": "Air India has appointed IIT Madras and IIM Bangalore alumnus Sajin Mangalathu as its new Chief Digital and Technology Officer. Mangalathu will spearhead the airline's ongoing technological modernization and digital transformation initiatives.",
+      "deep_dive_audio_script": "Air India has announced the appointment of Sajin Mangalathu as its new Chief Digital and Technology Officer. An alumnus of IIT Madras and IIM Bangalore, Mangalathu will lead the airline's comprehensive technology modernization agenda and digital infrastructure transformation. The strategic appointment underscores the carrier's commitment to enhancing passenger experience through advanced technological integration.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc3doai00dWNaczE5cHJ4UHI5ajl1N1FlNnNfV253TlJrRzZMc1YzSFRPbkwzaUpKdS1MS2ZDNDRjbWlyT3dHOEQ4YVQxRWRsSm42ejRuc2VUU2UyMUYxaHptUlVKSjVUUDhNYXVmQzdJTHBFcFpHX0JLazRyVWlVVTFGYUEydU5vaEswRXpTNWhrY0x1UXl1ODNfYl8wYUswSHJ3VWN0U3BVbGQxeXJnSU80d2lCdVRYWWFPWXltLTVkRVpIbWY4UEVBMU1PNHlTdXVueVVsR2VpVXBIRHZwNTg5c0toaV9sbDZSNFJ3bTJoTDJYdEtPMk1hcThuemdlel800gGIAkFVX3lxTE5mZHBCOUFFS2tmUXZGeXU0cDBINEpOdVN3OHV4d0tzTFJRN1Uwd1NUaFJmMmNVRGZadW9oTG16dm1Bd2dXS20tQmpNaURsb0FiclJvOUpsd3ZZVWdTSXExa1pEOFgtM2xCMVhiOGlpWW9hU0p2eno3VUxZN1ZKMTg1Y0FKakllZGtvaGo0cXZZUU1LYmR0bXRZdkRZVVdja3NuU096aF9qV2tWN3lLQmxNWklBNHZTSVF6S25pNXczdkZNRGlBbF82a0t5eUF0RU9qbEVBbG83TzdsVzF2QmlXRnV6T2JVOXJTVHVtcWtwOVVTV2ZIcE92VUVIVnRZR2lYRkNSMTBraA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Cuba signals potential for dialogue after US strikes as Havana sees increased military presence - The New Indian Express",
+      "newsletter_summary": "Cuban officials have signaled a willingness to explore diplomatic dialogue following recent United States military strikes. Meanwhile, Havana's streets have seen a noticeable increase in armed military vehicles and personnel.",
+      "deep_dive_audio_script": "Cuban authorities have signaled a cautious openness to diplomatic dialogue following recent United States military strikes against the island. At the same time, the streets of Havana have witnessed a heightened security posture, featuring visible deployments of armed military vehicles and soldiers. Officials maintain a resolute stance on national sovereignty while navigating the aftermath of the attacks.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM05vd2t4RGk1b1hlc0t4bHc0VDZIczZxbDd1VGZQcWpKU1hQUjk5dlpzWGZOWFQzUmhZOHQzdnh2UnE3ZW5aeWpUVS1VQ2lNOVVxWWZBZ2E1SjNlcE0zaUlQTWRUQXI4SmRINGttT1JwSEFVbnVqMGV0akVadGlxcklYQkZkbXVvb0UtR1dtbnVxb3lwU1VhMV9nQmdLWmhTbVhZajdHcWxLVklQUERJMHpaY2FON0ZCNG43LU42OTZxMHprSXhQT2hKaUJmcjVpenYtT21oTHk5RWJkcnpKMmd30gHvAUFVX3lxTE5GU09oN3hMTFU5TXM1OTFnUnJyNUhDaFhmeE0xdjNMdTFiM0htVjl3WXQtdWxld0lPLXZkUjVSbnpIMG5vblZNeUg1ZWZnOUg0VzdRdU5aaGR1WEJ0cG5SZG9mVG9xdzVKbXowRmhaNDJsM3pFdDFDeHZ0aURRQnBER1h2NjBVYWZwTWIzLTZXVG9fLVBETGhtZ0s2blNCUUw0MFNPOTR6OXVZc0xUUDBrYTRyS2duVUNNLWVicFlRb1BqUzFscE4xUDk4T2hEQjlXWWN1Wnk3YkNZbEZzQWYzMllYVUFOMUtCUkxtSGlJ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Iran to host meeting with five regional countries: Why it matters - Al Jazeera",
+      "newsletter_summary": "Iran is preparing to host a regional security summit involving five neighboring countries to discuss geopolitical cooperation. The diplomatic initiative aims to foster regional stability and establish collective security frameworks amidst rising international tensions.",
+      "deep_dive_audio_script": "Iran is gearing up to host a crucial security summit convening foreign ministers from five regional nations. This diplomatic initiative is designed to strengthen multilateral cooperation and address shared regional security concerns amid ongoing geopolitical pressures. Analysts view the six-nation gathering as an important effort by Tehran to consolidate regional partnerships and project diplomatic influence.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYW42U1U3S2p3UnJHWFlEUll5REpwcE1BRXhjRDM3NlZqMzA4MWhNVE4wclVyV01KazdSQjBGNW5BTlZtbE0wcUpuQW15RjZxcGVpTzRZOXJYaU5OUk1vMU1jV2lGdDNMTzB6WVNOa1pLSEptSVU1NEp1WlAtb0hHcXV4cFRxTEJvZnF3VlNraEhpU3ZVeWtjZVl3a2lWcW5hRVppTkw2b9IBrAFBVV95cUxPZTQ5VVFybFpndUM5YzVaYzFIdW82SXh4STBuLUlrZThmVzRVWV9qcUpmaS1qbDRYRFJvV1dELThObHNraS1hS3QyaVlFOWtVSlBPSjVwSkxxdjRQTl9nUW9YS01TUTVmOWtndzVTbnZVNXBzRnl4OFd5YkxqZ25yMHY1ZTlvY2hZUFZjTVl1RFRxeDlvbmVFWEgwMTdPanREOV9XYTYzdW83QnhH?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 16
+  "current_slot": "Midday",
+  "new_stories_count": 14
 }
