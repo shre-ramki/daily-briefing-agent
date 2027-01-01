@@ -1,8 +1,8 @@
 {
   "date_iso": "2027-01-01",
   "date_label": "January 01, 2027",
-  "edition_tagline": "Global New Year celebrations ring in 2027 as rising geopolitical tensions in Cuba and the Middle East rattle markets.",
-  "master_briefing_script": "Welcome to the Morning edition of your daily briefing for January first, twenty twenty-seven. We begin globally, as cities from Sydney to London and Tokyo welcomed the new year with grand fireworks and traditional ceremonies, marking the start of twenty twenty-seven. In international politics, Cuban President Miguel Diaz-Canel has defied US President Donald Trump following recent airstrikes, claiming a pots and pans factory was hit, while critics argue a few laser-guided bombs cannot easily dismantle the government. Meanwhile, tensions have escalated sharply in the Middle East as Iran claims seven tankers caught fire after hitting naval mines near the Strait of Hormuz, and oil prices rebound sharply as President Trump reportedly mulls renewed strikes against Tehran. Back in India, political alignments face severe friction ahead of state polls, as the Samajwadi Party offers Congress forty-four seats, forty of which are staunch Bharatiya Janata Party bastions. On the economic front, newly released government data reveals that Prime Minister Modi's first term saw the lowest average growth since nineteen ninety-nine, even as markets brace for a weak opening following a rough end to twenty twenty-six. Finally, Pakistan's military reports a heavy toll with twenty-three soldiers and forty-five militants killed in recent security operations.",
+  "edition_tagline": "Morning briefing on deadly avalanches, global geopolitical tensions, economic milestones, and key policy updates across India and the world.",
+  "master_briefing_script": "Good morning, and welcome to your January first morning briefing. We begin in Kashmir, where a massive avalanche in a Himalayan village has left over thirty people dead and dozens missing, with rescue efforts heavily hampered by severe snowfall. Internationally, the Pentagon reports China's nuclear stockpile has stalled in the six hundreds while questioning its twenty thirty target, even as nations worldwide welcomed twenty twenty seven with celebrations and hopes for peace. Near the Strait of Hormuz, two Indian seafarers are missing after a projectile struck an oil tanker, while in counter-terrorism news, the trial in absentia against Hafiz Saeed for the Pahalgam attack has officially begun. Domestically, Indian Railways introduces the daily Amrit Bharat train connecting Delhi and Howrah at Rajdhani-like speeds for less than half the fare, and the Aam Aadmi Party has replaced its Chamkaur Sahib candidate amid shifting political alignments in Punjab. In global trade developments, China vows strong countermeasures against a new United States law banning Chinese cars, North Korean leader Kim Jong Un urges Cuba to safeguard its sovereignty following United States strikes, and President Trump has raised tariffs on Canadian cars to thirty-five percent, drawing immediate retaliation threats from Mark Carney. On the economic front, financial markets open twenty twenty seven on a cautious note as Brent crude surges seven percent and Wall Street slides, contrasting sharply with domestic tax momentum as gross GST collections surged twenty-four percent to over two point one six lakh crore rupees in December. New Reserve Bank of India rules take effect today, bringing crucial changes for bank customers and borrowers, while Dalal Street investors eye ambitious new highs with the Nifty targeting thirty thousand and the Sensex aiming for one lakh this year. Finally, in Pakistan, dozens of people have been killed as Baloch rebels targeted an army post, and the capital's ambitious dream of becoming the world's first cashless capital has faced major hurdles.",
   "stories": [
     {
       "id": 1,
@@ -223,8 +223,184 @@
       "source_name": "Gulf News",
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTJ4V3gyX3pwZjFadVpreGFxenFmNTdSVlJoTlhtNzVaaWpaeGdwSDJHdGZHNTdMeTRnQm5NbEVjUkpLbWpvcmh1RGhmX1hHRTNIX0RNWHlqbHZ1aWE0MXM3MXBIXzFTYy16SGx6UTB2azhDOFZQcXY0RjBNYVNQZ0hhb1FtXzUwS2VLUHFCU0lvVnVFbkxybUtnLWZMbWNEcUJwMDNkb0E4YlV5S29KY1VrX1MzbEnSAccBQVVfeXFMTUQ4Rng3LUg4QXhiVldNeFJHc3dlT0hTa0RPLU5jdmNmLWctemN5bUpXaFVKUUxScGhXcUNqdFJPMHd6alVoZkV2ZmRvMTExRVpqdFJaUm5Xb0Fiam8ybGtpLWkxeFAtanlpdlplLVhsUEJwcWdvUmhySU9DaDdHZ2tZM2lWaUhZVnAyeTJSNHhqTGVHeWJ0c041OWxkOGZhdEU0cXpmOVJlSzB0MVNtT3IyQjB3UFhIXzNpNmE3OWVfbkRqLVNKSQ?oc=5",
       "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "More than 30 dead and dozens missing in Kashmir avalanche that buried village - BBC",
+      "newsletter_summary": "An avalanche in a Himalayan village in Kashmir has killed more than 30 people and left dozens missing. Heavy snowfall is severely hampering rescue operations, with remote villages completely cut off as army teams attempt to reach survivors.",
+      "deep_dive_audio_script": "A devastating avalanche has struck a remote Himalayan village in Kashmir, leaving more than thirty people dead and dozens still missing. Heavy snowfall is severely hampering rescue efforts, leaving mountain villages completely cut off as teams trek through treacherous terrain. Authorities note that predicting exact locations remains extremely challenging, but emergency crews are pushing forward with rescue operations.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBNTdWZnJPejYyNi02TEtUV2h6LWR2TFdsN3g1VS1TaE9mRGhIUVdVZXdBNnFSWC1sVjcxRlpJeF9KejdwSkR4RUNUNUUxMDZaTDRyLTF6a2VLQ2s?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "China's nuclear stockpile stalls in 600s, Pentagon questions 2030 target - The Times of India",
+      "newsletter_summary": "A new Pentagon report reveals that China's nuclear stockpile has stalled in the 600s, prompting American defense officials to question Beijing's 2030 modernization targets. The assessment also highlights advanced Chinese military capabilities and ongoing strategic rehearsals concerning Taiwan.",
+      "deep_dive_audio_script": "A newly released Pentagon report reveals that China's nuclear stockpile has stalled in the six hundreds, raising questions about whether Beijing can meet its twenty thirty military targets. United States defense officials point out that while China continues to advance its military capabilities and rehearse scenarios to keep foreign forces out of regional conflicts, the pace of its nuclear expansion has plateaued for now.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUG96dFdkV2ZjZFN1c3Q1M0dnT0s2dUh2VXU0eUh3QV9rREdHeEZKT0JndF90OUh4c1pLOE01REN6MmpCanNMN0hvMFdsVGJfcHY2SDVBSzZYOHY5M2FQcFBNSFVEbmZYZ0daNmd6NXEzTjE3al80Sml4cVdIUkU5N3BsbzczQk82U21ZVW9aY3VQb0gycFFGWEZoWTFYZTZibl9yaTItTzY3c2I0aXJfd0hvSUkzRHFMb2RYVXhrTDdkOVUyMXJDaWp2Uy02VldWc0U1a2MyM3BLUkZ2UV92eXBGdm50c1VKeXc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
+      "newsletter_summary": "Cities across the globe rang in the new year with massive fireworks displays and celebrations. Revelers expressed cautious optimism and shared collective hopes for international peace and stability throughout the year.",
+      "deep_dive_audio_script": "Cities across the globe welcomed the arrival of twenty twenty seven with dazzling fireworks displays and vibrant celebrations. From major capitals to local community gatherings, people marked the turn of the year with optimism, sharing universal hopes for peace, stability, and prosperity in the months ahead.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz - The Times of India",
+      "newsletter_summary": "Two Indian seafarers are among three crew members reported missing after a projectile struck the Liberia-flagged oil tanker MT Al Faya near the Strait of Hormuz. Maritime authorities have launched urgent search operations in the volatile shipping corridor.",
+      "deep_dive_audio_script": "Two Indian seafarers are among three crew members missing after a projectile struck a Liberia-flagged oil tanker near the Strait of Hormuz. The vessel, MT Al Faya, sustained significant damage during the strike in the volatile maritime trade route. Authorities have intensified rescue and search efforts to locate the missing crew members as regional security concerns mount.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdUhCUkI3RmI0eTlGc3JaU0dIalgwbzZna2tsaU9ibW9HNDQtTVdnQjhNZmNGR192bTI3UXV4VEdFX183ZEZSUEdVRDBmMHlvQ2V4WjZWM2tyc1g3c2hpUEtCTEFEVTVLTnNQZkpORWxDMkJ5QjNZRkhzOXVFUVJEYUxZMDk0UDNNcllYY2JHdnhCMEViMDhLenU0Z2x3WFN6cWxWZ2V4Vm9KYXRwSE96VklVMzRURndlRC1iLVJJbFRoN0xTdWE2TXgwUERZS19NLVFVWjljSHNXR3dEenJyblRHRnhtOHpvYmc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Pahalgam terror attack: Trial in absentia begins against Hafiz Saeed, other Pakistan-based handlers | India News - Hindustan Times",
+      "newsletter_summary": "The National Investigation Agency has initiated trial proceedings in absentia against Lashkar-e-Taiba founder Hafiz Saeed and other Pakistan-based handlers. The move follows a rigorous counter-terror crackdown that helped the agency secure a high conviction rate.",
+      "deep_dive_audio_script": "The judicial trial in absentia has officially begun against Hafiz Saeed and other Pakistan-based handlers linked to the Pahalgam terror attack. The National Investigation Agency is leading the prosecution following a robust counter-terror crackdown that yielded a strong conviction rate over the past year. Authorities remain determined to bring cross-border conspirators to justice through strict legal frameworks.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNHljV1hEa1hzdXJJcnh6bmdqLVBSeDRFRkJZTERwRFVPaGRyNm9PbHdoLWZNUTJ4QlFrb3k1NDROODJHOGVYLTdDS1VRbkt0OFRzaEFLTndCSlc1VXVWcHB4NDdycEhvQnNJQllaRFR4OWM0RHdYdWFaX21LS2RUQXBUZ1I0YnRNY25jQ2NYRUJEOHR1bzlZbGZIZGd1Uno5c3hDRHZUbEFhMjBvckw5a2ZROWJWaGZQNTJNUXZjalRiZlNDTmNqeEZqNjVPVU5wVkE1S29MdVpFVGpKU1BZTEFHSjY4amVpQ3BxNndaZ2tnd9IB9wFBVV95cUxNVlNtQ2Q3ZFBPRVJNbkNHMjNwVmtqRGJBSUJVRXVkcm1NY2ZFLXYzbXZFdHFzWFdRVXpuNmg0dHBlU0VRdkNQdEM5eFN0c0pjQ09DUTZ4b3FZb2hyRmVVYnppLXVQc0dnRzhncFZfNW9kcVFBc1RZckYwdlVFdHpqWmE4Rnlvck9WUlZSXzQ1QmlyaWx3bklGbVBUYmcwRHkwSGFUMW50NFFBZWFUOWx1bzd0ekc0QkxEa01ELS1XUC02VEowdmJCUGViaVd3M2p4cDBYOWRsZnRFU09jQi01Vy14Ymdad2tObFF3NUs1VERpSEk5NG1v?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Rajdhani-like speed at less than half the fare: Daily Amrit Bharat to connect Delhi, Howrah - The Times of India",
+      "newsletter_summary": "Indian Railways is launching daily Amrit Bharat Express trains connecting New Delhi and Howrah. The service aims to offer Rajdhani-like travel speeds at less than half the traditional fare, providing budget-conscious passengers with enhanced connectivity.",
+      "deep_dive_audio_script": "Indian Railways is rolling out new daily Amrit Bharat Express services connecting New Delhi and Howrah. Designed to provide Rajdhani-like travel speeds at less than half the conventional fare, these trains offer a major upgrade for everyday commuters. The initiative focuses on combining high-speed connectivity with affordable ticket pricing for long-distance passengers.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQd1gxTkR1bFlnS1ZPNjJNUE5veGRrdFlQSFZvaVVIVmNQNVVGejFzYkJDNElHZnA0Ri1jU3R2N0VWc3lNaEIteEhWQ1FySmRJYlUzNkh4cEFQMW5DcFAxZzNFWVJ6S1MzY3ZSSnlxS3R1dllrQUR1LUhZNkRjdjRCQ0g5Y1JyTG5KWkcwWFdCRFVBbFlmTExCZExFVlhxRWotTTgxdl9iMXN1dDVSd0ZKM3JfdW94S2ZfbkZvYU56Wlp3bjNpTk1iM3h2c3hFbV9NcFRwT2ZRRE1PMjR0dEl3QzY1SDJ3SnZ1VHByeTQzNE9jYlE4RXhiTHNONEltYVIxVm50c3RR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "AAP replaces Garhi with Jatinder Singh in Chamkaur Sahib amid buzz of SAD-BJP switch - The Tribune",
+      "newsletter_summary": "The Aam Aadmi Party has replaced its Chamkaur Sahib candidate, naming village sarpanch Jatinder Singh Bela instead. The candidate shuffle comes amid intense political speculation regarding potential party realignments ahead of upcoming state elections.",
+      "deep_dive_audio_script": "Political developments in Punjab continue to unfold as the Aam Aadmi Party replaces its candidate in Chamkaur Sahib. Village sarpanch Jatinder Singh Bela has been named as the new nominee following the previous candidate's departure. This candidate shuffle comes amid intense political buzz and shifting alignments across state parties ahead of upcoming elections.",
+      "source_name": "The Tribune",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd0ZVWTUtc2RHLXJxYWJSMmVReHJ1cnEtS013dEVFNllFV3ZvM29LaFFIVUlpNENzT1pqOTV5VXBwc2N1U1lqUnpLYTNIaUZxb2sxUVowWXZPcjl5QjhQRC15LWhrT2RvQzY0SEpQZzVLQnBobEVqOTVRQ2l4bU9MVmpSU2xwRVpmV2NxcU9rZFBCR0FIME9STXBsZHJZR2g1MVBmUXZScHlKX2NxSm8zaHFZTklUVk1IWTlZaHg3MNIBwwFBVV95cUxObXdaSlNja09tc29qMW1ZZVRwWXF4bTh1ZEVGOVBYWkJYLWdwdllkUFJaajJ3LXlrZVdjdTBONHk3aDFqbXUwaVRUMUtLak1QWUVWS3ZxOWFlLXRITllRN3hUaDFKNG9vWHpSLVBMNmZpTldxUUxqSEFWVDliSm5RZ25BNlk4Q2VVVm16bDhMSVJYNktMcVBjTWhkNzZNLS1Ga3VsajRsbm5qdTVMZkp1SVZ0b09LUTFnWWtOMzBkUXBJSTQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "China vows countermeasures over US law banning Chinese cars - Reuters",
+      "newsletter_summary": "Beijing has strongly condemned a newly enacted United States law banning Chinese vehicles for fifteen years. Chinese trade officials have vowed to implement firm countermeasures to protect their domestic automotive industry.",
+      "deep_dive_audio_script": "Beijing has issued a strong rebuke following the enactment of a United States law banning Chinese vehicles for fifteen years. Chinese trade officials stated that the measure violates fair trade principles and vowed to implement firm countermeasures to safeguard national industrial interests. The development marks another escalation in ongoing bilateral trade tensions.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes - Al Jazeera",
+      "newsletter_summary": "North Korean leader Kim Jong Un has publicly urged Cuba to defend its sovereignty following recent United States military strikes. In a major policy speech, Kim denounced the military action as barbaric while outlining Pyongyang's year-end strategic stance.",
+      "deep_dive_audio_script": "North Korean leader Kim Jong Un has publicly urged Cuba to strongly defend its sovereignty in the wake of recent United States military strikes. During a major year-end policy speech, Kim denounced the American action as barbaric. At the same time, observers note that Pyongyang has maintained a nuanced diplomatic posture regarding future international engagement.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWExBQXlwNXk1eTRQOVUzUk14VkRLTDBzRmtEaGhMMDBnaHExLUJ0WUxyWWtyVXNPTGtsaGNQMlpLa2FBeFdzS1pmR0dQOEgzRzdoejcxOUEyRS11MkZCSGVOaXF4M1BKb0xvT3FsN1NpMGVvMDhYTVd5VnpEbEUyMXdCLTNubWR6OTJBTjdZU09LUUhQNDhCd1M0RFFxUWdGY01VX0V2My0zU3Zrb2phZDZn0gG3AUFVX3lxTE1zSVhrT24xYnUwTWtaOFNLM1VCNzdzNkV1bGY0TlZOa3E0Z1B4U0dtNTMwdGFvbGcwN1JFLVJaWHg5UUxZcm03cDNiUVZRMGRkcTlRdWNyYnM4TFcwVUdBUkZ4R3U4cjViOHNrcXlwa3lfVEVwaDV1VGh6bUNsQXg0LTFyREJPeVNMbFptNXBHTHNWamYwakN1TFR4OEMtNkgxZkYyUXVPb2ctemg0VXFQcFV1XzBCOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate - NDTV",
+      "newsletter_summary": "United States President Donald Trump has escalated trade tensions by raising tariffs on Canadian cars and auto parts to 35 percent. Canadian officials quickly responded, with Mark Carney vowing immediate retaliatory measures.",
+      "deep_dive_audio_script": "United States trade policies have intensified cross-border tensions after President Trump raised tariffs on Canadian cars and auto parts to thirty-five percent. The move marks a sharp escalation in bilateral trade friction. Canadian leadership responded swiftly, with officials like Mark Carney vowing to implement direct retaliatory tariffs in response to the announcement.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEM1d0hXaXk3b2FsLVR0UUN3c00zNXpCWTlWN1hmeHIyQlhwSkpKSW40NFVtblB1em40SWdMZzNRMEJoU1Vtb25OcGQ0cWpXdnZVWHJCQkhKdzJDMklGNkdhY2FLcnNkN25raGtXOXNodEZoSWphcnpMeVlQRm5NdG55QUlCNGZMWWhNSW5ycVd5bXFDSk15bGozcFVXU0l3dG1ZaNIBrAFBVV95cUxQUXlDdmplZlR3M1U2SHNoekprd0lzMnlWOUdWNDk4dFZTeWgwWUJldDdBbzVKcDhrdmtjY0RubU5WUmlmOURwcHZoN0kzNG1Lemt5NnlSQmdIR0J1c1hFLUhyOGd5ZXhESmt2cjNwTkstM3dXbXo1bmhsSTUzV2p6SVQ0NG12SVV1cm1oNE4waXFadGp5WEhiUkdqMy1ISDdvYzZqYlBmMEJpZmFO?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "GIFT Nifty down 150 pts, Sensex, Nifty may open on a weak note; Brent crude surges 7%, Wall Street slides - Moneycontrol.com",
+      "newsletter_summary": "Indian stock markets are poised for a weak opening as GIFT Nifty drops 150 points amid global headwinds. International markets face pressure as Brent crude prices surge by seven percent and Wall Street slides.",
+      "deep_dive_audio_script": "Financial markets are beginning the new trading year on a cautious note. GIFT Nifty indicators point toward a weak opening for the Sensex and Nifty following overnight declines on Wall Street. Meanwhile, energy markets experienced a sharp jolt as Brent crude prices surged by seven percent amid escalating geopolitical uncertainties.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWhLWVAwV28tOFB0bEFnaXFZYjA4TEVzZE83WVVnajhRcXZmT3VHZVRGR2xxc0NQTkE5a1dFNlpkMHFtN1NtaUJ4M2tfTzBiRGZqUGFoMGFGZjhzTTFxaW9GcUVpUzZwdzNjWW9NRWVCS2dCb2RNejlNVDAzM2Y4X01tQnBRaFhqVUdFSWp2eXpUY01NUmlZRjlpSFg4ZzJnblBEMFR5a1BlY0ZITmxmdE9aVzBwcVM4UXFSdGp6NDI1d2ZJMkllUmRBUGNWcHVTNGJZWXg5WkdZQlVQRWQzM0hHNktZNXlTeVFicHp6RGh5Y25yRldFVNIB_gFBVV95cUxNYkdvaG1uc3h2bFduN0J0UDNvNW84SEJlNy1jbDJFYjV0TW1kMll5QlZINkp6TGJvVG9feE9VNjFyaTc5Yk1NQklRNENpUWFaRldsQ2JJZEwxRXlXYUdhS05KMWYzQTJsemE2SHE2M3lKNl9VcjhNSklJVXNybFZwVUVjaWs0RlZJVUZxaDRrWm1lcm9fa2VoLV9aWFVHQ2VaZGpyYVdweXlTRHJnZG5aMGNmeml6M0hLQm9icklUelpYaEo2Q1BIUmc5VzhoVmk1M1dsazdBMlNWVnY1MnR3ZzQ3YmFCeFZnVmxObVhoa2I0STlYYzhORUs4YmNQZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "GST collections surge 24% to Rs 2.16 lakh crore in December - Moneycontrol.com",
+      "newsletter_summary": "India's gross Goods and Services Tax collections increased by 24 percent year-on-year to reach Rs 2.16 lakh crore in December. The robust revenue growth reflects strong domestic economic activity and improved tax compliance.",
+      "deep_dive_audio_script": "India's fiscal momentum remains strong as gross Goods and Services Tax collections surged twenty-four percent to reach two point one six lakh crore rupees in December. This robust revenue collection underscores buoyant domestic economic activity and continued improvements in tax compliance across sectors, providing a healthy start to the fiscal outlook.",
+      "source_name": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFh3VG1fMmRTQVYta3Z3WHBYMk5oOEFjSU1HdzRuQmE4ejBCUUk2QllrbzNWQzNfelVldlV4Rk1uSzNIcWV3OWE4QnVYTnNtRUkzc1pudGRYbjRtSVJvSVNDNF93am1iRm1vd3prTjUycWNXcEtsNl9Sc1hUSE9uSUZ1S2ZOWmE5aUx3dmZhd2FsalczR1hGTGh3ZDRiODI0c01PS2tFWTQyZ1NMdmRkM2lZRmg4ZjB6UmJLcWQ3WlHSAcYBQVVfeXFMT3hOLVNLUGlTVE9jZVQtdHJEMmVJRlRsZlJBSkltYmNHNjFqczFpbUNnamR6OUU4bnhnSUV1aUN6VVpHYjJISUNFSmJFUkZpR0V0UE1md1pOLXBMa1VHTGdwNElQNlVOa1dFakdyX3YyWVhVZnFseTFKMXpEYS01UG45aFZqTXVaSVItOEd1RlVEcWJSWXlLcG02b19fa3BReWhEc3IyNWNXYzFYUFJLYUV5WWVBMzFOeTMtcU9pcnhXWjhWSzZB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "New RBI rules from January 1: Key changes for bank customers and borrowers - The Hindu",
+      "newsletter_summary": "Several new Reserve Bank of India regulations take effect today, introducing tighter guidelines on loan recovery agents and mis-selling. Banks may also discontinue SMS alerts for transactions below Rs 500 while digital fraud victims become eligible for compensation.",
+      "deep_dive_audio_script": "A series of new Reserve Bank of India regulations come into effect today, bringing significant changes for bank customers and borrowers. Key updates include stricter guidelines governing loan recovery agents and financial mis-selling. Additionally, banks may phase out SMS alerts for small transactions of five hundred rupees and below, while eligible digital fraud victims can now claim compensation up to twenty-five thousand rupees.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQazdGUHFvOWdWLU9zMTJsX0tKYVhKeU5nYmVtRlpaZHpGYUcxUFJVT0VGaklaVURiQTJpVjkzY0ZMaU9Ca1A1R3laX0gtb1FwN3kzSlhWekM5NmQxTDV4V3NCdVRSREktX1MzcWFWUWhURmUwMTQ4M3ZHMW1HTXc4bmtJeXBGdEYyMXQ5Ym5ndVg5SnVRcnNUaGVOVXJTWDFkNlk2Vm1ZbWUxdXdYMl85U3dzWDdhY1ByU3hfWTJicnN5andhaklwZS1ZeWFGZnlB0gHXAUFVX3lxTE9ScUZLdmJvMkg0WXN2NVVQY24xTzg1eXpZR1pCOHNHZ2l4NGxZcnRYWDh3aGJjY0pzbjU4TmVNeWdKZnNBT0llamdyOTg4ZUhBWkJxVHp1VGtiWGo2VXZqVHJpY2txOWhYLXRUd0t6Y194ZmVYYlZTVzNRbmF4RmdjQUpIVVQtdHpOWHlndnVib3ZINGRmSGtaTElxdzR1S3hENHVNNHZlR1MwdG5SVE55bmFWYkw5Tl9mNFkzRmpEUkhKa3pJeEM2VWxzMG05dkRCcGo2Rkdz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Nifty at 30,000, Sensex at 1 lakh: D-Street sets sights on new highs in 2027 - The Economic Times",
+      "newsletter_summary": "Dalal Street investors and analysts are setting ambitious milestones for the Indian stock market in 2027. Market projections target the Nifty reaching 30,000 and the Sensex crossing the 1-lakh mark amid strong domestic investor sentiment.",
+      "deep_dive_audio_script": "Dalal Street investors are setting their sights on ambitious new milestones for the Indian stock market in twenty twenty seven. With strong domestic capital flows and robust investor sentiment, analysts are projecting that the Nifty could test thirty thousand while the benchmark Sensex eyes the historic one-lakh mark over the course of the year.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTTZnNnAyeTVMUzgyb3o5d2NmT29YLU5lTlFWaURzZDZXdVFjbkF2UUZDRXRybkRIVHFvOEdwUEtDeFhkZG5BLTF1Y2xqWmR3a3BFb1BEcHY5eFRsaVNILUhTZHE4eGZLRzQwdDdRdmhWazlkZGlnSmFkNjI4M3h5ZDFuSHZnemdqSERaZVpvN0R1ckJQd1poVjJ1QUR5MkhpTTUyOEtGaXRsbkhzaWlRZllJX0dCWnJ5a1EwSngtcUNaWUxt0gHKAUFVX3lxTE5oSnZDUFI0TGdQYjk4NTZIX0RoczBoYVNVT2Y1RXJpWV82eE9STlB3SjNFZFl6M2RVZzR6U0xTckZsZWU3dHBKZjRyRXp1VkN4RHl3Tm9DTHVWaE5rMkpiRTdXTlhqZFFIVkZUZWFfTS14TEZIcE9LazF1aHRnandraDY4T3hqRTB2eHE0NHAzVlpZUzhfRHBUWDMyVkU0YVdFU2NqSG00SFdRMElETWw2UHc3WFNMNDBqTEY0NUpGVlc4QThjdEZFSWc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Pakistan: Dozens killed as Baloch rebels target army post - DW.com",
+      "newsletter_summary": "Intense clashes erupted in Pakistan after Baloch rebels launched coordinated attacks on military positions. Security operations resulted in heavy casualties, with dozens of militants and soldiers reported killed across the provinces.",
+      "deep_dive_audio_script": "Heavy casualties have been reported in Pakistan following coordinated attacks by Baloch rebels on military positions near the border regions. Security forces launched counter-operations, resulting in the deaths of dozens of militants and several soldiers. The clashes highlight ongoing security challenges and internal unrest facing the country's defense apparatus.",
+      "source_name": "DW.com",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaklsTHZmblBmcG00Q0lEYUxzd1UxOVdENE1UOUlpWUpRdzFVTVJfUFF5NEQ1aG10NkprdExjNmtOdl9KdnJCdGVMQjFRVDd3MXFBYkJNOTBfai1EeFhVa3Y0cFdhUHRBRlZYV0hMRDVXQ080T1pod2tMeV94aUNEQjlPT1BzNExYM3ZwckM0b0I5cTjSAZMBQVVfeXFMTmNoQjl4ZWFMTjlpSk1uSFNqU2xMWnB4MTlWR3dhQ0t2bV9wVjItZXJ3d1RoSV9uLVppTVcybVNmVUl3X01ZemxHZklPZjhRbFBBaTBLRm5PUDhtVTNRYVlEMm12RC03NDNZNzM2LUllV3lCTTIwYWs3WWo0SFk0amRnc1ljcXJReXRoMUVXM1BIdVA4?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Pakistan's dream of Islamabad as world's first cashless capital crashes. Here's why - India Today",
+      "newsletter_summary": "Pakistan's ambitious initiative to transform Islamabad into the world's first cashless capital has encountered severe technical obstacles. Widespread digital payment disruptions and systemic banking issues have derailed the government's digital push.",
+      "deep_dive_audio_script": "Pakistan's high-profile initiative to establish Islamabad as the world's first cashless capital has faced major setbacks. Persistent digital banking disruptions, payment gateway failures, and technical glitches have severely hampered the government's digital rollout. Despite merchant drives and legislative proposals, infrastructure limitations continue to stall the transition to a fully cashless economy.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaE9IU1M5RWRkNmR5SUxUbUlXUWJLQ2tWVFlVOTRHM2lfRk5LeE5ZR29UeGZVeDNsZlZta05KT1dxZHBRcnhGT215b1hVaU1CMHlncDE3VURZQVpfZnVBaFNoZl9XOHdNRWZUVUpMeUdwSFJ4WjN3V0czdDJsMEh2X2k1MXN1UTNDQS1zRFhlZlhJS0RtZkFsMkNPbENTSEhTMy1HM0VpN3FDai1obFZpdUh3WDQwLWtwWHcxUkFRQW9nd3JiNjlCVEtrd1lncWRVRUHSAdcBQVVfeXFMT1ZpV2phb0dxdm9jaG9lX04yeENmU09kX2p6bnBjVjY0eHNfWm9MVmd5Z19iQVdpMHpBenpZazZHN0RkbENDb3pCRUFzTXIwbTJqWmJqTjZ0ZG9kbm1POWp3OFNjWlNzVkI1cnBmOEplel9Kc1VhMi1CVlFOTExSNThQNWpOUDlZZERTNEItUWtCdVMxbGY0aU9oTDlyNzJ0b1IxMDB3Vll5bWswOXZtSG82UzFFbTllRlRreHA5bHZqNEsxU21RRmFHZGVVOFJ2OVBIQUFHQm8?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 20
+  "new_stories_count": 16
 }
