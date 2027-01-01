@@ -1,8 +1,8 @@
 {
   "date_iso": "2027-01-01",
   "date_label": "January 01, 2027",
-  "edition_tagline": "Morning briefing on deadly avalanches, global geopolitical tensions, economic milestones, and key policy updates across India and the world.",
-  "master_briefing_script": "Good morning, and welcome to your January first morning briefing. We begin in Kashmir, where a massive avalanche in a Himalayan village has left over thirty people dead and dozens missing, with rescue efforts heavily hampered by severe snowfall. Internationally, the Pentagon reports China's nuclear stockpile has stalled in the six hundreds while questioning its twenty thirty target, even as nations worldwide welcomed twenty twenty seven with celebrations and hopes for peace. Near the Strait of Hormuz, two Indian seafarers are missing after a projectile struck an oil tanker, while in counter-terrorism news, the trial in absentia against Hafiz Saeed for the Pahalgam attack has officially begun. Domestically, Indian Railways introduces the daily Amrit Bharat train connecting Delhi and Howrah at Rajdhani-like speeds for less than half the fare, and the Aam Aadmi Party has replaced its Chamkaur Sahib candidate amid shifting political alignments in Punjab. In global trade developments, China vows strong countermeasures against a new United States law banning Chinese cars, North Korean leader Kim Jong Un urges Cuba to safeguard its sovereignty following United States strikes, and President Trump has raised tariffs on Canadian cars to thirty-five percent, drawing immediate retaliation threats from Mark Carney. On the economic front, financial markets open twenty twenty seven on a cautious note as Brent crude surges seven percent and Wall Street slides, contrasting sharply with domestic tax momentum as gross GST collections surged twenty-four percent to over two point one six lakh crore rupees in December. New Reserve Bank of India rules take effect today, bringing crucial changes for bank customers and borrowers, while Dalal Street investors eye ambitious new highs with the Nifty targeting thirty thousand and the Sensex aiming for one lakh this year. Finally, in Pakistan, dozens of people have been killed as Baloch rebels targeted an army post, and the capital's ambitious dream of becoming the world's first cashless capital has faced major hurdles.",
+  "edition_tagline": "Morning briefing covering critical security crises, political developments, and international updates for January 1, 2027.",
+  "master_briefing_script": "Good morning, and welcome to today's news briefing for January first, 2027. We begin in Jammu and Kashmir, where the Indian Army and Air Force have airlifted seventy-five people and rescued one hundred seven individuals following severe avalanches in the Gurez sector and Ladakh, where the death toll continues to rise. In national politics, Samajwadi Party leader Akhilesh Yadav has promised forty thousand rupees in financial assistance for women, jobs, and free healthcare if his party wins the upcoming Uttar Pradesh assembly elections. Meanwhile, Bollywood veteran Anupam Kher's ninety-six-year-old mother made headlines after meeting Prime Minister Narendra Modi at his New Delhi residence. In financial updates, the Reserve Bank of India is rolling out new ten and twenty rupee currency notes equipped with enhanced security features, while ICICI Bank experienced a twenty-hour digital outage affecting mobile and internet services. Internationally, tensions are mounting as Iran warns the United States against renewed military strikes while preparing to host foreign ministers for regional security talks, and oil prices have posted their biggest annual gain in five years. India has firmly rejected Pakistan's claims regarding Bangladesh, even as Bangladesh Prime Minister Tarique Rahman sent New Year gifts to regional leaders including Prime Minister Modi. In Pakistan, eighteen soldiers were killed in Balochistan after rebels stormed an army post near the Afghan border. In other world news, Ukraine reported six civilian deaths following alleged Russian ceasefire violations, the United States is invoking a seventy-two-year-old anti-communist law to target Cuba links, and the United Nations faces a deepening leadership malaise as the Security Council struggles to elect a caretaker secretary-general.",
   "stories": [
     {
       "id": 1,
@@ -398,6 +398,182 @@
       "deep_dive_audio_script": "Pakistan's high-profile initiative to establish Islamabad as the world's first cashless capital has faced major setbacks. Persistent digital banking disruptions, payment gateway failures, and technical glitches have severely hampered the government's digital rollout. Despite merchant drives and legislative proposals, infrastructure limitations continue to stall the transition to a fully cashless economy.",
       "source_name": "India Today",
       "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaE9IU1M5RWRkNmR5SUxUbUlXUWJLQ2tWVFlVOTRHM2lfRk5LeE5ZR29UeGZVeDNsZlZta05KT1dxZHBRcnhGT215b1hVaU1CMHlncDE3VURZQVpfZnVBaFNoZl9XOHdNRWZUVUpMeUdwSFJ4WjN3V0czdDJsMEh2X2k1MXN1UTNDQS1zRFhlZlhJS0RtZkFsMkNPbENTSEhTMy1HM0VpN3FDai1obFZpdUh3WDQwLWtwWHcxUkFRQW9nd3JiNjlCVEtrd1lncWRVRUHSAdcBQVVfeXFMT1ZpV2phb0dxdm9jaG9lX04yeENmU09kX2p6bnBjVjY0eHNfWm9MVmd5Z19iQVdpMHpBenpZazZHN0RkbENDb3pCRUFzTXIwbTJqWmJqTjZ0ZG9kbm1POWp3OFNjWlNzVkI1cnBmOEplel9Kc1VhMi1CVlFOTExSNThQNWpOUDlZZERTNEItUWtCdVMxbGY0aU9oTDlyNzJ0b1IxMDB3Vll5bWswOXZtSG82UzFFbTllRlRreHA5bHZqNEsxU21RRmFHZGVVOFJ2OVBIQUFHQm8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "J&K avalanche LIVE updates: Army airlifts 75 people from avalanche-hit Gurez sector; 107 rescued - The Hindu",
+      "newsletter_summary": "The Indian Army has successfully airlifted seventy-five people and rescued a total of one hundred seven individuals from the avalanche-hit Gurez sector in Jammu and Kashmir. Heavy snowfall has severely hampered ongoing rescue operations as authorities respond to the deadly Himalayan disaster.",
+      "deep_dive_audio_script": "Rescue operations are moving at a frantic pace in Jammu and Kashmir, where the Indian Army and Air Force have stepped in to manage a devastating series of avalanches. At least seventy-five people have been airlifted out of the treacherous Gurez sector, bringing the total number of rescued individuals to one hundred seven. However, heavy snowfall and treacherous weather conditions continue to severely hamper rescue efforts across Kashmir and Ladakh. Authorities are racing against time to reach remote villages that remain completely cut off, while civilian casualties continue to mount. The tragic scale of the disaster has sparked urgent conversations regarding governance and climate change vulnerabilities in high-altitude Himalayan regions. Officials on the ground are utilizing military helicopters to drop emergency supplies and evacuate stranded residents as freezing temperatures persist.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPT1pWeGRDYURQSU5xSUhjakFBVTZ6U1Z0aFQ1a2dOcnJTNEl3V3NTTzRGcndLdGY0eUN4M25rSXh3RFh1bFhOZll4VVg1cTRheVJraXg4bmJUMGd6eG9yR2ZIVlJPbkJINjEtX3o5bjBKTUhXNnpzMkdRbWJmQ1VESjVWMUpQSVBDWmxxVnZJbXNzNGdvdnVLdkFkalZyYTQxRjlZaHFSdXpxaXRnX1llMzAwUEM4M3dQWVpkT0JiVUljVmpKN2xScHU1OEVhMUt1YklhcTZyS0h2MUZORWVGVGp6cWxHQ192Y3JxRXpDcHJVbUxEUm5Lc1d0OHI4aGdOYUJPeFhTSjkycmhzSENYNnVjLXBoUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "‘We are ready’: Iran warns US against renewed military action as Trump weighs fresh strikes | World News - Hindustan Times",
+      "newsletter_summary": "Iran has issued a stern warning to the United States against renewed military action as President Trump weighs fresh strikes in the region. The escalating geopolitical tensions have driven crude oil prices to post their biggest annual gain in five years.",
+      "deep_dive_audio_script": "Tensions in the Middle East have reached a boiling point as Tehran issues a direct warning to Washington. Iranian officials stated they are fully prepared for any renewed military action as United States President Donald Trump actively weighs a fresh round of major strikes. The uncertainty surrounding potential military engagement has sent shockwaves through global markets, causing crude oil prices to post their largest annual gain in five years. While Washington maintains that no final decision has been formally reached, diplomats are scrambling to avert a wider conflict. Iran is simultaneously preparing to host foreign ministers from five nations for regional security talks, attempting to rally diplomatic support and challenge western hegemony amidst the ongoing standoff.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc1ZobkJmRF9XOS11RHRmVlpNcXBXY25LbzZKX3k3VDA5TEswcGNHWHJSMzN4bGlIenZkR3dMZWVEMzI2Mm43LXhCcnFpZHZFMkJDM1RTUmZOTkNQTFBCWXUtSUJMeElQZDAwOHViSFdfcjI3bVVmcFZlSDVqc2N4alZPUm5ub3ZTTVphbUhJaktwVlMxN1lMUERvQ24zbEVKa2NtTjgxUUZLWjVBZ3pwYzgyRF9INDJMRDBDeXpPV0N0SHVaSFhUZjZrWmplSWZReFdpT05KUDF1Zw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "'Reject, refute, condemn': India hits back at Pakistan over Bangladesh claim - The Times of India",
+      "newsletter_summary": "New Delhi has strongly refuted recent statements made by Pakistan regarding Bangladesh, condemning foreign interference. The diplomatic friction comes as regional alliances shift and leaders exchange diplomatic overtures across South Asia.",
+      "deep_dive_audio_script": "New Delhi has issued a sharp diplomatic rebuke, using strong terms to reject, refute, and condemn recent claims made by Pakistan concerning Bangladesh. India criticized Islamabad for attempting to meddle in regional affairs and exploiting bilateral sensitivities. This diplomatic flare-up follows protests in Dhaka over alleged outside interference and ongoing political realignments involving former leadership figures. New Delhi maintains that stability in the region requires absolute adherence to non-interference principles, countering Pakistan's attempts to position itself as an advocate for Bangladesh amid delicate diplomatic transitions across South Asia.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOHZObWw4T1ZIcG9Pa0RKb0RpTXFiUU1QY1gwdmZXeF82Nkw0eVVWOGt4X21NUW43bHdBWm5NbHAybGtna0Q4UzE1RG0tOU0xNUg0bklIbDhaNV9SZ0xqeFNxZ2NQYjIxaHZhcGYwQ1B2eDFCMXVzczZCdTN6VEhhR2pmODJ5MnZyNnB1TXFzR25QY1JMYlZMZ2hpSDR6MGg4bWhvbGF4UnU3Zndvcjk2SENjOTd5YWJhWGdUTWFKUHFIWkUxbmNIR1htUjBsbmktOEtwM3NR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Out With Family, Indian Man Drowns At Melbourne Beach. Relatives Seek Help - NDTV",
+      "newsletter_summary": "An Indian national tragically drowned at a Melbourne beach while visiting with his family. Grieving relatives are now seeking urgent assistance from the Ministry of External Affairs to secure emergency visas to travel to Australia.",
+      "deep_dive_audio_script": "A family outing in Australia turned into an unspeakable tragedy when an Indian national drowned at a Melbourne beach. Relatives back in Hyderabad are now desperately seeking help from the Ministry of External Affairs to secure emergency visas so they can travel to Australia for the final rites. Local authorities in Melbourne have extended their deepest sympathies while community organizations assist with the consular paperwork. The heartbreaking incident has drawn widespread attention, with families and community leaders urging swift diplomatic intervention to help the grieving relatives navigate international travel protocols during this extremely difficult time.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOam80NFg5LTBsN1VxZmx0c3JEX1dKZkFpVV9RUDk3S29ZblBvUFg5UXpmUm85bENIV3h0VE44YkVKTEtwWFFrWkhEcE5BMGZLTHlLMUhsSlFqdU1EaUF5MzROU0FVU1g1VlZWYnZGUG9EYWpxeWJESkw5OFpNWGRJbEZPTjJSelRRVGFCczY1TDRDQm9jZmFiQ1dDLUZDQmZ3VFNURURFLWg1YU9DUjhoZWNFQdIBuwFBVV95cUxPbFVwTktTaFdfVXBQV0dxbFU4MkpzVjJ6MTdjVDY3Szk1aVZYcGc0bGhONFdQc0dnZzhkQXk4YTZFd215eFlEZHFRRHJhclpPX05uSG5oSU1ib2x0LV9WU3JtUF9xVlpXbURJbUs2Y0dtcENHZV9NeGhNLW5BU0xPWlB5T19jN1NoNTE5anp5aE55aGRGNEJ3R0NnWXhrdjJvZ3IyQXhuaEkxdmVZQzNzSG5Sc0pEYUxLUHFF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "\"I Feel He Is My Son\": Anupam Kher's 96-Year-Old Mother Meets PM Narendra Modi At His Residence - NDTV",
+      "newsletter_summary": "Actor Anupam Kher's ninety-six-year-old mother visited Prime Minister Narendra Modi at his New Delhi residence. Kher shared an emotional note on social media, calling the special meeting the most precious gift of the New Year.",
+      "deep_dive_audio_script": "Renowned actor Anupam Kher shared an emotional New Year moment after his ninety-six-year-old mother had the opportunity to meet Prime Minister Narendra Modi at his official New Delhi residence. Kher took to social media to describe the meeting, sharing that his mother felt an immense maternal warmth, stating that she felt the prime minister was like her own son. The heartwarming interaction quickly went viral across various platforms, with fans and political figures alike praising the gesture. Kher described the encounter as a long-awaited wish fulfilled and the most precious gift to begin the year, capturing widespread public warmth and affection.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRk5wYkhNaVhERTJRWExzWU1MUlRUSDRhM09hRE50SHBzQ1UybFFnTlVvVkN4RnhYLWtMeXJhOVgwY3M1cldteEx2eW5RbmxjdWphRmVaYk9ZcXBELUlJTUI1X2pnbkxUNHFYN1JyVnZwakJZVVRWakV2WlczUWJFRzY5YmE2YUN1SU9mZHBjZUtVakpObksyU1RHVU5rS3pjcHZISXhlNlExanpWTUpoZ2pnVHMxYnQ4NGxzZUtRb3dJb2l5ZmlpNDFaSlQ4c0Ny0gHYAUFVX3lxTE1xMmxSN0p4S2hNZ1V5X3JQYm1kczJ5akhCYXBaZWFhWlMtWXdrQUMyRmw4THBBODRpNEZKUndsbkZQb0lIVWVvUWVlaDZxeFpoamJjYjFvZjF6Zm94eURib0tiZXpIM3d5R1ZPYzdnWEhBM2pZUFNqZTgyTXRSTFFDNTdzNENqem0tNEp1NWFUZkljQVJfbE9SanhmZmU4UkMtalRVaEUyRXJmRTAyTGl6TS1CYUs2X0x2QS1NRXlraUROLXFHSUJDYjNxRjl3SUJza2pVeklWXw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "'If SP wins in Uttar Pradesh': Akhilesh Yadav promises Rs 40,000 for women, jobs and free healthcare - The Times of India",
+      "newsletter_summary": "Samajwadi Party chief Akhilesh Yadav has launched a major electoral pitch for the upcoming Uttar Pradesh assembly polls. He promised forty thousand rupees in financial assistance for women, alongside guarantees for job creation and free healthcare.",
+      "deep_dive_audio_script": "The political battlegrounds of Uttar Pradesh are heating up as Samajwadi Party leader Akhilesh Yadav unveils a massive electoral promise ahead of the assembly polls. Yadav announced that if the Samajwadi Party forms the government, women across the state will receive forty thousand rupees in direct financial assistance. In addition to cash transfers, his policy platform emphasizes sweeping job creation initiatives and free healthcare access for all residents. Political analysts view this aggressive populist pitch as a direct challenge to the ruling administration, signaling an intense campaign season as regional leaders step up their outreach across the state.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNHE3NmpUNjdyMmlfMUdIUUd2Ym1QdlJsMkRxV256V3JwZmlJYTFkUFZkNXdydjNEVTBwSm1ZZ0VaQ2JLRXVLTkM3d2pWbGRXd3Z5RDg0RkhBLUVJRUVLNU5wZlpVWWxBa2JFR3I0ZlF2WENnQkVkU0JtS0tJa2lyaXhVNDV4aExtU1J0alZrZ0pNR2hIT05DUFpGb3J1NGZLOXFoLUUtdlhLX3k4N3ZIcWlQMXYwMG9TMnlBWDR3Uk5fVDNUMU9pTW5nT2htTl9pa3I5V3lmc3VlcnlzYVJCYTZYbklqaFRyczlWbTRsYmU5M0swWFE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "IAF mobilises helicopters across avalanche-hit Kashmir and Ladakh as Gurez toll mounts - videos - The Times of India",
+      "newsletter_summary": "The Indian Air Force has mobilized transport helicopters across avalanche-hit regions in Kashmir and Ladakh. The rescue operations have intensified following rising casualties, with multiple bodies recovered after severe winter storms cut off mountain settlements.",
+      "deep_dive_audio_script": "The Indian Air Force has ramped up emergency deployments, mobilizing heavy-lift helicopters across avalanche-hit zones in Kashmir and Ladakh. The escalation comes as rescue teams recover additional bodies, pushing the death toll higher following severe winter storms. Operations in areas like Minamarg have entered their sixth day as specialized personnel battle extreme cold and treacherous terrain. Prime Minister Narendra Modi has personally reviewed the situation, speaking with the Ladakh Lieutenant Governor to ensure all necessary resources are deployed to assist stranded villagers and clear blocked mountain passes.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVlh0Tkx6ME9IaTM2b3dxbS1fUXczWkRDQXZtSGxiaTF4S3paVjZwS3BKMnJ0WFkwekpDMElhY1VnMFNNYmlnb1VqV09BS0xCcmtENFQ5OExqNUY1cm84V0gta2gwQ2doWEJ5M2UyRnpMdFJlQlpuMVhITzVEaGRpMkszWUpCSHVaODB1VWFaSk9hM3VfbUV4ZDVFUThsZk5xbXMzQmdRSFg5T3RnaTNqcjZuWndHSXhOamY1b2lpVE5QQTBMUFRmdHJOR3Z3NUZxM3QyQThHazY1WWJyd1dmejFkQk0wNjRwTnN1Yk5NN0hDZ0k?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Israeli Ambassador Sharon Bar-Li shares first Indian thali experience, recalls early India-Israel diplomatic ties - ANI News",
+      "newsletter_summary": "Israel's Ambassador-designate Sharon Bar-Li recently experienced her first traditional Indian thali, describing the meal as exquisite. She also reflected on the enduring thirty-year friendship and diplomatic ties between India and Israel.",
+      "deep_dive_audio_script": "Diplomatic exchanges often take delightful cultural turns, and Israel's newly designated ambassador to India, Sharon Bar-Li, recently experienced her very first traditional Indian thali. Describing the culinary spread as a dish to die for, Bar-Li used the occasion to fondly recall the robust thirty-year friendship and deepening strategic partnership between India and Israel. Her enthusiastic embrace of local culture has struck a warm chord on social media, highlighting the strong people-to-people connections that complement official bilateral cooperation between the two nations.",
+      "source_name": "ANI News",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaTZpZ2ozNHVDTWtNTjlMWFY1SXFZVUZmWnVJWDdTcGVuUTNTYU4tNVNlQmV0QWlMX2dFcDhKVUFHUXdJSXc4cXNibnQ1bW1DNU1WR2ZFRURYM2p6ME5PclVHNERYMTFxLTlqVVdpNktkUEl3STNVX2lBRHRIc3JhZnJsbjFwdVo3U21sTWgtV2hsUjJScURjb1QwdDJKWXZOMVJxQmkwbVByQ0xoZ1dMckk3d1IyZ2JZY1R0LXNROXo4TTdjWDc5czNtaTR5OXJuQ2dwXzFPUnh6M1VhVmhwb0NvWFpVZ2pZc0pOdjk2bjZ2UENPbkV2T2dB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Bangladesh PM Tarique Rahman sends New Year gifts to PM Modi, 5 other SAARC leaders - India Today",
+      "newsletter_summary": "Bangladesh Prime Minister Tarique Rahman has sent New Year gifts, including a traditional Jamdani kurta for Prime Minister Narendra Modi. The diplomatic gesture to SAARC leaders signals an effort to reset bilateral ties amid recent regional strains.",
+      "deep_dive_audio_script": "In a positive diplomatic overture, Bangladesh Prime Minister Tarique Rahman has sent New Year gifts to Prime Minister Narendra Modi and five other SAARC leaders. The gifts included a traditional Jamdani kurta sent to New Delhi, signaling an official desire to foster goodwill and reset diplomatic ties following a period of regional strain. Analysts note that this gesture of traditional courtesy reflects Dhaka's commitment to maintaining open and constructive channels of communication with its neighbors across South Asia as new leadership settles into office.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOc2hCc0U0dFdxeWdLVWk1Y1U1RFpkeV9uWUMtZWJrY1hOT0xQQ1hMaTRZcTJDa3JoZFhlNW1VZENrT0U3NlJ3bTBLN0lyNVpGdUxSd3pSTGtYSFlSQnpOdXJIU2FpWF9kQ0Qwc0VabThXTnl3bHEtUFhLX05mR2syWHYwYl8tOFVDQ1phOFQ0OHhmMjB6VDVrQjdhUEdXWVk0MjJYbkhkdjJMcGs1MWJkb0hlQTFMLWZtTFFnOXROSW41TDB5OWtlV1dmN2Y0TkFFR01iM1NpaFZRUDIxdjY0SEtidnBmQdIB6wFBVV95cUxNSkJ0S19ob1hDbG5LQUQzMk1sR01zRFNGaEMyNmtJdk1RVGRTWWMtQTVXZDF5ZzdnTUROMk9tUHVxUlRoYVF4S1lidi1PTVN0eVdRY2VOUUdLWTI3bXRrcWRreHRVcV9ETEoyU1liRFhCS185ZlJQUjRvYko3VC1QMlQ1ak5iUmpFVlhVTGdLbjYtLWZodU5RVmZqX0lESDFCazJHcC1FLU5Ma0NwSHM1czlfU082dldsbk51MDJDcHczcGNfNnZhZGlyYnc2OGVzTDd4WGxpdWNHVUlNTF9HVk52em9WZlJLcWw0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iran to host foreign ministers of five nations for regional security talks - Al Jazeera",
+      "newsletter_summary": "Iran is preparing to host foreign ministers from five regional nations for high-level security talks. The diplomatic summit aims to foster regional cooperation and address ongoing security challenges as international pressure mounts.",
+      "deep_dive_audio_script": "Amid rising geopolitical friction with Western powers, Iran is stepping up its diplomatic outreach by preparing to host foreign ministers from five neighboring nations. The upcoming summit in Tehran is designed to address regional security challenges, promote economic cooperation, and coordinate a unified stance on stability. Observers view this six-nation initiative as a strategic move by Iran to solidify alliances and project regional leadership just as Washington weighs potential new military interventions in the Middle East.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjdUSTBMQnNsRldWXzlDcWF1aVMzU3dRWjlUdjVHdTRVYzJmSENtNEROdHFfdHB0VzlreWRHTTBMYm1nQ3FWY2RFa1pVaHhOOGhJR09Xd2tIWVpZTTNkTkROTENEdTBydkNBQzlYb3NBQVF6eU1RTmxiWkJ4WU9YZ0N5QTE1Y1VnVkNmTnp1dWJvQWMzZmxtelZjNWtBbkp6cmJXdW5STHJUMHlfYU9GVWJORjjSAboBQVVfeXFMTzZYUTl0MlhWM3NDeEF5WUxabm5tZVpiZ1N4YlgwbUNWZWRodmVUbGtxdDJJaUQ1ZDhjUWYzRmNPZWdjTVpkYklWc1h0MXZRRldkYjNzSFZTVFZLUzV6RjlnRGRSaWUzOVF1Z3RlTVltazJzTlQzSFFFMVh2NDl2TDhOcEh3V0FKb3pNRlZBYjlLMFBNVTVLc0xXal9ZMTd3YVZsNVU3bFJKTlVMVzNXTG9BYm9OYldDcnBn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "RBI to issue new Rs 10, Rs 20 notes with enhanced security features: 3 changes to know - The Times of India",
+      "newsletter_summary": "The Reserve Bank of India has announced the issuance of new ten and twenty rupee currency notes featuring enhanced security elements. The central bank confirmed that older currency notes will remain legal tender and do not need to be exchanged.",
+      "deep_dive_audio_script": "The Reserve Bank of India is rolling out newly designed ten and twenty rupee currency notes equipped with advanced security features to combat counterfeiting. The central bank has assured the public that all existing currency notes in circulation remain fully legal tender and do not need to be exchanged at banks. This update follows recent introductions of glossy high-denomination notes featuring over-print varnish protection, reflecting the central bank's ongoing efforts to modernize currency security standards across the country.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNE9NTjZuUWdLS2VmY0NGZm9vRUR0N2Q0RWhuMklhRC1vUnB4YnlJNS01UEQ5R3hiUEhrQ2pwaGRmTjBSb3MtZUd2MWRBUlEzNHl1TWNXS01CSkZEUk5OcHM4azNZaWsxRHZpNTBHOFlFa0gzRDVVcVJxazB3c3RaZlFkTDFkVW5iNlpfV2JhM3E0ZmYtbXdMLWd6Q1l4bHkwTWI2Ny04dE9kSi1nTUxwNmxpQnNhaFFrOTFLN1FVNmZzN0tkRmtTX1Jvb0Fib2dsMzZEaUlyUDNNbjFINDhHQktaN3daQW8tNmQ4ZU15TGNuSExaems4Zk1NQXdUNXM?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "ICICI Bank goes offline for 20 hours. Disruption raises questions amid a mystery - India Today",
+      "newsletter_summary": "ICICI Bank recently experienced a major twenty-hour digital outage affecting its mobile application and internet banking services. Bank officials clarified that the unexpected service disruption was not linked to any cyberattack.",
+      "deep_dive_audio_script": "Customers faced severe disruptions as ICICI Bank went completely offline for nearly twenty hours, impacting both mobile application accessibility and internet banking portals. The prolonged digital outage sparked widespread questions and anxiety among users before bank representatives issued formal clarifications. Officials confirmed that technical teams worked around the clock to restore full functionality and explicitly ruled out any connection to a cyberattack, offering sincere apologies for the inconvenience caused to account holders.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ2g4YmxzUmM3UlN3cnNYaUdiUXQxcFhWeG54UFU2UzZYQTVJOVJZeUY0V2wxdnJ4WEVVUnVzcThrN2lWS054UUNXU3ZQemNEYTZoWHZWVmlMbWVWdHdRR21iNDlfTmxUT3pxZWdQWm1mRWNuNFdSQVQxLXdVV3RHcXdPcjFIeUtTLTBFa0Y0R3E0ZTJERVhrOW9rNHBWcGlsX0xEN1NmTXFUTW11SnNnRUU1VkdKT1dYdkhDdFdkekVHbWtzbWdkSnJZVmg2XzZaOE9ZSzRDNENxREpkejdWamZuNkXSAeoBQVVfeXFMUEZfX1RUU2FaX3NiYXozS2swNG95SFdkQk0tbmFFMzg4SkZUaGp1OU83OW5wNzU1UGVWMTAxSmlvWjlGZGdTSUdnRFBiZk1xMlBIZGkxR0E5cklZVlZhZ0VKakZXSDNUTGhkWVdYalF1S0xpTEh3czd4Q2w4OFJPRU16RXRsT2hZQzEwTDljX1VlZktiX0lfUlcwQWhJUkNUQjNNOV8tZEpvZnFZWGVBbVN0OWdsRmx3RVhPX2Y3N3llSV8yX1BfNzkxZ21hY3pXbUkzNGJURFJoTXNjZFBMYUFlanhXdzBNR3RR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Pakistan News Live Updates: 18 Pakistani soldiers killed as Baloch rebels storm army post near Afghan border - The Indian Express",
+      "newsletter_summary": "At least eighteen Pakistani soldiers were killed after Baloch rebels launched a coordinated assault on an army post near the Afghan border. Security forces reported intense clashes across multiple provinces resulting in dozens of casualties.",
+      "deep_dive_audio_script": "Security forces in Pakistan suffered heavy casualties after Baloch insurgents launched a fierce attack on an army outpost near the Afghan border, leaving eighteen soldiers dead. Military spokespersons reported that subsequent counter-operations across two provinces resulted in dozens of militant fighters and soldiers losing their lives in sustained gunbattles. The escalating violence underscores deepening security challenges along Pakistan's western frontier as insurgent groups intensify coordinated campaigns against state installations.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbnlLZll0SlBmRGloQzdiX2J1bGNHX1hwR2pTcDFRSktfYTlyYl9BTXVyeFdOdWRZQ3NHMUVxSjdGMGxiMktDZmVrcUM1c25aVlRDR004X2ZZbnBiWUwwUV9qeVNuRlVzSEhQWTJHRkxlMUtGQVpUNl9tTzhOenlVMHRjcGZvR0hlWkZlOTRUNVlwcEIyQk11QmNVMnBqSG13LUJfeVVLNGh4c2ZwUHJ6NEtpU0pfSXpqV20xVTZHVi1mQ3VhdmgtOHV2SThHV01TMlJyRlVyczFTTzAtOU9remI3N2pBSWh2S3ZkTEFKM1rSAfcBQVVfeXFMT1BvS29tNl9BaW1ER0RCWlZwYk5tRVQtNGpDUHcxVDVHbUtJajh1X0tlaWNPWVlqaDBxMTdZNEljeXBMMXVmZ25vTGdyQTlZaHZ5T0x3bmtNOEl0Y1h4bllVQ3E3SG95elRSdDg1OGdfR2RKSXVTR2NqOExUczVSRmRiWlRpOVhLT1psOE1XV1ZhVU5LaHVnZXVhQXhFYVdKdk55SVJVM3VKa25zZ2ZRS2xwRkFhUWhZc1dCMUlsQlpIZ2VhdFNxS3NFa1JBdGRQVWZFazZHaU9Pb1lCZExzdWItdFdsUHRNUTlsTUtEYjNLQmRpdHBobw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "The UN’s inability to pick a leader shows a deeper malaise - The Economist",
+      "newsletter_summary": "The United Nations is facing a severe leadership crisis as the Security Council remains deadlocked over electing a new secretary-general. Observers warn that institutional paralysis reflects wider geopolitical divisions among global powers.",
+      "deep_dive_audio_script": "The United Nations is grappling with an institutional crisis as the Security Council remains deadlocked over choosing a successor to lead the global body. Analysts note that ongoing disagreements among permanent members have paralyzed the selection process, raising serious questions about the organization's efficacy in addressing modern international conflicts. Amidst the gridlock, discussions are underway regarding potential caretaker arrangements, while member states debate whether the General Assembly should step in to overcome the paralyzing diplomatic stalemate.",
+      "source_name": "The Economist",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTlBFamFjSE9DUXRaLUUwVDVhSC1JZF9zSlRkaFp5ZkhBMGxVUlZSYjBnRGpVb295R2IzbUhhUEJnUXNLNGthNnFFSzZrME1vb2t0X2hlcWM5cVZpZEc0N1E4Q1h0VUJQcWlucE92anUyWkVhYzJ6TWEteFhxYVRCSXpfZllLTm13Vm5ZSG9VSi1Ua1gxdUFOZTdVMjJkTjlSWHRfNDA3SndsaV9X?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Red Scare again? Trump invokes 72-year-old law to hunt down ‘communist’ groups, targets Cuba links - The Times of India",
+      "newsletter_summary": "United States President Donald Trump has invoked a seventy-two-year-old Cold War-era law to target communist organizations and investigate supporters of the Cuban government. Civil rights advocates have raised concerns over the revival of historical anti-communist legislation.",
+      "deep_dive_audio_script": "United States President Donald Trump has sparked intense debate by invoking a seventy-two-year-old Cold War-era law to crack down on alleged communist groups and investigate domestic supporters of the Cuban government. The statute, originally enacted during the height of mid-century anti-communist fervor, is being leveraged by federal authorities following recent regional tensions. Legal experts and civil liberties advocates are scrutinizing the administration's reliance on the historical legislation, questioning its application in modern federal investigations targeting foreign political ties.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYW1xOXpHYVh3ZDRqdzl4YklrM2RUR3U1czhnX2JWcjlFUnNHcG4xcERJaElpck9hVWlmNHlCamZXZFNCSXZ2UkxIeGdvaXlyRnNXX1djTTJuYVRqdDk1T3VpeUNzVmlVQXpNUEN3a3I0OVlNTnBhM1htWVFlTm5wQVZPblpTV2RlQ19nQzZNUXJpOUNjTUhqNUw2MXgtZGlaV3BXVkk4VUF4bmZOVFZQc3RPYnVyZ3hlTVlCekFMNUpCVURhMlN1dkFxLUEwV251M2ZfcTQyZDM0cjloNUxubGFnY0N1X013NG5tY3htakIta2FfbHZ4ag?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Russia kills six in violation of ceasefire, Ukraine says - Reuters",
+      "newsletter_summary": "Ukraine has accused Russian forces of violating a temporary holiday ceasefire, resulting in the deaths of six civilians. Both sides continue to trade accusations over truce breaches while populations endure ongoing infrastructure challenges.",
+      "deep_dive_audio_script": "Accusations of truce violations have overshadowed holiday periods in Eastern Europe, with Ukrainian officials reporting that Russian artillery attacks killed six civilians during a declared ceasefire. Both Moscow and Kyiv have traded blame over multiple violations of the short-term agreement, even as parts of the capital experienced brief reprieves from blackouts. International monitors continue to urge restraint as weary civilians face persistent threats of infrastructure strikes amidst fragile diplomatic arrangements.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
       "image_url": null
     }
   ],
