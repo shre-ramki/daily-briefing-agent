@@ -1,8 +1,8 @@
 {
   "date_iso": "2027-01-02",
   "date_label": "January 02, 2027",
-  "edition_tagline": "Morning briefing: West Asia conflict escalates as Iran retaliates against US-Israel strikes, affecting global oil and aviation, while domestic policies and economic moves unfold in India.",
-  "master_briefing_script": "Good morning and welcome to your news briefing for January second, twenty twenty-seven. We begin with major breaking news from West Asia, where alerts have been issued across Gulf nations following renewed US-Israel strikes and retaliatory missile attacks by Iran. Tragically, an Indian national was killed in Dubai after debris from an intercepted missile hit a building. President Trump has defended the renewed bombing campaign citing declassified intelligence regarding security threats, while the Islamic Revolutionary Guard Corps has issued a strict ultimatum, warning that tankers will be prohibited from docking at Gulf ports after five pm local time with oil terminals in the firing line. The escalation has severely impacted international travel, forcing carriers like Air India and IndiGo to issue advisories regarding flight delays and cancellations. In financial markets, analysts are closely watching how these West Asian tensions and shipping disruptions might rattle the Nifty and wider Asian indices. Moving to domestic updates, Prime Minister Narendra Modi hailed mega trade deals and distributed over seventy-one thousand appointment letters at the twenty-first Rozgar Mela, emphasizing markets abroad and jobs at home. Union IT Minister Ashwini Vaishnaw stated that India is fully prepared with domestic alternatives if platforms like Twitter or WhatsApp face shutdowns. In healthcare, a Gujarat hospital has defended chemotherapy given to a fourteen-year-old boy following a controversial bone cancer diagnosis that is currently under probe. Meanwhile, Adani Group has unveiled a massive two point five lakh crore nuclear power push as part of generational bets for two thousand twenty-seven. Finally, looking at other international developments, Ottawa has clarified that it is not offering repatriation flights for Canadians currently in Cuba following recent US strikes on Havana.\n\nTurning to international security, Iran's Revolutionary Guards claim the complete destruction of United States Fifth Fleet infrastructure in Bahrain. Multiple embassies across the Gulf region face direct threats from ongoing drone attacks. In response to the surging regional conflict, the United States has issued urgent travel warnings, strongly advising citizens to avoid Gulf countries and directing personnel in the UAE to find secure shelter. Prime Minister Narendra Modi is actively chairing a high-level emergency meeting in New Delhi to ensure the absolute safety of millions of Indian nationals residing across the Middle East. Furthermore, retaliatory Iranian missile barrages have targeted Saudi Arabia, Kuwait, and Israel, while air defense systems in Dubai detect active aerial threats. Military strategists are also closely monitoring the heavily fortified nuclear facility known as Pickaxe Mountain, which poses unique challenges for bunker-buster munitions.",
+  "edition_tagline": "Global markets brace for conflict-driven volatility as geopolitical tensions and cyber threats dominate the headlines.",
+  "master_briefing_script": "Good afternoon. In our top stories today, the Middle East faces severe instability as the United States and Israel resume strikes on Iran, sparking global concern. Iranian drone attacks have reportedly targeted US embassies in Iraq, Saudi Arabia, and Qatar, leading to widespread airspace closures and the cancellation of over one hundred and eighty flights. Prime Minister Modi has chaired a security meeting, urging de-escalation to protect regional stability and energy security. Meanwhile, global oil prices are surging toward one hundred dollars per barrel, raising alarms for India's fuel costs. In domestic news, the Congress party has formed a national task force on delimitation led by Ajay Maken. In Mumbai, two Russian tourists were detained by the Railway Protection Force for performing dangerous stunts on a local train. On the corporate front, Air India has registered a first information report against former employees regarding a seven point seven two crore rupee payroll fraud. Additionally, cooperative banks have been advised to review digital banking controls following recent cyber incidents. Finally, a new exploit kit named d0wnp0ur is targeting iPhones running iOS twenty-seven, putting millions of devices at risk.",
   "stories": [
     {
       "id": 1,
@@ -685,8 +685,140 @@
       "source_name": "Hindustan Times",
       "source_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQX3o2MUh3WXVhT3h6NGQ5MjV1NlZhcEdmaDVIZFRwVTVmU0hzalZzaS0xOW83Q0tVV1o0dC1XcTdYV3BsWFJIZzNzWXhDUmNMWnhXdkZUb3ZNcHdOdl8yYnE3aEpndktmUU96VThOZ28wdFF6ODEyU3VpWmZOc2I0M0E0TGNNdGk3N0ZlSWl5SXdlM3hBV242Ykk5VXJyd3l6REQyaUhNVU5ySmJoRWdTQmJlRDFDUC1ZMzhHaWdWUEU1ZzlrZEVraDVKN3MyWFBsTl9ZNHVJUkVYcndrdFBzb0JIZUI2M2U0Nm56MVRYbXdTanBYUUVVUWp5bjFJUjBZT1VMUm5tUmZpUzBEX09LRVF2Y3laMVcyVnB5c1hLRVc3QdIBpwJBVV95cUxOdDJEaFpJYWRpUUpKNkFWUlRkdXZQazBMbnZwRWN6UFZLNE1vRElqYk9ncDZ2SzNLT0ZQV0VWY05CTlVvdTlXZ04zYkhTU2hRd3E5bXNlLXlhR2ptWHB5RzRzajFnX3NPVHZDbzEzOHJxSkxuRlZld195QkRFSnhVaWk0eGR3cGhCcU1TSTNRRWYwWE1tZDNwMllqbkhXUXczU2ZiNUVyWWZqNEREVG5lZS10Vzh5LXlUSlJwOTFXcGI1NkFCZGVkRkJHNXNPNnJkWUxJU2tldzVreVVJQUtwWWNwdTI1ZjJyMEpWSUgtdTZiX0NYaWtMNV9XOVVqTnJ6NVRuRlNfeWVEMDVTTWF3QUdqamYyc25kQ1lrUGV3NUszY3N3Ylpv?oc=5",
       "image_url": null
+    },
+    {
+      "id": 63,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "As US, Israel resume strikes on Iran, what happens next?",
+      "newsletter_summary": "The United States and Israel have resumed military strikes against Iran, triggering significant regional uncertainty. Observers are closely monitoring the potential for further escalation as international powers react to the renewed hostilities and the unclear status of Iran's leadership.",
+      "deep_dive_audio_script": "The situation in the Middle East has taken a sharp turn for the worse as the United States and Israel have resumed military strikes on Iran. This escalation has sent shockwaves through the international community, with many nations calling for immediate restraint. The primary concern right now is the unpredictability of what happens next. Reports indicate that the fate of Iran's supreme leader remains unclear, adding a layer of extreme volatility to the region. As the world watches, the focus is on whether this conflict will remain contained or spiral into a broader regional war. Diplomatic channels are working overtime, but on the ground, the reality is one of intense military activity and deep uncertainty. We are tracking every development, from the specific targets hit to the broader implications for global security. It is a tense moment, and the coming hours will be critical in determining the trajectory of this conflict.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHZPMzcxemlFWm5kOF9TRGpZSmdNUUJFUUxpY1pEMGtMb0gtcmRObzJ0V1N5SDFEZVpHblJpcmhyb1ljN2d5NnlIUnI5a1Q1eko5Y2hNUzZUcXp6cGYzanJUcEpvSTJQUmZQMTZhekdXX19qYk8zcEhsaHJWV2JWRE1ySy0ybmZoOUxXV1JONEVGME1NaElyOFZzOUd1UdIBowFBVV95cUxOSlJBQUV6WEpYUV9ha1FMZFNpbVlaRGRBU2JZUHlSVDA4NVNjdmtBdVpRU2k1NFUzNUdiTUV0YkRaZGJ6c19lVVNyXzI2OWx0aklwMXBhdXd3eDFiNmcwajdaQ1NKVkdFS1Vqckl3VkVSblZSUHMxNlBWVkc2NUNuTjBXQlJ0NnpnZ28wT3hLLXNhQkhqOUpJMWVUV1F1aGxMSFhz?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 64,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "US Embassies In Iraq, Saudi Arabia On Fire After Iranian Drone Attacks",
+      "newsletter_summary": "Iranian drone strikes have targeted multiple US diplomatic missions across West Asia, including facilities in Iraq, Saudi Arabia, and Qatar. The attacks have caused significant damage, with reports of fires at embassy sites as regional tensions reach a critical breaking point.",
+      "deep_dive_audio_script": "In a major escalation of the ongoing conflict, Iranian drone attacks have struck United States embassies across West Asia. We are seeing reports of fires at diplomatic facilities in Iraq and Saudi Arabia, marking a direct and dangerous challenge to American presence in the region. This is not just a localized incident; it is a coordinated series of strikes that has hit multiple countries, including Qatar. The scale of these attacks is unprecedented, and it has immediately triggered a high-alert status for all Western diplomatic missions in the area. The situation is evolving rapidly, and the primary question on everyone's mind is how the United States will respond to such a brazen assault on its sovereign territory abroad. This development significantly raises the stakes, moving us from a period of high tension into a direct confrontation that could have massive consequences for the entire region.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSkhoVVZOaHYtUllMTjZkSEQ1ZGJKaG1mcmNtSnQ3bDdsS3drV3BxMVI4enhuQXZWMnFZRV9xMGx3MG9PcUs1V3V3YWFiNlBVQklGcWNRejlKTDNNa19BZFNiRm45NUxWM2VnM2dHLXM1THVJWURUZ2VjNHdHckpvbTBOaDZHb1RIaGpWSzlkaFl6bHM3N285MmV4TDVvdWJMVGllM0pMZ3h1WVBVd2tpWmFIdEUwUlN0YVJERjZNLWVJeW5JY0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 65,
+      "slot": "Midday",
+      "category": "World",
+      "headline": "Middle East airspace closures and flight cancellations: What travellers need to know",
+      "newsletter_summary": "Renewed hostilities in the Middle East have led to widespread airspace closures and the cancellation of over 180 commercial flights. Major carriers, including Air India and IndiGo, have issued travel advisories and diverted routes to ensure passenger safety amid the regional turmoil.",
+      "deep_dive_audio_script": "The conflict in the Middle East is now causing massive disruptions to global aviation. With airspace closures being implemented across several countries, we are seeing over one hundred and eighty flights cancelled, leaving thousands of travelers stranded. Major Indian carriers like Air India, IndiGo, and Akasa have been forced to divert or cancel their services to ensure the safety of their passengers. If you are planning to travel to or through the region, you need to be aware that the situation is extremely fluid. Airlines are issuing constant updates, and it is highly recommended that you check your flight status before heading to the airport. This is a classic example of how geopolitical instability can have an immediate, tangible impact on everyday life and global connectivity. We are monitoring the situation closely and will keep you updated on any further changes to flight schedules or travel advisories.",
+      "source_name": "Euronews.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLUdya2dMaVY1VGFMMXNIbnNpZEgtbG9vcnN5SkRHeFNNaWl2dFpzTGVZcmRHNTNTVDMyNlNBNTh4VFB3VWgyaXh2MWowNUNWSFM5QjNaOGE2eHUwM3gyS0lUdlAyNVEwclJ4dnVGUTRuN1UyUnpGRk92OGYwT2VTTnVnLWI1WTV4RmNESHB4RTc5OVAyLWZXRXlPempncTBIWEdRZXFJSHBxNHFkNGMtVFRON0xidkY3TTVn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 66,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "India news: Modi calls for de-escalation amid renewed Iran war",
+      "newsletter_summary": "Prime Minister Narendra Modi has chaired a high-level security meeting to address the escalating conflict in West Asia. The government is prioritizing the safety of Indian citizens in the region and has urged all parties to exercise restraint to maintain energy security and regional peace.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi has taken charge of the situation, chairing a crucial meeting of the Cabinet Committee on Security to discuss the escalating war in West Asia. The government's primary concern is the safety of Indian nationals currently in the region, and they have already opened emergency helplines to assist those in need. Beyond the immediate humanitarian concerns, there is a significant worry about the impact on India's energy security, as the region is a critical source of oil and gas. The Prime Minister has issued a strong call for de-escalation, urging all parties to return to the negotiating table. This is a delicate balancing act for India, as it maintains strong ties with multiple players in the region. We are watching how the government navigates this crisis, as it will have long-term implications for India's foreign policy and economic stability in the coming months.",
+      "source_name": "DW.com",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalJ4TXRtVFhmc0VrZ000M2ZhNFFlTEtYem1qbThnSzBaQVZvclQ0ZGxpOERuTWpjeHplOEVHeEFjdWlyLWJmelcwa1pUY3JQWHRfSF9yVmZ2Z3JBWDhERmhMa2lLMlhRXzdfTHJCUnVjcHhod0dQdHhhQmRpLUF1ZlNzcm9haDNmenhCckZULVgxS3ZzeTFMeDNCNTJrdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 67,
+      "slot": "Midday",
+      "category": "India",
+      "headline": "Congress sets up national task force on delimitation, Ajay Maken to convene panel",
+      "newsletter_summary": "The Congress party has formed a seven-member national task force to monitor the upcoming delimitation process. Senior leader Ajay Maken will convene the panel, which includes prominent members like Priyanka Gandhi and Gaurav Gogoi, to oversee the party's strategy on the sensitive issue.",
+      "deep_dive_audio_script": "In a significant political move, the Congress party has established a seven-member national task force dedicated to the delimitation process. This is a highly sensitive issue in Indian politics, and the party is clearly gearing up for a major debate. Senior leader Ajay Maken has been appointed to convene the panel, which features key figures like Priyanka Gandhi and Gaurav Gogoi. The task force is expected to monitor the entire delimitation exercise closely and formulate the party's official stance. Delimitation, which involves redrawing electoral boundaries, has always been a point of contention, and the Congress is signaling that it intends to be a major player in this conversation. We will be watching to see what specific recommendations this task force puts forward and how it influences the broader political discourse in the country as we move closer to the next round of electoral reforms.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOWZ1Zmk3WmR5eGN0U0dxSWNDRlY5d05TNE54LUNMQjlId2d0Sk5pcWliYlozbmlDNVlGREVwc3dGSF95bVN4ODB0WFMwa1J2dmUydnNxX0NMbGljZGNPcnFIMTNZUjRkQjdncG5XUXhvYnA0WnFVLTNVaHJMTXZYdHJGZTFIUHJ3MUpLUmkybUtBRmFURnIzdGpQbWx0LUtoQVpESzBBUWczWWpMSVBtRTNyYnR6WEw2WkE5QmllVW1NUE9fV3BNY05iRFFXMlJVT1JTclRwdWp3NkdLR3NoNy1n?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 68,
+      "slot": "Midday",
+      "category": "Chennai & Bengaluru",
+      "headline": "Watch: Russian couple hangs from moving Mumbai local train buffers 'for fun'; RPF detains both at Dadar s",
+      "newsletter_summary": "Two Russian tourists were detained by the Railway Protection Force after being caught hanging from the buffers of a moving Mumbai local train. The incident, which the pair claimed was for fun, has sparked outrage over safety violations and the misuse of public transport infrastructure.",
+      "deep_dive_audio_script": "It is a bizarre and dangerous incident that has captured headlines today. Two Russian tourists were caught hanging from the buffers of a moving Mumbai local train, a move that could have easily turned fatal. The Railway Protection Force acted quickly, detaining the duo at Dadar station after the footage of their stunt went viral. When questioned, the pair claimed they were doing it just for fun, showing a complete disregard for their own safety and the rules of the railway system. This incident has sparked a massive debate about safety on Mumbai's lifeline and the need for stricter enforcement against such reckless behavior. It is a reminder that while Mumbai's local trains are iconic, they are also dangerous environments for those who do not respect the rules. We are waiting to see what legal action will be taken against the tourists for this dangerous stunt.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYVpJZGR4SVRYZXEzMmNnLUVnNG1ybk1iTTJYbEVDUXdBRG5WdVlFdXBRNktTTnY1WVpybWF2OHRpSFdOZlRLUTdFcE52a0FZc3J6aGt2bmxLelhlc284eDBkTTgxRXZtSmRmSEtHOUZNMVB3OXRkaFY2a2Y2STlTUDNfRk9nNFdtM3NRT2ZYQzFWOGhrTWU1U0U4Vmc3VFJKdDlERjlpczd2cXJjT3dSZVpURlhGbV80bEtPcE5zTkFkT2h6ZURYeC1PbWtHRFFCeUU4a0xYZ3daNTNhb1lRUHFqY245WXFpR0l5MmpLOXlkTkxhcGJuVUphdTV6RklqS0ZnRFhETU1zTF9CdHc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 69,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "newsletter_summary": "Global oil prices are trending upward, with analysts warning that they could soon surpass the 100 dollar mark. The surge is driven by market fears regarding the impact of renewed US-Israel strikes on Iran and the potential for significant supply chain disruptions in the Middle East.",
+      "deep_dive_audio_script": "The markets are reacting with extreme caution to the latest developments in the Middle East. Analysts are now warning that oil prices could surge past the one hundred dollar per barrel mark, a threshold that would have significant inflationary consequences for the global economy. This upward pressure is a direct result of the renewed military strikes on Iran, which have raised fears about potential supply chain disruptions in one of the world's most critical oil-producing regions. Investors are bracing for volatility, and we are seeing a flight to safety in many asset classes. For a country like India, which is a major importer of crude oil, this is a particularly concerning development. A sustained increase in oil prices would put immense pressure on the rupee and could lead to higher fuel prices for consumers. We are tracking the energy markets closely to see how this situation unfolds in the coming days.",
+      "source_name": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFd0bjRDbE5feVZUeGVXSDVjeW9uckFEZkdweFVTN05XRHRUd3pta3NOVENCVkRVTGNsc2tqSjJwN0hFb195U1FRZTZ0NnBXR3EtSXdMcEJLSngxT1pFTTBOOWp0X0J2eEtDVjZMNnQwMThUUldCRXRGNEM3S240TUx3ZjdncGtGUHV5Z3RaUjdGbjlKNGxWelVaMnczRW9JdTlFZdIBqgFBVV95cUxNSWcxczBTV0ItWWppMzVZMDUxN1BhTzkxSzhFMURvT0dma1lJeVZFN0lSUWc5bVpGRDJWYk5mOGpGTGNJUG1lVzFUWGgxUXJ2ZjB0b3pJam5JbE9VZWJGVnlWQTlzMWV2dWVtWG5xTDE5VUFRZmZRM2hqTjgyMkQ0STBTa3ZGM3o4a0dnQ0EySzJOTHBsb1pXUHV5WE5tZWp3VmR5cm1uNkNsdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 70,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Oil price seen surging towards $100 after US attacks on Iran",
+      "newsletter_summary": "Market experts are predicting a sharp rise in crude oil prices, potentially reaching 100 dollars per barrel following the latest US-led strikes on Iran. The geopolitical tension is creating significant anxiety regarding global energy supply stability and its subsequent impact on domestic inflation in India.",
+      "deep_dive_audio_script": "The global energy market is on edge as the conflict between the United States and Iran intensifies. With the latest round of strikes, experts are predicting that crude oil prices could surge toward the one hundred dollar per barrel mark. This is a critical situation for India, as our economy is highly sensitive to fluctuations in global oil prices. A spike of this magnitude would likely lead to higher costs for petrol, diesel, and even LPG, which would in turn fuel domestic inflation. The government and policymakers are undoubtedly looking at this with a great deal of concern. We are seeing a lot of speculation about how long this price surge might last and what measures can be taken to mitigate the impact on the common man. It is a complex situation, and we will be keeping a close eye on the market trends throughout the day.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 71,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "Air India registers FIR against former employees for 7.7-crore fraud",
+      "newsletter_summary": "Air India has filed a formal police complaint against two former employees for an alleged payroll fraud amounting to 7.72 crore rupees. The airline discovered the discrepancy involving 85 payments across seven different accounts, prompting an internal investigation and subsequent legal action.",
+      "deep_dive_audio_script": "Air India is dealing with a major internal issue today, having registered a first information report against two of its former employees for an alleged payroll fraud. The amount involved is a staggering seven point seven two crore rupees. According to the reports, the airline uncovered a scheme involving eighty-five separate payments that were funneled into seven different accounts. This is a significant breach of trust and a major financial loss for the company. The airline has launched a thorough internal investigation to understand how such a large-scale fraud could have gone unnoticed for so long. It is a reminder of the importance of robust internal controls and auditing processes in large organizations. We are waiting to see how the police investigation proceeds and whether any other individuals were involved in this sophisticated scam. This is a developing story, and we will bring you more details as they become available.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObzdJX2VCbW1URGJkZmVKVkhoZkY1eEx6bkwwOHVhTTRNQjU1WXFVaGNFUFFRcHNGUXJjZnFia0dpY0NyWUNHV2NyLVNaa0NGb2FGY19kSWJuUFZENkVaZFFRREh6eEVnZjc2U2pyd2I5UURJUUJ2UXh4SjE4aHpRMzhYOVZtMkpjb1dIU3FPaDF0R3NEc2NZcWdGNnFQeENqRkZQWHlTVFRuMklzVk53SUlRbTVocFRiUFpnRFVWWkFDMzMwaFVKcmhxeEN6ODRHaG9TcmpIY2x1TVAwWlZaUTN3M3hBaUw4c2VRSkNJV21La09iaHFwN0130gH_AUFVX3lxTE9fb2J1ZHhfbXNQcjBJa3hHcmNsU1VNR2ZxZ3NSNmQzdHVNXzBtejBjYjk3OXVldzVWQ2RReDl1QXFtWTV1NklsMEhkbG80aVYtY1dLVDRFSnA1TGhINWNYQWFYcHF3VmFMM3VWVkdrRGctNFhncXg5U3Q4TzRfTmp5eFJ4ejVvX3lYTVdTaWtpZWNKWTlBR05CM2UxSTNNdGE1ZS1kbU5vNE52MUJfalVZaEE3NXRWeDZLSUtQVHJNM3FHWXM5WXRBUkswTzQ3YzY4S2h2YmNCM2dVV3AyUkw4ZHNReWtzUDlVY1o5ZFlWZ3BxamJ1ek5WdkVKcjRTWQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 72,
+      "slot": "Midday",
+      "category": "Business & Trends",
+      "headline": "Cyber attacks: Co-op banks told to review digital banking controls",
+      "newsletter_summary": "Following a series of cyber incidents, cooperative banks have been directed to conduct a comprehensive review of their digital banking controls. Recent attacks, including one at a Saraswat Bank branch resulting in a 6 lakh rupee loss, have forced several institutions to suspend digital services.",
+      "deep_dive_audio_script": "Cybersecurity is becoming a massive concern for the banking sector, especially for cooperative banks. In light of recent cyber attacks, these institutions have been told to conduct an immediate and comprehensive review of their digital banking controls. We have seen incidents like the one at a Saraswat Bank branch in Navi Mumbai, where scammers managed to access the general ledger and steal six lakh rupees, forcing the bank to suspend its digital services. This is a wake-up call for the entire sector. The threat is real, and the attackers are becoming increasingly sophisticated, targeting core banking and SWIFT systems. It is not just about the money lost; it is about the erosion of trust in digital banking platforms. We are closely watching how these banks respond to these directives and what steps they take to fortify their systems against future threats. It is a critical time for digital security in the banking industry.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLU9ZTTBmT1U5bjhtWmRsSnlHNkoza2xiRzRSU3ZwMHNuZzJpOWpWQlZrM1I3QTFEemN0QzBCSlZzVDBvbE9DVzB5alc2WmV6Vi1BekJndEVPa0xsVm5wUmxPUnlkMWVuSEZLVWFVTU9EczhTODdEdzNsb3pLZlgteU85UHVUQWNtNTg1RVkzMTVrckJFQXRyN09iQThORkVhcVZKYldLUS1vQUVvLUIwRDJvR1I0a2w3aWcwX3dBeTJYOE80V3MzeFFydWhScjF4dEx5SElNR3BVRWJhNVZxTW5uX1BodmxfYnlFeGgtN3ZCbXFES2RHVU9leTA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 73,
+      "slot": "Midday",
+      "category": "Finance & Markets",
+      "headline": "Gold, silver prices today, 2 January: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+      "newsletter_summary": "Gold and silver prices have started the new year on a firm note, with renewed buying interest across major Indian cities. Investors are closely monitoring retail rates for 24K and 22K gold as market volatility remains high due to ongoing geopolitical tensions in the Middle East.",
+      "deep_dive_audio_script": "As we enter the new year, the precious metals market is showing signs of strength. Gold and silver prices have started the year on a firm note, with renewed buying interest across major cities like Delhi, Mumbai, and Kolkata. This is a typical response to the kind of geopolitical uncertainty we are currently seeing in the Middle East. When global markets become volatile, investors often turn to gold as a safe-haven asset, which drives up the price. If you are looking to buy gold or silver, it is important to keep an eye on the daily retail rates, as they can fluctuate based on global trends and local demand. We are tracking the prices across different brands and cities to give you the most accurate picture. It is a good time to be cautious and well-informed if you are planning any major investments in precious metals during this period of market instability.",
+      "source_name": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQT1JRWnNBdDhpNXlxQjdQdzhacUZKWjMxVDJ5alpxTWpOSzRtM2p5WUZCNzNBT01DU0tTOXhDWWVXeWJNOXk2Q2R2TVJQejkzaFR5SXdCUzhyOXh1ZkxJZEwxcFhuY3A3SFNBaW50dGpYWE96ZWFyeHhRdm5CaG8xZU1KLWt5NGNkeS1NNy01MXgxZlh5Z0NpbXRLZHpmZHpuajJkV25pSUtYeG1TdUw3cE5XcjdjWUhsWi1fMlZoZV9xaTVQQ3R3X3hWYm95ZmFHRUYwcHh5dEZJS0Jzcnl5TVl2dHJ3OWxOUmVHWWZEQzA1dzNyall2dGtOakVfaEdSSHpTb2hZQdIBjAJBVV95cUxQQmhJUFZNOUtscVpHWEg1VmpLbklWNVdWZDdwZThPcFFBMHl3REJnSklxWmdPb0NXR0lVMGxYZmpoTjR2QkcxMnl3LVlERWVKU1Uxc2ZtcFBESl9kWXVUaVo2akVmbXZWQkUxMFBYRFQxNGwtNldhQWlmZ21Hb2tzWThieFJlT2E0dWNpcE13S2FRWFFMNWFocWxiUGVGMXA3SEZiZ0o3QjB2N2NqMTZoZHlHMzd4aFZKd1BEUGJDeWpIcjJ6emU1SUFNSXJnV3o4cnhzekxZTWlKMDVJN3hlcDFnXy1RUlJ1Zk5lTnVjX01rNW5hUlMyWkl1TDF0UzhnR2RxZDlRdy1xMG5G?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 74,
+      "slot": "Midday",
+      "category": "Tech & AI",
+      "headline": "iPhone exploit kit targets iOS 27.0 to 27.2.1 phones",
+      "newsletter_summary": "A new exploit kit dubbed d0wnp0ur is targeting iPhones running iOS versions 27.0 through 27.2.1. The malware is designed to steal session cookies, putting approximately 350 million devices at risk across 90 countries, and security researchers are urging users to update their software immediately.",
+      "deep_dive_audio_script": "If you are an iPhone user, you need to pay attention to this. A new exploit kit called d0wnp0ur has been identified, and it is specifically targeting iPhones running iOS versions twenty-seven point zero through twenty-seven point two point one. This is a serious security threat, as the malware is designed to steal session cookies, which could give attackers access to your personal data and accounts. Researchers estimate that around three hundred and fifty million devices across ninety countries are currently at risk. This is a massive scale, and it highlights how quickly hackers can move to exploit vulnerabilities in new software releases. The best defense right now is to ensure your device is updated to the latest version of iOS, as Apple is likely working on patches to address this. We are keeping a close watch on this situation and will let you know as soon as more information or official security updates are released.",
+      "source_name": "DNE Africa",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84VXdVdlNWbmNDck9ISHFDQXN6UEE2MGlvVVR4YlY1Z1BJck1WMnhJRU16OGJYVHB2bTZFQ3F4cnFpN2o1NGtjZkFOOW5rVkhMampaNWJhNFJWLXNTeWh5U3Y5MVcyUFFwWXhCbQ?oc=5",
+      "image_url": null
     }
   ],
-  "current_slot": "Morning",
-  "new_stories_count": 25
+  "current_slot": "Midday",
+  "new_stories_count": 12
 }
