@@ -1,8 +1,8 @@
 {
   "date_iso": "2027-01-02",
   "date_label": "January 02, 2027",
-  "edition_tagline": "Global conflict updates, tragic domestic avalanches, employment drives, and corporate logistics challenges shape today's news.",
-  "master_briefing_script": "Good morning, welcome to your news briefing for January second, twenty twenty-seven. We begin in Indian Kashmir, where at least seventy-two people have died following a massive Himalayan avalanche in Gurez that went undetected for days, prompting intense rescue operations and high-level reviews in Srinagar. Turning to international affairs, the renewed West Asia conflict has escalated sharply, with Prime Minister Narendra Modi chairing a high-level security meeting following an Indian national's death in Dubai due to missile debris. Simultaneously, Saudi Arabia intercepted seven missiles launched from Iran as airspace closures disrupt regional travel. In domestic governance, Prime Minister Modi is distributing over seventy-one thousand appointment letters at the twenty-first Rozgar Mela to boost employment. A parliamentary committee has urged a new online safety law following a two hundred thirty-nine percent surge in cybercrimes against women. In legal news, Mysore MP Yaduveer has questioned the suspension of a police constable over a song row. Internationally, President Trump has declassified intelligence regarding an alleged Iranian assassination plot to justify fresh strikes, while in Canada, an accused has been identified in the tragic murder of Indian nurse Neeraj Datta. In South America, at least thirty-one people were killed in a Colombian airstrike targeting paramilitaries, and BYD closed twenty twenty-six as Brazil's fourth-largest automaker by doubling its market share. Finally, in corporate developments, Maruti Suzuki reports dealer inventory dropping to just one day after a supplier fire disrupted production. Stay tuned for deeper dives into these stories.",
+  "edition_tagline": "Morning briefing: West Asia conflict escalates as Iran retaliates against US-Israel strikes, affecting global oil and aviation, while domestic policies and economic moves unfold in India.",
+  "master_briefing_script": "Good morning and welcome to your news briefing for January second, twenty twenty-seven. We begin with major breaking news from West Asia, where alerts have been issued across Gulf nations following renewed US-Israel strikes and retaliatory missile attacks by Iran. Tragically, an Indian national was killed in Dubai after debris from an intercepted missile hit a building. President Trump has defended the renewed bombing campaign citing declassified intelligence regarding security threats, while the Islamic Revolutionary Guard Corps has issued a strict ultimatum, warning that tankers will be prohibited from docking at Gulf ports after five pm local time with oil terminals in the firing line. The escalation has severely impacted international travel, forcing carriers like Air India and IndiGo to issue advisories regarding flight delays and cancellations. In financial markets, analysts are closely watching how these West Asian tensions and shipping disruptions might rattle the Nifty and wider Asian indices. Moving to domestic updates, Prime Minister Narendra Modi hailed mega trade deals and distributed over seventy-one thousand appointment letters at the twenty-first Rozgar Mela, emphasizing markets abroad and jobs at home. Union IT Minister Ashwini Vaishnaw stated that India is fully prepared with domestic alternatives if platforms like Twitter or WhatsApp face shutdowns. In healthcare, a Gujarat hospital has defended chemotherapy given to a fourteen-year-old boy following a controversial bone cancer diagnosis that is currently under probe. Meanwhile, Adani Group has unveiled a massive two point five lakh crore nuclear power push as part of generational bets for two thousand twenty-seven. Finally, looking at other international developments, Ottawa has clarified that it is not offering repatriation flights for Canadians currently in Cuba following recent US strikes on Havana.\n\nTurning to international security, Iran's Revolutionary Guards claim the complete destruction of United States Fifth Fleet infrastructure in Bahrain. Multiple embassies across the Gulf region face direct threats from ongoing drone attacks. In response to the surging regional conflict, the United States has issued urgent travel warnings, strongly advising citizens to avoid Gulf countries and directing personnel in the UAE to find secure shelter. Prime Minister Narendra Modi is actively chairing a high-level emergency meeting in New Delhi to ensure the absolute safety of millions of Indian nationals residing across the Middle East. Furthermore, retaliatory Iranian missile barrages have targeted Saudi Arabia, Kuwait, and Israel, while air defense systems in Dubai detect active aerial threats. Military strategists are also closely monitoring the heavily fortified nuclear facility known as Pickaxe Mountain, which poses unique challenges for bunker-buster munitions.",
   "stories": [
     {
       "id": 1,
@@ -410,8 +410,283 @@
       "source_name": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDlvZnFxR09FbWplMjFmTnRlQ3daV1Z4Wml5c0xZTkRHNXJZWnJmZEh5NnZhSWxHRnJQTmFXc0JNTTBjSWZBS3ZTR2NvRXpXblpZSjdFRWNBVTk0TmxSYzRHT011YnM0cW1aLS1Cb2U0YlBESnltZHAxcnVjMzJTS2p2Q1NSc2YxUEljUzhMT2UtallJbk9tZW9xTTFiS1BaTTc2b0Z4X2RaNkZvdFpUT2lDdGxqVWZwOExZZTJxV1h1djdLOG5hRzhOeXFULURDbHRBSWJ6Sk8?oc=5",
       "image_url": null
+    },
+    {
+      "id": 38,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes - Al Jazeera",
+      "newsletter_summary": "Security alerts have been issued across Gulf nations as Iran launched missile strikes in direct retaliation against renewed US-Israel attacks. The military escalation has heightened regional instability and raised international alarm bells over potential wider conflicts across the Middle East. Authorities are closely monitoring defensive postures.",
+      "deep_dive_audio_script": "Good morning listeners. We start with alarming developments in West Asia where alerts have been issued across Gulf nations following aggressive military maneuvers. Iran has launched retaliatory missile strikes across the region in direct response to a fresh wave of US and Israeli attacks targeting key locations. Analysts point out that this sudden military intensification has dramatically raised stakes across the Middle East, putting regional security apparatuses on high alert. Governments and international observers are scrambling to assess the immediate fallout as diplomatic channels appear strained to their absolute limits. We will keep tracking how these developments unfold throughout the day.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGlVaExWaWw0TXRhYmM0bGJuaFpDNkc0TmJtVXM3cTQ2YVlSSE9Qemt1d0p3NXZHWHV6YWRzeXlNcnFjOFhNVDRZSHp2cVUtMFB1cmtnd3l3X19pX0psekJCUFdDWERjZGVBMzA5ZkNtWndYRF8wOS1HN0JYaDNyaWJlUGdtNUdLSEZfNXkyTXhiRzhBTE1XU0JOQk5mRDJxSktyUXl6bTdtREpPY3ZUemNFdnlHd9IBuwFBVV95cUxObXNoRXhPSWxaQ21HOEk0RWd3THlQX01fdm0zLW5iVzVpbDBYQmZFMUhJZFUzckhLaHZqc1gtSlFxbDhPbWFaeTVvTWo4SjVXMGFLZWtFMnBIMENPZzdHcVYzMEtMRVJsVE92ZHZGOXhubEIxeHBCYl9PbGhRNVFsYkppUXZPT3VrNmNqRERsWVpYVnNyaUtDT2hzQTlUTXRhSEUyZGxaUTg3V1NoUUxvYWJkVEsxS1hIaTBN?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 39,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Indian killed after debris from intercepted Iranian missile hits Dubai building - India Today",
+      "newsletter_summary": "An Indian national was killed in Dubai after falling debris from an intercepted Iranian missile struck a building. Local authorities confirmed multiple injuries alongside the casualty, prompting heightened safety advisories for residents across the United Arab Emirates amid the ongoing regional conflict.",
+      "deep_dive_audio_script": "Tragic news is emerging from Dubai where an Indian national has lost their life after falling debris from an intercepted Iranian missile struck a residential building. Local media offices confirmed that the incident also left around twelve individuals injured as air defense systems engaged incoming threats overhead. The United Arab Emirates government has strongly condemned the unprovoked aggression, while Indian diplomatic missions are coordinating assistance for the affected families. This fatal incident highlights the direct dangers civilian populations face as the West Asian conflict spills over into major metropolitan hubs across the Gulf.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUTRDLWxsWTZNdm9KSnFyV09SRnJ6U3cySjZkb0lhRG51M0ZwY00zN1hoYUtKXzNMQkJCaFFiTXltY0NPSWI4azE0OU9TYVJDVk5zR0hRWWV1bG56dUZFckQ0YS1Td29sTGlsVFJpNmlUenpZVTFMcUxVUjFGMGd6dFFzWU53ZjRtUWFuanNra3B5UVFneUE4d3FLM0UyNW04LXpLX0pCR0NYUmhzaXUwZGhqdjFlQW1vaHI3Z2NHQ0xRbnBVY2lIY3VFTjBXX0YzM2VNWEhld3hDa0djRUFHOFJNdl9FU285T21mbENqZkh5NThaT3FiddIB_gFBVV95cUxPVGYzbWNDNTFFNHhmUnJ1YkRyOTNRblBCSmZmNUlYTEZNY0o1ZU9yVnY3elNXSjJxUldnXzdoS0pJdFZQblg4UnZSaTh1R3VxdEtHc3VOamUzWGNlS0l6a0h4bWFxeUFZUTczMGp1WFhiMlhnUTBlU2lRZ2daekJBN2FaOVZ2RldwZzBFU3VDQjhERkVXek1rdG1PcDlTY0lGeVhkemZCUjJlOTl5MEFNWjBSNUJzXzJ1d2JVcEN5R3JtNUNZbFBYb1BFVlZmRVBMY2d3MllMVnF3Uk8xM0JESlRIejdxbkdpUGZoTTNCTW9uSHRJeUNGX0JGRTBlQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 40,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Why did Trump restart bombing Iran? - The Hindu",
+      "newsletter_summary": "US President Donald Trump has reignited military action against Iran, citing newly declassified intelligence regarding security threats. The renewed airstrikes have drawn swift political pushback from domestic opposition legislators, setting the stage for an intense upcoming fight in the United States Congress.",
+      "deep_dive_audio_script": "Political analysts are examining the motivations behind President Donald Trump's decision to restart intensive bombing campaigns against Iran. Washington officials point to declassified intelligence reports alleging accelerated chemical weapons development and assassination plots as primary justifications for the strikes. However, this sudden escalation has immediately triggered fierce domestic pushback. Democratic lawmakers have pledged a strong congressional push against the new military actions, arguing that the administration is bypassing legislative oversight to wage a renewed war without a clear endgame in sight.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGM3SEdPN1ltN1M0ZlBubVNFS0ZDdEtWV1UzOWQ0UDlfR3Z2R21Cb0FlclprRV9qU0tPQmt1M1BSdHVOUmZQUV9HZUlBRURHRWlhMkpBbXJyVER1Z2doU1ZPNzR3TjJSTjR1ZDBUQWMxUWlsTjFoZ0JpcV9GbFlKQnNNUTgweDJOdGdiakhhYWRDVy1LdDVsVlNhWXBmQU0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 41,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Iran Sets A 7 PM Deadline Today. The World's Oil Supply Is In The Firing Line - NDTV Profit",
+      "newsletter_summary": "The Islamic Revolutionary Guard Corps has issued an ultimatum prohibiting tankers from docking at Gulf ports starting this evening. With global energy shipments heavily impacted, oil terminals remain directly in the firing line, threatening severe disruptions to worldwide petroleum supplies and shipping routes.",
+      "deep_dive_audio_script": "Energy markets are on high alert today following a strict seven pm deadline issued by the Iranian military regarding Gulf shipping lanes. According to reports citing state media, tankers will be prohibited from docking at ports across the Persian Gulf, putting critical global oil supply chains in immediate jeopardy. Analysts note that shipping traffic through vital checkpoints like the Strait of Hormuz has already plummeted far below normal operating levels. This new ultimatum threatens to choke energy exports further, driving up volatility and forcing international shipping companies to completely rethink their operational routes.",
+      "source_name": "NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc2h4YUV3SXhKZGxvUTBwSEQzelhSYjZuX202R2Y4OGFzWTc0VWR6emZjajNWM3cxZFo1b0hsY2IwSlBCUzY5WTVtNXNKRWpsb0ozRXRCeXlIVE1odGNkUjh5UkhKT2hVaVZSaDRLVXJWZUpBd1pFVDZCZ282X2hTZUc4TGxVSTAyQWx4aFVMNG0wNFE1ZndwNl9QRTVMcHhydzB1NXU1TFdiX2pvVUdzZE5FUEp1amRuVzIyVFVxMXFKeVBVX0U3Q0pRUFJTMEnSAdcBQVVfeXFMUGkxSGNiMnVjbG1mWTVfMVdWbFl4RU43VVBMODlqZHh3d1ZmdzBESEFjQkRYak5NSHF3cGpiWlBRcXNsekFMUDUtVlZWRjEwbnl6Nlk2TTdKdktoNGN5ZDNhN2Z0MWRXN3QxalRGQ3RONEhPNUhzU0s2MVlFZUhvaEVjckMzenJPZzA3b0xvaUh0Vjd0dDAtUXNKTkxFUWZuVHRkdUpqLVRpVmROa0FGMUNvMVgxcWFmU1NJdnpGeUlNeFBGUHBPVVpZTEVRcHRJZWUwbDZPMjg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 42,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Iran war escalation: Air India, IndiGo warn of flight delays, cancellations - The Indian Express",
+      "newsletter_summary": "Major Indian carriers including Air India and IndiGo have issued urgent advisories warning of international flight delays and cancellations. The West Asian airspace disruptions have affected hundreds of flights, leading to numerous schedule changes and aircraft diversions as airlines navigate escalating safety risks.",
+      "deep_dive_audio_script": "Airlines operating out of India are facing major operational hurdles as the escalating conflict in West Asia severely restricts regional airspace. Carriers such as Air India and IndiGo have issued formal advisories warning passengers of widespread flight delays, diversions, and cancellations. Reports indicate that over two hundred international services have been disrupted across the wider Middle East network. Aviation authorities and airline management teams are continuously monitoring the situation to ensure passenger safety while offering alternative travel arrangements where possible.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYW4tbVFmd3M5WEJjSnRSbC1wSEpYblVMYjl4bjd4U2UwajlJbXMzUWZTX2dhV05GbGFndEIxVWcwN0lCWF9udncxZDM4UEZISjc0ZWNQdllPa2E3NXY3N3pRX1hDREJ3SlY3UTRjQ1luQ0xMTy10QkN0U3NzQl9QcXhrU1AtXzlBel9Ca09sZjB3N0hJQUw1dWc2R2dDR1ZMVDhBNTUtVkVuT19OQzY5d2dxd0JQZ1R5VzlXVG5GSdIBxgFBVV95cUxNVURZYTlWT05ncUNZckRGbHVaRGdWR1AwWXg0LUlnbldjSzFWd1QzTGh0UzBkUkxHc1d0NzJ2b2wzQ1ZZb25OYVNqa21TY3p6NWZVUVJMcElHR0JoZjhGdDQ4V1ZqRlFQSm0wVXEwS2s4VGxHVkZPd2wtN29SYTRiaDhYd0NVbGMwZTFwTVBfN1RrU0xJNUdLRHhHQWg5VnZVTERZUlU0U1daTnFnZWt5NTdpcE1IdTVOOC1Pd2tXNW9MZmx4YlE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 43,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "'Markets abroad, jobs at home': PM Modi hails mega trade deals at Rozgar Mela - The Times of India",
+      "newsletter_summary": "Prime Minister Narendra Modi highlighted India's expanding global trade agreements during the twenty-first Rozgar Mela. Over seventy-one thousand appointment letters were distributed to newly recruited youth for positions across railways, defense, and home affairs.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi addressed the nation during the twenty-first Rozgar Mela, emphasizing that recent mega trade agreements are successfully creating markets abroad and jobs at home. During the event, the Prime Minister distributed over seventy-one thousand appointment letters to young recruits securing positions across critical sectors like the railways, defense ministry, and home affairs. Government officials noted that these strategic recruitment drives are designed to boost administrative efficiency while providing stable career opportunities for the country's rising workforce.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWx4elRXeDlPSXMyN2R2bE5uTnJRX2R4OVZ0LTBwRjBWbjEyZjR2U3lfUnh2RzJ1UnJNOEZxMlZCa0N1elV2WDJWVF9PTUFFUW1jUUdfbGNQRU1rSlZjOHVwS1pXSFdMNlJGM1pqWGRXaGM4VnRjODlsQ1RSWWw0eUw3ZGxHQlVJOVl4SVNGUXZuWjJjbEdmbHFpMG5mNnJrakt2WnVrYk9DNlljS05lemp3U2JiMGpyS0c5ckpqaUIzTklLWW9FYnRuUEIzMjhnWUppODJ5eC0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 44,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "India can roll out 10 alternatives if Twitter shuts down, says Ashwini Vaishnaw, says govt ready to suppo - The Times of India",
+      "newsletter_summary": "Union IT Minister Ashwini Vaishnaw stated that India possesses the technical capability to roll out multiple indigenous alternatives if major platforms like Twitter pull out. He encouraged domestic entrepreneurs to invest profits into building robust national product platforms.",
+      "deep_dive_audio_script": "Union Information Technology Minister Ashwini Vaishnaw has announced that India is fully prepared to launch up to ten viable local alternatives if global platforms like Twitter decide to shut down operations in the country. Speaking at an industry event, Vaishnaw emphasized that domestic developers are capable of building robust communication apps, hinting that local equivalents to popular messaging services could emerge soon. He urged entrepreneurs to reinvest their profits into creating home-grown digital products that can cement India's position as a global technology powerhouse.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQnh1dVJQUWZQQUkwTjdtLVFCUlZfM0lBamFCTDlRTjUwQ0FkT2JwUjdZWGI0MDBIYWRhUlBYZGZPSlZYQ3ZpaHFQSVhuYUlDQzh5N3llQ1F2ZEVEcmxZT0NUdDNwb3EtUjZaTi1YRHREWUptNGoxWk43NHcwMHVBNkZvZkYyaHVQdzJvalBDVFRjc2N4WnZqQ29OQUt1V0RsTVN3Q1l5MVN5OElGZHllbFRMazFvcE1oQ2FTc19jZHhCUEREN21HU0J6eVJ5T0JKSVhUTmhkQ01ISUpqbGxfa2pQbk9VZTEzTHZnVjBwMDI3OVk1cGlnR19USDhFb05tVGx6aXNoZDU0RFQxSVRSUA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 45,
+      "slot": "Morning",
+      "category": "Fitness & Health",
+      "headline": "'He Has Cancer': Hospital Defends Chemotherapy To 14-Year-Old Gujarat Boy - NDTV",
+      "newsletter_summary": "A Gujarat hospital has defended administering chemotherapy to a fourteen-year-old boy following an ankle injury sustained while playing kho-kho. Medical authorities confirmed bone cancer diagnoses amidst an ongoing state government probe into allegations of severe medical misdiagnosis.",
+      "deep_dive_audio_script": "A medical controversy in Gujarat has intensified as hospital authorities strongly defended administering five rounds of chemotherapy to a fourteen-year-old boy. The teenager originally visited medical professionals for a twisted ankle sustained while playing kho-kho on the sports field, which subsequently led to a controversial bone cancer diagnosis. While the hospital maintains that the severe treatment protocol was medically justified, the state government has ordered a thorough probe into potential misdiagnosis following outcry from the family.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPci1oUUExc1ViMC1NSjlaSUlCbVc1V3JuQ3N2bGMyX2RGWmNnRlA1cV9jV2VfUTlORGNpeGE2VndZZFd6YlBYWjI5ckhjVTBNTS1KZEZOS3JhRDZKekNVWmJsb3hfMklvaXpTOXY3RFNub09zdGZfZ2N5V2xWNUhWOHBlYzR1VEY0b2VnX21IdnI0STU2Z0xxYVNDZjQ2QjVPWDRILW9Pcnh1RC1TcE1xaUVnd1BLS3PSAb8BQVVfeXFMUGJHQWM0Qy1nWWx0MWJYbWxqQW1peGNwMS03WWZIYTJ0UGJ3amF4djRmLXJfRll1NUVNRlo3eDEwRkMzeWY4c2N2Sk85eUFjVDl2aUJQSm1EQmt2WkozWWdrdlYtSm9wbDQ3ZlNBYWdGR1E0bV9ObmZYeEFFZDFlWkFQS1F0a01yWWhiYk1aVTlUVDBnZzhNZkVvQjNISjRXR1V2RkRrN3VEWkJCYXlxdWdLdlNFNHN0OTJRNzdHNzQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 46,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "US intelligence chiefs say Iran accelerating chemical weapons development - Reuters",
+      "newsletter_summary": "Top United States intelligence officials have accused Iran of accelerating its chemical weapons development programs. The disclosures accompany newly cited threat assessments that also point to international assassination plots, which Iranian authorities have strongly rejected as baseless claims.",
+      "deep_dive_audio_script": "United States intelligence chiefs have released new assessments alleging that Iran is actively accelerating its chemical weapons development programs alongside international threat plots. The declassified findings claim that Tehran has expanded aggressive covert operations, prompting sharp denials from the Islamic Revolutionary Guard Corps. Iranian officials have dismissed the allegations as fabricated pretexts designed to justify renewed Western military strikes. Security analysts continue to parse these conflicting intelligence reports as geopolitical tensions reach a dangerous new boiling point.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 47,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg.com",
+      "newsletter_summary": "The United States has suspended transit support through the Strait of Hormuz following the reignition of conflict with Iran. Commercial shipping traffic remains severely suppressed as regional blockades and tanker incidents disrupt international maritime logistics.",
+      "deep_dive_audio_script": "Maritime logistics face unprecedented headwinds as the United States officially suspends transit support through the critical Strait of Hormuz. The decision follows a fresh outbreak of hostilities that has left commercial shipping traffic significantly below pre-conflict levels. Reports indicate multiple tankers have encountered hazards in the region, prompting shipping companies to pause voyages or seek alternative routes. Industry experts warn that prolonged disruption in this vital petroleum chokepoint could exert severe upward pressure on global energy prices.",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 48,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Iran Claims Minab School Which Was Bombed By US Hit Again In New Strikes - NDTV",
+      "newsletter_summary": "Iranian officials have claimed that the Minab school, previously targeted in a deadly US strike, was hit again during recent military operations. Iranian diplomats have condemned the ongoing attacks, highlighting the heavy civilian toll and ongoing humanitarian tragedy.",
+      "deep_dive_audio_script": "Iranian authorities have raised serious allegations regarding fresh military strikes hitting the Minab school, a site that previously suffered heavy casualties from earlier US bombings. Senior Iranian diplomatic figures strongly condemned the renewed offensive, labeling the actions as enduring symbols of military aggression against civilian infrastructure. While international organizations work to verify the extent of the latest damages, the reported repeat strike has intensified anti-Western sentiment and added immense grief to local communities mourning prior victims.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRlRQQTQ0XzFHVDdWcGliaEJWajRXeHpQSXZBME1CVENGdjlCWjEtSEhHV2JZb01nQzFqYXB5UmlXOFU1OGN5eU93Wlh5V3NIb3liamp3ajRxc2hKMWlLTkVkLXcwNkhzZkRwQ1o3c1IyRHNuOXB5VFBJdjV1YVJFbGYzcmxxM0lxVXliR3JlSl9WZ3lPT1hXRVRyRERhNFZrdkE5dmlQN2VKM3NyQXA1WURQT05QZzB1LVIyR0ROTEsyRkF4WGY3elY5QktlWWFLeW5RQkdxY2pqOWvSAeMBQVVfeXFMUEtTbXREclA5T1NSdXdiOVI3NjVQRzVaelpHMGJLakpEeW9oeVJwR0dWRHJ5OTdGbUFUakIzUTFSb3U0R2h1cV9LWjF3TGNhWFF1bi1EMnNlYnhUOUdwejIzc1A3ZGlXMGdnUWc0YVRQZ04yajZoTVFzT1dtNk4teW9nTGRpb3k5bmEta0hwT2RYVjlTdGF0N1dNSlFzbUJXb2hjdHBYeUtTcjFLLUd3NDNod2dTWGFZLVk1RUpvX2c0eHZ3S25FXzFZekNHaDQxcDhBY1FMbjhRaEJfQ25sQmpMazQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 49,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Will escalating US-Iran tensions knock Nifty bulls off balance? Here's what analysts say - The Economic Times",
+      "newsletter_summary": "Stock market analysts are evaluating whether escalating US-Iran military tensions will derail bullish momentum on the Nifty. Potential supply chain disruptions and surging energy costs are expected to place pressure on Asian equities and Indian oil marketing companies.",
+      "deep_dive_audio_script": "Financial markets across Asia are bracing for potential turbulence as analysts debate whether escalating US-Iran hostilities will derail Nifty bulls. Market experts suggest that ongoing West Asian conflicts and threats to crude oil shipping routes could put severe downward pressure on equities while boosting the US dollar. Indian oil marketing companies and broader stock indexes are being closely watched as investors weigh the risks of sustained energy supply shocks and foreign institutional outflows.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZFJFRDZ4amxLTnNmRU5fWjhTLWZlNjdGMkhNWHotVVpwZmRNbkRwUjNkZlBSYzN3enJsUEFOdU1VZ1dOSUZ4OFc1TUdZel9mQk9wTU5iWFNKQVVycVBvNmMzdzRodzktTWphQjJFSU5OOFdtLTVYVmZlSjA5d0I3dkFlVjdvSy0xV29zQXNOLWxONUZieVByQ1J4QWpNWTk2eUttOTFvckFkaUZqNXRTX2cxcmRUY005dl9FUEwxZnNXdm9mSUtNWUxsVVdUQ2duWXJ2VXl6YllBemw4VXpVa2NUSE92cnZsR3RSM3dDOFdYd9IB9wFBVV95cUxPZGFoTW53X2tLMHZ2QlhqdVZNV2VhaV9KU0IwOUxkcWNySUNKaEZCNFJNVDlqMkROamFTajg2WDV4U1dpT0d6R2FsTmhQRGdhdDhKU3l0WWFtbG1BWF9kS2hxSl9FUWZENHN5OWVWRElSQXg3aWtpM1k2d1RGU0NkUjZVRy1VWGZKMUhlaXRuaF92UUtsLVZIYndWeUIyTWNoVHczMXRLT21FZk9ydTFRbERKT1o1ejdzejlzRnZjQWZJZFd1NzJ5c0V4VGVPdGNTcHJCN0Uza2xRemw2YVhVd1FCelFBRTEyT3JsV0hQdG1lbHhyekdB?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 50,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Tata Sons' IPO dilemma: RBI Governor Sanjay Malhotra says five years was enough, leaves little room for de - The Economic Times",
+      "newsletter_summary": "RBI Governor Sanjay Malhotra stated that a five-year window was sufficient for Tata Sons to comply with listing norms, leaving little room for deferral. The stance intensifies the conglomerate's ongoing initial public offering dilemma regarding regulatory compliance.",
+      "deep_dive_audio_script": "Reserve Bank of India Governor Sanjay Malhotra has weighed in on the high-profile initial public offering dilemma facing Tata Sons. Governor Malhotra remarked that a five-year timeframe was more than adequate for regulatory compliance, leaving very little room for further deadline extensions or deferrals. The strict regulatory stance puts pressure on the business conglomerate to finalize its public listing roadmap in order to meet statutory classification requirements under central bank rules.",
+      "source_name": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQTUZKUDF5Qmw3YlI2VlVQNDE0NndoTklEZHFrR1FpWlFPUDBLcXBLUUg0SDlfdWc2dThyc01GbGN6ZE1aT2k3U3lWbTh2d2NmRzN6VTRoZmp1ZFcyYXdGQTh6bTg5SVFtR0RTVjRrWVF6LU1RSEQ5eUZ3cWhGcDNtaG9PUnVpY2FQVGhqZzZra1gtdmxpZkgybTU1MDd6bnh3NVJFdWVkNE9aaHc1aUJ0dHdYQlZWSm1GdXh4Yzh1dUtFTHcyUG52WXJyRkNpTHNPM1BoYXN3MDFVeW53bEdCWU9xMGY5UExQTUJrVzN4OElrTzF1UVBJVmtuQWxkcFhZMW9EdnZ6OGxDd0JFVXZvQ1BXd0M5aEpLa2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 51,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Adani unveils Rs 2.5 lakh crore nuclear power push as part of five ‘generational bets’ - Telegraph India",
+      "newsletter_summary": "The Adani Group has announced a massive Rs 2.5 lakh crore investment in nuclear energy as part of five generational bets for 2027. Gautam Adani outlined ambitious plans to strengthen India's artificial intelligence, manufacturing, and clean energy infrastructure capabilities.",
+      "deep_dive_audio_script": "In major corporate news, the Adani Group has unveiled a staggering two point five lakh crore rupees investment push toward nuclear power generation as part of five strategic generational bets. In his New Year message, group chairman Gautam Adani outlined ambitious plans aimed at fortifying India's foundational capabilities in artificial intelligence data centers, advanced manufacturing, and clean energy infrastructure. This massive capital allocation signals a long-term commitment to powering India's technological and industrial expansion over the coming decade.",
+      "source_name": "Telegraph India",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlk2cGF6b2h4X3FROWIyQW0zNENZeFo0YXNORGZnNUlJVlJZNUt3MzNEREc4ZTc0UUNNbk82b1pLTU41cEczSFdMTWIyM2NrNGFyS1drN1daa1NISGV3aFRzeFc1UUdYSlhuczJFOE44OV8yeVhrWVVYOEVyY01yY0EzZ0NEZGhGLU5ycWF2ZUY3OXNDaFNDUTk4MWU5aS00NWVHd2xXTXpXWnFteEZDQm1abHVWUUQ4OU5ORkd1bHhvTnFFN1NmczNrOEI1QzRVNEHSAdcBQVVfeXFMUHJQZjBPWGgtWnVXc3p4Vzhubk0wcEhaZnFzTlFXM3B6dmt3M29WQ183NGI0UC1yYXlDWXEybWtkUDE4QktINnJjZWFoQXZCZl9KaGQ3WTlHYlNlSXRlUzVCbEctcDRCUEk5WEtyd1p5OXphdXJpRmptOFVUTlp0cFFwcXBpTjNCempJdGxwcnFTME1UMEFqcjdTMHhSdjZtdVZYS0x6V0dfUW40SEpOWlU5enk0TG0tNkRWLXhfbGtVY0xTV1pNcWZuMjZnRGpUMHpJYWlQM0E?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 52,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation - The Hindu",
+      "newsletter_summary": "International flight operations for Air India, AI Express, and IndiGo face significant disruptions due to the evolving security situation in West Asia. Dozens of services have been cancelled or diverted, prompting airlines to issue comprehensive passenger advisories.",
+      "deep_dive_audio_script": "Indian international carriers including Air India, Air India Express, and IndiGo are experiencing continuous schedule disruptions resulting from the hostile security situation across West Asia. With over a hundred flights cancelled or diverted away from volatile airspace zones, airline representatives are working around the clock to assist stranded passengers. Travelers have been strongly advised to check flight statuses directly with their respective carriers before heading to airports as regional airspace constraints remain fluid.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVllZb1FmVlhKdlM4N2tfazY4MUxnTUJqU3A5Y0I2U0RFd29CeFZXeEJSSE5qYjV0Q0ROeWNzWkhBd0V1SHJ4c3BGenF1UTNNVjZ2NURjb05vSXZRcE9GSy01TFp1YnJBR3dhdWxPV1pyQnBLLWlseldVZkE4bmhMYU9BSmZURnJIclRXOEhwNkVqZk1XckIzbHR4LWUwZ1NUWnlxZEVpUWZPRTNoVU44bXVfRmRmRWZucUduT2Jaa2Nqb1daa1htWTNPRHhGaEFuRFZFTEZfOFI3alN4bC1nSk1yOE5QVmvSAe4BQVVfeXFMTlprR1NGZXlud3F2eWNMUDFtSUZyVkt2VGFocG1hMWstd29KLW4zUkQ0bUs4TW5ONkREOFNJSzV3RkJ4anFUbVFGVzBrSHVNN1BvNDd1bkdTVnc5cGZWZjRfdGZoSmNBVTgtdmVHUEtPektmTTZjRTBRVTN1ZW82VFlxQVNsdVBLNmFxdTVVeWZJYmc3MDROVi1aUWVCQmZhV3V5SlJRR1NSNndMMDkzU3JqalZodU4yTWxGQ0dJZHNPbDVZaF9tdEw1d0FKOXZZcjNhSDUyRF9PbllPX19iUENqRzRCWDhPVHhpbFhmUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 53,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Trump running out of time to wage war? What Iran, Cuba attack timings reveal - India Today",
+      "newsletter_summary": "Recent military airstrikes ordered by US President Donald Trump against Iran and Cuba have raised questions regarding the administration's strategic timeline. Observers are analyzing the specific timing of these interventions amid mounting domestic political friction.",
+      "deep_dive_audio_script": "Political commentators are closely analyzing the timing behind recent military strikes ordered by United States President Donald Trump against targets in Iran and Cuba. Analysts suggest that the specific execution windows reflect a compressed political and strategic timeline as the administration seeks to achieve foreign policy objectives despite fierce domestic resistance. While supporters view the decisive military actions as necessary strength, critics question the long-term viability and legality of waging multiple simultaneous conflicts without congressional backing.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeURjaG12bWJWSkRHbDItRkM2MDZ3U2tLM09tOE0xTVZyc1FlaHlQOVBTOHVZeVd2NmNCZldscll5NUV5cEMzdjU4bFA1bjQ5cFNzZDBZZWFNY2lFWXFUQThveFQ4N0ZnXzNkSjVfMGFhTG52eFM5YXBQbTg3TjVWaXFlRG1pM0wzV2w4UXB4cTJoYXBGQ3BvSVFpa004ZXBoMXRTMElsNl9BTDNZN0R3RVZ0V21zU0ZkdmNUejBnLWpJblVpMENGOXh6MFdNcXVBSXoxTlVGMUdIY0p2OWN2MXBTdTBJTTE0UXF0cHpWNmNJNm9Z?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 54,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters",
+      "newsletter_summary": "Dubai media office confirmed that one person was killed and twelve others sustained injuries from falling debris during an air defense interception. The incident highlights the growing collateral risks to civilians as regional missile exchanges intensify.",
+      "deep_dive_audio_script": "The government media office in Dubai has released official updates confirming that one individual died and twelve others were injured due to falling shrapnel from an air defense interception. Emergency response teams swiftly deployed to the impacted area to manage medical evacuations and secure the site. The unfortunate casualty underscores the severe collateral risks posed to civilian populations in commercial hubs as cross-border missile strikes and defensive intercepts continue across the Gulf region.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 55,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Trump cites declassified intelligence to renew war with Iran. What does it reveal, including about India? - The Indian Express",
+      "newsletter_summary": "President Trump cited newly declassified intelligence reports to justify renewing military actions against Iran. The documents reportedly contain references to regional threat profiles, sparking discussions regarding potential implications for various international partners, including India.",
+      "deep_dive_audio_script": "Declassified intelligence documents cited by President Trump to justify renewed military engagement with Iran have revealed extensive threat assessments involving multiple international regions. According to reports, the dossiers highlight various covert plots and security risks, with specific references touching upon countries across South Asia, including India. While intelligence agencies continue verifying these claims, foreign policy experts are evaluating how these purported transnational threats might influence diplomatic alignments and regional security cooperation moving forward.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU2ZDdlpCdTBhUlBXb2tnS3NmUTNaN3RORXoxcjhjN2k5RmdPTkJNbE1vSkFvUHpiQXZVVS1CTmNaalV5a2Yzc0dCckJwZU9DNFBjR1c2bGVSZl9TaUxMTmpVTkQ4V01KcGtPT0RTQXNfenFpN3ZJWGlCOWRmWmJ0enhuRVBzWC13WlI3ZF8tNktlOWp5OE10Mnh2WkZxZ1RCOHBUb211WUV0QkhnQnRpUXBZSENhVEt5eGdHMW16SnpoR3ZhVXhDVmxB0gHQAUFVX3lxTE9xSWl5OW9xbHU1T09BdmdZenNBLTNBbGhMRHRiTDRLQVNBNjdmS3RsU18tQTNXUEVhUWlTQTBEMzM5c3I5NzF6VzBFaV8wYWVkQ1VnWHlwOGFONmdIV1ZUT3drRWxHX1RUWmhWTXlGbDZTWjFVbFJPZ3I5WWVxOWVIQU11eVhsZUYtWUVKMXpOdHdnbFpQbVlKb3lXSTVPUkVILTctNUg2aGJIUHI2S1I2OWRQMEg2TUdhTEh1TEZUUDdsbDY0YzJGSVhLT1BlY0w?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 56,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Iran Says Will Target Gulf Oil Terminals If Ships Dock After 5pm - Bloomberg.com",
+      "newsletter_summary": "Iran's military has threatened to target Gulf oil terminals if commercial vessels attempt to dock past the five pm deadline. The aggressive warning has amplified fears of massive disruptions to global petroleum flows and maritime trade.",
+      "deep_dive_audio_script": "Tensions in the Persian Gulf have escalated further as military officials in Tehran declare that any oil tankers or commercial vessels attempting to dock at Gulf terminals after five pm local time will be treated as legitimate targets. This aggressive ultimatum has sent shockwaves through international shipping and energy markets, where operators are scrambling to keep vessels out of harm's way. The threat effectively halts normal port operations across key energy export hubs, heightening the risk of a prolonged global oil supply crunch.",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUxXbnE3LXB1WkRaYkRSbHZFaHA5WndaV2ItZzN5NW1TdDlVbmdoSE1FS3hqTVl6cnFtSmJrUzNjX1hNdE11Nm1vVGEwV28yQ1JhT1ZCbk82MU1Td2w4aXZFb3B5SVotcHdpdzJMTDIxVXFNTWZBeE11U2ltQVVUMWxHdU5DVGlIaW9aWTBvZS03T3ZaSzNhUDJBdTZTbC13ZUd3dkJrTzZ1Nk4xV01UeGxEamY?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 57,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Ottawa not offering flights for Canadians in Cuba after U.S. strikes - Global News",
+      "newsletter_summary": "The Canadian government announced it will not provide government-funded repatriation flights for citizens currently in Cuba following recent US military strikes. Officials advised stranded travelers to utilize commercial options while monitoring local safety updates.",
+      "deep_dive_audio_script": "Turning to developments in the Americas, the Canadian government has officially confirmed that it will not be offering special repatriation flights for Canadian citizens currently in Cuba in the wake of recent United States military airstrikes. Global Affairs Canada advised travelers currently on the island to utilize existing commercial transportation options to exit the region. While diplomatic offices remain open to provide consular assistance, officials stressed that individuals must manage their own travel arrangements amidst the shifting regional security landscape.",
+      "source_name": "Global News",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YdTkyM21pajQ3SXpaNUtORjNqcUVpc2NzcVVDdkFCaldqZ2J6aFFIdUY0bXAyOEctczVjOVdqUWxWRUtmcWNyR0tWWlZ3ZTl5a05NaGhtVmJUcXRlakwtWGZmOG9fU3AxbGFJNTFDZjdESXU3aFE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 58,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "US, Israel-Iran war Live Updates: Iran's Revolutionary Guards claim destruction of US Fifth Fleet infrastructure in Bahrain - Telegraph India",
+      "newsletter_summary": "Iran's Revolutionary Guards claim to have destroyed United States Fifth Fleet infrastructure in Bahrain amid escalating military engagements. Multiple diplomatic missions across Iraq and Saudi Arabia have also reported fires and incoming drone activity following retaliatory strikes.",
+      "deep_dive_audio_script": "The confrontation between the United States, Israel, and Iran has taken a dramatic turn. Iran's Revolutionary Guards have publicly claimed the destruction of critical United States Fifth Fleet infrastructure located in Bahrain. This major escalation comes on the heels of multiple drone attacks that triggered fires and security alerts at American diplomatic outposts across Iraq and Saudi Arabia. Military analysts are closely watching how naval forces in the region will respond to these direct assaults on command centers. As the conflict widens, international shipping corridors and regional stability hang in the balance, creating immense pressure on global diplomatic channels to de-escalate the situation before further infrastructure is targeted.",
+      "source_name": "Telegraph India",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWGxkVVJYRnRDeW1XQ1NCdndPYWE4VFQzOXotX0RDUndaQV9hUVhIcHplR0dvVXRFWVdhU1JoUEtOcDJoRlhicnpqYmEwcllYX0FFZVJPSE11dWJSYktqNV9kNWxiXzcteU5mTDJfUkdhcHlRVlFjUXBCRHgzVDVkQXhzQkxyMF9JUmdYNG5VQWFqdHJpSlNKOWllUmozVnZTMmU5MktmUXZDYmZXeGxXZ3dQTE51OWhYVFRpY0lJSjZ3YWRF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 59,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "U.S. Warns Citizens Not To Travel to Gulf Countries - WSJ",
+      "newsletter_summary": "The United States government has issued travel advisories urging citizens to avoid travel to Gulf nations including the United Arab Emirates, Saudi Arabia, and Qatar. Britain has similarly updated its travel guidance, advising personnel in the UAE to stock up on essential supplies and remain indoors.",
+      "deep_dive_audio_script": "Governments are reacting swiftly to the growing danger across the Middle East. The United States has officially warned its citizens against all non-essential travel to major Gulf destinations, including the United Arab Emirates, Saudi Arabia, and Qatar. Britain has followed suit by tightening its regional advisory. In the UAE, American diplomatic personnel have been explicitly instructed to find secure locations and stock up on essential food and water supplies following recent Iranian strikes. These unprecedented travel restrictions highlight the severe risk posed by ongoing missile and drone exchanges. Millions of expatriates living and working across the Gulf region are now facing heightened uncertainty as embassies urge extreme vigilance and preparedness.",
+      "source_name": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZTlGY21yb3JPSnR0S0E1c0pOdnVDVUVOODNjb2Y4aU5JMHo3Q3dXejI0T1Z6akQ3SUxrQVBqemJZN0FsQ2VwaUpvX2JtQ0JYTkN2d1JjcjBwOFNOdThjdE4yOU8wa3ZxWnVRRnVuRzZfaDBkekJzdHZZTEM4bnd1WkJ3VktsTXhUbTlCbXdZX2pBS3d2NHF0MHF4X2MtZlhfcEQ0eVJCVDZWZzk5bDVDRWRZQ0hjMmY1cWRNc1JaN0dGaWlsaDNFQjRYMzZFZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 60,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "U.S.-Israel strikes on Iran LIVE updates: PM Modi chairs key meeting; safety of Indians in the region on agenda - The Hindu",
+      "newsletter_summary": "Prime Minister Narendra Modi has convened a high-level emergency meeting to assess the safety and security of millions of Indian citizens living in West Asia. The Indian government is urging regional restraint to protect energy security and stability amidst the renewed military attacks.",
+      "deep_dive_audio_script": "Back home, New Delhi is taking immediate steps to safeguard its diaspora. Prime Minister Narendra Modi has chaired a crucial Cabinet committee meeting specifically focused on the safety of millions of Indian nationals currently residing in West Asia. With renewed military strikes threatening regional stability and critical energy supply chains, India has emphasized the urgent need for restraint among all warring parties. Indian embassies across the region have activated 24-hour helplines and issued comprehensive safety advisories. Officials are maintaining round-the-clock coordination with local governments to ensure swift evacuation protocols if the security situation deteriorates further, underscoring New Delhi's deep stake in the geopolitical stability of the Gulf.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNW1RcDdZcWdFR0RwTEtHWU9ydGdXbXJ5Q2ZmN01QZ2ZxVlE2QllpeEp0M1k2U0pGZGM3LUFOWUtjY0t6ZktZLUJuWWM1M3BlUTYyWTllLUU5MmlvOXpPZUhXalJvcDZlME5ZWjN0cnpVMFRxSTVJT19yQWFhNkpCUkRMY0J1NEZkWE16Y1BxX0VvTmJtdDJzejVyNklLNjBPcGxpc1Y3UTlUc1F5SWNDaVlvZFh4cFg1VTVMNjhlX2ZLMG5LbW5hX1lZcE5ZeUE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 61,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Iran fires missiles at Saudi Arabia, Kuwait, Israel; Dubai detects aerial threat - The Indian Express",
+      "newsletter_summary": "Iran has launched ballistic missile barrages targeting Saudi Arabia, Kuwait, and Israel, significantly widening the theatre of conflict. Meanwhile, air defense systems in Dubai successfully detected and tracked incoming aerial threats over the commercial hub.",
+      "deep_dive_audio_script": "The military theater in the Middle East has expanded rapidly as Iran launches a coordinated barrage of missiles toward Saudi Arabia, Kuwait, and Israel. Defense systems across multiple nations have been pushed to their absolute limits as incoming projectiles streak across the skies. In the United Arab Emirates, authorities in Dubai confirmed the detection of active aerial threats, prompting emergency alert protocols across the bustling commercial and financial hub. The involvement of multiple neighboring countries in absorbing and intercepting these strikes signals a dangerous regionalization of the conflict. International leaders are urgently appealing for immediate ceasefires to prevent a catastrophic humanitarian and economic fallout across the entire Gulf corridor.",
+      "source_name": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcU9uMS1tQ2I1ZmFiSHU1cFBHc3R1aGdvUUh5SURjX1BlRnJPMS1pY1hZd2VCODYzUUtZYmhGNklFUU9WV3NKLWVPMk9tUEdvMDlUQXVCbWpfT0FmalRZcVJmRWdfZTBXNklQdGdDMnp1eXd5LWltVXRyN2s4Qk41SzFvMno5Y0FjOGNWUko3TTlpdElYTUJFdXB5MFl3VXZ4dGRJYVVra0NEdGw3bmVVaVFsQzREb19mbnhsYnJlX1cxTThhTXZqVGU4UDHSAdMBQVVfeXFMUEF3c1pfSmUyQk5leTd5bjg1bG5BYVdBaWIzVzY4QkpXLUthNXpoSndwTXAzMlBDcWhzempVM0c4MW1zbU1wVW5UWnFhNjdFNWJ3QmlxVUhXU1c3VUw5ZDhaOGhJS3hQcW1Pb1BHVG5faUJLNkd1cEdKNkVyNU5iTHFHUW5hUy1Uc3c3UjM3bmd6MUJoNGpYU3ctZUx3WUFmaFY4SWUwZC1iel9YWm5Cakp5TkZSbU1fRDRzYnl1VExpazAwTUpZYUhoUXBmQkdXYzlHMA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 62,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "'Impermeable' by design. Inside Pickaxe Mountain, the Iran nuclear site the US may hit next | HT Explainers - Hindustan Times",
+      "newsletter_summary": "Strategic military discussions are centering on Pickaxe Mountain, a heavily fortified underground Iranian nuclear facility. Built deep within rock formations, the site presents significant operational challenges for conventional bunker-buster munitions.",
+      "deep_dive_audio_script": "As military planners evaluate potential targets in the ongoing confrontation, attention has focused heavily on Pickaxe Mountain. Widely described as impermeable by design, this heavily fortified Iranian nuclear facility is burrowed deep inside mountain rock formations. Defense experts note that the site's extreme subterranean depth poses a massive technical challenge even for the largest American bunker-buster bombs. Reports indicate that the location has undergone continuous reinforcement to withstand heavy aerial bombardment. Any potential military action against Pickaxe Mountain would require specialized tactical planning and unprecedented ordnance deployment, making it one of the most closely watched strategic variables in the entire regional conflict.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQX3o2MUh3WXVhT3h6NGQ5MjV1NlZhcEdmaDVIZFRwVTVmU0hzalZzaS0xOW83Q0tVV1o0dC1XcTdYV3BsWFJIZzNzWXhDUmNMWnhXdkZUb3ZNcHdOdl8yYnE3aEpndktmUU96VThOZ28wdFF6ODEyU3VpWmZOc2I0M0E0TGNNdGk3N0ZlSWl5SXdlM3hBV242Ykk5VXJyd3l6REQyaUhNVU5ySmJoRWdTQmJlRDFDUC1ZMzhHaWdWUEU1ZzlrZEVraDVKN3MyWFBsTl9ZNHVJUkVYcndrdFBzb0JIZUI2M2U0Nm56MVRYbXdTanBYUUVVUWp5bjFJUjBZT1VMUm5tUmZpUzBEX09LRVF2Y3laMVcyVnB5c1hLRVc3QdIBpwJBVV95cUxOdDJEaFpJYWRpUUpKNkFWUlRkdXZQazBMbnZwRWN6UFZLNE1vRElqYk9ncDZ2SzNLT0ZQV0VWY05CTlVvdTlXZ04zYkhTU2hRd3E5bXNlLXlhR2ptWHB5RzRzajFnX3NPVHZDbzEzOHJxSkxuRlZld195QkRFSnhVaWk0eGR3cGhCcU1TSTNRRWYwWE1tZDNwMllqbkhXUXczU2ZiNUVyWWZqNEREVG5lZS10Vzh5LXlUSlJwOTFXcGI1NkFCZGVkRkJHNXNPNnJkWUxJU2tldzVreVVJQUtwWWNwdTI1ZjJyMEpWSUgtdTZiX0NYaWtMNV9XOVVqTnJ6NVRuRlNfeWVEMDVTTWF3QUdqamYyc25kQ1lrUGV3NUszY3N3Ylpv?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 14
+  "new_stories_count": 25
 }
