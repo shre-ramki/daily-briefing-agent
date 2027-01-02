@@ -1,0 +1,263 @@
+{
+  "date_iso": "2027-01-02",
+  "date_label": "January 02, 2027",
+  "edition_tagline": "Morning updates: Escalating US-Israel strikes on Iran, robust domestic GST collections, global policy shifts, and regional developments.",
+  "master_briefing_script": "Good morning and welcome to your January second briefing. We start with the major geopolitical flashpoint as US and Israeli forces launch heavy missile, aerial, and drone attacks against Iran, drawing strong regional reactions and sharp oil price movements. In domestic news, gross Goods and Services Tax collections surged twenty-four percent year-on-year in December to reach two lakh sixteen thousand crore rupees, highlighting robust economic activity across India. Meanwhile, the Reserve Bank of India announced plans to issue upgraded ten and twenty rupee notes featuring enhanced security features alongside varnished one hundred rupee notes. Turning to infrastructure, the first stretch of the Mumbai-Ahmedabad bullet train project is officially slated to open to the public in the second half of this year. In political developments, experts suggest that Samajwadi Party and Congress still need an alliance despite recent seat-sharing friction ahead of upcoming state polls. In weather updates, the India Meteorological Department forecasts heavy snowfall across Jammu and Kashmir and Himachal Pradesh by January third, while Delhi experiences chilly conditions with an air quality index touching two hundred eighty-one. Internationally, Donald Trump defended recent airstrikes in Cuba involving thirty-two precision-guided bombs, while the United Kingdom enacted a groundbreaking generational tobacco sales ban preventing anyone born after two thousand and eight from buying cigarettes. Finally, the United States announced it will distribute nearly four hundred seventy-five million dollars in seized Iranian cryptocurrency to terrorism victims and military families.\n\nGood morning. We begin with a tragic incident in Canada, where an Indian-origin nurse named Neeraj Datta was stabbed to death on duty at the Ottawa Hospital. The accused, Michael Lavergne, possessed a long criminal history and was flagged as a significant threat, triggering renewed international calls for stronger healthcare worker safety measures. Moving to global technology developments, China has dismissed America's latest chip export controls, even as geopolitical tensions remain high over semiconductor manufacturing restrictions and strategic market dominance. Finally, investigative reports reveal that a significant majority of engines powering Russian jet-powered drones are manufactured in China. These components, including Telefly engines, are reportedly being exported under classifications like snow-clearing equipment to sustain ongoing military operations in Ukraine.",
+  "stories": [
+    {
+      "id": 1,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets' - The Hindu",
+      "newsletter_summary": "United States and Israeli forces have launched extensive missile, aerial, and drone strikes against Iran following escalating regional tensions. President Donald Trump confirmed the military action, while Iranian revolutionary guards vowed to retaliate against allied military assets.",
+      "deep_dive_audio_script": "Good morning listeners. We begin with a major escalation in the Middle East as United States and Israeli forces carry out coordinated missile, aerial, and drone attacks against strategic locations in Iran. President Donald Trump confirmed the military action, stating the strikes were necessary to counter regional threats. Meanwhile, Iranian officials and revolutionary guards have responded strongly, declaring their intention to target American and Israeli assets across the region. This sudden military flare-up has immediately rattled global energy markets, causing oil prices to post their biggest annual gain in five years as traders brace for prolonged instability. Analysts are closely watching diplomatic channels to see if regional actors can de-escalate the situation before further military exchanges occur.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNW1RcDdZcWdFR0RwTEtHWU9ydGdXbXJ5Q2ZmN01QZ2ZxVlE2QllpeEp0M1k2U0pGZGM3LUFOWUtjY0t6ZktZLUJuWWM1M3BlUTYyWTllLUU5MmlvOXpPZUhXalJvcDZlME5ZWjN0cnpVMFRxSTVJT19yWWFhNkpCUkRMY0J1NEZkWE16Y1BxX0VvTmJtdDJzejVyNklLNjBPcGxpc1Y3UTlUc1F5SWNDaVlvZFh4cFg1VTVMNjhlX2ZLMG5LbW5hX1lZcE5ZeUHSAdYBQVVfeXFMTTVJS0paRV9yUFI4c1RWdld5RVdXeHdGSkR0VDNIemItTDNoWG4zVGVMSkJsbHBkVzJ2eEkyVzIzV0p3NnhhTk05Y2NSZ2lTUklrMHkyV0NrWTgwdHpUVlYwV2tmdnJKellRUUJUOXk4UTQtU0c3RVdZMVJWbHJGSnVEMWxMSC0tZkh3M0J1R2xVOU00ZnExbE04NF9wbkhtMWVVeS1wYTVLaWNXaER3RlNSaUJTalhYdEtwOUlEbUVKd1N5TklNNlM5enVkMFIxeHF1dmRxUQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Kashmir's locals become lifeline for tourists stranded in snowfall - BBC",
+      "newsletter_summary": "Heavy snowfall and subsequent avalanches across parts of Kashmir have left numerous tourists stranded in remote areas. Local residents have stepped up as emergency lifelines, providing essential shelter, food, and rescue assistance while authorities manage hazardous conditions.",
+      "deep_dive_audio_script": "Moving to domestic news from the northern mountains, local residents in Kashmir have emerged as a crucial lifeline for tourists stranded by heavy winter snowfall and sudden avalanches. With roads blocked and communication lines disrupted in several tourist pockets, villagers have opened their homes, providing warm shelter, hot meals, and immediate local rescue support to visitors caught off guard by the severe weather. Disaster response teams are working around the clock to clear snow-bound routes and locate individuals affected by slides in upper reaches. The selfless response from local communities has averted a major humanitarian crisis as rescue operations continue across vulnerable districts.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Fd0RSTngzbWNfcVUybUxDUnJONm9rVWtLS2plSGN1ZzlfWlpUbFJtaHZXOUpDSlVVeWlielFzeEtNeFRWSWJMa0ptWUhsY0tfN2xXLThWXzN1TGs?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Donald Trump says Iran strikes not imminent as Tehran seeks regional talks - Arab News",
+      "newsletter_summary": "Following initial airstrikes, President Donald Trump clarified that further massive strikes on Iran are not immediately imminent as Tehran signals willingness for regional talks. Meanwhile, global markets continue to monitor diplomatic maneuvers closely.",
+      "deep_dive_audio_script": "In diplomatic developments surrounding the Middle East crisis, United States President Donald Trump has indicated that additional imminent military strikes against Iran are currently on hold. This comes as diplomatic channels reveal that Tehran is exploring potential regional talks to ease mounting tensions. Market analysts note that while immediate fears of all-out war have slightly tempered, global crude prices remain highly volatile following the largest annual gains seen in five years. Defense officials and international mediators are closely evaluating whether these exploratory talks can yield a lasting ceasefire or if further escalations remain inevitable.",
+      "source_name": "Arab News",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQblZjZVBNWUl1SGNTWFdmQ2J6ZHI3VDhMRURmWEtkanJCTkNQeG40QmZobDUzcG40eUkwN1I2dVJYZmJkUTEzUEZwMjVFXzdmbDc3cEEwU1RFQ1Ayc2E4VExCQ0lLZ0JiRkhONnc1bkZzOVdoVEZ2c3o3VU5iekRNRG1HTE4tMV91U042N2NaOFlKaTB2blhuOXJVN1JjR3lueHd0Q0lDMmpRdFI3UFRlWG00RlFIZ1ZzTnVR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "SP, Congress need each other despite seat-sharing differences: Experts - The New Indian Express",
+      "newsletter_summary": "Political analysts indicate that the Samajwadi Party and Congress must iron out ongoing seat-sharing disputes in Uttar Pradesh. Experts emphasize that mutual cooperation remains essential for both parties to mount a formidable challenge in upcoming state polls.",
+      "deep_dive_audio_script": "Shifting to state politics ahead of crucial upcoming elections, political experts suggest that the Samajwadi Party and the Congress party must resolve their seat-sharing disagreements to maintain electoral viability. Recent friction over seat allocations has sparked intense debate among regional leaders. However, strategists maintain that neither party can effectively counter the ruling dispensation without a cohesive alliance in key constituencies across Uttar Pradesh. Discussions between senior party leadership are expected to resume shortly as both sides try to balance individual political ambitions with broader coalition requirements.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb1dYSDVmWGJGVjAyLU5IX2d4WE9HOWduSk5QRzMwVUhPc24tLW45SjJTNDRrYjZTWFd2UzBWYlZNdEVlUFgyOExLa01sMWNlSDlJTVFzYklBVnp4NFFlc1plVExwZ2daLUFscWhXdi1wblpJN1JiY2tlTmJzNzgtR09wQXdlbDVSdktBWjdhWGd1aDA4djRKTndtN1RCSktEZHctaEJwajY1Y0lBLW9kUk9rZHUwTy1EdFg4TVJYNHZOVW1OS1YwQmtxbnBQUlXSAdwBQVVfeXFMUG9lcmRjRXJQS2VRYmc4cjd2Q19MM0hreEE0RmRYVkh5WmJza0RFYXlpUi1QR0R4Tm1tX2VFTEpQNGFDR2F0SHdQRnBOd0Z0WXoxa0xma2dQVTRaLTFTOXhodzNUVVhKUW1SM0tWVUFqcGU4czVtcEhPT3JMNkNrOFZiRm9iX2dRR2x4MWd0c1lfUWlqbm5ZYTBkZnBjaVhrSGUxYWZFX0NENXY4LV9vcnBFOGMxZWctbXdMMHozREJRQ0laNlRnZ1ZKSFVsLUdrdGhITHY0RWRqMWtNZg?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Trump hikes tariffs on Canadian cars to 35%, Mark Carney calls move unjustified - India Today",
+      "newsletter_summary": "United States President Donald Trump has raised tariffs on Canadian automotive imports to thirty-five percent. Canadian officials, including Mark Carney, strongly criticized the trade measure as entirely unjustified and disruptive to cross-border supply chains.",
+      "deep_dive_audio_script": "In international trade news, United States President Donald Trump has escalated trade tensions by increasing tariffs on Canadian automobile imports to thirty-five percent. The sweeping protectionist move has drawn sharp condemnation from Canadian leaders, with Mark Carney labeling the decision completely unjustified and damaging to integrated North American automotive manufacturing. Industry experts warn that the steep levy will drive up vehicle prices for consumers and force automakers to quickly restructure their cross-border supply chains. Ottawa is currently weighing appropriate countermeasures in response to the unexpected tariff hike.",
+      "source_name": "India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMXZyc3VCMWJ1NjZCRG1ZdmtjYURWQ0VjWERFaXRIVHN5TDFwOW9UTXdsZmlucF9UVTJoYkU0U2NPLWNJMjYwc1Fxb25IOUR0Sm85MXhnUC1aWHE4aGUxSWI3SHRBR2hxOE9JMF9HUFVTcy1iMUQ1cnM2RmJ1WXhsaUE4X0RjcWpTa2R1bXhXWlU4M2JRT2ZOVDVLcVNVMHdoZHg2ejRyb05XR3pVclMxVkxlME93cmVtX2V4bzd3TzAxV2prUmZB0gHMAUFVX3lxTE1UeWl6Y1ktdmJUNkFrNFJ3ZjBqdGJ6QUY5cTZ3T0hySnh1ZmlXc2JOSDdkSUo4b196a3ljejZYUVZVQkxfOUVxaUFnWlo3R0N4dk9NSTA2YVg0T0c1MGxndmlWNGxsUkphLTFTR1Z3SWNoMnZYWFl0S2FvLXNyZ1FFbU5yeTl1dXoxMDEyenhiRW41MFhLNWRnNnlXeENxcDI1U1FUcnF6UkNWY1N2MGxvMjc5ZVM3NU1WcEQwbEhTMDVFZGw2VHgtTDl6ZQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Sheikh Hasina blames Muhammad Yunus, Bangladesh PM Tarique Rahman for 'turmoil' - The Times of India",
+      "newsletter_summary": "Former Bangladesh Prime Minister Sheikh Hasina has publicly blamed Muhammad Yunus and Prime Minister Tarique Rahman for ongoing national turmoil. The remarks come amid ongoing legal and political debates regarding her future status and potential extradition.",
+      "deep_dive_audio_script": "Turning to international affairs, former Bangladesh Prime Minister Sheikh Hasina has issued a sharp statement blaming interim leader Muhammad Yunus and current Prime Minister Tarique Rahman for the political turmoil gripping the nation. Her comments add fuel to an already volatile domestic situation, which involves ongoing debates over judicial accountability and potential extradition requests. Political observers note that tensions remain exceptionally high as the current administration attempts to stabilize governance following last year's historic uprising. The diplomatic and legal wrangling over Hasina's status continues to influence bilateral relations across the region.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMFZCdW1CdVYzUWpPeURKdjZycEEya0FveERRVTFzMmpFbi1DbjJuV25ZbHF6blkzT3NrU056NjZqY2lTMk5CVWh3NEw5dUxqb1lsd1NZQkpPeFpmR2N4VGJhQ1VJTXZnd09xSm4tSE1rTWxoamo5UFhoQzYzQzRhVkx5UzliU3publVQdldhVVpNMVlCdU91MEVnREdRMWhEM2JnVXZDY2ZOTXgyMERza0tGSHRYLXRFZ3VpMkcyblV5c3pVTlZkbTBHSF9qbXZFQUtHelFjSDhaMGNabFROTlVPWWswdHVFZFFZ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "Mumbai-Ahmedabad bullet train project first stretch to be opened for public in 2027 second half - The Hindu",
+      "newsletter_summary": "India's ambitious Mumbai-Ahmedabad high-speed rail project is on track to open its first operational stretch to the public in the second half of 2027. Railway authorities highlighted competitive per-kilometer construction costs compared to international equivalents.",
+      "deep_dive_audio_script": "In major infrastructure news, India's first high-speed bullet train corridor connecting Mumbai and Ahmedabad is officially scheduled to open its inaugural operational stretch to the public in the second half of this year. Railway Minister Ashwini Vaishnaw highlighted that the project's construction cost stands at a highly competitive three hundred ninety-nine crore rupees per kilometer, outperforming similar high-speed rail developments in Indonesia and South Korea. Testing phases for the state-of-the-art train sets are currently underway, marking a massive milestone for India's modern transportation network. Commuters can look forward to significantly reduced travel times between the two economic hubs once commercial operations begin.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY2tHck1hN3d1N0NSWjktel9ULWtvOXRVTDdpSjlFNDJKWGpBcExIYjI2X2FITXhPcmEwZ0RnMGQ2NmRreDJKeTgycTdfLXpaLWhLT2xPcHVJV0x0UGp0QVZDdVgwZ25NTncyaEE2SGFNQzJMR18xWjI4aHJPbEpNSW5vY1Z4UDhXeUVhMnNsWmZ6VnlxNzliMmpoSWlZMmpfazZOenU0akJ5TTRzOEdTbS1RZXl6Z0U5Xy0wLTBJZWtUZzhySHRudzQyZ1g0VFRhaWg0OWg3THktX25lbVJybEd6Wmp6am1hWlHSAfABQVVfeXFMTTRzeV8xSVlUem9aNkhjODFoTDNKQXZDWGxVcGlaZzdrVU90YXdDMDNRbGp6MHJEOUdoa01Ceno5M1FXSVhleHVrd0FDTHd3S0lOOHBtZnJMcXBwaUoxaEx6MTZXMXZSVWJDeUR5OFNPT1JjTUlMLXZEdS05eGRtVThYLTA4NWlHSGNra2pHVl81Y3dQaWJVUmlzZlJ6Rk5JVndWQS05eVEwUXoxQ25veEhkNHpQVjQ1MktVMGlTeTJhMkNzVzB6dndaYnVmcmxJVzZoS0s2Tkl3b2pPUFhHZnJwWHdtSE9LV05XZWVDVnFF?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "J&K, Himachal Pradesh likely to receive heavy snowfall on January 3, temperature to rise in NCT Delhi: IMD | India News - Hindustan Times",
+      "newsletter_summary": "The India Meteorological Department has forecasted heavy snowfall across Jammu and Kashmir and Himachal Pradesh starting January 3. Meanwhile, NCT Delhi experienced a chilly morning with an air quality index reaching two hundred eighty-one.",
+      "deep_dive_audio_script": "Turning to weather updates across northern India, the India Meteorological Department has issued warnings for heavy snowfall across Jammu and Kashmir and Himachal Pradesh by January third, driven by incoming western disturbances. In contrast, temperatures in the national capital of Delhi are expected to rise slightly, though residents started the year with a chilly morning recording a low of six point four degrees Celsius. Meanwhile, Delhi's air quality worsened into the poor category, with the overall air quality index hitting two hundred eighty-one. Civic authorities and disaster management teams remain on alert as hill chill continues to impact the northern plains.",
+      "source_name": "Hindustan Times",
+      "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYW1tN0RsdTkwUTFUQ2NHdi1uaVdEOUE3SEJOanU1VUd1YUJwSl9pUkY5T3R0ZWp0bVdmQnd0ci1vR1hhNXFHMzdsT3V1N3oxXzJOTi1ELVNxWGk4SEszcURNRjBndC00MEpTU1R2MVFEOGZQa3JrZnpEd3ZDUzZ4N2tUOW9uVWt5VkdzRnFjbTU0aVVVZ1dmZ0ZmTHh1b3pwWm9YamxYMGpNOXdwMF9reVlucms0SEEyOFdXME5WaC1jTmw4QVhCQXpzQUVwa3RvOXg3b2ZLbzlIdVVFVXRyZzByR1V1Y1FTc2oxVkh5MFF5MFRNalh1RzJ3MU5vSHRUdm9zSG1WV182MUln0gGSAkFVX3lxTFBVLUlwcjgtdnZLeUVsZTNkQXJuM1BuR25KNVkxLWdWWmFXblZBREgwOFdwTFViYWxXY3pDdUFjazlqck1lZmZ1eFRsLUVuZlIxU00tc0YzRXR1WVBSOVhrdFA5ZEI2cFhmX3FlMUtEZFUtbDc2VTFxOXFCWkxDRVZBV3QwbjgxbGw3QXdzZks5d3RoRVAwUUFFbjR0M2lFaHRLY2FfeXp5U3AyZTVPRHhCeF9mV0RZY1VpUUgwMVU2MTJ0ak1JbE1xWUVRU1MtNXRZLU44R1RKNEwwQjFWUkE2MTE2SXpkNnN6OTMxNUtKMFk4NUVnYWduMHhyaGx4WXk2Umo5UWJOZkZQa19obF81MlE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Delimitation Commission asks Speakers to nominate associate members - The Hindu",
+      "newsletter_summary": "The Delimitation Commission has formally requested legislative Speakers to nominate associate members to assist with upcoming constituency redrawing processes. The move initiates a crucial phase of administrative planning across various legislative bodies.",
+      "deep_dive_audio_script": "In political administrative news, the Delimitation Commission has officially commenced its rollout by asking Lok Sabha and state assembly speakers to nominate associate members. This panel will play a vital role in redrawing parliamentary and assembly constituencies to ensure equal voter representation. Legal experts and opposition leaders have urged transparency throughout the process, emphasizing the need for public consultations on the final reports. As the commission gathers momentum, political parties are preparing their representatives to safeguard regional interests during the upcoming boundary adjustments.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTEpna1dsdkx5dll3anc4VUI4aTJmS2RoWHIyRm8zSEFRekdROEZaaXNia2k4TXBuN0tLa19BYjE1ZE4tVFJ5c3hPU3Z6cVZBcEJnZUEwRmZ0Q2VOUDF4MkQ3OWZweFRUcHNIRTFJUGNGVWxJRmEyS1ktZllHcWFRUk4tMmJoSHJXN2xmSlNwT1h2VDZUY0ZzYUExWUROVGl2ODBWbHhud0VGc0xQeXNvWTUxUUN1a1FrWnlLRjVBYlVtdlMtQUxwSjlhRjNLQ1BoV0lBa3Nlc3cxMm92X1R2bVFMcGtjYWVxanMyRS1veU9SNXhPU3fSAfwBQVVfeXFMUHlyX1NxMXdmR3dhQk1nTkFnSVFaSnlSQzJXM25lOTlkVjVYdmZheU90RXZGSHdFaXdmQlZIUVFaaXVVVFdFeXVFaEhXdXlWaVRPZEdMU2ZOVmhhNU1LRUl4OTFvdS1KS1BrQ3JuaTMtZ3h3VzhKWkp2Q2pSYUFzaTg5UC1rZFpYSGNJZER0Qy1KRU8yZVZUN1FlS1NWZEtMYVBSd3AyZV9fT1c5c2pCVENEMjJCZmY1UjJHaXlnVzNMTWpYeVFBS3hSZkFwSjQwWGlWSVVlU0hXQXFCaHczVWRsVFVuLUxVNE52ZGZ0TWRLb2s4a08ycFdMRWJT?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "\"Dropped 32 Precision-Guided Bombs\": Donald Trump On Cuba Airstrikes - NDTV",
+      "newsletter_summary": "United States President Donald Trump confirmed that military forces recently dropped thirty-two precision-guided bombs during airstrikes targeting military infrastructure in Cuba. The strikes have drawn mixed international reactions and diplomatic scrutiny at the United Nations.",
+      "deep_dive_audio_script": "In international security updates, United States President Donald Trump has provided stark details regarding recent airstrikes in Cuba, confirming that thirty-two precision-guided bombs were deployed against specific military installations. The military action has sparked significant international debate, with allies and adversaries alike discussing the implications at United Nations forums. While Washington defended the operation as necessary to counter perceived security threats, international legal experts continue to debate whether the strikes crossed established boundaries under international law. Further briefings from defense chiefs are expected later today.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNUl4dHRQWEhpNlZ2X1cxWnk1ZGFzUVFNVjNNNF9rNHE4eDIzUHhlN0lrWnlPNUdSNkxLRVlNWGI3TmQyekRBSVQ1bG9rQjZCY2Z5Mkd6cGxXRlpYN2l0WHR2QldMM2c0dmNDRGJPM3ZxR3dZX1hqb1p2TmtxTDh2SXpMUFI1SmNwVnVWRmlTUVFyTFp6SWhndW9WYXFYc1RXdGN6UTByeUtQcGJfVC1FVkk3UHNXY2RFd25BZHI2Y2hMZjZUYU5NeGdMaE1pRUR2SlZj?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 11,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump Bombed Cuba Over \"Powerful\" Weapons. They Cost Rs 6,000 On Amazon - NDTV",
+      "newsletter_summary": "Reports have emerged questioning the military justification for recent US airstrikes in Cuba, which were purportedly launched against advanced weapon systems. Critics and analysts noted that the targeted drones were commercially available items costing around six thousand rupees.",
+      "deep_dive_audio_script": "In a bizarre twist to ongoing geopolitical tensions, reports surrounding the recent United States airstrikes in Cuba have revealed stark discrepancies regarding the targeted equipment. While Washington justified the military action by citing powerful enemy weapon programs, subsequent analysis and intelligence disclosures indicated that the targeted drone facilities housed commercial devices comparable to consumer items costing roughly six thousand rupees on platforms like Amazon. The revelations have intensified scrutiny from international observers and press corps, who are pressing intelligence chiefs to provide more rigorous justifications for the military strikes.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnpMeThyb0M1ZHQ4SEhJTTc1eGY3djFBWVVBU0sxZTRsU2dMNklpSG1jWlFOUHlJSWh4X0FrcEFyeWtWQ0oxRUpzSktCaDF5Q0pINl9hYzQzZTBRYkRRdkZtMjJldnU1X2Zoa0RTSWlzLXNrbFNGWVUwaU1IRWxCV2lrMzlRTDYtRl9ZZzNPR2VhQ2lqblBaVkRvYlp0UllTZzJXdGE2alhoRC1WWkF5b1BKVEg0NU3SAb8BQVVfeXFMTW1kRzRvclVndnk3UWlTSDB0V3JrUWQtcW1FSmhsNHNpUUtSekg4T2NvWWwwMDRtNS11VElKLS1Cck41TktJZldSZndTSjlkcUF4RGRMazBQbnRXMkI1d0xoX3Z6c0lMbmZFSVcwb1JBYnVSS0xLOGpUaFJpYzFGSUxyS0ZxcjBac1p2TjhvTG5SZ1JJdmNaQjBQMzNYd19nZzRsa2JLVHotWERvcWY3NE9lUHRaclNubjRMSlRuVE0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 12,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Photos: World welcomes 2027 with fireworks, music and tradition - Al Jazeera",
+      "newsletter_summary": "Cities across the globe welcomed the arrival of the year 2027 with spectacular fireworks displays, cultural music, and traditional celebrations. Major metropolitan areas hosted large public gatherings to mark the transition safely.",
+      "deep_dive_audio_script": "Turning to cultural highlights, communities worldwide joyfully welcomed the arrival of twenty twenty-seven with magnificent fireworks displays, traditional music, and festive gatherings. From major landmarks in Asia and Europe to celebrations across the Americas, millions of people took to the streets to ring in the new year. Local authorities reported peaceful public events in most major cities, allowing families and friends to enjoy traditional countdowns and cultural performances. These celebrations offered a moment of shared optimism and global festivity as the world transitions into the new year.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMG9Pc3N4NHNFVG5CSkxhcmtGS0FndGhKdVh4bU5KV0QtX1pONWljVmIyUEJQQ1h6a2h4NWxRVFZsZWVYSk9iZ1h3aDd4QWhSWGZIYi1QV1l5TVlkMGo1ZUhyMkFxUUVmTm43VlNGTlNOakFQMFpLem5YN0tEMU9IZERkWDFlYk9HTWJ5TVRDVXFac0pwbTZnQlFZeHBBYXEyOGNxOEdSc9IBrAFBVV95cUxONm5KZ0ZiRjJxTkVaWWNxUFBXTkNWS2swZVpKSW9xUzVXMUd6dUFNdF9kUWJjVENDNTZhWExzM08zWlViNGtadVNUa1kxenhVSVNXRThSZDZydXNlYXpXZ1JaaHlDS2J4bDRCYmU0TmU3OGl5UUJNSHdROXBTcmJNT3BZWVdfUmJvQnFUTzZpRkN2ZnFhVUZDejBQdHM2SUNqUlZTdzBoSzQ3bk1q?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 13,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features - The Hindu",
+      "newsletter_summary": "The Reserve Bank of India has announced plans to release new ten and twenty rupee banknotes equipped with enhanced security features. Additionally, the central bank will introduce varnished one hundred rupee notes to improve durability against moisture and dirt.",
+      "deep_dive_audio_script": "In banking and financial updates, the Reserve Bank of India has announced the upcoming issuance of ten and twenty rupee denomination banknotes featuring advanced security upgrades to prevent counterfeiting. Alongside these lower-denomination notes, the central bank will also introduce specially varnished one hundred rupee notes designed to protect currency against dirt, moisture, and extreme weather wear-and-tear. These new banknotes will circulate alongside existing currency currently in use. The initiative aims to enhance the overall lifespan and security of cash in everyday retail circulation across the country.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUt5dE8tSU8yV1dRdWh2ODk2ek9MRVRPbGdDRE5PM09jbkZCcTVFM0piOTdlTzdWeElIQ0s4X01FUTB1Z2puQTVLamhXaGVaODU2OUhYTDdaQktQVkNFdmwxZXAxZ2R2ZWlVX0VobUs2UGQ5S0gyMktYdDVxeDBlYl9LLXZBRzBHUmltNHpkVDZNcU16VDBfVVQ5U2UzU1FmeFJveGJzVnNmZ2VMY0hMbk12S2RBMXRiTGdvNnJyYkxSeWhhekd1NWdsWUNzN0Z50gHXAUFVX3lxTE9kT24yQ1J0ZU5KU2NONmhxSTh6V0o3SVByRVhJNWxaWWdiTnhvenVDb3VyTjVQaGVNU0NLa2ptLWpVcXUybndLNTEwRTZWOVFPSm5UaGFUWGVnWU5RTU1SY2dwN2tjcEJiRlo0NU9vby0zcHlEblNvT0E1dzRVNE03N1BXd0FHOF9HTk1ieUxvbXhuS2VVODlrbkNJb055ZDJpbzk5Ul9EM09kdUF6bW1OYnpNaklLVTVsQVhyOUNIaWJJRFNpcm9tbW1FV0NoeDl6S1NPNWo0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 14,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Cupid, TFCI, Baazar Style: The Curious Case Of A 32-Year-Old Investor Linking Stocks That Tumbled Up To 48% - NDTV Profit",
+      "newsletter_summary": "Financial markets are tracking unusual trading patterns linking stocks such as Cupid, TFCI, and Baazar Style, which have experienced sharp corrections of up to forty-eight percent. Analysts are examining market exposure tied to young retail investor portfolios.",
+      "deep_dive_audio_script": "In market trends and equity analysis, investors are closely examining a curious phenomenon connecting several small-cap stocks including Cupid, TFCI, and Baazar Style, which have experienced sharp downturns of up to forty-eight percent. Market researchers are analyzing trading volumes and ownership patterns tied to retail portfolios as regulatory authorities monitor unusual volatility in these counters. Experts advise retail investors to exercise caution and maintain diversified holdings while navigating turbulent corrections in high-beta small-cap segments.",
+      "source_name": "NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa2RvVmZkSnk2Y0tsVnFUbzVaOTA0a2d4Ry1iWGVCSi1qVTg5M0ZjX0QtV1BQZmdZRmN3bGRYaktGTEhHdjh6LU13bU1HcEhfSGVLVzYwTjVQbnNwYmtvTXlaX1pWSDh4UlNCQU1ESGNxbTRSeklBOFdKd2FSZFpBeGxmVVpFODdjWmZCVEd2NFkyOUdDa3RaLWR5S2pTUER5NXVBZ0pPNm1sUUgyZUtCY2hmcUFYeWtwMG5UUEJ4VXh3bGxaMEhv0gHPAUFVX3lxTE8zVV9CWFM5MmhfMlJyLUp0YW1kWWpJalU1OGZCQ3k1RF9fNkdyZWpJXzNGaWJCOGl5dVctUjBZU2VTWnVFcy16dm40SGEwdW9oRVBTbkhINVdoMG83YVVTdDg5Zlc3MWI2ak9rVWtKQnpESl9kcDQ0dDR4RWpOaVpuZHRGV2NBYkc5cTJyTWZNQkZGMHZBR2ppSUZIMUxwdW1KNDNSQnFDREtROFpET3U1cDZQekFUSkNsZGp3NUxzcHBRVmFmVkhlT1lFUUROOA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 15,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Gross GST collections grew 24% to ₹2.16 lakh crore in December - The Hindu",
+      "newsletter_summary": "India's gross Goods and Services Tax collections grew by twenty-four percent year-on-year in December, totaling two lakh sixteen thousand crore rupees. This marks the third consecutive month of over twenty percent revenue growth.",
+      "deep_dive_audio_script": "Turning to the domestic economy, India's gross Goods and Services Tax collections registered an impressive twenty-four percent growth in December, crossing the milestone of two lakh sixteen thousand crore rupees. This marks the third consecutive month where tax collections have expanded by over twenty percent, reflecting buoyant domestic consumption and steady industrial activity. Strong revenue figures from major states like Gujarat outpaced national averages, signaling robust economic health as the fiscal year progresses toward its final quarter.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWFJvTVh5dHY5NEJqbzdVUU5SODdlUkZIeWIwSEZ6dEFtdlo0cUExZFVrSGgxc1JhM3cwOHhxREdYSkpwWDR3YmdZb1VmZ250WjdOcUhEUW01aUNfa21mUTJVVkxWTWc4N3ZIUHlrWnZwLWFrQWtqTnpYa1dMZWhQaC1mU2ZMVmRsZEtDZExEeE9EdGNoS1HSAZwBQVVfeXFMTjBBTDE3ZG5WcW93NXpKbjlsM1RZV1pmN1pfWG5mTVo5d3dYVU95RzdWd2FzeHZNLTB5UUp6My1oMTRIbXNFMERtTmFMNjVLOW52VG5ILURJSmttb3lkaVcyejVBVWFvR2JZaXZLU19sV251OS1sMU4tWkdsQmxvV2dmc2FoRTA5bXZNdnZqSC1vOF8wZ3dFOFRycDdw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 16,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "Gold Rate Today January 1: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
+      "newsletter_summary": "Retail gold and silver prices across major Indian cities faced crucial market adjustments at the start of the year. Investors are closely monitoring precious metal trends as markets await recovery following a volatile previous year.",
+      "deep_dive_audio_script": "In commodities market updates, retail gold and silver prices across major metropolitan centers including Delhi, Mumbai, Chennai, and Bengaluru experienced notable trading activity on the first day of the year. Precious metal investors are closely evaluating market trends as gold and silver face crucial economic directions following a bruising prior year marked by high volatility. Analysts suggest that domestic retail demand remains steady as buyers assess safe-haven asset allocations for the upcoming months.",
+      "source_name": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRXZDd1hUWUJ1b0xpWUdfcnFzQ3pCd1p1VWRMVXhwdXNfN1BYbTJxR01LS0l6S05TQTFRakRrRC1fbUdXSHp0N1lGeUZUTUtSdGpub0k2dU40MXpfd05xX25QU1Q4MGZabTJ0Z01CYWRkdGo0NHc3VVk4Zlk2ODE0WDZkRy1tX3A2WEk5QkNXcXRNcnFGVkNKSFJJT240MXBhX2NtT2FFQUE4dnJVc01tcmZxVzlxRk1sb0o3RXNqYXRwem1kM3Raa3JJUGswMHk5TVhCRXMwNjFpUWFheFFrT3NTX0l4X1N6eWVsQlRQek9CRS1rdE44X081RkJ2cVA5cVpPb1hqOHZKTEJRUlA3M2I2Y9IBmgJBVV95cUxPUTJIaWVQaVpOak5ndzZLVHVacGdpb0RKdXVXcDMwdzVmcWZMSjdHRUotOHY0VTgwMm5GTHo3eGdFblJ5dm5Db19aTXlSV29ORXJ5THFOd0ZtMzFqdDRvVHBDeVNKSlY5UDJHQ0toMkRpaDR5U2N1ejZOdHZ0NGR3aC04U29ja3NMZEpvZGNSWVNlSGRjcGxoSzd5YkpzYm1QVkRfS1VtVDNRLXVjdUlMQzREQURWZ3VQcEhqN2FhQjF5TlhKaTQ2VnYwOVBjZnZHMjZMa0VWQUhkSVRxMFJ3UlRZYUJ4OGt1QmZfQnV4YkdOWWhWWjRpdmtzSHVQZlhtdDNXeWc4dUxHd3o1Z3lGdzFDdGU3RlRseVE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 17,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Chinese car ban: Beijing warns US of retaliatory measures - The Times of India",
+      "newsletter_summary": "The Chinese government has warned the United States of firm retaliatory measures following the signing of new legislation banning Chinese vehicles from the American market. Beijing condemned the protectionist trade policy as discriminatory.",
+      "deep_dive_audio_script": "In international trade tensions, Beijing has issued a stern warning to Washington, promising strong retaliatory measures following the signing of new United States legislation banning Chinese automobiles from the American market. Chinese trade ministry officials condemned the protectionist ban as an unfair and discriminatory practice that violates international market principles. Industry analysts warn that this escalation could trigger broader retaliatory tariffs affecting technology, manufacturing, and supply chains between the two economic superpowers.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM1VrOThWYXBHenNyMkhMVDlXLUFMQzZsMDREZ0k5cFRWM3B4a3RDbUZpeDZ3Z2V3UHFBLXZXWTJCZkp4MXBxUmU0RUVNVnY3c2FqRVJZNzRfc1Ixa3oxMjZMWmloWGtjYmJaNFhSb0wtWFNmaTd2T3lqQ1FUWGU5eXRmb2duU0RSdHJ4dzNUNVZyNlZqV0VaZktMRHgwTWJKT0pTWS1XT2Q2WmhuNms2UllJQlM0M1ktT3BNMGp4dGFhd2wzcmRIenZn0gHPAUFVX3lxTE8tV3FORGtYa2NPZGpZNEc4QUJvT2RpQUFfc3AtTE1Hdm5Ucm00enItaDQxZ2VyRnVIZEo5clNjTW5uMzYzS245TGFrQjlOekc1UXotZzIwOU5ROXJleGhXbzRYN05PeUViUTBFMWdpXzBlUTI3T1FWc0hUUEZaTDU5eGhabkFmYXlMaFo5X1JrMFhHcGlPdVdBdk1rQnoxOEZHbXJGdUE0d1NnN3lFakJ0ZGwxZWlFTFE5alRITWQ0T3ZDRDdDMUdMT2FHZ3NQMA?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 18,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "New Year, New Face? Putin's Cheeks Trigger Filler, Body Double Speculations - NDTV",
+      "newsletter_summary": "Russian President Vladimir Putin's New Year address to the nation sparked widespread online speculation regarding potential cosmetic procedures and facial fillers. Commentators also revived rumors concerning body doubles.",
+      "deep_dive_audio_script": "In lighter international viral news, Russian President Vladimir Putin's appearance during his New Year televised address to the nation sparked intense social media speculation regarding possible cosmetic enhancements and cheek fillers. Observers and digital commentators quickly compared the broadcast footage with older appearances, fueling widespread rumors across online platforms. Kremlin officials have consistently dismissed such speculation regarding body doubles and cosmetic procedures as baseless internet chatter, though the viral discussions continue to draw global amusement.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUHJsb2g0aWd1bW1FUGpLcWtvbnZhUXFPZkdrdnd4WDV3T3NIaVdQa3ZMU0NSaHZ2d2N4dURwbHl3UzNXOU9TbXhnYzYyRjNxYVZVamM0Sk9iSmt4OV8zZ1JvSlllQ0xWM1JBZG5wSTB3LXdsRjJWUWI4QmVRRDE1VTNCV3dveXZLZlJiQzFJSWt1ZXo4dUcwTDRwTHhtSDRzNlNyNjZpSmNTUUN4aWxlbmxYeUV3QThHckpYdVJ30gHGAUFVX3lxTE50WHVzOWJPZGFiOTVYX3BnZlhJMzJlQWlLY0VhVUZ4ajFsbkNnMmlDdkhaOFdWcTNtcGttR0FHQTZiM3dsZXFuaXc3TzdmUExONmVaRlh3a0gxTEhfUlk5dEpzSzR4Vk96S3dvUjl6TGRwNEYycFdkbXJQTTVTOTU1NXFFYjdWS2cyVHd0SXB2eEtfcVVDRXZKOXhIZDZwZEpnZXhhX0Fkb2dIWWtwbHp1Yzg3UGFMMEFxaW9kejFMdWdaSUNKQQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 19,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force - Al Jazeera",
+      "newsletter_summary": "A groundbreaking law creating a smoke-free generation has officially come into force in the United Kingdom. The legislation permanently bans the sale of tobacco products to anyone born after 2008.",
+      "deep_dive_audio_script": "In major public health developments, a groundbreaking legislative measure aimed at creating a completely smoke-free generation has officially come into effect in the United Kingdom. Under the new law, the sale of cigarettes and tobacco products is permanently banned to anyone born after two thousand and eight, making the UK the first European nation to enforce such generational restrictions. Health advocates have widely praised the policy as a historic milestone in preventative healthcare, designed to eliminate smoking addiction for future generations. Retailers found violating the ban face substantial legal penalties.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTJNQlBUVC1hMXZkNHI5RUNBOUpGMDU1dExCaENMdlRvVXgzMWtIck0wczRrVnkwY2RWN2ZOWVVHMnpJRjRyczQtNGpwVW5hUng0RlljUE9rdGVPRXB5ckxRUEJZclZuVHVkRkcwTkRVTU5GNFdQcVN3eERCZTV0ODkyRnFZZ3huWExlM0VZV1NlSXR1dVJ2SGlOeWtnNUJEUHhHY0pjM3h6X0hsODZ6U0NBbWx5a2dH0gG-AUFVX3lxTFBDOTNEUm1BQW1oenU3UHowLW12RmdmaWFpVEU2dEdJWWJyS3hER0JiaGxzMlhOQTB5MHhFQWZlMTcxcGhCYWtXX1JtZEI3SXFXUFd0OC1iLUQtalM1MjNCSHAteVJyS0szMmx6SnZTT05QbU85cEItWVdaT2J4MXdCVWhTWER4VHBjNXpxelE5dEl6dFltR283UkY2bWVEbmRDN3lPSVZnUVpsZVUxNzFlWnU5UjlmM0QyQWc1S2c?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 20,
+      "slot": "Morning",
+      "category": "Finance & Markets",
+      "headline": "US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims - Gizmodo",
+      "newsletter_summary": "The United States government announced plans to distribute approximately $475 million in cryptocurrency seized from Iran to victims of terrorism and military families. The funds were secured through coordinated interagency law enforcement operations.",
+      "deep_dive_audio_script": "In financial crime and justice updates, the United States government has announced that nearly four hundred seventy-five million dollars in cryptocurrency seized from Iran will be distributed to victims of international terrorism and American military families. The substantial digital asset haul was successfully intercepted through joint operations involving CENTCOM and interagency law enforcement partners. Financial regulators and security officials emphasized that targeting illicit digital wallets remains a crucial tool in cutting off state-sponsored funding for hostile operations, while providing meaningful restitution to affected families.",
+      "source_name": "Gizmodo",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWw4UWl5VDZaV0hPRXBxUEJLZDh0NmZ3d3U4Ylh1R1VRUjV6SzlRX2ZRZU1qTnRUdWMtRW9mcmNQalJXU1g4LTJ0OFI1VThvZ0laZ0FiSTRscHY0SDJmZFpiRFlWZi1ET2NMVWpGRUJTXzRhdDFaVGp0OFpXWENMS1FLTmlKZUVpYl9meWhJSDJ3QTZzZGs5WnE0WndCb25pU0NjQ0U5LXJzbEpKc0kweEJyNHltLXJFR0JZWkZlbl8?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 21,
+      "slot": "Morning",
+      "category": "Hot Topic",
+      "headline": "Indian-origin nurse stabbed to death at Canada hospital - Rediff.com",
+      "newsletter_summary": "An Indian-origin nurse named Neeraj Datta was tragically stabbed to death while on duty at the Ottawa Hospital in Canada. The suspect, Michael Lavergne, had a lengthy criminal history and was previously identified as a significant threat. This shocking incident has sparked intense global demands for enhanced safety protocols protecting healthcare workers.",
+      "deep_dive_audio_script": "An Indian-origin nurse named Neeraj Datta has been tragically stabbed to death while on duty at the Ottawa Hospital in Canada. The suspect, identified as Michael Lavergne, carried a long criminal history and had previously been flagged as a significant threat. This brutal attack has sent shockwaves through the community and triggered urgent global demands for enhanced safety measures and better protection for frontline healthcare workers in hospitals everywhere.",
+      "source_name": "Rediff.com",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV2JHQ1lpS3d2VXhWSHo4d2tNMldzNDNjbTI5ZzBUMDlzT1MxY182Y3p2bVhZc2pNWENQRW1UNWVzLVdHUjJQYzc4N3BKY3RtYUxzUld3ZnJzYTRlNjR6akVGeUI5Vjl6RlJFODZRaEJfRUJoMUZZeFNFRXN3ZG5sT3kxNmVGZ016cXhYdlR4TU44ZU55MjlHclpnODRuR0F6Q2hOVVFn0gGrAUFVX3lxTFBEa3lPVlNFMm1nOGx3WE5wZHVLdDVqakhDSjFlQUVIc3JoMDQ5WnVwX1JCQUgtbnRVLXhNS255eEVWYVpZcUV5NUlNQ1o4UkpxRmRQT2VsT0tXT3NYVzFpOVRpQWJISDU2WDZoZFdiWlNkOC1aUUZuLThJZXpabHJuajBHWk5xZW5CRVdXYmxLdU8xR3JPYWt1ZWRPandjak1PTjd5eUd4MWxqRQ?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 22,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "China scoffs at America’s new chip controls - The Economist",
+      "newsletter_summary": "China has publicly dismissed the United States' newly introduced semiconductor export controls as ineffective. The ongoing technological rivalry highlights deep divisions between Washington and Beijing regarding global chip supply chains. Analysts continue to monitor how these tighter trade restrictions will impact international semiconductor markets and manufacturing firms.",
+      "deep_dive_audio_script": "Beijing has openly scoffed at the latest round of semiconductor export controls introduced by the United States. This ongoing technology friction highlights the deep strategic divisions between Washington and global tech markets over semiconductor manufacturing. Analysts are closely watching how these tighter trade restrictions will reshape supply chains and impact major electronics manufacturers around the world in the coming months.",
+      "source_name": "The Economist",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTUczcDUzRFJ6RlRMS3VPSGc1MXY3YXVrSkhMeVY2WG9rM255MnhxWlluZDVTUnZMUVhXSnF1akhCaF9ySmlhbDdLS09wenNYOVNzUkdhbXhxUmR0d1RPbG1OdVRsZFZlSUs2ZC1Oc2thRFJ6OGE2QjlpMXgyTTZza2ZHVjNobmFtRGlUWkZR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 23,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Most Engines in Russian Jet-Powered Drones Are Made in China—The Guardian - Оборонка • Межа",
+      "newsletter_summary": "Investigative reports indicate that a vast majority of engines powering Russian jet-powered drones are manufactured in China. Components such as Telefly engines have reportedly been exported under alternative classifications like snow-clearing equipment. These findings shed light on the cross-border supply chains supporting ongoing military operations in Ukraine.",
+      "deep_dive_audio_script": "Recent investigative reports reveal that a staggering majority of engines powering Russian jet-powered drones are actually manufactured in China. Sources indicate that critical hardware like Telefly engines have been shipped across borders under alternative descriptions, such as snow-clearing equipment, to bypass scrutiny. These findings expose the complex international supply chains and components that continue to sustain military operations in the ongoing conflict in Ukraine.",
+      "source_name": "Оборонка • Межа",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDl6cC1MUWYxODZmb09TN3JDcVdRbmJYSGVqVGhZREx5MTN2V01aXzRZbC1DS2pxSHpFNnE0RzYxbVdXZ3Jkd0hjdHBsdndlTVZzZlBGXzBLam9WZTl0T2thTnVXdkozVHhVSVQ5RXhzM2JROC1vU1B2dFFjRUhDNVJZVk3SAYoBQVVfeXFMT05KdWRDa0tPb0V1TFVTd2JzMnBhTWlJMUhJTk00bUR4c1NkNkV6R1RfWTZhUkI3bVZiX00yUHp3ajBnNXgzVHdpSkRpU0NybjR2WWZqODFoNDBBd3kzcmFvWUlvZVpxZ2xheUtVbXJtZUdBZzFLcEluQ09Oc0luNGFwUFZib3RHR3BR?oc=5",
+      "image_url": null
+    }
+  ],
+  "current_slot": "Morning",
+  "new_stories_count": 23
+}
