@@ -1,8 +1,8 @@
 {
   "date_iso": "2027-01-02",
   "date_label": "January 02, 2027",
-  "edition_tagline": "Morning updates: Escalating US-Israel strikes on Iran, robust domestic GST collections, global policy shifts, and regional developments.",
-  "master_briefing_script": "Good morning and welcome to your January second briefing. We start with the major geopolitical flashpoint as US and Israeli forces launch heavy missile, aerial, and drone attacks against Iran, drawing strong regional reactions and sharp oil price movements. In domestic news, gross Goods and Services Tax collections surged twenty-four percent year-on-year in December to reach two lakh sixteen thousand crore rupees, highlighting robust economic activity across India. Meanwhile, the Reserve Bank of India announced plans to issue upgraded ten and twenty rupee notes featuring enhanced security features alongside varnished one hundred rupee notes. Turning to infrastructure, the first stretch of the Mumbai-Ahmedabad bullet train project is officially slated to open to the public in the second half of this year. In political developments, experts suggest that Samajwadi Party and Congress still need an alliance despite recent seat-sharing friction ahead of upcoming state polls. In weather updates, the India Meteorological Department forecasts heavy snowfall across Jammu and Kashmir and Himachal Pradesh by January third, while Delhi experiences chilly conditions with an air quality index touching two hundred eighty-one. Internationally, Donald Trump defended recent airstrikes in Cuba involving thirty-two precision-guided bombs, while the United Kingdom enacted a groundbreaking generational tobacco sales ban preventing anyone born after two thousand and eight from buying cigarettes. Finally, the United States announced it will distribute nearly four hundred seventy-five million dollars in seized Iranian cryptocurrency to terrorism victims and military families.\n\nGood morning. We begin with a tragic incident in Canada, where an Indian-origin nurse named Neeraj Datta was stabbed to death on duty at the Ottawa Hospital. The accused, Michael Lavergne, possessed a long criminal history and was flagged as a significant threat, triggering renewed international calls for stronger healthcare worker safety measures. Moving to global technology developments, China has dismissed America's latest chip export controls, even as geopolitical tensions remain high over semiconductor manufacturing restrictions and strategic market dominance. Finally, investigative reports reveal that a significant majority of engines powering Russian jet-powered drones are manufactured in China. These components, including Telefly engines, are reportedly being exported under classifications like snow-clearing equipment to sustain ongoing military operations in Ukraine.",
+  "edition_tagline": "Global conflict updates, tragic domestic avalanches, employment drives, and corporate logistics challenges shape today's news.",
+  "master_briefing_script": "Good morning, welcome to your news briefing for January second, twenty twenty-seven. We begin in Indian Kashmir, where at least seventy-two people have died following a massive Himalayan avalanche in Gurez that went undetected for days, prompting intense rescue operations and high-level reviews in Srinagar. Turning to international affairs, the renewed West Asia conflict has escalated sharply, with Prime Minister Narendra Modi chairing a high-level security meeting following an Indian national's death in Dubai due to missile debris. Simultaneously, Saudi Arabia intercepted seven missiles launched from Iran as airspace closures disrupt regional travel. In domestic governance, Prime Minister Modi is distributing over seventy-one thousand appointment letters at the twenty-first Rozgar Mela to boost employment. A parliamentary committee has urged a new online safety law following a two hundred thirty-nine percent surge in cybercrimes against women. In legal news, Mysore MP Yaduveer has questioned the suspension of a police constable over a song row. Internationally, President Trump has declassified intelligence regarding an alleged Iranian assassination plot to justify fresh strikes, while in Canada, an accused has been identified in the tragic murder of Indian nurse Neeraj Datta. In South America, at least thirty-one people were killed in a Colombian airstrike targeting paramilitaries, and BYD closed twenty twenty-six as Brazil's fourth-largest automaker by doubling its market share. Finally, in corporate developments, Maruti Suzuki reports dealer inventory dropping to just one day after a supplier fire disrupted production. Stay tuned for deeper dives into these stories.",
   "stories": [
     {
       "id": 1,
@@ -256,8 +256,162 @@
       "source_name": "Оборонка • Межа",
       "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDl6cC1MUWYxODZmb09TN3JDcVdRbmJYSGVqVGhZREx5MTN2V01aXzRZbC1DS2pxSHpFNnE0RzYxbVdXZ3Jkd0hjdHBsdndlTVZzZlBGXzBLam9WZTl0T2thTnVXdkozVHhVSVQ5RXhzM2JROC1vU1B2dFFjRUhDNVJZVk3SAYoBQVVfeXFMT05KdWRDa0tPb0V1TFVTd2JzMnBhTWlJMUhJTk00bUR4c1NkNkV6R1RfWTZhUkI3bVZiX00yUHp3ajBnNXgzVHdpSkRpU0NybjR2WWZqODFoNDBBd3kzcmFvWUlvZVpxZ2xheUtVbXJtZUdBZzFLcEluQ09Oc0luNGFwUFZib3RHR3BR?oc=5",
       "image_url": null
+    },
+    {
+      "id": 24,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days - France 24",
+      "newsletter_summary": "At least seventy-two people have died in Indian Kashmir after a massive Himalayan avalanche in Gurez went undetected for several days. Villagers had warned authorities about the danger a month prior, and rescue teams have intensified operations as high-level meetings review the unfolding tragedy.",
+      "deep_dive_audio_script": "At least seventy-two people have died in Indian Kashmir following a catastrophic Himalayan avalanche in Gurez that went undetected for days. Residents report that villagers had warned authorities about escalating risks nearly a month before the disaster struck. The tragedy has claimed dozens of lives, leaving many others missing across affected settlements like Sheikh village. Army rescue teams have heavily intensified search operations in the treacherous terrain. Meanwhile, senior officials in Srinagar are holding high-level security and administrative meetings to review the response and provide urgent relief to the affected families.",
+      "source_name": "France 24",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkxnUV9HWnFNNkxTUHpncndUcWFiSjQtaTNKNzRscTd5QmE0TzZXVG1nREdkUW9GQWpiZkdMVXBqUHJjay1lWUVDbUZ1dGFuRDRyUUtPcFZKT0ZmSHJLN1ZzQzQzUkl5ZmhodEtKSF80M2ZrLWpIVXMxQ3owMHpTWEFlcGR3UlZzLVhWTlhGbDIyemNlN2NRd0kzRzV2QWhRQmxnYzVoUE4zTmhwV3RIczRCMzUzYUhzWk81MkRpSndyNnBwVkM5UnAybmw1YU1B?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 25,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "West Asia Conflict LIVE | PM Modi to chair security meet; Indian killed in Dubai debris strike - The New Indian Express",
+      "newsletter_summary": "Prime Minister Narendra Modi is chairing a high-level security meeting following the death of an Indian national in Dubai due to falling missile debris. The escalation comes as renewed West Asia strikes prompt India to issue strict safety advisories for nationals across Iran, Israel, and the UAE.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi is chairing a crucial cabinet committee security meeting following a sharp escalation in the West Asia conflict. The urgency intensified after an Indian national tragically lost their life in Dubai when missile debris struck a building. The Indian embassies in Iran, Israel, and the United Arab Emirates have issued urgent advisories urging expatriates to exercise utmost caution and remain indoors. The fresh round of military exchanges has heightened regional tensions, prompting New Delhi to closely monitor the safety of millions of Indian citizens residing across the Gulf region.",
+      "source_name": "The New Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZzlPQlVfMk1YaGtfSHoxUGl5T092R1NNMklOTFVxX2JEUU5wd1YzV1lZblhCM1A0Sl9YMWg5SThLbk5QMGxXS3FzTDRBM29Sb0JPSDgtSDdwc2FGQWJpdWxDT1V1VEZDYUlPWHZGYU5PcVRkVzFqeV9TYkxKRlNQcnV1Mmo5NTRu?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 26,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
+      "newsletter_summary": "Saudi Arabia announced it successfully intercepted seven ballistic missiles launched from Iran, stating it reserves the full right to respond. The incident forms part of a broader regional escalation involving US and Israeli strikes against Iranian targets, causing widespread disruptions.",
+      "deep_dive_audio_script": "Tensions in the Gulf have spiked further as Saudi Arabia confirmed that its defense forces intercepted seven missiles launched from Iranian territory. Riyadh has formally stated that it firmly reserves the right to respond to these hostile actions at a time of its choosing. This comes as retaliatory strikes expand across the region, hitting military and strategic installations. Regional authorities are on high alert, and diplomatic channels are working overtime to prevent a wider conflagration that threatens global energy supplies and maritime security in the vital waterways of the Middle East.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 27,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes - NDTV",
+      "newsletter_summary": "Major carriers including IndiGo, Air India, and Emirates have cancelled or diverted flights to the Middle East following the sudden closure of airspace. The sweeping disruptions follow renewed US-Iran hostilities, stranding travelers and forcing airlines to issue emergency passenger advisories.",
+      "deep_dive_audio_script": "Major Indian and international airlines, including IndiGo and Air India, have been forced to cancel and divert numerous flights to the Middle East. The disruption follows sweeping airspace closures across several countries after the sudden resumption of the US-Iran war. Aviation authorities have instructed flight crews to avoid designated conflict zones, leading to massive logjams at hubs like Dubai International Airport. Passengers are being advised to check flight statuses directly with carriers before heading to airports as airlines scramble to reroute aircraft and ensure crew safety.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTGRqeG9OQlNySXZDX2FuLURpdDFjb1NmMDhxc3hIZE11YnlsQ2JucnBEMVlSUzBfRGxmQUJxVU1mS0p0YW5FamZlUEZlMGE4UmFuay1BVUhTYWp3dTNQU2tFTjB0aGFPdmc4R2FoVlRDWG82UVl5ekl6aWtVb0tvR2lNcWV3ZllESmlPV3F5ME51NHhLTEIyUnZMY1JjYlluaXY3TEtsLXNtLXVEcWJXS2VPMnEyY1ZMdkZnOGIwVGs0eUkzaDItbVFFS0w?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 28,
+      "slot": "Morning",
+      "category": "Tech & AI",
+      "headline": "Dubai Flights Divert as Crews Told UAE Airspace Is Closed - The Aviation Hub",
+      "newsletter_summary": "Aviation authorities ordered immediate flight diversions across the United Arab Emirates after officials confirmed the complete closure of UAE airspace. Flight crews received urgent directives as regional security threats escalated, causing immediate operational paralysis for regional hubs.",
+      "deep_dive_audio_script": "Aviation authorities scrambled emergency protocols after flight crews were abruptly informed that the entire airspace over the United Arab Emirates was closed. Incoming long-haul and regional flights were immediately diverted to alternate airports outside the danger zone. The unprecedented closure reflects the severe security risks posed by ongoing missile exchanges in the region. Air traffic controllers are working around the clock to manage airborne aircraft, while aviation analysts warn of prolonged schedule disruptions and financial impacts on global carriers.",
+      "source_name": "The Aviation Hub",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTVIV0c3MzJTLVpENV9JZUlCSTN5VXNwVFlVRWF5YXF6VWpvZ2thNk9hVUdaM2o1Y3p6RVZNVVlRVUM0N3oyYnhYZVREU0d1MnBRMG5lTFJENFRHcXpHYzdXS2VMZnkzbm83aXkwcnN5eVRwWXRidjFYY3IzN3JHZFRSc282ZHc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 29,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "PM Modi to distribute over 71,000 appointment letters today to newly appointed youth in various Govt Depts & Organisations - News On AIR",
+      "newsletter_summary": "Prime Minister Narendra Modi will distribute over seventy-one thousand appointment letters to newly recruited youth across various government departments today. Held during the twenty-first Rozgar Mela, the initiative underscores the administration's ongoing focus on expanding public sector employment opportunities nationwide.",
+      "deep_dive_audio_script": "Prime Minister Narendra Modi is set to distribute more than seventy-one thousand appointment letters to newly recruited youth across various government departments and organizations today. This event marks the twenty-first edition of the Rozgar Mela, a flagship initiative designed to prioritize employment generation and youth empowerment. Speaking on the occasion, the Prime Minister is expected to highlight how national trade deals and policy reforms are helping create jobs at home while opening international markets. The initiative spans multiple states, strengthening public service delivery nationwide.",
+      "source_name": "News On AIR",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd0V1SVR0Z1lSSnVhajU1UWd1M1B5MXNFWWcxelVqTXNJcmNtaUxTQ3lpVWJXUGVuc2NDb1pJbHE1OUxzZzhycUMwQ3NJRV93V01LVS1BZ1JtYnU2dW16Z1V0eVJFaGVPd2UzR0RCMF85c2FMVFUzLTJNWWo1LW40UG9XaFU5NkVwblFwbW9kRExHR1M1RW02M0dxWEhGWHZrWHV0d2xnR3BIVXVkOXU0MUQ5cmp0bEkzZEtERUZicXZMaU9UNGVEdmxoWkpUWW5SbGJMM2FpelFxa3BsWkE?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 30,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Hanuman Jayanti song row: Mysore MP Yaduveer questions police constable’s suspension - Deccan Herald",
+      "newsletter_summary": "Mysore MP Yaduveer Krishnadatta Chamaraja Wadiyar has publicly questioned the suspension of a police constable amid a political row over devotional songs played on duty. The opposition BJP and ruling Congress have clashed over service rules versus religious freedom.",
+      "deep_dive_audio_script": "Mysore Member of Parliament Yaduveer has raised questions regarding the administrative suspension of a police constable caught in a religious song row. The incident has triggered a fierce political debate in Karnataka, with the BJP accusing the state government of taking anti-Hindu actions. Meanwhile, senior cabinet ministers defended the suspension, arguing that police personnel singing bhajans or participating in partisan events while on active duty violates foundational service rules. The National Human Rights Commission has also sought a detailed report on the matter.",
+      "source_name": "Deccan Herald",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdDFlSzZLelNVUndPSF9FQWJjN3Z5QWJPZEN2TkNWZ29iS0FUS2FOTXRvUlBGVEI4Nmt6LS1iVGNrZU94ZU1RMEZITUItRzZsWkM3YXZvQ3NQb3VBN1pOVDVjLWxyT0NtLVRHV0p5RW85UmFZTFlLMjFNMzIzZkdPZ3ZLMy1DbjRsd3M2alpzLWZRbmg4QmRNbUp1eWh2VVlTVS1xaUE2cUtMdURJbXVkQXpMclJKdWxwYzBjWGFfYnlGM3FsYU1SbjNvenZJMXJfZDQ1RHNaTEQyZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 31,
+      "slot": "Morning",
+      "category": "India",
+      "headline": "Parliamentary committee asks govt. to consider new law for women’s online safety - The Hindu",
+      "newsletter_summary": "A parliamentary committee has recommended enacting a dedicated law for women's online safety following a staggering two hundred thirty-nine percent rise in cybercrimes over five years. The panel highlighted grave concerns over doxing, deepfakes, and the lack of dedicated research funding.",
+      "deep_dive_audio_script": "A parliamentary committee has strongly urged the central government to consider enacting a comprehensive new law specifically targeting women's online safety. The recommendation follows alarming data revealing that cybercrimes against women have surged by two hundred thirty-nine percent over the past five years. The house panel highlighted the growing menace of doxing and harmful artificial intelligence-generated content, questioning whether current forensic tools are legally robust enough. Lawmakers criticized the lack of adequate research funding in the current budget to combat digital harassment.",
+      "source_name": "The Hindu",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQjh6RnRSeFhVNGk4M2d5VVdLejkzX2ZzTXZKazdHMUNPY2ZIanBuZTY0a1Zic0hsWEZ4MllfaDNIdFlpQS1xbWVLdjF2VDNmYTJWVVR0TXVBTFAyY1EwN1ZVMkgyV3BGZ184QmZIdkZ5MElXTE5JRWdzNUp2WEptNl9CYzd0YkZ3V0J4eEVyUWV6eG90bjVmSEd1OFRvd2lGaUxYcjVlTDVBekl6RjdyUEE2bEZBMnZMRFdMOHVXZHJTeU1RdDhoSjFCeExYWHE5UFBn0gHaAUFVX3lxTE01VnotWGE1dWFpVm9weWNPVFlfa2hCbDNDMGZmTWN4OWtTdkRHbzFYUTVMRjdsQjhteDVmdkw0ejFEUzdsbjRuZVhjX0lacnZLR1NFNzc0OHVPYnF1bzFONW41YmUxY19sdVBjX192UkdLRVg5dC1YbWRTTkhvcXRjMmVfZldqc2tCdHZmd1pidFZybjNWWjhTTnlJbVd3b0V3bVpQLWhpVElfWGxXVWpiLUhSQlhCUE5zTVpDSFlYdWVxd1BiandpNFZyZmV5c0RIOHlhWHdndUtR?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 32,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Trump Declassifies Iran's 'Assassination Plot' Intel To Justify Fresh Strikes - NDTV",
+      "newsletter_summary": "US President Donald Trump has declassified sensitive intelligence regarding an alleged Iranian assassination plot to justify a new wave of military strikes. Intelligence reports also indicated Iranian efforts to weaponize chemical agents and illicit substances, though independent analysts note a lack of imminent threats.",
+      "deep_dive_audio_script": "United States President Donald Trump has declassified sensitive intelligence regarding an alleged Iranian assassination plot to justify a fresh series of military strikes against Tehran. Administration officials claim the declassified data reveals active threats against American officials. Simultaneously, intelligence sources reported that Iran has explored weaponizing chemical agents and illicit substances following earlier attacks. While international analysts debate the immediacy of the threat, the declassification marks a significant escalation in rhetoric and military posture by Washington.",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3VScXEtZW1oT0Y4QTNOSWlmQ3B0SDMxbFhaRldWOXFQNVBIWHJUV0VkMFlQUW9MLWQ1M2t6QXFUNWFSWWJyVXl0Nl9GdVI2d3JvbllxUndEemZUblZzeUJScFZSeDJKVFFtWjNFWWFGOU9VZFhYVmZzR1JVX3NxUy1NemRmQXVpTmltVGlzNndiOFIwOXJJWmJWcDBvZEFWQ3Q0dTBpbmRPN3dPZHJ3aUt2OWdQd9IBvgFBVV95cUxOeUN0Z04xcHlaekhPLXJ0VFJ6UFVGMWl6bFY3Wi00bWNRU2l0Y3o1bFZ6cU8tSC14N25YVDVaMGdaaGN3TUZJQ3dVTzBwcW14Tl9jaFVlYXZsVUFDSEdBS3Y1UThYMlpORXpabnBlb2NDYk9ZNHZBOTFtbTZPN2pHZ1dNRTJmVWtkdlZnUFpkS1F1UmNCSHhUR0g1UTBuYWVRT2N6cjdaaWlYSTM5ZWZCcURpOFROa1JWdUtKdGpn?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 33,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "Indian nurse Neeraj Datta's murder in Canada: Accused Michael Lavergne was identified as a 'significant t - The Times of India",
+      "newsletter_summary": "Canadian authorities have identified the suspect charged in the fatal stabbing of Indian-origin nurse Neeraj Datta at an Ottawa hospital. The accused, Michael Lavergne, was previously flagged as a significant threat, prompting the hospital to install new metal detectors.",
+      "deep_dive_audio_script": "Canadian law enforcement officials have released further details regarding the tragic murder of Indian-origin nurse Neeraj Datta, who was stabbed to death inside an Ottawa hospital. The accused, identified as Michael Lavergne, had previously been flagged by staff as a significant security threat. The shocking incident has devastated the healthcare community, where Datta was widely remembered for her dedication and compassion. In response to the tragedy, hospital administration has expedited the installation of new metal detectors and enhanced security protocols to protect patients and medical personnel.",
+      "source_name": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOYWttc1ZzajF4UjcwWC0zeDBHcmw0Q3c1bmhfUnNRajZIVHhEYXBHVlBRY1dKZXdJVlp2SVVQb0FlU0ZNUzlwcFAwc3BLM3ZSR21qanhzTnZlVHRPWVlxMEkxSGxxU0FYOHZ1bW42QVpaajFJZzV0cy12UERZMThqMWRod1JsTms3MWRGQ2pUSzY3a0g1RVVMUnlsWU8yblBobGJnREpJNkZvSDRTSHBGX1dsaV9ZaTFfLXhJR1VacDljVFJSYU5kcXc0Yi1mOC11R2wzTlJUaDl4M25BRWJ6STNyVlhlM0ZkaFpidTM3Mlh3VUFvVTBFSVNQZV9TdWhrZkQxc3RCVmlOODhNbjdDRF9TRHUzUGY2WFZtdWlUdkJQYW1sNHVyWkhFbjVMdW9obENkOWNVbGNNNGRNY1HSAcMCQVVfeXFMT01oUnhSSWZxTHZLWWU0VllGZlYwblIwb0FYdUt1TUptQTFEbGxPTnJKN2FRLUNSaW9rbGJsOTkxZjhtdG1ETkNfUHp4enNJWDY5MlI2SnRHTlJoMDNsTzZJYWRZWDBJUzNPNDZRVng5SjcwZlUwYWNtckM5S1JPYmc3REZtV2htVVhpT05mM0NoMWlqQV8wTzhtNHRxbG92WjVWR09UdlpDYmhsY3RjVXFsWF92aW5RV0lWbFpCaHgzU3IyRVRFZ2dzMmMzQmVaTmk0b29VaVlOcm4zRHZkZEc0VmFxRmxBd09fdDAyUDFoWlJRZ2tSVjZ3M0hraXBydkVkc3BTM3VhbWF2dmt5ZFJEQjlKX2xEd2tLQkRfb3RtT0RwY0l4aEhjcXhuNEdnbWxaVnNYSTFXTTRaVWVjaHNzaE0?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 34,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "At least 31 killed in Colombia airstrike targeting paramilitaries - Deccan Herald",
+      "newsletter_summary": "At least thirty-one people were killed in a heavy military airstrike in Colombia aimed at dismantling armed paramilitary factions. Military officials confirmed the operation as part of ongoing nationwide security campaigns against illegal armed groups.",
+      "deep_dive_audio_script": "At least thirty-one people have lost their lives following a precise military airstrike in Colombia targeting entrenched paramilitary groups. The armed forces executed the operation in a remote stronghold as part of intensified state efforts to curb rural violence and dismantle illegal trafficking networks. Local authorities and humanitarian agencies are monitoring the aftermath of the strike, which represents one of the single deadliest security operations in the country in recent months, raising renewed questions about armed conflict dynamics in rural regions.",
+      "source_name": "Deccan Herald",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRmliSnM0X2doV3hlRno5S1VtRTR3UXc4blpZeWdvaGlySkdFY1ZDOGVvTFBLMUhxdVdMRVZ1TW5iMmRmYU5BMXhGX2Yzd3E0MFBCNlNWMVdEQk5hLUhUcVhjdHMzZ2pSTFNfeXFQUTdNMkVOeENuYTFMWGpCYkJURTJBZGxvWVpPUmcyMmRCMlJkNXRHWGRKTUNQSjVnbWUycVlxV3ZJRGRZNnRBM2lGbWZXSDVrVDNucmZESHpNbjRrZw?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 35,
+      "slot": "Morning",
+      "category": "World",
+      "headline": "What we know so far about the renewed Iran war - The National",
+      "newsletter_summary": "Defense analysts and international observers are assessing the broader regional fallout following the resumption of the US-Iran war. Experts warn that prolonged military standoffs and potential blockades could severely disrupt global trade and stability throughout 2027.",
+      "deep_dive_audio_script": "Geopolitical analysts are closely evaluating the unfolding consequences of the renewed war involving the United States, Israel, and Iran. Experts warn that a prolonged military standoff throughout twenty twenty-seven could trigger severe global economic shockwaves, particularly if maritime blockades restrict petroleum flows. International diplomats are urging restraint amid fears that wider regional proxy involvement could destabilize neighboring economies and spark severe humanitarian crises across the Middle East.",
+      "source_name": "The National",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjBHTHhLYXp0Zk1pTFhpNGdzeEdCSFFyTHpEWHIycDEtMmtUR2czM0l5RVVQaFFuMjlCVkZYU19takpwckU0ZnY5WDR3X3VjM2cwRmZUU3ZsZU9VNGl6UTd4cC1CS2RCRW95LTVXT1dzR1VhZ09MYTRzbUZhS05vUUdIZDN1WGxFSnhJRkEtU1N5c2NhdlU2a1hJV3FuNjBHbnc?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 36,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters",
+      "newsletter_summary": "Maruti Suzuki reported that its dealer inventory has plummeted to just a single day following a damaging fire incident at a key parts supplier. While competitors posted robust December growth, India's largest carmaker faced severe production setbacks and output losses.",
+      "deep_dive_audio_script": "India's largest automaker, Maruti Suzuki, announced that its dealer inventory has dropped to a critical one-day supply following a sudden fire incident at a major manufacturing supplier. While rivals like Tata Motors and Mahindra reported double-digit growth in December wholesales, Maruti suffered significant output losses. Company executives are working urgently with alternative vendors to restore component supplies and normalize factory inventory levels, aiming for strong fourth-quarter recovery as customer bookings remain robust above two lakh units.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
+      "image_url": null
+    },
+    {
+      "id": 37,
+      "slot": "Morning",
+      "category": "Business & Trends",
+      "headline": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share - Reuters",
+      "newsletter_summary": "Chinese electric vehicle giant BYD concluded 2026 by doubling its market share to eight point four percent, establishing itself as Brazil's fourth-largest automaker. The rapid expansion highlights the surging popularity of affordable imported clean energy vehicles in South America.",
+      "deep_dive_audio_script": "Chinese electric vehicle manufacturer BYD capped off twenty twenty-six by securing its position as Brazil's fourth-largest automaker, successfully doubling its market share to eight point four percent. Fueled by strong consumer demand for its China-built electric and hybrid cars, BYD outpaced several traditional legacy competitors in the South American market. Industry experts note that aggressive pricing, expanding dealership networks, and local manufacturing investments have been key drivers behind the company's meteoric rise in overseas emerging markets.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDlvZnFxR09FbWplMjFmTnRlQ3daV1Z4Wml5c0xZTkRHNXJZWnJmZEh5NnZhSWxHRnJQTmFXc0JNTTBjSWZBS3ZTR2NvRXpXblpZSjdFRWNBVTk0TmxSYzRHT011YnM0cW1aLS1Cb2U0YlBESnltZHAxcnVjMzJTS2p2Q1NSc2YxUEljUzhMT2UtallJbk9tZW9xTTFiS1BaTTc2b0Z4X2RaNkZvdFpUT2lDdGxqVWZwOExZZTJxV1h1djdLOG5hRzhOeXFULURDbHRBSWJ6Sk8?oc=5",
+      "image_url": null
     }
   ],
   "current_slot": "Morning",
-  "new_stories_count": 23
+  "new_stories_count": 14
 }
